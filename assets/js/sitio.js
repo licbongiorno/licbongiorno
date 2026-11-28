@@ -911,3 +911,16 @@
   }
   refrescar();
 })();
+
+/* Disparador plegado: abrir las preguntas */
+(function () {
+  document.addEventListener("click", function (e) {
+    var b = e.target.closest && e.target.closest(".disparador__abrir");
+    if (!b) return;
+    var sec = b.closest(".disparador");
+    sec.classList.add("desplegado");
+    b.setAttribute("aria-expanded", "true");
+    var primero = sec.querySelector(".disparador__item input, .disparador__item textarea");
+    if (primero) primero.focus({ preventScroll: true });
+  });
+})();

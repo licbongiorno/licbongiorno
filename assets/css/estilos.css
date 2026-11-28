@@ -1514,3 +1514,22 @@ a.lab-filtro { display: inline-flex; align-items: center; text-decoration: none;
 .ruta-progreso span { display: block; height: 100%; width: 0; background: var(--salvia-profunda); border-radius: 99px; transition: width .4s ease; }
 @media (prefers-reduced-motion: reduce) { .ruta-progreso span { transition: none; } }
 .ruta__paso--fijo { background: transparent; border-style: dashed; }
+
+/* Disparador plegado (artículos) */
+.disparador__adelanto, .disparador__abrir { display: none; }
+.js .disparador--plegado:not(.desplegado) .disparador__cuerpo { display: none; }
+.js .disparador--plegado:not(.desplegado) .disparador__adelanto { display: block; margin: .3rem 0 .8rem; font-family: var(--f-display); font-size: 1.15rem; line-height: 1.35; }
+.js .disparador--plegado:not(.desplegado) .disparador__abrir { display: inline-flex; align-items: center; gap: .4rem; min-height: 44px; padding: .5rem 1rem; border-radius: 99px; border: 1px solid var(--salvia-profunda); background: transparent; color: var(--salvia-profunda); font-family: var(--f-sans); font-size: .9rem; font-weight: 600; cursor: pointer; }
+.disparador__abrir span { font-weight: 400; opacity: .8; }
+.disparador__abrir:hover { background: var(--salvia-bruma); }
+/* Aviso «Es parte de la ruta» */
+.ruta-aviso { margin: 0 0 1.5rem; padding: .8rem 1rem; border-radius: var(--r-m); border: 1px solid var(--linea); background: var(--papel); font-family: var(--f-sans); font-size: .88rem; }
+.ruta-aviso__titulo { margin: 0 0 .3rem; font-size: .72rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--terracota-profunda); }
+.ruta-aviso ul { list-style: none; margin: 0; padding: 0; display: grid; gap: .2rem; }
+.ruta-aviso a { color: var(--salvia-profunda); font-weight: 600; }
+.ruta-aviso span { color: var(--piedra-oscura); }
+/* Fuentes y lecturas al final del artículo */
+.fuentes { margin-top: 2.5rem; font-size: .88rem; color: var(--texto-2); }
+.fuentes h2 { font-size: 1.15rem; }
+.fuentes li { margin-bottom: .4rem; }
+.disparador--plegado { margin-bottom: 1.5rem; }
