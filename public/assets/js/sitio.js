@@ -924,3 +924,41 @@
     if (primero) primero.focus({ preventScroll: true });
   });
 })();
+
+/* Términos del glosario: definición en el lugar, sin salir del texto */
+(function () {
+  if (!window.fetch || !window.DOMParser) return;
+  var cache = {}, abierta = null;
+  var cerrar = function () { if (abierta) { abierta.caja.remove(); abierta.enlace.setAttribute("aria-expanded", "false"); abierta = null; } };
+  var cargar = function (url) {
+    if (!cache[url]) cache[url] = fetch(url).then(function (r) { return r.text(); }).then(function (t) { return new DOMParser().parseFromString(t, "text/html"); });
+    return cache[url];
+  };
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest("a.enlace-glosario");
+    if (!a) { if (abierta && !(e.target.closest && e.target.closest(".glosa"))) cerrar(); return; }
+    if (e.metaKey || e.ctrlKey || e.shiftKey) return;
+    var partes = a.getAttribute("href").split("#");
+    if (!partes[1]) return;
+    e.preventDefault();
+    if (abierta && abierta.enlace === a) { cerrar(); return; }
+    cerrar();
+    var caja = document.createElement("span");
+    caja.className = "glosa"; caja.setAttribute("role", "note"); caja.id = "glosa-" + partes[1];
+    caja.innerHTML = '<span class="glosa__texto">Cargando…</span>';
+    a.insertAdjacentElement("afterend", caja);
+    a.setAttribute("aria-expanded", "true"); a.setAttribute("aria-controls", caja.id);
+    abierta = { caja: caja, enlace: a };
+    cargar(partes[0]).then(function (doc) {
+      var t = doc.getElementById(partes[1]);
+      if (!t) { location.href = a.href; return; }
+      var dt = t.querySelector("dt"), p = t.querySelector("dd p");
+      var termino = dt ? dt.firstChild.textContent.trim() : a.textContent;
+      caja.innerHTML = '<strong class="glosa__termino"></strong><span class="glosa__texto"></span><a class="glosa__mas" href="' + a.getAttribute("href") + '">Ver en el glosario →</a><button type="button" class="glosa__cerrar" aria-label="Cerrar">×</button>';
+      caja.querySelector(".glosa__termino").textContent = termino;
+      caja.querySelector(".glosa__texto").textContent = p ? p.textContent : "";
+      caja.querySelector(".glosa__cerrar").addEventListener("click", function () { cerrar(); a.focus(); });
+    }).catch(function () { location.href = a.href; });
+  });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape" && abierta) { var a = abierta.enlace; cerrar(); a.focus(); } });
+})();
