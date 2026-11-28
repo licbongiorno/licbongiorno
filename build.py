@@ -567,6 +567,7 @@ NAV = [
         ("Terapia online por país", "/terapia-online-por-pais/", "Horarios y qué tener en cuenta"),
     ]),
     ("Recursos", None, [
+        ("Rutas de aprendizaje", "/rutas/", "Siete pasos para entender un tema de punta a punta"),
         ("Artículos", "/recursos/", "Psicología para la vida cotidiana"),
         ("Para descargar", "/recursos/#para-descargar", "Diario de sueños en PDF"),
         ("Laboratorios", "/laboratorios/", "Prácticas interactivas para emociones, vínculos y más"),
@@ -1585,7 +1586,17 @@ def _disparador(slug_art):
     return json.loads(f.read_text(encoding="utf-8")) if f.exists() else None
 
 
-def bloque_disparador(slug_art, cuerpo):
+def bloque_ruta_de(ruta_pagina):
+    """Aviso «Parte de la ruta…» en los artículos y laboratorios que son paso de alguna ruta de aprendizaje."""
+    en = [(r, i) for r in RUTAS for i, x in enumerate(r["pasos"], 2) if x[0] == ruta_pagina]
+    if not en:
+        return ""
+    items = "".join(f'<li><a href="/rutas/{r["clave"]}/">{esc(r["titulo"])}</a> <span>· paso {i} de {len(r["pasos"]) + 2}</span></li>' for r, i in en[:3])
+    return (f'<aside class="ruta-aviso" aria-label="Rutas de aprendizaje"><p class="ruta-aviso__titulo">'
+            f'{"Es parte de la ruta" if len(en) == 1 else "Es parte de las rutas"}</p><ul>{items}</ul></aside>')
+
+
+def bloque_disparador(slug_art, cuerpo, plegado=False):
     """«Antes de leer»: un enigma cotidiano, una hipótesis propia y la respuesta del autor (qué, cómo lo supo, qué se discute)."""
     d = _disparador(slug_art)
     if not d:
@@ -1613,10 +1624,14 @@ def bloque_disparador(slug_art, cuerpo):
             + (f'<p><strong>{l_c}</strong> {inline_md(q["como"])}</p>' if q.get("como") else "")
             + (f'<p><strong>Qué se discute hoy.</strong> {inline_md(q["debate"])}</p>' if q.get("debate") else "")
             + f'{mas}</div></li>')
-    return (f'<section class="disparador" aria-labelledby="disp-titulo"><p class="disparador__titulo" id="disp-titulo">Antes de leer: ¿vos qué pensás?</p>'
-            f'<p class="disparador__intro">Elegí la idea que más te convenza o escribí la tuya. No hay respuestas incorrectas: '
+    n = len(d["preguntas"])
+    abrir = (f'<button type="button" class="disparador__abrir" aria-expanded="false" aria-controls="disp-cuerpo">'
+             f'{"Responder la pregunta" if n == 1 else f"Responder las {n} preguntas"} <span>(1 minuto)</span></button>') if plegado else ""
+    return (f'<section class="disparador{" disparador--plegado" if plegado else ""}" aria-labelledby="disp-titulo"><p class="disparador__titulo" id="disp-titulo">Antes de leer: ¿vos qué pensás?</p>'
+            + (f'<p class="disparador__adelanto">{inline_md(d["preguntas"][0]["p"])}</p>{abrir}' if plegado else "")
+            + f'<div class="disparador__cuerpo" id="disp-cuerpo"><p class="disparador__intro">Elegí la idea que más te convenza o escribí la tuya. No hay respuestas incorrectas: '
             + (f'muchas personas pensaron lo mismo que vos antes de {autor}.</p>' if autor else 'son las mismas preguntas que se hizo la psicología.</p>')
-            + f'<ol>{"".join(items)}</ol></section>')
+            + f'<ol>{"".join(items)}</ol></div></section>')
 
 RUTAS = json.loads((CONTENIDO / "rutas.json").read_text(encoding="utf-8")) if (CONTENIDO / "rutas.json").exists() else []
 
@@ -2709,6 +2724,12 @@ def render_articulo(a):
     if caja_ubicar:
         i_corte = cuerpo_md.find('<h2 id="para-seguir-leyendo">')
         cuerpo_md = cuerpo_md + caja_ubicar if i_corte < 0 else cuerpo_md[:i_corte] + caja_ubicar + cuerpo_md[i_corte:]
+    fuentes = ""
+    i_f = cuerpo_md.find('<h2 id="para-seguir-leyendo">')
+    if i_f >= 0:
+        fuentes = cuerpo_md[i_f:].replace('<h2 id="para-seguir-leyendo">Para seguir leyendo</h2>', '<h2 id="para-seguir-leyendo">Fuentes y lecturas</h2>', 1)
+        fuentes = f'<section class="fuentes">{fuentes}</section>'
+        cuerpo_md = cuerpo_md[:i_f]
     caja_voces = voces_sitio.caja_articulo(sys.modules[__name__], VOCES, a["archivo"][:-3])
     if caja_voces:
         i_corte = cuerpo_md.find('<h2 id="para-seguir-leyendo">')
@@ -2735,7 +2756,8 @@ def render_articulo(a):
 <div class="contenedor--texto prosa prosa--articulo" style="padding-bottom:var(--sec)">
   {aviso}
   {respuesta_breve(a.get("respuesta"))}
-  {bloque_disparador(a["archivo"][:-3], cuerpo_md)}
+  {bloque_ruta_de(a["ruta"])}
+  {bloque_disparador(a["archivo"][:-3], cuerpo_md, plegado=True)}
   {indice_articulo(cuerpo_md)}
   {cuerpo_md}
   {bloque_disparador_cierre(a["archivo"][:-3])}
@@ -2744,6 +2766,7 @@ def render_articulo(a):
   <div class="destacado destacado--aviso"><p>Este artículo tiene fines de divulgación y no reemplaza una consulta profesional. Si estás atravesando una situación de riesgo, comunicate con el 911 o con el Centro de Asistencia al Suicida (135 desde CABA y GBA; 0800-345-1435 desde todo el país).</p></div>
   {bloque_compartir(a["titulo"], a["ruta"])}
   {relacionados(a)}
+  {fuentes}
   <div class="autor-caja">{SIMBOLO.replace('class="marca__simbolo"', '')}<p><strong>{esc(NOMBRE_COMPLETO)}</strong><br>Psicólogo clínico integrativo, {esc(C["matricula"])}. Más de 15 años de práctica, con orientación junguiana, base psicoanalítica y perspectiva integrativa. <a href="/sobre-mi/">Conocé más sobre mí</a>.</p></div>
   <div style="margin-top:3rem">{bloque_cta("Si este texto te resonó, <em>podemos conversarlo</em>", ubicacion="articulo")}</div>
 </div>
@@ -2912,7 +2935,7 @@ def construir():
         meta.setdefault("modificado", fecha_git(f))
         fechas[ruta] = meta["modificado"]
         imagenes[ruta] = meta.get("og", "og-inicio.jpg")
-        disp = bloque_disparador(f.stem, "")
+        disp = bloque_ruta_de(ruta) + bloque_disparador(f.stem, "")
         if disp:
             cuerpo = f'<div class="contenedor--texto" style="padding-top:.5rem">{disp}</div>' + cuerpo
         if meta.get("portada", True) and "h1" in meta:
