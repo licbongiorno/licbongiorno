@@ -103,6 +103,7 @@ Para las tradiciones vecinas, mirá el [mapa de los saberes psicológicos de los
 
 ## Para seguir leyendo
 
+- [El chamanismo siberiano y mongol](/recursos/chamanismo-siberiano-y-mongol/)
 - Briggs, J. L. (1970). *Never in Anger: Portrait of an Eskimo Family*. Harvard University Press.
 - Briggs, J. L. (1998). *Inuit Morality Play: The Emotional Education of a Three-Year-Old*. Yale University Press.
 - Dick, L. (1995). «"Pibloktoq" (Arctic hysteria): A construction of European-Inuit relations?». *Arctic Anthropology*, 32(2), 1-42.

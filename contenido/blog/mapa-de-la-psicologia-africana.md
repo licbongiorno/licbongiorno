@@ -112,6 +112,7 @@ Para otras tradiciones, mirá el [mapa de la psicología india](/recursos/mapa-d
 
 ## Para seguir leyendo
 
+- [El fihavanana y el famadihana en Madagascar](/recursos/fihavanana-y-el-famadihana/) y [la salud mental en Etiopía, entre la tradición y la clínica](/recursos/salud-mental-en-etiopia-tradicion-y-clinica/)
 - Fanon, F. (1952). *Peau noire, masques blancs*. Éditions du Seuil.
 - Fanon, F. (1961). *Les damnés de la terre*. François Maspero.
 - Menkiti, I. A. (1984). «Person and community in African traditional thought». En R. A. Wright (ed.), *African Philosophy: An Introduction* (3.ª ed.). University Press of America.
