@@ -551,38 +551,34 @@ def slug(t):
 # --------------------------------------------------------------------------- piezas comunes
 NAV = [
     ("Sobre mí", "/sobre-mi/", None),
-    ("Enfoque", None, [
+    ("Terapia", None, [
         ("Terapia junguiana", "/terapia-junguiana/", "Psicología analítica de C. G. Jung"),
         ("Mi enfoque integrativo", "/enfoque/", "Jung, psicoanálisis y otras corrientes"),
-        ("Glosario junguiano", "/glosario-junguiano/", "Sombra, arquetipos, individuación…"),
-        ("Glosario de psicoterapia", "/glosario-clinico/", "Encuadre, transferencia, apego…"),
-        ("Psicologías del mundo", "/psicologias-del-mundo/", "Mapas y glosarios de tradiciones de todo el mundo"),
-        ("Línea de tiempo de la psicología", "/linea-de-tiempo-de-la-psicologia/", "De la filosofía antigua a la inteligencia artificial"),
-    ]),
-    ("Motivos", "/motivos-de-consulta/", None),
-    ("Modalidades", None, [
+        ("Motivos de consulta", "/motivos-de-consulta/", "Ansiedad, duelo, vínculos, crisis y más"),
         ("Presencial en Alta Gracia", "/psicologo-alta-gracia/", f'Consultorio en {D["calle"]}'),
         ("Terapia online", "/terapia-online/", "Argentina y el exterior, en español"),
         ("Valle de Paravachasca", "/psicologo-valle-de-paravachasca/", "Anisacate, La Bolsa, Los Aromos…"),
         ("Terapia online por país", "/terapia-online-por-pais/", "Horarios y qué tener en cuenta"),
-    ]),
-    ("Recursos", None, [
-        ("Rutas de aprendizaje", "/rutas/", "Siete pasos para entender un tema de punta a punta"),
-        ("Artículos", "/recursos/", "Psicología para la vida cotidiana"),
-        ("Para descargar", "/recursos/#para-descargar", "Diario de sueños en PDF"),
-        ("Laboratorios", "/laboratorios/", "Prácticas interactivas para emociones, vínculos y más"),
-        ("¿Por dónde empiezo?", "/por-donde-empezar/", "Un recorrido según lo que te pasa"),
-        ("Recorridos de laboratorios", "/recorridos-de-laboratorios/", "Cinco laboratorios en orden según el motivo"),
-        ("Mapa de laboratorios", "/mapa-de-laboratorios/", "Todos los laboratorios por enfoque y por tema"),
-        ("Tests", "/tests/", "Autoconocimiento, escalas breves y ejercicios"),
-        ("El mapa de lo que me habita", "/el-mapa-de-lo-que-me-habita/", "Un recorrido para pensarte en nueve estaciones"),
-        ("Voces que nos habitan", "/recursos/voces-que-nos-habitan/", "Citas verificadas de grandes pensadores"),
-        ("Buscar", "/buscar/", "Artículos, laboratorios y preguntas"),
-    ]),
-    ("Empezar", None, [
         ("Tu primera consulta", "/primera-consulta/", "Paso a paso, sin sorpresas"),
         ("Preguntas frecuentes", "/preguntas-frecuentes/", "Dudas habituales antes de empezar"),
         ("Opiniones de pacientes", "/opiniones/", "Más de 100 reseñas en Google"),
+    ]),
+    ("Aprender", None, [
+        ("Rutas de aprendizaje", "/rutas/", "Siete pasos para entender un tema de punta a punta"),
+        ("Artículos", "/recursos/", "Psicología para la vida cotidiana"),
+        ("Psicologías del mundo", "/psicologias-del-mundo/", "Mapas y glosarios de tradiciones de todo el mundo"),
+        ("Línea de tiempo de la psicología", "/linea-de-tiempo-de-la-psicologia/", "De la filosofía antigua a la inteligencia artificial"),
+        ("Glosario junguiano", "/glosario-junguiano/", "Sombra, arquetipos, individuación…"),
+        ("Glosario de psicoterapia", "/glosario-clinico/", "Encuadre, transferencia, apego…"),
+        ("Voces que nos habitan", "/recursos/voces-que-nos-habitan/", "Citas verificadas de grandes pensadores"),
+        ("Para descargar", "/recursos/#para-descargar", "Diario de sueños en PDF"),
+    ]),
+    ("Practicar", None, [
+        ("¿Por dónde empiezo?", "/por-donde-empezar/", "Te sugiero qué leer y practicar según lo que te pasa"),
+        ("Laboratorios", "/laboratorios/", "Prácticas interactivas para emociones, vínculos y más"),
+        ("Tests y escalas", "/tests/", "Autoconocimiento, escalas breves y ejercicios"),
+        ("El mapa de lo que me habita", "/el-mapa-de-lo-que-me-habita/", "Un recorrido para pensarte en nueve estaciones"),
+        ("Mapa de laboratorios", "/mapa-de-laboratorios/", "Todos los laboratorios por enfoque y por tema"),
     ]),
 ]
 
@@ -1236,6 +1232,11 @@ def bloque_guia():
                         "a": [[arts[x]["titulo"], arts[x]["ruta"]] for x in slugs_a if x in arts],
                         "l": [[labs[r], r] for r in rutas_l if r in labs],
                         "t": [list(x) for x in GUIA_TESTS.get(clave, [])]}
+        ru = {"tristeza": "animo", "vinculos": "pareja", "sueno": "dormir", "conocerme": "jung", "cambio": "perfeccionismo",
+              "cuerpo": "dolor", "violencia": "vinculos-que-danan", "enojo": "emociones", "meditar": "sabidurias"}.get(clave, clave)
+        r_ruta = next((r for r in RUTAS if r["clave"] == ru), None)
+        if r_ruta:
+            datos[clave]["ru"] = [r_ruta["titulo"], f'/rutas/{ru}/']
         rc = LAB_MAPA["guia_a_recorrido"].get(clave)
         if rc:
             datos[clave]["r"] = [next(r["titulo"] for r in RECORRIDOS if r["clave"] == rc), f"/recorridos-de-laboratorios/#{rc}"]
@@ -1251,7 +1252,7 @@ def cabecera(ruta):
     items = []
     for i, (txt, href, sub) in enumerate(NAV):
         if sub:
-            actual = any(ruta == s[1] for s in sub) or (txt == "Recursos" and ruta.startswith("/recursos/"))
+            actual = any(ruta == s[1] for s in sub) or (txt == "Aprender" and ruta.startswith("/recursos/"))
             subitems = "".join(
                 f'<li><a href="{h}"{" aria-current=\"page\"" if ruta == h else ""}>{esc(t)}<small>{esc(d)}</small></a></li>' for t, h, d in sub)
             items.append(
@@ -1264,7 +1265,7 @@ def cabecera(ruta):
     movil = []
     for txt, href, sub in NAV:
         if sub:
-            actual = any(ruta == h for _, h, _ in sub) or (txt == "Recursos" and ruta.startswith("/recursos/"))
+            actual = any(ruta == h for _, h, _ in sub) or (txt == "Aprender" and ruta.startswith("/recursos/"))
             enlaces = "".join(f'<li><a href="{h}"{" aria-current=\"page\"" if ruta == h else ""}>{esc(t)}<small>{esc(d)}</small></a></li>' for t, h, d in sub)
             movil.append(f'<li class="menu-movil__grupo"><details{" open" if actual else ""}><summary>{esc(txt)}<span class="menu-movil__signo" aria-hidden="true"></span></summary><ul>{enlaces}</ul></details></li>')
         else:
@@ -1584,6 +1585,28 @@ def bloque_ubicar_articulo(slug_art):
 def _disparador(slug_art):
     f = CONTENIDO / "disparadores" / f"{slug_art}.json"
     return json.loads(f.read_text(encoding="utf-8")) if f.exists() else None
+
+
+SERIES_ORDEN = json.loads((CONTENIDO / "series.json").read_text(encoding="utf-8")) if (CONTENIDO / "series.json").exists() else {}
+
+
+def bloque_serie(slug_art):
+    """Navegación dentro de una serie de psicologías del mundo: «Serie X · n de N», anterior y siguiente."""
+    series = cargar_json("mapa-mundi.json")["series"]
+    nombres = {a["archivo"][:-3]: a["titulo"] for a in ARTICULOS}
+    for clave, lista in SERIES_ORDEN.items():
+        if clave not in series:
+            continue
+        mapa = series[clave]["mapa"].strip("/").split("/")[-1]
+        orden = [mapa] + [x for x in lista if x in nombres]
+        if slug_art not in orden:
+            continue
+        i = orden.index(slug_art)
+        enl = lambda j, txt: f'<a class="serie-nav__{txt}" href="/recursos/{orden[j]}/" rel="{"prev" if txt == "ant" else "next"}"><small>{"← Anterior" if txt == "ant" else "Siguiente →"}</small>{esc(nombres[orden[j]])}</a>'
+        return (f'<nav class="serie-nav" aria-label="Serie {esc(series[clave]["nombre"])}">'
+                f'<p class="serie-nav__titulo">Serie <a href="/recursos/{mapa}/">{esc(series[clave]["nombre"])}</a> · {i + 1} de {len(orden)}</p>'
+                f'<div class="serie-nav__fila">{enl(i - 1, "ant") if i > 0 else "<span></span>"}{enl(i + 1, "sig") if i < len(orden) - 1 else ""}</div></nav>')
+    return ""
 
 
 def bloque_ruta_de(ruta_pagina):
@@ -2760,6 +2783,7 @@ def render_articulo(a):
   {bloque_disparador(a["archivo"][:-3], cuerpo_md, plegado=True)}
   {indice_articulo(cuerpo_md)}
   {cuerpo_md}
+  {bloque_serie(a["archivo"][:-3])}
   {bloque_disparador_cierre(a["archivo"][:-3])}
   {faq_html(faq_items, "Preguntas frecuentes") if faq_items else ""}
   {bloque_consulta(a)}
