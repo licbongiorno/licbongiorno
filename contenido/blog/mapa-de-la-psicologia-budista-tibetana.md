@@ -116,6 +116,7 @@ Para las tradiciones vecinas, mirá el [mapa de la psicología india](/recursos/
 
 ## Para seguir leyendo
 
+- [Bután y la felicidad nacional bruta](/recursos/butan-y-la-felicidad-nacional-bruta/) y [el chamanismo siberiano y mongol](/recursos/chamanismo-siberiano-y-mongol/)
 - [Sowa rigpa, la medicina tibetana](/recursos/sowa-rigpa-la-medicina-tibetana/), [el lojong](/recursos/lojong-entrenamiento-mental-tibetano/) y [el Libro tibetano de los muertos](/recursos/el-libro-tibetano-de-los-muertos/)
 - Varela, F. J., Thompson, E. y Rosch, E. (1991). *The Embodied Mind*. MIT Press.
 - Clifford, T. L. (1984). *Tibetan Buddhist Medicine and Psychiatry*. Samuel Weiser.

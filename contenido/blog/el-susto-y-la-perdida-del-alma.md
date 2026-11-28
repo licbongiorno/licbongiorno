@@ -81,6 +81,7 @@ Este artículo es parte de la serie sobre saberes psicológicos de los pueblos o
 
 ## Para seguir leyendo
 
+- [Tonalli, teyolia e ihiyotl: las tres almas nahuas](/recursos/tonalli-teyolia-e-ihiyotl/), que explica de dónde viene la idea de que el susto «saca» una parte del alma
 - Rubel, A. J. (1964). «The epidemiology of a folk illness: susto in Hispanic America». *Ethnology*, 3(3), 268-283.
 - Rubel, A. J., O'Nell, C. W. y Collado-Ardón, R. (1984). *Susto: A Folk Illness*. Berkeley: University of California Press.
 - Kleinman, A. (1980). *Patients and Healers in the Context of Culture*. University of California Press.
