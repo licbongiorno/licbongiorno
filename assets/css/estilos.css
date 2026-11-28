@@ -1533,3 +1533,13 @@ a.lab-filtro { display: inline-flex; align-items: center; text-decoration: none;
 .fuentes h2 { font-size: 1.15rem; }
 .fuentes li { margin-bottom: .4rem; }
 .disparador--plegado { margin-bottom: 1.5rem; }
+/* Navegación de series */
+.serie-nav { margin: 2.5rem 0 1.5rem; padding: 1rem 1.1rem; border-radius: var(--r-m); border: 1px solid var(--linea); background: var(--papel); font-family: var(--f-sans); }
+.serie-nav__titulo { margin: 0 0 .7rem; font-size: .72rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--terracota-profunda); }
+.serie-nav__titulo a { color: inherit; }
+.serie-nav__fila { display: grid; grid-template-columns: 1fr 1fr; gap: .8rem; }
+.serie-nav__fila a { display: block; padding: .6rem .8rem; border-radius: var(--r-s, 8px); background: var(--salvia-bruma); color: var(--tinta); text-decoration: none; font-family: var(--f-display); font-size: 1rem; line-height: 1.25; }
+.serie-nav__fila a:hover { text-decoration: underline; }
+.serie-nav__fila small { display: block; margin-bottom: .2rem; font-family: var(--f-sans); font-size: .75rem; font-weight: 600; color: var(--salvia-profunda); }
+.serie-nav__sig { text-align: right; }
+@media (max-width: 480px) { .serie-nav__fila { grid-template-columns: 1fr; } .serie-nav__sig { text-align: left; } }
