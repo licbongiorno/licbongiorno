@@ -3,6 +3,26 @@
 (function () {
   "use strict";
   var LAB = window.LAB;
+LAB.quiz("palaver-mitos", [
+  {"t": "Palaver quiere decir charla inútil.", "r": "a", "e": "En inglés pasó a significar eso, pero el término viene del portugués «palabra» y los europeos lo usaron para las largas negociaciones con autoridades africanas. Esa carga despectiva es parte de su historia colonial."},
+  {"t": "El palaver es una única práctica igual en todo el continente africano.", "r": "a", "e": "Es una etiqueta externa que agrupa prácticas muy distintas de pueblos con lenguas y tradiciones diferentes, como la moot de los kpelle descripta por Gibbs en 1963."},
+  {"t": "Algunas prácticas comunitarias de resolución de conflictos buscan reconciliar a las partes más que declarar un culpable.", "r": "b", "e": "Es lo que describió Gibbs sobre la moot de los kpelle de Liberia, donde se podían tratar todos los agravios. Es una descripción de un caso, no una regla para todos los pueblos."},
+  {"t": "Resumir lo que dijo el otro significa que estás de acuerdo con él.", "r": "a", "e": "Resumir es comprobar que entendiste, no darle la razón. Podés entender a alguien y seguir pensando distinto."},
+  {"t": "Cuando el cuerpo se acelera en una discusión, conviene hacer una pausa de al menos veinte minutos.", "r": "b", "e": "Es una recomendación de Gottman, que describió la inundación emocional. Conviene avisar cuándo se vuelve, para que la pausa no se viva como abandono."},
+  {"t": "Un buen acuerdo es el que deja a las dos partes con todo lo que pedían.", "r": "a", "e": "Un acuerdo realista suele implicar que cada uno ceda algo y que se atiendan los intereses de fondo. Lo que importa es que sea posible de cumplir."},
+  {"t": "Empezar la conversación con un tono suave aumenta las chances de que salga bien.", "r": "b", "e": "Los estudios de Gottman en parejas hallaron que los comienzos duros predicen que la conversación termine mal. Es una asociación observada, no una garantía."},
+  {"t": "Conversar entre todos sirve igual cuando hay violencia o miedo en el vínculo.", "r": "a", "e": "No. Si hay maltrato, amenazas o control, la prioridad es la seguridad, y una conversación para reparar puede ser riesgosa. En Argentina, la Línea 144 atiende las 24 horas."}
+]);
+LAB.quiz("sankofa-mitos", [
+  {"t": "Sankofa es una técnica psicológica con eficacia comprobada.", "r": "a", "e": "Es un símbolo y un proverbio de la cultura akan, de Ghana. No tiene ensayos clínicos propios y no corresponde presentarlo como terapia."},
+  {"t": "Sankofa se asocia con la idea de volver a buscar lo que se dejó atrás.", "r": "b", "e": "El proverbio se suele traducir como «no es tabú volver a buscar lo que se olvidó». Se lo representa con un pájaro que avanza mirando hacia atrás."},
+  {"t": "Sankofa es un símbolo del sistema adinkra, usado en telas y en el arte de Ghana.", "r": "b", "e": "Los adinkra son signos de la cultura akan que se estampan en telas y se usan en la arquitectura y el arte. Hoy el sankofa circula también en la diáspora y en otros contextos, con sentidos que no siempre coinciden con el original."},
+  {"t": "Volver al pasado significa quedarse con todo lo que dejaron los antepasados.", "r": "a", "e": "La idea es traer al presente lo que sirve. En una historia familiar hay herencias que cuidar y otras que conviene no repetir, y elegir entre ellas es parte del trabajo."},
+  {"t": "Escribir sobre experiencias difíciles trae beneficios para todos por igual.", "r": "a", "e": "La investigación de Pennebaker y las revisiones posteriores muestran efectos pequeños en promedio, y con grandes diferencias entre personas. Con un duelo reciente o un trauma, escribir solo puede angustiar más."},
+  {"t": "Los chicos que conocen más historias de su familia tienden a mostrar mayor bienestar.", "r": "b", "e": "Lo hallaron Duke, Fivush y colegas. Es una asociación: no prueba que contar historias sea la causa, y puede haber otros factores, como el clima familiar."},
+  {"t": "En todas las tradiciones africanas los antepasados se honran de la misma manera.", "r": "a", "e": "África tiene miles de lenguas y pueblos, con prácticas muy distintas. En muchas comunidades los antepasados siguen formando parte de la vida, y eso merece respeto, pero no existe un único modo."},
+  {"t": "Si recordar el pasado te angustia mucho, lo mejor es forzarte a seguir solo.", "r": "a", "e": "Es una señal para frenar. Conviene ir a tu ritmo y, si hay violencia, abuso o pérdidas graves, hacerlo con acompañamiento profesional."}
+]);
 LAB.quiz("sufi-mitos", [
   {"t": "El eneagrama es una antigua enseñanza sufí.", "r": "a", "e": "La historia documentada es otra: Gurdjieff difundió la figura en el siglo XX, y los nueve tipos de personalidad se desarrollaron en los años sesenta con Óscar Ichazo y Claudio Naranjo. El historiador James Webb no halló evidencia de un origen sufí. Es un origen discutido, y atribuirlo al sufismo le pone a una tradición viva algo que no reconoce como propio."},
   {"t": "La muhasaba, el examen de uno mismo, tiene una larga historia dentro de la tradición islámica.", "r": "b", "e": "Se la asocia con maestros tempranos como al-Muhasibi (m. 857), cuyo nombre alude a quien se pide cuentas, y con Al-Ghazali, que la desarrolló en sus obras. Es una práctica religiosa, y se la enseña como tal."},

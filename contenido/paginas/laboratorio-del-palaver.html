@@ -1,0 +1,168 @@
+<!--{
+  "ruta": "/laboratorio-del-palaver/",
+  "titulo": "Laboratorio del palaver: conversar para reparar",
+  "descripcion": "Para reparar en familia, pareja o grupo: preparar una conversación difícil, turnos de palabra, escuchar hasta poder resumir y buscar un acuerdo.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Palaver",
+      "/laboratorio-del-palaver/"
+    ]
+  ],
+  "antetitulo": "Laboratorio",
+  "h1": "Laboratorio del <em>palaver</em>",
+  "bajada": "Palaver es el nombre que se dio, en varias regiones de África, a las conversaciones largas y colectivas para resolver un conflicto. Ejercicios para preparar una charla difícil, repartir la palabra, escuchar de verdad y buscar un acuerdo en familia, en pareja o en un grupo.",
+  "respuesta": "El laboratorio del palaver ofrece ejercicios para conversar y reparar: una estación para preparar una conversación difícil, otra para acordar turnos de palabra, una práctica de escucha hasta poder resumir lo que dijo el otro, una para buscar un acuerdo, un plan de 5 días y un quiz de mitos y verdades. El palaver es una práctica de resolución de conflictos asociada a distintos pueblos de África, con una historia colonial que conviene conocer; los ejercicios se apoyan en investigación sobre comunicación y mediación, y no son un tratamiento ni sirven en situaciones de violencia.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-tematicos-7.js",
+    "escenas.js"
+  ],
+  "wa_tema": "el laboratorio del palaver",
+  "articulos": [
+    "mapa-de-la-psicologia-africana",
+    "comunicacion-no-violenta",
+    "conflictos-familiares",
+    "terapia-de-pareja",
+    "limites-sanos-en-los-vinculos",
+    "dadirri-escuchar-en-profundidad"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Una pelea que no se termina de hablar suele volver, a veces con otra cara. Hay pueblos que desarrollaron maneras de sentarse a conversar un conflicto entre todos, sin apuro y con el objetivo de que la relación quede en pie. En inglés y en francés se las llamó <strong>palaver</strong> (del portugués <em>palavra</em>, «palabra») y, en francés, <em>arbre à palabres</em>, el «árbol de las palabras», por la costumbre de reunirse bajo un árbol.</p>
+        <p>Conviene saber que el término tiene una historia incómoda: los comerciantes y funcionarios europeos lo usaban para las largas negociaciones con autoridades africanas, y en inglés terminó significando también «charla inútil». No es una categoría que usen los propios pueblos, y la palabra agrupa prácticas muy distintas. Algunos ejemplos documentados: el antropólogo James Gibbs describió en 1963 la <em>moot</em> de los kpelle de Liberia, una reunión comunitaria donde las partes de una disputa podían hablar de todos sus agravios, no solo del motivo inmediato, con el objetivo de reconciliarlas más que de declarar un culpable. El filósofo ghanés Kwasi Wiredu propuso que en la política tradicional akan se decidía por consenso, tras una larga deliberación. Y Desmond Tutu apeló al ubuntu al hablar de reconciliación en Sudáfrica. Son descripciones e interpretaciones, y no todas están libres de idealización.</p>
+        <p>Desde la psicología hay un respaldo parcial para varias ideas que estos procesos comparten. John Gottman observó en parejas que los conflictos que empiezan con un tono duro tienden a terminar mal, y que cuando el cuerpo se acelera (lo que llamó «inundación») conviene pausar al menos veinte minutos. Roger Fisher y William Ury, de la Escuela de Derecho de Harvard, popularizaron la distinción entre posiciones e intereses y la idea de separar a las personas del problema. Douglas Stone, Bruce Patton y Sheila Heen propusieron mirar tres capas en una conversación difícil: qué pasó, qué sentimos y qué dice esto de nosotros. Y la escucha reflexiva viene de <a href="/recursos/carl-rogers/">Carl Rogers</a>. Estos modelos tienen apoyo desigual: algunos se estudiaron con rigor, otros circulan más por su utilidad práctica.</p>
+        <p>Los ejercicios proponen un recorrido: preparar la conversación, acordar cómo hablar, escuchar hasta poder resumir lo del otro, buscar un acuerdo y sostenerlo. Funcionan para desacuerdos comunes. No son para situaciones de violencia ni de miedo, donde la prioridad es la seguridad.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Para reparar.</strong> El objetivo es la relación, no ganar la discusión.</li>
+        <li><strong>Sin registro.</strong> Lo que escribas queda en tu dispositivo.</li>
+        <li><strong>Con seguridad.</strong> Si hay miedo o maltrato, este no es el camino.</li>
+      </ul>
+    </div>
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#preparar">Preparar la conversación</a>
+      <a href="#turnos">Turnos de palabra</a>
+      <a href="#escuchar">Escuchar hasta poder resumir</a>
+      <a href="#acuerdo">Buscar un acuerdo</a>
+      <a href="#cinco-dias">Plan de 5 días</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+    <section class="lab-estacion revelar" id="preparar" aria-labelledby="t-preparar">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-preparar">Preparar una conversación difícil</h2>
+      <p class="lab-estacion__bajada">Muchas conversaciones fracasan en los primeros minutos, por cómo empiezan. Antes de hablar, ordená lo tuyo. Pensá en una situación concreta con alguien de tu familia, tu pareja o tu grupo, que sea un desacuerdo común y no un hecho de violencia.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="palaver-preparar" data-lab-form-titulo="Preparar una conversación difícil" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="pal-preparar-1">Con quién quiero conversar y sobre qué, en una frase</label><input class="lab-campo" id="pal-preparar-1" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="pal-preparar-2">Qué pasó, descripto como lo vería una cámara, sin adjetivos ni intenciones</label><textarea class="lab-texto" id="pal-preparar-2" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="pal-preparar-3">Qué sentí yo y qué necesito (no qué hizo mal el otro)</label><textarea class="lab-texto" id="pal-preparar-3" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="pal-preparar-4">Qué parte tuve yo, aunque sea chica, en que esto pasara</label><textarea class="lab-texto" id="pal-preparar-4" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="pal-preparar-5">Cómo imagino que lo ve el otro, y qué podría preocuparle</label><textarea class="lab-texto" id="pal-preparar-5" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="pal-preparar-6">Cómo voy a empezar, con una frase suave y concreta</label><textarea class="lab-texto" id="pal-preparar-6" rows="2" placeholder="Quiero hablar de lo del domingo porque me importa que estemos bien. ¿Tenés un rato esta semana?"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="pal-preparar-7">Cuándo y dónde: un momento sin apuro, ni en plena pelea ni con público</label><input class="lab-campo" id="pal-preparar-7" type="text" autocomplete="off"></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="turnos" aria-labelledby="t-turnos">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-turnos">Turnos de palabra</h2>
+      <p class="lab-estacion__bajada">En las asambleas comunitarias, quién habla y cuándo suele estar claro. En una charla familiar rara vez lo está, y por eso se pisan las voces. Antes de empezar, acordá reglas simples entre todos. Con más de dos personas conviene sumar a alguien que modere, o un objeto que pase de mano en mano. Con chicos, el turno puede ser más corto.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="palaver-turnos" data-lab-form-titulo="Acuerdos para conversar" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="pal-turnos-1">Quiénes participan y quién podría moderar o cuidar los tiempos</label><input class="lab-campo" id="pal-turnos-1" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="pal-turnos-2">Cuánto dura cada turno y quién empieza</label><input class="lab-campo" id="pal-turnos-2" type="text" autocomplete="off" placeholder="Tres minutos cada uno, empieza quien lo propuso"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="pal-turnos-3">Reglas mínimas: no interrumpir, nada de insultos, sin pantallas</label><textarea class="lab-texto" id="pal-turnos-3" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="pal-turnos-4">Una señal para pedir una pausa si alguien se acelera</label><input class="lab-campo" id="pal-turnos-4" type="text" autocomplete="off" placeholder="Levantar la mano, decir «pausa», salir veinte minutos y volver"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="pal-turnos-5">Qué hacemos con lo que no se resuelva hoy</label><input class="lab-campo" id="pal-turnos-5" type="text" autocomplete="off"></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+      <p class="lab-nota">La pausa no es una forma de huir: es volver cuando el cuerpo se calmó. Avisá cuándo vas a retomar, para que el otro no sienta que lo dejaste con la palabra en la boca.</p>
+    </section>
+    <section class="lab-estacion revelar" id="escuchar" aria-labelledby="t-escuchar">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-escuchar">Escuchar hasta poder resumir lo del otro</h2>
+      <p class="lab-estacion__bajada">La regla es simple y difícil: antes de contestar, resumí lo que dijo el otro hasta que él te diga «sí, eso». Resumir no es estar de acuerdo, es comprobar que entendiste. Es una versión de la escucha reflexiva de Rogers. En esta estación, practicá con lo que te dijo (o te diría) la otra persona; si es una conversación real, hacelo en voz alta y preguntale cuánto le falta a tu resumen.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="palaver-escuchar" data-lab-form-titulo="Mi resumen de lo que dijo el otro" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="pal-escuchar-1">Lo que el otro dijo, en mis palabras y sin defenderme</label><textarea class="lab-texto" id="pal-escuchar-1" rows="3"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="pal-escuchar-2">Lo que parece sentir o necesitar</label><input class="lab-campo" id="pal-escuchar-2" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="pal-escuchar-3">Lo que tiene sentido desde su lugar, aunque yo lo vea distinto</label><textarea class="lab-texto" id="pal-escuchar-3" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="pal-escuchar-4">Cómo le pregunto si lo entendí bien</label><input class="lab-campo" id="pal-escuchar-4" type="text" autocomplete="off" placeholder="¿Entendí bien? ¿Falta algo?"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="pal-escuchar-5">Qué me dan ganas de decir apenas escucho esto, y cómo lo dejo para después</label><textarea class="lab-texto" id="pal-escuchar-5" rows="2"></textarea></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="acuerdo" aria-labelledby="t-acuerdo">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-acuerdo">Buscar un acuerdo</h2>
+      <p class="lab-estacion__bajada">Cuando cada uno se sintió escuchado, se puede pasar a las soluciones. Fisher y Ury sugieren buscar los intereses detrás de las posiciones: «quiero que vengas el domingo» es una posición; «quiero sentirme acompañada» es un interés, y admite varias maneras de cuidarlo. Un acuerdo que se puede cumplir vale más que uno grandioso.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="palaver-acuerdo" data-lab-form-titulo="Nuestro acuerdo" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="pal-acuerdo-1">Lo que yo necesito de verdad (mi interés, detrás de lo que pido)</label><textarea class="lab-texto" id="pal-acuerdo-1" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="pal-acuerdo-2">Lo que el otro necesita, según lo que escuché</label><textarea class="lab-texto" id="pal-acuerdo-2" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="pal-acuerdo-3">Tres ideas posibles, sin descartar ninguna todavía</label><textarea class="lab-texto" id="pal-acuerdo-3" rows="3"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="pal-acuerdo-4">La que mejor cuida a los dos, y qué cede cada uno</label><textarea class="lab-texto" id="pal-acuerdo-4" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="pal-acuerdo-5">Cómo vamos a saber si funciona, y cuándo lo revisamos</label><input class="lab-campo" id="pal-acuerdo-5" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="pal-acuerdo-6">Un gesto de reparación: reconocer algo, pedir disculpas, agradecer</label><textarea class="lab-texto" id="pal-acuerdo-6" rows="2"></textarea></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+      <p class="lab-nota">Si no hay acuerdo, no es un fracaso. A veces el resultado es entender mejor la diferencia, o ponerle un límite. Un acuerdo no debería obligar a nadie a tolerar algo que lo lastima; sobre eso, mirá el artículo de <a href="/recursos/limites-sanos-en-los-vinculos/">límites sanos</a>.</p>
+    </section>
+    <section class="lab-estacion revelar" id="cinco-dias" aria-labelledby="t-cinco">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-cinco">Plan de 5 días</h2>
+      <p class="lab-estacion__bajada">Una práctica por día, para llevar el ejercicio a una conversación real. Marcá las que vayas haciendo; queda guardado solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-plan="palaver" data-lab-plan-unidad=" días">
+        <ol class="lab-plan">
+          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Elegir.</strong> Elegí un desacuerdo concreto y pendiente, de intensidad moderada, y anotá qué querés que pase con la relación.</span></label></li>
+          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Preparar.</strong> Completá la estación de preparación y escribí tu frase de apertura.</span></label></li>
+          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Invitar.</strong> Proponé la conversación, con día, hora y reglas, sin reproches en la invitación.</span></label></li>
+          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Conversar.</strong> Hablá por turnos y resumí al otro antes de contestar. Si te acelerás, pedí una pausa y volvé.</span></label></li>
+          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Sostener.</strong> Revisá el acuerdo, agradecé lo que salió bien y anotá cuándo vuelven a conversar.</span></label></li>
+        </ol>
+        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 5 días</p>
+        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+      </div>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">06</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas habituales sobre el palaver y sobre conversar para reparar. ¿Mito o verdad?</p>
+      <div class="lab-tarjeta" data-lab-quiz="palaver-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Estos ejercicios ayudan a conversar mejor, pero no reemplazan una consulta. Si en tu vínculo hay maltrato, amenazas, control o miedo, no es el momento de una conversación para reparar: la prioridad es tu seguridad. En Argentina podés llamar a la Línea 144, que atiende las 24 horas, y si estás en peligro, al 911. Si los conflictos se repiten siempre igual, puede ayudar un espacio acompañado: podés <a href="/contacto/">escribirme</a>. Para seguir: el <a href="/recursos/mapa-de-la-psicologia-africana/">mapa de la psicología africana</a>, el artículo sobre <a href="/recursos/comunicacion-no-violenta/">comunicación no violenta</a> y el de <a href="/recursos/conflictos-familiares/">conflictos familiares</a>.</p>
+    </aside>
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Gibbs, J. L. (1963). «The Kpelle moot: A therapeutic model for the informal settlement of disputes». <em>Africa</em>, 33(1), 1-11.</li>
+        <li>Wiredu, K. (1996). <em>Cultural Universals and Particulars: An African Perspective</em>. Indiana University Press.</li>
+        <li>Tutu, D. (1999). <em>No Future Without Forgiveness</em>. Doubleday.</li>
+        <li>Fisher, R. y Ury, W. (1981). <em>Getting to Yes: Negotiating Agreement Without Giving In</em>. Houghton Mifflin.</li>
+        <li>Stone, D., Patton, B. y Heen, S. (1999). <em>Difficult Conversations: How to Discuss What Matters Most</em>. Viking.</li>
+        <li>Gottman, J. M. y Levenson, R. W. (1992). «Marital processes predictive of later dissolution: Behavior, physiology, and health». <em>Journal of Personality and Social Psychology</em>, 63(2), 221-233.</li>
+        <li>Rogers, C. R. y Farson, R. E. (1957). <em>Active Listening</em>. Industrial Relations Center, University of Chicago.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

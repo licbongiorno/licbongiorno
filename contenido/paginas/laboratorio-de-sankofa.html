@@ -1,0 +1,166 @@
+<!--{
+  "ruta": "/laboratorio-de-sankofa/",
+  "titulo": "Laboratorio de sankofa: volver a buscar lo que sirve",
+  "descripcion": "Ejercicios inspirados en el sankofa akan: una línea de vida, las herencias familiares que querés conservar y las que no, una carta y un plan breve.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Sankofa",
+      "/laboratorio-de-sankofa/"
+    ]
+  ],
+  "antetitulo": "Laboratorio",
+  "h1": "Laboratorio de <em>sankofa</em>",
+  "bajada": "Sankofa es una palabra akan, de Ghana, que invita a volver a buscar lo que quedó atrás. Ejercicios para revisar tu propia historia y tu familia, quedarte con lo que te sirve hoy y dejar ir lo que no.",
+  "respuesta": "El laboratorio de sankofa ofrece ejercicios para volver a la propia historia y traer al presente lo que sirve: una línea de vida, un inventario de herencias familiares (lo que querés conservar y lo que preferís no repetir), una carta a un antepasado o a quien fuiste, una estación para integrar lo descubierto, un plan de 5 días y un quiz de mitos y verdades. Sankofa es un concepto cultural akan, no una técnica terapéutica; los ejercicios son de reflexión y se apoyan en investigaciones sobre narrativa, escritura expresiva e historia familiar, de alcance limitado.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-tematicos-7.js",
+    "escenas.js"
+  ],
+  "wa_tema": "el laboratorio de sankofa",
+  "articulos": [
+    "mapa-de-la-psicologia-africana",
+    "terapia-narrativa",
+    "el-genograma",
+    "trauma-transgeneracional-y-la-shoa",
+    "fihavanana-y-el-famadihana"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>A veces uno avanza tan rápido que deja cosas en el camino: una receta de la abuela, un modo de consolar, una pregunta que nunca se hizo, o una herida que se prefirió no mirar. <strong>Sankofa</strong> es una palabra del pueblo akan, de Ghana, que se suele asociar a un proverbio: <em>se wo were fi na wosankofa a yenkyi</em>, que se traduce habitualmente como «no es tabú volver a buscar lo que se olvidó». Se representa con un pájaro que camina hacia adelante mientras gira la cabeza hacia atrás.</p>
+        <p>Es uno de los símbolos <strong>adinkra</strong>, signos que se estampan en telas y se usan en la arquitectura y el arte de Ghana. Sus usos actuales son muchos: aparece en escuelas, en monumentos, en la identidad de la diáspora africana en las Américas y en logotipos. Conviene recordarlo: es un símbolo con significados propios en la cultura akan, y la forma en que circula hoy fuera de ella no siempre coincide. No es una técnica psicológica ni tiene ensayos clínicos propios.</p>
+        <p>Lo que sí hay son investigaciones que conversan con la idea de mirar atrás para vivir mejor hoy. Dan McAdams propuso que construimos una <strong>identidad narrativa</strong>, una historia de nuestra vida que nos da sentido. Michael White y David Epston, con la <a href="/recursos/terapia-narrativa/">terapia narrativa</a>, trabajaron con la idea de que podemos revisar la historia dominante que nos contamos. Marshall Duke y Robyn Fivush encontraron que los chicos y adolescentes que conocen más historias de su familia tienden a mostrar mayor bienestar, aunque es una asociación y no prueba que contarlas lo cause. Y James Pennebaker mostró que escribir sobre experiencias difíciles puede traer beneficios, con efectos pequeños en promedio y con riesgos si la herida está muy abierta.</p>
+        <p>Los ejercicios proponen un movimiento doble: volver a buscar y elegir. Mirar la historia propia no obliga a quedarse con todo. Hay herencias que cuidar y hay herencias que cortar, y las dos son una forma de fidelidad a uno mismo. Son prácticas de reflexión, no un tratamiento.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>A tu ritmo.</strong> Si algo duele demasiado, pasá a otra estación o dejalo para otro día.</li>
+        <li><strong>Sin registro.</strong> Lo que escribas queda en tu dispositivo.</li>
+        <li><strong>Con elección.</strong> Volver atrás es para elegir, no para quedar atrapado.</li>
+      </ul>
+    </div>
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#linea">Mi línea de vida</a>
+      <a href="#herencias">Herencias: conservar y soltar</a>
+      <a href="#carta">Una carta</a>
+      <a href="#integrar">Traer al presente</a>
+      <a href="#cinco-dias">Plan de 5 días</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+    <section class="lab-estacion revelar" id="linea" aria-labelledby="t-linea">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-linea">Mi línea de vida</h2>
+      <p class="lab-estacion__bajada">Una línea de vida es un esquema de los momentos que marcaron tu camino. No hace falta que esté completa ni que sea justa. Anotá pocos hitos, de a uno por etapa, y fijate en dos cosas: qué te sostuvo y qué quedó pendiente. Si un recuerdo te angustia mucho, dejalo en blanco y seguí.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="sankofa-linea" data-lab-form-titulo="Mi línea de vida" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="san-linea-1">Infancia: un momento, un lugar o una persona que recuerdo con claridad</label><textarea class="lab-texto" id="san-linea-1" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="san-linea-2">Adolescencia o juventud: algo que me cambió o me definió</label><textarea class="lab-texto" id="san-linea-2" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="san-linea-3">Vida adulta: una decisión importante y lo que me dejó</label><textarea class="lab-texto" id="san-linea-3" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="san-linea-4">Un momento difícil que atravesé, y qué o quién me ayudó</label><textarea class="lab-texto" id="san-linea-4" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="san-linea-5">Algo que dejé en el camino y que hoy me gustaría volver a buscar</label><textarea class="lab-texto" id="san-linea-5" rows="2" placeholder="Un hábito, un oficio, una amistad, una lengua, una pregunta…"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="san-linea-6">Al mirar la línea completa, ¿qué fuerza o recurso se repite?</label><input class="lab-campo" id="san-linea-6" type="text" autocomplete="off"></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="herencias" aria-labelledby="t-herencias">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-herencias">Herencias familiares: lo que quiero conservar y lo que no</h2>
+      <p class="lab-estacion__bajada">Una familia deja objetos, pero también modos de hacer: cómo se festeja, cómo se discute, qué se calla, qué se espera de cada uno. La palabra sankofa no dice que todo lo antiguo sea bueno. Esta estación te propone separar lo que querés llevar de lo que preferís no repetir. Si te sirve, el <a href="/recursos/el-genograma/">genograma</a> es una herramienta para ver esos patrones en un dibujo.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="sankofa-herencias" data-lab-form-titulo="Mis herencias familiares" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="san-herencias-1">Una persona de mi familia o de mi historia de la que quiero aprender algo</label><input class="lab-campo" id="san-herencias-1" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="san-herencias-2">Lo que quiero conservar: valores, costumbres, recetas, dichos, modos de cuidar</label><textarea class="lab-texto" id="san-herencias-2" rows="3"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="san-herencias-3">Lo que no quiero repetir: silencios, mandatos, maneras de tratarse</label><textarea class="lab-texto" id="san-herencias-3" rows="3"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="san-herencias-4">Algo que en mi familia nunca se habló y que me gustaría entender</label><textarea class="lab-texto" id="san-herencias-4" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="san-herencias-5">A quién podría preguntarle por esa historia, o dónde podría buscarla</label><input class="lab-campo" id="san-herencias-5" type="text" autocomplete="off" placeholder="Una tía, un álbum de fotos, un documento, un registro civil…"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="san-herencias-6">Cómo quiero transformar lo que no quiero repetir, en vez de solo rechazarlo</label><textarea class="lab-texto" id="san-herencias-6" rows="2"></textarea></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+      <p class="lab-nota">Hay historias familiares con violencia, abusos o pérdidas muy graves. Si preguntar o recordar te desborda, no hace falta hacerlo solo ni apurarte: es un buen motivo para acompañarte con un profesional.</p>
+    </section>
+    <section class="lab-estacion revelar" id="carta" aria-labelledby="t-carta">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-carta">Una carta a un antepasado o a quien fuiste</h2>
+      <p class="lab-estacion__bajada">Elegí a quién escribirle: a alguien de tu familia que ya no está, a alguien que no llegaste a conocer, o a vos mismo en otra edad. En muchas tradiciones africanas los antepasados siguen formando parte de la comunidad y se les habla con rituales propios; esta carta no pretende imitar ni reemplazar ninguna práctica religiosa. Es un ejercicio de escritura, que puede ser un modo de ordenar lo que sentís. No hace falta enviarla ni mostrársela a nadie.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="sankofa-carta" data-lab-form-titulo="Mi carta" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="san-carta-1">Para quién es la carta</label><input class="lab-campo" id="san-carta-1" type="text" autocomplete="off" placeholder="Mi abuelo, mi madre, yo a los quince…"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="san-carta-2">Querido/a… (lo que le agradezco)</label><textarea class="lab-texto" id="san-carta-2" rows="3"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="san-carta-3">Lo que me hubiera gustado preguntarle o decirle</label><textarea class="lab-texto" id="san-carta-3" rows="3"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="san-carta-4">Lo que decido llevar conmigo, y lo que decido dejar con cariño o con firmeza</label><textarea class="lab-texto" id="san-carta-4" rows="3"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="san-carta-5">Cómo quisiera que me recordaran a mí</label><textarea class="lab-texto" id="san-carta-5" rows="2"></textarea></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+      <p class="lab-nota">Si escribir sobre una pérdida reciente o sobre algo muy doloroso te angustia más de lo que te alivia, es una señal para parar. Con un duelo reciente o un trauma, conviene hacerlo con acompañamiento.</p>
+    </section>
+    <section class="lab-estacion revelar" id="integrar" aria-labelledby="t-integrar">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-integrar">Traer lo que sirve al presente</h2>
+      <p class="lab-estacion__bajada">Volver a buscar no alcanza si lo encontrado queda en un cajón. Acá lo bajás a la vida de esta semana: algo concreto, chico y que dependa de vos.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="sankofa-integrar" data-lab-form-titulo="Lo que traigo al presente" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="san-integrar-1">Lo que encontré al volver a mirar mi historia</label><textarea class="lab-texto" id="san-integrar-1" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="san-integrar-2">Algo que rescato y quiero practicar hoy</label><input class="lab-campo" id="san-integrar-2" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="san-integrar-3">Un patrón que quiero cambiar y un primer paso pequeño</label><textarea class="lab-texto" id="san-integrar-3" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="san-integrar-4">Algo de mi historia que necesita ayuda profesional o más tiempo</label><textarea class="lab-texto" id="san-integrar-4" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="san-integrar-5">A quién le voy a contar algo de lo que descubrí</label><input class="lab-campo" id="san-integrar-5" type="text" autocomplete="off"></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="cinco-dias" aria-labelledby="t-cinco">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-cinco">Plan de 5 días</h2>
+      <p class="lab-estacion__bajada">Una práctica breve por día. Marcá las que vayas haciendo; queda guardado solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-plan="sankofa" data-lab-plan-unidad=" días">
+        <ol class="lab-plan">
+          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Un hito.</strong> Escribí tres momentos que marcaron tu camino, aunque sean chicos.</span></label></li>
+          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Una pregunta.</strong> Hacele una pregunta sobre el pasado a alguien de tu familia o de tu entorno, o buscá una foto o un documento.</span></label></li>
+          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Conservar.</strong> Elegí una costumbre o un valor heredado y practicalo hoy.</span></label></li>
+          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Soltar.</strong> Elegí un patrón que no querés repetir y anotá qué harías distinto la próxima vez.</span></label></li>
+          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Agradecer.</strong> Escribí o decí un agradecimiento a alguien de tu historia, esté o no presente.</span></label></li>
+        </ol>
+        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 5 días</p>
+        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+      </div>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">06</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas habituales sobre el sankofa y sobre volver a la propia historia. ¿Mito o verdad?</p>
+      <div class="lab-tarjeta" data-lab-quiz="sankofa-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Estos ejercicios ayudan a mirar tu historia, pero no reemplazan una consulta. Revisar el pasado puede remover recuerdos dolorosos: si aparecen angustia intensa, imágenes que vuelven o pensamientos de hacerte daño, pará y mirá <a href="/ayuda-urgente/">ayuda urgente</a> o llamá al Centro de Asistencia al Suicida, 135 (CABA y GBA) o 0800-345-1435 (todo el país). Si tu historia familiar incluye violencia, abuso o duelos graves, conviene recorrerla con acompañamiento: podés <a href="/contacto/">escribirme</a>. Para seguir: el <a href="/recursos/mapa-de-la-psicologia-africana/">mapa de la psicología africana</a>, el artículo sobre <a href="/recursos/terapia-narrativa/">terapia narrativa</a> y el de <a href="/recursos/trauma-transgeneracional-y-la-shoa/">trauma transgeneracional</a>.</p>
+    </aside>
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Willis, W. B. (1998). <em>The Adinkra Dictionary: A Visual Primer on the Language of Adinkra</em>. The Pyramid Complex.</li>
+        <li>Rattray, R. S. (1927). <em>Religion and Art in Ashanti</em>. Oxford University Press.</li>
+        <li>McAdams, D. P. (1993). <em>The Stories We Live By: Personal Myths and the Making of the Self</em>. Guilford Press.</li>
+        <li>White, M. y Epston, D. (1990). <em>Narrative Means to Therapeutic Ends</em>. Norton.</li>
+        <li>Duke, M. P., Lazarus, A. y Fivush, R. (2008). «Knowledge of family history as a clinically useful index of psychological well-being and prognosis: A brief report». <em>Psychotherapy: Theory, Research, Practice, Training</em>, 45(2), 268-272.</li>
+        <li>Pennebaker, J. W. y Beall, S. K. (1986). «Confronting a traumatic event: Toward an understanding of inhibition and disease». <em>Journal of Abnormal Psychology</em>, 95(3), 274-281.</li>
+        <li>Mbiti, J. S. (1969). <em>African Religions and Philosophy</em>. Heinemann.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}
