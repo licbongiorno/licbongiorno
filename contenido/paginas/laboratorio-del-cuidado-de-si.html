@@ -1,0 +1,207 @@
+<!--{
+  "ruta": "/laboratorio-del-cuidado-de-si/",
+  "titulo": "Laboratorio del cuidado de sí: ejercicios espirituales",
+  "descripcion": "Ejercicios de la filosofía antigua: examen de la noche, premeditación de males, mirada desde arriba, cuaderno de citas y un plan de 7 días.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Cuidado de sí",
+      "/laboratorio-del-cuidado-de-si/"
+    ]
+  ],
+  "antetitulo": "Laboratorio",
+  "h1": "Laboratorio del <em>cuidado de sí</em>",
+  "bajada": "Los filósofos antiguos no solo escribían teoría: practicaban ejercicios para vivir mejor. Probá cinco de ellos, mirá de dónde vienen y distinguilos del autocuidado que se vende hoy.",
+  "respuesta": "El laboratorio del cuidado de sí ofrece ejercicios inspirados en lo que Pierre Hadot llamó ejercicios espirituales de la filosofía antigua: un examen de la noche como el que Séneca cuenta, una premeditación de males con medida, la mirada desde arriba de Marco Aurelio, un cuaderno de citas al modo de los hypomnemata, una reflexión sobre la diferencia entre cuidado de sí y autocuidado de consumo, y un plan de 7 días. Son prácticas de una tradición filosófica, no un tratamiento, y no tienen ensayos clínicos propios.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-tematicos-7.js",
+    "escenas.js"
+  ],
+  "wa_tema": "el laboratorio del cuidado de sí",
+  "articulos": [
+    "el-cuidado-de-si",
+    "seneca",
+    "marco-aurelio",
+    "epicteto",
+    "escritura-expresiva",
+    "autoexigencia-y-perfeccionismo",
+    "mindfulness-atencion-plena"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Hay una idea de la filosofía que casi se perdió: que pensar bien no alcanza si no se ejercita. El historiador de la filosofía Pierre Hadot (1922-2010) sostuvo que, en la Antigüedad, escuelas como la estoica o la epicúrea eran sobre todo <strong>maneras de vivir</strong>, con prácticas concretas que llamó <em>ejercicios espirituales</em>: meditar, examinarse, prepararse, leer y escribir para transformar la propia mirada. Lo desarrolló en <em>Ejercicios espirituales y filosofía antigua</em>.</p>
+        <p>Michel Foucault, por otro camino, estudió el <strong>cuidado de sí</strong> (<em>epimeleia heautou</em>) como un conjunto de prácticas con las que los antiguos se ocupaban de su propia vida. Ambos autores se discuten entre sí: Hadot le objetó a Foucault que insistía demasiado en el sí mismo y poco en la pertenencia al cosmos y a la comunidad.</p>
+        <p>Acá vas a probar cinco prácticas con un espíritu de curiosidad. Algo de esto se parece a técnicas que hoy estudia la psicología, y vale decirlo con honestidad: es una <strong>tradición filosófica</strong>, no un tratamiento, y no tiene ensayos clínicos propios. Lo que se sostiene con investigación aparte lo marcamos aparte.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con medida.</strong> Un ejercicio corto, sin castigo.</li>
+        <li><strong>Sin registro.</strong> Lo que escribas queda en tu dispositivo.</li>
+        <li><strong>Con criterio.</strong> Si algo te angustia más, frená y consultá.</li>
+      </ul>
+    </div>
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#noche">El examen de la noche</a>
+      <a href="#quiz">¿Qué ejercicio es?</a>
+      <a href="#premeditacion">Premeditación de males, con medida</a>
+      <a href="#desde-arriba">La mirada desde arriba</a>
+      <a href="#cuaderno">El cuaderno de citas propias</a>
+      <a href="#consumo">Cuidado de sí o autocuidado de consumo</a>
+      <a href="#integrar">Integrar lo practicado</a>
+      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+    <section class="lab-estacion revelar" id="noche" aria-labelledby="t-noche">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-noche">El examen de la noche</h2>
+      <p class="lab-estacion__bajada">Séneca cuenta, en <em>De la ira</em> (III, 36), que Sextio se preguntaba cada noche qué mal había curado en sí, qué vicio había resistido, en qué era mejor. Séneca lo imita y dice que dormía mejor después. La clave es el tono: aprender, no condenarse. Hacelo con lo de hoy, en pocos minutos.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="cuidado-noche" data-lab-form-titulo="Mi examen de la noche" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="cuid-noche-1">Algo que hice hoy y me dejó conforme</label><textarea class="lab-texto" id="cuid-noche-1" rows="2" placeholder="Escuché hasta el final a alguien que me costaba escuchar…"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="cuid-noche-2">Algo que haría distinto, dicho sin reproche</label><textarea class="lab-texto" id="cuid-noche-2" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="cuid-noche-3">Qué me llevó a actuar así: cansancio, apuro, miedo, costumbre</label><textarea class="lab-texto" id="cuid-noche-3" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="cuid-noche-4">Una pequeña intención para mañana</label><input class="lab-campo" id="cuid-noche-4" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="cuid-noche-5">Una frase amable que le diría a alguien querido que hizo lo mismo que yo</label><input class="lab-campo" id="cuid-noche-5" type="text" autocomplete="off"></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="quiz" aria-labelledby="t-quiz">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-quiz">¿Cuál de estos ejercicios es?</h2>
+      <p class="lab-estacion__bajada">Cada escena muestra una práctica. Elegí a cuál corresponde. Algunas se parecen entre sí y se complementan.</p>
+      <div class="lab-tarjeta" data-lab-quiz="cuidado-ejercicio">
+        <p class="lab-tarjeta__titulo">¿Qué ejercicio es?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones lab-quiz__opciones--columna" role="group" aria-label="Elegí una respuesta"></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente escena</button></div>
+      </div>
+    </section>
+    <section class="lab-estacion revelar" id="premeditacion" aria-labelledby="t-premeditacion">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-premeditacion">Premeditación de males, con medida</h2>
+      <p class="lab-estacion__bajada">Los estoicos ensayaban de antemano lo que podía salir mal, para llegar menos desarmados. Séneca la recomienda en sus cartas, aunque también advierte contra sufrir por anticipado. Si anticipar te agranda la angustia, esta práctica no es para vos ahora. Probala con una situación chica y concreta.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="cuidado-premeditacion" data-lab-form-titulo="Mi premeditación con medida" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="cuid-prem-1">Una situación próxima que me preocupa un poco (nada que me desborde)</label><input class="lab-campo" id="cuid-prem-1" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="cuid-prem-2">Lo más probable que podría pasar, dicho con realismo</label><textarea class="lab-texto" id="cuid-prem-2" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="cuid-prem-3">Qué parte depende de mí y cuál no</label><textarea class="lab-texto" id="cuid-prem-3" rows="2" placeholder="Epicteto distinguía lo que depende de nosotros de lo que no."></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="cuid-prem-4">Qué quiero hacer yo si pasa lo difícil</label><textarea class="lab-texto" id="cuid-prem-4" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="cuid-prem-5">Qué haría para frenar si me noto dando vueltas sin parar</label><input class="lab-campo" id="cuid-prem-5" type="text" autocomplete="off"></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="desde-arriba" aria-labelledby="t-desde-arriba">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-desde-arriba">La mirada desde arriba</h2>
+      <p class="lab-estacion__bajada">Marco Aurelio, en las <em>Meditaciones</em>, propone imaginar la propia vida vista desde lo alto, con la escala del tiempo y de toda la gente. La psicología actual estudia algo cercano, el <em>autodistanciamiento</em>: Ethan Kross y Ozlem Ayduk (2017) lo revisaron y vieron beneficios en varias situaciones. No es una fórmula para minimizar lo que duele, sino una forma de recuperar proporción.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="cuidado-arriba" data-lab-form-titulo="Mirada desde arriba" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="cuid-arriba-1">Un asunto que hoy me ocupa mucho espacio</label><input class="lab-campo" id="cuid-arriba-1" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="cuid-arriba-2">Cómo lo contaría alguien que me quiere, en tercera persona</label><textarea class="lab-texto" id="cuid-arriba-2" rows="2" placeholder="Nico está preocupado porque…"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="cuid-arriba-3">Cómo se vería dentro de diez años</label><textarea class="lab-texto" id="cuid-arriba-3" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="cuid-arriba-4">Qué sigue importando aunque lo vea de lejos</label><textarea class="lab-texto" id="cuid-arriba-4" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="cuid-arriba-5">Qué parte de este asunto merece mi atención hoy</label><input class="lab-campo" id="cuid-arriba-5" type="text" autocomplete="off"></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="cuaderno" aria-labelledby="t-cuaderno">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-cuaderno">El cuaderno de citas propias (hypomnemata)</h2>
+      <p class="lab-estacion__bajada">Los hypomnemata eran cuadernos donde los antiguos anotaban lo leído y lo oído para volver a ello y hacerlo propio. Foucault los estudió en <em>La escritura de sí</em>. Séneca (carta 2) recomienda leer pocos autores y volver sobre lo leído. No es un diario de desahogo: es una colección de frases que te sirven, con una nota tuya al lado.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="cuidado-cuaderno" data-lab-form-titulo="Mi cuaderno de citas" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="cuid-cuaderno-1">Una frase (de un libro, una persona, una canción) que me sirve hoy</label><textarea class="lab-texto" id="cuid-cuaderno-1" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="cuid-cuaderno-2">De quién es o dónde la encontré</label><input class="lab-campo" id="cuid-cuaderno-2" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="cuid-cuaderno-3">Qué quiere decir para mí, con mis palabras</label><textarea class="lab-texto" id="cuid-cuaderno-3" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="cuid-cuaderno-4">Cuándo me gustaría recordarla</label><input class="lab-campo" id="cuid-cuaderno-4" type="text" autocomplete="off" placeholder="Cuando me enoje con mi hermano…"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="cuid-cuaderno-5">Una segunda frase que me gustaría sumar</label><textarea class="lab-texto" id="cuid-cuaderno-5" rows="2"></textarea></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="consumo" aria-labelledby="t-consumo">
+      <p class="lab-estacion__num">06</p>
+      <h2 id="t-consumo">Cuidado de sí y autocuidado de consumo</h2>
+      <p class="lab-estacion__bajada">El cuidado de sí antiguo busca transformar la manera de vivir y de relacionarse con los demás. El autocuidado de consumo suele ofrecer productos, rutinas y una estética del bienestar. Hay prácticas muy valiosas dentro del segundo (dormir, comer bien, descansar) y no se trata de desdeñarlas. Pero conviene preguntarse a qué sirve cada cosa.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="cuidado-consumo" data-lab-form-titulo="Cuidado de sí o consumo" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="cuid-consumo-1">Algo que hago por mi bienestar y me hace bien de verdad</label><input class="lab-campo" id="cuid-consumo-1" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="cuid-consumo-2">Algo que hago por mi bienestar y que en realidad me pide plata, tiempo o culpa</label><textarea class="lab-texto" id="cuid-consumo-2" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="cuid-consumo-3">Qué cambió en mi forma de vivir con los demás por esa práctica</label><textarea class="lab-texto" id="cuid-consumo-3" rows="2" placeholder="Si no cambió nada, también es una respuesta."></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="cuid-consumo-4">Una práctica gratuita y sencilla que podría sumar</label><input class="lab-campo" id="cuid-consumo-4" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="cuid-consumo-5">A quién más cuidaría al cuidarme</label><input class="lab-campo" id="cuid-consumo-5" type="text" autocomplete="off"></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="integrar" aria-labelledby="t-integrar">
+      <p class="lab-estacion__num">07</p>
+      <h2 id="t-integrar">Integrar lo practicado</h2>
+      <p class="lab-estacion__bajada">Antes del plan, juntá lo que fuiste probando.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="cuidado-integrar" data-lab-form-titulo="Lo que integro del cuidado de sí" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="cuid-integrar-1">El ejercicio que más me sirvió y por qué</label><textarea class="lab-texto" id="cuid-integrar-1" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="cuid-integrar-2">El que no es para mí por ahora, sin culpa</label><input class="lab-campo" id="cuid-integrar-2" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="cuid-integrar-3">Una frase para mi cuaderno</label><input class="lab-campo" id="cuid-integrar-3" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="cuid-integrar-4">Cuándo del día lo haría</label><input class="lab-campo" id="cuid-integrar-4" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="cuid-integrar-5">A quién me gustaría contarle lo que descubrí</label><input class="lab-campo" id="cuid-integrar-5" type="text" autocomplete="off"></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete-dias">
+      <p class="lab-estacion__num">08</p>
+      <h2 id="t-siete-dias">Plan de 7 días</h2>
+      <p class="lab-estacion__bajada">Una práctica por día. Marcá las que vayas haciendo; queda guardado solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-plan="cuidado-de-si">
+        <ol class="lab-plan">
+          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Examen breve.</strong> Antes de dormir, anotá una cosa que hiciste bien y una que harías distinto, sin reproche.</span></label></li>
+          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Una frase.</strong> Elegí una frase que te sirva y copiala en un cuaderno con una nota propia.</span></label></li>
+          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Lo que depende de mí.</strong> Elegí una preocupación y separá qué parte depende de vos y cuál no.</span></label></li>
+          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Premeditación chica.</strong> Imaginá una situación difícil de mañana y qué querés hacer si aparece.</span></label></li>
+          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Mirada desde arriba.</strong> Mirá un problema de hoy como lo vería alguien desde lejos, en el tiempo y en el espacio.</span></label></li>
+          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Cuidado hacia otros.</strong> Hacé algo pequeño por alguien, sin esperar nada a cambio.</span></label></li>
+          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Balance.</strong> Releé el cuaderno y quedate con la práctica que quieras sostener, sin obligarte a las demás.</span></label></li>
+        </ol>
+        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
+        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+      </div>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">09</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas habituales sobre los ejercicios espirituales antiguos y el cuidado de sí. ¿Mito o verdad?</p>
+      <div class="lab-tarjeta" data-lab-quiz="cuidado-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Estos ejercicios son prácticas de reflexión inspiradas en la filosofía antigua y no reemplazan una consulta. Si tendés a la autoexigencia, a la rumiación o a anticipar lo peor, hacerlos con exceso puede empeorar las cosas: mirá el artículo sobre <a href="/recursos/autoexigencia-y-perfeccionismo/">autoexigencia y perfeccionismo</a> y, si hace falta, <a href="/contacto/">escribime</a>. Si sentís desesperanza o pensamientos de hacerte daño, mirá <a href="/ayuda-urgente/">ayuda urgente</a> o llamá al Centro de Asistencia al Suicida, 135 (CABA y GBA) o 0800-345-1435 (todo el país). Para seguir: el artículo sobre <a href="/recursos/el-cuidado-de-si/">el cuidado de sí</a>, <a href="/recursos/seneca/">Séneca</a>, <a href="/recursos/marco-aurelio/">Marco Aurelio</a>, <a href="/recursos/epicteto/">Epicteto</a>, la <a href="/recursos/escritura-expresiva/">escritura expresiva</a>, el <a href="/laboratorio-de-seneca/">laboratorio de Séneca</a> y el <a href="/laboratorio-de-marco-aurelio/">laboratorio de Marco Aurelio</a>.</p>
+    </aside>
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Hadot, P. (1981; trad. 2006). <em>Ejercicios espirituales y filosofía antigua</em>. Siruela.</li>
+        <li>Foucault, M. (1984). <em>Historia de la sexualidad, 3: La inquietud de sí</em>. Siglo XXI.</li>
+        <li>Foucault, M. (1982; ed. 2001). <em>La hermenéutica del sujeto</em>. Fondo de Cultura Económica.</li>
+        <li>Séneca. <em>De la ira</em> (libro III) y <em>Cartas a Lucilio</em>.</li>
+        <li>Marco Aurelio. <em>Meditaciones</em>.</li>
+        <li>Kross, E. y Ayduk, O. (2017). «Self-distancing: Theory, research, and current directions». <em>Advances in Experimental Social Psychology</em>, 55, 81-136.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

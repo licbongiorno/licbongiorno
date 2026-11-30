@@ -1,0 +1,201 @@
+<!--{
+  "ruta": "/laboratorio-de-autenticidad/",
+  "titulo": "Laboratorio de autenticidad: máscara, congruencia y diálogo",
+  "descripcion": "Ejercicios para mirar dónde usás máscara, distinguir autenticidad de impulsividad, ganar congruencia y dialogar con respeto. Con plan de 7 días.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Autenticidad",
+      "/laboratorio-de-autenticidad/"
+    ]
+  ],
+  "antetitulo": "Laboratorio",
+  "h1": "Laboratorio de <em>autenticidad</em>",
+  "bajada": "Ser uno mismo no es decir todo lo que se siente ni tener un yo escondido que esperar. Ejercicios para mirar dónde usás máscara, qué coincide entre lo que sentís, pensás y hacés, y cómo decir lo propio con respeto.",
+  "respuesta": "El laboratorio de autenticidad ofrece ejercicios para mirar en qué ámbitos de la vida actuás en modo máscara, un quiz para distinguir autenticidad, máscara social e impulsividad, una estación sobre la congruencia entre lo que sentís, pensás y hacés (idea de Carl Rogers), una guía para preparar una conversación auténtica con respeto y un plan de 7 días. La autenticidad es un concepto discutido en la psicología humanista y en el existencialismo; el laboratorio no es un tratamiento.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-tematicos-7.js",
+    "escenas.js"
+  ],
+  "wa_tema": "el laboratorio de autenticidad",
+  "articulos": [
+    "la-autenticidad",
+    "carl-rogers",
+    "psicologia-humanista-carl-rogers",
+    "jean-paul-sartre",
+    "la-persona-mascara-social",
+    "limites-sanos-en-los-vinculos",
+    "la-empatia"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>«Sé vos mismo» es un consejo difícil, porque casi nadie explica cómo. Hay lugares donde nos sale con facilidad y otros donde nos ponemos una máscara casi sin darnos cuenta: la reunión de trabajo, la cena familiar, el grupo de amigos. No siempre es un problema. Carl Gustav Jung llamó <strong>persona</strong> a esa parte que mostramos al mundo y la consideró necesaria; lo que preocupa es cuando la máscara se pega a la cara y no queda adónde ser uno.</p>
+        <p>Carl Rogers propuso una idea útil: la <strong>congruencia</strong>, es decir, cierta coincidencia entre lo que vivimos por dentro, lo que advertimos y lo que expresamos. No equivale a decirlo todo. Jean-Paul Sartre, por otro camino, habló de <strong>mala fe</strong>: engañarse para no hacerse cargo de la propia libertad, por ejemplo con el «yo soy así» o el «no tenía otra opción».</p>
+        <p>Estos ejercicios no te dicen quién sos. Te invitan a mirar dónde hay coincidencia y dónde no. La autenticidad es un concepto discutido y no tiene una prueba única en la investigación: lo que sigue son prácticas de reflexión, no un tratamiento.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con curiosidad.</strong> No hay una versión mala de vos para esconder.</li>
+        <li><strong>Sin registro.</strong> Lo que escribas queda en tu dispositivo.</li>
+        <li><strong>Con prudencia.</strong> Decir lo propio puede tener costos: pensalos.</li>
+      </ul>
+    </div>
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#mascara">El mapa de mis máscaras</a>
+      <a href="#quiz">¿Máscara, autenticidad o impulsividad?</a>
+      <a href="#congruencia">Congruencia: lo que siento, pienso y hago</a>
+      <a href="#conversacion">Una conversación auténtica, con respeto</a>
+      <a href="#vineta">Viñeta: Lucía y la cena</a>
+      <a href="#integrar">Integrar lo practicado</a>
+      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+    <section class="lab-estacion revelar" id="mascara" aria-labelledby="t-mascara">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-mascara">¿Dónde actúo en modo máscara?</h2>
+      <p class="lab-estacion__bajada">Pensá en los lugares donde mostrás una versión ajustada de vos. Ajustarse es normal; lo que importa es notar cuándo ya no sabés qué pensás de verdad o cuándo el esfuerzo te cansa.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="autenticidad-mascara" data-lab-form-titulo="Mi mapa de máscaras" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="aut-mascara-1">Un ámbito donde me sale ser yo con facilidad</label><input class="lab-campo" id="aut-mascara-1" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="aut-mascara-2">Un ámbito donde uso máscara</label><input class="lab-campo" id="aut-mascara-2" type="text" autocomplete="off" placeholder="El trabajo, la familia política, el grupo de amigos…"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="aut-mascara-3">Cómo es esa máscara (qué muestro y qué dejo afuera)</label><textarea class="lab-texto" id="aut-mascara-3" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="aut-mascara-4">Qué temo que pase si me muestro de otra manera</label><textarea class="lab-texto" id="aut-mascara-4" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="aut-mascara-5">Qué gano y qué pierdo con esa máscara</label><textarea class="lab-texto" id="aut-mascara-5" rows="2" placeholder="Gano aceptación, pierdo energía…"></textarea></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="quiz" aria-labelledby="t-quiz">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-quiz">¿Máscara, autenticidad o impulsividad?</h2>
+      <p class="lab-estacion__bajada">Distinguir no siempre es fácil. En cada escena, elegí la lectura más razonable; en la vida real se mezclan y muchas veces dependen del contexto.</p>
+      <div class="lab-tarjeta" data-lab-quiz="autenticidad-escenas">
+        <p class="lab-tarjeta__titulo">¿Qué es esto?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones lab-quiz__opciones--columna" role="group" aria-label="Elegí una respuesta"></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente escena</button></div>
+      </div>
+    </section>
+    <section class="lab-estacion revelar" id="congruencia" aria-labelledby="t-congruencia">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-congruencia">Congruencia entre lo que siento, pienso y hago</h2>
+      <p class="lab-estacion__bajada">Rogers hablaba de incongruencia cuando hay distancia entre la experiencia y la imagen que tenemos de nosotros, o entre lo que vivimos y lo que mostramos. Lo vinculó con la angustia y propuso que la terapia ayudaba a reducir esa distancia. Es una hipótesis clínica, no una medida simple. Elegí una situación reciente y mirá las tres capas.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="autenticidad-congruencia" data-lab-form-titulo="Mi congruencia en una situación" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="aut-congruencia-1">Una situación reciente que quiero mirar</label><input class="lab-campo" id="aut-congruencia-1" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="aut-congruencia-2">Lo que sentí (emoción, sensación en el cuerpo)</label><textarea class="lab-texto" id="aut-congruencia-2" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="aut-congruencia-3">Lo que pensé o creí que debía hacer</label><textarea class="lab-texto" id="aut-congruencia-3" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="aut-congruencia-4">Lo que dije e hice</label><textarea class="lab-texto" id="aut-congruencia-4" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="aut-congruencia-5">Dónde hubo distancia entre las tres cosas y qué la explicaría</label><textarea class="lab-texto" id="aut-congruencia-5" rows="2" placeholder="Miedo a que se enoje, costumbre, cansancio…"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="aut-congruencia-6">Un paso pequeño para acercarlas la próxima vez</label><input class="lab-campo" id="aut-congruencia-6" type="text" autocomplete="off"></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="conversacion" aria-labelledby="t-conversacion">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-conversacion">Una conversación auténtica, con respeto</h2>
+      <p class="lab-estacion__bajada">Decir lo propio y cuidar al otro no se contradicen. Rogers insistía en escuchar para comprender, y Marshall Rosenberg, en separar lo observado de lo interpretado. Preparar una conversación ayuda a no hablar desde la descarga. Si hay violencia o miedo, no hace falta forzarla: priorizá tu seguridad.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="autenticidad-conversacion" data-lab-form-titulo="Mi conversación auténtica" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="aut-conv-1">Con quién y sobre qué quiero hablar</label><input class="lab-campo" id="aut-conv-1" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="aut-conv-2">Lo que observé, sin interpretar</label><textarea class="lab-texto" id="aut-conv-2" rows="2" placeholder="Dijiste que ibas a llamar y no llamaste."></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="aut-conv-3">Lo que siento yo, en primera persona</label><textarea class="lab-texto" id="aut-conv-3" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="aut-conv-4">Lo que necesito o pido, de manera concreta</label><textarea class="lab-texto" id="aut-conv-4" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="aut-conv-5">Cómo podría vivir el otro lo que le voy a decir</label><textarea class="lab-texto" id="aut-conv-5" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="aut-conv-6">Un momento y un lugar que favorezcan la charla</label><input class="lab-campo" id="aut-conv-6" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="aut-conv-7">Qué haría si la conversación sale mal</label><textarea class="lab-texto" id="aut-conv-7" rows="2"></textarea></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="vineta" aria-labelledby="t-vineta">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-vineta">Viñeta: Lucía y la cena de los domingos</h2>
+      <p class="lab-estacion__bajada">Una situación inventada para pensar entre la máscara, el cuidado y la elección.</p>
+      <div class="lab-tarjeta">
+        <p class="lab-tarjeta__titulo">Viñeta para pensar</p>
+        <p>Lucía tiene 34 años y todos los domingos almuerza con su familia. Siempre fue «la que no genera problemas». Cuando su padre hace comentarios sobre su trabajo, ella sonríe y cambia de tema. Vuelve a casa agotada y con ganas de llorar, sin saber bien por qué.</p>
+        <p>Hace poco, un comentario la hizo estallar y le gritó delante de todos cosas que venía guardando desde hacía años. Se sintió peor: culpable y expuesta. Se prometió no volver a decir nada.</p>
+        <p>Una amiga le preguntó si no había una forma en el medio.</p>
+        <p class="lab-nota">Situación inventada, con fines ilustrativos: no describe a ninguna persona real.</p>
+      </div>
+      <form class="lab-tarjeta lab-armador" data-lab-form="autenticidad-vineta" data-lab-form-titulo="Mis respuestas sobre Lucía" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="aut-vineta-1">¿Qué tenía de máscara la actitud de Lucía los domingos anteriores?</label><textarea class="lab-texto" id="aut-vineta-1" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="aut-vineta-2">¿Qué tenía de impulsividad lo del estallido, y qué tenía de verdad?</label><textarea class="lab-texto" id="aut-vineta-2" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="aut-vineta-3">¿Qué «forma en el medio» podría probar Lucía?</label><textarea class="lab-texto" id="aut-vineta-3" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="aut-vineta-4">¿Qué costos y qué protecciones tendría que pensar?</label><textarea class="lab-texto" id="aut-vineta-4" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="aut-vineta-5">¿Algo de esto te suena?</label><input class="lab-campo" id="aut-vineta-5" type="text" autocomplete="off"></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="integrar" aria-labelledby="t-integrar">
+      <p class="lab-estacion__num">06</p>
+      <h2 id="t-integrar">Integrar lo practicado</h2>
+      <p class="lab-estacion__bajada">Antes del plan, juntá lo que fuiste mirando.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="autenticidad-integrar" data-lab-form-titulo="Lo que integro sobre mi autenticidad" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="aut-integrar-1">Una máscara que entiendo mejor y a qué responde</label><textarea class="lab-texto" id="aut-integrar-1" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="aut-integrar-2">Un lugar donde quiero mostrarme un poco más</label><input class="lab-campo" id="aut-integrar-2" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="aut-integrar-3">Una conversación que quiero tener o no</label><textarea class="lab-texto" id="aut-integrar-3" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="aut-integrar-4">Una forma de frenar antes de reaccionar</label><input class="lab-campo" id="aut-integrar-4" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="aut-integrar-5">Una persona con la que me siento seguro siendo yo</label><input class="lab-campo" id="aut-integrar-5" type="text" autocomplete="off"></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete-dias">
+      <p class="lab-estacion__num">07</p>
+      <h2 id="t-siete-dias">Plan de 7 días</h2>
+      <p class="lab-estacion__bajada">Una práctica por día. Marcá las que vayas haciendo; queda guardado solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-plan="autenticidad">
+        <ol class="lab-plan">
+          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Notar.</strong> Registrá un momento en que dijiste algo que no pensabas, y qué temías.</span></label></li>
+          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Cuerpo.</strong> Notá una emoción en el cuerpo y ponele nombre antes de decidir qué hacer.</span></label></li>
+          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Una opinión chica.</strong> Decí una preferencia sencilla que sueles callar, como el lugar donde comer.</span></label></li>
+          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Pausa.</strong> Antes de reaccionar a algo que te molesta, esperá un momento y respirá.</span></label></li>
+          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Observar sin interpretar.</strong> Escribí una situación que te molestó separando lo que pasó de lo que interpretaste.</span></label></li>
+          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Una charla preparada.</strong> Si es seguro, tené una conversación pequeña usando la guía de la estación 4.</span></label></li>
+          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Revisar.</strong> Anotá qué te salió, qué costó y con qué ritmo querés seguir.</span></label></li>
+        </ol>
+        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
+        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+      </div>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">08</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas habituales sobre la autenticidad. ¿Mito o verdad?</p>
+      <div class="lab-tarjeta" data-lab-quiz="autenticidad-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Estos ejercicios ayudan a mirarte, pero no reemplazan una consulta. Decir lo que pensás puede tener costos reales, sobre todo si dependés económicamente de la otra persona o si hay violencia: si estás en una relación con maltrato, amenazas o control, no hace falta que lo enfrentes solo; en Argentina podés llamar a la Línea 144, y si estás en peligro, al 911. Si te cuesta saber qué sentís o vivís con mucha angustia, podés <a href="/contacto/">escribirme</a>. Para seguir: el artículo sobre <a href="/recursos/la-autenticidad/">la autenticidad</a>, <a href="/recursos/carl-rogers/">Carl Rogers</a>, la <a href="/recursos/psicologia-humanista-carl-rogers/">psicología humanista</a>, <a href="/recursos/jean-paul-sartre/">Jean-Paul Sartre</a>, <a href="/recursos/la-persona-mascara-social/">la persona como máscara social</a> y el <a href="/laboratorio-humanista-rogers/">laboratorio humanista de Rogers</a>.</p>
+    </aside>
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Rogers, C. R. (1957). «The necessary and sufficient conditions of therapeutic personality change». <em>Journal of Consulting Psychology</em>, 21(2), 95-103.</li>
+        <li>Rogers, C. R. (1961). <em>El proceso de convertirse en persona</em>. Paidós.</li>
+        <li>Sartre, J.-P. (1943). <em>El ser y la nada</em>. Alianza.</li>
+        <li>Jung, C. G. (1928). <em>Las relaciones entre el yo y el inconsciente</em> (sobre la persona).</li>
+        <li>Rosenberg, M. B. (2003). <em>Nonviolent Communication: A Language of Life</em>. PuddleDancer Press.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}
