@@ -1,7 +1,7 @@
 ---
 titulo: Wittgenstein, Popper y Kuhn: ¿qué significa que la psicología sea ciencia?
 titulo_seo: Wittgenstein, Popper y Kuhn: la psicología como ciencia
-descripcion: Qué aportan Wittgenstein, Popper y Kuhn a pensar si la psicología es una ciencia: juegos de lenguaje, falsabilidad, paradigmas y la crítica a Freud y Adler.
+descripcion: Qué aportan Wittgenstein, Popper y Kuhn a pensar si la psicología es ciencia: juegos de lenguaje, falsabilidad, paradigmas y la crítica a Freud.
 resumen: Tres filósofos de la ciencia que se hicieron preguntas incómodas sobre la psicología. Qué dijeron del psicoanálisis, qué significa falsar una teoría o cambiar de paradigma y qué se discute hoy sobre qué tipo de ciencia es la psicología.
 categoria: Historia de la psicología
 palabras_clave: Wittgenstein, Popper, Kuhn, filosofía de la ciencia, falsabilidad, paradigmas, juegos de lenguaje, crítica al psicoanálisis, La estructura de las revoluciones científicas, crisis de replicación, historia de la psicología

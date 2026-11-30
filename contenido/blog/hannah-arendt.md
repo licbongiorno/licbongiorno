@@ -41,7 +41,7 @@ Su tesis es fácil de malentender. No dijo que el mal fuera trivial ni que el ge
 
 ## Pensar y juzgar
 
-De esa experiencia salió una pregunta que Arendt siguió hasta el final: ¿qué papel tiene el pensamiento en que alguien se niegue a participar de un crimen? En su obra póstuma *La vida del espíritu* (1978) propone que pensar es un diálogo silencioso conmigo mismo, un «dos en uno». Quien nunca dialoga consigo puede hacer cualquier cosa, porque no tiene que convivir con quien lo hizo. Dejó inconclusa la parte sobre el juicio. De sus cursos sobre Kant se publicaron las *Conferencias sobre la filosofía política de Kant* (1982). Allí retoma la «mentalidad ampliada» de [Immanuel Kant](/recursos/kant/): juzgar es imaginarse en el lugar de los demás.
+De esa experiencia salió una pregunta que Arendt siguió hasta el final: ¿qué papel tiene el pensamiento en que alguien se niegue a participar de un crimen? En su obra póstuma *La vida del espíritu* (1978) propone que pensar es un diálogo silencioso conmigo mismo, un «dos en uno». Quien nunca dialoga consigo puede hacer cualquier cosa, porque no tiene que convivir con quien lo hizo. Dejó inconclusa la parte sobre el juicio. De sus cursos sobre Kant se publicaron las *Conferencias sobre la filosofía política de Kant* (1982). Allí retoma la «mentalidad ampliada» de Immanuel Kant: juzgar es imaginarse en el lugar de los demás.
 
 ## Qué dice la psicología
 

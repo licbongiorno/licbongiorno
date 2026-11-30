@@ -1,7 +1,7 @@
 ---
 titulo: Simone de Beauvoir: libertad, género y vejez
 titulo_seo: Simone de Beauvoir: «no se nace mujer» y la vejez
-descripcion: Qué aporta Simone de Beauvoir a pensar la vida psíquica: «no se nace mujer», la ética de la ambigüedad y su mirada sobre la vejez, con lo que dice la psicología.
+descripcion: Qué aporta Simone de Beauvoir a pensar la vida psíquica: «no se nace mujer», la ética de la ambigüedad y su mirada sobre la vejez.
 resumen: Una filósofa que pensó cómo se construye una mujer, cómo se sostiene la libertad entre lo que elegimos y lo que nos toca, y cómo se mira a las personas viejas. Qué propuso y qué discute la psicología.
 categoria: Historia de la psicología
 palabras_clave: Simone de Beauvoir, El segundo sexo, no se nace mujer, ética de la ambigüedad, La vejez, edadismo, existencialismo, género, filosofía y psicología, historia de la psicología
