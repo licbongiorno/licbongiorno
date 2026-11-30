@@ -23,6 +23,8 @@ Jean Laplanche nació en 1924 y estudió filosofía antes de dedicarse a la medi
 
 Con Jean-Bertrand Pontalis (1924-2013) escribió, bajo la dirección de Lagache, el *Vocabulario del psicoanálisis*, publicado en 1967 y conocido en castellano como *Diccionario de psicoanálisis*. Dirigió además la edición francesa de las obras completas de Freud, y su trabajo de traductor lo llevó a releer con mucho cuidado cada término.
 
+Esa tarea de rigor y de lectura lenta fue una constante: antes de proponer ideas propias, quiso saber con exactitud qué había dicho Freud y en qué momento lo había dicho.
+
 Entre sus libros están *Vida y muerte en psicoanálisis* (1970), la serie *Problemáticas* (1980-1987), *Nuevos fundamentos para el psicoanálisis* (1987) y *Entre seducción e inspiración: el hombre* (1999).
 
 ## Sus ideas centrales
