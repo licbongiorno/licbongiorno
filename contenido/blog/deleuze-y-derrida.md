@@ -1,7 +1,7 @@
 ---
 titulo: Deleuze y Derrida: deseo, deconstrucción y psicoanálisis
 titulo_seo: Deleuze y Derrida: esquizoanálisis y deconstrucción
-descripcion: Deleuze y Guattari (El anti-Edipo, 1972) y Derrida (deconstrucción, La farmacia de Platón): qué dijeron, cómo dialogaron con el psicoanálisis y qué se discute.
+descripcion: Deleuze y Guattari (El anti-Edipo, 1972) y Derrida (deconstrucción, La farmacia de Platón): qué dijeron, su diálogo con el psicoanálisis y qué se discute.
 resumen: Explicación clara de Deleuze y Guattari y su esquizoanálisis, y de Derrida y la deconstrucción, con su diálogo y su disputa con el psicoanálisis, y lo que le dejaron y le cuestionan a la psicología.
 categoria: Historia de la psicología
 palabras_clave: Deleuze, Guattari, El anti-Edipo, esquizoanálisis, Derrida, deconstrucción, La farmacia de Platón, pharmakon, posestructuralismo, psicoanálisis
