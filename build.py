@@ -550,6 +550,7 @@ def slug(t):
 
 # --------------------------------------------------------------------------- piezas comunes
 NAV = [
+    ("Explorar", "/explorar/", None),
     ("Sobre mí", "/sobre-mi/", None),
     ("Terapia", None, [
         ("Terapia junguiana", "/terapia-junguiana/", "Psicología analítica de C. G. Jung"),
@@ -1639,9 +1640,14 @@ def bloque_ubicar_articulo(slug_art):
             primero = paises[0]
             items.append(f'<li><a href="/psicologias-del-mundo/?pais={urllib.parse.quote(primero)}#mapa">Ver en el mapa: {esc(", ".join(nombres))}</a> '
                          f'<span class="mapa-nota">En el mapa de psicologías del mundo</span></li>')
+    art = next((a for a in ARTICULOS if a["ruta"] == url), None)
+    if art and art.get("territorios") and TERRITORIOS:
+        tn = {t["id"]: t["nombre"] for t in TERRITORIOS}
+        enl = " · ".join(f'<a href="/explorar/{x}/">{esc(tn[x])}</a>' for x in art["territorios"] if x in tn)
+        items.insert(0, f'<li>Territorio: {enl} <span class="mapa-nota">En el mandala de <a href="/explorar/">Explorar</a></span></li>')
     if not items:
         return ""
-    return (f'<aside class="mapa-caja" aria-label="Ubicalo en la historia y en el mapa"><p class="mapa-caja__titulo">Ubicalo en la historia y en el mapa</p>'
+    return (f'<aside class="mapa-caja" aria-label="Dónde se ubica este tema"><p class="mapa-caja__titulo">Dónde se ubica este tema</p>'
             f'<ul>{"".join(items)}</ul></aside>')
 
 
@@ -2723,6 +2729,159 @@ def leer_articulos():
 ARTICULOS = leer_articulos()
 
 
+# --------------------------------------------------------------------------- territorios y mandala (/explorar/)
+TERR = json.loads((CONTENIDO / "territorios.json").read_text(encoding="utf-8")) if (CONTENIDO / "territorios.json").exists() else None
+TERRITORIOS = TERR["territorios"] if TERR else []
+
+
+def _puntaje_territorios(campos):
+    """campos: [(texto, peso)]. Devuelve {id: puntaje} según las palabras clave de cada territorio."""
+    pts = {}
+    for t in TERRITORIOS:
+        s = 0
+        for texto, peso in campos:
+            tl = " " + texto.lower() + " "
+            s += peso * sum(1 for k in t["claves"] if k in tl)
+        if s:
+            pts[t["id"]] = s
+    return pts
+
+
+def territorios_de(a):
+    """Territorios de un artículo: el campo «territorios:» del frontmatter manda; si no, se infieren por palabras clave."""
+    if a.get("territorios"):
+        return [x.strip() for x in a["territorios"].split(",") if x.strip()]
+    pts = _puntaje_territorios([(a["titulo"], 3), (a.get("palabras_clave", ""), 2), (a.get("resumen", ""), 1)])
+    orden = sorted(pts.items(), key=lambda kv: -kv[1])
+    if not orden or orden[0][1] < 4:
+        return []
+    return [k for k, v in orden[:3] if v >= max(4, orden[0][1] * 0.5)]
+
+
+def territorios_lab(l):
+    pts = _puntaje_territorios([(l["titulo"], 3), (l.get("tipo", ""), 2), (l.get("descripcion", ""), 1)])
+    orden = sorted(pts.items(), key=lambda kv: -kv[1])
+    if not orden or orden[0][1] < 3:
+        return []
+    return [k for k, v in orden[:2] if v >= max(3, orden[0][1] * 0.6)]
+
+
+# Orden de los pétalos (desde arriba, en sentido horario): cada dimensión «pura» queda entre dos intersecciones.
+_PETALOS = ["mundo-interior", "arte-de-vivir", "sentido", "ciclos", "cuerpo", "vinculos"]
+_CORTO = {"mundo-interior": "Mundo interior", "arte-de-vivir": "Arte de vivir", "sentido": "Sentido",
+          "ciclos": "Ciclos de la vida", "cuerpo": "Cuerpo", "vinculos": "Vínculos"}
+
+
+def mandala_svg(conteos):
+    """Flor de seis pétalos y tres arcos (Psique, Sentido, Cuerpo). Cada pétalo es un enlace real y enfocable."""
+    import math
+    R = 150
+    r = 0.62 * R  # radio del arco: más chico = pétalo más ancho
+    tmap = {t["id"]: t for t in TERRITORIOS}
+    petalos, etiquetas = [], []
+    for i, tid in enumerate(_PETALOS):
+        t = tmap[tid]
+        ang = math.radians(-90 + 60 * i)
+        tx, ty = R * math.cos(ang), R * math.sin(ang)
+        lx, ly = 0.6 * R * math.cos(ang), 0.6 * R * math.sin(ang)
+        n = conteos.get(tid, 0)
+        petalos.append(
+            f'<a class="mandala__petalo mandala__petalo--{tid}" href="/explorar/{tid}/" data-desc="{esc(t["bajada"])}" '
+            f'data-nombre="{esc(t["nombre"])}" aria-label="{esc(t["nombre"])}: {n} contenidos. {esc(t["bajada"])}">'
+            f'<path d="M0,0 A{r},{r} 0 0 1 {tx:.1f},{ty:.1f} A{r},{r} 0 0 1 0,0Z"/>'
+            f'<text x="{lx:.1f}" y="{ly:.1f}" aria-hidden="true">{esc(_CORTO[tid])}</text>'
+            f'<text class="mandala__n" x="{lx:.1f}" y="{ly + 15:.1f}" aria-hidden="true">{n}</text></a>')
+    # Arcos de las dimensiones: Psique (vínculos → arte de vivir), Sentido (arte de vivir → ciclos), Cuerpo (ciclos → vínculos)
+    arcos = ""
+    RA = 172
+    for nombre, clase, a0, a1 in (("Psique", "psique", -150, -30), ("Sentido", "sentido", -30, 90), ("Cuerpo", "cuerpo", 90, 210)):
+        p0 = (RA * math.cos(math.radians(a0 + 4)), RA * math.sin(math.radians(a0 + 4)))
+        p1 = (RA * math.cos(math.radians(a1 - 4)), RA * math.sin(math.radians(a1 - 4)))
+        am = math.radians((a0 + a1) / 2)
+        lx, ly = (RA + 18) * math.cos(am), (RA + 18) * math.sin(am)
+        arcos += (f'<path class="mandala__arco mandala__arco--{clase}" d="M{p0[0]:.1f},{p0[1]:.1f} A{RA},{RA} 0 0 1 {p1[0]:.1f},{p1[1]:.1f}"/>'
+                  f'<text class="mandala__dim" x="{lx:.1f}" y="{ly + 4:.1f}">{nombre}</text>')
+    centro = ('<a class="mandala__centro" href="#preguntas" aria-label="Lo que te habita: empezar por una pregunta">'
+              '<circle r="38"/><text y="-4" aria-hidden="true">Lo que</text><text y="12" aria-hidden="true">te habita</text></a>')
+    return (f'<svg class="mandala__svg" viewBox="-215 -215 430 430" role="group" aria-label="Mandala de los seis territorios">'
+            f'<g class="mandala__arcos" aria-hidden="true">{arcos}</g><g class="mandala__flor">{"".join(petalos)}</g>{centro}</svg>')
+
+
+def _items_territorio(tid):
+    arts = [a for a in ARTICULOS if a["publicado"] and tid in a["territorios"]]
+    labs = [l for l in LABORATORIOS if tid in l["territorios"]]
+    return arts, labs
+
+
+def pagina_explorar():
+    conteos = {}
+    for t in TERRITORIOS:
+        arts, labs = _items_territorio(t["id"])
+        conteos[t["id"]] = len(arts) + len(labs)
+    dims = TERR["dimensiones"]
+    tarjetas = "".join(
+        f'<li class="terr-tarjeta terr-tarjeta--{t["id"]}"><a href="/explorar/{t["id"]}/"><strong>{esc(t["nombre"])}</strong>'
+        f'<span>{esc(t["bajada"])}</span><small>{conteos[t["id"]]} contenidos · {" · ".join(dims[d]["nombre"] for d in t["dims"])}</small></a></li>'
+        for t in TERRITORIOS)
+    preguntas = "".join(f'<li><a href="{u}">{esc(q)}</a> <span>{esc(t["nombre"])}</span></li>' for t in TERRITORIOS for q, u in t["preguntas"])
+    dimtxt = "".join(f'<li><strong>{esc(v["nombre"])}.</strong> {esc(v["desc"])}</li>' for v in dims.values())
+    return f'''<section class="seccion" style="padding-top:0"><div class="contenedor">
+<div class="mandala" data-mandala>
+  <div class="mandala__lienzo">{mandala_svg(conteos)}</div>
+  <div class="mandala__info" aria-live="polite"><p class="antetitulo">Seis territorios</p><h2 data-mandala-titulo>Elegí por dónde entrar</h2>
+  <p data-mandala-desc>Pasá por un pétalo para ver de qué trata, o elegí una pregunta. Los tres arcos son las dimensiones que se cruzan en cada territorio: cuerpo, psique y sentido.</p></div>
+</div>
+<ul class="terr-tarjetas">{tarjetas}</ul>
+</div></section>
+<section class="seccion seccion--suave" id="preguntas"><div class="contenedor contenedor--texto">
+<h2>Empezá por una <em>pregunta</em></h2>
+<p>No hace falta saber si lo tuyo se llama apego, sombra o regulación emocional. Elegí la pregunta que más se parece a la tuya.</p>
+<ul class="preguntas-lista">{preguntas}</ul>
+<p style="margin-top:1.5rem"><a class="enlace-flecha" href="/por-donde-empezar/">¿No está tu pregunta? Te ayudo a elegir {{{{icono_flecha}}}}</a></p>
+</div></section>
+<section class="seccion"><div class="contenedor contenedor--texto"><div class="prosa">
+<h2>Cómo leer el mandala</h2>
+<p>El mandala no es una teoría científica: es un mapa para orientarse. Parte de una idea simple, que la experiencia humana se teje entre tres dimensiones que nunca funcionan del todo por separado:</p>
+<ul>{dimtxt}</ul>
+<p>Tres pétalos corresponden a una dimensión casi pura (mundo interior, cuerpo, sentido) y tres a sus cruces: los vínculos, entre el cuerpo y la psique; el arte de vivir, entre la psique y el sentido; los ciclos de la vida, entre el cuerpo y el sentido. Un mismo artículo puede estar en varios territorios, como pasa con un duelo, que es a la vez emoción, cuerpo, vínculo y pregunta por el sentido.</p>
+<p>Los territorios dicen <em>de qué</em> trata algo. <em>Desde dónde</em> se lo mira (una escuela psicológica, una filosofía, una tradición cultural o espiritual, la investigación científica) lo encontrás en <a href="/psicologias-del-mundo/">Psicologías del mundo</a>, la <a href="/linea-de-tiempo-de-la-psicologia/">línea de tiempo</a> y las <a href="/rutas/">rutas de aprendizaje</a>. No todos esos saberes tienen el mismo estatus: la evidencia científica, las teorías clínicas, las filosofías y las tradiciones espirituales responden preguntas distintas, y en cada artículo intento decir cuál es cuál.</p>
+</div></div></section>'''
+
+
+def pagina_territorio(t, nombres):
+    arts, labs = _items_territorio(t["id"])
+    rmap = {r["clave"]: r for r in RUTAS}
+    rutas = "".join(f'<li class="recorrido__paso"><span class="recorrido__num" aria-hidden="true">7</span><div><a href="/rutas/{c}/"><strong>{esc(rmap[c]["titulo"])}</strong></a><p>{esc(rmap[c]["bajada"])}</p></div></li>'
+                    for c in t["rutas"] if c in rmap)
+    preguntas = "".join(f'<li><a href="{u}">{esc(q)}</a></li>' for q, u in t["preguntas"])
+    labs_html = "".join(f'<li><a href="{l["ruta"]}">{esc(l["titulo"])}</a> <span>{esc(l["descripcion"])}</span></li>' for l in labs)
+    otros = "".join(f'<li><a href="/explorar/{o["id"]}/">{esc(o["nombre"])}</a></li>' for o in TERRITORIOS if o["id"] != t["id"])
+    tarjetas = []
+    for a in arts:
+        tarjetas.append(f'<article class="articulo-tarjeta revelar" data-cat="{esc(a["categoria"])}"><a class="articulo-tarjeta__cat" href="{ruta_categoria(a["categoria"])}">{esc(a["categoria"])}</a>'
+                        f'<h3><a href="{a["ruta"]}">{esc(a["titulo"])}</a></h3><p>{esc(a["resumen"])}</p></article>')
+    return f'''<section class="seccion" style="padding-top:0"><div class="contenedor contenedor--texto">
+<div class="prosa"><p>{inline_md(t["desc"])}</p></div>
+<h2>Preguntas para <em>empezar</em></h2><ul class="preguntas-lista">{preguntas}</ul>
+{f'<h2 style="margin-top:2.5rem">Rutas de aprendizaje</h2><ol class="recorrido__pasos">{rutas}</ol>' if rutas else ""}
+{f'<h2 style="margin-top:2.5rem">Laboratorios para practicar</h2><ul class="terr-labs">{labs_html}</ul>' if labs_html else ""}
+</div></section>
+<section class="seccion seccion--suave"><div class="contenedor">
+<h2>Artículos de este territorio <small>({len(arts)})</small></h2>
+<div class="articulos">{"".join(tarjetas)}</div>
+</div></section>
+<section class="seccion"><div class="contenedor contenedor--texto">
+<h2>Otros territorios</h2><ul class="terr-otros">{otros}</ul>
+<p><a class="enlace-flecha" href="/explorar/">Volver al mandala {{{{icono_flecha}}}}</a></p>
+</div></section>'''
+
+
+for _a in ARTICULOS:
+    _a["territorios"] = territorios_de(_a)
+for _l in LABORATORIOS:
+    _l["territorios"] = territorios_lab(_l)
+
+
 def relacionados(a):
     otros = [x for x in ARTICULOS if x is not a and (x["publicado"] or BORRADORES)]
     otros.sort(key=lambda x: (x["categoria"] != a["categoria"], int(x.get("orden", 99))))
@@ -3056,6 +3215,26 @@ def construir():
             nombres[a["ruta"]] = a["titulo"]
             fechas[a["ruta"]] = a["modificado"]
             imagenes[a["ruta"]] = meta["og"]
+
+    # Explorar: mandala de territorios y una página por territorio.
+    if TERRITORIOS:
+        ruta = "/explorar/"
+        meta = {"titulo": "Explorar Lo Que Te Habita: seis territorios humanos",
+                "descripcion": "Un mandala para explorar la experiencia humana: mundo interior, cuerpo, vínculos, ciclos de la vida, arte de vivir y sentido, o empezar por una pregunta.",
+                "migas": [("Explorar", ruta)], "tipo_pagina": "CollectionPage", "antetitulo": "Explorar",
+                "h1": "¿Por dónde querés <em>entrar</em>?",
+                "bajada": "Seis territorios de la experiencia humana, tejidos entre el cuerpo, la psique y el sentido. Elegí uno, o empezá por una pregunta."}
+        escribir(ruta, pagina(meta, reemplazos(portada(meta) + pagina_explorar(), ruta), ruta))
+        mapa.append((ruta, 0.8, "weekly"))
+        nombres[ruta] = "Explorar"
+        for t in TERRITORIOS:
+            ruta = f'/explorar/{t["id"]}/'
+            meta = {"titulo": f'{t["nombre"]}: artículos, rutas y laboratorios'[:65], "descripcion": t["bajada"][:160],
+                    "migas": [("Explorar", "/explorar/"), (t["nombre"], ruta)], "tipo_pagina": "CollectionPage",
+                    "antetitulo": "Territorio", "h1": esc(t["nombre"]), "bajada": esc(t["bajada"])}
+            escribir(ruta, pagina(meta, reemplazos(portada(meta) + pagina_territorio(t, nombres), ruta), ruta))
+            mapa.append((ruta, 0.7, "weekly"))
+            nombres[ruta] = t["nombre"]
 
     # Rutas de aprendizaje: artículo, escala y laboratorios en orden, con una pregunta inicial y un cierre.
     if RUTAS:

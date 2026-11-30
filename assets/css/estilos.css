@@ -1549,3 +1549,52 @@ a.lab-filtro { display: inline-flex; align-items: center; text-decoration: none;
 .glosa__texto { display: block; }
 .glosa__mas { display: inline-block; margin-top: .45rem; font-weight: 600; color: var(--salvia-profunda); }
 .glosa__cerrar { position: absolute; top: .3rem; right: .3rem; width: 44px; height: 44px; border: 0; background: transparent; font-size: 1.3rem; color: var(--piedra-oscura); cursor: pointer; }
+
+/* ------------------------------------------------------------------ Explorar: mandala de territorios */
+:root { --dim-psique: #8E7FA8; --dim-sentido: #A3B18A; --dim-cuerpo: #E08E4F; }
+.mandala { display: grid; gap: 2rem; align-items: center; grid-template-columns: minmax(0, 1fr); margin: 0 auto 2.5rem; max-width: 64rem; }
+@media (min-width: 52rem) { .mandala { grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); } }
+.mandala__lienzo { max-width: 30rem; width: 100%; margin: 0 auto; }
+.mandala__svg { width: 100%; height: auto; display: block; overflow: visible; }
+.mandala__petalo path { fill: var(--c, var(--salvia)); fill-opacity: .22; stroke: var(--c, var(--salvia)); stroke-width: 1.5; transition: fill-opacity .25s ease; }
+.mandala__petalo text { font-family: var(--f-serif); font-size: 12.5px; fill: var(--texto); text-anchor: middle; pointer-events: none; }
+.mandala__petalo .mandala__n { font-size: 10.5px; fill: var(--texto-2); }
+.mandala__petalo:hover path, .mandala__petalo:focus-visible path, .mandala__petalo.activo path { fill-opacity: .5; }
+.mandala__petalo:focus-visible { outline: none; }
+.mandala__petalo:focus-visible path { stroke: var(--foco); stroke-width: 3; }
+.mandala__petalo--mundo-interior { --c: var(--dim-psique); }
+.mandala__petalo--sentido { --c: var(--dim-sentido); }
+.mandala__petalo--cuerpo { --c: var(--dim-cuerpo); }
+.mandala__petalo--arte-de-vivir { --c: #9A9A8E; }
+.mandala__petalo--ciclos { --c: #C29A5A; }
+.mandala__petalo--vinculos { --c: #B78574; }
+.mandala__arco { fill: none; stroke-width: 5; stroke-linecap: round; opacity: .7; }
+.mandala__arco--psique { stroke: var(--dim-psique); }
+.mandala__arco--sentido { stroke: var(--dim-sentido); }
+.mandala__arco--cuerpo { stroke: var(--dim-cuerpo); }
+.mandala__dim { font-family: var(--f-display); font-size: 13px; letter-spacing: .08em; text-transform: uppercase; fill: var(--texto-2); text-anchor: middle; }
+.mandala__centro circle { fill: var(--papel); stroke: var(--linea); }
+.mandala__centro text { font-family: var(--f-display); font-style: italic; font-size: 11.5px; fill: var(--texto); text-anchor: middle; }
+.mandala__centro:focus-visible circle { stroke: var(--foco); stroke-width: 3; }
+.mandala__flor { transform-origin: 0 0; }
+@media (prefers-reduced-motion: no-preference) {
+  .mandala__flor { animation: mandala-abrir 1.1s cubic-bezier(.2, .7, .2, 1) both; }
+  @keyframes mandala-abrir { from { transform: rotate(-30deg) scale(.82); opacity: 0; } to { transform: none; opacity: 1; } }
+}
+.mandala__info h2 { margin-top: .25rem; }
+.terr-tarjetas { list-style: none; padding: 0; margin: 0; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); }
+.terr-tarjeta a { display: flex; flex-direction: column; gap: .4rem; height: 100%; padding: 1.1rem 1.2rem; border-radius: 14px; background: var(--papel);
+  border: 1px solid var(--linea); border-left: 5px solid var(--c, var(--salvia)); color: var(--texto); text-decoration: none; transition: transform .2s ease, box-shadow .2s ease; }
+.terr-tarjeta a:hover, .terr-tarjeta a:focus-visible { transform: translateY(-2px); box-shadow: var(--sombra); }
+.terr-tarjeta strong { font-family: var(--f-display); font-size: 1.15rem; }
+.terr-tarjeta span { color: var(--texto-2); font-size: .95rem; }
+.terr-tarjeta small { color: var(--texto-2); font-size: .8rem; margin-top: auto; }
+.terr-tarjeta--mundo-interior { --c: var(--dim-psique); } .terr-tarjeta--sentido { --c: var(--dim-sentido); } .terr-tarjeta--cuerpo { --c: var(--dim-cuerpo); }
+.terr-tarjeta--arte-de-vivir { --c: #9A9A8E; } .terr-tarjeta--ciclos { --c: #C29A5A; } .terr-tarjeta--vinculos { --c: #B78574; }
+.preguntas-lista { list-style: none; padding: 0; display: grid; gap: .6rem; grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); }
+.preguntas-lista li { padding: .8rem 1rem; border-radius: 12px; background: var(--papel); border: 1px solid var(--linea); }
+.preguntas-lista a { font-family: var(--f-serif); font-size: 1.05rem; }
+.preguntas-lista span { display: block; font-size: .8rem; color: var(--texto-2); margin-top: .2rem; }
+.terr-labs { padding-left: 1.1rem; } .terr-labs li { margin: .5rem 0; } .terr-labs span { color: var(--texto-2); font-size: .92rem; }
+.terr-otros { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: .5rem; }
+.terr-otros a { display: inline-block; padding: .4rem .9rem; border-radius: 999px; border: 1px solid var(--linea); text-decoration: none; }
