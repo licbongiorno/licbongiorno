@@ -1,0 +1,178 @@
+<!--{
+  "ruta": "/laboratorio-de-simplicidad/",
+  "titulo": "Laboratorio de simplicidad: vivir con menos peso",
+  "descripcion": "Ejercicios de simplicidad voluntaria: inventario de lo que te pesa, qué te da bienestar real, una semana de «menos», evitar la versión culposa o de estatus y un plan.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Simplicidad",
+      "/laboratorio-de-simplicidad/"
+    ]
+  ],
+  "antetitulo": "Laboratorio",
+  "h1": "Laboratorio de <em>simplicidad</em>",
+  "bajada": "La simplicidad voluntaria propone vivir con menos de lo que sobra para tener más de lo que importa. Ejercicios para hacer un inventario de lo que te pesa, descubrir qué te da bienestar de verdad, probar una semana de «menos» y evitar que se vuelva una exigencia más.",
+  "respuesta": "El laboratorio de simplicidad ofrece ejercicios sobre la simplicidad voluntaria: un inventario de lo que te pesa (cosas, compromisos y pantallas), una estación para identificar qué te da bienestar real, un experimento de una semana de «menos», un quiz para distinguir la simplicidad de la versión culposa o de estatus y un plan de 7 días. Es una práctica reflexiva inspirada en una tradición amplia (estoica, religiosa y contemporánea), no un tratamiento ni una receta con eficacia comprobada.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-tematicos-7.js",
+    "escenas.js"
+  ],
+  "wa_tema": "el laboratorio de simplicidad",
+  "articulos": [
+    "pantallas-y-redes-sociales",
+    "ikigai",
+    "seneca",
+    "mindfulness-atencion-plena",
+    "estres-cronico-y-cuerpo",
+    "burnout",
+    "terapia-de-aceptacion-y-compromiso"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>La <strong>simplicidad voluntaria</strong> es una idea vieja con muchas caras. La encontramos en filósofos como Séneca y los estoicos, en tradiciones religiosas de austeridad, en el libro <em>Walden</em> de Thoreau (1854) y, más cerca, en el movimiento que describió Duane Elgin en los años ochenta y en el minimalismo contemporáneo. Todas comparten una intuición: que lo que tenemos y a lo que nos comprometemos pesa, y que a veces vivimos cargando cosas que ni elegimos ni disfrutamos.</p>
+        <p>Sobre el respaldo: hay investigación que se acerca a la idea, aunque no la prueba entera. Estudios sobre materialismo, como los de Tim Kasser, encontraron que quienes ponen el foco en los bienes y el estatus suelen reportar menos bienestar en promedio, y los trabajos sobre «sobrecarga de opciones» y sobre uso de pantallas sugieren que a veces menos es más. Pero son hallazgos de asociación en su mayoría, con matices, y no garantizan que ordenar tu casa o recortar tu agenda te haga más feliz. Este laboratorio no es un método con eficacia demostrada: es un modo de mirar tu propia vida con preguntas concretas.</p>
+        <p><strong>Un aviso.</strong> La simplicidad tiene dos sombras. Una es la culpa: convertirla en una exigencia más («tendría que tener menos») y sentirse mal por lo que uno tiene. La otra es el estatus: el minimalismo caro y fotogénico, que exhibe lo poco que se tiene mientras se compra lo mejor. Y hay un tercer punto: no todos pueden elegir tener menos. Cuando falta lo esencial, la simplicidad no es una opción sino una carencia, y el desafío es otro. Si lo que pesa es una angustia que te supera o una dificultad para desprenderte de cosas que te trae sufrimiento, esto no reemplaza una consulta.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin culpa.</strong> No se trata de tirar todo ni de ser más austero que nadie.</li>
+        <li><strong>Sin registro.</strong> Lo que escribas queda en tu dispositivo.</li>
+        <li><strong>Sin juicio.</strong> Es un inventario, no una auditoría.</li>
+      </ul>
+    </div>
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#inventario">Inventario de lo que me pesa</a>
+      <a href="#bienestar">Lo que me da bienestar de verdad</a>
+      <a href="#menos">Una semana de «menos»</a>
+      <a href="#culpa">¿Simplicidad o culpa y estatus?</a>
+      <a href="#integrar">Integrar lo practicado</a>
+      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+    <section class="lab-estacion revelar" id="inventario" aria-labelledby="t-inventario">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-inventario">Inventario de lo que me pesa</h2>
+      <p class="lab-estacion__bajada">Hacé un recorrido por tres cajones: lo que tenés, lo que te comprometiste a hacer y lo que mirás en pantallas. Anotá sin juzgarte; después vemos qué hacer con eso.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="simp-inventario" data-lab-form-titulo="Inventario de lo que me pesa" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="simp-inventario-1">Cosas: lo que más espacio ocupa o más cuesta mantener, ordenar o arreglar</label><textarea class="lab-texto" id="simp-inventario-1" rows="2" placeholder="Un placard que no se cierra, cosas «por si acaso»…"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="simp-inventario-2">Compromisos: lo que acepté y hoy me pesa más de lo que me da</label><textarea class="lab-texto" id="simp-inventario-2" rows="2" placeholder="Reuniones, grupos de mensajes, favores que no puedo decir que no…"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="simp-inventario-3">Pantallas: lo que miro o chequeo sin querer</label><textarea class="lab-texto" id="simp-inventario-3" rows="2" placeholder="Redes, noticias, mensajes del trabajo fuera de hora…"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="simp-inventario-4">Lo que pesa más de las tres listas</label><input class="lab-campo" id="simp-inventario-4" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="simp-inventario-5">Qué sentí al escribir la lista</label><textarea class="lab-texto" id="simp-inventario-5" rows="2"></textarea></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="bienestar" aria-labelledby="t-bienestar">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-bienestar">Lo que me da bienestar de verdad</h2>
+      <p class="lab-estacion__bajada">Soltar sin saber para qué es una pérdida. Soltar para algo es una elección. Esta estación mira del otro lado: qué es lo que, cuando está, te hace sentir bien. Muchas veces no cuesta plata.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="simp-bienestar" data-lab-form-titulo="Lo que me da bienestar de verdad" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="simp-bienestar-1">Tres momentos de la última semana en que me sentí bien, en paz o con ganas</label><textarea class="lab-texto" id="simp-bienestar-1" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="simp-bienestar-2">Qué tenían en común: gente, lugar, actividad, ritmo</label><textarea class="lab-texto" id="simp-bienestar-2" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="simp-bienestar-3">Qué de eso depende de tener cosas y qué no</label><textarea class="lab-texto" id="simp-bienestar-3" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="simp-bienestar-4">Qué cosa de mi inventario no aporta a nada de lo anterior</label><input class="lab-campo" id="simp-bienestar-4" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="simp-bienestar-5">Qué cosa de mi vida me gustaría que tuviera más lugar</label><input class="lab-campo" id="simp-bienestar-5" type="text" autocomplete="off"></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="menos" aria-labelledby="t-menos">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-menos">Una semana de «menos»</h2>
+      <p class="lab-estacion__bajada">Un experimento, no una promesa: elegí una sola cosa para reducir durante siete días y observá qué pasa. No es una prueba de fuerza de voluntad, es una pregunta.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="simp-menos" data-lab-form-titulo="Mi semana de «menos»" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="simp-menos-1">La cosa que voy a reducir, una sola</label><input class="lab-campo" id="simp-menos-1" type="text" autocomplete="off" placeholder="Una hora menos de pantalla a la noche, no aceptar un compromiso nuevo, sacar diez objetos de un cajón…"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="simp-menos-2">Por qué la elegí</label><textarea class="lab-texto" id="simp-menos-2" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="simp-menos-3">Qué espero notar y qué temo que pase</label><textarea class="lab-texto" id="simp-menos-3" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="simp-menos-4">Qué voy a hacer con el espacio, el tiempo o la atención que quede libre</label><textarea class="lab-texto" id="simp-menos-4" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="simp-menos-5">Qué señal me va a decir que conviene frenar o ajustar</label><textarea class="lab-texto" id="simp-menos-5" rows="2" placeholder="Si me aísla, si me angustia, si me hace sentir peor…"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="simp-menos-6">Cómo voy a ver el resultado: qué anoto al final de cada día</label><input class="lab-campo" id="simp-menos-6" type="text" autocomplete="off"></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="culpa" aria-labelledby="t-culpa">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-culpa">¿Simplicidad o culpa y estatus?</h2>
+      <p class="lab-estacion__bajada">La misma acción puede tener motivos muy distintos. En cada escena, decidí si se parece más a una elección que te cuida o a una versión que pesa o presume.</p>
+      <div class="lab-tarjeta" data-lab-quiz="simp-version">
+        <p class="lab-tarjeta__titulo">¿Qué versión es?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones lab-quiz__opciones--columna" role="group" aria-label="Elegí una respuesta"></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente escena</button></div>
+      </div>
+    </section>
+    <section class="lab-estacion revelar" id="integrar" aria-labelledby="t-integrar">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-integrar">Integrar lo practicado</h2>
+      <p class="lab-estacion__bajada">Antes del plan, juntá lo que fuiste viendo.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="simp-integrar" data-lab-form-titulo="Lo que integro sobre la simplicidad" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="simp-integrar-1">Lo que más me pesaba y no lo había notado</label><textarea class="lab-texto" id="simp-integrar-1" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="simp-integrar-2">Lo que me da bienestar y quiero proteger</label><textarea class="lab-texto" id="simp-integrar-2" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="simp-integrar-3">Lo que aprendí de mi semana de «menos»</label><textarea class="lab-texto" id="simp-integrar-3" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="simp-integrar-4">La versión de simplicidad que no quiero hacer: la culpable, la de estatus o la que me aísla</label><textarea class="lab-texto" id="simp-integrar-4" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="simp-integrar-5">Un cambio chico y sostenible que sí me llevo</label><input class="lab-campo" id="simp-integrar-5" type="text" autocomplete="off"></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete-dias">
+      <p class="lab-estacion__num">06</p>
+      <h2 id="t-siete-dias">Plan de 7 días</h2>
+      <p class="lab-estacion__bajada">Una práctica por día, pensada para ir de a poco. Marcá las que vayas haciendo; queda guardado solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-plan="simplicidad">
+        <ol class="lab-plan">
+          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Mirar.</strong> Hacé el inventario de lo que te pesa en cosas, compromisos y pantallas.</span></label></li>
+          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Elegir.</strong> Elegí una sola cosa para reducir esta semana. Una.</span></label></li>
+          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Quitar.</strong> Sacá de a poco: un cajón, una notificación, un compromiso que podés devolver.</span></label></li>
+          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Registrar el hueco.</strong> Anotá qué hiciste con el tiempo o el espacio que quedó libre.</span></label></li>
+          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Bienestar.</strong> Dedicá un rato a algo del listado de lo que te da bienestar, sin gastar.</span></label></li>
+          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Ajustar.</strong> Revisá si el cambio te cuida o te exige de más. Si pesa, aflojalo.</span></label></li>
+          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Cerrar.</strong> Decidí qué se queda, qué vuelve a su lugar y qué probás la semana que viene. Si te cuesta mucho soltar, hablalo con un profesional.</span></label></li>
+        </ol>
+        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
+        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+      </div>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">07</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas habituales sobre la simplicidad voluntaria y el minimalismo. ¿Mito o verdad?</p>
+      <div class="lab-tarjeta" data-lab-quiz="simp-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Estos ejercicios ayudan a ordenar prioridades, pero no reemplazan una consulta. Si te cuesta mucho desprenderte de objetos o te angustia hacerlo, si acumulás de un modo que te invade la casa, o si querés reducir tanto que te aislás o dejás de comer o descansar, vale la pena consultar. Si sentís desesperanza o pensamientos de hacerte daño, mirá <a href="/ayuda-urgente/">ayuda urgente</a> o llamá al Centro de Asistencia al Suicida, 135 (CABA y GBA) o 0800-345-1435 (todo el país). También podés <a href="/contacto/">escribirme</a>. Para seguir: <a href="/recursos/pantallas-y-redes-sociales/">pantallas y redes sociales</a>, <a href="/recursos/ikigai/">ikigai</a> y <a href="/recursos/seneca/">Séneca</a>.</p>
+    </aside>
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Thoreau, H. D. (1854). <em>Walden; or, Life in the Woods</em>. Ticknor and Fields.</li>
+        <li>Elgin, D. (1981). <em>Voluntary Simplicity</em>. William Morrow.</li>
+        <li>Kasser, T. (2002). <em>The High Price of Materialism</em>. MIT Press.</li>
+        <li>Kasser, T. y Ryan, R. M. (1993). «A dark side of the American dream: Correlates of financial success as a central life aspiration». <em>Journal of Personality and Social Psychology</em>, 65(2), 410-422.</li>
+        <li>Iyengar, S. S. y Lepper, M. R. (2000). «When choice is demotivating». <em>Journal of Personality and Social Psychology</em>, 79(6), 995-1006.</li>
+        <li>Séneca. <em>Cartas a Lucilio</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

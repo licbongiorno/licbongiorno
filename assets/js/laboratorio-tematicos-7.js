@@ -3,6 +3,42 @@
 (function () {
   "use strict";
   var LAB = window.LAB;
+  var OPS_SIMP = ["Simplicidad que cuida", "Culpa o estatus"];
+  LAB.quiz("simp-version", [
+    {"sinComillas": true, "t": "Se da cuenta de que mira el celular de noche sin querer y le roba sueño, así que lo deja cargando en la cocina y lee un rato antes de dormir.", "ops": OPS_SIMP, "r": 0, "e": "Es un cambio chico, elegido por una razón propia: dormir mejor. Responde a lo que le pesa, sin exigencia de más."},
+    {"sinComillas": true, "t": "Tira casi todo lo que tiene, se siente mal por cada compra que hizo y se promete no volver a gastar en nada que no sea «necesario».", "ops": OPS_SIMP, "r": 1, "e": "Hay culpa y una regla rígida. La simplicidad voluntaria no pide castigarse, y una norma estricta suele volverse otra exigencia."},
+    {"sinComillas": true, "t": "Compra muebles caros de diseño y limpia su casa de objetos para publicar fotos de lo poco que tiene.", "ops": OPS_SIMP, "r": 1, "e": "Es la versión de estatus: el minimalismo como imagen, que sigue girando alrededor de la mirada de los demás y del consumo."},
+    {"sinComillas": true, "t": "Renuncia a un grupo de mensajes del trabajo que le llegaba a toda hora y avisa que responderá en horario laboral.", "ops": OPS_SIMP, "r": 0, "e": "Recorta un compromiso que le pesaba más de lo que le daba, de modo claro y sin romper vínculos."},
+    {"sinComillas": true, "t": "Se queda con pocas cosas porque no le alcanza la plata para más, y siente que eso es una carencia, no una elección.", "ops": OPS_SIMP, "r": 1, "e": "Cuando falta lo esencial, no se trata de simplicidad voluntaria: se trata de una carencia. Pedir que alguien «se conforme» con menos desconoce esa diferencia."},
+    {"sinComillas": true, "t": "Elige dejar una actividad que hacía por compromiso, y usa ese tiempo para ver a su familia, algo que sí le da bienestar.", "ops": OPS_SIMP, "r": 0, "e": "Suelta algo para ganar algo que valora, que es lo que distingue la simplicidad de la mera renuncia."}
+  ]);
+  LAB.quiz("simp-mitos", [
+    {"t": "La simplicidad voluntaria consiste en tener la menor cantidad de cosas posible.", "r": "a", "e": "No se mide por cantidad. Se trata de ajustar lo que tenés y hacés a lo que valorás, que puede incluir muchas cosas si te aportan."},
+    {"t": "La idea de vivir con menos tiene antecedentes en la filosofía antigua, como el estoicismo.", "r": "b", "e": "Séneca, por ejemplo, escribió sobre la riqueza que pesa y el valor de contentarse con poco, aunque era un hombre rico y esa tensión se le ha señalado."},
+    {"t": "Hay estudios que asocian poner el foco en los bienes y el estatus con menor bienestar.", "r": "b", "e": "Trabajos de Kasser y Ryan, entre otros, encontraron esa asociación en promedio. Son estudios correlacionales, así que no prueban que el materialismo cause por sí solo el malestar."},
+    {"t": "Ordenar tu casa y reducir tus compromisos te hace más feliz de forma garantizada.", "r": "a", "e": "No hay garantía. Para algunas personas ayuda mucho y para otras es indiferente. Conviene probar de a poco y mirar el resultado en la propia vida."},
+    {"t": "Tener menos opciones siempre es mejor.", "r": "a", "e": "Un estudio famoso (Iyengar y Lepper, 2000) mostró que demasiadas opciones pueden paralizar, pero réplicas posteriores encontraron efectos más matizados y dependientes del contexto."},
+    {"t": "Todo el mundo puede elegir vivir con menos.", "r": "a", "e": "Quien no llega a cubrir lo esencial no está en condiciones de elegir. La simplicidad voluntaria parte de tener un margen para decidir."},
+    {"t": "Si desprenderte de cosas te genera una angustia muy grande, conviene consultar.", "r": "b", "e": "Una dificultad intensa para soltar objetos, con sufrimiento o invasión de la casa, merece la mirada de un profesional."}
+  ]);
+  var OPS_ABSURDO = ["Pregunta de sentido", "Señal para consultar"];
+  LAB.quiz("absurdo-distinguir", [
+    {"sinComillas": true, "t": "Un domingo a la tarde, mientras lava los platos, piensa «¿para qué todo esto?». Se le pasa al rato, llama a una amiga y sigue con su semana.", "ops": OPS_ABSURDO, "r": 0, "e": "Es una pregunta de sentido pasajera, de las que Camus describe: aparece en la rutina, se piensa, se conversa y se atraviesa. Conservar los vínculos y las ganas es buena señal."},
+    {"sinComillas": true, "t": "Desde hace varias semanas casi todos los días se siente vacío, no disfruta de nada que antes le gustaba, duerme mal y le cuesta levantarse.", "ops": OPS_ABSURDO, "r": 1, "e": "Esto se parece más a una depresión que a una pregunta filosófica: tristeza o vacío casi diario, pérdida de interés y cambios en el sueño durante semanas. Conviene consultar con un profesional."},
+    {"sinComillas": true, "t": "Después de una mudanza y un cambio de trabajo, se pregunta si lo que hace vale la pena, pero sigue con ganas de cocinar, de salir con amigos y de proyectar.", "ops": OPS_ABSURDO, "r": 0, "e": "Los cambios grandes suelen abrir preguntas de sentido. Que sigan las ganas y los vínculos indica que es una pregunta para pensar, no un malestar que paraliza."},
+    {"sinComillas": true, "t": "Dice que nada va a cambiar, que no tiene salida y que los demás estarían mejor sin él.", "ops": OPS_ABSURDO, "r": 1, "e": "La desesperanza y la idea de ser una carga son señales para pedir ayuda cuanto antes, hablando con alguien de confianza o con un profesional. En /ayuda-urgente/ hay líneas de atención."},
+    {"sinComillas": true, "t": "Se dio cuenta de que lleva diez años en un trabajo que repite todos los días y se pregunta si eso es lo que quiere. Lo conversa con su pareja y empieza a explorar opciones.", "ops": OPS_ABSURDO, "r": 0, "e": "Es una pregunta de sentido que lleva a mirar la propia vida y actuar. Camus no ofrece una receta, pero invita a no huir de la pregunta."},
+    {"sinComillas": true, "t": "Hace un mes que no tiene ganas de ver a nadie, dejó de comer con regularidad, llora sin motivo y siente que nada importa.", "ops": OPS_ABSURDO, "r": 1, "e": "Hay aislamiento, cambios en la comida y el ánimo, y una sensación de que nada importa sostenida en el tiempo. Es un cuadro que merece una consulta, sin esperar a que pase solo."}
+  ]);
+  LAB.quiz("absurdo-mitos", [
+    {"t": "Camus escribió El mito de Sísifo para justificar que la vida no vale la pena.", "r": "a", "e": "Es al revés: parte de una pregunta dura sobre si vale la pena vivir y concluye a favor de la vida, vivida con lucidez y sin falsos consuelos."},
+    {"t": "Para Camus, el absurdo nace del choque entre nuestra necesidad de sentido y el silencio del mundo.", "r": "b", "e": "Es su definición central en El mito de Sísifo (1942): el absurdo no está solo en la persona ni solo en el mundo, sino en el encuentro entre ambos."},
+    {"t": "Sentir que la vida es absurda es lo mismo que tener depresión.", "r": "a", "e": "Se parecen desde adentro, pero no son lo mismo. La depresión es un cuadro de salud, con síntomas sostenidos y desesperanza, que se trata. La pregunta de sentido puede convivir con ganas de vivir."},
+    {"t": "Camus se consideraba existencialista.", "r": "a", "e": "Lo rechazó explícitamente en varias ocasiones, aunque suele asociárselo con Sartre y el existencialismo. Prefería hablar de absurdo y de rebelión."},
+    {"t": "«Hay que imaginar a Sísifo feliz» significa que la tarea repetida es placentera.", "r": "a", "e": "Camus quiere decir que la lucha misma puede llenar una vida, y que Sísifo es superior a su destino porque lo mira de frente. No dice que la roca sea agradable."},
+    {"t": "En El hombre rebelde, Camus propone que decir «no» a lo que daña implica decir «sí» a algo que vale.", "r": "b", "e": "Para él la rebelión afirma un valor compartido, y por eso une a las personas en lugar de aislarlas."},
+    {"t": "Si una pregunta de sentido te angustia mucho y dura semanas, alcanza con leer más filosofía.", "r": "a", "e": "Si el malestar es intenso o sostenido, lo indicado es consultar a un profesional. La filosofía puede acompañar, pero no reemplaza la atención en salud."}
+  ]);
   var OPS_KUME = ["Personal (cuerpo, descanso, ánimo)", "Comunitario (familia, vecinos, grupos)", "Con el lugar y la naturaleza"];
   LAB.quiz("kume-ambitos", [
     {"sinComillas": true, "t": "Duerme mal desde hace meses, come a cualquier hora y no tiene un momento de pausa. Sus vínculos y su barrio andan bien.", "ops": OPS_KUME, "r": 0, "e": "El ámbito más comprometido es el personal: el cuerpo y el descanso. Cuando se sostiene mucho tiempo, también empieza a afectar los otros ámbitos."},
