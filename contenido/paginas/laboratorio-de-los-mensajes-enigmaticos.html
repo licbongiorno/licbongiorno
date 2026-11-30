@@ -1,0 +1,183 @@
+<!--{
+  "ruta": "/laboratorio-de-los-mensajes-enigmaticos/",
+  "titulo": "Laboratorio de mensajes enigmáticos: Laplanche y Balint",
+  "descripcion": "Ejercicios para evocar frases y gestos de la infancia que quedaron como enigmas, distinguir hipótesis de certeza, registrar sin forzar y un plan de 7 días",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Mensajes enigmáticos",
+      "/laboratorio-de-los-mensajes-enigmaticos/"
+    ]
+  ],
+  "antetitulo": "Laboratorio",
+  "h1": "Laboratorio de los <em>mensajes enigmáticos</em>",
+  "bajada": "Una frase, una mirada, un silencio de cuando eras chico o chica que todavía te deja preguntando «¿qué habrá querido decir?». Ejercicios para mirarlos con cuidado, sin apurarte a cerrarlos.",
+  "respuesta": "El laboratorio de los mensajes enigmáticos ofrece ejercicios inspirados en Jean Laplanche y Michael Balint: un álbum de frases y gestos de la infancia que quedaron como enigmas, una estación sobre cómo resuenan hoy, un quiz para distinguir hipótesis de certeza, un ejercicio para formular varias lecturas posibles, un registro opcional de la «falta básica» y un plan de 7 días. Son ideas de la tradición psicoanalítica, no un tratamiento: no reemplazan un análisis.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-tematicos-7.js",
+    "escenas.js"
+  ],
+  "wa_tema": "el laboratorio de los mensajes enigmáticos",
+  "articulos": ["jean-laplanche", "michael-balint", "sigmund-freud", "que-es-el-psicoanalisis", "donald-winnicott"]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>«Esto te lo digo por tu bien.» «Ya vas a entender cuando seas grande.» Un suspiro antes de contestar, una puerta que se cierra despacio, un «después hablamos» que nunca llegó. Muchas personas guardan alguna frase o algún gesto de la infancia que no terminan de descifrar. No es que se hayan olvidado: se acuerdan perfecto, y justamente por eso siguen preguntándose <strong>qué quiso decir</strong>.</p>
+        <p>El psicoanalista francés Jean Laplanche (1924-2012) puso ese enigma en el centro de su teoría. Propuso que el adulto que cuida a un niño le comunica siempre más de lo que sabe que comunica: detrás de lo que dice hay deseos, preocupaciones y una historia propia que el mismo adulto no domina del todo. A esos mensajes cargados de algo que ni quien los emite entiende los llamó <strong>mensajes enigmáticos</strong> (<em>Nuevos fundamentos para el psicoanálisis</em>, 1987). El niño no tiene todavía las herramientas para descifrarlos: los traduce como puede, y lo que no logra traducir queda dando vueltas. Para Laplanche no se trata de maltrato ni de culpables: es una condición de toda crianza.</p>
+        <p>Michael Balint (1896-1970) aporta otra mirada, más sobre lo que las palabras no alcanzan. En <em>La falta básica</em> (1968) describió, en algunos pacientes, una vivencia muy temprana de que algo falló entre lo que se necesitaba y lo que se recibió, y notó que ahí las palabras suelen quedarse cortas. De ahí la última estación: un registro opcional, que se puede dejar en blanco, para lo que todavía no tiene palabras.</p>
+        <p>Una advertencia sobre el método: recordar es <em>reconstruir</em>, no reproducir una grabación (Bartlett, 1932), y Freud mismo planteó que una interpretación es una conjetura que espera confirmación o rechazo (<em>Construcciones en el análisis</em>, 1937). Por eso este laboratorio trabaja con <strong>hipótesis</strong> y no con certezas. Es un espacio de reflexión inspirado en esos autores, no un análisis ni un tratamiento.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Despacio.</strong> Podés frenar cuando quieras; nada se completa por obligación.</li>
+        <li><strong>Sin registro.</strong> Lo que escribas queda en tu dispositivo.</li>
+        <li><strong>Con hipótesis.</strong> Una lectura posible no es una verdad cerrada.</li>
+      </ul>
+    </div>
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#album">El álbum de enigmas</a>
+      <a href="#resonancias">Cómo resuena hoy</a>
+      <a href="#quiz">¿Hipótesis o certeza?</a>
+      <a href="#lecturas">Varias lecturas posibles</a>
+      <a href="#falta">Lo que no tiene palabras</a>
+      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="album" aria-labelledby="t-album">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-album">El álbum de frases y gestos que quedaron como enigmas</h2>
+      <p class="lab-estacion__bajada">Empezá por lo más liviano. Elegí una frase, un gesto o un silencio que recuerdes con nitidez y que nunca terminaste de entender. Conviene arrancar por uno que no sea de lo más doloroso: el laboratorio no te pide ir a lo más difícil.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="enigma-album" data-lab-form-titulo="Mi álbum de enigmas" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="enigma-album-1">La frase, el gesto o el silencio, tal como lo recuerdo</label><textarea class="lab-texto" id="enigma-album-1" rows="2" placeholder="«Hacelo vos, total nadie te va a ayudar»; la mirada de mi tío cuando entraba al comedor…"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="enigma-album-2">Quién lo dijo o lo hizo, y cuántos años tenía yo (aproximadamente)</label><input class="lab-campo" id="enigma-album-2" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="enigma-album-3">En qué situación pasó, si me acuerdo</label><textarea class="lab-texto" id="enigma-album-3" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="enigma-album-4">Lo que sentí en ese momento, aunque no lo pudiera nombrar</label><textarea class="lab-texto" id="enigma-album-4" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="enigma-album-5">La pregunta que me quedó: «¿qué quiso decir?»</label><input class="lab-campo" id="enigma-album-5" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="enigma-album-6">Qué dato me falta para entenderlo (algo que no sé de esa persona o de ese momento)</label><textarea class="lab-texto" id="enigma-album-6" rows="2"></textarea></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+
+    <section class="lab-estacion revelar" id="resonancias" aria-labelledby="t-resonancias">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-resonancias">Cómo sigue resonando hoy</h2>
+      <p class="lab-estacion__bajada">Laplanche pensaba que lo que no se pudo traducir no desaparece: puede volver como una frase que se escucha en la propia cabeza, una reacción desproporcionada o una incomodidad que no se sabe de dónde viene. Esta estación no busca causas: solo registra dónde aparece hoy, con curiosidad.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="enigma-resonancias" data-lab-form-titulo="Cómo resuena hoy mi enigma" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="enigma-resonancias-1">El enigma que elegí (en pocas palabras)</label><input class="lab-campo" id="enigma-resonancias-1" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="enigma-resonancias-2">Situaciones de hoy en las que a veces me vuelve a la cabeza, o en las que reacciono de una manera que me sorprende</label><textarea class="lab-texto" id="enigma-resonancias-2" rows="2" placeholder="Cuando me piden algo sin explicarme, cuando alguien se queda callado…"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="enigma-resonancias-3">Qué palabras me digo a mí mismo o a mí misma en esos momentos, y de quién suenan</label><textarea class="lab-texto" id="enigma-resonancias-3" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="enigma-resonancias-4">Algo que hago para arreglármelas con eso (una costumbre, una defensa, un modo de evitar)</label><textarea class="lab-texto" id="enigma-resonancias-4" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="enigma-resonancias-5">Algo de lo que hago hoy que me sirve, aunque haya nacido de ahí</label><textarea class="lab-texto" id="enigma-resonancias-5" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="enigma-resonancias-6">Qué cambia en mi cuerpo cuando lo recuerdo (si prefiero no registrar esto, lo dejo en blanco)</label><input class="lab-campo" id="enigma-resonancias-6" type="text" autocomplete="off"></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+
+    <section class="lab-estacion revelar" id="quiz" aria-labelledby="t-quiz">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-quiz">¿Hipótesis, certeza o algo para llevar acompañado?</h2>
+      <p class="lab-estacion__bajada">Entre recordar un enigma y cerrar su significado hay un camino largo. En cada escena, elegí cómo conviene tomar lo que la persona cuenta. A veces se mezclan; el quiz propone la lectura más razonable.</p>
+      <div class="lab-tarjeta" data-lab-quiz="enigma-certeza">
+        <p class="lab-tarjeta__titulo">¿Cómo conviene tomar esto?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones lab-quiz__opciones--columna" role="group" aria-label="Elegí una respuesta"></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente escena</button></div>
+      </div>
+    </section>
+
+    <section class="lab-estacion revelar" id="lecturas" aria-labelledby="t-lecturas">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-lecturas">Interpretación propia y certeza: varias lecturas posibles</h2>
+      <p class="lab-estacion__bajada">Una interpretación propia es valiosa como punto de partida, pero se vuelve engañosa cuando se cierra demasiado rápido. Este ejercicio te pide algo contraintuitivo: escribir más de una lectura del mismo enigma y anotar qué evidencia tendría cada una.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="enigma-lecturas" data-lab-form-titulo="Mis lecturas posibles" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="enigma-lecturas-1">El enigma, en una línea</label><input class="lab-campo" id="enigma-lecturas-1" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="enigma-lecturas-2">Primera lectura (la que se me ocurre enseguida)</label><textarea class="lab-texto" id="enigma-lecturas-2" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="enigma-lecturas-3">Segunda lectura: qué pudo estar pasándole a esa persona en ese momento</label><textarea class="lab-texto" id="enigma-lecturas-3" rows="2" placeholder="Estaba cansada, tenía miedo, repetía lo que le habían dicho a ella…"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="enigma-lecturas-4">Tercera lectura: una que me parezca poco probable, solo para ver qué pasa</label><textarea class="lab-texto" id="enigma-lecturas-4" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="enigma-lecturas-5">Qué datos o qué personas podrían ayudarme a contrastar (alguien que conoció a esa persona, un álbum de fotos, una conversación)</label><textarea class="lab-texto" id="enigma-lecturas-5" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="enigma-lecturas-6">Con cuál me quedo por ahora, escrita como «puede ser que…» y no como «es que…»</label><input class="lab-campo" id="enigma-lecturas-6" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="enigma-lecturas-7">Qué sensación tengo de certeza: de 0 a 10, y qué la sostiene</label><input class="lab-campo" id="enigma-lecturas-7" type="text" autocomplete="off"></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+
+    <section class="lab-estacion revelar" id="falta" aria-labelledby="t-falta">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-falta">Lo que no tiene palabras: un registro opcional</h2>
+      <p class="lab-estacion__bajada">Balint observó que hay vivencias muy tempranas para las que las palabras no alcanzan, y que forzarlas puede ser inútil o dañino. Este registro es opcional: si algo no se deja decir, no lo digas. Podés anotar una sensación, un color, una imagen, o dejar todo en blanco y guardarlo igual. Nada acá es una prueba de que «te falte» algo.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="enigma-falta" data-lab-form-titulo="Lo que todavía no tiene palabras" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="enigma-falta-1">¿Hay algo que se siente más que se piensa, algo que no logro decir? Si no, lo dejo en blanco</label><textarea class="lab-texto" id="enigma-falta-1" rows="2" placeholder="No hace falta que tenga sentido"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="enigma-falta-2">Si tuviera forma, color, temperatura o peso, sería…</label><input class="lab-campo" id="enigma-falta-2" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="enigma-falta-3">Qué suele ayudarme cuando aparece (música, caminar, una persona, un objeto, silencio)</label><textarea class="lab-texto" id="enigma-falta-3" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="enigma-falta-4">Con quién me sentiría cómodo o cómoda en una conversación sobre esto, aunque no la haya tenido</label><input class="lab-campo" id="enigma-falta-4" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="enigma-falta-5">Hasta dónde quiero llegar hoy, y dónde frenar</label><input class="lab-campo" id="enigma-falta-5" type="text" autocomplete="off"></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+      <p class="lab-nota">Si al hacer este ejercicio aparecen recuerdos muy dolorosos o imágenes intrusivas, frená. No hace falta seguir ni «llegar al fondo». Conviene abordarlos acompañado o acompañada por un profesional.</p>
+    </section>
+
+    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete-dias">
+      <p class="lab-estacion__num">06</p>
+      <h2 id="t-siete-dias">Plan de 7 días</h2>
+      <p class="lab-estacion__bajada">Una práctica por día, a tu ritmo. Marcá las que vayas haciendo; queda guardado solo en este navegador. Si un día no hace falta o no podés, saltalo sin culpa.</p>
+      <div class="lab-tarjeta" data-lab-plan="enigma">
+        <ol class="lab-plan">
+          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Elegir.</strong> Anotá un enigma de la infancia, el más liviano que tengas, sin explicarlo todavía.</span></label></li>
+          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Precisar.</strong> Escribí qué recordás exactamente y qué no sabés. Marcá lo que estás completando por inferencia.</span></label></li>
+          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Notar hoy.</strong> Registrá una situación del día en la que aparezca ese eco: una frase en tu cabeza, un malestar chico, una reacción.</span></label></li>
+          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Otra lectura.</strong> Escribí al menos dos explicaciones posibles de lo que quiso decir esa persona, incluida una que no te favorezca ni te condene.</span></label></li>
+          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Contrastar.</strong> Si es seguro y querés, preguntale a alguien de la familia o de confianza cómo recuerda esa época. Si no es seguro, saltalo.</span></label></li>
+          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Algo sin palabras.</strong> Dedicá diez minutos a dibujar, caminar o escuchar música con eso en mente, sin ponerle título.</span></label></li>
+          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Cerrar el ciclo.</strong> Decidí qué te llevás: una hipótesis, una pregunta abierta, y si hace falta, a quién se lo vas a contar.</span></label></li>
+        </ol>
+        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
+        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+      </div>
+    </section>
+
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">07</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas habituales sobre los recuerdos de infancia, la interpretación y lo que no se puede decir. ¿Mito o verdad?</p>
+      <div class="lab-tarjeta" data-lab-quiz="enigma-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Este laboratorio se inspira en ideas de Laplanche y de Balint, pero no reemplaza un análisis ni una psicoterapia: interpretar solo la propia infancia tiene límites, y lo que más cuesta ver suele ser lo que más nos protege de verlo. Si al hacer los ejercicios aparecen recuerdos traumáticos, imágenes que te desbordan o un malestar que no cede, frená y conviene trabajarlos acompañado o acompañada por un profesional. Ante una urgencia, llamá al 911. Si querés conversarlo, podés <a href="/contacto/">escribirme</a>. Para seguir: el artículo sobre <a href="/recursos/michael-balint/">Michael Balint</a>, <a href="/recursos/sigmund-freud/">Sigmund Freud</a>, <a href="/recursos/que-es-el-psicoanalisis/">qué es el psicoanálisis</a> y <a href="/recursos/donald-winnicott/">Donald Winnicott</a>, y el <a href="/laboratorio-recorrido-psicoanalitico/">recorrido psicoanalítico</a>.</p>
+    </aside>
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Laplanche, J. (1987). <em>Nouveaux fondements pour la psychanalyse</em>. Presses Universitaires de France (en español: <em>Nuevos fundamentos para el psicoanálisis</em>).</li>
+        <li>Laplanche, J. (1999). <em>Essays on Otherness</em> (J. Fletcher, ed.). Routledge.</li>
+        <li>Laplanche, J. y Pontalis, J.-B. (1967). <em>Vocabulaire de la psychanalyse</em>. Presses Universitaires de France.</li>
+        <li>Balint, M. (1968). <em>The Basic Fault: Therapeutic Aspects of Regression</em>. Tavistock.</li>
+        <li>Freud, S. (1937). «Construcciones en el análisis». En <em>Obras completas</em>.</li>
+        <li>Bartlett, F. C. (1932). <em>Remembering: A Study in Experimental and Social Psychology</em>. Cambridge University Press.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}
