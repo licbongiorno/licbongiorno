@@ -1,7 +1,7 @@
 ---
 titulo: Mapa de la psicología francesa: de Pinel y Charcot a Lacan y Dolto
 titulo_seo: Psicología francesa: un mapa de Pinel a Lacan
-descripcion: Un mapa de la psicología francesa: Pinel y Esquirol, Charcot y Janet, Binet, Lacan, Dolto, Piaget como vecino, Laplanche, Green y la psiquiatría institucional.
+descripcion: Un mapa de la psicología francesa: Pinel, Esquirol, Charcot, Janet, Binet, Lacan, Dolto, Laplanche, Green, Piaget (vecino), psiquiatría institucional.
 resumen: Del asilo de la Revolución al psicoanálisis lacaniano, pasando por la histeria de la Salpêtrière y la escala de Binet. Un mapa para ordenar una tradición muy ligada al lenguaje, a la clínica y a la discusión pública, con sus aportes y sus límites.
 categoria: Historia de la psicología
 palabras_clave: psicología francesa, Pinel, Esquirol, Charcot, Janet, Binet, Lacan, Dolto, Piaget, Laplanche, Green, psicoterapia institucional, psiquiatría de sector
