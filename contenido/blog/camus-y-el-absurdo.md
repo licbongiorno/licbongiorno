@@ -1,7 +1,7 @@
 ---
 titulo: Camus y el absurdo: vivir sin garantías de sentido
 titulo_seo: Camus y el absurdo: El mito de Sísifo explicado
-descripcion: Qué dice Camus en El mito de Sísifo: el absurdo, la rebelión y «hay que imaginarse a Sísifo feliz». Su distancia con Sartre y qué dice la psicología del sentido.
+descripcion: Qué dice Camus en El mito de Sísifo: el absurdo, la rebelión y «hay que imaginarse a Sísifo feliz». Su distancia con Sartre y el sentido de la vida.
 resumen: Un filósofo y escritor que partió de una pregunta incómoda sobre el valor de vivir y respondió con la rebelión, no con la resignación. Qué propuso, en qué se separó de Sartre y qué se sabe del sentido de la vida.
 categoria: Historia de la psicología
 palabras_clave: Camus, El mito de Sísifo, absurdo, rebelión, Sísifo feliz, existencialismo, Sartre, sentido de la vida, El hombre rebelde, filosofía y psicología, historia de la psicología
@@ -19,7 +19,7 @@ revision: 2026-11-30
 
 Este texto habla de una pregunta filosófica y no de una situación personal. Pensar sobre el sentido de la vida es distinto de estar atravesando un sufrimiento que lleva a querer dejar de vivir. Si te pasa lo segundo, no es un problema para resolver con argumentos y en soledad: hay ayuda, y recibirla funciona.
 
-> **Si estás mal, hablá con alguien hoy.** Si tenés pensamientos de hacerte daño o de no querer seguir, mirá [ayuda urgente](/ayuda-urgente/) o llamá al Centro de Asistencia al Suicida, 135 (CABA y GBA) o 0800-345-1435 (todo el país). Si hay un peligro inmediato, llamá al 911.
+**Si estás mal, hablá con alguien hoy.** Si tenés pensamientos de hacerte daño o de no querer seguir, mirá [ayuda urgente](/ayuda-urgente/) o llamá al Centro de Asistencia al Suicida, 135 (CABA y GBA) o 0800-345-1435 (todo el país). Si hay un peligro inmediato, llamá al 911.
 
 ## Quién fue
 

@@ -1,7 +1,7 @@
 ---
 titulo: Hermenéutica y sentido: el arte de interpretar una vida
 titulo_seo: Hermenéutica y sentido: qué es y su uso en terapia
-descripcion: Qué es la hermenéutica: Schleiermacher, Dilthey, Gadamer y Ricoeur, la identidad narrativa y la sospecha, y qué aportó a la psicoterapia y a la terapia narrativa.
+descripcion: Qué es la hermenéutica: Schleiermacher, Dilthey, Gadamer y Ricoeur, la identidad narrativa y la sospecha, y su uso en psicoterapia.
 resumen: De la interpretación de textos a la interpretación de vidas. Cuatro autores, la diferencia entre comprender y explicar, y qué dejó la hermenéutica en la psicoterapia.
 categoria: Historia de la psicología
 palabras_clave: hermenéutica, Schleiermacher, Dilthey, comprender y explicar, Gadamer, Verdad y método, Ricoeur, identidad narrativa, hermenéutica de la sospecha, terapia narrativa, historia de la psicología

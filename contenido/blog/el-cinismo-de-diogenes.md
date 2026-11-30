@@ -1,7 +1,7 @@
 ---
 titulo: El cinismo de Diógenes: vivir según la naturaleza
 titulo_seo: Cinismo de Diógenes: autarquía, parresía y anaideia
-descripcion: Qué propuso el cinismo griego: Antístenes, Diógenes, Crates e Hiparquia, la autarquía y la parresía. Su vínculo con el estoicismo y el «síndrome de Diógenes».
+descripcion: Qué propuso el cinismo griego: Antístenes, Diógenes, Crates e Hiparquia, autarquía y parresía. Su vínculo con el estoicismo y el «síndrome de Diógenes».
 resumen: Los cínicos griegos hicieron de la vida cotidiana su escuela: poco equipaje, franqueza y desprecio por la apariencia. Qué dejaron, qué se discute y qué no tiene que ver con el síndrome que lleva su nombre.
 categoria: Historia de la psicología
 palabras_clave: cinismo, Diógenes de Sinope, Antístenes, Crates, Hiparquia, autarquía, parresía, anaideia, estoicismo, síndrome de Diógenes, historia de la psicología
@@ -79,5 +79,5 @@ Casi nada. El filósofo vivía con muy poco por elección; el nombre se aplicó 
 ## Para seguir leyendo
 
 - Diógenes Laercio. *Vidas de los filósofos ilustres*, libro VI.
-- Foucault, M. (2009). *El coraje de la verdad* (curso en el Collège de France, 1984).
+- Foucault, M. *Le courage de la vérité* (curso en el Collège de France, 1984; publicado en 2009).
 - Clark, A. N. G., Mankikar, G. D. y Gray, I. (1975). Diogenes syndrome: a clinical study of gross neglect in old age. *The Lancet*, 305(7903), 366-368.
