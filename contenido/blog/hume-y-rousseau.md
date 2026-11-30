@@ -85,7 +85,7 @@ Si sentís un malestar persistente, consultá con un profesional. Ante riesgo pa
 
 ## Para seguir
 
-Ubicá a ambos en el [glosario de la psicología occidental](/glosario-de-la-psicologia-occidental/). La serie viene de [Montaigne y Pascal](/recursos/montaigne-y-pascal/) y se conecta con [John Locke](/recursos/john-locke/) y [Immanuel Kant](/recursos/immanuel-kant/), que respondieron a Hume y a Rousseau.
+Ubicá a ambos en el [glosario de la psicología occidental](/glosario-de-la-psicologia-occidental/). La serie viene de [Montaigne y Pascal](/recursos/montaigne-y-pascal/) y se conecta con [John Locke](/recursos/john-locke/), de quien Hume heredó la asociación de ideas, y con [Immanuel Kant](/recursos/immanuel-kant/), que respondió a Hume.
 
 ## Preguntas frecuentes
 
