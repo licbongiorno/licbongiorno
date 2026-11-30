@@ -1,7 +1,7 @@
 ---
 titulo: La filosofía del diálogo: Rosenzweig, Ebner, Buber y Marcel
 titulo_seo: Filosofía del diálogo: Rosenzweig, Ebner, Buber, Marcel
-descripcion: Qué fue la filosofía del diálogo de los años veinte: Rosenzweig, Ebner, Buber, Rosenstock-Huessy y Marcel, su huella en Levinas y Bajtín, y en qué difieren.
+descripcion: La filosofía del diálogo de los años veinte: Rosenzweig, Ebner, Buber y Marcel, su huella en Levinas y Bajtín, y en qué difieren.
 resumen: En los años veinte, varios pensadores europeos propusieron que el yo no existe antes de la relación sino a partir de ella. Qué tienen en común, en qué se separan y qué le dejaron a la psicología.
 categoria: Historia de la psicología
 palabras_clave: filosofía del diálogo, Franz Rosenzweig, Ferdinand Ebner, Martin Buber, Eugen Rosenstock-Huessy, Gabriel Marcel, Emmanuel Levinas, Mijaíl Bajtín, Yo y tú, historia de la psicología

@@ -1,7 +1,7 @@
 ---
 titulo: Yo-Tú y Yo-Ello: las dos palabras básicas de Buber
 titulo_seo: Yo-Tú y Yo-Ello: qué son y cómo verlos hoy
-descripcion: Qué son las dos palabras básicas de Yo y tú (1923) de Buber, el «entre», por qué el Yo-Ello no es malo y qué dice la investigación sobre presencia y respuesta.
+descripcion: Qué son las dos palabras básicas de Yo y tú (1923), el «entre», por qué el Yo-Ello no es malo y qué dice la investigación sobre presencia.
 resumen: Buber distinguió dos modos de estar con el mundo y con los otros. Una guía con ejemplos de pareja, trabajo y pantallas, y con lo poco y lo mucho que la psicología puede decir al respecto.
 categoria: Psicología contemporánea
 palabras_clave: Yo-Tú, Yo-Ello, Martin Buber, Ich und Du, el entre, Zwischenmenschliche, responsividad, Harry Reis, presencia, phubbing, pareja
