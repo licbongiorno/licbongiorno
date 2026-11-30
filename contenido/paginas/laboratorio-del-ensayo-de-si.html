@@ -1,0 +1,174 @@
+<!--{
+  "ruta": "/laboratorio-del-ensayo-de-si/",
+  "titulo": "Laboratorio del ensayo de sí: Montaigne y el yo que se cansa",
+  "descripcion": "Ensayá una contradicción tuya, mirá cómo cambia tu yo en un día, detectá la autoexplotación y probá una pausa elegida, con plan de 7 días.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Ensayo de sí",
+      "/laboratorio-del-ensayo-de-si/"
+    ]
+  ],
+  "antetitulo": "Laboratorio",
+  "h1": "Laboratorio del <em>ensayo de sí</em>",
+  "bajada": "Montaigne se tomó en serio una pregunta: «¿qué sé yo?». Ejercicios para ensayarte sin juzgarte, notar cuánto cambiás en un día y descubrir cuándo el «yo puedo» se volvió una exigencia que cansa.",
+  "respuesta": "El laboratorio del ensayo de sí propone ejercicios de reflexión inspirados en Michel de Montaigne y en Byung-Chul Han: escribir un ensayo breve sobre una contradicción propia, registrar cómo cambia el yo a lo largo de un día, un quiz de escenas para distinguir la autoexplotación (el «yo puedo» que cansa) del esfuerzo sano, una pausa de inactividad elegida y un plan de 7 días, más mitos y verdades. Son prácticas de autoobservación basadas en dos tradiciones filosóficas, no un tratamiento ni un diagnóstico.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-tematicos-7.js",
+    "escenas.js"
+  ],
+  "wa_tema": "el laboratorio del ensayo de sí",
+  "articulos": [
+    "byung-chul-han-la-sociedad-del-cansancio",
+    "burnout",
+    "escritura-expresiva"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Michel de Montaigne (1533-1592) llamó <em>Essais</em> a sus escritos, y la palabra quería decir, más o menos, «pruebas» o «tanteos»: no entregaba conclusiones, se ponía a prueba. Se lo suele asociar con la pregunta <strong>«¿qué sé yo?»</strong> (<em>Que sais-je?</em>), que mandó grabar en una medalla. Escribió sobre sí con una franqueza poco habitual para su época y notó algo que la psicología después estudió: no somos uno solo, cambiamos según el día, el humor y la compañía, y nos contradecimos sin que eso nos vuelva falsos.</p>
+        <p>Cuatro siglos más tarde, el filósofo surcoreano-alemán Byung-Chul Han describió en <em>La sociedad del cansancio</em> (2010) otro problema: una época que ya no nos manda «no debés», sino «sí, podés», y donde el empuje viene de adentro. Para Han, ese exceso de positividad puede convertir a cada uno en explotador y explotado de sí mismo, y el cansancio sería su rastro. Es una tesis filosófica y cultural, discutida, no un diagnóstico. La psicología estudia por otro camino el agotamiento laboral, por ejemplo con el concepto de burnout, y la OMS lo incluye en la CIE-11 como fenómeno ocupacional, no como enfermedad.</p>
+        <p>Este laboratorio junta las dos ideas en prácticas pequeñas: <strong>ensayarte</strong> con curiosidad en lugar de juzgarte, mirar cuánto cambia tu yo en un día, reconocer cuándo el «yo puedo» se volvió una orden y probar una pausa que no sirve para rendir mejor. Son ejercicios de reflexión; no tienen ensayos clínicos propios, y lo que se sabe de la escritura sobre uno mismo viene de otra línea de trabajo, la de James Pennebaker, que podés ver en el <a href="/laboratorio-de-escritura-expresiva/">laboratorio de escritura expresiva</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin sentencia.</strong> Se ensaya, no se falla ni se aprueba.</li>
+        <li><strong>Sin registro.</strong> Lo que escribas queda en tu dispositivo.</li>
+        <li><strong>Sin rendimiento.</strong> Si te encontrás optimizando el ejercicio, ya tenés material para el quiz.</li>
+      </ul>
+    </div>
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#ensayo">Mi ensayo: ¿qué sé yo?</a>
+      <a href="#dia">El yo a lo largo de un día</a>
+      <a href="#quiz">¿Autoexplotación?</a>
+      <a href="#pausa">La inactividad elegida</a>
+      <a href="#integrar">Integrar lo practicado</a>
+      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+    <section class="lab-estacion revelar" id="ensayo" aria-labelledby="t-ensayo">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-ensayo">Un ensayo breve sobre una contradicción mía</h2>
+      <p class="lab-estacion__bajada">Elegí algo en lo que te contradecís: querés y no querés, decís una cosa y hacés otra. Montaigne no la resolvía, la miraba desde varios lados. Escribí en unos diez minutos, como quien conversa, sin buscar una conclusión. Elegí una contradicción cotidiana, no un trauma ni una herida muy reciente.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="ensayo-contradiccion" data-lab-form-titulo="Mi ensayo sobre una contradicción" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="ens-contradiccion-1">Una contradicción mía, dicha en una frase</label><input class="lab-campo" id="ens-contradiccion-1" type="text" autocomplete="off" placeholder="Quiero descansar y no me permito parar"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="ens-contradiccion-2">¿Qué sé yo de ella? Lo que observo, sin explicar todavía</label><textarea class="lab-texto" id="ens-contradiccion-2" rows="2" placeholder="Cuándo aparece, con quién, qué hago justo antes…"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="ens-contradiccion-3">El lado que defiende cada parte, como si fueran dos voces</label><textarea class="lab-texto" id="ens-contradiccion-3" rows="2" placeholder="Una voz dice… la otra contesta…"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="ens-contradiccion-4">Un ejemplo concreto de esta semana</label><textarea class="lab-texto" id="ens-contradiccion-4" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="ens-contradiccion-5">Algo que no sé, o no estoy seguro de saber, sobre mí en este punto</label><textarea class="lab-texto" id="ens-contradiccion-5" rows="2" placeholder="¿Qué sé yo?"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="ens-contradiccion-6">Cómo cerraría el ensayo sin sentenciar nada: con una pregunta o con un «por ahora»</label><input class="lab-campo" id="ens-contradiccion-6" type="text" autocomplete="off"></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="dia" aria-labelledby="t-dia">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-dia">El yo a lo largo de un día</h2>
+      <p class="lab-estacion__bajada">Montaigne escribió que somos «de retazos». La psicología de la personalidad lo muestra de otra manera: William Fleeson (2001) pidió a personas que registraran varias veces por día cómo se comportaban, y vio que una misma persona recorre en pocos días buena parte del rango de rasgos como la extraversión o la amabilidad. Los rasgos describen tendencias, no una constante. Probá cuatro anotaciones breves a lo largo de un día, de a una por momento.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="ensayo-dia" data-lab-form-titulo="Cómo cambia mi yo en un día" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="ens-dia-1">Mañana: cómo estoy, qué quiero, cómo me hablo</label><textarea class="lab-texto" id="ens-dia-1" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="ens-dia-2">Mediodía: lo mismo</label><textarea class="lab-texto" id="ens-dia-2" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="ens-dia-3">Tarde: lo mismo</label><textarea class="lab-texto" id="ens-dia-3" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="ens-dia-4">Noche: lo mismo</label><textarea class="lab-texto" id="ens-dia-4" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="ens-dia-5">Qué cambió entre un momento y otro, y qué se mantuvo</label><textarea class="lab-texto" id="ens-dia-5" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="ens-dia-6">¿Cuál de esos «yo» suele decidir por los demás? ¿Con cuál me gustaría conversar más?</label><textarea class="lab-texto" id="ens-dia-6" rows="2"></textarea></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="quiz" aria-labelledby="t-quiz">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-quiz">El «yo puedo» que cansa: ¿autoexplotación?</h2>
+      <p class="lab-estacion__bajada">Para Han, en la sociedad del rendimiento el «yo puedo» sustituye al «tenés que» y la exigencia se vuelve propia. No toda ambición es autoexplotación, y no todo cansancio es filosófico. En cada escena, elegí la lectura más razonable; en la vida real se mezclan, y el quiz no diagnostica a nadie.</p>
+      <div class="lab-tarjeta" data-lab-quiz="ensayo-autoexplotacion">
+        <p class="lab-tarjeta__titulo">¿Qué se ve en esta escena?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones lab-quiz__opciones--columna" role="group" aria-label="Elegí una respuesta"></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente escena</button></div>
+      </div>
+    </section>
+    <section class="lab-estacion revelar" id="pausa" aria-labelledby="t-pausa">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-pausa">Un momento de inactividad elegida</h2>
+      <p class="lab-estacion__bajada">Han sostiene que una cultura que no soporta el aburrimiento ni la contemplación pierde algo; en el libro recupera un «cansancio fundamental» que no es el del rendimiento y abre un espacio. Es una idea filosófica. La práctica de acá es modesta: una pausa breve, elegida de antemano, sin pantalla ni objetivo, y que <strong>no sirve</strong> para rendir mejor después. Si la vivís como otra tarea, tomala como dato, no como fracaso.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="ensayo-pausa" data-lab-form-titulo="Mi pausa elegida" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="ens-pausa-1">Cuándo la voy a hacer (día, hora, lugar)</label><input class="lab-campo" id="ens-pausa-1" type="text" autocomplete="off" placeholder="Hoy a las 18, en el banco de la plaza"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="ens-pausa-2">Cuánto va a durar (algo alcanzable: 10, 15 minutos)</label><input class="lab-campo" id="ens-pausa-2" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="ens-pausa-3">Qué voy a dejar afuera: pantalla, lista, objetivo</label><textarea class="lab-texto" id="ens-pausa-3" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="ens-pausa-4">Qué aparece cuando no hago nada: pensamientos, impaciencia, culpa, alivio</label><textarea class="lab-texto" id="ens-pausa-4" rows="2" placeholder="Lo anoto después, no durante"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="ens-pausa-5">¿Qué voz me pidió que la convirtiera en algo útil?</label><input class="lab-campo" id="ens-pausa-5" type="text" autocomplete="off"></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="integrar" aria-labelledby="t-integrar">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-integrar">Integrar lo practicado</h2>
+      <p class="lab-estacion__bajada">Antes del plan, juntá lo que fuiste encontrando. No hace falta que cierre.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="ensayo-integrar" data-lab-form-titulo="Lo que integro de mi ensayo" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="ens-integrar-1">Una contradicción que ya no necesito resolver para vivir con ella</label><input class="lab-campo" id="ens-integrar-1" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="ens-integrar-2">Algo que descubrí del cambio de mi yo durante el día</label><textarea class="lab-texto" id="ens-integrar-2" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="ens-integrar-3">Una exigencia que me hago y que me gustaría revisar</label><textarea class="lab-texto" id="ens-integrar-3" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="ens-integrar-4">Una pausa o límite concreto que voy a sostener</label><input class="lab-campo" id="ens-integrar-4" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="ens-integrar-5">A quién le voy a contar lo que fui encontrando</label><input class="lab-campo" id="ens-integrar-5" type="text" autocomplete="off"></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete">
+      <p class="lab-estacion__num">06</p>
+      <h2 id="t-siete">Plan de 7 días</h2>
+      <p class="lab-estacion__bajada">Una práctica por día, de pocos minutos. Marcá las que vayas haciendo; queda guardado solo en este navegador. Si un día no podés, el plan espera.</p>
+      <div class="lab-tarjeta" data-lab-plan="ensayo">
+        <ol class="lab-plan">
+          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Tantear.</strong> Escribí diez minutos sobre una contradicción tuya, sin llegar a ninguna conclusión.</span></label></li>
+          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Cuatro yo.</strong> Anotá en cuatro momentos del día cómo estás y cómo te hablás.</span></label></li>
+          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Una voz.</strong> Elegí la voz que más manda en tu día y escribile una pregunta, no un reproche.</span></label></li>
+          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Tu «yo puedo».</strong> Anotá una cosa que hiciste hoy porque «podías» y no porque quisieras o debieras. ¿Qué pasaría si no la hacías?</span></label></li>
+          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Pausa elegida.</strong> Diez minutos sin pantalla y sin objetivo. Después, anotá qué apareció.</span></label></li>
+          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Un «no» chico.</strong> Decí que no, o «después», a algo de baja importancia que te pidieron o que te pediste.</span></label></li>
+          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Releer.</strong> Releé tu ensayo del día 1 y agregale un párrafo: qué sabés ahora que no sabías.</span></label></li>
+        </ol>
+        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
+        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+      </div>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">07</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas habituales sobre Montaigne, Han y el cansancio de rendir. ¿Mito o verdad?</p>
+      <div class="lab-tarjeta" data-lab-quiz="ensayo-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Estos ejercicios ayudan a mirarte con más curiosidad, pero no reemplazan una consulta. Un cansancio que no cede con el descanso, la pérdida de interés en casi todo, cambios fuertes en el sueño o el apetito, o la sensación de no poder más merecen una consulta profesional y no una pausa de diez minutos. Si sentís desesperanza o pensamientos de hacerte daño, mirá <a href="/ayuda-urgente/">ayuda urgente</a> o llamá al Centro de Asistencia al Suicida, 135 (CABA y GBA) o 0800-345-1435 (todo el país). Si querés pensar tu cansancio con acompañamiento, podés <a href="/contacto/">escribirme</a>. Para seguir: el artículo sobre <a href="/recursos/byung-chul-han-la-sociedad-del-cansancio/">Byung-Chul Han y la sociedad del cansancio</a>, el de <a href="/recursos/burnout/">burnout</a> y el de <a href="/recursos/escritura-expresiva/">escritura expresiva</a>.</p>
+    </aside>
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Montaigne, M. de (1580-1595). <em>Ensayos</em> (<em>Essais</em>). Hay varias ediciones en español.</li>
+        <li>Han, B.-C. (2010). <em>La sociedad del cansancio</em>. Herder (ed. española, 2012).</li>
+        <li>Fleeson, W. (2001). «Toward a structure- and process-integrated view of personality: Traits as density distributions of states». <em>Journal of Personality and Social Psychology</em>, 80(6), 1011-1027.</li>
+        <li>Maslach, C. y Leiter, M. P. (2016). «Understanding the burnout experience: recent research and its implications for psychiatry». <em>World Psychiatry</em>, 15(2), 103-111.</li>
+        <li>Pennebaker, J. W. y Smyth, J. M. (2016). <em>Opening Up by Writing It Down</em> (3.ª ed.). Guilford Press.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}
