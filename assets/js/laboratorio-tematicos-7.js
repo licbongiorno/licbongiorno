@@ -3,6 +3,24 @@
 (function () {
   "use strict";
   var LAB = window.LAB;
+  var OPS_INFLUENCIA = ["Conformidad con el grupo (Asch)", "Obediencia a una autoridad (Milgram)", "Sesgo endogrupal (Tajfel)"];
+  LAB.quiz("influencia-escenas", [
+    {"sinComillas": true, "t": "En una reunión, todos aprueban una propuesta que a Lucía le parece floja. Mira alrededor, ve que nadie objeta y termina diciendo que sí.", "ops": OPS_INFLUENCIA, "r": 0, "e": "Es conformidad: ajustar lo que uno dice a lo que dice el grupo. En los estudios de Asch (1956) pasaba incluso en una tarea sencilla. Y un solo aliado que disintiera reducía mucho el efecto."},
+    {"sinComillas": true, "t": "Un jefe le pide a Martín que cambie una cifra en un informe. Martín duda, pero piensa que si lo pide su superior, la responsabilidad es de él.", "ops": OPS_INFLUENCIA, "r": 1, "e": "Es obediencia a la autoridad. Milgram llamó estado agéntico a vivirse como instrumento de otro; es una interpretación suya que sigue en debate."},
+    {"sinComillas": true, "t": "En un torneo del barrio, la gente de un equipo juzga que las faltas de los rivales son más graves que las propias, aunque sean iguales.", "ops": OPS_INFLUENCIA, "r": 2, "e": "Es sesgo endogrupal: favorecer al propio grupo. Tajfel y colegas (1971) lo encontraron con grupos armados por motivos casi arbitrarios."},
+    {"sinComillas": true, "t": "En el grupo de amigas, todas dicen que la película estuvo genial. Sofía no la disfrutó, pero comenta que a ella también le gustó.", "ops": OPS_INFLUENCIA, "r": 0, "e": "Se parece a la conformidad. Ojo: a veces es cuidar el clima del grupo y no cambiar de opinión de verdad; la psicología distingue ambas cosas."},
+    {"sinComillas": true, "t": "Una enfermera nota que la indicación del médico parece errónea, pero la cumple porque «el doctor sabe más».", "ops": OPS_INFLUENCIA, "r": 1, "e": "Es obediencia a la autoridad. Por eso muchos equipos de salud entrenan formas de consultar o de frenar una indicación dudosa sin que sea un conflicto."},
+    {"sinComillas": true, "t": "Le ofrecen trabajo a dos candidatos con el mismo currículum. Se elige a quien estudió en la misma facultad que el entrevistador.", "ops": OPS_INFLUENCIA, "r": 2, "e": "Es favoritismo hacia el propio grupo. Muchas veces ocurre sin darnos cuenta, y por eso ayudan criterios de selección escritos de antemano."}
+  ]);
+  LAB.quiz("influencia-mitos", [
+    {"t": "En los estudios de Asch, casi todos los participantes se plegaban al grupo en todo momento.", "r": "a", "e": "Aproximadamente un tercio de las respuestas se ajustó al error del grupo, y muchos participantes se mantuvieron independientes."},
+    {"t": "Un solo aliado que disienta puede hacer más fácil decir lo que uno piensa.", "r": "b", "e": "Fue una de las variaciones del estudio de Asch: con una voz distinta, la conformidad bajaba mucho."},
+    {"t": "Milgram mostró que solo obedecen las personas crueles.", "r": "a", "e": "Fue al revés: personas comunes, en una situación con autoridad, siguieron las órdenes en proporciones que sorprendieron (26 de 40 llegaron al máximo)."},
+    {"t": "Una réplica parcial de Milgram, hecha en 2009, encontró resultados parecidos hasta 150 voltios.", "r": "b", "e": "Burger (2009) se detuvo en 150 voltios por razones éticas. Su comparación con el estudio original es limitada, y se discute."},
+    {"t": "El experimento de la prisión de Stanford demostró que la situación vuelve cruel a cualquiera.", "r": "a", "e": "La revisión de Le Texier (2019), con material de archivo, mostró que a los guardias se les indicó cómo comportarse y que al menos un preso habría fingido. Hoy se lo toma como un caso de lo que no se puede concluir."},
+    {"t": "El sesgo endogrupal aparece incluso con grupos formados por criterios casi arbitrarios.", "r": "b", "e": "Es el hallazgo de los estudios de grupo mínimo de Tajfel y colegas (1971). Que aparezca fácil no lo vuelve inevitable ni lo justifica."},
+    {"t": "Entender estos efectos sirve de excusa: si el grupo me influye, no soy responsable de lo que hago.", "r": "a", "e": "Al revés: conocerlos ayuda a notar cuándo está pasando y a elegir. Y en estos estudios, una parte importante de la gente igual se plantó."}
+  ]);
   var OPS_CRECIMIENTO_A = ["Todavía no me sale, y puedo probar otra estrategia o pedir ayuda", "Soy un genio, todo me sale bien si me lo propongo", "No sirvo para esto, mejor no lo intento"];
   var OPS_CRECIMIENTO_B = ["No importa, los errores no existen y todo es aprendizaje", "Esto no me resultó, así que miro qué puedo ajustar", "Siempre me pasa lo mismo, no tengo arreglo"];
   var OPS_CRECIMIENTO_C = ["Ella tiene talento y yo no, no hay nada que hacer", "Yo también soy igual de bueno, no necesito aprender nada", "Me da envidia, pero puedo ver qué hizo ella y qué de eso me sirve"];

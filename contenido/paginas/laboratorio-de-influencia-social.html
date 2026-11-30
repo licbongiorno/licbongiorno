@@ -1,0 +1,155 @@
+<!--{
+  "ruta": "/laboratorio-de-influencia-social/",
+  "titulo": "Laboratorio de influencia social: ceder y plantarse",
+  "descripcion": "Escenas de conformidad, obediencia y sesgo endogrupal, dónde cedés y dónde querés plantarte, un desacuerdo respetuoso y un plan de 7 días.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Influencia social",
+      "/laboratorio-de-influencia-social/"
+    ]
+  ],
+  "antetitulo": "Laboratorio",
+  "h1": "Laboratorio de <em>influencia social</em>",
+  "bajada": "Los grupos influyen en lo que decimos, en lo que obedecemos y en a quién sentimos de los nuestros. Asch, Milgram y Tajfel lo estudiaron, y algunas críticas, como las de Stanford, piden leer con cuidado. Ejercicios para reconocer esa influencia, elegir dónde ceder y dónde plantarte.",
+  "respuesta": "El laboratorio de influencia social propone ejercicios con tres líneas de la psicología social clásica: la conformidad de Asch, la obediencia a la autoridad de Milgram y el sesgo endogrupal de Tajfel. Incluye un quiz de escenas cotidianas, un mapa de dónde cedés y dónde te gustaría plantarte, una preparación para un desacuerdo respetuoso, un plan de 7 días y una aclaración sobre las críticas al experimento de Stanford. No es un tratamiento ni una escala.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-tematicos-7.js",
+    "escenas.js"
+  ],
+  "wa_tema": "el laboratorio de influencia social",
+  "articulos": [
+    "solomon-asch",
+    "stanley-milgram",
+    "experimento-de-la-prision-de-stanford",
+    "leon-festinger"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Casi nadie decide del todo solo. Opinamos mirando de reojo al resto, hacemos caso a quien parece saber más y sentimos más cerca a los nuestros. La psicología social estudió esas fuerzas con experimentos que hoy se leen con matices.</p>
+        <p>Este laboratorio no busca que no te influya nadie, algo imposible y poco deseable. Busca que notes cuándo pasa y que puedas elegir.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin juicio.</strong> Ceder no es una falla; muchas veces es cuidar un vínculo.</li>
+        <li><strong>Sin registro.</strong> Lo que escribas queda en tu dispositivo.</li>
+        <li><strong>A tu ritmo.</strong> Podés hacer una sola estación y volver otro día.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio"><a href="#escenas">Reconocer escenas</a><a href="#ceder">Dónde cedo, dónde me planto</a><a href="#desacuerdo">Un desacuerdo respetuoso</a><a href="#stanford">Sobre Stanford</a><a href="#siete-dias">Plan de 7 días</a><a href="#mitos">Mitos y verdades</a></nav>
+
+    <section class="lab-estacion revelar" id="escenas" aria-labelledby="t-escenas">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-escenas">Reconocer escenas</h2>
+      <p class="lab-estacion__bajada">Tres ideas clásicas: <a href="/recursos/solomon-asch/">Asch</a> mostró cómo el grupo puede llevarnos a decir algo que no vemos así; <a href="/recursos/stanley-milgram/">Milgram</a>, cómo una autoridad puede llevar a hacer lo que uno dudaba; y Henri Tajfel, que favorecer al propio grupo aparece incluso con grupos armados por motivos casi arbitrarios. En cada escena, elegí qué idea la describe mejor. A veces entran dos; el quiz propone la lectura más razonable.</p>
+      <div class="lab-tarjeta" data-lab-quiz="influencia-escenas">
+        <p class="lab-tarjeta__titulo">¿Qué está pasando en esta escena?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones lab-quiz__opciones--columna" role="group" aria-label="Elegí una respuesta"></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente escena</button></div>
+      </div>
+    </section>
+
+    <section class="lab-estacion revelar" id="ceder" aria-labelledby="t-ceder">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-ceder">Dónde cedo y dónde me gustaría plantarme</h2>
+      <p class="lab-estacion__bajada">Ceder puede ser generosidad, cuidado o cansancio. Lo que importa es si lo elegís. En los estudios de Asch, mucha gente también se mantuvo independiente, así que plantarse es posible. Pensá en tu semana.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="influencia-ceder" data-lab-form-titulo="Dónde cedo y dónde me planto" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="influencia-ceder-1">Una situación donde cedo y me parece bien (la elijo)</label><textarea class="lab-texto" id="influencia-ceder-1" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="influencia-ceder-2">Una situación donde cedo y después me quedo incómodo o incómoda</label><textarea class="lab-texto" id="influencia-ceder-2" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="influencia-ceder-3">Qué me dice el grupo o la persona, sin palabras, para que ceda</label><textarea class="lab-texto" id="influencia-ceder-3" rows="2" placeholder="«No hagas olas», «acá siempre se hizo así», una mirada…"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="influencia-ceder-4">Dónde me gustaría plantarme, aunque sea un poco</label><textarea class="lab-texto" id="influencia-ceder-4" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="influencia-ceder-5">Quién podría ser mi aliado o aliada en ese lugar</label><input class="lab-campo" id="influencia-ceder-5" type="text" autocomplete="off"></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+
+    <section class="lab-estacion revelar" id="desacuerdo" aria-labelledby="t-desacuerdo">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-desacuerdo">Preparar un desacuerdo respetuoso</h2>
+      <p class="lab-estacion__bajada">Una sola voz distinta cambió mucho el clima en las variaciones de Asch. No hace falta ganar la discusión: alcanza con decir lo que pensás sin atacar. Preparalo por escrito antes de una conversación que te importe.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="influencia-desacuerdo" data-lab-form-titulo="Preparar un desacuerdo respetuoso" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="influencia-desacuerdo-1">La situación y la persona o el grupo</label><input class="lab-campo" id="influencia-desacuerdo-1" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="influencia-desacuerdo-2">Lo que sí comparto con ellos</label><textarea class="lab-texto" id="influencia-desacuerdo-2" rows="2" placeholder="Para empezar por lo que nos une"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="influencia-desacuerdo-3">Lo que pienso distinto, en una o dos frases, hablando de mí</label><textarea class="lab-texto" id="influencia-desacuerdo-3" rows="2" placeholder="Yo lo veo distinto porque…"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="influencia-desacuerdo-4">Una pregunta genuina para entender cómo lo ven</label><input class="lab-campo" id="influencia-desacuerdo-4" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="influencia-desacuerdo-5">Qué haría si me presionan para que ceda igual</label><textarea class="lab-texto" id="influencia-desacuerdo-5" rows="2" placeholder="Un límite amable que pueda sostener"></textarea></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+
+    <section class="lab-estacion revelar" id="stanford" aria-labelledby="t-stanford">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-stanford">Una aclaración sobre Stanford</h2>
+      <p class="lab-estacion__bajada">En 1971, Philip Zimbardo dirigió una simulación de prisión en Stanford. Durante décadas se contó como prueba de que la situación vuelve cruel a cualquiera. Con material de archivo, Le Texier (2019) mostró que a los guardias se les indicó cómo comportarse y que al menos un preso habría fingido su crisis. Por eso hoy se lo toma como un caso de lo que no se puede concluir. Eso no significa que el contexto no influya: significa que ese estudio no es la evidencia para sostenerlo. Más en el artículo sobre el <a href="/recursos/experimento-de-la-prision-de-stanford/">experimento de la prisión de Stanford</a>.</p>
+      <div class="lab-tarjeta">
+        <p class="lab-tarjeta__titulo">Tres preguntas para leer cualquier estudio famoso</p>
+        <ol class="lab-pasos"><li>¿El resultado surgió de la situación o lo indujeron quienes la armaron?</li><li>¿Qué se hizo exactamente, con quiénes y en qué condiciones?</li><li>¿Alguien lo repitió o lo revisó con otros materiales?</li></ol>
+      </div>
+      <p class="lab-estacion__bajada">Los otros clásicos también tienen límites. Los de Asch usaron una tarea artificial, y Milgram supuso engaño y tensión que hoy no se aceptarían. Sirven para pensar, no como reglas de la naturaleza humana.</p>
+    </section>
+
+    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-siete">Plan de 7 días</h2>
+      <p class="lab-estacion__bajada">Una práctica por día. Marcá las que vayas haciendo; queda guardado solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-plan="influencia-social">
+        <ol class="lab-plan">
+          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Observar.</strong> Anotá una situación de hoy en la que dijiste o hiciste algo en parte porque los demás lo hacían.</span></label></li>
+          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Un sí con convicción.</strong> Elegí un lugar donde ceder te hace bien, por ejemplo un plan o un horario, y cedé a propósito.</span></label></li>
+          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Una pausa.</strong> Antes de aceptar un pedido de alguien con autoridad o con mucho peso, tomate un minuto y preguntá una cosa.</span></label></li>
+          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Un nosotros más amplio.</strong> Hablá cinco minutos con alguien de un grupo al que no pertenecés y buscá algo en común.</span></label></li>
+          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Un aliado.</strong> Pensá a quién le podrías decir «a mí también me parece raro» antes de una reunión.</span></label></li>
+          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Un desacuerdo chico.</strong> Decí con respeto una opinión distinta en una conversación de poco riesgo.</span></label></li>
+          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Balance.</strong> Anotá dónde cediste, dónde te plantaste y qué querés llevar a la semana próxima.</span></label></li>
+        </ol>
+        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
+        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+      </div>
+    </section>
+
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">06</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas habituales sobre estos estudios. ¿Mito o verdad?</p>
+      <div class="lab-tarjeta" data-lab-quiz="influencia-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Plantarse no siempre es seguro ni conviene en cualquier lugar. Si el desacuerdo es con alguien que te maltrata, te amenaza o tiene poder sobre tu trabajo o tu integridad, pensalo con alguien de confianza o con un profesional antes de actuar. En Argentina podés llamar a la Línea 144 por situaciones de violencia, y a emergencias al 911. Estos ejercicios no reemplazan una consulta; si te cuesta mucho decir lo que pensás, podés <a href="/contacto/">escribirme</a>. Para seguir: el <a href="/laboratorio-de-asertividad/">laboratorio de asertividad</a> y el <a href="/laboratorio-de-grupos/">laboratorio de grupos</a>.</p>
+    </aside>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Asch, S. E. (1956). «Studies of independence and conformity». <em>Psychological Monographs</em>, 70(9), 1-70.</li>
+        <li>Milgram, S. (1963). «Behavioral study of obedience». <em>Journal of Abnormal and Social Psychology</em>, 67(4), 371-378.</li>
+        <li>Burger, J. M. (2009). «Replicating Milgram». <em>American Psychologist</em>, 64(1), 1-11.</li>
+        <li>Tajfel, H., Billig, M. G., Bundy, R. P. y Flament, C. (1971). «Social categorization and intergroup behaviour». <em>European Journal of Social Psychology</em>, 1(2), 149-178.</li>
+        <li>Le Texier, T. (2019). «Debunking the Stanford Prison Experiment». <em>American Psychologist</em>, 74(7), 823-839.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}
