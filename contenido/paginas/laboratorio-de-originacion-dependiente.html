@@ -1,0 +1,188 @@
+<!--{
+  "ruta": "/laboratorio-de-originacion-dependiente/",
+  "titulo": "Laboratorio de originación dependiente: la cadena de una emoción",
+  "descripcion": "Originación dependiente: seguir la cadena de una emoción en un episodio tuyo, encontrar dónde intervenir y observar cómo cambia.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Originación dependiente",
+      "/laboratorio-de-originacion-dependiente/"
+    ]
+  ],
+  "antetitulo": "Laboratorio",
+  "h1": "Laboratorio de <em>originación dependiente</em>",
+  "bajada": "El budismo describe cómo surge el sufrimiento como una cadena de eslabones, y cada uno depende del anterior. Ejercicios para seguir esa cadena en un episodio tuyo, sin prometer nada.",
+  "respuesta": "El laboratorio de originación dependiente ofrece ejercicios inspirados en el budismo: elegir un episodio emocional propio, seguir la cadena de contacto, sensación, deseo o rechazo, aferrarse y reacción, un quiz para reconocer los eslabones, buscar dónde se puede intervenir, observar la impermanencia de la emoción y un plan de 7 días. La originación dependiente es una enseñanza religiosa y filosófica; la cadena de cinco pasos de este laboratorio es una versión simplificada y no es un tratamiento.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-tematicos-7.js",
+    "escenas.js"
+  ],
+  "wa_tema": "el laboratorio de originación dependiente",
+  "articulos": [
+    "psicologia-budista",
+    "meditacion-vipassana",
+    "mindfulness-atencion-plena",
+    "terapia-de-aceptacion-y-compromiso",
+    "mapa-de-la-psicologia-budista-tibetana"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Alguien te contesta seco, y a los diez minutos estás irritada, repasando lo que querías decirle. Si te preguntaran cómo llegaste ahí, dirías «me hizo enojar». Pero entre «contestó seco» y «estoy furiosa» pasaron cosas más chicas, que ocurrieron rápido y casi sin que las notaras.</p>
+        <p>El budismo llama <strong>originación dependiente</strong> (<em>pratītyasamutpāda</em>) a la idea de que todo lo que surge depende de condiciones. Aplicada al sufrimiento, la tradición describe una cadena de eslabones (en la versión clásica son doce). Entre ellos aparece una secuencia que se ha leído como psicológica: <strong>contacto</strong> con algo, una <strong>sensación</strong> agradable, desagradable o neutra, <strong>deseo o rechazo</strong>, <strong>aferrarse</strong>, y lo que sigue. El mensaje que muchos maestros destacan es que entre la sensación y el aferrarse hay un espacio donde la cadena puede no continuar.</p>
+        <p>La cadena de cinco pasos de este laboratorio (contacto, sensación, deseo o rechazo, aferrarse, reacción) es una <strong>versión simplificada</strong> de la enseñanza para trabajar con emociones cotidianas; los doce eslabones clásicos hablan también del renacimiento y de la ignorancia de fondo. Es una enseñanza religiosa y filosófica, y para quienes la practican es mucho más que un ejercicio. No hay ensayos clínicos sobre ella como tal.</p>
+        <p>Algunas ideas se parecen a hallazgos de la psicología. James Gross (1998) describió que regular una emoción es más fácil cuanto más temprano se interviene en su proceso. Matthew Lieberman y colaboradores (2007) mostraron que ponerle palabras a lo que se siente reduce la activación de la amígdala. Y Philippe Verduyn y Saskia Lavrijsen (2015) encontraron que la mayoría de las emociones dura de minutos a unas horas, y que la rumiación alarga las que más duran. Son coincidencias de forma, no pruebas de que la enseñanza budista funcione así.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con un episodio de intensidad moderada.</strong> Para empezar, algo que molesta, no lo más doloroso de tu vida.</li>
+        <li><strong>Sin registro.</strong> Lo que escribas queda en tu dispositivo.</li>
+        <li><strong>Sin forzar.</strong> Si mirar una emoción te desborda, dejalo y buscá apoyo.</li>
+      </ul>
+    </div>
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#episodio">Elegir un episodio</a>
+      <a href="#cadena">Seguir la cadena</a>
+      <a href="#quiz">¿En qué eslabón estamos?</a>
+      <a href="#eslabon">Dónde se puede intervenir</a>
+      <a href="#impermanencia">Ver cómo pasa la emoción</a>
+      <a href="#integrar">Integrar lo practicado</a>
+      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+    <section class="lab-estacion revelar" id="episodio" aria-labelledby="t-episodio">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-episodio">Elegir un episodio</h2>
+      <p class="lab-estacion__bajada">Elegí una situación reciente en la que una emoción se disparó y te llevó a reaccionar: un enojo, unos celos, una molestia, un impulso de revisar el celular. De intensidad moderada, para ensayar.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="orig-episodio" data-lab-form-titulo="Mi episodio" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="ori-episodio-1">Qué pasó, descrito como si lo filmara una cámara</label><textarea class="lab-texto" id="ori-episodio-1" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="ori-episodio-2">La emoción principal</label><input class="lab-campo" id="ori-episodio-2" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="ori-episodio-3">Cuánto duró, más o menos</label><input class="lab-campo" id="ori-episodio-3" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="ori-episodio-4">Qué hice después: qué reacción tuve</label><textarea class="lab-texto" id="ori-episodio-4" rows="2"></textarea></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="cadena" aria-labelledby="t-cadena">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-cadena">Seguir la cadena de la emoción</h2>
+      <p class="lab-estacion__bajada">Ahora, despacio, reconstruí los eslabones. No hace falta que los recuerdes perfectos: lo que importa es ver que hubo pasos y no un golpe único.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="orig-cadena" data-lab-form-titulo="Los eslabones de mi episodio" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="ori-cadena-1">Contacto: qué vi, escuché o pensé que fue el punto de partida</label><textarea class="lab-texto" id="ori-cadena-1" rows="2" placeholder="Un mensaje seco, un comentario, un recuerdo…"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="ori-cadena-2">Sensación: qué sentí enseguida, en el cuerpo. ¿Agradable, desagradable o neutra?</label><textarea class="lab-texto" id="ori-cadena-2" rows="2" placeholder="Un nudo en el estómago, calor en el pecho…"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="ori-cadena-3">Deseo o rechazo: qué quise que pasara o dejara de pasar</label><textarea class="lab-texto" id="ori-cadena-3" rows="2" placeholder="Que se vaya, que me pida perdón, que no se note…"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="ori-cadena-4">Aferrarse: qué pensamiento o relato se me quedó pegado</label><textarea class="lab-texto" id="ori-cadena-4" rows="2" placeholder="«Siempre hace lo mismo», «no me respetan»…"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="ori-cadena-5">Reacción: qué hice o quise hacer</label><textarea class="lab-texto" id="ori-cadena-5" rows="2"></textarea></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="quiz" aria-labelledby="t-quiz">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-quiz">¿En qué eslabón estamos?</h2>
+      <p class="lab-estacion__bajada">Reconocer los eslabones en una escena ajena ayuda a verlos en la propia. En cada una, elegí el eslabón principal; en la vida real se solapan.</p>
+      <div class="lab-tarjeta" data-lab-quiz="orig-eslabones">
+        <p class="lab-tarjeta__titulo">¿Qué eslabón es?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones lab-quiz__opciones--columna" role="group" aria-label="Elegí una respuesta"></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente escena</button></div>
+      </div>
+    </section>
+    <section class="lab-estacion revelar" id="eslabon" aria-labelledby="t-eslabon">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-eslabon">Dónde se puede intervenir</h2>
+      <p class="lab-estacion__bajada">La tradición señala que entre la sensación y el aferrarse hay un margen. No es fácil ni inmediato: se entrena. Mirá tu cadena y buscá el eslabón donde un gesto pequeño habría cambiado algo.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="orig-eslabon" data-lab-form-titulo="El eslabón donde intervenir" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="ori-eslabon-1">El eslabón donde me parece que puedo intervenir</label><input class="lab-campo" id="ori-eslabon-1" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="ori-eslabon-2">Qué señal me avisa que estoy llegando ahí: algo del cuerpo, un pensamiento, un impulso</label><textarea class="lab-texto" id="ori-eslabon-2" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="ori-eslabon-3">Un gesto pequeño para ese momento</label><textarea class="lab-texto" id="ori-eslabon-3" rows="2" placeholder="Respirar tres veces, ponerle nombre a la sensación, esperar diez minutos antes de contestar"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="ori-eslabon-4">Qué costaría hacerlo y qué podría ayudar</label><textarea class="lab-texto" id="ori-eslabon-4" rows="2"></textarea></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="impermanencia" aria-labelledby="t-impermanencia">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-impermanencia">Ver cómo pasa la emoción</h2>
+      <p class="lab-estacion__bajada">La impermanencia, <em>anicca</em>, es una de las tres características de la existencia para el budismo. Probala con una emoción de hoy: mirala unos minutos como si fuera un clima y anotá cómo cambia. No hace falta que desaparezca.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="orig-impermanencia" data-lab-form-titulo="Cómo cambia una emoción" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="ori-imperm-1">La emoción que voy a mirar ahora</label><input class="lab-campo" id="ori-imperm-1" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="ori-imperm-2">Intensidad al empezar, de 0 a 10</label><input class="lab-campo" id="ori-imperm-2" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="ori-imperm-3">Qué cambia en el cuerpo en los siguientes cinco minutos: dónde se mueve, se afloja o se intensifica</label><textarea class="lab-texto" id="ori-imperm-3" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="ori-imperm-4">Intensidad al terminar, de 0 a 10</label><input class="lab-campo" id="ori-imperm-4" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="ori-imperm-5">Qué noto sobre cuánto dura y cómo cambia, y qué hace que se estire, como repasar la historia</label><textarea class="lab-texto" id="ori-imperm-5" rows="2"></textarea></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="integrar" aria-labelledby="t-integrar">
+      <p class="lab-estacion__num">06</p>
+      <h2 id="t-integrar">Integrar lo practicado</h2>
+      <p class="lab-estacion__bajada">Antes del plan de 7 días, juntá lo que descubriste.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="orig-integrar" data-lab-form-titulo="Lo que integro sobre mi cadena" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="ori-integrar-1">Lo que no había notado de cómo se arma mi emoción</label><textarea class="lab-texto" id="ori-integrar-1" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="ori-integrar-2">Mi eslabón más fácil de notar</label><input class="lab-campo" id="ori-integrar-2" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="ori-integrar-3">Un gesto que quiero probar en el próximo episodio</label><textarea class="lab-texto" id="ori-integrar-3" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="ori-integrar-4">Una situación en la que prefiero no hacer este ejercicio, o hacerlo con ayuda</label><input class="lab-campo" id="ori-integrar-4" type="text" autocomplete="off"></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete-dias">
+      <p class="lab-estacion__num">07</p>
+      <h2 id="t-siete-dias">Plan de 7 días</h2>
+      <p class="lab-estacion__bajada">Una práctica por día. Marcá las que vayas haciendo; queda guardado solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-plan="originacion-dependiente">
+        <ol class="lab-plan">
+          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Un episodio.</strong> Anotá una situación reciente en la que una emoción te llevó a reaccionar</span></label></li>
+          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. La cadena.</strong> Reconstruí los cinco eslabones del episodio, sin juzgarte</span></label></li>
+          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Notar la sensación.</strong> Cuando aparezca una emoción hoy, buscá dónde la sentís en el cuerpo</span></label></li>
+          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Ponerle nombre.</strong> Decite o escribí qué emoción es, en una palabra</span></label></li>
+          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Esperar.</strong> Si surge un impulso a reaccionar, esperá unos minutos antes de actuar</span></label></li>
+          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Ver cómo pasa.</strong> Mirá una emoción durante cinco minutos y anotá cómo cambia</span></label></li>
+          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Revisar.</strong> Releé tus notas: en qué eslabón te resulta más fácil intervenir</span></label></li>
+        </ol>
+        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
+        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+      </div>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">08</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas habituales sobre la originación dependiente. ¿Mito o verdad?</p>
+      <div class="lab-tarjeta" data-lab-quiz="orig-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Estos ejercicios ayudan a mirar cómo se arman las emociones, pero no reemplazan una consulta. Observar de cerca emociones muy intensas, o recuerdos de situaciones muy dolorosas, puede desbordar: si te pasa, frená, apoyate en lo que tengas a mano y buscá acompañamiento profesional. Si sentís desesperanza o pensamientos de hacerte daño, mirá <a href="/ayuda-urgente/">ayuda urgente</a> o llamá al Centro de Asistencia al Suicida, 135 (CABA y GBA) o 0800-345-1435 (todo el país). Para seguir: el artículo sobre <a href="/recursos/psicologia-budista/">psicología budista</a>, el de <a href="/recursos/meditacion-vipassana/">meditación vipassana</a> y el de <a href="/recursos/mindfulness-atencion-plena/">mindfulness</a>.</p>
+    </aside>
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Rahula, W. (1959). <em>What the Buddha Taught</em>. Grove Press. Introducción clásica, con la originación dependiente.</li>
+        <li>Bodhi, B. (ed.) (2000). <em>The Connected Discourses of the Buddha</em>. Wisdom Publications. Traducción del Saṃyutta Nikāya, donde aparece la enseñanza.</li>
+        <li>Gross, J. J. (1998). «The emerging field of emotion regulation: An integrative review». <em>Review of General Psychology</em>, 2(3), 271-299.</li>
+        <li>Lieberman, M. D., Eisenberger, N. I., Crockett, M. J. et al. (2007). «Putting feelings into words». <em>Psychological Science</em>, 18(5), 421-428.</li>
+        <li>Verduyn, P. y Lavrijsen, S. (2015). «Which emotions last longest and why: The role of event importance and rumination». <em>Motivation and Emotion</em>, 39(1), 119-127.</li>
+        <li>Kabat-Zinn, J. (1990). <em>Full Catastrophe Living</em>. Delacorte.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

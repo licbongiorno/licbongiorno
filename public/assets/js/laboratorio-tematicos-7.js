@@ -3,6 +3,47 @@
 (function () {
   "use strict";
   var LAB = window.LAB;
+var OPS_ORIG = ["Contacto", "Sensación", "Deseo o rechazo", "Aferrarse o reaccionar"];
+LAB.quiz("orig-eslabones", [
+  {"sinComillas": true, "t": "Suena el celular y en la pantalla aparece el nombre de su jefe a las diez de la noche.", "ops": OPS_ORIG, "r": 0, "e": "Es el contacto: algo que se ve, se oye o se piensa y que toca los sentidos o la mente. Todavía no apareció la reacción."},
+  {"sinComillas": true, "t": "Siente un nudo desagradable en el estómago y la respiración se le corta un poco.", "ops": OPS_ORIG, "r": 1, "e": "Es la sensación (vedanā), que la tradición describe como agradable, desagradable o neutra. Es lo que se siente antes de la historia que se arma después."},
+  {"sinComillas": true, "t": "Piensa: «Que esto pase ya, no lo soporto».", "ops": OPS_ORIG, "r": 2, "e": "Es rechazo: el impulso de que lo desagradable desaparezca. Su contraparte es el deseo, el impulso de que lo agradable se quede."},
+  {"sinComillas": true, "t": "Relee el mensaje diez veces, arma en la cabeza todo lo que va a decir y contesta enseguida, enojado.", "ops": OPS_ORIG, "r": 3, "e": "Es el aferrarse y la reacción: la mente se agarra de una historia y el cuerpo actúa. Es el tramo donde más conviene frenar un momento."},
+  {"sinComillas": true, "t": "Ve que su amiga leyó el mensaje y no contestó.", "ops": OPS_ORIG, "r": 0, "e": "Es el contacto: un dato que aparece, sin interpretar. La interpretación («me ignora») es lo que viene después."},
+  {"sinComillas": true, "t": "Al ver un mensaje de alguien que le gusta, siente un cosquilleo cálido y piensa: «Ojalá me escriba todos los días».", "ops": OPS_ORIG, "r": 2, "e": "El cosquilleo es la sensación y el «ojalá todos los días» es el deseo. Con lo agradable también se arma la cadena."},
+  {"sinComillas": true, "t": "Nota que se le aprieta el pecho cuando entra a la reunión y se queda un momento mirando esa sensación, sin arreglarla.", "ops": OPS_ORIG, "r": 1, "e": "Está en el eslabón de la sensación, y la está mirando antes de que se arme el deseo o el rechazo. Ahí se abre un espacio."}
+]);
+LAB.quiz("orig-mitos", [
+  {"t": "Originación dependiente quiere decir que todo surge en dependencia de condiciones.", "r": "b", "e": "Es la idea de fondo del término pratītyasamutpāda: nada surge solo ni porque sí. En su versión clásica se la expone como una cadena de doce eslabones."},
+  {"t": "La cadena de cinco pasos de este laboratorio es la enseñanza budista tal cual.", "r": "a", "e": "Es una versión simplificada. La cadena clásica tiene doce eslabones y habla de la ignorancia de fondo y del renacimiento, y no es lo mismo que una guía para regular emociones."},
+  {"t": "Encontrar el eslabón donde intervenir sirve para dejar de sentir emociones desagradables.", "r": "a", "e": "No se trata de no sentir. Lo que se busca es no quedar arrastrado automáticamente a la reacción. La sensación desagradable sigue estando."},
+  {"t": "Las emociones, sin hacer nada, suelen durar de minutos a unas pocas horas.", "r": "b", "e": "Verduyn y Lavrijsen (2015) encontraron que la mayoría dura relativamente poco, con diferencias entre emociones, y que rumiar la alarga. Es un promedio: algunas duran mucho más."},
+  {"t": "Ponerle palabras a lo que sentís tiende a bajar la intensidad emocional.", "r": "b", "e": "Lieberman y colaboradores (2007) mostraron que nombrar una emoción reduce la activación de la amígdala. Es un efecto moderado, no una solución para todo."},
+  {"t": "Hace falta ser budista para hacer el ejercicio.", "r": "a", "e": "Para quien lo practica dentro del budismo es un camino religioso y merece respeto. Como reflexión sobre cómo se arman las emociones puede probarlo cualquier persona, sabiendo de dónde viene."},
+  {"t": "Mirar de cerca una emoción intensa o un recuerdo traumático es siempre seguro.", "r": "a", "e": "No siempre. Con emociones muy intensas o trauma, la atención sostenida puede desbordar. Conviene empezar por episodios de intensidad moderada y, si hace falta, hacerlo con acompañamiento."},
+  {"t": "La tradición budista señala que las experiencias cambian, y eso se llama impermanencia.", "r": "b", "e": "Anicca, la impermanencia, es una de las tres características de la existencia. Aplicada a una emoción invita a observar cómo cambia, sin garantizar que desaparezca."}
+]);
+var OPS_KARMA = ["Depende de mí", "No depende de mí", "Depende en parte"];
+LAB.quiz("karma-depende", [
+  {"sinComillas": true, "t": "Estudiar una hora por día durante la semana antes del examen.", "ops": OPS_KARMA, "r": 0, "e": "Es la acción: depende de vos. Podés planificarla, empezarla y sostenerla, aunque algunos días cueste."},
+  {"sinComillas": true, "t": "Que el profesor corrija con criterio parejo y tome un examen justo.", "ops": OPS_KARMA, "r": 1, "e": "No depende de vos. Sí podés preguntar cómo se evalúa, pero cómo lo hace otra persona no está en tus manos."},
+  {"sinComillas": true, "t": "Aprobar el examen.", "ops": OPS_KARMA, "r": 2, "e": "Depende en parte: tu preparación pesa mucho, pero también influyen el examen, el día y el azar. El resultado es una consecuencia, no una acción."},
+  {"sinComillas": true, "t": "Llegar a horario a la entrevista de trabajo y llevar el currículum impreso.", "ops": OPS_KARMA, "r": 0, "e": "Depende de vos. Es una acción concreta que podés cuidar con anticipación."},
+  {"sinComillas": true, "t": "Que la persona que entrevista se lleve una buena impresión.", "ops": OPS_KARMA, "r": 2, "e": "En parte: podés cuidar cómo te presentás, pero cómo te interprete el otro depende de su historia, sus criterios y su día."},
+  {"sinComillas": true, "t": "Que te elijan a vos y no a otra persona candidata.", "ops": OPS_KARMA, "r": 1, "e": "Casi no depende de vos: hay otras personas y criterios que no conocés. Podés hacer bien tu parte y soltar esa decisión, que no es tuya."},
+  {"sinComillas": true, "t": "Decirle a un amigo con calma lo que te molestó de lo que hizo.", "ops": OPS_KARMA, "r": 0, "e": "Es una acción tuya: elegir las palabras, el momento y el tono."},
+  {"sinComillas": true, "t": "Que tu amigo reaccione con comprensión y te pida perdón.", "ops": OPS_KARMA, "r": 1, "e": "No depende de vos. Podés decir lo tuyo con cuidado, pero su respuesta es suya. Si lo necesitás, un límite también es una acción tuya."}
+]);
+LAB.quiz("karma-mitos", [
+  {"t": "Actuar sin apego al resultado significa que no te tiene que importar cómo sale.", "r": "a", "e": "No es indiferencia. Se trata de poner todo el cuidado en la acción sin hacer depender tu paz de lo que resulte. Importa, pero no manda."},
+  {"t": "El verso 2.47 de la Bhagavad Gita dice que tenés derecho a la acción, pero no a sus frutos.", "r": "b", "e": "Es uno de los versos más citados del texto y la base del karma yoga. Hay muchas traducciones y comentarios, y cada tradición lo lee a su manera."},
+  {"t": "El karma yoga tiene ensayos clínicos que prueban que reduce la ansiedad.", "r": "a", "e": "Es una enseñanza religiosa y filosófica, y no hay ensayos clínicos propios que se conozcan con certeza. Lo que se estudió son enfoques vecinos, como la terapia de aceptación y compromiso, y eso no prueba que el karma yoga funcione igual."},
+  {"t": "Separar lo que depende de uno de lo que no se parece a una idea de los estoicos.", "r": "b", "e": "Epicteto abre el Enquiridión con esa distinción. Es un parecido de forma entre tradiciones muy distintas, y no hay que mezclarlas como si fueran lo mismo."},
+  {"t": "Desapegarse del resultado es una excusa para no planificar ni evaluar lo que se hizo.", "r": "a", "e": "Planificar, revisar y corregir son parte de actuar bien. Lo que se suelta es la fantasía de controlar lo que no se controla, no el aprendizaje."},
+  {"t": "Hace falta ser hindú para probar el ejercicio.", "r": "a", "e": "Para quien lo practica dentro de la tradición es un camino religioso y merece respeto. Como reflexión sobre la acción y el control puede probarlo cualquier persona, sabiendo de dónde viene la idea."},
+  {"t": "La Gita se sitúa en un campo de batalla y habla del deber, y eso se ha discutido mucho.", "r": "b", "e": "Arjuna duda antes de una batalla y Krishna le habla de su deber. Las lecturas sobre el sentido de ese contexto varían, desde alegorías interiores hasta debates sobre la guerra y el deber, y conviene tomar la idea del karma yoga sin dejar de leer ese contexto."},
+  {"t": "Si tenés ansiedad intensa y constante, este ejercicio alcanza.", "r": "a", "e": "No reemplaza la consulta. Si la ansiedad limita tu vida o dura mucho, hay tratamientos con respaldo y conviene buscarlos."}
+]);
   LAB.quiz("mono-mitos", [
     {"t": "El mono no aware es una técnica para superar el duelo.", "r": "a", "e": "Es una sensibilidad estética y cultural de la literatura japonesa, no un método. Puede acompañar una mirada sobre las pérdidas, pero no es un tratamiento del duelo."},
     {"t": "El concepto viene de la literatura japonesa de la época Heian y fue central en la lectura que hizo Motoori Norinaga del Genji monogatari.", "r": "b", "e": "Así lo presenta la tradición de estudio. Nombra una tristeza suave ante lo fugaz, unida a la apreciación de su belleza."},

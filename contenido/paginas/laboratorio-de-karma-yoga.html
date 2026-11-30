@@ -1,0 +1,188 @@
+<!--{
+  "ruta": "/laboratorio-de-karma-yoga/",
+  "titulo": "Laboratorio de karma yoga: actuar sin apego al resultado",
+  "descripcion": "Karma yoga de la Bhagavad Gita: separar lo que depende de vos del resultado, actuar por un valor y con atención plena ante una tarea que da ansiedad.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Karma yoga",
+      "/laboratorio-de-karma-yoga/"
+    ]
+  ],
+  "antetitulo": "Laboratorio",
+  "h1": "Laboratorio de <em>karma yoga</em>",
+  "bajada": "La Bhagavad Gita propone un modo de actuar: hacer lo que corresponde con todo el cuidado y soltar el control sobre el resultado. Ejercicios para probar esa idea con una tarea que hoy te da ansiedad, sin prometer nada.",
+  "respuesta": "El laboratorio de karma yoga ofrece ejercicios inspirados en la Bhagavad Gita: elegir una tarea que da ansiedad, separar lo que depende de vos de lo que no, un quiz para distinguirlos, definir la acción por su valor y no por el resultado, hacerla con atención plena, registrar qué pasó con la ansiedad y un plan de 7 días. El karma yoga es una enseñanza filosófica y espiritual de la India; no es un tratamiento y no tiene ensayos clínicos propios.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-tematicos-7.js",
+    "escenas.js"
+  ],
+  "wa_tema": "el laboratorio de karma yoga",
+  "articulos": [
+    "mapa-de-la-psicologia-india",
+    "yoga-como-psicologia",
+    "terapia-de-aceptacion-y-compromiso",
+    "mindfulness-atencion-plena",
+    "ansiedad-anticipatoria"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Mañana tenés que presentar el proyecto, rendir el examen o llamar a alguien con quien hay una conversación pendiente. La cabeza arranca temprano: «¿y si sale mal?», «¿y si no les gusta?», «¿y si no alcanza?». Buena parte de esa ansiedad no está en la tarea, sino en el <strong>resultado</strong>, que es justo lo que no controlamos del todo.</p>
+        <p>La <strong>Bhagavad Gita</strong>, un texto de la India de hace unos dos mil años o más, tiene un verso muy citado (2.47): tenés derecho a la acción, pero no a sus frutos. De ahí viene el <strong>karma yoga</strong>, el «yoga de la acción»: actuar con entrega y cuidado, sin quedar atado a lo que resulte. Es una enseñanza religiosa y filosófica, y para muchas personas es una práctica viva y sagrada que merece respeto. El texto, además, está ambientado en un campo de batalla y habla de deber, y se lo ha leído de muchas maneras a lo largo de los siglos.</p>
+        <p>Nada de esto es una técnica clínica y no hay ensayos que hayan probado el karma yoga como tal. Lo que sí hay son ideas vecinas en la psicología actual: la terapia de aceptación y compromiso distingue entre actuar según lo que valoramos y perseguir un resultado; la tradición estoica de Epicteto separaba lo que depende de nosotros de lo que no; y Julian Rotter (1966) estudió cómo la sensación de control influye en cómo vivimos lo que pasa. Son parecidos de forma, no pruebas de que el karma yoga funcione.</p>
+        <p>«Sin apego» tampoco quiere decir «sin importancia»: no se trata de que te dé igual cómo salga, sino de no hacer depender tu paz de eso. Los ejercicios te piden elegir una tarea concreta y probar esa idea en pequeño, con curiosidad.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con una tarea real.</strong> Mejor una cosa concreta y chica que un tema enorme.</li>
+        <li><strong>Sin registro.</strong> Lo que escribas queda en tu dispositivo.</li>
+        <li><strong>Sin promesas.</strong> Es una idea para probar, no una cura.</li>
+      </ul>
+    </div>
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#tarea">Elegir la tarea</a>
+      <a href="#separar">Lo que depende de mí</a>
+      <a href="#quiz">¿Depende de mí o no?</a>
+      <a href="#valor">Definir la acción por su valor</a>
+      <a href="#atencion">Hacerla con atención plena</a>
+      <a href="#registro">Registrar qué pasó</a>
+      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+    <section class="lab-estacion revelar" id="tarea" aria-labelledby="t-tarea">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-tarea">Elegir una tarea que da ansiedad</h2>
+      <p class="lab-estacion__bajada">Elegí algo concreto, que puedas hacer esta semana y que hoy te inquiete por cómo va a salir. Mejor una tarea mediana que la más difícil de tu vida: es un ensayo.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="karma-tarea" data-lab-form-titulo="La tarea que elijo" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="kar-tarea-1">La tarea</label><input class="lab-campo" id="kar-tarea-1" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="kar-tarea-2">Por qué me da ansiedad: qué temo que pase</label><textarea class="lab-texto" id="kar-tarea-2" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="kar-tarea-3">Cuánta ansiedad siento hoy al pensarla, de 0 a 10</label><input class="lab-campo" id="kar-tarea-3" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="kar-tarea-4">Qué estoy haciendo hoy para manejarla: postergar, repasar sin parar, pedir garantías…</label><textarea class="lab-texto" id="kar-tarea-4" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="kar-tarea-5">Cuándo la voy a hacer</label><input class="lab-campo" id="kar-tarea-5" type="text" autocomplete="off"></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="separar" aria-labelledby="t-separar">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-separar">Separar lo que depende de mí del resultado</h2>
+      <p class="lab-estacion__bajada">Tomá la tarea y dividila en dos columnas. En una, lo que sí está en tus manos: prepararte, el cuidado, el esfuerzo, la actitud. En la otra, lo que no: cómo lo reciban, qué decidan, qué pase después.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="karma-separar" data-lab-form-titulo="Lo que depende de mí y lo que no" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="kar-separar-1">Lo que depende de mí</label><textarea class="lab-texto" id="kar-separar-1" rows="2" placeholder="Preparar el material, llegar a horario, hablar con claridad…"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="kar-separar-2">Lo que no depende de mí</label><textarea class="lab-texto" id="kar-separar-2" rows="2" placeholder="Qué opine el otro, si me eligen, cómo esté de ánimo esa persona…"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="kar-separar-3">Lo que depende solo en parte: cómo puedo influir sin controlar</label><textarea class="lab-texto" id="kar-separar-3" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="kar-separar-4">Qué pasaría si me ocupara solo de la primera lista</label><textarea class="lab-texto" id="kar-separar-4" rows="2"></textarea></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="quiz" aria-labelledby="t-quiz">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-quiz">¿Depende de mí, no depende o depende en parte?</h2>
+      <p class="lab-estacion__bajada">Distinguir lo que depende de uno no siempre es obvio. En cada escena, elegí la lectura más razonable; en la vida real hay matices.</p>
+      <div class="lab-tarjeta" data-lab-quiz="karma-depende">
+        <p class="lab-tarjeta__titulo">¿Qué parte es?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones lab-quiz__opciones--columna" role="group" aria-label="Elegí una respuesta"></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente escena</button></div>
+      </div>
+    </section>
+    <section class="lab-estacion revelar" id="valor" aria-labelledby="t-valor">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-valor">Definir la acción por su valor, no por el resultado</h2>
+      <p class="lab-estacion__bajada">El karma yoga invita a que una acción valga por cómo la hacés. La terapia de aceptación y compromiso lo dice con otro vocabulario: preguntarse qué te importa y qué acción expresa eso, aunque el resultado no esté asegurado.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="karma-valor" data-lab-form-titulo="Mi acción y su valor" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="kar-valor-1">Qué me importa de esta tarea más allá de cómo salga: a quién cuida, qué valor expresa</label><textarea class="lab-texto" id="kar-valor-1" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="kar-valor-2">Cómo quiero hacerla: con qué actitud y cuidado</label><input class="lab-campo" id="kar-valor-2" type="text" autocomplete="off" placeholder="Con calma, con honestidad, con esmero…"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="kar-valor-3">Qué sería haberla hecho bien, aunque el resultado no sea el esperado</label><textarea class="lab-texto" id="kar-valor-3" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="kar-valor-4">Qué ofrezco al hacerla: a quién le sirve, qué aporta</label><textarea class="lab-texto" id="kar-valor-4" rows="2"></textarea></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="atencion" aria-labelledby="t-atencion">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-atencion">Hacerla con atención plena</h2>
+      <p class="lab-estacion__bajada">Cuando ya sabés qué te toca, el trabajo es estar en la tarea. La atención plena no borra la ansiedad: la deja a un costado mientras volvés una y otra vez a lo que estás haciendo. Podés usar una frase como «ahora, esto».</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="karma-atencion" data-lab-form-titulo="Hacerla con atención" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="kar-atencion-1">Qué pensamientos sobre el resultado suelen aparecer mientras la hago</label><textarea class="lab-texto" id="kar-atencion-1" rows="2" placeholder="«¿Y si sale mal?», «¿qué van a pensar?»…"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="kar-atencion-2">Una frase para volver a la tarea</label><input class="lab-campo" id="kar-atencion-2" type="text" autocomplete="off" placeholder="Ahora, esto"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="kar-atencion-3">Algo de mi cuerpo en lo que puedo apoyarme: los pies, la respiración, las manos</label><input class="lab-campo" id="kar-atencion-3" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="kar-atencion-4">Qué voy a hacer cuando note que me fui al resultado: volver sin pelearme conmigo</label><textarea class="lab-texto" id="kar-atencion-4" rows="2"></textarea></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="registro" aria-labelledby="t-registro">
+      <p class="lab-estacion__num">06</p>
+      <h2 id="t-registro">Registrar qué pasó con la ansiedad</h2>
+      <p class="lab-estacion__bajada">Después de hacerla, anotá qué pasó, sin juzgarte. No se trata de que la ansiedad haya desaparecido: se trata de ver qué cambió, si algo cambió. Un solo ensayo no prueba nada; varios empiezan a mostrar un patrón.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="karma-registro" data-lab-form-titulo="Qué pasó con la ansiedad" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="kar-registro-1">Cuánta ansiedad sentí antes de empezar y cuánta al terminar, de 0 a 10</label><input class="lab-campo" id="kar-registro-1" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="kar-registro-2">Qué parte pude hacer con la atención en la tarea</label><textarea class="lab-texto" id="kar-registro-2" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="kar-registro-3">Cuándo se me fue la mente al resultado y qué hice</label><textarea class="lab-texto" id="kar-registro-3" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="kar-registro-4">Qué pasó con el resultado y cómo me sentí frente a eso</label><textarea class="lab-texto" id="kar-registro-4" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="kar-registro-5">Qué me llevo para la próxima tarea, o qué haría distinto</label><textarea class="lab-texto" id="kar-registro-5" rows="2"></textarea></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete-dias">
+      <p class="lab-estacion__num">07</p>
+      <h2 id="t-siete-dias">Plan de 7 días</h2>
+      <p class="lab-estacion__bajada">Una práctica por día. Marcá las que vayas haciendo; queda guardado solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-plan="karma-yoga">
+        <ol class="lab-plan">
+          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Elegir.</strong> Anotá una tarea que te da ansiedad y escribí qué temés que pase</span></label></li>
+          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Dos listas.</strong> Dividí la tarea en lo que depende de vos y lo que no</span></label></li>
+          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Una frase.</strong> Elegí una frase de regreso a la tarea, por ejemplo «ahora, esto»</span></label></li>
+          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Hacerla.</strong> Hacé la tarea o su primera parte, con la atención en lo que estás haciendo</span></label></li>
+          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Registrar.</strong> Anotá qué pasó con la ansiedad antes, durante y después, sin juzgarte</span></label></li>
+          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Otra más.</strong> Repetí el ejercicio con una tarea distinta, más chica</span></label></li>
+          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Mirar el patrón.</strong> Releé tus notas: qué parte del resultado sigue pesándote y qué te ayudó</span></label></li>
+        </ol>
+        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
+        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+      </div>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">08</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas habituales sobre el karma yoga y el desapego. ¿Mito o verdad?</p>
+      <div class="lab-tarjeta" data-lab-quiz="karma-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Estos ejercicios ayudan a pensar cómo actuamos frente a lo incierto, pero no reemplazan una consulta. Si la ansiedad es intensa, te impide hacer cosas cotidianas o dura mucho tiempo, conviene consultar: hay tratamientos con respaldo. Si sentís desesperanza o pensamientos de hacerte daño, mirá <a href="/ayuda-urgente/">ayuda urgente</a> o llamá al Centro de Asistencia al Suicida, 135 (CABA y GBA) o 0800-345-1435 (todo el país). Para seguir: el <a href="/recursos/mapa-de-la-psicologia-india/">mapa de la psicología india</a>, el artículo sobre <a href="/recursos/yoga-como-psicologia/">yoga como psicología</a> y el de <a href="/recursos/terapia-de-aceptacion-y-compromiso/">terapia de aceptación y compromiso</a>.</p>
+    </aside>
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Easwaran, E. (2007). <em>The Bhagavad Gita</em> (2.ª ed.). Nilgiri Press. Traducción comentada, con el verso 2.47.</li>
+        <li>Rotter, J. B. (1966). «Generalized expectancies for internal versus external control of reinforcement». <em>Psychological Monographs</em>, 80(1), 1-28.</li>
+        <li>Hayes, S. C., Strosahl, K. D. y Wilson, K. G. (2012). <em>Acceptance and Commitment Therapy</em> (2.ª ed.). Guilford Press.</li>
+        <li>Epicteto. <em>Enquiridión</em>. Hay varias ediciones en español.</li>
+        <li>Kabat-Zinn, J. (1990). <em>Full Catastrophe Living</em>. Delacorte.</li>
+        <li>Cornelissen, R. M. M., Misra, G. y Varma, S. (eds.) (2011). <em>Foundations and Applications of Indian Psychology</em> (2.ª ed.). Pearson. Sobre las lecturas psicológicas de la tradición india.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}
