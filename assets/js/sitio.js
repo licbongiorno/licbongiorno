@@ -962,3 +962,17 @@
   });
   document.addEventListener("keydown", function (e) { if (e.key === "Escape" && abierta) { var a = abierta.enlace; cerrar(); a.focus(); } });
 })();
+
+/* Explorar: el mandala muestra la descripción del pétalo bajo el puntero o con foco. */
+(function () {
+  var m = document.querySelector("[data-mandala]");
+  if (!m) return;
+  var t = m.querySelector("[data-mandala-titulo]"), d = m.querySelector("[data-mandala-desc]");
+  var t0 = t.textContent, d0 = d.textContent;
+  m.querySelectorAll(".mandala__petalo").forEach(function (p) {
+    function on() { t.textContent = p.getAttribute("data-nombre"); d.textContent = p.getAttribute("data-desc"); p.classList.add("activo"); }
+    function off() { t.textContent = t0; d.textContent = d0; p.classList.remove("activo"); }
+    p.addEventListener("mouseenter", on); p.addEventListener("focus", on);
+    p.addEventListener("mouseleave", off); p.addEventListener("blur", off);
+  });
+})();
