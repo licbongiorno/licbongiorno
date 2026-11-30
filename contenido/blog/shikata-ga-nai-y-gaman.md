@@ -1,7 +1,7 @@
 ---
 titulo: Shikata ga nai y gaman: aceptar lo que no se puede cambiar y soportar con dignidad
 titulo_seo: Shikata ga nai y gaman: aceptar y aguantar
-descripcion: Qué significan shikata ga nai y gaman, cómo se usaron en los campos de internamiento y tras el terremoto de 2011, y su parecido con la aceptación radical.
+descripcion: Qué significan shikata ga nai y gaman, su uso en los campos de internamiento y tras el terremoto de 2011, y su parecido con la aceptación radical.
 resumen: Dos expresiones japonesas sobre aceptar lo inevitable y aguantar con dignidad. Qué tienen de sano, qué riesgo tienen cuando impiden pedir ayuda y en qué se parecen a la aceptación radical de la DBT.
 categoria: Psicología contemporánea
 palabras_clave: shikata ga nai, gaman, aceptación, aceptación radical, Marsha Linehan, DBT, campos de internamiento, terremoto de 2011, estoicismo, psicología japonesa
