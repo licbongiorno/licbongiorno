@@ -1,7 +1,7 @@
 ---
 titulo: MBCT: mindfulness para prevenir recaídas en la depresión
 titulo_seo: MBCT: terapia cognitiva basada en mindfulness
-descripcion: Qué es la MBCT de Segal, Williams y Teasdale (2002), cómo previene recaídas en la depresión recurrente, qué dice la evidencia y para quién no está indicada.
+descripcion: Qué es la MBCT de Segal, Williams y Teasdale (2002), cómo previene recaídas en la depresión recurrente, qué evidencia tiene y para quién no está indicada.
 resumen: Un programa de ocho semanas que combina atención plena y terapia cognitiva para personas que ya tuvieron varios episodios de depresión y hoy están bien. Cómo funciona, qué evidencia tiene y dónde están sus límites.
 categoria: Psicología contemporánea
 palabras_clave: MBCT, terapia cognitiva basada en mindfulness, depresión recurrente, prevención de recaídas, Segal, Williams, Teasdale, descentramiento, Kuyken, atención plena
@@ -50,7 +50,7 @@ Es, probablemente, el uso mejor respaldado de todas las intervenciones basadas e
 - **Riesgo suicida actual.** Hace falta una evaluación y un tratamiento específico antes que cualquier programa grupal.
 - **Trauma sin tratamiento previo o disociación marcada.** Dirigir la atención hacia adentro puede resultar desbordante. En esos casos el programa se adapta, o no corresponde todavía. Mirá [la ventana de tolerancia](/recursos/la-ventana-de-tolerancia/).
 - **Psicosis, manía o consumo problemático activo.** Requieren evaluación previa; no es un programa de entrada.
-- **Quien no quiere o no puede sostener la práctica.** Pide disciplina diaria durante dos meses. No es un defecto personal que no sea para vos: puede haber otros caminos con la misma o mayor evidencia, como la [terapia cognitivo-conductual](/recursos/que-es-la-terapia-cognitivo-conductual/) o la [activación conductual](/recursos/activacion-conductual/).
+- **Quien no quiere o no puede sostener la práctica.** Pide disciplina diaria durante dos meses. Que no sea para vos no es un defecto personal: hay otros caminos con la misma o mayor evidencia, como la [terapia cognitivo-conductual](/recursos/que-es-la-terapia-cognitivo-conductual/) o la [activación conductual](/recursos/activacion-conductual/).
 
 Revisiones de las intervenciones basadas en meditación señalaron además que una minoría de las personas puede experimentar efectos no deseados, como más ansiedad o malestar durante la práctica. Por eso se aconseja hacerlas con un instructor formado que explique cómo parar y a quién consultar.
 
