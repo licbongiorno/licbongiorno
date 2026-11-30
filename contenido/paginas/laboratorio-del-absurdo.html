@@ -1,0 +1,180 @@
+<!--{
+  "ruta": "/laboratorio-del-absurdo/",
+  "titulo": "Laboratorio del absurdo: Camus y el sentido",
+  "descripcion": "Ejercicios con Camus: registrar un momento de «¿para qué?», distinguir absurdo de depresión, tu roca de Sísifo, la rebelión como compromiso y un plan de 7 días.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Absurdo",
+      "/laboratorio-del-absurdo/"
+    ]
+  ],
+  "antetitulo": "Laboratorio",
+  "h1": "Laboratorio del <em>absurdo</em>",
+  "bajada": "Albert Camus llamó absurdo al choque entre nuestra necesidad de sentido y el silencio del mundo. Ejercicios para mirar tus momentos de «¿para qué?» con cuidado, distinguirlos de un malestar que pide ayuda y encontrar con qué compromiso vivir.",
+  "respuesta": "El laboratorio del absurdo ofrece ejercicios inspirados en Albert Camus y su ensayo El mito de Sísifo (1942): un registro de momentos de «¿para qué?», un quiz para distinguir una pregunta de sentido de una señal de que conviene consultar, una estación sobre tu roca de Sísifo cotidiana, otra sobre la rebelión como compromiso con lo que valorás y un plan de 7 días. Es una reflexión filosófica, no un tratamiento ni un instrumento clínico, y no reemplaza una consulta.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-tematicos-7.js",
+    "escenas.js"
+  ],
+  "wa_tema": "el laboratorio del absurdo",
+  "articulos": [
+    "logoterapia-y-sentido",
+    "viktor-frankl",
+    "rollo-may",
+    "irvin-yalom",
+    "jean-paul-sartre",
+    "psicologia-positiva-existencial",
+    "depresion-senales-y-tratamiento"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>En 1942, Albert Camus publicó <em>El mito de Sísifo</em>. Allí llama <strong>absurdo</strong> al encuentro entre dos cosas: nuestra necesidad de que la vida tenga sentido y un mundo que no responde, que calla. No es un estado de ánimo ni una enfermedad: es una tensión que, según Camus, cualquiera puede notar de golpe, un martes cualquiera, en medio de una rutina que se repite: «¿para qué?». Su respuesta, a contramano de la desesperación, fue quedarse en esa tensión sin resolverla con una fe cómoda ni con una renuncia, y seguir viviendo con lucidez. Por eso termina la imagen de Sísifo empujando su roca con la frase «hay que imaginar a Sísifo feliz». Después, en <em>El hombre rebelde</em> (1951), pasó de la lucidez a la <strong>rebelión</strong>: decir que no a lo que daña y sí a lo que vale la pena, junto con otros.</p>
+        <p><strong>Un aviso importante.</strong> Una pregunta de sentido y una depresión pueden parecerse desde adentro, pero no son lo mismo. El absurdo de Camus es una experiencia filosófica, que suele convivir con ganas de hacer cosas, de vincularse y de seguir. Una depresión, en cambio, es un cuadro de salud: tristeza o vacío casi todos los días durante semanas, pérdida de interés y de energía, cambios en el sueño o el apetito, desesperanza. Si te reconocés más en lo segundo, o si aparecen ideas de no querer seguir o de hacerte daño, este laboratorio no es el lugar: mirá <a href="/ayuda-urgente/">ayuda urgente</a> o consultá con un profesional. Camus mismo escribió su ensayo para defender la vida, no para vaciarla.</p>
+        <p>Sobre el respaldo: Camus es filosofía y literatura, no psicología experimental. Algunas ideas cercanas (la búsqueda de sentido como motor humano, la logoterapia de Frankl, la psicología existencial de May y Yalom) tienen desarrollo clínico, pero este laboratorio no es un método con eficacia comprobada. Es un ejercicio para pensar con cuidado, y nada de lo que se muestra acá es un diagnóstico ni una promesa. Camus, además, rechazaba que lo llamaran existencialista; lo que acá aparece es una lectura simplificada de su obra.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con cuidado.</strong> Si algo de lo que escribas te pesa más de lo que esperabas, parar es parte del ejercicio.</li>
+        <li><strong>Sin registro.</strong> Lo que escribas queda en tu dispositivo.</li>
+        <li><strong>Sin diagnóstico.</strong> Nada de esto mide cómo estás. Es una forma de mirar.</li>
+      </ul>
+    </div>
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#momento">Un momento de «¿para qué?»</a>
+      <a href="#quiz">¿Absurdo o señal de alarma?</a>
+      <a href="#roca">Tu roca de Sísifo</a>
+      <a href="#rebelion">Rebelión: decir sí a lo que valorás</a>
+      <a href="#integrar">Integrar lo practicado</a>
+      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+    <section class="lab-estacion revelar" id="momento" aria-labelledby="t-momento">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-momento">Un momento de «¿para qué?»</h2>
+      <p class="lab-estacion__bajada">Pensá en una vez reciente en que te preguntaste para qué hacés lo que hacés. Describilo con detalle, sin apurarte a responder. Si recordarlo te angustia mucho, saltealo y pasá a la estación 2.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="absurdo-momento" data-lab-form-titulo="Un momento de «¿para qué?»" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="absurdo-momento-1">Cuándo apareció la pregunta y qué estaba haciendo</label><textarea class="lab-texto" id="absurdo-momento-1" rows="2" placeholder="Camino al trabajo, lavando los platos, un domingo a la tarde…"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="absurdo-momento-2">La pregunta, tal como me la hice</label><input class="lab-campo" id="absurdo-momento-2" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="absurdo-momento-3">Qué sentí en el cuerpo y en el ánimo</label><textarea class="lab-texto" id="absurdo-momento-3" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="absurdo-momento-4">Cuánto duró y cómo se fue (si se fue)</label><textarea class="lab-texto" id="absurdo-momento-4" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="absurdo-momento-5">Mientras pasaba, ¿tenía ganas de hacer algunas cosas o de estar con alguien?</label><textarea class="lab-texto" id="absurdo-momento-5" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="absurdo-momento-6">Qué hice después</label><input class="lab-campo" id="absurdo-momento-6" type="text" autocomplete="off"></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="quiz" aria-labelledby="t-quiz">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-quiz">¿Absurdo o señal de alarma?</h2>
+      <p class="lab-estacion__bajada">Distinguir no es etiquetar: sirve para saber a quién recurrir. En cada escena, elegí si te parece una pregunta de sentido (de las que se piensan, se conversan y se atraviesan) o una señal de que conviene consultar. Son escenas de ficción, simplificadas; en la vida real, si dudás, consultar nunca está de más.</p>
+      <div class="lab-tarjeta" data-lab-quiz="absurdo-distinguir">
+        <p class="lab-tarjeta__titulo">¿Pregunta de sentido o señal de alarma?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones lab-quiz__opciones--columna" role="group" aria-label="Elegí una respuesta"></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente escena</button></div>
+      </div>
+    </section>
+    <section class="lab-estacion revelar" id="roca" aria-labelledby="t-roca">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-roca">Tu roca de Sísifo</h2>
+      <p class="lab-estacion__bajada">Sísifo empuja su roca cada día, y cada día vuelve a caer. Todos tenemos tareas así: repetidas, poco lucidas, que parecen no llevar a ningún lado. La pregunta de Camus no es cómo eliminarlas, sino qué relación tenemos con ellas.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="absurdo-roca" data-lab-form-titulo="Mi roca de Sísifo" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="absurdo-roca-1">Una tarea cotidiana que se repite y a veces me parece absurda</label><input class="lab-campo" id="absurdo-roca-1" type="text" autocomplete="off" placeholder="Lavar, planillas, el viaje de todos los días…"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="absurdo-roca-2">Qué parte me pesa más</label><textarea class="lab-texto" id="absurdo-roca-2" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="absurdo-roca-3">Qué parte, mirada de cerca, me resulta mía: algo que hago bien, que cuida a alguien, que sostiene lo que quiero</label><textarea class="lab-texto" id="absurdo-roca-3" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="absurdo-roca-4">Qué cambiaría si la hiciera con atención plena, sin piloto automático</label><textarea class="lab-texto" id="absurdo-roca-4" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="absurdo-roca-5">Qué parte no tiene por qué ser mía: algo que se podría compartir, pedir o dejar</label><textarea class="lab-texto" id="absurdo-roca-5" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="absurdo-roca-6">Con quién podría conversar sobre esto, aunque sea con humor</label><input class="lab-campo" id="absurdo-roca-6" type="text" autocomplete="off"></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="rebelion" aria-labelledby="t-rebelion">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-rebelion">Rebelión: decir sí a lo que valorás</h2>
+      <p class="lab-estacion__bajada">Para Camus la rebelión no es una pose: es decir «no» a lo que daña y «sí» a algo que vale, y descubrir que ese «sí» nos une con otras personas. Acá lo tomamos como compromiso: qué valorás tanto como para sostenerlo aunque el mundo no te dé garantías.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="absurdo-rebelion" data-lab-form-titulo="Mi rebelión: con qué me comprometo" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="absurdo-rebelion-1">Algo que valoro y que no necesita que el universo lo avale</label><textarea class="lab-texto" id="absurdo-rebelion-1" rows="2" placeholder="El cuidado de mis hijos, un oficio bien hecho, la amistad, un lugar…"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="absurdo-rebelion-2">Un «no» que me animaría a decir: a qué le digo basta</label><input class="lab-campo" id="absurdo-rebelion-2" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="absurdo-rebelion-3">El «sí» que lo acompaña</label><input class="lab-campo" id="absurdo-rebelion-3" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="absurdo-rebelion-4">Quiénes comparten ese compromiso o podrían compartirlo</label><textarea class="lab-texto" id="absurdo-rebelion-4" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="absurdo-rebelion-5">Un gesto pequeño, esta semana, que lo haga visible</label><input class="lab-campo" id="absurdo-rebelion-5" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="absurdo-rebelion-6">Qué pasaría si lo dejara de lado por completo, y qué me dice eso</label><textarea class="lab-texto" id="absurdo-rebelion-6" rows="2"></textarea></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="integrar" aria-labelledby="t-integrar">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-integrar">Integrar lo practicado</h2>
+      <p class="lab-estacion__bajada">Antes del plan, juntá lo que fuiste viendo.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="absurdo-integrar" data-lab-form-titulo="Lo que integro sobre el sentido" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="absurdo-integrar-1">Lo que aprendí de mi momento de «¿para qué?»</label><textarea class="lab-texto" id="absurdo-integrar-1" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="absurdo-integrar-2">Cómo distingo en mí una pregunta de sentido de un malestar que pide ayuda</label><textarea class="lab-texto" id="absurdo-integrar-2" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="absurdo-integrar-3">Mi roca, y lo que la hace un poco más mía</label><textarea class="lab-texto" id="absurdo-integrar-3" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="absurdo-integrar-4">El compromiso que elijo sostener</label><input class="lab-campo" id="absurdo-integrar-4" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="absurdo-integrar-5">A quién le puedo avisar si empiezo a sentirme peor, y qué le diría</label><textarea class="lab-texto" id="absurdo-integrar-5" rows="2"></textarea></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete-dias">
+      <p class="lab-estacion__num">06</p>
+      <h2 id="t-siete-dias">Plan de 7 días</h2>
+      <p class="lab-estacion__bajada">Una práctica por día, suave. Marcá las que vayas haciendo; queda guardado solo en este navegador. Si en cualquier momento te sentís peor, frená y buscá ayuda.</p>
+      <div class="lab-tarjeta" data-lab-plan="absurdo">
+        <ol class="lab-plan">
+          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Notar.</strong> Anotá un momento en que te preguntes «¿para qué?», sin responderlo.</span></label></li>
+          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Mirar el cuerpo.</strong> Fijate cómo está tu sueño, tu comida y tu energía hoy. El ánimo también se apoya ahí.</span></label></li>
+          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. La roca.</strong> Elegí una tarea repetida y hacela hoy con toda la atención que puedas.</span></label></li>
+          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Compartir.</strong> Contale a alguien de confianza una de tus preguntas de sentido, o preguntale cómo lleva las suyas.</span></label></li>
+          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Lo que valorás.</strong> Anotá tres cosas que valorás y que seguirías valorando aunque nadie las notara.</span></label></li>
+          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Un gesto.</strong> Hacé una cosa concreta a favor de eso que valorás, aunque sea mínima.</span></label></li>
+          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Revisar.</strong> Releé tus notas. ¿Qué te llevás? Si hubo días en que te sentiste muy mal, consultalo con un profesional.</span></label></li>
+        </ol>
+        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
+        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+      </div>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">07</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas habituales sobre Camus y el absurdo. ¿Mito o verdad?</p>
+      <div class="lab-tarjeta" data-lab-quiz="absurdo-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Estos ejercicios invitan a pensar, pero no reemplazan una consulta. Sentir que nada tiene sentido durante semanas, perder el interés en todo o tener pensamientos de no querer seguir no es filosofía: es una señal para hablar con alguien cuanto antes. Mirá <a href="/ayuda-urgente/">ayuda urgente</a> o llamá al Centro de Asistencia al Suicida, 135 (CABA y GBA) o 0800-345-1435 (todo el país). Si estás en peligro inmediato, llamá al 107 (SAME) o al 911. Para pensar en consulta lo que te pasa, podés <a href="/contacto/">escribirme</a>. Para seguir: <a href="/recursos/logoterapia-y-sentido/">logoterapia y sentido</a>, <a href="/recursos/viktor-frankl/">Viktor Frankl</a>, <a href="/recursos/rollo-may/">Rollo May</a> y <a href="/recursos/depresion-senales-y-tratamiento/">depresión: señales y tratamiento</a>.</p>
+    </aside>
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Camus, A. (1942). <em>Le mythe de Sisyphe</em>. Gallimard. (Hay ediciones en español: <em>El mito de Sísifo</em>.)</li>
+        <li>Camus, A. (1951). <em>L'homme révolté</em>. Gallimard. (<em>El hombre rebelde</em>.)</li>
+        <li>Frankl, V. (1946/2004). <em>El hombre en busca de sentido</em>. Herder.</li>
+        <li>May, R. (1953). <em>Man's Search for Himself</em>. W. W. Norton.</li>
+        <li>Yalom, I. (1980). <em>Existential Psychotherapy</em>. Basic Books.</li>
+        <li>Steger, M. F., Frazier, P., Oishi, S. y Kaler, M. (2006). «The Meaning in Life Questionnaire». <em>Journal of Counseling Psychology</em>, 53(1), 80-93.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}
