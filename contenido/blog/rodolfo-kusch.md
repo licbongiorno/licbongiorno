@@ -1,7 +1,7 @@
 ---
 titulo: Rodolfo Kusch: el «estar» americano y el pensamiento popular
 titulo_seo: Rodolfo Kusch: América profunda y el «estar»
-descripcion: Quién fue Rodolfo Kusch, el filósofo argentino de América profunda: la diferencia entre ser y estar, el pensamiento indígena y popular y qué aporta a la escucha clínica.
+descripcion: Rodolfo Kusch, autor de América profunda (1962): ser y estar, el pensamiento indígena y popular y qué aporta a la escucha clínica.
 resumen: Un filósofo argentino que dejó la ciudad por el altiplano y la quebrada, y se preguntó qué piensa la gente que no escribe filosofía. Su distinción entre «ser alguien» y «estar» sirve también para escuchar.
 categoria: Historia de la psicología
 palabras_clave: Rodolfo Kusch, América profunda, estar y ser, mero estar, pensamiento indígena y popular, filosofía americana, Noroeste argentino, Bolivia, escucha clínica, psicología latinoamericana

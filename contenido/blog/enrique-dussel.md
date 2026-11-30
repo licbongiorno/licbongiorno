@@ -1,7 +1,7 @@
 ---
 titulo: Enrique Dussel: filosofía de la liberación y la exterioridad del otro
 titulo_seo: Enrique Dussel: filosofía de la liberación y el otro
-descripcion: Quién fue Enrique Dussel, filósofo de la liberación: su obra de 1977, la exterioridad del otro en diálogo con Levinas, sus críticas y qué deja a la psicología.
+descripcion: Enrique Dussel y la filosofía de la liberación (1977): la exterioridad del otro en diálogo con Levinas, sus críticas y qué deja a la psicología.
 resumen: Un filósofo argentino exiliado en México que pensó la ética desde las víctimas y desde el «otro» que el sistema deja afuera. Su idea de exterioridad, su diálogo con Levinas y las críticas que recibió.
 categoria: Historia de la psicología
 palabras_clave: Enrique Dussel, filosofía de la liberación, exterioridad, el otro, Levinas, ética de la liberación, América Latina, víctimas, descolonización, psicología de la liberación
@@ -21,7 +21,7 @@ revision: 2026-11-30
 
 Enrique Dussel nació en 1934 en La Paz, una localidad de la provincia de Mendoza, Argentina. Estudió filosofía en la Universidad Nacional de Cuyo y se formó después en Europa y en Medio Oriente. Su mirada fue ampliándose desde lo filosófico hacia lo histórico, lo teológico y lo político.
 
-En los años setenta fue uno de los fundadores del movimiento de la filosofía de la liberación en Argentina. Publicó *Para una ética de la liberación latinoamericana* (1973) y, en 1977, *Filosofía de la liberación*, escrito ya en el exilio. La situación política lo había alcanzado: en 1975 fue expulsado de su cátedra y sufrió un atentado en su casa, y se instaló en México, donde vivió y enseñó hasta el final de su vida.
+En los años setenta fue uno de los fundadores del movimiento de la filosofía de la liberación en Argentina. Publicó *Para una ética de la liberación latinoamericana* (1973) y, en 1977, *Filosofía de la liberación*, escrito ya en el exilio. La situación política lo había alcanzado: tras amenazas y un atentado, y con su salida de la universidad en 1975, se instaló en México, donde vivió y enseñó hasta el final de su vida.
 
 Su obra posterior es enorme: *1492: El encubrimiento del otro* (1992), *Ética de la liberación en la edad de la globalización y de la exclusión* (1998) y los volúmenes de su *Política de la liberación*. Murió en la Ciudad de México en 2023.
 
@@ -43,7 +43,7 @@ Dussel tampoco escribió sobre psicoterapia, y conviene no atribuirle lo que no 
 
 **Escuchar al que no entra en la categoría.** Cuando alguien no encaja en los marcos del diagnóstico, de la familia «normal» o del proyecto esperable, la tentación es corregirlo. La noción de exterioridad invita a lo contrario: dejar que su manera de decir lo que le pasa cuestione el marco con que se lo escucha.
 
-**Mirar el contexto sin perder a la persona.** Una psicología que se piensa desde las víctimas no deja de ver el sufrimiento singular, pero tampoco lo separa de la pobreza, la violencia o la exclusión que lo producen. Esta es la línea de [Ignacio Martín-Baró](/recursos/ignacio-martin-baro/) y de la [psicología de la liberación](/recursos/paulo-freire-y-la-psicologia/).
+**Mirar el contexto sin perder a la persona.** Una psicología que se piensa desde las víctimas no deja de ver el sufrimiento singular, pero tampoco lo separa de la pobreza, la violencia o la exclusión que lo producen. Esta es la línea de [Ignacio Martín-Baró](/recursos/ignacio-martin-baro/) y de la pedagogía de [Paulo Freire](/recursos/paulo-freire-y-la-psicologia/).
 
 **Reconocer saberes ajenos.** Pensar desde la periferia también habilita a tomar en serio otras formas de cuidar y de entender la salud, como las que aparecen en la [salud intercultural en Argentina](/recursos/salud-intercultural-en-argentina/) y en el [sumak kawsay y el buen vivir](/recursos/sumak-kawsay-y-el-buen-vivir/).
 
