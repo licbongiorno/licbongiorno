@@ -1,0 +1,192 @@
+<!--{
+  "ruta": "/laboratorio-gottman/",
+  "titulo": "Laboratorio Gottman: jinetes, antídotos y reparación",
+  "descripcion": "Ejercicios con las ideas de John Gottman: los cuatro jinetes en escenas, sus antídotos, intentos de reparación, mapa del amor y un plan de 7 días.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Gottman",
+      "/laboratorio-gottman/"
+    ]
+  ],
+  "antetitulo": "Laboratorio",
+  "h1": "Laboratorio <em>Gottman</em>",
+  "bajada": "Qué se rompe cuando discutimos y qué ayuda a reparar. Las ideas de John Gottman, puestas en escenas y ejercicios para probar en tu pareja.",
+  "respuesta": "El laboratorio Gottman propone ejercicios basados en la investigación del psicólogo John Gottman sobre parejas: un quiz de escenas para reconocer los cuatro jinetes (crítica, desprecio, actitud defensiva y evasión), sus antídotos (queja sin crítica, aprecio, responsabilidad y autocalma), un quiz de intentos de reparación, un mapa del amor con preguntas sobre la otra persona y un plan de 7 días. Es un material de reflexión, no una terapia de pareja, y no sirve para situaciones de violencia.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-tematicos-7.js",
+    "escenas.js"
+  ],
+  "wa_tema": "el laboratorio Gottman",
+  "articulos": [
+    "terapia-de-pareja",
+    "terapia-sistemica"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>John Gottman es un psicólogo estadounidense que, junto con Robert Levenson y otros colegas, pasó décadas observando a parejas en un laboratorio: las filmaba conversando, medía su ritmo cardíaco y las seguía con los años. De ahí salieron ideas que hoy circulan mucho: los cuatro jinetes, los intentos de reparación, los mapas del amor.</p>
+        <p><strong>Sobre el respaldo.</strong> Es una investigación observacional y longitudinal de las más conocidas en el área, con muestras grandes y décadas de seguimiento. También tiene límites: las cifras de predicción más citadas se discuten, la mayoría de las parejas estudiadas fueron de Estados Unidos y los resultados no son una receta. Acá se toman como mapas para mirar lo que pasa en tu vínculo, no como un veredicto.</p>
+        <p><strong>Un aviso importante.</strong> Estos ejercicios son para parejas que se quieren cuidar. Si hay violencia, control o miedo, no son el camino: lo primero es tu seguridad (mirá el artículo sobre <a href="/recursos/violencia-en-la-pareja/">violencia en la pareja</a>). Y no reemplazan una terapia de pareja.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin culpas.</strong> Los jinetes los usamos casi todos alguna vez. Se trata de verlos, no de acusar.</li>
+        <li><strong>Sin registro.</strong> Lo que escribas queda en tu dispositivo.</li>
+        <li><strong>Solo o de a dos.</strong> Podés hacerlo solo o proponérselo a tu pareja, sin presión.</li>
+      </ul>
+    </div>
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio"><a href="#jinetes">Los cuatro jinetes</a><a href="#antidotos">Los antídotos</a><a href="#reparacion">Intentos de reparación</a><a href="#mapa">Mapa del amor</a><a href="#integrar">Integrar lo practicado</a><a href="#siete-dias">Plan de 7 días</a><a href="#mitos">Mitos y verdades</a></nav>
+    <section class="lab-estacion revelar" id="jinetes" aria-labelledby="t-jinetes">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-jinetes">Los cuatro jinetes</h2>
+      <p class="lab-estacion__bajada">Gottman llamó <strong>cuatro jinetes</strong> a cuatro maneras de discutir que, en sus estudios, se asociaban con más riesgo de separación: la <strong>crítica</strong> (atacar a la persona), el <strong>desprecio</strong> (burla, sarcasmo, superioridad), la <strong>actitud defensiva</strong> (excusarse o contraatacar) y la <strong>evasión</strong> (retirarse de la conversación). Eran los patrones que más se repetían, no un diagnóstico. Leé cada escena y elegí cuál aparece.</p>
+      <div class="lab-tarjeta" data-lab-quiz="gottman-jinetes">
+        <p class="lab-tarjeta__titulo">¿Qué jinete aparece?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones lab-quiz__opciones--columna" role="group" aria-label="Elegí una respuesta"></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente escena</button></div>
+      </div>
+    </section>
+    <section class="lab-estacion revelar" id="antidotos" aria-labelledby="t-antidotos">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-antidotos">Los antídotos</h2>
+      <p class="lab-estacion__bajada">Cada jinete tiene un antídoto: un gesto que lo reemplaza. A la <strong>crítica</strong> se opone la <strong>queja sin crítica</strong> (hablar de lo que pasó, lo que sentís y lo que necesitás). Al <strong>desprecio</strong>, la <strong>cultura del aprecio</strong> (notar lo bueno del otro). A la <strong>actitud defensiva</strong>, la <strong>responsabilidad</strong> (reconocer aunque sea una parte). A la <strong>evasión</strong>, la <strong>autocalma</strong> (parar y bajar el cuerpo antes de volver). Probalos de a uno.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="gott-queja" data-lab-form-titulo="Queja sin crítica" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="gott-queja-1">La situación concreta, sin juicios (lo que filmaría una cámara)</label><textarea class="lab-texto" id="gott-queja-1" rows="2" placeholder="Anoche llegaste a las diez y no avisaste"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="gott-queja-2">Cómo me sentí</label><input class="lab-campo" id="gott-queja-2" type="text" autocomplete="off" placeholder="Me preocupé y después me sentí poco tenido en cuenta"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="gott-queja-3">Qué necesito, en positivo</label><input class="lab-campo" id="gott-queja-3" type="text" autocomplete="off" placeholder="Que me escribas un mensaje si vas a llegar tarde"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="gott-queja-4">Mi frase completa, para decirla con calma</label><textarea class="lab-texto" id="gott-queja-4" rows="2"></textarea></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+      <form class="lab-tarjeta lab-armador" data-lab-form="gott-aprecio" data-lab-form-titulo="Aprecio" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="gott-aprecio-1">Algo que valoro de mi pareja y hace poco no le dije</label><textarea class="lab-texto" id="gott-aprecio-1" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="gott-aprecio-2">Un gesto de esta semana que me importó, aunque sea chico</label><input class="lab-campo" id="gott-aprecio-2" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="gott-aprecio-3">Cómo se lo voy a decir, con mis palabras</label><textarea class="lab-texto" id="gott-aprecio-3" rows="2"></textarea></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+      <form class="lab-tarjeta lab-armador" data-lab-form="gott-responsabilidad" data-lab-form-titulo="Responsabilidad" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="gott-responsabilidad-1">En el último desacuerdo, algo que sí me corresponde, aunque sea chico</label><textarea class="lab-texto" id="gott-responsabilidad-1" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="gott-responsabilidad-2">Cómo se lo diría sin un «pero» detrás</label><textarea class="lab-texto" id="gott-responsabilidad-2" rows="2" placeholder="Tenés razón en que levanté la voz. Lo siento"></textarea></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+      <p class="lab-estacion__bajada" style="margin-top:1.5rem">Para la <strong>autocalma</strong>: cuando el cuerpo está desbordado (corazón acelerado, puño cerrado, mente en blanco), Gottman recomienda parar y volver más tarde. No es irse ni dejar el tema: es darle tiempo al cuerpo.</p>
+      <div class="lab-tarjeta" id="pasos-autocalma-gott" data-lab-pasos data-lab-pasos-segundos="1200">
+        <ol class="lab-pasos"><li><strong>Avisar.</strong> Decir «necesito una pausa y vuelvo en veinte minutos», sin reproches.</li><li><strong>Separarse.</strong> Veinte minutos con algo que calme: caminar, respirar lento, una música. No ensayar argumentos ni repasar la discusión.</li><li><strong>Volver.</strong> Retomar con una frase suave y preguntar cómo está el otro.</li></ol>
+      </div>
+      <form class="lab-tarjeta lab-armador" data-lab-form="gott-autocalma" data-lab-form-titulo="Mi autocalma" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="gott-autocalma-1">Qué señales me avisan que me estoy desbordando</label><textarea class="lab-texto" id="gott-autocalma-1" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="gott-autocalma-2">Qué me ayuda a calmarme de verdad</label><textarea class="lab-texto" id="gott-autocalma-2" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="gott-autocalma-3">La frase que voy a usar para pedir la pausa</label><input class="lab-campo" id="gott-autocalma-3" type="text" autocomplete="off" placeholder="Necesito veinte minutos y después sigo"></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="reparacion" aria-labelledby="t-reparacion">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-reparacion">Intentos de reparación</h2>
+      <p class="lab-estacion__bajada">Gottman llamó <strong>intentos de reparación</strong> a los gestos, palabras o chistes que frenan la escalada en medio de una discusión: «empecemos de nuevo», «perdón, me pasé», una mano, una sonrisa. Para él, lo decisivo no es que no haya conflicto sino que los intentos sean posibles y que el otro pueda recibirlos. ¿Cuáles son reparaciones y cuáles no?</p>
+      <div class="lab-tarjeta" data-lab-quiz="gottman-reparacion">
+        <p class="lab-tarjeta__titulo">¿Es un intento de reparación?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones lab-quiz__opciones--columna" role="group" aria-label="Elegí una respuesta"></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente escena</button></div>
+      </div>
+      <form class="lab-tarjeta lab-armador" data-lab-form="gott-reparar" data-lab-form-titulo="Mis intentos de reparación" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="gott-reparar-1">Una frase o gesto que ya me funcionó para aflojar una discusión</label><textarea class="lab-texto" id="gott-reparar-1" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="gott-reparar-2">Una frase que me gustaría que mi pareja usara conmigo cuando la cosa sube</label><input class="lab-campo" id="gott-reparar-2" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="gott-reparar-3">Cómo nos damos cuenta de que el otro recibió el intento</label><textarea class="lab-texto" id="gott-reparar-3" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="gott-reparar-4">Una señal acordada que podamos usar sin que parezca burla</label><input class="lab-campo" id="gott-reparar-4" type="text" autocomplete="off"></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mapa" aria-labelledby="t-mapa">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-mapa">Mapa del amor</h2>
+      <p class="lab-estacion__bajada">Gottman llama <strong>mapa del amor</strong> al conocimiento que tenés del mundo interno de tu pareja: sus preocupaciones, alegrías, personas importantes, sueños. Las personas cambian, y el mapa se actualiza preguntando. Respondé lo que sepas y marcá lo que no; después, si querés, pregunten juntos. No es un examen: es una excusa para curiosear.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="gott-mapa" data-lab-form-titulo="Mi mapa del amor" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="gott-mapa-1">Quiénes son hoy las personas más importantes para mi pareja, y qué le preocupa de ellas</label><textarea class="lab-texto" id="gott-mapa-1" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="gott-mapa-2">Una cosa que le preocupa en este momento</label><input class="lab-campo" id="gott-mapa-2" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="gott-mapa-3">Algo que le da alegría y que quizás yo no sé</label><input class="lab-campo" id="gott-mapa-3" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="gott-mapa-4">Un sueño o proyecto que tiene y que hace tiempo no conversamos</label><textarea class="lab-texto" id="gott-mapa-4" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="gott-mapa-5">Algo que quiero preguntarle esta semana</label><input class="lab-campo" id="gott-mapa-5" type="text" autocomplete="off"></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="integrar" aria-labelledby="t-integrar">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-integrar">Integrar lo practicado</h2>
+      <p class="lab-estacion__bajada">Antes del plan, juntá lo que fuiste viendo.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="gott-integrar" data-lab-form-titulo="Lo que integro sobre mi pareja" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="gott-integrar-1">El jinete que más aparece en mí y en qué momentos</label><textarea class="lab-texto" id="gott-integrar-1" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="gott-integrar-2">El antídoto que voy a probar primero</label><input class="lab-campo" id="gott-integrar-2" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="gott-integrar-3">Una cosa que quiero apreciar de mi pareja esta semana</label><input class="lab-campo" id="gott-integrar-3" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="gott-integrar-4">Algo que quiero preguntarle, y cuándo</label><input class="lab-campo" id="gott-integrar-4" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="gott-integrar-5">Cuándo vamos a mirar cómo nos fue</label><input class="lab-campo" id="gott-integrar-5" type="text" autocomplete="off" placeholder="El domingo a la noche, con un mate"></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete-dias">
+      <p class="lab-estacion__num">06</p>
+      <h2 id="t-siete-dias">Plan de 7 días</h2>
+      <p class="lab-estacion__bajada">Una práctica chica por día. Marcá las que vayas haciendo; queda guardado solo en este navegador. Podés hacerlo solo o compartirlo con tu pareja.</p>
+      <div class="lab-tarjeta" data-lab-plan="gottman">
+        <ol class="lab-plan">
+          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Mirar.</strong> Hacé el quiz de jinetes y anotá cuál reconocés más en vos.</span></label></li>
+          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Aprecio.</strong> Decile a tu pareja algo concreto que valorás, sin pedir nada a cambio.</span></label></li>
+          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Queja sin crítica.</strong> Si hay algo pendiente, armá tu frase y probala con calma, o escribila.</span></label></li>
+          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Mapa.</strong> Hacele una pregunta de curiosidad genuina y escuchá la respuesta completa.</span></label></li>
+          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Responsabilidad.</strong> Ante un desacuerdo, reconocé primero la parte que te toca.</span></label></li>
+          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Autocalma.</strong> Practicá la pausa de veinte minutos si algo sube de tono, o hacé una caminata para ensayar bajar el cuerpo.</span></label></li>
+          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Revisar.</strong> Contale a tu pareja qué probaste y preguntale qué le sirvió. Si no se puede conversar sin pelear, quizás convenga una terapia de pareja.</span></label></li>
+        </ol>
+        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
+        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+      </div>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">07</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas habituales sobre Gottman y sobre cómo usar sus ejercicios. ¿Mito o verdad?</p>
+      <div class="lab-tarjeta" data-lab-quiz="gottman-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Estos ejercicios ayudan a mirar cómo se discute y se repara, pero no reemplazan una terapia de pareja ni una consulta. Si hay violencia, control o miedo en la relación, no son para vos: mirá el artículo sobre <a href="/recursos/violencia-en-la-pareja/">violencia en la pareja</a> o <a href="/ayuda-urgente/">ayuda urgente</a>. Si sentís desesperanza o pensamientos de hacerte daño, llamá al Centro de Asistencia al Suicida, 135 (CABA y GBA) o 0800-345-1435 (todo el país). Si querés trabajar esto acompañado, podés <a href="/contacto/">escribirme</a>. Para seguir: <a href="/recursos/terapia-de-pareja/">terapia de pareja</a> y <a href="/recursos/terapia-sistemica/">terapia sistémica</a>.</p>
+    </aside>
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Gottman, J. M. y Silver, N. (1999). <em>The Seven Principles for Making Marriage Work</em>. Crown Publishers.</li>
+        <li>Gottman, J. M. y Levenson, R. W. (1992). «Marital processes predictive of later dissolution». <em>Journal of Personality and Social Psychology</em>, 63(2), 221-233.</li>
+        <li>Gottman, J. M. (1994). <em>What Predicts Divorce?</em> Lawrence Erlbaum.</li>
+        <li>Heyman, R. E. y Slep, A. M. S. (2001). «The hazards of predicting divorce without cross-validation». <em>Journal of Marriage and Family</em>, 63(2), 473-479.</li>
+        <li>Driver, J. L. y Gottman, J. M. (2004). «Daily marital interactions and positive affect during marital conflict among newlywed couples». <em>Family Process</em>, 43(3), 301-314.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}
