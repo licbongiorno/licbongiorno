@@ -1,7 +1,7 @@
 ---
 titulo: Pragmatismo, comunitarismo y transhumanismo: tres respuestas
 titulo_seo: Pragmatismo, comunitarismo y transhumanismo
-descripcion: Tres corrientes contemporáneas sobre cómo vivir: pragmatismo (James, Dewey), comunitarismo (MacIntyre, Taylor, Sandel) y transhumanismo (Bostrom). Qué preguntan a la psicología.
+descripcion: Pragmatismo (James, Dewey), comunitarismo (MacIntyre, Taylor, Sandel) y transhumanismo (Bostrom): tres respuestas sobre cómo vivir y la psicología.
 resumen: Pragmatismo, comunitarismo y transhumanismo como tres respuestas filosóficas a cómo vivir, con sus autores y obras, y las preguntas que cada una le plantea a la psicología.
 categoria: Psicología contemporánea
 palabras_clave: pragmatismo, comunitarismo, transhumanismo, William James, John Dewey, Alasdair MacIntyre, Charles Taylor, Michael Sandel, Nick Bostrom, Julian Huxley
@@ -19,7 +19,7 @@ Alguien duda si aceptar un trabajo mejor pagado en otra ciudad. Puede preguntars
 
 El pragmatismo nació en Estados Unidos en el último cuarto del siglo XIX. Charles Sanders Peirce formuló su idea central en «How to Make Our Ideas Clear» (1878): para saber qué significa un concepto, hay que preguntar qué efectos prácticos concebibles tendría. William James lo difundió en *Pragmatism* (1907), con una versión más personal, y John Dewey (1859–1952) lo llevó a la educación, la política y la psicología.
 
-Lo que une a estos tres es una actitud: las ideas son herramientas para actuar, se las evalúa por lo que hacen en la experiencia y siempre pueden revisarse. Eso no significa que «todo vale si funciona»: Peirce desconfiaba del uso que James hizo de la palabra verdad, y los tres discutían entre sí.
+Lo que une a estos tres es una actitud: las ideas son herramientas para actuar, se las evalúa por lo que hacen en la experiencia y siempre pueden revisarse. Eso no significa que «todo vale si funciona»: Peirce llegó a rebautizar la suya «pragmaticismo» para distanciarse de otros usos del término, y los tres discutían entre sí.
 
 Con la psicología tienen un vínculo directo. [William James](/recursos/william-james/) escribió *The Principles of Psychology* (1890) y *The Varieties of Religious Experience* (1902), y en *The Will to Believe* (1896) discutió cuándo es razonable apostar por una creencia sin pruebas concluyentes. Dewey publicó en 1896 «The Reflex Arc Concept in Psychology», una crítica a dividir la conducta en estímulo y respuesta, y fue presidente de la Asociación Americana de Psicología en 1899. Con *Human Nature and Conduct* (1922) sostuvo que los hábitos son la base de la conducta y que cambiarlos exige cambiar las condiciones. Su influencia en la escuela, con la idea de aprender haciendo en *Democracy and Education* (1916), sigue vigente.
 
