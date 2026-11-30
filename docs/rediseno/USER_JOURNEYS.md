@@ -64,7 +64,7 @@ Los recorridos son **hipótesis de diseño**, no resultados de pruebas con perso
 - **Hoy.** `/recursos/meditacion-y-respiracion/` (14 artículos); los laboratorios, en otra rama.
 - **Con el rediseño.** Practicar › necesidad «Calmarme» (`/practicar/calmarme/`, propuesto) con filtro «Respiraciones» → `/laboratorio-de-respiraciones/` → `/laboratorio-respirar-volver-al-presente/` → `/recursos/respiracion-y-emociones/` → `/laboratorio-de-meditacion/`.
 - **Alternativa con territorio.** `/explorar/cuerpo/` → `/laboratorio-de-descanso/` y `/rutas/dormir/`.
-- **Cuidado.** `/recursos/respiracion-holotropica/` lleva aviso: no es una práctica para empezar sola.
+- **Cuidado.** Las técnicas intensas (p. ej. `/recursos/respiracion-holotropica/`) deberían llevar un aviso visible antes de enlazarse desde una necesidad como «Calmarme»; revisar el texto antes de incluirlas en esa vista.
 - **Señal.** Uso de `/laboratorio-de-respiraciones/` desde Practicar.
 
 ## 7. Busca espiritualidad (o sentido sin religión)
