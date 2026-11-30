@@ -19,7 +19,7 @@ Dos compañeros entran a una reunión. Uno piensa algo distinto de lo que se dij
 
 *Wa* (和) significa armonía, paz, acuerdo; también es una manera de nombrar a Japón y lo japonés. Como ideal de convivencia se asocia a la Constitución de diecisiete artículos, atribuida al príncipe Shōtoku (574-622) y fechada en 604. Su primer artículo dice, en la traducción habitual, que la armonía debe ser valorada. Otros artículos piden no dejarse llevar por la ira ante opiniones diferentes y decidir los asuntos importantes discutiéndolos entre varios. Hay que leerla en su contexto: era un texto para funcionarios de una corte que buscaba ordenar el Estado, con influencias confucianas y budistas, no un tratado de psicología.
 
-Con los siglos, el *wa* se volvió un valor social que se aprende desde la escuela: cuidar el clima del grupo, no imponerse, anticipar lo que el otro necesita. Se vincula con el *enryo* (reserva, contención) y con el sentido de grupo del [amae](/recursos/amae/) descrito por Takeo Doi.
+Con los siglos, el *wa* se volvió un valor social que se aprende desde la escuela: cuidar el clima del grupo, no imponerse, anticipar lo que el otro necesita. Se vincula con el *enryo* (reserva, contención) y con el [amae](/recursos/amae/) que describió Takeo Doi, el deseo de ser cuidado dentro de una relación cercana.
 
 ## Honne y tatemae
 
@@ -30,7 +30,7 @@ Una consecuencia es la distinción entre *honne* (lo que uno siente de verdad) y
 
 ## Oubaitori: cada flor a su tiempo
 
-*Oubaitori* (桜梅桃李) nombra cuatro árboles que florecen con rasgos propios: el cerezo (*sakura*), el ciruelo (*ume*), el durazno (*momo*) y el damasco (*sumomo*, a veces traducido como ciruelo japonés). La idea es que ninguno tiene que florecer como el otro: cada uno, en su estación y a su manera. Es un dicho de uso corriente en Japón y también se encuentra en enseñanzas budistas, y en la actualidad aparece en discursos educativos y en libros de crianza. No tengo certeza sobre su origen textual más antiguo, así que lo presento como proverbio de uso popular y no como cita de una obra.
+*Oubaitori* (桜梅桃李) nombra cuatro árboles que florecen con rasgos propios: el cerezo (*sakura*), el ciruelo (*ume*), el durazno (*momo*) y el damasco (*sumomo*, a veces traducido como ciruelo japonés). La idea es que ninguno tiene que florecer como el otro: cada uno, en su estación y a su manera. Es un dicho de uso corriente en Japón y también se encuentra en enseñanzas budistas, y en la actualidad aparece en discursos educativos y en libros de crianza. El origen textual más antiguo no está claro, así que se lo presenta como proverbio de uso popular y no como cita de una obra.
 
 Es una invitación a no medirse con el vecino. Lo curioso es que convive con el wa: se puede cuidar la armonía del grupo y, a la vez, no pedirle a cada miembro que sea igual.
 

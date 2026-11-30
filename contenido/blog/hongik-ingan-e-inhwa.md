@@ -1,7 +1,7 @@
 ---
 titulo: Hongik ingan e inhwa: beneficiar a la humanidad y la armonía en los grupos coreanos
 titulo_seo: Hongik ingan e inhwa: ideal y armonía en Corea
-descripcion: Qué son hongik ingan (beneficiar ampliamente a la humanidad), el mito de Dangun y el inhwa, la armonía en grupos y empresas coreanas, con sus beneficios y costos.
+descripcion: Qué son hongik ingan (beneficiar a la humanidad), el mito de Dangun y el inhwa, la armonía en grupos y empresas coreanas, con sus beneficios y costos.
 resumen: Hongik ingan es el ideal del mito de Dangun que Corea del Sur adoptó como lema educativo en 1949; inhwa, la armonía en grupos y empresas. Origen, usos, costos y qué se discute.
 categoria: Psicología contemporánea
 palabras_clave: hongik ingan, Dangun, Samguk yusa, inhwa, armonía, cultura coreana, empresas coreanas, jeong, nunchi, confucianismo, psicología coreana
