@@ -1,6 +1,6 @@
 ---
 titulo: Jean Laplanche: la seducción generalizada y los mensajes enigmáticos
-titulo_seo: Jean Laplanche: seducción generalizada y significantes enigmáticos
+titulo_seo: Jean Laplanche: seducción generalizada y mensajes enigmáticos
 descripcion: Quién fue Jean Laplanche: el Diccionario de psicoanálisis con Pontalis (1967), la teoría de la seducción generalizada y los significantes enigmáticos.
 resumen: Un psicoanalista y filósofo francés que ordenó el vocabulario de Freud y propuso que el inconsciente nace del encuentro con los mensajes enigmáticos del adulto.
 categoria: Historia de la psicología
