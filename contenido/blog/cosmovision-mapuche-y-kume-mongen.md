@@ -1,7 +1,7 @@
 ---
 titulo: Cosmovisión mapuche y küme mongen: la vida buena, la machi y la salud
 titulo_seo: Küme mongen: cosmovisión mapuche, machi y salud
-descripcion: Qué es el küme mongen mapuche, el az mapu, el newen y el machitun, cómo se vive la salud intercultural en Chile y el sur argentino, y el despojo territorial.
+descripcion: Qué es el küme mongen mapuche, el az mapu, el newen y el machitun, la salud intercultural en Chile y el sur argentino, y el despojo territorial.
 resumen: El küme mongen es la vida buena en la cosmovisión mapuche. Qué significan az mapu, newen, machi y machitun, qué experiencias de salud intercultural existen en Chile y en el sur argentino, y por qué el despojo territorial pesa en el bienestar.
 categoria: Psicología contemporánea
 palabras_clave: mapuche, küme mongen, az mapu, newen, machi, machitun, salud intercultural, Makewe, Nueva Imperial, despojo territorial, pueblos originarios

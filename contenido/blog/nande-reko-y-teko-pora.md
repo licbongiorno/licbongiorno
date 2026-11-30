@@ -1,7 +1,7 @@
 ---
 titulo: Ñande reko y teko porã: el modo de ser guaraní
 titulo_seo: Ñande reko y teko porã: el modo de ser guaraní
-descripcion: Qué significan ñande reko y teko porã, la palabra-alma (ñe'ẽ) en Ayvu Rapyta de León Cadogan, y cómo se vive hoy el modo de ser guaraní en Paraguay, Misiones y Brasil.
+descripcion: Qué significan ñande reko y teko porã, la palabra-alma (ñe'ẽ) en Ayvu Rapyta de Cadogan y el modo de ser guaraní en Paraguay, Misiones y Brasil.
 resumen: El ñande reko es el «nuestro modo de ser» guaraní y el teko porã, el modo de ser bueno. Qué estudiaron Bartomeu Melià, Egon Schaden y León Cadogan, qué es la palabra-alma ñe'ẽ y qué dicen estas ideas sobre el bienestar sin convertirlas en técnica.
 categoria: Psicología contemporánea
 palabras_clave: guaraní, ñande reko, teko porã, ñe'ẽ, Ayvu Rapyta, León Cadogan, Bartomeu Melià, Egon Schaden, mbya, tekoha, pueblos originarios

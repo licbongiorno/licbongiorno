@@ -1,7 +1,7 @@
 ---
 titulo: Mitákuye oyás'iŋ, «todos mis parientes»: interconexión y apropiación
 titulo_seo: Mitákuye oyás'iŋ: significado, Deloria y apropiación
-descripcion: Qué significa mitákuye oyás'iŋ en lakota, qué dicen Vine Deloria Jr. y la Declaración de guerra de 1993 sobre la apropiación, y el trauma histórico según Brave Heart.
+descripcion: Qué significa mitákuye oyás'iŋ en lakota, la crítica de Vine Deloria Jr. a la apropiación new age y el trauma histórico según Brave Heart.
 resumen: Mitákuye oyás'iŋ es una expresión lakota que se traduce como «todos mis parientes». Qué significa dentro de la ceremonia, qué críticas hicieron Vine Deloria Jr. y los líderes lakota a la apropiación new age y qué aporta la investigación de Maria Yellow Horse Brave Heart sobre trauma histórico.
 categoria: Psicología contemporánea
 palabras_clave: mitákuye oyás'iŋ, lakota, todos mis parientes, círculo, Vine Deloria Jr., apropiación cultural, new age, Brave Heart, trauma histórico, interconexión

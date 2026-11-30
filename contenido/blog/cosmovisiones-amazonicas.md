@@ -1,7 +1,7 @@
 ---
 titulo: Cosmovisiones amazónicas: perspectivismo, no humanos y Kopenawa
 titulo_seo: Cosmovisiones amazónicas: perspectivismo y Kopenawa
-descripcion: Qué es el perspectivismo amerindio de Viveiros de Castro, qué dice Descola sobre los no humanos, qué es la ayahuasca con sus riesgos y La caída del cielo de Kopenawa.
+descripcion: Perspectivismo amerindio de Viveiros de Castro, no humanos según Descola, ayahuasca con sus riesgos y La caída del cielo de Davi Kopenawa.
 resumen: Los pueblos de la Amazonia piensan las relaciones con animales, plantas y espíritus de maneras propias. Qué propusieron Eduardo Viveiros de Castro y Philippe Descola, qué se discute, qué hay que saber sobre la ayahuasca (con cautela y sin promover su consumo) y qué cuenta Davi Kopenawa en La caída del cielo.
 categoria: Psicología contemporánea
 palabras_clave: cosmovisiones amazónicas, perspectivismo amerindio, Viveiros de Castro, Descola, Davi Kopenawa, yanomami, ayahuasca, no humanos, animismo, pueblos originarios
