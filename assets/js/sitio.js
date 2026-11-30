@@ -976,3 +976,124 @@
     p.addEventListener("mouseleave", off); p.addEventListener("blur", off);
   });
 })();
+
+/* Atlas del cerebro y la mente: vistas, capas, selección, zoom y fenómenos. */
+(function () {
+  var cz = document.querySelector("[data-cz]");
+  if (!cz) return;
+  var D = null, capa = "", grupo = "", sel = "", panel = cz.querySelector("[data-cz-ficha]"), panel0 = panel.innerHTML;
+  var leyenda = cz.querySelector("[data-cz-leyenda]");
+  fetch(cz.getAttribute("data-cz-datos")).then(function (r) { return r.json(); }).then(function (d) { D = d; leer(); });
+  function regs() { return document.querySelectorAll(".cz-reg"); }
+  function esc(t) { var e = document.createElement("span"); e.textContent = t; return e.innerHTML; }
+  function vistaActual() { var b = cz.querySelector('[data-cz-vista][aria-selected="true"]'); return b && b.getAttribute("data-cz-vista"); }
+  function verVista(id) {
+    cz.querySelectorAll("[data-cz-vista]").forEach(function (b) { b.setAttribute("aria-selected", b.getAttribute("data-cz-vista") === id ? "true" : "false"); });
+    cz.querySelectorAll("[data-cz-panel]").forEach(function (p) { p.hidden = p.getAttribute("data-cz-panel") !== id; });
+    zoom(0);
+  }
+  function pintar(ids, color) {
+    regs().forEach(function (g) {
+      var en = ids && ids.indexOf(g.getAttribute("data-id")) > -1;
+      g.classList.toggle("en-capa", !!en);
+      g.classList.toggle("atenuado", !!ids && !en && !g.classList.contains("cz-reg--lobulo"));
+      if (en) g.style.setProperty("--c", color); else g.style.removeProperty("--c");
+    });
+  }
+  function pintarCapa() {
+    if (!D) return;
+    var c = D.capas.filter(function (x) { return x.id === capa; })[0];
+    if (!c) { leyenda.hidden = true; pintar(null); return; }
+    leyenda.hidden = false;
+    leyenda.innerHTML = "<p>" + esc(c.d) + "</p>" + c.g.map(function (g) {
+      return '<button type="button" data-cz-grupo="' + g.id + '" aria-pressed="' + (grupo === g.id) + '" style="--c:' + g.c + '" title="' + esc(g.d) + '">' + esc(g.n) + "</button>";
+    }).join("");
+    regs().forEach(function (r) { r.classList.remove("en-capa", "atenuado"); r.style.removeProperty("--c"); });
+    var gs = grupo ? c.g.filter(function (g) { return g.id === grupo; }) : c.g;
+    var todos = [];
+    gs.slice().reverse().forEach(function (g) {
+      g.e.forEach(function (id) { todos.push(id); document.querySelectorAll('.cz-reg[data-id="' + id + '"]').forEach(function (r) { r.classList.add("en-capa"); r.style.setProperty("--c", g.c); }); });
+    });
+    if (grupo) regs().forEach(function (r) { if (todos.indexOf(r.getAttribute("data-id")) < 0 && !r.classList.contains("cz-reg--lobulo")) r.classList.add("atenuado"); });
+    if (grupo) { var g0 = gs[0]; if (g0) mejorVista(g0.e); }
+  }
+  function mejorVista(ids) {
+    var act = vistaActual(), mejor = act, max = -1;
+    cz.querySelectorAll("[data-cz-panel]").forEach(function (p) {
+      var n = 0; ids.forEach(function (id) { if (p.querySelector('.cz-reg[data-id="' + id + '"]')) n++; });
+      if (n > max || (n === max && p.getAttribute("data-cz-panel") === act)) { if (n > max) { max = n; mejor = p.getAttribute("data-cz-panel"); } }
+    });
+    var actN = 0; ids.forEach(function (id) { if (cz.querySelector('[data-cz-panel="' + act + '"] .cz-reg[data-id="' + id + '"]')) actN++; });
+    if (actN < max) verVista(mejor);
+  }
+  function seleccionar(id, desdeLista) {
+    sel = id;
+    regs().forEach(function (g) { g.classList.toggle("sel", g.getAttribute("data-id") === id); });
+    if (!D || !D.E[id]) return;
+    var e = D.E[id];
+    if (e.v.length && e.v.indexOf(vistaActual()) < 0) verVista(e.v[0]);
+    panel.innerHTML = '<p class="antetitulo">' + esc(e.s) + "</p><h2>" + esc(e.n) + "</h2><p>" + esc(e.r) + "</p>" +
+      (e.u ? "<p><strong>Dónde está.</strong> " + esc(e.u) + "</p>" : "") +
+      (e.f.length ? "<p><strong>Participa en:</strong></p><ul>" + e.f.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul>" : "") +
+      (e.p ? "<p>" + esc(e.p) + "</p>" : "") +
+      (e.a.length ? "<p><strong>Para leer:</strong></p><ul>" + e.a.map(function (a) { return '<li><a href="' + a[1] + '">' + esc(a[0]) + "</a></li>"; }).join("") + "</ul>" : "") +
+      (e.v.length ? "" : '<p class="cz-aviso">No aparece en los esquemas del encéfalo.</p>') +
+      '<p><a class="enlace-flecha" href="' + location.pathname.replace(/[^/]*$/, "") + id + '/">Ficha completa, con evidencia y referencias</a></p>';
+    if (desdeLista && window.matchMedia("(max-width: 60rem)").matches) panel.scrollIntoView({ behavior: "smooth", block: "start" });
+    try { history.replaceState(null, "", "#" + id); } catch (e) {}
+  }
+  function leer() { var h = location.hash.slice(1); if (h && D && D.E[h]) seleccionar(h); else if (h.indexOf("fen-") === 0) fen(h.slice(4)); }
+  cz.addEventListener("click", function (ev) {
+    var t = ev.target.closest("[data-cz-vista],[data-cz-capa],[data-cz-grupo],[data-cz-sel],[data-cz-zoom],.cz-reg");
+    if (!t) return;
+    if (t.hasAttribute("data-cz-vista")) verVista(t.getAttribute("data-cz-vista"));
+    else if (t.hasAttribute("data-cz-capa")) { capa = t.getAttribute("data-cz-capa"); grupo = ""; cz.querySelectorAll("[data-cz-capa]").forEach(function (b) { b.setAttribute("aria-pressed", b === t ? "true" : "false"); }); pintarCapa(); }
+    else if (t.hasAttribute("data-cz-grupo")) { grupo = grupo === t.getAttribute("data-cz-grupo") ? "" : t.getAttribute("data-cz-grupo"); pintarCapa(); }
+    else if (t.hasAttribute("data-cz-sel")) seleccionar(t.getAttribute("data-cz-sel"), true);
+    else if (t.hasAttribute("data-cz-zoom")) zoom(+t.getAttribute("data-cz-zoom"));
+    else if (!moviendo) seleccionar(t.getAttribute("data-id"));
+  });
+  cz.addEventListener("keydown", function (ev) {
+    var t = ev.target.closest && ev.target.closest(".cz-reg");
+    if (t && (ev.key === "Enter" || ev.key === " ")) { ev.preventDefault(); seleccionar(t.getAttribute("data-id")); }
+  });
+  cz.querySelector("[data-cz-etq]").addEventListener("change", function (ev) { cz.classList.toggle("sin-etq", !ev.target.checked); });
+  // Zoom y desplazamiento sobre el viewBox de la vista activa.
+  var esc0 = 1, ox = 0, oy = 0, moviendo = false;
+  function svgAct() { return cz.querySelector('[data-cz-panel="' + vistaActual() + '"] svg'); }
+  function aplicar() { var s = svgAct(); if (!s) return; s.querySelector(".cz-mundo").setAttribute("transform", "translate(" + ox + " " + oy + ") scale(" + esc0 + ")"); }
+  function zoom(d) {
+    var s = svgAct(); if (!s) return;
+    var vb = s.viewBox.baseVal, cx = vb.x + vb.width / 2, cy = vb.y + vb.height / 2;
+    if (d === 0) { esc0 = 1; ox = 0; oy = 0; cz.querySelectorAll(".cz-mundo").forEach(function (m) { m.removeAttribute("transform"); }); return; }
+    var n = Math.min(4, Math.max(1, esc0 * (d > 0 ? 1.35 : 1 / 1.35)));
+    ox = cx - (cx - ox) * n / esc0; oy = cy - (cy - oy) * n / esc0; esc0 = n;
+    if (esc0 === 1) { ox = 0; oy = 0; }
+    aplicar();
+  }
+  var ini = null;
+  cz.querySelector(".cz-lienzo").addEventListener("pointerdown", function (ev) { if (esc0 > 1) { ini = [ev.clientX, ev.clientY, ox, oy]; moviendo = false; } });
+  window.addEventListener("pointermove", function (ev) {
+    if (!ini) return; var s = svgAct(); var k = s.viewBox.baseVal.width / s.getBoundingClientRect().width;
+    var dx = (ev.clientX - ini[0]) * k, dy = (ev.clientY - ini[1]) * k;
+    if (Math.abs(dx) + Math.abs(dy) > 4) moviendo = true;
+    ox = ini[2] + dx; oy = ini[3] + dy; aplicar();
+  });
+  window.addEventListener("pointerup", function () { ini = null; setTimeout(function () { moviendo = false; }, 0); });
+  // Fenómenos: ilumina las regiones y muestra la explicación.
+  function fen(id) {
+    if (!D || !D.fen[id]) return;
+    document.querySelectorAll("[data-cz-fen]").forEach(function (b) { b.setAttribute("aria-pressed", b.getAttribute("data-cz-fen") === id ? "true" : "false"); });
+    document.querySelectorAll("[data-cz-fen-panel]").forEach(function (p) { p.hidden = p.getAttribute("data-cz-fen-panel") !== id; });
+    capa = ""; grupo = ""; leyenda.hidden = true;
+    cz.querySelectorAll("[data-cz-capa]").forEach(function (b) { b.setAttribute("aria-pressed", b.getAttribute("data-cz-capa") === "" ? "true" : "false"); });
+    pintar(D.fen[id].e, "#E08E4F"); mejorVista(D.fen[id].e);
+  }
+  document.addEventListener("click", function (ev) {
+    var b = ev.target.closest("[data-cz-fen]"); if (b) { fen(b.getAttribute("data-cz-fen")); var p = document.getElementById("fen-" + b.getAttribute("data-cz-fen")); if (p) p.scrollIntoView({ behavior: "smooth", block: "nearest" }); return; }
+    var g = ev.target.closest("[data-cz-capa-grupo]");
+    if (g) { var pr = g.getAttribute("data-cz-capa-grupo").split(":"); capa = pr[0]; grupo = pr[1];
+      cz.querySelectorAll("[data-cz-capa]").forEach(function (x) { x.setAttribute("aria-pressed", x.getAttribute("data-cz-capa") === capa ? "true" : "false"); });
+      pintarCapa(); cz.scrollIntoView({ behavior: "smooth", block: "start" }); }
+  });
+})();

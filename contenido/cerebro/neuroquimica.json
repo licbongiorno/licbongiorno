@@ -1,0 +1,1163 @@
+{
+ "neurotransmisores": [
+  {
+   "id": "dopamina",
+   "nombre": "Dopamina",
+   "tipo": "neurotransmisor clásico (catecolamina)",
+   "resumen": "Neuromodulador clave en la señalización de recompensa esperada, la motivación para actuar, el aprendizaje por refuerzo y el control del movimiento.",
+   "origen": "Se sintetiza sobre todo en la sustancia negra y el área tegmental ventral del mesencéfalo, y se libera en el estriado, el accumbens y la corteza prefrontal.",
+   "estructuras": [
+    "sustancia-negra",
+    "mesencefalo",
+    "accumbens",
+    "caudado",
+    "putamen",
+    "cpf-dorsolateral"
+   ],
+   "receptores": "Familia D1 (D1 y D5, que aumentan la señal intracelular) y familia D2 (D2, D3 y D4, que la reducen); todos son receptores metabotrópicos, es decir, actúan por cascadas químicas internas y no abren canales directamente.",
+   "vias": [
+    "vía nigroestriatal (control del movimiento y hábitos)",
+    "vía mesolímbica (motivación y recompensa)",
+    "vía mesocortical (planificación y memoria de trabajo)",
+    "vía tuberoinfundibular (regula la prolactina)"
+   ],
+   "procesos": [
+    "motivación y esfuerzo",
+    "aprendizaje por refuerzo",
+    "control motor",
+    "atención y memoria de trabajo",
+    "formación de hábitos"
+   ],
+   "experiencia": "La dopamina suele describirse como la molécula del placer, pero la evidencia dice algo más fino: se vincula más con querer y anticipar que con disfrutar. Es la diferencia entre las ganas de abrir el chat que esperás y el gusto de leer lo que te escribieron. Esa señal ayuda a que prestes atención a lo que predice algo bueno y a que te muevas hacia eso. Por eso interviene tanto en la motivación cotidiana como en los hábitos y en las conductas difíciles de soltar. Ninguna emoción se reduce a ella: opera dentro de redes más amplias.",
+   "se_sabe": [
+    "Las neuronas dopaminérgicas codifican errores de predicción de la recompensa: responden más cuando algo es mejor de lo esperado y menos cuando es peor (Schultz y cols., 1997).",
+    "Se distinguen al menos el \"querer\" (saliencia de incentivo) y el \"gustar\" (impacto hedónico); la dopamina se asocia sobre todo con el primero (Berridge y Robinson, 1998).",
+    "La pérdida de neuronas dopaminérgicas de la sustancia negra produce la enfermedad de Parkinson."
+   ],
+   "no_se_sabe": [
+    "Cuánto de la señal dopaminérgica es aprendizaje, cuánto motivación y cuánto otros procesos sigue en discusión.",
+    "Cómo se traduce en humanos, y en la vida cotidiana, lo observado en animales de laboratorio.",
+    "Qué papel exacto cumple en cuadros como el TDAH o la esquizofrenia más allá de asociaciones generales."
+   ],
+   "mito": [
+    "La dopamina es la molécula del placer o de la felicidad.",
+    "Interviene en el deseo, el aprendizaje y la anticipación más que en el disfrute en sí; el placer depende de otros sistemas, entre ellos los opioides, y de redes distribuidas."
+   ],
+   "refs": [
+    "berridge1998",
+    "schultz1997",
+    "haber2010",
+    "kringelbach2009"
+   ]
+  },
+  {
+   "id": "serotonina",
+   "nombre": "Serotonina",
+   "tipo": "neurotransmisor clásico (monoamina)",
+   "resumen": "Neuromodulador de proyección muy amplia que participa en el estado de ánimo, el sueño, el apetito, la regulación emocional y la función intestinal.",
+   "origen": "Las neuronas serotoninérgicas del sistema nervioso central están en los núcleos del rafe del tronco encefálico; además, la mayor parte de la serotonina del cuerpo se produce en el intestino.",
+   "estructuras": [
+    "nucleos-rafe",
+    "hipocampo",
+    "amigdala",
+    "cpf-ventromedial",
+    "enterico"
+   ],
+   "receptores": "Al menos siete familias (5-HT1 a 5-HT7) con numerosos subtipos; casi todas son metabotrópicas y la 5-HT3 es un canal iónico.",
+   "vias": [
+    "proyecciones desde el rafe hacia casi toda la corteza y el sistema límbico",
+    "ritmo sueño-vigilia",
+    "motilidad intestinal"
+   ],
+   "procesos": [
+    "regulación del ánimo y de la emoción",
+    "sueño y vigilia",
+    "apetito",
+    "dolor",
+    "motilidad digestiva"
+   ],
+   "experiencia": "La serotonina no es la química de la felicidad. Participa en cómo se regulan el ánimo, el sueño, el apetito y la forma en que reaccionamos a lo que nos pasa, y lo hace de manera distinta según el receptor y la región. Los antidepresivos más usados actúan sobre este sistema, pero eso no demuestra que la depresión sea simplemente un déficit de serotonina. La experiencia de estar deprimido o bien involucra además historia de vida, vínculos, estrés, cuerpo y contexto, y ninguna molécula la explica sola.",
+   "se_sabe": [
+    "Los núcleos del rafe proyectan serotonina a gran parte del encéfalo, y su actividad varía con el ciclo sueño-vigilia.",
+    "La mayor parte de la serotonina del organismo está en el intestino, donde regula la motilidad.",
+    "Una revisión de revisiones no encontró evidencia consistente de que la depresión se deba a menor actividad o concentración de serotonina (Moncrieff y cols., 2022)."
+   ],
+   "no_se_sabe": [
+    "Por qué los fármacos que modifican la serotonina ayudan a algunas personas con depresión: el mecanismo no está resuelto.",
+    "Qué efecto exacto tiene cada subtipo de receptor sobre la conducta humana.",
+    "Cómo interactúa con otros sistemas, como la dopamina y la noradrenalina, en la regulación emocional."
+   ],
+   "mito": [
+    "La serotonina es la hormona de la felicidad y la depresión es falta de serotonina.",
+    "Esa hipótesis del déficit no cuenta con apoyo directo sólido (Moncrieff y cols., 2022). Esto no prueba que los antidepresivos no sirvan: muchas personas mejoran con ellos, pero el mecanismo real no se conoce con precisión y no hace falta pensarlo como un déficit."
+   ],
+   "refs": [
+    "moncrieff2022",
+    "kandel2021",
+    "furness2012"
+   ]
+  },
+  {
+   "id": "noradrenalina",
+   "nombre": "Noradrenalina",
+   "tipo": "neurotransmisor clásico (catecolamina)",
+   "resumen": "Neuromodulador y mensajero del sistema simpático que regula el estado de alerta, la atención y la respuesta al estrés.",
+   "origen": "En el encéfalo se origina principalmente en el locus coeruleus del puente; en el cuerpo la liberan las terminales simpáticas y la médula suprarrenal, junto con la adrenalina.",
+   "estructuras": [
+    "locus-coeruleus",
+    "puente",
+    "cpf-dorsolateral",
+    "amigdala",
+    "simpatico",
+    "hipocampo"
+   ],
+   "receptores": "Receptores adrenérgicos metabotrópicos: α1, α2, β1, β2 y β3, con efectos distintos según el tejido.",
+   "vias": [
+    "proyección del locus coeruleus a casi toda la corteza",
+    "sistema simpático periférico",
+    "eje de respuesta al estrés"
+   ],
+   "procesos": [
+    "alerta y vigilancia",
+    "atención",
+    "memoria emocional",
+    "respuesta al estrés",
+    "regulación cardiovascular"
+   ],
+   "experiencia": "Cuando algo te sobresalta o te exige, se activa un sistema que te pone en estado de alerta: el corazón se acelera, la atención se estrecha y te preparás para responder. La noradrenalina interviene en esa activación, y también en cómo recordás los momentos intensos. Un nivel moderado favorece el foco; un exceso sostenido puede interferir con pensar con claridad. No es en sí buena ni mala: es parte de cómo el cuerpo y la mente se ajustan a las demandas. Se la relaciona con la ansiedad y el estrés, aunque ningún trastorno se reduce a ella.",
+   "se_sabe": [
+    "El locus coeruleus es la principal fuente de noradrenalina cerebral y aumenta su actividad ante estímulos novedosos o relevantes.",
+    "La noradrenalina modula la consolidación de memorias con carga emocional.",
+    "Fármacos que actúan sobre este sistema se usan, por ejemplo, en el tratamiento del TDAH y de algunos cuadros de ansiedad y depresión."
+   ],
+   "no_se_sabe": [
+    "Cuál es el papel preciso de las distintas poblaciones de neuronas del locus coeruleus.",
+    "Cómo se traduce la actividad de este sistema en estados subjetivos de ansiedad.",
+    "En qué medida la relación entre nivel de activación y rendimiento es una curva simple."
+   ],
+   "mito": [
+    "La noradrenalina o la adrenalina son las hormonas del miedo.",
+    "Intervienen en la activación general del cuerpo ante demandas muy distintas, entre ellas el ejercicio o un desafío estimulante; lo que se vive como miedo depende de la interpretación y del contexto."
+   ],
+   "refs": [
+    "kandel2021",
+    "purves2018",
+    "mcewen1998"
+   ]
+  },
+  {
+   "id": "acetilcolina",
+   "nombre": "Acetilcolina",
+   "tipo": "neurotransmisor clásico",
+   "resumen": "Mensajero de la unión neuromuscular y del sistema parasimpático que además modula la atención, la vigilia y la memoria en el cerebro.",
+   "origen": "La liberan las motoneuronas en los músculos, las neuronas autonómicas y grupos de neuronas colinérgicas del prosencéfalo basal y del tronco encefálico.",
+   "estructuras": [
+    "septum",
+    "hipocampo",
+    "formacion-reticular",
+    "parasimpatico",
+    "snp",
+    "medula-espinal"
+   ],
+   "receptores": "Nicotínicos (canales iónicos que se abren rápido) y muscarínicos (M1 a M5, metabotrópicos).",
+   "vias": [
+    "unión neuromuscular",
+    "sistema parasimpático",
+    "proyecciones colinérgicas del prosencéfalo basal a corteza e hipocampo",
+    "activación del sueño REM"
+   ],
+   "procesos": [
+    "contracción muscular",
+    "atención",
+    "vigilia y sueño REM",
+    "aprendizaje y memoria",
+    "regulación autonómica"
+   ],
+   "experiencia": "La acetilcolina es el mensaje que hace que un músculo se contraiga cuando decidís mover la mano. En el cerebro, en cambio, funciona más como un regulador del foco: ayuda a que la atención se dirija a lo que importa y participa en los estados de vigilia y de sueño REM. Se la vincula con la memoria, y por eso se investiga en el envejecimiento y en las demencias. Su rol en la experiencia cotidiana es discreto pero amplio: acompaña cuánto estás despierto, cuánto podés sostener la atención y cuánto aprendés de lo que vivís.",
+   "se_sabe": [
+    "Es el neurotransmisor que activa los músculos esqueléticos.",
+    "Las neuronas colinérgicas del prosencéfalo basal se pierden de manera marcada en la enfermedad de Alzheimer.",
+    "Modula el sueño REM y los estados de atención."
+   ],
+   "no_se_sabe": [
+    "Cómo se reparte exactamente su aporte a la memoria y a la atención.",
+    "Por qué los fármacos que aumentan su disponibilidad tienen un beneficio moderado en el Alzheimer.",
+    "Cuánto aporta la nicotina, que actúa sobre sus receptores, a la conducta de fumar frente a otros factores."
+   ],
+   "mito": [
+    "La acetilcolina es el neurotransmisor de la memoria.",
+    "Participa en procesos de memoria y atención, pero la memoria depende de redes con muchos otros sistemas químicos."
+   ],
+   "refs": [
+    "kandel2021",
+    "purves2018",
+    "hobson2009"
+   ]
+  },
+  {
+   "id": "gaba",
+   "nombre": "GABA",
+   "tipo": "aminoácido (neurotransmisor inhibidor)",
+   "resumen": "Principal neurotransmisor inhibidor del cerebro adulto: regula el nivel de excitación de los circuitos y evita que se descontrolen.",
+   "origen": "Lo liberan interneuronas inhibidoras de la corteza y el hipocampo, y neuronas de proyección del estriado, el globo pálido y el cerebelo.",
+   "estructuras": [
+    "cerebelo",
+    "globo-palido",
+    "putamen",
+    "caudado",
+    "talamo",
+    "hipocampo"
+   ],
+   "receptores": "GABA-A (canal iónico de acción rápida) y GABA-B (metabotrópico, de acción más lenta).",
+   "vias": [
+    "interneuronas corticales e hipocampales",
+    "vías de salida de los ganglios basales",
+    "circuitos talamocorticales",
+    "células de Purkinje del cerebelo"
+   ],
+   "procesos": [
+    "equilibrio excitación-inhibición",
+    "control motor",
+    "sueño",
+    "ansiedad",
+    "ritmos cerebrales"
+   ],
+   "experiencia": "Un sistema nervioso necesita tanto acelerar como frenar. El GABA es el principal freno: sin él, la actividad se propaga sin control, como ocurre en una convulsión. Participa en que puedas filtrar, concentrarte y bajar la activación. Las benzodiazepinas y el alcohol potencian su acción, y de ahí su efecto sedante y ansiolítico. Eso explica también por qué suspenderlos bruscamente puede ser peligroso. Sentirse más calmo no es simplemente tener más GABA: es un estado de todo el cuerpo y del contexto.",
+   "se_sabe": [
+    "Es el principal neurotransmisor inhibidor del cerebro adulto.",
+    "Las benzodiazepinas aumentan la acción del GABA sobre el receptor GABA-A.",
+    "El desequilibrio entre excitación e inhibición está implicado en la epilepsia."
+   ],
+   "no_se_sabe": [
+    "Cómo se relaciona la inhibición de las distintas interneuronas con funciones cognitivas específicas.",
+    "Si diferencias en GABA medidas con imágenes tienen valor clínico en la ansiedad o la depresión.",
+    "Cuánto contribuye la inhibición al ajuste fino de los ritmos cerebrales en humanos."
+   ],
+   "mito": [
+    "El GABA es el neurotransmisor de la calma, por lo que un suplemento de GABA relaja.",
+    "El GABA inhibe circuitos, no es un interruptor del bienestar; además, no está claro que el GABA ingerido llegue al cerebro en cantidades relevantes."
+   ],
+   "refs": [
+    "kandel2021",
+    "bear2016",
+    "purves2018"
+   ]
+  },
+  {
+   "id": "glutamato",
+   "nombre": "Glutamato",
+   "tipo": "aminoácido (neurotransmisor excitador)",
+   "resumen": "Principal neurotransmisor excitador del sistema nervioso central, esencial para la transmisión rápida y para el aprendizaje y la memoria.",
+   "origen": "Lo liberan la mayoría de las neuronas de proyección de la corteza, el hipocampo y el tálamo, y las vías sensoriales.",
+   "estructuras": [
+    "hipocampo",
+    "lobulo-frontal",
+    "talamo",
+    "cerebelo",
+    "lobulo-temporal"
+   ],
+   "receptores": "Ionotrópicos (AMPA, kainato y NMDA, que son canales) y metabotrópicos (mGluR1 a mGluR8).",
+   "vias": [
+    "conexiones corticocorticales",
+    "vías talamocorticales",
+    "circuito trisináptico del hipocampo",
+    "fibras que llegan al cerebelo"
+   ],
+   "procesos": [
+    "transmisión sináptica rápida",
+    "aprendizaje y memoria",
+    "potenciación a largo plazo",
+    "plasticidad"
+   ],
+   "experiencia": "Casi todo lo que el cerebro hace de manera rápida, desde percibir hasta mover, usa glutamato. Los receptores NMDA tienen una propiedad especial: detectan cuando dos neuronas se activan juntas y, si eso se repite, fortalecen la conexión. Ese mecanismo es una base del aprendizaje. Demasiado glutamato resulta tóxico para las neuronas, lo que importa en el daño por un ACV. No hay una \"emoción glutamatérgica\": su aporte a la experiencia es el de sostener casi toda la comunicación entre regiones.",
+   "se_sabe": [
+    "Es el principal neurotransmisor excitador del cerebro.",
+    "Los receptores NMDA participan en la potenciación a largo plazo, un modelo celular del aprendizaje.",
+    "La liberación excesiva de glutamato puede dañar neuronas (excitotoxicidad)."
+   ],
+   "no_se_sabe": [
+    "Cuánto de lo que se mide con técnicas no invasivas refleja realmente el glutamato sináptico.",
+    "Cómo se vincula su desregulación con los cuadros psiquiátricos.",
+    "Cuál es el mecanismo exacto del efecto antidepresivo rápido de la ketamina, que bloquea el receptor NMDA."
+   ],
+   "mito": [
+    "Más glutamato es mejor para la memoria.",
+    "La memoria depende de un equilibrio fino; un exceso es dañino y la plasticidad requiere muchas moléculas y procesos."
+   ],
+   "refs": [
+    "kandel2001",
+    "kandel2021",
+    "bear2016"
+   ]
+  },
+  {
+   "id": "opioides",
+   "nombre": "Opioides endógenos (endorfinas y otros)",
+   "tipo": "neuropéptidos",
+   "resumen": "Familia de péptidos que el cuerpo produce, entre ellos las endorfinas, que modulan el dolor, el placer, el vínculo y la respuesta al estrés.",
+   "origen": "Se sintetizan en el hipotálamo y la hipófisis (endorfinas) y en neuronas de la médula espinal, el tronco encefálico y el sistema límbico (encefalinas y dinorfinas).",
+   "estructuras": [
+    "sgp",
+    "hipotalamo",
+    "hipofisis",
+    "accumbens",
+    "amigdala",
+    "medula-espinal"
+   ],
+   "receptores": "Receptores μ, δ y κ, metabotrópicos; el receptor μ es el principal para la analgesia y el efecto de la morfina.",
+   "vias": [
+    "control descendente del dolor desde la sustancia gris periacueductal",
+    "circuito de recompensa",
+    "eje hipotálamo-hipófisis"
+   ],
+   "procesos": [
+    "analgesia",
+    "placer y gusto",
+    "vinculación social",
+    "respuesta al estrés",
+    "dependencia a opioides"
+   ],
+   "experiencia": "El cuerpo tiene sus propios analgésicos: los opioides endógenos. Ayudan a que el dolor se module según el contexto, por ejemplo cuando una lesión pasa casi inadvertida en medio de una emergencia. También se asocian con el placer del gusto y con el consuelo del contacto social, y por eso se estudian en el apego y el duelo. Los fármacos opioides actúan sobre estos mismos receptores, lo que explica su poder analgésico y su riesgo de dependencia. Hablar del \"subidón de endorfinas\" es una simplificación: lo que se siente depende de muchos sistemas.",
+   "se_sabe": [
+    "Los receptores opioides y sus ligandos endógenos se descubrieron en los años setenta.",
+    "La sustancia gris periacueductal forma parte de un sistema descendente que modula el dolor.",
+    "Los opioides endógenos se vinculan con el placer \"de gustar\" en regiones específicas del circuito de recompensa (Kringelbach y Berridge, 2009)."
+   ],
+   "no_se_sabe": [
+    "Cuánto contribuyen las endorfinas al bienestar tras el ejercicio; la medición en humanos es difícil.",
+    "Cómo se reparte el rol de cada tipo de receptor en la experiencia de placer.",
+    "Qué papel exacto cumplen en el vínculo social humano."
+   ],
+   "mito": [
+    "El \"subidón del corredor\" es producto de las endorfinas.",
+    "Las endorfinas aumentan con el ejercicio, pero no está establecido que expliquen el bienestar posterior; probablemente intervengan también los endocannabinoides y otros factores."
+   ],
+   "refs": [
+    "kringelbach2009",
+    "kandel2021",
+    "purves2018"
+   ]
+  },
+  {
+   "id": "oxitocina",
+   "nombre": "Oxitocina",
+   "tipo": "neuropéptido (hormona)",
+   "resumen": "Péptido producido en el hipotálamo que actúa como hormona en el parto y la lactancia y como neuromodulador en la conducta social.",
+   "origen": "Se sintetiza en los núcleos paraventricular y supraóptico del hipotálamo y se libera desde la neurohipófisis a la sangre y desde proyecciones hacia otras regiones cerebrales.",
+   "estructuras": [
+    "hipotalamo",
+    "hipofisis",
+    "amigdala",
+    "accumbens",
+    "septum"
+   ],
+   "receptores": "OXTR, un receptor metabotrópico, presente en regiones como la amígdala y el accumbens.",
+   "vias": [
+    "hipotálamo a neurohipófisis (acción hormonal)",
+    "proyecciones hipotalámicas a límbico y tronco"
+   ],
+   "procesos": [
+    "parto y lactancia",
+    "apego en mamíferos",
+    "conducta social",
+    "sensibilidad al contexto social",
+    "estrés"
+   ],
+   "experiencia": "La oxitocina se hizo famosa como la molécula del amor, pero la realidad es más matizada. Interviene en el parto, la lactancia y en los vínculos entre madres y crías de muchos mamíferos. En humanos, algunos estudios asocian su administración con cambios en la confianza o la atención social, aunque los resultados varían según la persona y el contexto, y hay debate sobre su alcance. Lo que sentimos al abrazar a alguien querido depende de muchos factores: historia, contexto, cuerpo. La oxitocina es una pieza, no la causa del amor.",
+   "se_sabe": [
+    "Es esencial para la eyección de la leche y participa en las contracciones del parto.",
+    "En roedores de campo, el sistema oxitocina-vasopresina se vincula con la formación de lazos de pareja (Insel y Young, 2001).",
+    "Su efecto sobre la conducta social depende del contexto y de las características de la persona."
+   ],
+   "no_se_sabe": [
+    "Si la oxitocina administrada por vía nasal alcanza el cerebro humano en cantidades relevantes.",
+    "Cuánto de los hallazgos en animales se traslada a las relaciones humanas.",
+    "Cuál es su valor terapéutico en cuadros como el autismo o la ansiedad social."
+   ],
+   "mito": [
+    "La oxitocina es la hormona del amor y la confianza.",
+    "Participa en el vínculo, pero también en el parto, y sus efectos sociales dependen del contexto; en algunos escenarios puede acentuar la preferencia por el propio grupo."
+   ],
+   "refs": [
+    "insel2001",
+    "kandel2021",
+    "purves2018"
+   ]
+  },
+  {
+   "id": "vasopresina",
+   "nombre": "Vasopresina",
+   "tipo": "neuropéptido (hormona)",
+   "resumen": "Péptido hipotalámico que regula el equilibrio de agua y la presión arterial y que, en el cerebro, participa en la conducta social y la respuesta al estrés.",
+   "origen": "Se sintetiza en los núcleos paraventricular y supraóptico del hipotálamo y se libera desde la neurohipófisis y desde proyecciones centrales.",
+   "estructuras": [
+    "hipotalamo",
+    "hipofisis",
+    "septum",
+    "amigdala"
+   ],
+   "receptores": "V1a y V1b (acoplados a la señalización intracelular de calcio) y V2 (en el riñón, donde regula el agua).",
+   "vias": [
+    "hipotálamo a neurohipófisis",
+    "proyecciones hipotalámicas al septum y al sistema límbico",
+    "eje del estrés (acción sobre la hipófisis)"
+   ],
+   "procesos": [
+    "equilibrio hídrico",
+    "presión arterial",
+    "respuesta al estrés",
+    "conductas sociales y de pareja en animales"
+   ],
+   "experiencia": "La vasopresina es sobre todo la hormona que ayuda al cuerpo a conservar agua. En el cerebro participa además en la respuesta al estrés y en conductas sociales de algunos animales, como los vínculos de pareja de los topillos de pradera. En humanos la evidencia es mucho más limitada y no justifica relacionarla de forma simple con la conducta. Lo que aporta a la vida psicológica es la conexión entre el estado del cuerpo, la sed, la presión y el estrés, y lo que se siente y se hace.",
+   "se_sabe": [
+    "Actúa en el riñón (receptor V2) para concentrar la orina.",
+    "El eje vasopresina-oxitocina está involucrado en el vínculo de pareja en topillos de pradera (Insel y Young, 2001).",
+    "Potencia la acción de la hormona liberadora de corticotropina en el eje del estrés."
+   ],
+   "no_se_sabe": [
+    "Cuánto de lo encontrado en roedores aplica a la conducta social humana.",
+    "Qué papel exacto cumple en trastornos del neurodesarrollo.",
+    "Cómo se integra su acción con la de la oxitocina en humanos."
+   ],
+   "mito": [
+    "La vasopresina determina la fidelidad en la pareja.",
+    "Es un resultado de estudios con topillos; en humanos no se conoce una relación tan directa."
+   ],
+   "refs": [
+    "insel2001",
+    "kandel2021",
+    "purves2018"
+   ]
+  },
+  {
+   "id": "histamina",
+   "nombre": "Histamina",
+   "tipo": "neurotransmisor clásico (amina)",
+   "resumen": "Además de su papel inmunológico, actúa en el cerebro como promotor de la vigilia, y su sistema nace en el hipotálamo.",
+   "origen": "Las neuronas histaminérgicas están en el núcleo tuberomamilar del hipotálamo posterior y se proyectan a casi todo el encéfalo.",
+   "estructuras": [
+    "hipotalamo",
+    "talamo",
+    "formacion-reticular",
+    "lobulo-frontal"
+   ],
+   "receptores": "H1, H2, H3 y H4, todos metabotrópicos; H1 y H3 son los más relevantes en el sistema nervioso central.",
+   "vias": [
+    "proyecciones desde el hipotálamo posterior a corteza, tálamo y tronco",
+    "sistema de vigilia junto con noradrenalina, serotonina y orexina"
+   ],
+   "procesos": [
+    "vigilia",
+    "ritmo sueño-vigilia",
+    "apetito",
+    "atención"
+   ],
+   "experiencia": "Quien tomó un antihistamínico de primera generación para una alergia y se sintió con sueño conoció, sin saberlo, el rol de la histamina en el cerebro: ayuda a mantenerte despierto. Sus neuronas están más activas durante la vigilia y casi se apagan durante el sueño. Interviene en el apetito y en cómo regula el cuerpo el ciclo de día y noche. Su papel en la vida psicológica es el de sostener el nivel de alerta sobre el cual ocurren la atención, el pensamiento y el ánimo.",
+   "se_sabe": [
+    "Las neuronas histaminérgicas son más activas durante la vigilia.",
+    "Los antihistamínicos H1 que atraviesan la barrera hematoencefálica producen somnolencia.",
+    "El hipotálamo coordina el ciclo sueño-vigilia (Saper y cols., 2005)."
+   ],
+   "no_se_sabe": [
+    "Cómo contribuye con precisión al aprendizaje y la memoria.",
+    "Qué rol cumple en cuadros neuropsiquiátricos.",
+    "Cuál es el valor terapéutico de modular los receptores H3 en humanos."
+   ],
+   "mito": [
+    "La histamina es solo una sustancia de la alergia.",
+    "Fuera del sistema inmune también es un neurotransmisor que interviene en la vigilia."
+   ],
+   "refs": [
+    "saper2005",
+    "kandel2021",
+    "purves2018"
+   ]
+  },
+  {
+   "id": "endocannabinoides",
+   "nombre": "Endocannabinoides",
+   "tipo": "lípidos (neuromoduladores)",
+   "resumen": "Moléculas lipídicas que el propio cuerpo produce y que regulan, hacia atrás, cuánto neurotransmisor se libera, con efectos en el ánimo, el dolor, el apetito y la memoria.",
+   "origen": "Se sintetizan a demanda en la neurona que recibe la señal (postsináptica) y viajan hacia atrás hasta la terminal presináptica; los principales son la anandamida y el 2-AG.",
+   "estructuras": [
+    "hipocampo",
+    "cerebelo",
+    "amigdala",
+    "caudado",
+    "putamen",
+    "hipotalamo"
+   ],
+   "receptores": "CB1 (muy abundante en el cerebro) y CB2 (sobre todo en células inmunes y, en menor medida, en el cerebro).",
+   "vias": [
+    "señalización retrógrada en sinapsis excitadoras e inhibidoras",
+    "regulación del apetito en el hipotálamo",
+    "modulación del dolor y del estrés"
+   ],
+   "procesos": [
+    "modulación sináptica",
+    "apetito",
+    "dolor",
+    "regulación del estrés y del ánimo",
+    "memoria y extinción del miedo"
+   ],
+   "experiencia": "El sistema endocannabinoide funciona como un regulador fino del volumen de las comunicaciones entre neuronas: cuando una neurona está muy activa, libera estas moléculas para pedirle a la anterior que baje un poco la señal. Participa en el apetito, el dolor, el sueño, el estrés y en la memoria. El THC del cannabis actúa sobre el receptor CB1, y de ahí sus efectos sobre la percepción, la atención y la memoria. Que el cuerpo tenga este sistema no significa que consumir cannabis sea inocuo ni que sea terapéutico para cualquier cosa.",
+   "se_sabe": [
+    "Los endocannabinoides son mensajeros retrógrados: van de la neurona receptora a la emisora.",
+    "El THC actúa sobre el receptor CB1 y altera la memoria y la atención de manera aguda.",
+    "El sistema participa en la regulación del apetito y del dolor."
+   ],
+   "no_se_sabe": [
+    "Cuál es su papel exacto en la regulación del ánimo y la ansiedad en humanos.",
+    "Qué proporción de los efectos clínicos de los cannabinoides se debe a este sistema.",
+    "Cómo se vincula con el bienestar tras el ejercicio."
+   ],
+   "mito": [
+    "Los cannabinoides naturales del cuerpo hacen que el cannabis sea un tratamiento natural.",
+    "Que exista un sistema endocannabinoide no implica que el cannabis sea seguro o curativo; sus efectos y riesgos dependen de dosis, edad y vulnerabilidad."
+   ],
+   "refs": [
+    "kandel2021",
+    "purves2018",
+    "volkow2016"
+   ]
+  }
+ ],
+ "redes": [
+  {
+   "id": "dmn",
+   "nombre": "Red por defecto (default mode network)",
+   "otros_nombres": [
+    "red de modo por defecto",
+    "DMN",
+    "red por defecto"
+   ],
+   "estructuras": [
+    "cpf-ventromedial",
+    "cingulada-posterior",
+    "precuneo",
+    "giro-angular",
+    "hipocampo",
+    "lobulo-temporal"
+   ],
+   "funcion": "Es un conjunto de regiones que tienden a activarse juntas cuando la mente no está atendiendo a una tarea externa exigente. Incluye zonas mediales de la corteza prefrontal y parietal, el giro angular y partes del lóbulo temporal medial. Se la asocia con pensar en uno mismo, recordar el pasado, imaginar el futuro y pensar en los demás. Se descubrió porque estas áreas bajaban su actividad cuando se empezaba una tarea, y hoy se sabe que también se activan en tareas internas. No es una región de \"no hacer nada\".",
+   "experiencia": "Se relaciona con la divagación mental, los recuerdos y la imaginación del futuro. Cuando se vuelve repetitiva y negativa, se la vincula con la rumiación. Pero no es mala: te permite planificar, empatizar y darle sentido a tu historia. Lo que importa es la flexibilidad para pasar de un modo a otro.",
+   "evidencia": [
+    [
+     "establecido",
+     "Un conjunto de regiones mediales prefrontales, parietales y temporales muestra actividad coordinada en reposo y baja al iniciar tareas que demandan atención externa."
+    ],
+    [
+     "respaldado",
+     "Participa en la memoria autobiográfica, la imaginación del futuro y el pensamiento social."
+    ],
+    [
+     "respaldado",
+     "Su conectividad se asocia con la rumiación y se ha observado alterada en la depresión, aunque con resultados no uniformes."
+    ],
+    [
+     "debatido",
+     "Si es una red única o un conjunto de subredes con funciones distintas."
+    ]
+   ],
+   "refs": [
+    "raichle2015",
+    "buckner2008",
+    "yeo2011"
+   ]
+  },
+  {
+   "id": "saliencia",
+   "nombre": "Red de saliencia",
+   "otros_nombres": [
+    "red cíngulo-opercular",
+    "red de saliencia ventral",
+    "salience network"
+   ],
+   "estructuras": [
+    "insula",
+    "cingulada-anterior",
+    "amigdala",
+    "hipotalamo"
+   ],
+   "funcion": "Está formada centralmente por la ínsula anterior y la corteza cingulada anterior, con conexiones a estructuras subcorticales como la amígdala. Detecta lo que es relevante entre todo lo que llega, sea un estímulo externo o una señal del cuerpo, y ayuda a alternar entre la red por defecto y las redes de control. Integra información sobre el estado interno, como el latido o la incomodidad, con la situación presente. Una hipótesis influyente propone que funciona como un interruptor entre modos de procesamiento.",
+   "experiencia": "Es la red que hace que algo te llame la atención: un ruido, tu nombre, una punzada en el pecho. Se relaciona con cómo sentís tu cuerpo y con qué te parece importante en cada momento. Cuando está muy sensible, hasta lo neutro puede sentirse como amenaza.",
+   "evidencia": [
+    [
+     "establecido",
+     "La ínsula anterior y el cíngulo anterior se activan juntos ante estímulos relevantes y en tareas de atención interoceptiva."
+    ],
+    [
+     "respaldado",
+     "Participa en el cambio entre la red por defecto y las redes ejecutivas."
+    ],
+    [
+     "hipotesis",
+     "Funciona como interruptor entre redes (Menon y Uddin, 2010)."
+    ],
+    [
+     "debatido",
+     "Qué tanto su rol es específico de la saliencia o general de la atención."
+    ]
+   ],
+   "refs": [
+    "menon2010",
+    "craig2009",
+    "yeo2011"
+   ]
+  },
+  {
+   "id": "ejecutiva",
+   "nombre": "Red ejecutiva (frontoparietal)",
+   "otros_nombres": [
+    "red de control central",
+    "red frontoparietal",
+    "red de control ejecutivo"
+   ],
+   "estructuras": [
+    "cpf-dorsolateral",
+    "parietal-posterior",
+    "cingulada-anterior",
+    "lobulo-frontal"
+   ],
+   "funcion": "Reúne regiones de la corteza prefrontal dorsolateral y de la corteza parietal posterior. Interviene cuando hay que sostener información en mente, planificar, resolver problemas, inhibir respuestas automáticas y ajustar la conducta a un objetivo. Es muy flexible: se acopla con distintas redes según lo que la tarea pida. La corteza prefrontal en su conjunto, más que mandar sobre el resto del cerebro, aporta sesgos que guían el procesamiento hacia lo que sirve a los objetivos actuales.",
+   "experiencia": "Es la que usás cuando te concentrás en una cuenta, resistís la tentación de mirar el celular o armás un plan. Se cansa y se resiente con el estrés, el sueño corto y la sobrecarga. Por eso planificar cuesta más cuando estás agotado.",
+   "evidencia": [
+    [
+     "establecido",
+     "La corteza prefrontal lateral y parietal posterior se activan en tareas de memoria de trabajo y control cognitivo."
+    ],
+    [
+     "respaldado",
+     "Su actividad se asocia con inhibir respuestas y sostener metas (Miller y Cohen, 2001)."
+    ],
+    [
+     "hipotesis",
+     "Funciona como red de control flexible que se reconfigura según la tarea."
+    ],
+    [
+     "debatido",
+     "Cuántas subredes hay y cómo se delimitan."
+    ]
+   ],
+   "refs": [
+    "miller2001",
+    "yeo2011",
+    "aronracine2004"
+   ]
+  },
+  {
+   "id": "atencion-dorsal",
+   "nombre": "Red de atención dorsal",
+   "otros_nombres": [
+    "red dorsal de atención",
+    "red frontoparietal dorsal"
+   ],
+   "estructuras": [
+    "parietal-posterior",
+    "premotora",
+    "lobulo-parietal",
+    "lobulo-frontal"
+   ],
+   "funcion": "Incluye el surco intraparietal y el campo ocular frontal, entre otras zonas. Dirige la atención de modo voluntario, de arriba hacia abajo, según nuestras metas: buscar a alguien en una multitud, seguir un objeto, elegir hacia dónde mirar. Trabaja junto con una red ventral, que se activa cuando aparece algo inesperado y relevante y nos interrumpe. La distinción propuesta por Corbetta y Shulman (2002) sigue siendo un marco de referencia, aunque los detalles se discuten.",
+   "experiencia": "Es la atención que dirigís a propósito: leer un texto, buscar tus llaves. Cuando algo te distrae y te saca de lo que hacías, interviene más la red ventral. Poder sostener o retomar el foco depende de cómo trabajan juntas.",
+   "evidencia": [
+    [
+     "establecido",
+     "Regiones frontales y parietales dorsales se activan al dirigir la atención de forma voluntaria."
+    ],
+    [
+     "respaldado",
+     "Existe una red ventral que responde a estímulos inesperados y relevantes, con relación recíproca con la dorsal."
+    ],
+    [
+     "hipotesis",
+     "La red ventral actúa como un \"circuit breaker\" que interrumpe el foco dorsal."
+    ],
+    [
+     "debatido",
+     "La separación exacta entre ambas redes y su lateralización."
+    ]
+   ],
+   "refs": [
+    "corbetta2002",
+    "yeo2011",
+    "kolb2021"
+   ]
+  },
+  {
+   "id": "sensoriomotora",
+   "nombre": "Red sensoriomotora",
+   "otros_nombres": [
+    "red somatomotora",
+    "red motora",
+    "red somatosensorial-motora"
+   ],
+   "estructuras": [
+    "motora-primaria",
+    "somatosensorial-primaria",
+    "premotora",
+    "motora-suplementaria",
+    "cerebelo",
+    "putamen"
+   ],
+   "funcion": "Agrupa las cortezas motora y somatosensorial primarias a lo largo de la circunvolución central, junto con áreas premotoras y suplementarias. En la corteza, el cuerpo está representado de manera ordenada, como lo mostraron Penfield y Boldrey (1937), con más espacio para manos y boca. Esta red se coordina con el cerebelo y los ganglios basales para iniciar, ajustar y automatizar el movimiento, y para integrar lo que sentimos en la piel, los músculos y las articulaciones.",
+   "experiencia": "Es la base de moverte y sentir el cuerpo en acción: caminar, escribir, atarte los cordones. También participa cuando imaginás un movimiento. El cuidado del cuerpo, el ejercicio y las prácticas de movimiento se apoyan en estas conexiones entre sensación y acción.",
+   "evidencia": [
+    [
+     "establecido",
+     "Las cortezas motora y somatosensorial primarias muestran una organización topográfica del cuerpo."
+    ],
+    [
+     "establecido",
+     "Estas áreas se conectan con el cerebelo y los ganglios basales para el control del movimiento."
+    ],
+    [
+     "respaldado",
+     "Se activan también al imaginar o observar movimientos."
+    ],
+    [
+     "debatido",
+     "Qué tan fiel es la imagen clásica del \"homúnculo\" respecto de la organización real, que es más superpuesta."
+    ]
+   ],
+   "refs": [
+    "penfield1937",
+    "kandel2021",
+    "yeo2011"
+   ]
+  },
+  {
+   "id": "visual",
+   "nombre": "Red visual",
+   "otros_nombres": [
+    "red occipital",
+    "sistema visual"
+   ],
+   "estructuras": [
+    "v1",
+    "visual-asociativa",
+    "fusiforme",
+    "lobulo-occipital",
+    "talamo"
+   ],
+   "funcion": "Incluye la corteza visual primaria (V1) y las áreas visuales de asociación del lóbulo occipital, con extensiones al lóbulo temporal inferior y parietal. La información viaja desde la retina por el tálamo hasta V1, y desde allí se procesan características como bordes, color y movimiento. En paralelo, una vía \"ventral\" se ocupa sobre todo de reconocer qué es lo que vemos, y una \"dorsal\" de dónde está y cómo actuar sobre eso. Hay regiones muy sensibles a rostros, como el área fusiforme, aunque su especificidad se discute.",
+   "experiencia": "Gran parte de lo que sentimos como \"ver\" no es una copia de la realidad: el cerebro interpreta y completa lo que llega. Se activa también al imaginar o recordar imágenes y en los sueños. La atención y las expectativas modifican lo que percibimos.",
+   "evidencia": [
+    [
+     "establecido",
+     "V1 recibe la información de la retina vía tálamo y está organizada de manera retinotópica."
+    ],
+    [
+     "respaldado",
+     "Existen dos vías principales: ventral (qué) y dorsal (dónde y cómo)."
+    ],
+    [
+     "respaldado",
+     "El área fusiforme responde de manera marcada a rostros (Kanwisher y cols., 1997)."
+    ],
+    [
+     "debatido",
+     "Si el área fusiforme es específica de rostros o de una pericia visual más general."
+    ]
+   ],
+   "refs": [
+    "kanwisher1997",
+    "kandel2021",
+    "yeo2011"
+   ]
+  }
+ ],
+ "desarrollo": [
+  {
+   "id": "gestacion",
+   "nombre": "Gestación",
+   "edad": "Desde la concepción hasta el nacimiento",
+   "texto": "El sistema nervioso empieza a formarse en las primeras semanas con el cierre del tubo neural. Después se multiplican las neuronas, migran hasta su lugar y se conectan, en un proceso que sigue durante toda la gestación y se prolonga después del nacimiento. La mayoría de las neuronas se generan antes de nacer, y muchas se eliminan de manera natural. Los genes marcan un plan general, pero el ambiente intrauterino, como la nutrición, las infecciones o el estrés extremo de la madre, puede influir. Las sinapsis empiezan a formarse y a ajustarse con la actividad desde muy temprano.",
+   "claves": [
+    "El tubo neural se cierra en las primeras semanas; fallas en este proceso producen malformaciones como la espina bífida.",
+    "Las neuronas se generan, migran y se conectan siguiendo un plan genético y señales del entorno.",
+    "La nutrición, ciertas infecciones, el alcohol y otros tóxicos pueden afectar el desarrollo.",
+    "Gran parte de la organización fina se completa después del nacimiento."
+   ],
+   "estructuras": [
+    "medula-espinal",
+    "lobulo-frontal",
+    "hipocampo",
+    "cerebelo"
+   ],
+   "articulos": [
+    "psicologia-perinatal"
+   ],
+   "refs": [
+    "kandel2021",
+    "purves2018",
+    "bethlehem2022"
+   ]
+  },
+  {
+   "id": "infancia",
+   "nombre": "Infancia",
+   "edad": "0 a 11 años aproximadamente",
+   "texto": "Los primeros años son un período de enorme crecimiento: el volumen cerebral aumenta rápido, se forman muchísimas sinapsis y luego se eliminan las menos usadas, en un proceso llamado poda sináptica. La mielinización, que recubre los axones para acelerar la señal, avanza de las áreas sensoriales y motoras hacia las asociativas. En esta etapa la experiencia pesa mucho. El estudio de Bucarest mostró que niños criados en instituciones con cuidado muy deficiente tuvieron peores resultados cognitivos y que los que pasaron antes a familias de acogida se recuperaron mejor (Nelson y cols., 2007).",
+   "claves": [
+    "La poda sináptica y la mielinización moldean los circuitos según la experiencia.",
+    "Hay períodos sensibles, en los que ciertas experiencias tienen mayor impacto, aunque pocos son ventanas que se cierran del todo.",
+    "El cuidado estable y sensible favorece el desarrollo; la privación grave lo perjudica.",
+    "Las áreas sensoriales y motoras maduran antes que las prefrontales."
+   ],
+   "estructuras": [
+    "lobulo-occipital",
+    "hipocampo",
+    "amigdala",
+    "cpf-dorsolateral",
+    "cuerpo-calloso"
+   ],
+   "articulos": [
+    "el-apego",
+    "jean-piaget",
+    "lev-vygotsky"
+   ],
+   "refs": [
+    "giedd1999",
+    "nelson2007",
+    "bethlehem2022"
+   ]
+  },
+  {
+   "id": "adolescencia",
+   "nombre": "Adolescencia",
+   "edad": "Aproximadamente 10 a 20 años, con variaciones",
+   "texto": "Es una etapa de reorganización: la sustancia gris de la corteza prefrontal se reduce de forma gradual mientras la sustancia blanca sigue aumentando, y mejoran la conectividad y la velocidad de procesamiento (Giedd y cols., 1999). Los sistemas de recompensa y emoción maduran antes que las redes de control, lo que podría contribuir a la búsqueda de novedad y a la mayor sensibilidad al grupo (Casey y cols., 2008). Esto no es un déficit sino una etapa con tareas propias: autonomía, identidad, vínculos. No existe una edad exacta en que el cerebro \"termina\" de madurar.",
+   "claves": [
+    "Hay mayor sensibilidad a la recompensa y a la opinión de los pares.",
+    "Las redes de control mejoran gradualmente, a ritmos que varían entre personas.",
+    "Es un período de oportunidad, con alta plasticidad y también de mayor vulnerabilidad al estrés y al consumo.",
+    "La idea de que el cerebro madura de golpe a los 25 años no tiene fundamento; el desarrollo es gradual y continuo."
+   ],
+   "estructuras": [
+    "cpf-dorsolateral",
+    "accumbens",
+    "amigdala",
+    "cpf-ventromedial",
+    "cuerpo-calloso"
+   ],
+   "articulos": [
+    "padres-de-adolescentes",
+    "erik-erikson"
+   ],
+   "refs": [
+    "giedd1999",
+    "casey2008",
+    "bethlehem2022"
+   ]
+  },
+  {
+   "id": "adultez",
+   "nombre": "Adultez",
+   "edad": "Aproximadamente 20 a 60 años",
+   "texto": "En la adultez el cerebro es relativamente estable, aunque no estático. El volumen de sustancia gris comienza a disminuir lentamente y la sustancia blanca mantiene su integridad hasta mediana edad. Los mapas poblacionales de volumen cerebral a lo largo de la vida muestran trayectorias suaves, con mucha variabilidad entre personas (Bethlehem y cols., 2022). Las habilidades que dependen de la experiencia acumulada, como el vocabulario, suelen sostenerse o mejorar, mientras que la velocidad de procesamiento tiende a declinar de forma gradual. El estilo de vida, el sueño, el estrés y la actividad influyen.",
+   "claves": [
+    "Los cambios son graduales y muy variables entre personas.",
+    "El conocimiento acumulado se sostiene mientras la velocidad de procesamiento disminuye despacio.",
+    "El estrés crónico, el sueño insuficiente y el aislamiento afectan al cerebro.",
+    "La actividad física y mental, y los vínculos, se asocian con mejor salud cerebral."
+   ],
+   "estructuras": [
+    "cpf-dorsolateral",
+    "hipocampo",
+    "cuerpo-calloso",
+    "hipotalamo"
+   ],
+   "articulos": [
+    "estres-cronico-y-cuerpo",
+    "insomnio",
+    "transiciones-vitales"
+   ],
+   "refs": [
+    "bethlehem2022",
+    "mcewen1998",
+    "kandel2021"
+   ]
+  },
+  {
+   "id": "envejecimiento",
+   "nombre": "Envejecimiento",
+   "edad": "Aproximadamente desde los 60 años",
+   "texto": "Con la edad, el volumen de varias regiones disminuye, sobre todo en la corteza prefrontal y el hipocampo, y la velocidad de procesamiento y la memoria episódica tienden a declinar en promedio (Bethlehem y cols., 2022). Pero hay una enorme variabilidad: muchas personas mayores mantienen un buen funcionamiento cognitivo y compensan con experiencia y con el uso de redes adicionales. El envejecimiento normal es distinto de las demencias, que son enfermedades y no una consecuencia inevitable de la edad. Se asocian con una mejor trayectoria la actividad física, la vida social y la salud cardiovascular.",
+   "claves": [
+    "El envejecimiento normal no es lo mismo que una demencia.",
+    "Hay mucha variabilidad individual en el ritmo y las áreas afectadas.",
+    "Algunas capacidades, como el vocabulario, se conservan o mejoran.",
+    "Salud cardiovascular, actividad y vínculos se relacionan con mejor funcionamiento."
+   ],
+   "estructuras": [
+    "hipocampo",
+    "cpf-dorsolateral",
+    "lobulo-temporal",
+    "sustancia-negra"
+   ],
+   "articulos": [
+    "vejez-y-jubilacion",
+    "la-memoria"
+   ],
+   "refs": [
+    "bethlehem2022",
+    "squire2004",
+    "kandel2021"
+   ]
+  },
+  {
+   "id": "plasticidad",
+   "nombre": "Plasticidad a lo largo de la vida",
+   "edad": "Toda la vida",
+   "texto": "El cerebro cambia con la experiencia en todas las edades. La plasticidad incluye el fortalecimiento o debilitamiento de sinapsis, cambios en la mielina y reorganización de mapas corticales, y es la base del aprendizaje y de la recuperación tras algunas lesiones. Es mayor en períodos tempranos, pero no desaparece en la adultez. Los estudios de aprendizaje de habilidades muestran cambios estructurales en las regiones implicadas. Eso no significa que todo sea modificable a voluntad: hay límites, y la recuperación tras un daño depende de su tipo y extensión. Tampoco se debe vender como promesa lo que no tiene respaldo.",
+   "claves": [
+    "Aprender implica cambios físicos en las conexiones neuronales.",
+    "La plasticidad es mayor en la infancia pero persiste en la vida adulta.",
+    "La experiencia moldea los circuitos, para bien y para mal, como en el estrés crónico o el trauma.",
+    "Hay límites: no toda función se recupera, y la promesa de \"reprogramar\" el cerebro suele exagerar."
+   ],
+   "estructuras": [
+    "hipocampo",
+    "cerebelo",
+    "somatosensorial-primaria",
+    "cpf-dorsolateral"
+   ],
+   "articulos": [
+    "la-memoria",
+    "neuropsicologia",
+    "mind-and-life-y-la-neurociencia-de-la-meditacion"
+   ],
+   "refs": [
+    "hebb1949",
+    "kandel2001",
+    "squire2004"
+   ]
+  }
+ ],
+ "autores": [
+  {
+   "nombre": "Alexander Luria",
+   "fechas": "(1902–1977)",
+   "aporte": "Neuropsicólogo soviético, discípulo de Vygotsky. Estudió a pacientes con lesiones cerebrales y propuso que las funciones complejas dependen de sistemas funcionales distribuidos y no de centros aislados. En El cerebro en acción describió tres unidades funcionales del cerebro. Sus casos clínicos, como el de Zasetsky, ayudaron a fundar la neuropsicología moderna.",
+   "articulo": "alexander-luria",
+   "refs": [
+    "luria1973"
+   ]
+  },
+  {
+   "nombre": "Donald Hebb",
+   "fechas": "(1904–1985)",
+   "aporte": "Psicólogo canadiense. En La organización de la conducta (1949) propuso que cuando una neurona participa repetidamente en activar a otra, la conexión entre ambas se fortalece, y que los ensambles neuronales son una base del aprendizaje. Esta idea, resumida como neuronas que se activan juntas se conectan, inspiró la investigación posterior sobre plasticidad y potenciación a largo plazo.",
+   "articulo": null,
+   "refs": [
+    "hebb1949"
+   ]
+  },
+  {
+   "nombre": "Eric Kandel",
+   "fechas": "(n. 1929)",
+   "aporte": "Neurobiólogo austriaco-estadounidense. Estudió el caracol marino Aplysia para mostrar cómo el aprendizaje modifica las sinapsis y cómo la memoria a largo plazo requiere síntesis de proteínas. Recibió el Premio Nobel de Fisiología o Medicina en 2000, junto con Carlsson y Greengard. Es coeditor del tratado Principles of Neural Science.",
+   "articulo": "eric-kandel",
+   "refs": [
+    "kandel2001",
+    "kandel2021"
+   ]
+  },
+  {
+   "nombre": "Antonio Damasio",
+   "fechas": "(n. 1944)",
+   "aporte": "Neurólogo portugués-estadounidense. Estudió pacientes con daño en la corteza prefrontal ventromedial, que conservaban el razonamiento formal pero tomaban malas decisiones, y propuso que las emociones y las señales del cuerpo participan en decidir. Formuló la hipótesis del marcador somático, que sigue siendo debatida, y escribió sobre la base corporal del sentimiento y del sí mismo.",
+   "articulo": "antonio-damasio",
+   "refs": [
+    "damasio1994"
+   ]
+  },
+  {
+   "nombre": "Joseph LeDoux",
+   "fechas": "(n. 1949)",
+   "aporte": "Neurocientífico estadounidense. Estudió en ratas los circuitos del condicionamiento de miedo, con la amígdala como pieza importante. Más tarde propuso distinguir entre circuitos que detectan y responden ante amenazas y los procesos que generan el sentimiento consciente de miedo, y criticó que se hable de un centro del miedo.",
+   "articulo": "joseph-ledoux-y-el-miedo",
+   "refs": [
+    "ledoux2000",
+    "ledouxpine2016"
+   ]
+  },
+  {
+   "nombre": "Jaak Panksepp",
+   "fechas": "(1943–2017)",
+   "aporte": "Neurocientífico estonio-estadounidense, creador del término neurociencia afectiva. Propuso, a partir de estimulación cerebral en animales, sistemas emocionales básicos de origen subcortical, como búsqueda, miedo, rabia, cuidado, pánico/tristeza y juego. Sus ideas influyeron en la comprensión de las emociones, aunque su alcance en humanos se discute.",
+   "articulo": "jaak-panksepp",
+   "refs": [
+    "panksepp1998"
+   ]
+  },
+  {
+   "nombre": "Michael Gazzaniga",
+   "fechas": "(n. 1939)",
+   "aporte": "Neurocientífico estadounidense. Con Roger Sperry y otros estudió a pacientes con cerebro dividido, a quienes se les había seccionado el cuerpo calloso. Mostró que cada hemisferio procesa de manera distinta cierta información, y propuso la idea de un intérprete en el hemisferio izquierdo que construye explicaciones. Su trabajo no respalda el mito de personas de cerebro izquierdo o derecho.",
+   "articulo": null,
+   "refs": [
+    "gazzaniga2005"
+   ]
+  },
+  {
+   "nombre": "Oliver Sacks",
+   "fechas": "(1933–2015)",
+   "aporte": "Neurólogo y escritor británico. Divulgó casos clínicos de personas con alteraciones neurológicas, como en El hombre que confundió a su mujer con un sombrero (1985), mostrando cómo se vive y se reorganiza la identidad ante un daño cerebral. Su aporte es sobre todo narrativo y humanista, y sus relatos se leen como casos individuales, no como pruebas experimentales.",
+   "articulo": null,
+   "refs": [
+    "sacks1985"
+   ]
+  },
+  {
+   "nombre": "Lisa Feldman Barrett",
+   "fechas": "(n. 1963)",
+   "aporte": "Psicóloga y neurocientífica estadounidense-canadiense. Propone la teoría de la emoción construida: las emociones se generan cuando el cerebro interpreta señales del cuerpo según el contexto y la experiencia previa, y no son circuitos innatos universales. Su visión es influyente y también criticada por otros investigadores de la emoción.",
+   "articulo": null,
+   "refs": [
+    "barrett2017",
+    "lindquist2012"
+   ]
+  },
+  {
+   "nombre": "Karl Friston",
+   "fechas": "(n. 1959)",
+   "aporte": "Neurocientífico británico. Propuso el principio de energía libre: los sistemas vivos, incluido el cerebro, minimizan la sorpresa mediante modelos que predicen el mundo y se corrigen con el error de predicción. Es un marco teórico muy influyente y matemáticamente exigente, y su testeo empírico y su alcance se debaten.",
+   "articulo": null,
+   "refs": [
+    "friston2010"
+   ]
+  },
+  {
+   "nombre": "Stanislas Dehaene",
+   "fechas": "(n. 1965)",
+   "aporte": "Neurocientífico cognitivo francés. Con Jean-Pierre Changeux propuso el espacio de trabajo neuronal global, según el cual la conciencia aparece cuando la información se difunde ampliamente por redes frontoparietales. También investigó la cognición numérica y la neurociencia de la lectura. Su teoría de la conciencia compite con otras.",
+   "articulo": null,
+   "refs": [
+    "dehaene2011"
+   ]
+  },
+  {
+   "nombre": "Anil Seth",
+   "fechas": "(n. 1972)",
+   "aporte": "Neurocientífico británico. Propone que la experiencia consciente es una alucinación controlada, en que el cerebro predice sus entradas sensoriales y las del cuerpo. Vincula la conciencia y el sentido del yo con la regulación de estados corporales. Co-firmó una revisión comparativa de las principales teorías de la conciencia.",
+   "articulo": null,
+   "refs": [
+    "seth2022"
+   ]
+  },
+  {
+   "nombre": "Endel Tulving",
+   "fechas": "(1927–2023)",
+   "aporte": "Psicólogo estonio-canadiense. Distinguió la memoria episódica, de eventos vividos con su contexto, de la semántica, de conocimientos generales, y la vinculó con una forma de conciencia en la que uno se reconoce viajando mentalmente en el tiempo. Esa distinción orientó décadas de investigación sobre memoria.",
+   "articulo": "la-memoria",
+   "refs": [
+    "tulving1985"
+   ]
+  },
+  {
+   "nombre": "Brenda Milner",
+   "fechas": "(n. 1918)",
+   "aporte": "Neuropsicóloga británico-canadiense. Estudió al paciente H. M., que perdió la capacidad de formar nuevos recuerdos conscientes tras una cirugía en los lóbulos temporales mediales. Demostró que conservaba la capacidad de aprender habilidades motoras, lo que mostró que hay sistemas de memoria distintos. Su trabajo fue fundacional para la neuropsicología de la memoria.",
+   "articulo": "neuropsicologia",
+   "refs": [
+    "scoville1957",
+    "squire2004"
+   ]
+  },
+  {
+   "nombre": "Stephen Porges",
+   "fechas": "(n. 1945)",
+   "aporte": "Psicofisiólogo estadounidense, creador de la teoría polivagal, que vincula el nervio vago con la regulación social y emocional. Es muy usada en clínica, pero su base fisiológica y evolutiva recibió críticas serias (por ejemplo Grossman, 2023). Conviene tomarla como marco clínico útil, no como hecho neurofisiológico establecido.",
+   "articulo": "teoria-polivagal",
+   "refs": [
+    "porges2011",
+    "grossman2023"
+   ]
+  }
+ ],
+ "glosario": [
+  {
+   "termino": "Neurona",
+   "definicion": "Célula especializada del sistema nervioso que recibe, procesa y transmite señales eléctricas y químicas. Consta de un cuerpo celular, dendritas que reciben información y un axón que la envía a otras neuronas, músculos o glándulas."
+  },
+  {
+   "termino": "Sinapsis",
+   "definicion": "Punto de contacto entre una neurona y otra célula donde se transmite la información, casi siempre mediante neurotransmisores. Puede fortalecerse o debilitarse con la experiencia, y esos cambios son una base del aprendizaje."
+  },
+  {
+   "termino": "Neurotransmisor",
+   "definicion": "Sustancia química que una neurona libera en la sinapsis para influir en la célula siguiente. Puede excitarla o inhibirla, según el receptor al que se una. Ejemplos son el glutamato, el GABA, la acetilcolina y la dopamina."
+  },
+  {
+   "termino": "Neuromodulador",
+   "definicion": "Sustancia que, en lugar de transmitir un mensaje puntual, ajusta cómo responden las neuronas a otras señales, sobre áreas amplias y por más tiempo. La dopamina, la serotonina y la noradrenalina suelen describirse así."
+  },
+  {
+   "termino": "Receptor",
+   "definicion": "Proteína, en la superficie o dentro de una célula, a la que se une una molécula mensajera como un neurotransmisor. Al unirse genera una respuesta. Una misma sustancia puede tener efectos distintos según el tipo de receptor."
+  },
+  {
+   "termino": "Plasticidad",
+   "definicion": "Capacidad del sistema nervioso de modificar sus conexiones y su funcionamiento en respuesta a la experiencia, el aprendizaje o una lesión. Es mayor en etapas tempranas, pero continúa a lo largo de toda la vida."
+  },
+  {
+   "termino": "Potenciación a largo plazo",
+   "definicion": "Fortalecimiento duradero de una sinapsis tras una activación intensa o repetida. Se estudió sobre todo en el hipocampo y es un modelo celular de cómo se forman ciertos aprendizajes y recuerdos."
+  },
+  {
+   "termino": "Mielina",
+   "definicion": "Capa grasa que recubre muchos axones y acelera la conducción de las señales eléctricas. Se forma sobre todo en la infancia y adolescencia, y sigue cambiando en la adultez. Sus alteraciones se asocian con enfermedades como la esclerosis múltiple."
+  },
+  {
+   "termino": "Sustancia gris",
+   "definicion": "Tejido del sistema nervioso rico en cuerpos de neuronas, dendritas y sinapsis. Forma la corteza cerebral y los núcleos profundos. Su aspecto grisáceo se debe a la ausencia de mielina abundante."
+  },
+  {
+   "termino": "Sustancia blanca",
+   "definicion": "Tejido compuesto sobre todo por axones recubiertos de mielina que conectan regiones entre sí. Su color claro se debe a la mielina. Su integridad es clave para que las distintas áreas del cerebro se comuniquen bien."
+  },
+  {
+   "termino": "Corteza",
+   "definicion": "Capa externa de sustancia gris que cubre el cerebro y el cerebelo. En el cerebro humano está muy plegada y participa en la percepción, el movimiento, el lenguaje, la atención y el pensamiento, siempre en conjunto con otras estructuras."
+  },
+  {
+   "termino": "Núcleo",
+   "definicion": "En neuroanatomía, agrupación de cuerpos de neuronas dentro del sistema nervioso central, como los núcleos del rafe o los del tálamo. No debe confundirse con el núcleo de la célula, donde se guarda el material genético."
+  },
+  {
+   "termino": "Red funcional",
+   "definicion": "Conjunto de regiones, no necesariamente cercanas, cuya actividad varía de manera coordinada y que cooperan en una función. Las redes se identifican con técnicas de imagen, y sus límites dependen del método de análisis."
+  },
+  {
+   "termino": "Conectividad",
+   "definicion": "Grado de relación entre regiones del cerebro. La estructural se refiere a las conexiones físicas por axones; la funcional, a cuánto se correlaciona su actividad en el tiempo. Una correlación no implica que una región influya sobre la otra."
+  },
+  {
+   "termino": "Interocepción",
+   "definicion": "Percepción del estado interno del cuerpo, como el latido, la respiración, el hambre o la sed. Involucra a la ínsula y a otras regiones, y se la relaciona con la experiencia emocional y la conciencia corporal."
+  },
+  {
+   "termino": "Homeostasis",
+   "definicion": "Conjunto de procesos por los que el organismo mantiene estables variables como la temperatura, el nivel de glucosa o el equilibrio de agua. El cerebro, en especial el hipotálamo, participa en regularlas mediante señales nerviosas y hormonales."
+  },
+  {
+   "termino": "Eje HHA (hipotálamo-hipófiso-adrenal)",
+   "definicion": "Sistema que conecta hipotálamo, hipófisis y glándulas suprarrenales, y que regula la respuesta al estrés mediante la liberación de cortisol. Está sujeto a retroalimentación; su activación sostenida se asocia con efectos negativos en el cuerpo."
+  },
+  {
+   "termino": "Consolidación",
+   "definicion": "Proceso por el cual un recuerdo reciente, inicialmente frágil, se estabiliza y se integra a la memoria a largo plazo. Incluye cambios en las sinapsis y una reorganización más lenta entre hipocampo y corteza, en la que parece intervenir el sueño."
+  },
+  {
+   "termino": "Localizacionismo",
+   "definicion": "Idea de que cada función mental reside en una región específica del cerebro. Es útil para describir algunas funciones, pero hoy se entiende que la mayoría de las funciones complejas surgen de redes distribuidas de regiones que cooperan."
+  },
+  {
+   "termino": "Neuroimagen funcional",
+   "definicion": "Técnicas como la resonancia magnética funcional (RMf) que miden indirectamente la actividad cerebral, por ejemplo mediante el flujo sanguíneo. Tienen límites: la resolución temporal es baja, miden correlaciones, no causas, y los resultados son promedios que no siempre sirven para diagnosticar a una persona."
+  }
+ ],
+ "refs_extra": {}
+}
