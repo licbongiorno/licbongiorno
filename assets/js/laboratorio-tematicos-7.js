@@ -3,6 +3,16 @@
 (function () {
   "use strict";
   var LAB = window.LAB;
+LAB.quiz("yo-tu-mitos", [
+  {"t": "Para Buber, la relación Yo-Ello es mala y hay que evitarla.", "r": "a", "e": "La consideraba necesaria para vivir: conocer, usar y organizar el mundo es parte de la vida. El problema, decía, es que sea la única forma de relación."},
+  {"t": "Buber sostenía que el Yo-Tú se puede producir a voluntad con una técnica.", "r": "a", "e": "Para él el encuentro sucede, no se fabrica: se puede dejar lugar para que ocurra, pero no se lo garantiza. Por eso querer aplicarlo como receta contradice su espíritu."},
+  {"t": "Yo y tú se publicó en 1923.", "r": "b", "e": "Es su obra más conocida, un texto breve y poético que más que demostrar, invita a reconocer algo."},
+  {"t": "Para Buber, lo esencial de una relación está «entre» las dos personas.", "r": "b", "e": "Es una de sus ideas centrales: el entre. Lo que pasa en el encuentro no está solo en uno ni en el otro."},
+  {"t": "Buber y Rogers acordaron en todo en su diálogo público de 1957.", "r": "a", "e": "Conversaron con respeto, pero Buber subrayó que la relación terapéutica es asimétrica, porque uno pide ayuda y el otro la ofrece, mientras Rogers destacaba los momentos de encuentro."},
+  {"t": "Confirmar a alguien es elogiarlo por lo que hace.", "r": "a", "e": "En Buber, confirmar es reconocer a la persona en lo que es y puede llegar a ser. Un elogio de rendimiento habla de lo que hace; la confirmación apunta a quién es."},
+  {"t": "La inclusión significa fundirse con el otro y olvidarse de uno.", "r": "a", "e": "Buber la describió como sentir la situación también desde el lado del otro sin perder el propio lugar. Sin los dos lados, no hay inclusión."},
+  {"t": "La investigación sobre psicoterapia respalda que la calidad de la relación entre paciente y terapeuta pesa mucho en los resultados.", "r": "b", "e": "Es uno de los factores con más peso, más allá de la técnica. Pero ese respaldo es sobre la relación terapéutica en general, no sobre el concepto de Buber en particular."}
+]);
 LAB.quiz("palaver-mitos", [
   {"t": "Palaver quiere decir charla inútil.", "r": "a", "e": "En inglés pasó a significar eso, pero el término viene del portugués «palabra» y los europeos lo usaron para las largas negociaciones con autoridades africanas. Esa carga despectiva es parte de su historia colonial."},
   {"t": "El palaver es una única práctica igual en todo el continente africano.", "r": "a", "e": "Es una etiqueta externa que agrupa prácticas muy distintas de pueblos con lenguas y tradiciones diferentes, como la moot de los kpelle descripta por Gibbs en 1963."},
