@@ -568,6 +568,7 @@ NAV = [
         ("Rutas de aprendizaje", "/rutas/", "Siete pasos para entender un tema de punta a punta"),
         ("Artículos", "/recursos/", "Psicología para la vida cotidiana"),
         ("Psicologías del mundo", "/psicologias-del-mundo/", "Mapas y glosarios de tradiciones de todo el mundo"),
+        ("Atlas del cerebro y la mente", "/atlas/cerebro-y-mente/", "Anatomía, redes, emociones y neurotransmisores"),
         ("Línea de tiempo de la psicología", "/linea-de-tiempo-de-la-psicologia/", "De la filosofía antigua a la inteligencia artificial"),
         ("Glosario junguiano", "/glosario-junguiano/", "Sombra, arquetipos, individuación…"),
         ("Glosario de psicoterapia", "/glosario-clinico/", "Encuadre, transferencia, apego…"),
@@ -1641,6 +1642,11 @@ def bloque_ubicar_articulo(slug_art):
             items.append(f'<li><a href="/psicologias-del-mundo/?pais={urllib.parse.quote(primero)}#mapa">Ver en el mapa: {esc(", ".join(nombres))}</a> '
                          f'<span class="mapa-nota">En el mapa de psicologías del mundo</span></li>')
     art = next((a for a in ARTICULOS if a["ruta"] == url), None)
+    if art:
+        cz_e, cz_f = cz_de_articulo(slug_art)
+        if cz_e or cz_f:
+            enl = " · ".join([f'<a href="{CZ_RUTA}{e["id"]}/">{esc(e["nombre"])}</a>' for e in cz_e[:5]] + [f'<a href="{CZ_RUTA}fenomenos/{f["id"]}/">{esc(f["titulo"])}</a>' for f in cz_f[:3]])
+            items.append(f'<li>En el cerebro: {enl} <span class="mapa-nota">En el <a href="{CZ_RUTA}">Atlas del cerebro y la mente</a></span></li>')
     if art and art.get("territorios") and TERRITORIOS:
         tn = {t["id"]: t["nombre"] for t in TERRITORIOS}
         enl = " · ".join(f'<a href="/explorar/{x}/">{esc(tn[x])}</a>' for x in art["territorios"] if x in tn)
@@ -2878,6 +2884,314 @@ def pagina_territorio(t, nombres):
 
 for _a in ARTICULOS:
     _a["territorios"] = territorios_de(_a)
+
+
+# --------------------------------------------------------------------------- Atlas del Cerebro y la Mente (/atlas/cerebro-y-mente/)
+CZ_DIR = CONTENIDO / "cerebro"
+CZ_RUTA = "/atlas/cerebro-y-mente/"
+CZ_NIVEL = {"establecido": "Establecido", "respaldado": "Con buena evidencia", "hipotesis": "Hipótesis", "debatido": "En debate"}
+CZ_SISTEMAS = [("lobulos", "Lóbulos"), ("frontal", "Lóbulo frontal"), ("parietal", "Lóbulo parietal"), ("temporal", "Lóbulo temporal"),
+               ("occipital", "Lóbulo occipital"), ("cortical", "Ínsula, cíngulo y cuerpo calloso"), ("limbico", "Sistema límbico y estructuras relacionadas"),
+               ("ganglios", "Ganglios basales"), ("diencefalo", "Diencéfalo"), ("cerebelo", "Cerebelo"), ("tronco", "Tronco encefálico"),
+               ("sistema-nervioso", "Médula y sistema nervioso periférico")]
+
+
+def _cz_cargar():
+    if not (CZ_DIR / "vistas.json").exists():
+        return None
+    leer = lambda n: json.loads((CZ_DIR / n).read_text(encoding="utf-8")) if (CZ_DIR / n).exists() else {}
+    refs = leer("referencias.json")
+    est = []
+    for n in ("estructuras-corteza.json", "estructuras-subcortical.json"):
+        d = leer(n)
+        est += d.get("estructuras", [])
+        refs.update(d.get("refs_extra", {}))
+    fen, nq = leer("fenomenos.json"), leer("neuroquimica.json")
+    refs.update(fen.get("refs_extra", {}))
+    refs.update(nq.get("refs_extra", {}))
+    vistas = leer("vistas.json")
+    E = {e["id"]: e for e in est}
+    en_vistas = {}
+    for v in vistas:
+        for r in v["regiones"]:
+            en_vistas.setdefault(r["id"], [])
+            if v["id"] not in en_vistas[r["id"]]:
+                en_vistas[r["id"]].append(v["id"])
+    # Relaciones inversas: estructura → fenómenos, redes, neurotransmisores que la mencionan.
+    inv = {k: {"fen": [], "red": [], "nt": []} for k in E}
+    for f in fen.get("fenomenos", []):
+        for s in f["estructuras"]:
+            inv.get(s, {}).get("fen", []).append(f["id"])
+    for r in nq.get("redes", []):
+        for s in r["estructuras"]:
+            inv.get(s, {}).get("red", []).append(r["id"])
+    for t in nq.get("neurotransmisores", []):
+        for s in t["estructuras"]:
+            inv.get(s, {}).get("nt", []).append(t["id"])
+    return {"E": E, "est": est, "fen": fen.get("fenomenos", []), "capas": fen.get("capas", []), "nt": nq.get("neurotransmisores", []),
+            "redes": nq.get("redes", []), "desarrollo": nq.get("desarrollo", []), "autores": nq.get("autores", []), "glosario": nq.get("glosario", []),
+            "refs": refs, "vistas": vistas, "en_vistas": en_vistas, "inv": inv}
+
+
+CZ = _cz_cargar()
+_ART_POR_SLUG = {a["archivo"][:-3]: a for a in ARTICULOS}
+
+
+CZ_CORTO = {"cpf-dorsolateral": "CPF dorsolateral", "cpf-ventromedial": "CPF ventromedial", "orbitofrontal": "Orbitofrontal", "motora-primaria": "M1",
+            "premotora": "Premotora", "motora-suplementaria": "AMS", "somatosensorial-primaria": "S1", "parietal-posterior": "Parietal posterior",
+            "giro-supramarginal": "Supramarginal", "giro-angular": "Angular", "corteza-auditiva": "Auditiva", "temporal-superior": "Temporal superior",
+            "wernicke": "Wernicke", "polo-temporal": "Polo temporal", "union-temporoparietal": "TPJ", "visual-asociativa": "Visual asociativa", "v1": "V1",
+            "cingulada-anterior": "Cíngulo anterior", "cingulada-posterior": "Cíngulo posterior", "cuerpo-calloso": "Cuerpo calloso", "insula": "Ínsula",
+            "hipocampo": "Hipocampo", "amigdala": "Amígdala", "parahipocampal": "Parahipocampal", "fornix": "Fórnix", "cuerpos-mamilares": "C. mamilares",
+            "septum": "Septum", "caudado": "Caudado", "putamen": "Putamen", "globo-palido": "Globo pálido", "accumbens": "Accumbens",
+            "sustancia-negra": "S. negra", "subtalamico": "Subtalámico", "talamo": "Tálamo", "hipotalamo": "Hipotálamo", "pineal": "Pineal",
+            "hipofisis": "Hipófisis", "cerebelo": "Cerebelo", "vermis": "Vermis", "mesencefalo": "Mesencéfalo", "sgp": "SGP", "puente": "Puente",
+            "bulbo": "Bulbo", "formacion-reticular": "F. reticular", "locus-coeruleus": "LC", "nucleos-rafe": "Rafe", "broca": "Broca", "precuneo": "Precúneo",
+            "fusiforme": "Fusiforme"}
+
+
+def cz_svg(v, marcar=(), interactivo=True, color=None):
+    """Una vista del encéfalo. marcar: ids a resaltar de entrada (para las fichas estáticas)."""
+    cid = f'cz-c-{v["id"]}' + ("" if interactivo else "-" + "-".join(marcar)[:40])
+    regs = sorted(v["regiones"], key=lambda r: r["capa"])
+    partes = []
+    for r in regs:
+        nombre = CZ["E"].get(r["id"], {}).get("nombre", r["id"])
+        cls = "cz-reg" + (" cz-reg--lobulo" if r["capa"] == 0 else "") + (" cz-reg--trazo" if r["trazo"] else "") + (" cz-reg--proy" if r["proyeccion"] else "") + (" sel" if r["id"] in marcar else "")
+        cp = f' clip-path="url(#{cid})"' if r["recorte"] else ""
+        attrs = f' tabindex="0" role="button" aria-label="{esc(nombre)}"' if interactivo else ""
+        partes.append(f'<g class="{cls}" data-id="{r["id"]}"{attrs}{cp}><title>{esc(nombre)}</title><path d="{r["d"]}"/></g>')
+    vent = "".join(f'<path class="cz-vent" d="{d}"/>' for d in v.get("ventriculos", []))
+    surcos = "".join(f'<path class="cz-surco" d="{d}"/>' for d in v.get("surcos", []))
+    etq = "".join(f'<text class="cz-etq{" cz-etq--lobulo" if r["capa"] == 0 else ""}" data-for="{r["id"]}" x="{r["etq"][0]}" y="{r["etq"][1]}">{esc(CZ_CORTO.get(r["id"], CZ["E"].get(r["id"], {}).get("nombre", r["id"])))}</text>'
+                  for r in regs if interactivo or r["id"] in marcar)
+    o1, o2 = v["orientacion"]
+    vb = [float(x) for x in v["viewBox"].split()]
+    return (f'<svg class="cz-svg" viewBox="{v["viewBox"]}" data-vista="{v["id"]}" role="img" aria-label="Vista {esc(v["nombre"].lower())} del encéfalo (esquema)"'
+            f'{"" if interactivo else ""}><defs><clipPath id="{cid}"><path d="{v["contorno"]}"/></clipPath></defs>'
+            f'<g class="cz-mundo"><path class="cz-base" d="{v["contorno"]}"/>{"".join(partes)}{vent}{surcos}<path class="cz-borde" d="{v["contorno"]}"/>'
+            f'<g class="cz-etqs" aria-hidden="true">{etq}</g></g>'
+            f'<text class="cz-orient" x="{vb[0] + 10}" y="{vb[1] + vb[3] - 10}" aria-hidden="true">← {o1}</text>'
+            f'<text class="cz-orient" x="{vb[0] + vb[2] - 10}" y="{vb[1] + vb[3] - 10}" text-anchor="end" aria-hidden="true">{o2} →</text></svg>')
+
+
+def _cz_refs_html(ids):
+    lis = "".join(f'<li>{inline_md(CZ["refs"][i])}</li>' for i in ids if i in CZ["refs"])
+    return f'<ol class="cz-refs">{lis}</ol>' if lis else ""
+
+
+def _cz_evidencia(ev):
+    return "".join(f'<li><span class="cz-nivel cz-nivel--{n}">{CZ_NIVEL.get(n, n)}</span> {inline_md(t)}</li>' for n, t in ev)
+
+
+def _cz_articulos(slugs):
+    out = []
+    for s in slugs:
+        a = _ART_POR_SLUG.get(s)
+        if a and a["publicado"]:
+            out.append(f'<li><a href="{a["ruta"]}">{esc(a["titulo"])}</a></li>')
+    return "".join(out)
+
+
+def _cz_enlaces_est(ids):
+    return " · ".join(f'<a href="{CZ_RUTA}{i}/">{esc(CZ["E"][i]["nombre"])}</a>' for i in ids if i in CZ["E"])
+
+
+def _cz_titulo(n, plantillas):
+    for p in plantillas:
+        t = p.format(n=n)
+        if 30 <= len(t) <= 65:
+            return t
+    return (plantillas[-1].format(n=n))[:65]
+
+
+def _cz_desc(t, cola=" Atlas del cerebro y la mente."):
+    t = re.sub(r"\s+", " ", t).strip()
+    if len(t) > 158:
+        t = t[:155].rsplit(" ", 1)[0].rstrip(",;:") + "…"
+    if len(t) < 70:
+        t = (t + cola)[:158]
+    return t
+
+
+def cz_datos_json():
+    """Datos livianos para el panel interactivo (se publican como JSON aparte)."""
+    E = {}
+    for e in CZ["est"]:
+        E[e["id"]] = {"n": e["nombre"], "s": dict(CZ_SISTEMAS).get(e.get("sistema", ""), ""), "r": e.get("resumen", ""), "u": e.get("ubicacion", ""),
+                      "f": e.get("funciones", [])[:5], "p": e.get("psicologia", ""),
+                      "a": [[_ART_POR_SLUG[s]["titulo"], _ART_POR_SLUG[s]["ruta"]] for s in e.get("articulos", []) if s in _ART_POR_SLUG and _ART_POR_SLUG[s]["publicado"]][:4],
+                      "v": CZ["en_vistas"].get(e["id"], [])}
+    capas = [{"id": c["id"], "n": c["nombre"], "d": c.get("desc", ""), "g": [{"id": g["id"], "n": g["nombre"], "c": g.get("color", "#A3B18A"), "e": g["estructuras"], "d": g.get("desc", "")} for g in c["grupos"]]} for c in CZ["capas"]]
+    fen = {f["id"]: {"n": f["titulo"], "e": f["estructuras"]} for f in CZ["fen"]}
+    return json.dumps({"E": E, "capas": capas, "fen": fen}, ensure_ascii=False, separators=(",", ":"))
+
+
+def cz_pagina_principal():
+    vistas = CZ["vistas"]
+    tabs = "".join(f'<button type="button" role="tab" data-cz-vista="{v["id"]}" aria-selected="{"true" if i == 0 else "false"}">{esc(v["nombre"])}</button>' for i, v in enumerate(vistas))
+    svgs = "".join(f'<div class="cz-vista" data-cz-panel="{v["id"]}"{"" if i == 0 else " hidden"}>{cz_svg(v)}<p class="cz-nota">{esc(v["nota"])}</p></div>' for i, v in enumerate(vistas))
+    capas = '<button type="button" data-cz-capa="" aria-pressed="true">Ninguna</button>' + "".join(f'<button type="button" data-cz-capa="{c["id"]}" aria-pressed="false">{esc(c["nombre"])}</button>' for c in CZ["capas"])
+    lista = ""
+    for sid, snom in CZ_SISTEMAS:
+        es = [e for e in CZ["est"] if e.get("sistema") == sid]
+        if es:
+            lista += f'<details class="cz-sistema"><summary>{esc(snom)} <span>({len(es)})</span></summary><ul>' + "".join(
+                f'<li><button type="button" data-cz-sel="{e["id"]}">{esc(e["nombre"])}</button></li>' for e in es) + "</ul></details>"
+    preguntas = "".join(f'<li><button type="button" data-cz-fen="{f["id"]}">{esc(f["pregunta"])}</button></li>' for f in CZ["fen"])
+    fen_art = ""
+    for f in CZ["fen"]:
+        fen_art += (f'<article class="cz-fen" id="fen-{f["id"]}" data-cz-fen-panel="{f["id"]}" hidden><h3>{esc(f["titulo"])}</h3>'
+                    f'<p>{inline_md(f["explicacion"])}</p><p class="cz-fen__est"><strong>Participan:</strong> {_cz_enlaces_est(f["estructuras"])}</p>'
+                    f'<p><a class="enlace-flecha" href="{CZ_RUTA}fenomenos/{f["id"]}/">Leer completo: {esc(f["titulo"].lower())} y el cerebro {{{{icono_flecha}}}}</a></p></article>')
+    redes = "".join(f'<li class="cz-tarjeta"><h3>{esc(r["nombre"])}</h3><p>{inline_md(r["funcion"])}</p><p class="cz-fen__est">{_cz_enlaces_est(r["estructuras"])}</p>'
+                    f'<button type="button" class="boton boton--secundario cz-ver" data-cz-capa-grupo="redes:{r["id"]}">Ver en el cerebro</button></li>' for r in CZ["redes"])
+    nts = "".join(f'<details class="cz-nt"><summary><strong>{esc(t["nombre"])}</strong> <span>{esc(t["resumen"])}</span></summary>'
+                  f'<p><strong>Dónde:</strong> {inline_md(t["origen"])}</p><p><strong>Receptores:</strong> {inline_md(t["receptores"])}</p>'
+                  f'<p><strong>Vías y sistemas:</strong> {esc("; ".join(t["vias"]))}.</p><p>{inline_md(t["experiencia"])}</p>'
+                  f'<div class="cz-dos"><div><h4>Qué se sabe</h4><ul>{"".join(f"<li>{inline_md(x)}</li>" for x in t["se_sabe"])}</ul></div>'
+                  f'<div><h4>Qué no se sabe</h4><ul>{"".join(f"<li>{inline_md(x)}</li>" for x in t["no_se_sabe"])}</ul></div></div>'
+                  f'<p class="cz-mito"><strong>Mito:</strong> {inline_md(t["mito"][0])} <strong>En realidad:</strong> {inline_md(t["mito"][1])}</p>'
+                  f'<p class="cz-fen__est"><strong>Estructuras:</strong> {_cz_enlaces_est(t["estructuras"])}</p></details>' for t in CZ["nt"])
+    des = "".join(f'<li class="cz-tarjeta"><p class="antetitulo">{esc(d["edad"])}</p><h3>{esc(d["nombre"])}</h3><p>{inline_md(d["texto"])}</p></li>' for d in CZ["desarrollo"])
+    autores = "".join(f'<li><strong>{(f"<a href=\"/recursos/{a["articulo"]}/\">{esc(a["nombre"])}</a>" if a.get("articulo") and a["articulo"] in _ART_POR_SLUG else esc(a["nombre"]))}</strong> {esc(a["fechas"])}. {inline_md(a["aporte"])}</li>' for a in CZ["autores"])
+    glos = "".join(f'<div><dt>{esc(g["termino"])}</dt><dd>{inline_md(g["definicion"])}</dd></div>' for g in CZ["glosario"])
+    todas = sorted({r for e in CZ["est"] for r in e.get("refs", [])} | {r for f in CZ["fen"] for r in f.get("refs", [])} | {r for t in CZ["nt"] for r in t.get("refs", [])}
+                   | {r for t in CZ["redes"] for r in t.get("refs", [])} | {r for t in CZ["desarrollo"] for r in t.get("refs", [])}, key=lambda i: CZ["refs"].get(i, i))
+    arts = sorted({s for e in CZ["est"] for s in e.get("articulos", [])} | {s for f in CZ["fen"] for s in f.get("articulos", [])})
+    return f'''<section class="seccion" style="padding-top:0"><div class="contenedor">
+<div class="cz" data-cz data-cz-datos="{CZ_RUTA}datos.json">
+  <div class="cz-barra">
+    <div class="cz-tabs" role="tablist" aria-label="Vistas anatómicas">{tabs}</div>
+    <div class="cz-herr"><button type="button" data-cz-zoom="1" aria-label="Acercar">+</button><button type="button" data-cz-zoom="-1" aria-label="Alejar">−</button><button type="button" data-cz-zoom="0">Centrar</button>
+    <label><input type="checkbox" data-cz-etq checked> Etiquetas</label></div>
+  </div>
+  <div class="cz-capas" role="group" aria-label="Capas"><span>Capa:</span>{capas}</div>
+  <div class="cz-leyenda" data-cz-leyenda hidden></div>
+  <div class="cz-cuerpo">
+    <div class="cz-lienzo">{svgs}</div>
+    <aside class="cz-panel" data-cz-ficha aria-live="polite">
+      <p class="antetitulo">Explorá</p><h2>Tocá una región</h2>
+      <p>Elegí una vista, tocá una estructura o activá una capa: anatomía, funciones, emociones, memoria, redes, neuroquímica o desarrollo. También podés empezar por una pregunta, más abajo.</p>
+      <p class="cz-aviso">Los dibujos son esquemas didácticos, no a escala: muestran dónde está cada estructura en relación con las demás. Las funciones psicológicas no viven en una sola zona: surgen de redes que trabajan juntas.</p>
+    </aside>
+  </div>
+  <div class="cz-indice"><h2 class="cz-indice__t">Todas las estructuras</h2>{lista}</div>
+</div></div></section>
+<section class="seccion seccion--suave" id="comprender"><div class="contenedor">
+<h2>¿Qué querés <em>comprender</em>?</h2>
+<p>Elegí una pregunta: se iluminan en el cerebro las regiones que participan y aparece una explicación que une cerebro, cuerpo y experiencia.</p>
+<ul class="cz-preguntas">{preguntas}</ul>
+<div class="cz-fenes">{fen_art}</div>
+</div></section>
+<section class="seccion" id="redes"><div class="contenedor"><h2>Redes <em>neuronales</em></h2>
+<p>Más que zonas aisladas, el cerebro funciona en redes: conjuntos de regiones alejadas que se activan juntas. Estas seis son las más estudiadas con neuroimagen en reposo y en tareas.</p>
+<ul class="cz-tarjetas">{redes}</ul></div></section>
+<section class="seccion seccion--suave" id="neurotransmisores"><div class="contenedor contenedor--texto"><h2>Neurotransmisores y <em>neuromoduladores</em></h2>
+<p>Ninguna de estas sustancias es «la molécula de» una emoción. Cada una participa en muchos procesos según dónde actúa y sobre qué receptor.</p>{nts}</div></section>
+<section class="seccion" id="desarrollo"><div class="contenedor"><h2>El cerebro a lo largo de la <em>vida</em></h2><ul class="cz-tarjetas">{des}</ul></div></section>
+<section class="seccion seccion--suave"><div class="contenedor contenedor--texto">
+<h2>Para seguir leyendo en el sitio</h2><ul class="cz-arts">{_cz_articulos(arts)}</ul>
+<h2 style="margin-top:2.5rem">Autores</h2><ul class="cz-autores">{autores}</ul>
+<p>Desde qué escuelas se piensa esto: la <a href="/recursos/neuropsicologia/">neuropsicología</a>, la psicología cognitiva, la <a href="/recursos/psicologia-evolucionista/">psicología evolucionista</a>, la neurociencia afectiva y social, y la psicología del desarrollo.</p>
+</div></section>
+<section class="seccion" id="glosario"><div class="contenedor contenedor--texto"><h2>Glosario</h2><dl class="cz-glosario">{glos}</dl>
+<h2 style="margin-top:2.5rem">Bibliografía</h2><p>Manuales, revisiones y artículos revisados por pares citados en el Atlas.</p>{_cz_refs_html(todas)}
+<p class="cz-aviso">Este atlas es divulgación: no sirve para diagnosticar ni reemplaza una consulta. Si algo de lo que leés te preocupa, hablalo con un profesional de la salud.</p>
+</div></section>'''
+
+
+def cz_ficha(e):
+    vistas = [v for v in CZ["vistas"] if e["id"] in [r["id"] for r in v["regiones"]]]
+    figs = "".join(f'<figure class="cz-mini">{cz_svg(v, marcar=(e["id"],), interactivo=False)}<figcaption>{esc(v["nombre"])}</figcaption></figure>' for v in vistas[:2])
+    inv = CZ["inv"].get(e["id"], {})
+    fen = " · ".join(f'<a href="{CZ_RUTA}fenomenos/{f["id"]}/">{esc(f["titulo"])}</a>' for f in CZ["fen"] if f["id"] in inv.get("fen", []))
+    redes = ", ".join(r["nombre"] for r in CZ["redes"] if r["id"] in inv.get("red", []))
+    nts = ", ".join(t["nombre"] for t in CZ["nt"] if t["id"] in inv.get("nt", []))
+    lis = lambda xs: "".join(f"<li>{inline_md(x)}</li>" for x in xs)
+    mitos = "".join(f'<li><strong>{inline_md(m[0])}</strong> {inline_md(m[1])}</li>' for m in e.get("mitos", []))
+    autores = " · ".join(f'<a href="/recursos/{s}/">{esc(_ART_POR_SLUG[s]["titulo"].split(":")[0])}</a>' for s in e.get("autores", []) if s in _ART_POR_SLUG)
+    return f'''<section class="seccion" style="padding-top:0"><div class="contenedor"><div class="cz-ficha">
+<div class="cz-ficha__fig">{figs or '<p class="cz-aviso">Esta estructura no aparece en los esquemas del encéfalo: es parte del sistema nervioso fuera del cráneo o está en la profundidad.</p>'}</div>
+<div class="cz-ficha__txt prosa">
+<p><strong>Dónde está.</strong> {inline_md(e.get("ubicacion", ""))}</p>
+<h2>Qué funciones cumple</h2><ul>{lis(e.get("funciones", []))}</ul>
+<h2>Con qué se conecta</h2><ul>{lis(e.get("conexiones", []))}</ul>
+<h2>Procesos en los que participa</h2><ul>{lis(e.get("procesos", []))}</ul>
+<h2>Y en la experiencia psicológica</h2><p>{inline_md(e.get("psicologia", ""))}</p>
+<p><strong>En la vida diaria.</strong> {inline_md(e.get("cotidiano", ""))}</p>
+<p><strong>Un dato.</strong> {inline_md(e.get("curiosidad", ""))}</p>
+{f'<h2>Mitos y aclaraciones</h2><ul>{mitos}</ul>' if mitos else ""}
+<h2>Qué tan sólido es lo que sabemos</h2><ul class="cz-ev">{_cz_evidencia(e.get("evidencia", []))}</ul>
+{f'<p><strong>Aparece en:</strong> {fen}</p>' if fen else ""}
+{f'<p><strong>Redes:</strong> {esc(redes)}.</p>' if redes else ""}
+{f'<p><strong>Neuroquímica:</strong> {esc(nts)}.</p>' if nts else ""}
+{f'<p><strong>Conceptos:</strong> {esc(", ".join(e.get("conceptos", [])))}.</p>' if e.get("conceptos") else ""}
+{f'<h2>Artículos relacionados</h2><ul>{_cz_articulos(e.get("articulos", []))}</ul>' if _cz_articulos(e.get("articulos", [])) else ""}
+{f'<p><strong>Autores:</strong> {autores}</p>' if autores else ""}
+<h2>Referencias</h2>{_cz_refs_html(e.get("refs", []))}
+<p><a class="enlace-flecha" href="{CZ_RUTA}">Volver al atlas {{{{icono_flecha}}}}</a></p>
+</div></div></div></section>'''
+
+
+def cz_fenomeno(f):
+    v = max(CZ["vistas"], key=lambda v: len(set(f["estructuras"]) & {r["id"] for r in v["regiones"]}))
+    redes = ", ".join(r["nombre"] for r in CZ["redes"] if r["id"] in f.get("redes", []))
+    return f'''<section class="seccion" style="padding-top:0"><div class="contenedor"><div class="cz-ficha">
+<div class="cz-ficha__fig"><figure class="cz-mini">{cz_svg(v, marcar=tuple(f["estructuras"]), interactivo=False)}<figcaption>{esc(v["nombre"])}: regiones que participan</figcaption></figure></div>
+<div class="cz-ficha__txt prosa">
+<p>{inline_md(f["explicacion"])}</p>
+<h2>Qué procesos intervienen</h2><ul>{"".join(f"<li>{inline_md(x)}</li>" for x in f["procesos"])}</ul>
+<p><strong>Estructuras:</strong> {_cz_enlaces_est(f["estructuras"])}</p>
+{f'<p><strong>Redes:</strong> {esc(redes)}.</p>' if redes else ""}
+<h2>La mirada psicológica</h2><p>{inline_md(f["psicologia"])}</p>
+<h2>Qué tan sólido es lo que sabemos</h2><ul class="cz-ev">{_cz_evidencia(f.get("evidencia", []))}</ul>
+{f'<p><strong>Conceptos para profundizar:</strong> {esc(", ".join(f.get("conceptos", [])))}.</p>' if f.get("conceptos") else ""}
+{f'<h2>Para seguir leyendo</h2><ul>{_cz_articulos(f.get("articulos", []))}</ul>' if _cz_articulos(f.get("articulos", [])) else ""}
+<h2>Referencias</h2>{_cz_refs_html(f.get("refs", []))}
+<p><a class="enlace-flecha" href="{CZ_RUTA}#comprender">Otras preguntas {{{{icono_flecha}}}}</a></p>
+</div></div></div></section>'''
+
+
+def cz_construir(mapa, nombres):
+    if not CZ or not CZ["est"]:
+        return
+    ruta = CZ_RUTA
+    meta = {"titulo": "Atlas del cerebro y la mente: anatomía y psicología", "descripcion": "Atlas interactivo del cerebro: vistas anatómicas, funciones, emociones, redes, neurotransmisores y qué pasa con el miedo, la memoria o el amor.",
+            "migas": [("Atlas del cerebro y la mente", ruta)], "tipo_pagina": "CollectionPage", "antetitulo": "Atlas",
+            "h1": "Atlas del cerebro y la <em>mente</em>", "bajada": "El cerebro como estructura biológica, la mente como experiencia y la psicología como una forma de entender lo que nos pasa. Explorá sin apuro."}
+    escribir(ruta, pagina(meta, reemplazos(portada(meta) + cz_pagina_principal(), ruta), ruta))
+    (SALIDA / ruta.strip("/") / "datos.json").write_text(cz_datos_json(), encoding="utf-8")
+    mapa.append((ruta, 0.8, "monthly"))
+    nombres[ruta] = "Atlas del cerebro y la mente"
+    for e in CZ["est"]:
+        r = f'{ruta}{e["id"]}/'
+        meta = {"titulo": _cz_titulo(e["nombre"], ["{n}: qué es y qué hace en el cerebro", "{n}: funciones y psicología", "{n}: qué es y qué hace", "{n} en el atlas del cerebro y la mente"]),
+                "descripcion": _cz_desc(e.get("resumen", "")), "migas": [("Atlas del cerebro y la mente", ruta), (e["nombre"], r)],
+                "tipo_pagina": "WebPage", "antetitulo": "Atlas del cerebro · " + dict(CZ_SISTEMAS).get(e.get("sistema"), ""), "h1": esc(e["nombre"]),
+                "bajada": esc(e.get("resumen", "")),
+                "schema_extra": [{"@type": "DefinedTerm", "name": e["nombre"], "description": e.get("resumen", ""), "url": f"{URL}{r}",
+                                  "inDefinedTermSet": f"{URL}{ruta}"}]}
+        escribir(r, pagina(meta, reemplazos(portada(meta) + cz_ficha(e), r), r))
+        mapa.append((r, 0.5, "yearly"))
+        nombres[r] = e["nombre"]
+    for f in CZ["fen"]:
+        r = f'{ruta}fenomenos/{f["id"]}/'
+        meta = {"titulo": _cz_titulo(f["titulo"], ["{n} en el cerebro: qué pasa y qué podemos hacer", "{n} en el cerebro: redes y experiencia", "{n} en el cerebro y en la experiencia"]),
+                "descripcion": _cz_desc(f["explicacion"]), "migas": [("Atlas del cerebro y la mente", ruta), (f["titulo"], r)],
+                "tipo_pagina": "WebPage", "antetitulo": "Atlas del cerebro · ¿Qué querés comprender?", "h1": esc(f["titulo"]), "bajada": esc(f["pregunta"]) + "."}
+        escribir(r, pagina(meta, reemplazos(portada(meta) + cz_fenomeno(f), r), r))
+        mapa.append((r, 0.6, "yearly"))
+        nombres[r] = f["titulo"]
+
+
+def cz_de_articulo(slug_art):
+    """Estructuras y fenómenos del atlas que citan a un artículo (relación inversa)."""
+    if not CZ:
+        return [], []
+    es = [e for e in CZ["est"] if slug_art in e.get("articulos", [])]
+    fs = [f for f in CZ["fen"] if slug_art in f.get("articulos", [])]
+    return es, fs
 for _l in LABORATORIOS:
     _l["territorios"] = territorios_lab(_l)
 
@@ -3215,6 +3529,9 @@ def construir():
             nombres[a["ruta"]] = a["titulo"]
             fechas[a["ruta"]] = a["modificado"]
             imagenes[a["ruta"]] = meta["og"]
+
+    # Atlas del cerebro y la mente.
+    cz_construir(mapa, nombres)
 
     # Explorar: mandala de territorios y una página por territorio.
     if TERRITORIOS:
