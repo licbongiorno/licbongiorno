@@ -21,6 +21,8 @@ revision: 2026-11-27
 
 Dos cautelas. Primero, son ideas de pueblos que las viven, no un «método de bienestar». Segundo, son ideas discutidas incluso entre quienes las comparten: hay debate sobre qué tan antiguo es el término como categoría política y sobre cuánto de su formulación actual viene de intelectuales indígenas y cuánto de académicos y de gobiernos.
 
+En el sur de los Andes peruanos y en Bolivia también se usa **allin kawsay** («vivir bien», «buena vida»), otra expresión quechua de la misma familia. Algunos autores la distinguen del sumak kawsay: *allin* nombra lo bueno y correcto de la vida cotidiana en comunidad, mientras que *sumak* agrega la idea de plenitud o belleza. En la práctica, muchas comunidades usan las dos de forma intercambiable, y ninguna tiene una definición única.
+
 ## Las constituciones de Ecuador y Bolivia
 
 La **Constitución de Ecuador de 2008**, aprobada por referendo, habla en su preámbulo de construir «una nueva forma de convivencia ciudadana, en diversidad y armonía con la naturaleza, para alcanzar el buen vivir, el sumak kawsay». Dedica un régimen específico al buen vivir y reconoce derechos de la naturaleza (la Pachamama), algo poco habitual en el derecho comparado. A partir de 2009, el Estado ecuatoriano elaboró un Plan Nacional para el Buen Vivir.
