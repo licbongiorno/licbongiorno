@@ -37,7 +37,7 @@ Ese punto dialoga con la investigación actual. [Antonio Damasio](/recursos/anto
 
 ### Asociación y costumbre
 
-Hume describió también cómo se asocian las ideas por semejanza, contigüidad y causa y efecto. Es una línea que viene de [John Locke](/recursos/john-locke/) y que la psicología asociacionista desarrolló. Su idea de que la **costumbre** nos hace esperar que lo que pasó antes vuelva a pasar es un antecedente de lo que hoy se estudia como aprendizaje. Inmanuel [Kant](/recursos/immanuel-kant/) dijo que Hume lo había despertado de su «sueño dogmático».
+Hume describió también cómo se asocian las ideas por semejanza, contigüidad y causa y efecto. Es una línea que viene de [John Locke](/recursos/john-locke/) y que la psicología asociacionista desarrolló. Su idea de que la **costumbre** nos hace esperar que lo que pasó antes vuelva a pasar es un antecedente de lo que hoy se estudia como aprendizaje. [Kant](/recursos/immanuel-kant/) dijo que Hume lo había despertado de su «sueño dogmático».
 
 ## Rousseau: amor de sí y amor propio
 
@@ -77,7 +77,7 @@ Rousseau escribió una autobiografía que expone sus faltas con crudeza, en la e
 ## Matices y límites
 
 - **Son filosofía, no estudios empíricos.** Lo que dicen se puede discutir, pero no se probó en el sentido actual.
-- **El yo como haz no significa que no importe quién somos.** Hume vivió con una identidad estable y sociable. Quien sienta que su yo se desdibuja de manera angustiante no debe tomar a Hume como diagnóstico: es una situación para consultar.
+- **El yo como haz no significa que no importe quién somos.** Es una tesis filosófica sobre la experiencia, no una descripción de cómo vivimos. Quien sienta que su yo se desdibuja de manera angustiante no debe tomar a Hume como diagnóstico: es una situación para consultar.
 - **Rousseau idealizó la naturaleza.** Su idea de un ser humano naturalmente bueno corrompido por la sociedad es discutida.
 - **Sus vidas contradicen parte de lo que enseñaron.** Se pueden aprovechar las ideas sin admirar a las personas.
 
