@@ -1,0 +1,160 @@
+<!--{
+  "ruta": "/laboratorio-de-mentalidad-de-crecimiento/",
+  "titulo": "Laboratorio de mentalidad de crecimiento: frases y desafíos",
+  "descripcion": "Ejercicios para detectar frases fijas, reescribirlas sin positividad forzada, elegir un desafío pequeño y elogiar el esfuerzo y la estrategia.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Mentalidad de crecimiento",
+      "/laboratorio-de-mentalidad-de-crecimiento/"
+    ]
+  ],
+  "antetitulo": "Laboratorio",
+  "h1": "Laboratorio de <em>mentalidad de crecimiento</em>",
+  "bajada": "La psicóloga Carol Dweck describió dos formas de pensar las capacidades: como algo fijo o como algo que se desarrolla con práctica y estrategias. Ejercicios para detectar frases fijas, reescribirlas con realismo, elegir un desafío pequeño y elogiar a otros sin presionarlos.",
+  "respuesta": "El laboratorio de mentalidad de crecimiento propone ejercicios inspirados en las ideas de Carol Dweck: detectar frases de mentalidad fija, un quiz para reescribirlas sin positividad forzada, elegir un desafío pequeño, practicar cómo elogiar a otros por el esfuerzo y la estrategia, un plan de 7 días y un juego de mitos y verdades. Los efectos de las intervenciones de mentalidad de crecimiento en la investigación son pequeños y variables: no es una fórmula mágica ni reemplaza el apoyo concreto ni una consulta.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-tematicos-7.js",
+    "escenas.js"
+  ],
+  "wa_tema": "el laboratorio de mentalidad de crecimiento",
+  "articulos": [
+    "autoexigencia-y-perfeccionismo",
+    "tomar-decisiones"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>«Yo no sirvo para las matemáticas.» «Si tengo que esforzarme tanto, es que no soy bueno.» Frases así suenan a descripción, pero a veces funcionan como una sentencia. La psicóloga <strong>Carol Dweck</strong> llamó <em>mentalidad fija</em> a la creencia de que las capacidades son lo que son, y <em>mentalidad de crecimiento</em> a la creencia de que pueden desarrollarse con práctica, buenas estrategias y ayuda.</p>
+        <p><strong>Un aviso honesto sobre el respaldo.</strong> La idea tuvo un enorme eco en escuelas y empresas, pero la investigación muestra efectos modestos. Un metaanálisis de Sisk y colegas (2018) encontró relaciones pequeñas entre mentalidad y rendimiento, y efectos chicos de las intervenciones, algo más claros en estudiantes con dificultades. Un gran estudio nacional en Estados Unidos (Yeager y colegas, 2019) halló una mejora pequeña en las notas de estudiantes con bajo rendimiento. Algunos intentos de replicación no hallaron los efectos originales. Pensar que se puede mejorar ayuda, pero no alcanza: hacen falta recursos, buena enseñanza y condiciones justas.</p>
+        <p>Este laboratorio no te propone «pensar en positivo». Te propone mirar tus frases, reescribirlas de forma realista y probar algo chico. No es una terapia ni una promesa de que todo se logra con esfuerzo.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin positividad forzada.</strong> «Todavía no lo logré» es más útil que «soy un genio».</li>
+        <li><strong>Sin registro.</strong> Lo que escribas queda en tu dispositivo.</li>
+        <li><strong>Con límites.</strong> Esforzarse no resuelve lo que depende de recursos o de ayuda.</li>
+      </ul>
+    </div>
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#detectar">Detectar frases fijas</a>
+      <a href="#reescribir">Reescribir sin positividad forzada</a>
+      <a href="#desafio">Un desafío pequeño</a>
+      <a href="#elogiar">Cómo elogiar a otros</a>
+      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+    <section class="lab-estacion revelar" id="detectar" aria-labelledby="t-detectar">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-detectar">Detectar frases fijas</h2>
+      <p class="lab-estacion__bajada">Las frases fijas suelen aparecer cuando algo nos importa y nos da miedo fallar. Anotá las que te decís o que escuchás, sin juzgarte, y notá en qué situaciones aparecen.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="crecimiento-detectar" data-lab-form-titulo="Frases fijas que me digo" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="crecimiento-detectar-1">Una frase que me digo sobre algo que me cuesta</label><textarea class="lab-texto" id="crecimiento-detectar-1" rows="2" placeholder="Soy malo para hablar en público"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="crecimiento-detectar-2">Una frase que me digo cuando me comparo con otros</label><textarea class="lab-texto" id="crecimiento-detectar-2" rows="2" placeholder="Ella nació para esto, yo no"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="crecimiento-detectar-3">Una frase que me digo cuando me equivoco</label><textarea class="lab-texto" id="crecimiento-detectar-3" rows="2" placeholder="Siempre arruino todo"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="crecimiento-detectar-4">Una frase que escuché de chico o chica sobre mis capacidades</label><textarea class="lab-texto" id="crecimiento-detectar-4" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="crecimiento-detectar-5">En qué situaciones aparecen más: ¿cuándo, con quiénes, en qué estado de ánimo?</label><textarea class="lab-texto" id="crecimiento-detectar-5" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="crecimiento-detectar-6">Qué me da miedo que pase si pruebo y no me sale</label><textarea class="lab-texto" id="crecimiento-detectar-6" rows="2"></textarea></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="reescribir" aria-labelledby="t-reescribir">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-reescribir">Reescribir sin positividad forzada</h2>
+      <p class="lab-estacion__bajada">Una buena reescritura no niega la dificultad ni inventa confianza: agrega un «todavía», un camino o un pedido de ayuda. En cada frase, elegí la reescritura más realista.</p>
+      <div class="lab-tarjeta" data-lab-quiz="mentalidad-crecimiento-frases">
+        <p class="lab-tarjeta__titulo">¿Cuál es la mejor reescritura?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones lab-quiz__opciones--columna" role="group" aria-label="Elegí una respuesta"></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente frase</button></div>
+      </div>
+    </section>
+    <section class="lab-estacion revelar" id="desafio" aria-labelledby="t-desafio">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-desafio">Un desafío pequeño</h2>
+      <p class="lab-estacion__bajada">El crecimiento se practica en dosis chicas. Elegí algo que te cueste un poco, ni demasiado fácil ni imposible, y armá un plan que contemple qué hacer cuando te trabes.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="crecimiento-desafio" data-lab-form-titulo="Mi desafío pequeño" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="crecimiento-desafio-1">Algo en lo que quisiera mejorar</label><input class="lab-campo" id="crecimiento-desafio-1" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="crecimiento-desafio-2">Un paso tan chico que no dé pereza, para esta semana</label><input class="lab-campo" id="crecimiento-desafio-2" type="text" autocomplete="off" placeholder="Practicar diez minutos, mandar el mensaje, abrir el archivo"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="crecimiento-desafio-3">Qué recurso o estrategia nueva podría probar</label><textarea class="lab-texto" id="crecimiento-desafio-3" rows="2" placeholder="Mirar un tutorial, pedirle a alguien que me muestre, dividir la tarea"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="crecimiento-desafio-4">Quién podría ayudarme o darme una devolución</label><input class="lab-campo" id="crecimiento-desafio-4" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="crecimiento-desafio-5">Qué voy a hacer cuando me trabe o me salga mal</label><textarea class="lab-texto" id="crecimiento-desafio-5" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="crecimiento-desafio-6">Qué parte no depende solo de mi esfuerzo: tiempo, plata, apoyo, condiciones</label><textarea class="lab-texto" id="crecimiento-desafio-6" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="crecimiento-desafio-7">Cómo voy a saber que avancé, sin exigirme resultados perfectos</label><textarea class="lab-texto" id="crecimiento-desafio-7" rows="2"></textarea></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="elogiar" aria-labelledby="t-elogiar">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-elogiar">Cómo elogiar a otros</h2>
+      <p class="lab-estacion__bajada">En un experimento clásico, Mueller y Dweck (1998) vieron que elogiar a chicos por «ser inteligentes» los volvía más cautos ante tareas difíciles que elogiarlos por el esfuerzo. Esos hallazgos tuvieron intentos de replicación con resultados mixtos. Igual, una pauta razonable: elogiar lo que la persona hizo, no lo que «es». Probá armar tus propios elogios.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="crecimiento-elogiar" data-lab-form-titulo="Elogiar el proceso" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="crecimiento-elogiar-1">Una persona a la que quiero reconocer (hijo, alumno, compañera, pareja)</label><input class="lab-campo" id="crecimiento-elogiar-1" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="crecimiento-elogiar-2">Un elogio que suelo decir sobre cómo es: «sos muy inteligente», «sos un genio»</label><input class="lab-campo" id="crecimiento-elogiar-2" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="crecimiento-elogiar-3">Cómo lo reescribo hablando del esfuerzo: «cómo te quedaste hasta que salió»</label><textarea class="lab-texto" id="crecimiento-elogiar-3" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="crecimiento-elogiar-4">Cómo lo reescribo hablando de la estrategia: «qué bien probaste otro camino»</label><textarea class="lab-texto" id="crecimiento-elogiar-4" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="crecimiento-elogiar-5">Una pregunta que puedo hacer para entender su proceso</label><input class="lab-campo" id="crecimiento-elogiar-5" type="text" autocomplete="off" placeholder="¿Qué fue lo más difícil? ¿Qué cambiarías?"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="crecimiento-elogiar-6">Cómo reconocer su esfuerzo sin presionarlo para que sea perfecto</label><textarea class="lab-texto" id="crecimiento-elogiar-6" rows="2"></textarea></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete-dias">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-siete-dias">Plan de 7 días</h2>
+      <p class="lab-estacion__bajada">Una práctica por día. Marcá las que vayas haciendo; queda guardado solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-plan="mentalidad-de-crecimiento">
+        <ol class="lab-plan">
+          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Escuchar.</strong> Anotá una frase fija que te digas. Solo anotala, sin pelearte con ella.</span></label></li>
+          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Agregar «todavía».</strong> Reescribí esa frase con «todavía» o «aún» y fijate si es cierta.</span></label></li>
+          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Una pregunta.</strong> Ante algo difícil, preguntate: ¿qué estrategia no probé? ¿A quién podría pedirle ayuda?</span></label></li>
+          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Desafío chico.</strong> Hacé el paso pequeño que elegiste en la estación del desafío.</span></label></li>
+          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Mirar un error.</strong> Elegí un error reciente y anotá una cosa que te enseñó, sin castigarte.</span></label></li>
+          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Elogiar el proceso.</strong> A alguien de tu vida, decile algo concreto sobre su esfuerzo o su estrategia.</span></label></li>
+          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Revisar.</strong> Releé tus anotaciones: ¿qué cambió? ¿Qué parte no depende de tu esfuerzo y necesita otra cosa?</span></label></li>
+        </ol>
+        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
+        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+      </div>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">06</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas habituales sobre la mentalidad de crecimiento. ¿Mito o verdad?</p>
+      <div class="lab-tarjeta" data-lab-quiz="mentalidad-crecimiento-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Estos ejercicios ayudan a mirar cómo te hablás, pero no reemplazan una consulta. Si la autoexigencia te agota, si sentís que nunca alcanza o si el miedo a fallar te paraliza, conviene consultar a un profesional. Si sentís desesperanza o pensamientos de hacerte daño, mirá <a href="/ayuda-urgente/">ayuda urgente</a> o llamá al Centro de Asistencia al Suicida, 135 (CABA y GBA) o 0800-345-1435 (todo el país). Para seguir: el artículo sobre <a href="/recursos/autoexigencia-y-perfeccionismo/">autoexigencia y perfeccionismo</a> y el de <a href="/recursos/tomar-decisiones/">tomar decisiones</a>. Si querés conversarlo, <a href="/contacto/">escribime</a>.</p>
+    </aside>
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Dweck, C. S. (2006). <em>Mindset: The New Psychology of Success</em>. Random House.</li>
+        <li>Mueller, C. M. y Dweck, C. S. (1998). «Praise for intelligence can undermine children's motivation and performance». <em>Journal of Personality and Social Psychology</em>, 75(1), 33-52.</li>
+        <li>Sisk, V. F., Burgoyne, A. P., Sun, J., Butler, J. L. y Macnamara, B. N. (2018). «To what extent and under which circumstances are growth mind-sets important to academic achievement?». <em>Psychological Science</em>, 29(4), 549-571.</li>
+        <li>Yeager, D. S. y otros (2019). «A national experiment reveals where a growth mindset improves achievement». <em>Nature</em>, 573, 364-369.</li>
+        <li>Burnette, J. L. y otros (2013). «Mind-sets matter: a meta-analytic review of implicit theories and self-regulation». <em>Psychological Bulletin</em>, 139(3), 655-701.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

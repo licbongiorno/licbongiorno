@@ -1,0 +1,148 @@
+<!--{
+  "ruta": "/laboratorio-del-marcador-somatico/",
+  "titulo": "Laboratorio del marcador somático: el cuerpo y la decisión",
+  "descripcion": "Ejercicios para escuchar al cuerpo antes de decidir: registrar señales, distinguir intuición de miedo condicionado y decidir con cuerpo y razón.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Marcador somático",
+      "/laboratorio-del-marcador-somatico/"
+    ]
+  ],
+  "antetitulo": "Laboratorio",
+  "h1": "Laboratorio del <em>marcador somático</em>",
+  "bajada": "El neurocientífico Antonio Damasio propuso que el cuerpo participa en cómo decidimos: una opresión, un cosquilleo o un alivio que aparece antes de elegir. Ejercicios para registrar esas señales, distinguir cuándo ayudan y cuándo son miedo viejo, y decidir con cuerpo y con razón.",
+  "respuesta": "El laboratorio del marcador somático propone ejercicios inspirados en la hipótesis de Antonio Damasio: registrar la señal corporal ante tres decisiones, un quiz de escenas para distinguir una intuición con base en la experiencia de un miedo condicionado, una decisión trabajada con cuerpo y razón, un plan de 7 días y un juego de mitos y verdades. La hipótesis del marcador somático es influyente pero discutida; es una idea de la neurociencia, no una técnica terapéutica ni un método para decidir bien.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-tematicos-7.js",
+    "escenas.js"
+  ],
+  "wa_tema": "el laboratorio del marcador somático",
+  "articulos": [
+    "tomar-decisiones",
+    "inteligencia-emocional",
+    "ansiedad-cuando-el-cuerpo-habla",
+    "el-cuerpo-lleva-la-cuenta"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Hay decisiones que «se sienten» antes de pensarse: un nudo en el estómago frente a un contrato, un alivio inexplicable al descartar una oferta. Antonio Damasio, neurocientífico portugués-estadounidense, propuso en los años noventa que esas señales del cuerpo no son ruido: serían <strong>marcadores somáticos</strong>, pistas aprendidas que orientan la elección entre muchas opciones, a menudo antes de que podamos explicar por qué.</p>
+        <p>Su evidencia más conocida viene de pacientes con lesiones en la corteza prefrontal ventromedial, que razonaban bien en abstracto pero decidían mal en la vida real. También del estudio con la Iowa Gambling Task, donde personas sin lesión mostraban cambios de sudoración antes de elegir los mazos desventajosos. Es una hipótesis influyente y también discutida: otros investigadores cuestionaron cómo se interpretan esos datos.</p>
+        <p><strong>Un aviso importante.</strong> Una señal corporal no es una verdad. Puede ser una intuición con años de experiencia detrás, o un miedo condicionado por algo viejo que no tiene que ver con lo de hoy. Este laboratorio no te enseña a «confiar en tu cuerpo» sin más: te entrena para hacerle preguntas. No es un método clínico ni una forma de tomar decisiones garantizadas.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con curiosidad.</strong> El cuerpo da información, no órdenes.</li>
+        <li><strong>Sin registro.</strong> Lo que escribas queda en tu dispositivo.</li>
+        <li><strong>Con razón también.</strong> La señal se cruza con datos y valores, no los reemplaza.</li>
+      </ul>
+    </div>
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#registro">Tres decisiones, tres señales</a>
+      <a href="#escenas">¿Intuición útil o miedo condicionado?</a>
+      <a href="#decision">Una decisión con cuerpo y con razón</a>
+      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+    <section class="lab-estacion revelar" id="registro" aria-labelledby="t-registro">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-registro">Tres decisiones, tres señales</h2>
+      <p class="lab-estacion__bajada">Elegí tres decisiones, grandes o chicas, que tengas por delante o hayas tomado hace poco. Para cada una, imaginá cada opción con detalle unos segundos y notá qué pasa en el cuerpo: pecho, estómago, garganta, hombros, respiración. Anotá la señal sin interpretarla todavía.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="marcador-registro" data-lab-form-titulo="Tres decisiones, tres señales" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="marcador-registro-1">Decisión 1 y sus opciones</label><textarea class="lab-texto" id="marcador-registro-1" rows="2" placeholder="Aceptar el trabajo nuevo o quedarme donde estoy"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="marcador-registro-2">Qué sentí en el cuerpo al imaginar cada opción</label><textarea class="lab-texto" id="marcador-registro-2" rows="2" placeholder="Con la primera: pecho apretado. Con la segunda: respiración más larga"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="marcador-registro-3">Decisión 2 y sus opciones</label><textarea class="lab-texto" id="marcador-registro-3" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="marcador-registro-4">Qué sentí en el cuerpo al imaginar cada opción</label><textarea class="lab-texto" id="marcador-registro-4" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="marcador-registro-5">Decisión 3 y sus opciones</label><textarea class="lab-texto" id="marcador-registro-5" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="marcador-registro-6">Qué sentí en el cuerpo al imaginar cada opción</label><textarea class="lab-texto" id="marcador-registro-6" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="marcador-registro-7">Qué diferencia noté entre decisiones: ¿alguna señal fue más fuerte o más clara?</label><textarea class="lab-texto" id="marcador-registro-7" rows="2"></textarea></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="escenas" aria-labelledby="t-escenas">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-escenas">¿Intuición útil o miedo condicionado?</h2>
+      <p class="lab-estacion__bajada">Una misma señal, como un nudo en el estómago, puede significar cosas distintas. En cada escena, elegí la lectura más razonable. A veces hay más de una posibilidad; el quiz propone la lectura más prudente.</p>
+      <div class="lab-tarjeta" data-lab-quiz="marcador-somatico-escenas">
+        <p class="lab-tarjeta__titulo">¿Qué puede estar pasando?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones lab-quiz__opciones--columna" role="group" aria-label="Elegí una respuesta"></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente escena</button></div>
+      </div>
+    </section>
+    <section class="lab-estacion revelar" id="decision" aria-labelledby="t-decision">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-decision">Una decisión con cuerpo y con razón</h2>
+      <p class="lab-estacion__bajada">Elegí una decisión real y recorré las dos vías: la señal del cuerpo y los datos. Después las cruzás. Si coinciden, mejor. Si chocan, esa tensión también informa: puede faltar información o puede haber un miedo viejo hablando.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="marcador-decision" data-lab-form-titulo="Una decisión con cuerpo y con razón" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="marcador-decision-1">La decisión que estoy pensando</label><input class="lab-campo" id="marcador-decision-1" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="marcador-decision-2">Lo que me dice la razón: datos, pros y contras, lo que sé</label><textarea class="lab-texto" id="marcador-decision-2" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="marcador-decision-3">Lo que me dice el cuerpo ante cada opción</label><textarea class="lab-texto" id="marcador-decision-3" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="marcador-decision-4">¿La señal se parece a algo que ya sentí antes? ¿Cuándo, con quién?</label><textarea class="lab-texto" id="marcador-decision-4" rows="2" placeholder="Me recuerda a cuando mi jefe anterior me criticaba en público"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="marcador-decision-5">¿La señal viene de esta situación o de una situación vieja?</label><textarea class="lab-texto" id="marcador-decision-5" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="marcador-decision-6">Qué información me falta para saberlo, y a quién podría preguntarle</label><textarea class="lab-texto" id="marcador-decision-6" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="marcador-decision-7">Una pequeña prueba que puedo hacer antes de decidir</label><input class="lab-campo" id="marcador-decision-7" type="text" autocomplete="off" placeholder="Pasar medio día en el lugar, hablar con alguien que ya lo hizo"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="marcador-decision-8">Cómo voy a decidir, y cuándo</label><textarea class="lab-texto" id="marcador-decision-8" rows="2"></textarea></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete-dias">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-siete-dias">Plan de 7 días</h2>
+      <p class="lab-estacion__bajada">Una práctica por día. Marcá las que vayas haciendo; queda guardado solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-plan="marcador-somatico">
+        <ol class="lab-plan">
+          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Chequeo corporal.</strong> Tres veces en el día, frená un minuto y recorré el cuerpo de la cabeza a los pies sin cambiar nada.</span></label></li>
+          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Decisiones chicas.</strong> Antes de elegir qué comer o qué ver, notá si el cuerpo te dice algo. Sin interpretar, solo anotá.</span></label></li>
+          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Nombrar la señal.</strong> Describí la señal con palabras de sensación, no de emoción: «presión en el pecho», no «ansiedad».</span></label></li>
+          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Intuición o alarma.</strong> Ante una señal fuerte, preguntate: ¿esto lo sé por experiencia o me asusta algo viejo?</span></label></li>
+          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Pedir datos.</strong> Elegí una decisión pendiente y juntá una información concreta que te falte.</span></label></li>
+          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Respirar y volver.</strong> Si la señal es de alarma, hacé unas respiraciones lentas y volvé a mirar la decisión.</span></label></li>
+          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Revisar.</strong> Releé lo anotado: ¿qué señales resultaron útiles y cuáles fueron falsas alarmas?</span></label></li>
+        </ol>
+        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
+        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+      </div>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas habituales sobre el cuerpo y las decisiones. ¿Mito o verdad?</p>
+      <div class="lab-tarjeta" data-lab-quiz="marcador-somatico-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Estos ejercicios ayudan a conocerte mejor, pero no reemplazan una consulta. Si las señales del cuerpo te desbordan, si tenés ataques de pánico o si te cuesta decidir por una angustia que dura, conviene consultar a un profesional. Si sentís desesperanza o pensamientos de hacerte daño, mirá <a href="/ayuda-urgente/">ayuda urgente</a> o llamá al Centro de Asistencia al Suicida, 135 (CABA y GBA) o 0800-345-1435 (todo el país). Para seguir: el artículo sobre <a href="/recursos/tomar-decisiones/">tomar decisiones</a>, <a href="/recursos/inteligencia-emocional/">inteligencia emocional</a> y <a href="/recursos/ansiedad-cuando-el-cuerpo-habla/">ansiedad: cuando el cuerpo habla</a>. Si querés conversarlo, <a href="/contacto/">escribime</a>.</p>
+    </aside>
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Damasio, A. (1994). <em>El error de Descartes</em>. Andrés Bello.</li>
+        <li>Bechara, A., Damasio, A. R., Damasio, H. y Anderson, S. W. (1994). «Insensitivity to future consequences following damage to human prefrontal cortex». <em>Cognition</em>, 50, 7-15.</li>
+        <li>Bechara, A., Damasio, H., Tranel, D. y Damasio, A. R. (1997). «Deciding advantageously before knowing the advantageous strategy». <em>Science</em>, 275, 1293-1295.</li>
+        <li>Dunn, B. D., Dalgleish, T. y Lawrence, A. D. (2006). «The somatic marker hypothesis: a critical evaluation». <em>Neuroscience &amp; Biobehavioral Reviews</em>, 30(2), 239-271.</li>
+        <li>Kahneman, D. y Klein, G. (2009). «Conditions for intuitive expertise: a failure to disagree». <em>American Psychologist</em>, 64(6), 515-526.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}
