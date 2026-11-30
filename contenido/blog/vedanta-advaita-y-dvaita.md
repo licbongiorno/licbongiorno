@@ -1,7 +1,7 @@
 ---
 titulo: Vedanta: advaita, dvaita y la pregunta por el yo
 titulo_seo: Vedanta: advaita, dvaita y la pregunta «¿quién soy?»
-descripcion: Qué es el Vedanta: Upanishads, Shankara (advaita), Ramanuja y Madhva, y qué dicen la psicología y Ramana Maharshi sobre el yo. Con cautela sobre el no dualismo pop.
+descripcion: Qué es el Vedanta: Upanishads, Shankara (advaita), Ramanuja y Madhva, el yo en la psicología y Ramana Maharshi, con cautela ante el no dualismo pop.
 resumen: Una guía del Vedanta, la filosofía india que se pregunta qué es el yo: de los Upanishads a Shankara, Ramanuja y Madhva, con Ramana Maharshi y la psicología del yo, y con cuidado frente al «no dualismo» de moda.
 categoria: Psicología contemporánea
 palabras_clave: Vedanta, advaita, dvaita, Shankara, Ramanuja, Madhva, Upanishads, atman, brahman, Ramana Maharshi, quién soy, no dualismo

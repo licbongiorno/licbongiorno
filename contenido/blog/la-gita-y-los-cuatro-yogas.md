@@ -1,7 +1,7 @@
 ---
 titulo: La Gita y los cuatro yogas: actuar sin aferrarse al resultado
 titulo_seo: Bhagavad Gita, karma yoga y los cuatro yogas
-descripcion: La Bhagavad Gita y los cuatro yogas (karma, bhakti, jnana, raja): Arjuna en crisis, la acción sin apego al resultado, ACT, la ansiedad por rendimiento y Gandhi.
+descripcion: La Bhagavad Gita y los cuatro yogas: Arjuna en crisis, acción sin apego al resultado, relación con ACT, ansiedad por rendimiento y Gandhi.
 resumen: Qué dice la Bhagavad Gita, por qué Arjuna paralizado en Kurukshetra es una escena de crisis, qué son el karma, el bhakti, el jnana y el raja yoga, y qué relación tienen con la terapia de aceptación y compromiso, la ansiedad por rendimiento y el uso que hizo Gandhi.
 categoria: Psicología contemporánea
 palabras_clave: Bhagavad Gita, karma yoga, bhakti, jnana, raja yoga, Arjuna, Kurukshetra, Gandhi, ACT, ansiedad por rendimiento, desapego

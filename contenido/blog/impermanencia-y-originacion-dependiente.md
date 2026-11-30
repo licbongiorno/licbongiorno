@@ -1,7 +1,7 @@
 ---
 titulo: Impermanencia y originación dependiente: las tres marcas y los doce eslabones
 titulo_seo: Impermanencia y originación dependiente: anicca y anatta
-descripcion: Anicca, dukkha y anatta; los doce eslabones de la originación dependiente; cómo se aplican a emociones y rumiación y qué tienen que ver con el descentramiento.
+descripcion: Anicca, dukkha y anatta y los doce eslabones de la originación dependiente: cómo se aplican a emociones, rumiación y descentramiento.
 resumen: Las tres marcas de la existencia y la cadena de la originación dependiente, vistas como un mapa de cómo una sensación se vuelve sufrimiento, y su cercanía con el descentramiento de las terapias de tercera generación.
 categoria: Psicología contemporánea
 palabras_clave: impermanencia, anicca, dukkha, anatta, originación dependiente, pratityasamutpada, doce eslabones, rumiación, descentramiento, tercera generación, MBCT

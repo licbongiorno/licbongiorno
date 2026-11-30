@@ -1,7 +1,7 @@
 ---
 titulo: Samkhya y los seis darshanas: seis modos de pensar la mente
 titulo_seo: Samkhya y los seis darshanas de la filosofía india
-descripcion: Las seis escuelas ortodoxas de la India (samkhya, yoga, nyaya, vaisheshika, mimamsa, vedanta): purusha y prakriti, gunas, pramanas, y qué aportan a pensar la mente.
+descripcion: Las seis escuelas ortodoxas de la India: samkhya (purusha, prakriti, gunas), nyaya, vaisheshika, mimamsa, y qué aportan a pensar la mente.
 resumen: Un recorrido por los seis darshanas de la filosofía india, con el Samkhya (purusha, prakriti y las tres gunas), la lógica del Nyaya, el atomismo del Vaisheshika y la acción ritual de la Mimamsa, y qué pueden aportar a pensar la mente sin forzar equivalencias.
 categoria: Psicología contemporánea
 palabras_clave: Samkhya, darshanas, purusha, prakriti, gunas, Nyaya, pramanas, Vaisheshika, Mimamsa, filosofía india, Ishvarakrishna
