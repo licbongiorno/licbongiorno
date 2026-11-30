@@ -3,6 +3,17 @@
 (function () {
   "use strict";
   var LAB = window.LAB;
+LAB.quiz("estar-mitos", [
+  {"t": "Kusch fue un psicólogo que probó clínicamente el «estar» como terapia.", "r": "a", "e": "Fue un filósofo y antropólogo argentino (1922-1979). Su obra es pensamiento cultural y no hay ensayos clínicos sobre sus ideas."},
+  {"t": "Kusch contrapuso el «ser alguien» al «estar nomás».", "r": "b", "e": "Es una de sus ideas centrales, que desarrolló sobre todo en América profunda (1962) y en El pensamiento indígena y popular en América (1973)."},
+  {"t": "«Estar» quiere decir quedarse quieto y no hacer nada nunca.", "r": "a", "e": "Es una manera de habitar el lugar y la comunidad, con trabajo, cuidado y ceremonia incluidos. No es pasividad ni renuncia a proyectar."},
+  {"t": "Querer ser alguien es un defecto que hay que eliminar.", "r": "a", "e": "No hace falta tomarlo así. Querer crecer es humano y útil; el ejercicio apunta a notar cuándo la urgencia de ser alguien ocupa todo el lugar."},
+  {"t": "La distinción entre ser y estar es universal: todas las lenguas la marcan igual.", "r": "a", "e": "El castellano distingue dos verbos y muchas lenguas no. Por eso se le ha criticado a Kusch apoyarse en una diferencia de la lengua como si valiera para todos."},
+  {"t": "Para Kusch, el miedo tiene algo que ver con la obsesión por «ser alguien».", "r": "b", "e": "Lo planteó como una lectura filosófica: el miedo a quedar abajo o a perder lo ganado alimenta ese afán. Es una interpretación, no un hallazgo de laboratorio."},
+  {"t": "La psicología encontró que apoyar el propio valor en logros y aprobación puede costar caro en estrés.", "r": "b", "e": "Crocker y Wolfe (2001) describieron las contingencias de autovalía y sus costos. Conversa con la idea de Kusch, pero es un cuerpo de investigación distinto y no la confirma."},
+  {"t": "La sabiduría popular es siempre correcta, y por eso hay que seguirla sin discutirla.", "r": "a", "e": "Puede ser una fuente valiosa y merece escucha, pero también puede contener prejuicios o consejos que ya no sirven. Se escucha con respeto y con criterio."},
+  {"t": "Si el estar quieto te genera mucha angustia, lo mejor es forzarte a seguir.", "r": "a", "e": "Si aparece angustia fuerte, conviene frenar y consultarlo con un profesional, sobre todo con ansiedad, trauma o depresión."}
+]);
 LAB.quiz("soluciones-preguntas", [
   {"sinComillas": true, "t": "Alguien dice: «Estoy cada vez peor, no avanzo nada». ¿Qué pregunta apunta a lo que ya funciona?", "ops": ["«¿Desde cuándo te pasa y por qué creés que empezó?»", "«¿Hubo algún momento de esta semana en que estuvo un poco menos mal? ¿Qué hiciste distinto?»", "«¿No será que te falta voluntad?»"], "r": 1, "e": "Es una pregunta por excepciones: busca los momentos en que el problema pesó menos y qué estaba pasando. No niega el malestar, pregunta por lo que ya está disponible."},
   {"sinComillas": true, "t": "Alguien dice: «Quiero estar mejor». ¿Qué pregunta ayuda a volver el objetivo concreto?", "ops": ["«¿Qué significa para vos estar mejor?»", "«¿Qué sería lo primero que notarías mañana si ya estuvieras un poco mejor?»", "«¿Hace cuánto tenés esa idea?»"], "r": 1, "e": "Pide una señal observable y pequeña. Cuando el objetivo es algo que se podría ver o hacer mañana, resulta más fácil empezar."},
