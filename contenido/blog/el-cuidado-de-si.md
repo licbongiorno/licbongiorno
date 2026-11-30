@@ -70,7 +70,7 @@ Estas prácticas no reemplazan un tratamiento. Si el malestar dura, te impide vi
 
 ## Para seguir
 
-Este artículo forma parte de la serie de psicología griega antigua: el [mapa de la psicología griega antigua](/recursos/mapa-de-la-psicologia-griega-antigua/) y el [glosario de psicología griega antigua](/glosario-de-psicologia-griega-antigua/) ordenan las escuelas. Para ver las prácticas por separado, podés mirar a [Séneca](/recursos/seneca/), [Epicteto](/recursos/epicteto/), [Marco Aurelio](/recursos/marco-aurelio/) y [Epicuro](/recursos/epicuro-y-el-placer-sereno/), y probarlas en el [laboratorio estoico](/laboratorio-estoico/) y el [laboratorio epicúreo](/laboratorio-epicureo/). Una práctica contemporánea emparentada es el [mindfulness](/recursos/mindfulness-atencion-plena/).
+Este artículo forma parte de la serie de psicología griega antigua: el [mapa de la psicología griega antigua](/recursos/mapa-de-la-psicologia-griega-antigua/) y el [glosario de psicología griega antigua](/glosario-de-psicologia-griega-antigua/) ordenan las escuelas. Para ver las prácticas por separado, podés mirar a [Séneca](/recursos/seneca/), [Epicteto](/recursos/epicteto/), [Marco Aurelio](/recursos/marco-aurelio/) y [Epicuro](/recursos/epicuro-y-el-placer-sereno/), y probarlas en el [laboratorio del cuidado de sí](/laboratorio-del-cuidado-de-si/), el [laboratorio estoico](/laboratorio-estoico/) y el [laboratorio epicúreo](/laboratorio-epicureo/). Una práctica contemporánea emparentada es el [mindfulness](/recursos/mindfulness-atencion-plena/).
 
 ## Preguntas frecuentes
 

@@ -89,7 +89,7 @@ Es la aplicación de las ideas de Mindell a grupos grandes y a conflictos social
 
 ## Para seguir leyendo
 
-- Mindell, A. (1982). *Dreambody: The Body's Role in Revealing the Self*. Sigo Press. Reeditado como *The Dreambody in Relationships*.
+- Mindell, A. (1982). *Dreambody: The Body's Role in Revealing the Self*. Sigo Press.
 - Mindell, A. (1985). *River's Way: The Process Science of the Dreambody*. Routledge & Kegan Paul.
 - Mindell, A. (1992). *The Leader as Martial Artist*. HarperSanFrancisco.
 - Mindell, A. (1995). *Sitting in the Fire: Large Group Transformation Using Conflict and Diversity*. Lao Tse Press.

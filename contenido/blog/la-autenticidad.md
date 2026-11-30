@@ -59,7 +59,7 @@ La autenticidad no es una licencia para el maltrato («soy así, tomalo o dejalo
 
 ## Para seguir
 
-Para las fuentes filosóficas, mirá [Martin Heidegger](/recursos/martin-heidegger/), [Jean-Paul Sartre](/recursos/jean-paul-sartre/) y [fenomenología y psicología](/recursos/fenomenologia-y-psicologia/). Para la clínica, [Carl Rogers](/recursos/carl-rogers/) y el [laboratorio humanista de Rogers](/laboratorio-humanista-rogers/). Un concepto cercano es el de [persona o máscara social](/recursos/la-persona-mascara-social/), y para trabajar la elección está el [laboratorio de la libertad](/laboratorio-de-la-libertad/). Los términos están en el [glosario de la psicología occidental](/glosario-de-la-psicologia-occidental/).
+Para las fuentes filosóficas, mirá [Martin Heidegger](/recursos/martin-heidegger/), [Jean-Paul Sartre](/recursos/jean-paul-sartre/) y [fenomenología y psicología](/recursos/fenomenologia-y-psicologia/). Para la clínica, [Carl Rogers](/recursos/carl-rogers/) el [laboratorio humanista de Rogers](/laboratorio-humanista-rogers/) y el [laboratorio de autenticidad](/laboratorio-de-autenticidad/). Un concepto cercano es el de [persona o máscara social](/recursos/la-persona-mascara-social/), y para trabajar la elección está el [laboratorio de la libertad](/laboratorio-de-la-libertad/). Los términos están en el [glosario de la psicología occidental](/glosario-de-la-psicologia-occidental/).
 
 ## Preguntas frecuentes
 
