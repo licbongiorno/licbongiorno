@@ -1,0 +1,152 @@
+<!--{
+  "ruta": "/laboratorio-yo-tu/",
+  "titulo": "Laboratorio Yo-Tú: Buber y la filosofía del diálogo",
+  "descripcion": "Ejercicios con Martin Buber: registrar vínculos Yo-Tú y Yo-Ello, volverte hacia alguien, confirmar, practicar la inclusión, plan de 7 días y quiz.",
+  "prioridad": 0.6,
+  "migas": [
+    ["Recursos", "/recursos/"],
+    ["Laboratorios", "/laboratorios/"],
+    ["Yo-Tú", "/laboratorio-yo-tu/"]
+  ],
+  "antetitulo": "Laboratorio",
+  "h1": "Laboratorio <em>Yo-Tú</em>",
+  "bajada": "Martin Buber distinguió estar con alguien como persona entera (Yo-Tú) de relacionarse con él como función o cosa (Yo-Ello). Cuatro prácticas para mirar, sin juzgar, cómo estás presente en tus vínculos.",
+  "respuesta": "El laboratorio Yo-Tú ofrece ejercicios inspirados en la filosofía del diálogo de Martin Buber: un registro de un día para notar qué vínculos viviste como Yo-Tú y cuáles como Yo-Ello sin juzgarlos, una práctica de volverte hacia alguien con presencia y sin pantalla, la confirmación (decirle a alguien lo valioso de quién es, no de lo que hace), una conversación con inclusión (ver la situación desde el otro sin perder la propia), un plan de 7 días y un quiz de mitos y verdades. Es filosofía y reflexión personal, no un tratamiento.",
+  "scripts": ["lab-base.js", "laboratorio-tematicos-7.js", "escenas.js"],
+  "wa_tema": "el laboratorio Yo-Tú",
+  "articulos": ["martin-buber", "la-empatia", "carl-rogers", "filosofia-del-dialogo", "yo-tu-y-yo-ello", "el-dialogo-buber-rogers", "confirmacion-y-psicoterapia-dialogica"]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Hay días en que hablamos con mucha gente y no estamos con nadie. Martin Buber (1878-1965) lo puso en dos palabras: <strong>Yo-Ello</strong>, cuando el otro es alguien o algo que usamos, conocemos o resolvemos; y <strong>Yo-Tú</strong>, cuando aparece entero, como persona, y algo pasa «entre» los dos. Para Buber la vida necesita las dos, y el Tú no se produce a voluntad: va y viene.</p>
+        <p>Su filosofía del diálogo influyó en la psicoterapia humanista y en la Gestalt, y en 1957 conversó en público con Carl Rogers sobre la relación terapéutica. Buber no dejó técnicas ni pasos, así que lo que sigue son ejercicios de reflexión inspirados en sus ideas, no un método con respaldo experimental propio. Lo que sí tiene investigación es la importancia de la relación entre paciente y terapeuta, en general. Si ya hiciste el <a href="/laboratorio-del-encuentro/">laboratorio del encuentro</a>, acá vas a encontrar otras prácticas.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin juzgar.</strong> El Yo-Ello no es malo: es gran parte de la vida.</li>
+        <li><strong>Sin registro.</strong> Lo que escribas queda en tu dispositivo.</li>
+        <li><strong>Sin forzar.</strong> El encuentro no se fabrica: se le deja lugar.</li>
+      </ul>
+    </div>
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#registro">El día en dos relaciones</a>
+      <a href="#volverse">Volverse hacia alguien</a>
+      <a href="#confirmar">Confirmar</a>
+      <a href="#inclusion">Inclusión</a>
+      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+    <section class="lab-estacion revelar" id="registro" aria-labelledby="t-registro">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-registro">El día en dos tipos de relación</h2>
+      <p class="lab-estacion__bajada">Buber distinguió el Yo-Tú, el encuentro con el otro como persona entera, del Yo-Ello, la relación con alguien o algo que se usa, se conoce o se resuelve. Las dos son necesarias para vivir: esta estación no busca puntuarte ni decir cuál es «mejor» en cada momento, solo mirar. Leé sobre <a href="/recursos/martin-buber/">Martin Buber</a>.</p>
+      <div class="lab-tarjeta" id="pasos-registro" data-lab-pasos>
+        <ol class="lab-pasos"><li><strong>Al final del día.</strong> Repasá a quién viste, escuchaste o escribiste: familia, compañeros, el kiosquero, alguien por mensaje.</li><li><strong>Anotá sin juzgar.</strong> Un vínculo vivido más como encuentro y uno vivido más como trámite o función. Con eso alcanza.</li><li><strong>Mirá lo que no era elegible.</strong> El Ello también es parte de la vida: el cajero, el colectivero, el mail de laburo. No es una falla.</li><li><strong>Notá una sola cosa.</strong> Qué estaba pasando en vos o alrededor cuando hubo encuentro, sin proponerte repetirlo a la fuerza.</li></ol>
+      </div>
+      <form class="lab-tarjeta lab-armador" data-lab-form="yo-tu-registro" data-lab-form-titulo="El día en dos tipos de relación" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="yt-quien">Con quién estuve hoy (personas, no tareas)</label><p class="lab-paso__ayuda">Por ejemplo: «mi hermana por teléfono, el compañero de la reunión, el nene al salir del cole».</p><textarea class="lab-texto" id="yt-quien" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="yt-tu">Un vínculo que viví más como Yo-Tú</label><p class="lab-paso__ayuda">No hace falta que haya sido profundo: a veces es un cruce de miradas o una charla corta en la que el otro estuvo entero.</p><textarea class="lab-texto" id="yt-tu" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="yt-ello">Un vínculo que viví más como Yo-Ello</label><p class="lab-paso__ayuda">Algo que hice con alguien para resolver, informar o cumplir. Es una parte normal de la vida, sin culpa.</p><textarea class="lab-texto" id="yt-ello" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="yt-condiciones">¿Qué había alrededor cuando sentí que el otro estaba presente?</label><p class="lab-paso__ayuda">Silencio, tiempo, no tener apuro, no tener el teléfono a mano… Es una observación, no una receta.</p><textarea class="lab-texto" id="yt-condiciones" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="yt-nota">Una cosa que me llamó la atención del día</label><textarea class="lab-texto" id="yt-nota" rows="2"></textarea></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="volverse" aria-labelledby="t-volverse">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-volverse">Volverse hacia alguien</h2>
+      <p class="lab-estacion__bajada">Para Buber, el encuentro no se fabrica, pero sí se puede dejar lugar para que ocurra. Un gesto concreto es «volverse hacia» el otro: dejar lo que tenías en las manos, mirar y escuchar con todo el cuerpo. Un estudio de 2013 (Przybylski y Weinstein) halló que, en charlas breves entre desconocidos, la sola presencia de un celular sobre la mesa se asociaba con menos cercanía y confianza; es un hallazgo acotado, con efectos chicos, que se sigue discutiendo. Lo tomamos como invitación, no como regla.</p>
+      <div class="lab-tarjeta" id="pasos-volverse" data-lab-pasos data-lab-pasos-segundos="300">
+        <ol class="lab-pasos"><li><strong>Elegí a una persona.</strong> Alguien con quien vayas a estar de todos modos hoy: no hace falta un momento especial.</li><li><strong>Apartá la pantalla.</strong> Dada vuelta, en otro cuarto o en el bolso. Que no esté a la vista ni al alcance de la mano.</li><li><strong>Volvete hacia esa persona.</strong> Cuerpo, mirada y atención hacia ella. Si la cabeza se va, volvé sin retarte.</li><li><strong>Quedate un rato.</strong> Unos minutos, sin arreglar nada. Si se pone incómodo, también es información.</li></ol>
+      </div>
+      <form class="lab-tarjeta lab-armador" data-lab-form="yo-tu-volverse" data-lab-form-titulo="Volverse hacia alguien" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="yv-quien">A quién me volví</label><input class="lab-campo" id="yv-quien" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="yv-cuanto">Cuánto duró, más o menos</label><input class="lab-campo" id="yv-cuanto" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="yv-dificil">Qué me costó más: la pantalla, la prisa, la mente en otra cosa</label><textarea class="lab-texto" id="yv-dificil" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="yv-vi">Qué noté de la otra persona que de costado no habría visto</label><textarea class="lab-texto" id="yv-vi" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="yv-pasó">Qué pasó en mí al quedarme así</label><textarea class="lab-texto" id="yv-pasó" rows="2"></textarea></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="confirmar" aria-labelledby="t-confirmar">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-confirmar">Confirmar: decir lo valioso de quién es</h2>
+      <p class="lab-estacion__bajada">Buber llamó <strong>confirmación</strong> al hecho de que alguien nos reconozca en lo que somos y en lo que podemos llegar a ser. No es un elogio por lo que hacemos ni una evaluación: es decirle a una persona lo que vemos de valioso en ella. Dicho con sinceridad; una confirmación inventada o usada para conseguir algo deja de serlo. Es una idea filosófica, sin ensayos que la midan por separado: la ofrecemos como práctica de reflexión.</p>
+      <div class="lab-tarjeta" id="pasos-confirmar" data-lab-pasos>
+        <ol class="lab-pasos"><li><strong>Elegí a alguien.</strong> Una persona de tu vida, no un desconocido, de la que puedas decir algo verdadero.</li><li><strong>Distinguí.</strong> «Hiciste un laburo bárbaro» habla de lo que hace. «Tenés una manera de escuchar que me tranquiliza» habla de quién es.</li><li><strong>Escribí la frase.</strong> Concreta, en primera persona, sin «pero» ni pedido escondido.</li><li><strong>Decíselo, si querés.</strong> En persona, por mensaje o en una carta. Sin esperar respuesta.</li></ol>
+      </div>
+      <form class="lab-tarjeta lab-armador" data-lab-form="yo-tu-confirmar" data-lab-form-titulo="Confirmar a alguien" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="yc-quien">A quién quiero confirmar</label><input class="lab-campo" id="yc-quien" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="yc-hace">Lo que esa persona hace y suelo valorar</label><p class="lab-paso__ayuda">Para separarlo de lo que sigue.</p><textarea class="lab-texto" id="yc-hace" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="yc-es">Lo que veo de valioso en quién es</label><p class="lab-paso__ayuda">Un rasgo, un modo de estar, una manera de mirar.</p><textarea class="lab-texto" id="yc-es" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="yc-frase">Mi frase, tal como se la diría</label><textarea class="lab-texto" id="yc-frase" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="yc-despues">Si se lo dije: qué pasó, en ella y en mí</label><textarea class="lab-texto" id="yc-despues" rows="2"></textarea></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="inclusion" aria-labelledby="t-inclusion">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-inclusion">Inclusión: ver desde el otro sin perder lo propio</h2>
+      <p class="lab-estacion__bajada">En su diálogo de 1957 con Carl Rogers, Buber habló de la <strong>inclusión</strong>: vivir una situación también desde el lado del otro, sin dejar de ser uno mismo. No es lo mismo que fundirse con el otro ni que ponerse en su lugar renunciando al propio. Esa idea se discute entre quienes piensan la empatía en la clínica. Leé sobre <a href="/recursos/la-empatia/">la empatía</a> y sobre <a href="/recursos/carl-rogers/">Carl Rogers</a>.</p>
+      <div class="lab-tarjeta" id="pasos-inclusion" data-lab-pasos>
+        <ol class="lab-pasos"><li><strong>Una conversación pendiente.</strong> Alguien con quien tengas una diferencia o algo sin decir. Mejor una que no sea la más difícil de tu vida.</li><li><strong>Tu lado.</strong> Escribí qué ves, qué sentís y qué necesitás vos, completo y sin suavizarlo.</li><li><strong>Su lado.</strong> Escribí cómo podría estar viviendo la situación esa persona: qué ve, qué siente, qué teme. Es una hipótesis, no una certeza.</li><li><strong>Los dos a la vez.</strong> ¿Qué cambia si sostenés las dos miradas sin quedarte con una? Anotá lo que podrías decir o preguntar.</li></ol>
+      </div>
+      <form class="lab-tarjeta lab-armador" data-lab-form="yo-tu-inclusion" data-lab-form-titulo="Inclusión: dos miradas" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="yi-quien">La situación y la persona</label><textarea class="lab-texto" id="yi-quien" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="yi-mi">Cómo lo vivo yo</label><textarea class="lab-texto" id="yi-mi" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="yi-su">Cómo podría estar viviéndolo la otra persona</label><p class="lab-paso__ayuda">Es una hipótesis: puede estar equivocada.</p><textarea class="lab-texto" id="yi-su" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="yi-pregunta">Una pregunta para chequear mi hipótesis</label><textarea class="lab-texto" id="yi-pregunta" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="yi-propio">Qué de lo mío sigue en pie después de ponerme en su lugar</label><textarea class="lab-texto" id="yi-propio" rows="2"></textarea></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-siete">Plan de 7 días</h2>
+      <p class="lab-estacion__bajada">Una práctica por día. Marcá las que vayas haciendo; queda guardado solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-plan="yo-tu">
+        <ol class="lab-plan">
+          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Registro.</strong> Al final del día, anotá un vínculo vivido como Yo-Tú y uno como Yo-Ello, sin juzgar.</span></label></li>
+          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Una pantalla menos.</strong> En una charla de hoy, dejá el teléfono fuera de la vista.</span></label></li>
+          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Volverte hacia.</strong> Dedicale unos minutos de presencia entera a una persona.</span></label></li>
+          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Mirar un Ello.</strong> Pensá en alguien a quien tratás como función (el que te atiende, el que te debe algo) y notá qué sabés de su vida.</span></label></li>
+          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Confirmar.</strong> Decile a alguien algo valioso de quién es, no de lo que hace.</span></label></li>
+          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Inclusión.</strong> Escribí una situación pendiente desde tu lado y desde el del otro.</span></label></li>
+          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Revisar.</strong> ¿Qué momentos de encuentro aparecieron? ¿Cuál querés dejar espacio para que vuelva?</span></label></li>
+        </ol>
+        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
+        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+      </div>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">06</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas habituales sobre Buber y la filosofía del diálogo. ¿Mito o verdad?</p>
+      <div class="lab-tarjeta" data-lab-quiz="yo-tu-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Estos ejercicios invitan a pensar tus vínculos, pero no reemplazan una consulta. Confirmar y ponerte en el lugar del otro no implican aguantar maltrato, amenazas o control: si estás en una relación así, en Argentina podés llamar a la Línea 144, y si estás en peligro, al 911. Si te cuesta estar con otros o sentís mucha soledad, podés <a href="/contacto/">escribirme</a>. Para seguir: el artículo sobre <a href="/recursos/martin-buber/">Martin Buber</a>, el de <a href="/recursos/la-empatia/">la empatía</a> y el <a href="/laboratorio-de-vinculos/">laboratorio de vínculos</a>.</p>
+    </aside>
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Buber, M. (1923). <em>Yo y tú</em>.</li>
+        <li>Buber, M. (1947). <em>Between Man and Man</em>. Routledge.</li>
+        <li>Kirschenbaum, H. y Henderson, V. L. (eds.) (1989). <em>Carl Rogers: Dialogues</em>. Houghton Mifflin (incluye el diálogo con Buber).</li>
+        <li>Przybylski, A. K. y Weinstein, N. (2013). «Can you connect with me now? How the presence of mobile communication technology influences face-to-face conversation quality». <em>Journal of Social and Personal Relationships</em>, 30(3), 237-246.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

@@ -1,0 +1,189 @@
+<!--{
+  "ruta": "/laboratorio-de-wu-wei/",
+  "titulo": "Laboratorio de wu wei: dejar de forzar",
+  "descripcion": "El wu wei taoísta: ver dónde empujás de más, distinguir esfuerzo útil de lucha inútil y practicar soltar con el cuerpo.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Wu wei",
+      "/laboratorio-de-wu-wei/"
+    ]
+  ],
+  "antetitulo": "Laboratorio",
+  "h1": "Laboratorio de <em>wu wei</em>",
+  "bajada": "El wu wei (无为) es una idea taoísta que suele traducirse como «no forzar»: actuar acompañando lo que la situación pide, sin tensión de más. Ejercicios para notar dónde empujás de más, qué esfuerzo vale la pena y cómo soltar sin abandonar.",
+  "respuesta": "El laboratorio de wu wei ofrece ejercicios inspirados en el taoísmo chino: un registro de los lugares donde empujás de más, un quiz para distinguir el esfuerzo útil de la lucha inútil, una práctica breve de soltar con la respiración y el cuerpo, una acción hecha con menos fuerza, una integración, un plan de 7 días y un quiz de mitos y verdades. El wu wei es una idea de una tradición filosófica, no un tratamiento, y no hay investigación que pruebe que «vivir con wu wei» trate un trastorno.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-tematicos-7.js",
+    "escenas.js"
+  ],
+  "wa_tema": "el laboratorio de wu wei",
+  "articulos": [
+    "taoismo-y-psicologia",
+    "lao-tse",
+    "zhuangzi",
+    "mapa-de-la-psicologia-china"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Es domingo a la noche y alguien lleva horas intentando dormirse. Mira el reloj, calcula cuánto le queda, se ordena relajarse. Cuanto más empuja, más despierto está. Cualquiera que haya pasado por algo así entiende, sin saber nada de filosofía china, de qué habla una de las ideas más antiguas del taoísmo: hay cosas que no se logran por esfuerzo directo.</p>
+        <p>El <strong>wu wei</strong> (无为) aparece en el <em>Tao Te Ching</em>, atribuido a Lao Tse, y en el <em>Zhuangzi</em>. Suele traducirse como «no acción», pero apunta a algo más fino: actuar sin forzar, acompañando el movimiento de la situación. No es pasividad. El nadador que se deja llevar por la corriente para salir por un costado, en lugar de pelearla de frente, está haciendo algo muy activo. Lo que cambia es la <strong>calidad del esfuerzo</strong>.</p>
+        <p>La psicología actual tiene hallazgos que se parecen a esa intuición, sin que tengan relación de herencia. Daniel Wegner (1994) describió los <strong>procesos irónicos del control mental</strong>: intentar suprimir un pensamiento puede, en ciertas condiciones, hacerlo más presente. Y en el estudio del insomnio, Colin Espie y su equipo (2006) propusieron que el esfuerzo por dormir puede sostener el problema que quiere resolver. Son parentescos de enfoque: no prueban que el taoísmo funcione como terapia.</p>
+        <p>Estos ejercicios no te piden dejar de esforzarte. Te piden mirar dónde el esfuerzo sirve y dónde solo te cansa, y practicar soltar de a poquito. Son prácticas de reflexión, no un tratamiento.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin abandonar.</strong> Soltar no es resignarse ni dejar de actuar.</li>
+        <li><strong>Sin registro.</strong> Lo que escribas queda en tu dispositivo.</li>
+        <li><strong>Con criterio.</strong> Hay situaciones que piden firmeza, un límite o ayuda.</li>
+      </ul>
+    </div>
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#empujo">¿Dónde estoy empujando de más?</a>
+      <a href="#quiz">¿Esfuerzo útil o lucha inútil?</a>
+      <a href="#soltar">Una práctica de soltar</a>
+      <a href="#accion">Una acción con menos fuerza</a>
+      <a href="#integrar">Integrar lo practicado</a>
+      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+    <section class="lab-estacion revelar" id="empujo" aria-labelledby="t-empujo">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-empujo">¿Dónde estoy empujando de más?</h2>
+      <p class="lab-estacion__bajada">Un primer inventario. Pensá en una semana típica: ¿dónde se te cierra la mandíbula, se te aprietan los hombros o te encontrás repitiendo lo mismo con más fuerza? No hace falta juzgarlo: es un mapa.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="wuwei-empujo" data-lab-form-titulo="Dónde empujo de más" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="wu-empujo-1">Una situación en la que siento que estoy empujando demasiado</label><input class="lab-campo" id="wu-empujo-1" type="text" autocomplete="off" placeholder="Dormirme, una conversación pendiente, una tarea que no sale…"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="wu-empujo-2">Cómo se nota en el cuerpo cuando empujo (mandíbula, hombros, respiración)</label><textarea class="lab-texto" id="wu-empujo-2" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="wu-empujo-3">Qué estoy tratando de lograr con ese empuje</label><textarea class="lab-texto" id="wu-empujo-3" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="wu-empujo-4">Qué parte de esa situación depende de mí y qué parte no</label><textarea class="lab-texto" id="wu-empujo-4" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="wu-empujo-5">Qué temo que pase si aflojo un poco</label><textarea class="lab-texto" id="wu-empujo-5" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="wu-empujo-6">Cuánto empuje le pongo hoy, de 0 a 10</label><input class="lab-campo" id="wu-empujo-6" type="text" autocomplete="off"></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="quiz" aria-labelledby="t-quiz">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-quiz">¿Esfuerzo útil o lucha inútil?</h2>
+      <p class="lab-estacion__bajada">Esfuerzo y lucha no son lo mismo. El esfuerzo útil se aplica sobre lo que depende de uno y avanza. La lucha inútil insiste, con más fuerza, sobre lo que no responde a la fuerza. Y a veces la respuesta es otra: pedir ayuda o poner un límite. El quiz propone la lectura más razonable de cada escena; en la vida real se mezclan.</p>
+      <div class="lab-tarjeta" data-lab-quiz="wuwei-esfuerzo">
+        <p class="lab-tarjeta__titulo">¿Qué clase de esfuerzo es este?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones lab-quiz__opciones--columna" role="group" aria-label="Elegí una respuesta"></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente escena</button></div>
+      </div>
+    </section>
+    <section class="lab-estacion revelar" id="soltar" aria-labelledby="t-soltar">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-soltar">Una práctica de soltar: respiración y cuerpo</h2>
+      <p class="lab-estacion__bajada">Un ejercicio de unos tres minutos para aflojar el empuje desde el cuerpo. Se parece a prácticas conocidas de relajación y de respiración lenta, y no pertenece a una escuela taoísta en particular. Si prestar atención a la respiración te pone más ansioso, dejalo, mirá algo del ambiente o probá con los ojos abiertos.</p>
+      <div class="lab-tarjeta">
+        <p class="lab-tarjeta__titulo">Tres minutos para aflojar</p>
+        <ol>
+          <li>Sentate o apoyate en algo que te sostenga. Dejá que la silla haga parte del trabajo.</li>
+          <li>Recorré con la atención la mandíbula, los hombros, las manos y la panza. Donde encuentres tensión, no la combatas: solo aflojá un poco, como quien suelta un puño.</li>
+          <li>Respirá por la nariz sin cambiar nada durante un minuto. No hay una respiración correcta.</li>
+          <li>Después, si te resulta cómodo, dejá que la exhalación sea apenas más larga que la inhalación, sin forzarla. Si te marea o te incomoda, volvé a tu ritmo habitual.</li>
+          <li>Terminá notando qué cambió y qué no. Que no cambie nada también es una respuesta.</li>
+        </ol>
+        <p class="lab-nota">Si tenés asma, una enfermedad respiratoria o cardíaca, o ataques de pánico, consultá antes de practicar ejercicios de respiración.</p>
+      </div>
+      <form class="lab-tarjeta lab-armador" data-lab-form="wuwei-soltar" data-lab-form-titulo="Mi práctica de soltar" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="wu-soltar-1">Tensión que sentía antes, de 0 a 10</label><input class="lab-campo" id="wu-soltar-1" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="wu-soltar-2">Dónde noté más tensión</label><textarea class="lab-texto" id="wu-soltar-2" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="wu-soltar-3">Qué pasó cuando aflojé sin pelearme con la tensión</label><textarea class="lab-texto" id="wu-soltar-3" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="wu-soltar-4">Tensión que siento después, de 0 a 10 (puede ser la misma)</label><input class="lab-campo" id="wu-soltar-4" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="wu-soltar-5">Un momento de mi día en el que podría repetir un minuto de esto</label><input class="lab-campo" id="wu-soltar-5" type="text" autocomplete="off"></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="accion" aria-labelledby="t-accion">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-accion">Una acción con menos fuerza</h2>
+      <p class="lab-estacion__bajada">El wu wei no pide hacer menos cosas sino hacerlas con otra calidad. Elegí una acción concreta de la situación que anotaste en la primera estación y pensá cómo hacerla con un grado menos de fuerza: más lento, con una pausa, sin anticipar el resultado, pidiendo ayuda o dejando que el otro mueva primero.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="wuwei-accion" data-lab-form-titulo="Una acción con menos fuerza" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="wu-accion-1">La acción que voy a hacer</label><input class="lab-campo" id="wu-accion-1" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="wu-accion-2">Cómo la haría hoy, con la fuerza de siempre</label><textarea class="lab-texto" id="wu-accion-2" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="wu-accion-3">Cómo la haría con un grado menos de fuerza</label><textarea class="lab-texto" id="wu-accion-3" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="wu-accion-4">Qué parte del resultado no depende de mí y voy a dejar que siga su curso</label><textarea class="lab-texto" id="wu-accion-4" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="wu-accion-5">Cuándo la voy a hacer</label><input class="lab-campo" id="wu-accion-5" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="wu-accion-6">Qué me haría pensar que en esta situación conviene actuar con firmeza o pedir ayuda y no soltar</label><textarea class="lab-texto" id="wu-accion-6" rows="2"></textarea></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="integrar" aria-labelledby="t-integrar">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-integrar">Integrar lo practicado</h2>
+      <p class="lab-estacion__bajada">Antes del plan de 7 días, juntá lo que fuiste descubriendo en las estaciones anteriores.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="wuwei-integrar" data-lab-form-titulo="Lo que integro sobre el esfuerzo" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="wu-integrar-1">Dónde empujo de más y me di cuenta recién ahora</label><textarea class="lab-texto" id="wu-integrar-1" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="wu-integrar-2">Un esfuerzo que sí vale la pena sostener</label><input class="lab-campo" id="wu-integrar-2" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="wu-integrar-3">Una lucha que podría dejar de pelear</label><textarea class="lab-texto" id="wu-integrar-3" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="wu-integrar-4">Algo que me ayuda a aflojar el cuerpo</label><input class="lab-campo" id="wu-integrar-4" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="wu-integrar-5">Una situación en la que soltar sería evitar y no me conviene</label><textarea class="lab-texto" id="wu-integrar-5" rows="2"></textarea></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete-dias">
+      <p class="lab-estacion__num">06</p>
+      <h2 id="t-siete-dias">Plan de 7 días</h2>
+      <p class="lab-estacion__bajada">Una práctica por día. Marcá las que vayas haciendo; queda guardado solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-plan="wu-wei">
+        <ol class="lab-plan">
+          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Notar.</strong> Registrá tres momentos del día en que empujaste de más: cuerpo tenso, repetir lo mismo con más fuerza, apurar lo que no se puede apurar.</span></label></li>
+          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Dos columnas.</strong> Elegí una situación y dividí una hoja en «lo que depende de mí» y «lo que no». Dejá la segunda columna sin tocar.</span></label></li>
+          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Aflojar.</strong> Hacé la práctica de tres minutos de la estación 3, en un momento tranquilo.</span></label></li>
+          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Una acción.</strong> Hacé con un grado menos de fuerza la acción que elegiste. Mirá qué pasa.</span></label></li>
+          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Una pausa.</strong> Antes de responder un mensaje o una discusión, hacé una pausa de tres respiraciones.</span></label></li>
+          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Un límite.</strong> Revisá si hay algo en lo que soltar sería evitar. Si lo hay, anotá un paso concreto o a quién pedirle ayuda.</span></label></li>
+          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Cierre.</strong> Anotá qué cambió en el cuerpo, en el sueño o en el ánimo esta semana, aunque sea poco, y qué te llevás.</span></label></li>
+        </ol>
+        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
+        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+      </div>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">07</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas habituales sobre el wu wei y sobre cómo usarlo. ¿Mito o verdad?</p>
+      <div class="lab-tarjeta" data-lab-quiz="wuwei-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Estos ejercicios ayudan a mirar cómo te esforzás, pero no reemplazan una consulta. «Dejar fluir» no es una respuesta cuando hay maltrato, una enfermedad que requiere atención o un problema que pide acción. Si el cansancio, la ansiedad o el insomnio te acompañan hace tiempo, conviene consultar. Si sentís desesperanza o pensamientos de hacerte daño, mirá <a href="/ayuda-urgente/">ayuda urgente</a> o llamá al Centro de Asistencia al Suicida, 135 (CABA y GBA) o 0800-345-1435 (todo el país). Si querés conversarlo, podés <a href="/contacto/">escribirme</a>. Para seguir: el artículo sobre <a href="/recursos/taoismo-y-psicologia/">taoísmo y psicología</a>, el de <a href="/recursos/lao-tse/">Lao Tse</a>, el de <a href="/recursos/zhuangzi/">Zhuangzi</a>, el <a href="/recursos/mapa-de-la-psicologia-china/">mapa de la psicología china</a>, el <a href="/laboratorio-taoista/">laboratorio taoísta</a> y el <a href="/laboratorio-de-zhuangzi/">laboratorio de Zhuangzi</a>.</p>
+    </aside>
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Laozi. <em>Tao Te Ching</em> (varias traducciones al español; las lecturas difieren según el traductor).</li>
+        <li>Zhuangzi. <em>Zhuangzi</em> (varias traducciones; ver también el laboratorio de Zhuangzi).</li>
+        <li>Slingerland, E. (2003). <em>Effortless Action: Wu-wei as Conceptual Metaphor and Spiritual Ideal in Early China</em>. Oxford University Press.</li>
+        <li>Wegner, D. M. (1994). «Ironic processes of mental control». <em>Psychological Review</em>, 101(1), 34-52.</li>
+        <li>Espie, C. A., Broomfield, N. M., MacMahon, K. M. A., Macphee, L. M. y Taylor, L. M. (2006). «The attention-intention-effort pathway in the development of psychophysiologic insomnia». <em>Sleep Medicine Reviews</em>, 10(4), 215-245.</li>
+        <li>Zaccaro, A. et al. (2018). «How breath-control can change your life: a systematic review on psycho-physiological correlates of slow breathing». <em>Frontiers in Human Neuroscience</em>, 12, 353.</li>
+        <li>Jung, C. G. y Wilhelm, R. (1929). <em>El secreto de la flor de oro</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

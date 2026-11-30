@@ -1,0 +1,194 @@
+<!--{
+  "ruta": "/laboratorio-de-mono-no-aware/",
+  "titulo": "Laboratorio de mono no aware: lo que pasa y lo que vale",
+  "descripcion": "Mono no aware e ichigo ichie: registrar lo que cambia, saborear un momento, vivir un encuentro único y escribir una despedida.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Mono no aware",
+      "/laboratorio-de-mono-no-aware/"
+    ]
+  ],
+  "antetitulo": "Laboratorio",
+  "h1": "Laboratorio de <em>mono no aware</em>",
+  "bajada": "El mono no aware (もののあはれ) es la sensibilidad japonesa ante lo que pasa: una tristeza suave y, a la vez, una apreciación de la belleza justamente porque no dura. Ejercicios para mirar lo que está cambiando, saborear un momento y despedirte con cuidado.",
+  "respuesta": "El laboratorio de mono no aware ofrece ejercicios sobre la impermanencia y los encuentros únicos: un registro de lo que está cambiando en tu vida, una práctica de saborear un momento (savoring), una preparación para un encuentro al estilo ichigo ichie, la escritura de una despedida, una integración, un plan de 7 días y un quiz de mitos y verdades. Son conceptos de la cultura japonesa y de la psicología positiva; no son un tratamiento ni sustituyen un acompañamiento en un duelo.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-tematicos-7.js",
+    "escenas.js"
+  ],
+  "wa_tema": "el laboratorio de mono no aware",
+  "articulos": [
+    "wabi-sabi-y-kintsugi",
+    "mapa-de-la-psicologia-japonesa",
+    "meditacion-zen-zazen",
+    "mindfulness-atencion-plena",
+    "el-duelo-y-sus-tiempos"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Cae la tarde de un domingo de otoño y alguien se queda mirando cómo la luz se va de la pared. No pasa nada especial, y sin embargo algo se aprieta un poco en el pecho: lo lindo se está yendo. En Japón esa sensación tiene nombre: <strong>mono no aware</strong> (もののあはれ), algo así como «la emoción de las cosas». Viene de la literatura de la época Heian, y el estudioso Motoori Norinaga (1730-1801) lo puso en el centro de su lectura del <em>Genji monogatari</em>. Nombra una tristeza suave y a la vez una apreciación de la belleza justamente porque pasa.</p>
+        <p>Está emparentado con el <strong>wabi-sabi</strong>, que valora lo imperfecto y transitorio, y con una frase de la ceremonia del té, <strong>ichigo ichie</strong> (一期一会), que suele traducirse como «una vez, un encuentro»: cada reunión ocurre una sola vez, y por eso merece toda la atención. La frase se asocia a la cultura del té y se atribuye a la tradición de Sen no Rikyū; su formulación más conocida es del siglo XIX. Son ideas culturales y estéticas, no técnicas ni terapias.</p>
+        <p>La psicología tiene hallazgos que conversan con esa intuición, sin ser lo mismo. Laura Carstensen y su equipo (1999) propusieron que, cuando percibimos el tiempo como limitado, tendemos a priorizar lo emocionalmente significativo. Jaime Kurtz (2008) mostró, en estudiantes próximos a graduarse, que recordar que el tiempo se acaba se asociaba con más disfrute y más actividades. Y Fred Bryant y Joseph Veroff (2007) estudiaron el <strong>savoring</strong>, el saborear: atender, prolongar e intensificar a propósito una experiencia agradable. Son parentescos de enfoque: no prueban que una práctica japonesa funcione como tratamiento.</p>
+        <p>Los ejercicios proponen mirar lo que cambia sin dramatizarlo ni negarlo, practicar el saborear y escribir una despedida. Si estás atravesando un duelo reciente o muy intenso, andá a tu ritmo: no todo se tiene que hacer hoy.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con delicadeza.</strong> Si algo duele mucho, podés parar y volver otro día.</li>
+        <li><strong>Sin registro.</strong> Lo que escribas queda en tu dispositivo.</li>
+        <li><strong>Sin mandatos.</strong> Nadie tiene que estar agradecido por una pérdida.</li>
+      </ul>
+    </div>
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#registro">Lo que está cambiando</a>
+      <a href="#savoring">Saborear un momento</a>
+      <a href="#ichigo">Un encuentro ichigo ichie</a>
+      <a href="#despedida">Escribir una despedida</a>
+      <a href="#integrar">Integrar lo practicado</a>
+      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+    <section class="lab-estacion revelar" id="registro" aria-labelledby="t-registro">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-registro">Registrar lo que está cambiando</h2>
+      <p class="lab-estacion__bajada">Casi nada de lo que importa se queda quieto: los hijos crecen, los barrios cambian, un cuerpo, un trabajo, una amistad. Hacé un inventario sin apuro, de cosas chicas y grandes, tristes y lindas. No hace falta resolver nada.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="mono-registro" data-lab-form-titulo="Lo que está cambiando" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="mna-reg-1">Algo que está cambiando en mi vida estos días</label><input class="lab-campo" id="mna-reg-1" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="mna-reg-2">Algo que ya no es como era y que extraño un poco</label><textarea class="lab-texto" id="mna-reg-2" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="mna-reg-3">Algo que se está yendo y de lo que todavía no me despedí</label><textarea class="lab-texto" id="mna-reg-3" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="mna-reg-4">Algo lindo que existe hoy y que quizás no esté dentro de un año</label><textarea class="lab-texto" id="mna-reg-4" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="mna-reg-5">Cómo me siento al mirar esa lista, con una palabra o dos</label><input class="lab-campo" id="mna-reg-5" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="mna-reg-6">Qué parte de esa lista me da ganas de cuidar mejor</label><textarea class="lab-texto" id="mna-reg-6" rows="2"></textarea></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="savoring" aria-labelledby="t-savoring">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-savoring">Saborear un momento</h2>
+      <p class="lab-estacion__bajada">Saborear (savoring) es dirigir la atención, a propósito, a algo agradable que está ocurriendo, para que dure y se sienta más. Bryant y Veroff lo estudiaron como un modo de regular las emociones positivas; en un trabajo de 2010, Quoidbach y colaboradores observaron que ciertas formas de saborear se asociaban con más bienestar. Elegí algo chico y probalo hoy.</p>
+      <div class="lab-tarjeta">
+        <p class="lab-tarjeta__titulo">Cinco minutos para saborear</p>
+        <ol>
+          <li>Elegí algo agradable y corto: el primer mate, una canción, el sol en una pared, una charla.</li>
+          <li>Dedicale toda la atención, sin pantalla. Mirá los detalles: olor, temperatura, textura, sonido.</li>
+          <li>Notá qué sentís en el cuerpo y dejalo ser, sin explicarlo.</li>
+          <li>Pensá, solo un instante, que este momento exacto no se va a repetir igual. Si te aparece tristeza, dejala convivir con el gusto.</li>
+          <li>Si querés, compartilo con alguien o anotalo en una línea. Compartir lo lindo es una forma de prolongarlo.</li>
+        </ol>
+        <p class="lab-nota">Saborear no se trata de forzarte a sentirte bien. Si hoy cuesta, está bien: probá otro día con algo más chico.</p>
+      </div>
+      <form class="lab-tarjeta lab-armador" data-lab-form="mono-savoring" data-lab-form-titulo="Un momento saboreado" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="mna-sav-1">El momento que elegí</label><input class="lab-campo" id="mna-sav-1" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="mna-sav-2">Qué noté con los sentidos (lo que vi, oí, olí, sentí)</label><textarea class="lab-texto" id="mna-sav-2" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="mna-sav-3">Qué sentí al pensar que no se repite igual</label><textarea class="lab-texto" id="mna-sav-3" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="mna-sav-4">Con quién podría compartir algo así</label><input class="lab-campo" id="mna-sav-4" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="mna-sav-5">Cuándo voy a repetir el ejercicio con otro momento</label><input class="lab-campo" id="mna-sav-5" type="text" autocomplete="off"></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="ichigo" aria-labelledby="t-ichigo">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-ichigo">Un encuentro único: ichigo ichie</h2>
+      <p class="lab-estacion__bajada">Pensá en un encuentro próximo con alguien, aunque sea un café de rutina. Ichigo ichie invita a tratarlo como único: esa tarde, esa luz, esa conversación no volverán a ser iguales. No se trata de solemnizar nada ni de ponerle presión, sino de estar un poco más.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="mono-ichigo" data-lab-form-titulo="Mi encuentro ichigo ichie" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="mna-ich-1">El encuentro (con quién y cuándo)</label><input class="lab-campo" id="mna-ich-1" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="mna-ich-2">Qué suele pasar en estos encuentros que me distrae de estar ahí</label><textarea class="lab-texto" id="mna-ich-2" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="mna-ich-3">Una cosa que voy a dejar de hacer durante el rato (el celular, apurarme)</label><input class="lab-campo" id="mna-ich-3" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="mna-ich-4">Algo que me gustaría preguntar o escuchar de verdad</label><textarea class="lab-texto" id="mna-ich-4" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="mna-ich-5">Un pequeño gesto de cuidado para preparar el momento</label><textarea class="lab-texto" id="mna-ich-5" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="mna-ich-6">Qué me gustaría haberle dicho cuando termine</label><input class="lab-campo" id="mna-ich-6" type="text" autocomplete="off"></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="despedida" aria-labelledby="t-despedida">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-despedida">Escribir una despedida</h2>
+      <p class="lab-estacion__bajada">Hay despedidas que no tuvieron palabras: una casa, una etapa, una persona, un proyecto, una mascota. Escribir sobre eso puede ordenar lo que sentís, y a algunas personas les alivia. La investigación sobre escritura expresiva (Pennebaker y Beall, 1986) mostró efectos variables, y no es un tratamiento del duelo. Podés escribirla y no enviarla nunca.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="mono-despedida" data-lab-form-titulo="Una despedida" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="mna-desp-1">De qué o de quién me quiero despedir</label><input class="lab-campo" id="mna-desp-1" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="mna-desp-2">Lo que fue lindo</label><textarea class="lab-texto" id="mna-desp-2" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="mna-desp-3">Lo que fue difícil o quedó sin decir</label><textarea class="lab-texto" id="mna-desp-3" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="mna-desp-4">Lo que me llevo conmigo</label><textarea class="lab-texto" id="mna-desp-4" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="mna-desp-5">Una frase de cierre, como las que se dicen al irse</label><input class="lab-campo" id="mna-desp-5" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="mna-desp-6">Un gesto con el que podría marcar esa despedida: una caminata, encender una vela, guardar un objeto</label><textarea class="lab-texto" id="mna-desp-6" rows="2"></textarea></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+
+      <p class="lab-nota">Si al escribir te desborda la angustia, parás: está bien. Un duelo intenso o que no afloja merece acompañamiento profesional.</p>    <section class="lab-estacion revelar" id="integrar" aria-labelledby="t-integrar">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-integrar">Integrar lo practicado</h2>
+      <p class="lab-estacion__bajada">Antes del plan de 7 días, juntá lo que fuiste descubriendo en las estaciones anteriores.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="mono-integrar" data-lab-form-titulo="Lo que integro sobre lo que pasa" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="mna-int-1">Lo que más me llamó la atención de lo que está cambiando</label><textarea class="lab-texto" id="mna-int-1" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="mna-int-2">Un momento que quiero saborear esta semana</label><input class="lab-campo" id="mna-int-2" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="mna-int-3">A quién le quiero dedicar un encuentro ichigo ichie</label><input class="lab-campo" id="mna-int-3" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="mna-int-4">Una despedida que quiero hacer o terminar</label><textarea class="lab-texto" id="mna-int-4" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="mna-int-5">Algo que, mirado así, me da menos pena y más ganas de cuidar</label><textarea class="lab-texto" id="mna-int-5" rows="2"></textarea></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete-dias">
+      <p class="lab-estacion__num">06</p>
+      <h2 id="t-siete-dias">Plan de 7 días</h2>
+      <p class="lab-estacion__bajada">Una práctica por día. Marcá las que vayas haciendo; queda guardado solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-plan="mono-no-aware">
+        <ol class="lab-plan">
+          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Mirar.</strong> Anotá tres cosas que están cambiando a tu alrededor, chicas o grandes.</span></label></li>
+          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Saborear.</strong> Elegí un momento agradable de hoy y dedicale cinco minutos de atención plena.</span></label></li>
+          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Un encuentro.</strong> Estate de verdad en una conversación: sin celular, con curiosidad por el otro.</span></label></li>
+          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Lo que se va.</strong> Pensá en algo que se está yendo y escribí qué te gustaría decirle.</span></label></li>
+          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Un gesto.</strong> Hacé algo pequeño para cuidar algo que no va a durar: una llamada, una foto, una comida.</span></label></li>
+          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Despedirse.</strong> Escribí una despedida breve, sin enviarla, o hacé un pequeño ritual de cierre.</span></label></li>
+          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Cierre.</strong> Anotá qué cambió en cómo mirás el tiempo esta semana, si es que cambió, y qué te llevás.</span></label></li>
+        </ol>
+        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
+        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+      </div>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">07</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas habituales sobre el mono no aware, el ichigo ichie y el saborear. ¿Mito o verdad?</p>
+      <div class="lab-tarjeta" data-lab-quiz="mono-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Estos ejercicios ayudan a mirar lo que pasa, pero no reemplazan una consulta. Un duelo no tiene una moraleja obligatoria: nadie tiene que sentir que una pérdida lo embellece. Si la tristeza es muy intensa, no afloja con el tiempo o te cuesta sostener el día, conviene consultar. Si sentís desesperanza o pensamientos de hacerte daño, mirá <a href="/ayuda-urgente/">ayuda urgente</a> o llamá al Centro de Asistencia al Suicida, 135 (CABA y GBA) o 0800-345-1435 (todo el país). Si querés conversarlo, podés <a href="/contacto/">escribirme</a>. Para seguir: el artículo sobre <a href="/recursos/wabi-sabi-y-kintsugi/">wabi-sabi y kintsugi</a>, el <a href="/recursos/mapa-de-la-psicologia-japonesa/">mapa de la psicología japonesa</a>, el de <a href="/recursos/el-duelo-y-sus-tiempos/">el duelo y sus tiempos</a>, el <a href="/laboratorio-de-wabi-sabi-y-kintsugi/">laboratorio de wabi-sabi y kintsugi</a> y el <a href="/laboratorio-de-duelo/">laboratorio de duelo</a>.</p>
+    </aside>
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Koren, L. (1994). <em>Wabi-Sabi for Artists, Designers, Poets &amp; Philosophers</em>. Stone Bridge Press.</li>
+        <li>Motoori, N. Obras sobre el <em>Genji monogatari</em> y el «mono no aware» (siglo XVIII); hay estudios y traducciones parciales.</li>
+        <li>Bryant, F. B. y Veroff, J. (2007). <em>Savoring: A New Model of Positive Experience</em>. Lawrence Erlbaum.</li>
+        <li>Quoidbach, J., Berry, E. V., Hansenne, M. y Mikolajczak, M. (2010). «Positive emotion regulation and well-being: comparing the impact of eight savoring and dampening strategies». <em>Personality and Individual Differences</em>, 49(5), 368-373.</li>
+        <li>Carstensen, L. L., Isaacowitz, D. M. y Charles, S. T. (1999). «Taking time seriously: a theory of socioemotional selectivity». <em>American Psychologist</em>, 54(3), 165-181.</li>
+        <li>Kurtz, J. L. (2008). «Looking to the future to appreciate the present: the benefits of perceived temporal scarcity». <em>Psychological Science</em>, 19(12), 1238-1241.</li>
+        <li>Pennebaker, J. W. y Beall, S. K. (1986). «Confronting a traumatic event: toward an understanding of inhibition and disease». <em>Journal of Abnormal Psychology</em>, 95(3), 274-281.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}
