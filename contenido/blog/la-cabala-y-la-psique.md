@@ -1,7 +1,7 @@
 ---
 titulo: La cábala y la psique: Zohar, sefirot y Luria
 titulo_seo: La cábala y la psique: Zohar, sefirot y Luria
-descripcion: Qué es la cábala (Zohar, sefirot, Isaac Luria, Scholem), cómo la leyó la psicología (Jung) con cautela y qué distingue a la tradición de la cábala comercial.
+descripcion: Qué es la cábala (Zohar, sefirot, Luria, Scholem), cómo la leyó la psicología (Jung) con cautela y en qué se distingue de la cábala comercial.
 resumen: La cábala como tradición mística judía (Zohar, sefirot, tsimtsum y tikún), sus lecturas psicológicas con cautelas y la diferencia con la cábala comercial.
 categoria: Psicología contemporánea
 palabras_clave: cábala, Zohar, sefirot, Isaac Luria, tsimtsum, tikún, Gershom Scholem, Jung, mística judía, cábala comercial

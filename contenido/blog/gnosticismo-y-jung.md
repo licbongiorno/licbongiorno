@@ -1,7 +1,7 @@
 ---
 titulo: Gnosticismo y Jung: la chispa, el demiurgo y el Códice
 titulo_seo: Gnosticismo y Jung: Nag Hammadi y los Siete sermones
-descripcion: Qué fue el gnosticismo (Nag Hammadi, Valentín, Basílides), por qué atrajo a Jung (Siete sermones a los muertos, Códice Jung) y qué críticas recibe esa lectura.
+descripcion: Qué fue el gnosticismo (Nag Hammadi, Valentín, Basílides), por qué atrajo a Jung (Siete sermones, Códice Jung) y qué críticas recibe.
 resumen: El gnosticismo antiguo, los hallazgos de Nag Hammadi y la atracción de Jung por esa tradición, con Pagels y las críticas a la lectura psicológica.
 categoria: Psicología contemporánea
 palabras_clave: gnosticismo, Nag Hammadi, Valentín, Basílides, Jung, Siete sermones a los muertos, Códice Jung, Elaine Pagels, demiurgo, chispa divina

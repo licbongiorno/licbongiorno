@@ -1,7 +1,7 @@
 ---
 titulo: Hesicasmo y la oración del corazón
 titulo_seo: Hesicasmo y la oración del corazón (oración de Jesús)
-descripcion: El hesicasmo del Monte Athos, Gregorio Palamás, la Filocalia y la oración de Jesús: qué es para la tradición ortodoxa y qué dice la psicología, con cautela.
+descripcion: Hesicasmo del Monte Athos, Palamás, la Filocalia y la oración de Jesús: qué es para la ortodoxia y qué dice la psicología, con cautela.
 resumen: El hesicasmo y la oración del corazón como tradición ortodoxa viva, con Palamás, la Filocalia y El peregrino ruso, y una comparación prudente con prácticas contemplativas estudiadas hoy.
 categoria: Psicología contemporánea
 palabras_clave: hesicasmo, oración del corazón, oración de Jesús, Monte Athos, Gregorio Palamás, Filocalia, El peregrino ruso, ortodoxia, respiración
