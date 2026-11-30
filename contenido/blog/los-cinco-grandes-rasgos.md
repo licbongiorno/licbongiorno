@@ -27,7 +27,7 @@ El modelo tiene antecedentes que conviene conocer, porque cada uno dejó una pre
 
 - **Gordon Allport** (1897-1967), en *Personality: A Psychological Interpretation* (1937), defendió que los rasgos son disposiciones reales que organizan la conducta. Distinguió entre disposiciones cardinales, centrales y secundarias, y prefirió estudiar a cada persona en su singularidad (el enfoque «idiográfico») antes que solo comparar promedios. Su pregunta: ¿cómo describir a una persona única con categorías que valen para todos?
 - **Raymond Cattell** (1905-1998) aplicó el análisis factorial a ese material y propuso dieciséis factores de fondo, que se miden con el **16 PF**, un cuestionario que se desarrolló desde los años cuarenta. Su pregunta: ¿se puede encontrar una «tabla periódica» de los rasgos? Estudios posteriores mostraron que sus dieciséis factores se pueden reagrupar en menos dimensiones.
-- **Hans Eysenck** (1916-1997) fue en la dirección contraria: pocas dimensiones y con base biológica. Propuso primero extraversión y neuroticismo, y sumó después el psicoticismo, de donde sale el modelo **PEN**. Ya vimos que esas dos dimensiones se parecen a los viejos [temperamentos de Hipócrates y Galeno](/recursos/hipocrates-galeno-y-los-cuatro-humores/). Su pregunta: ¿cuánto del carácter depende del sistema nervioso?
+- **Hans Eysenck** (1916-1997) fue en la dirección contraria: pocas dimensiones y con base biológica. Propuso primero extraversión y neuroticismo, y sumó después el psicoticismo, de donde sale el modelo **PEN**. Esas dos dimensiones se parecen a los viejos [temperamentos de Hipócrates y Galeno](/recursos/hipocrates-galeno-y-los-cuatro-humores/). Su pregunta: ¿cuánto del carácter depende del sistema nervioso?
 
 ## Las cinco dimensiones
 

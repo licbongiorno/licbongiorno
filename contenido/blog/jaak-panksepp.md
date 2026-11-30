@@ -39,6 +39,8 @@ Propuso siete sistemas emocionales primarios, que escribió en mayúsculas para 
 - **PANIC/GRIEF (angustia de separación).** El dolor de quedar solo, que en las crías se expresa como llanto de separación. Panksepp lo relacionó con el apego y con la tristeza, y propuso que comparte parte de su química con el dolor físico. Se relaciona con lo que se describe en [el apego](/recursos/el-apego/) y en [el duelo y sus tiempos](/recursos/el-duelo-y-sus-tiempos/).
 - **PLAY (juego).** Las peleas de juego, las persecuciones, la alegría social. Fue el sistema que más le interesó, y el de las ratas que ríen.
 
+Cada sistema, según Panksepp, tiene sus propias zonas del cerebro, sus mensajeros químicos y su manera de teñir la conducta y la percepción. Por eso, cuando un sistema se activa, cambia el modo de ver el mundo: con SEEKING encendido todo parece una promesa, con PANIC/GRIEF activo todo parece una ausencia.
+
 Una conclusión importante es la que él llamó **la base afectiva de la conciencia**: antes de pensar, un organismo siente que algo le importa. Esa idea dialoga con la de Damasio, aunque con una ubicación distinta del origen, más profunda. Podés compararlas en el artículo sobre [Antonio Damasio](/recursos/antonio-damasio/).
 
 ## Qué aporta a la clínica y a la vida cotidiana

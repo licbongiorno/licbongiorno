@@ -1,7 +1,7 @@
 ---
 titulo: Eric Kandel: cómo recuerda una neurona y qué le dice eso al psicoanálisis
 titulo_seo: Eric Kandel: memoria, Nobel y psicoterapia
-descripcion: Quién es Eric Kandel: la memoria en la babosa marina Aplysia, el Nobel 2000, su mirada sobre la psicoterapia y el psicoanálisis, y las críticas a su programa.
+descripcion: Quién es Eric Kandel: la memoria en la babosa marina Aplysia, el Nobel 2000, su mirada sobre la psicoterapia y el psicoanálisis, y sus críticas.
 resumen: Un psiquiatra formado entre Viena y el psicoanálisis que terminó estudiando una babosa de mar para entender cómo se guarda un recuerdo. Y que propuso un marco nuevo para la psiquiatría.
 categoria: Historia de la psicología
 palabras_clave: Eric Kandel, Aplysia, memoria, Premio Nobel 2000, En busca de la memoria, A new intellectual framework for psychiatry, psicoanálisis y neurociencia, psicoterapia, plasticidad sináptica, historia de la psicología
@@ -13,13 +13,13 @@ respuesta: Eric Kandel (nacido en Viena en 1929) es un psiquiatra y neurocientí
 menciona: freud, psicoanalisis
 revision: 2026-11-30
 ---
-Hay un molusco marino, sin caparazón y de unos pocos kilos en su versión mayor, con apenas unas veinte mil neuronas, muy grandes y fáciles de ver. Para muchos neurocientíficos de mediados del siglo XX, ese bicho no podía enseñar nada sobre la memoria humana. Para Eric Kandel era justo lo contrario: lo bastante simple como para seguir un recuerdo célula por célula.
+Hay un molusco marino, sin caparazón, con apenas unas veinte mil neuronas, muy grandes y fáciles de ver. Para muchos neurocientíficos de mediados del siglo XX, ese bicho no podía enseñar nada sobre la memoria humana. Para Eric Kandel era justo lo contrario: lo bastante simple como para seguir un recuerdo célula por célula.
 
 *Este artículo cierra la tanda de la serie [Quiénes hicieron la psicología](/recursos/historia-de-la-psicologia/) dedicada a la neurociencia de las emociones y de la memoria.*
 
 ## Quién fue
 
-Eric Kandel nació en Viena en 1929. Tenía nueve años cuando Austria fue anexada por la Alemania nazi, en 1938; su familia, judía, se vio obligada a dejar el país y llegó a Estados Unidos en 1939. Esa experiencia atraviesa su autobiografía y, según él mismo contó, alimentó su interés por entender qué hace que los seres humanos recuerden y actúen como actúan. La Viena de su infancia es también la de [Freud y la Viena de 1900](/recursos/viena-1900-la-cuna-del-psicoanalisis/).
+Eric Kandel nació en Viena en 1929. Tenía ocho años cuando Austria fue anexada por la Alemania nazi, en 1938; su familia, judía, se vio obligada a dejar el país y llegó a Estados Unidos en 1939. Esa experiencia atraviesa su autobiografía y, según él mismo contó, alimentó su interés por entender qué hace que los seres humanos recuerden y actúen como actúan. La Viena de su infancia es también la de [Freud y la Viena de 1900](/recursos/viena-1900-la-cuna-del-psicoanalisis/).
 
 Estudió en Harvard, donde se acercó a la historia y la literatura, y luego medicina en Nueva York. Se interesó por el psicoanálisis, hizo su formación en psiquiatría y pensó en dedicarse a la clínica. Pero lo atrajo una pregunta de fondo: ¿dónde, en el cerebro, vive lo que Freud llamaba la vida mental? Decidió buscar la respuesta en el laboratorio, y pasó la mayor parte de su carrera en la Universidad de Columbia.
 
@@ -54,7 +54,7 @@ También ayuda a pensar la memoria como algo vivo. Un recuerdo no es un archivo 
 - **Un programa más que un resultado.** Su artículo de 1998 propone un marco y una agenda de investigación, no resultados establecidos. Aunque hay estudios de imágenes cerebrales antes y después de la psicoterapia, los hallazgos son variados y difíciles de interpretar, y no permiten decir que una terapia «mueva» tal circuito.
 - **Que cambie el cerebro no dice qué cambió, ni si fue bueno.** Todo aprendizaje deja huella física, de modo que mostrar un cambio cerebral no demuestra, por sí solo, que una terapia sea mejor que otra.
 - **Reduccionismo.** Hay críticos, desde la filosofía y desde la clínica, que sostienen que traducir lo mental a lo neuronal pierde lo específico de la experiencia y del vínculo terapéutico.
-- **Psicoanálisis y evidencia.** Kandel fue crítico con la falta de pruebas empíricas del psicoanálisis y a la vez lo defendió como la visión más completa de la mente que existía; ambas posturas se discuten. Alrededor de esa idea surgió la llamada neuropsicoanálisis, con autores como Mark Solms, cuyos resultados también se debaten.
+- **Psicoanálisis y evidencia.** Kandel fue crítico con la falta de pruebas empíricas del psicoanálisis y a la vez lo defendió como la visión más completa de la mente que existía; ambas posturas se discuten. Alrededor de esa idea surgió el llamado neuropsicoanálisis, con autores como Mark Solms, cuyos resultados también se debaten.
 
 ## Preguntas frecuentes
 
