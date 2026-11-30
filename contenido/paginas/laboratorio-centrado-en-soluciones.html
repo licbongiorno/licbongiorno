@@ -1,0 +1,172 @@
+<!--{
+  "ruta": "/laboratorio-centrado-en-soluciones/",
+  "titulo": "Laboratorio centrado en soluciones: milagro, escalas, excepciones",
+  "descripcion": "Ejercicios de la terapia breve centrada en soluciones: la pregunta del milagro, escalas del 0 al 10, excepciones, recursos propios y un plan de 7 días.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Centrado en soluciones",
+      "/laboratorio-centrado-en-soluciones/"
+    ]
+  ],
+  "antetitulo": "Laboratorio",
+  "h1": "Laboratorio <em>centrado en soluciones</em>",
+  "bajada": "Mirar hacia lo que querés y hacia lo que ya funciona, en lugar de quedarte rodeando el problema. Preguntas de la terapia breve de Steve de Shazer e Insoo Kim Berg.",
+  "respuesta": "El laboratorio centrado en soluciones propone ejercicios inspirados en la terapia breve de Steve de Shazer e Insoo Kim Berg: la pregunta del milagro, las escalas del 0 al 10 con el paso siguiente, la búsqueda de excepciones (momentos en que el problema pesa menos), el inventario de recursos propios, un quiz de preguntas y un plan de 7 días. Es una práctica de reflexión para problemas cotidianos, no un tratamiento ni un reemplazo de la terapia.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-tematicos-7.js",
+    "escenas.js"
+  ],
+  "wa_tema": "el laboratorio centrado en soluciones",
+  "articulos": [
+    "terapia-sistemica",
+    "terapia-de-pareja"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Hay formas de hablar de un problema que lo agrandan y formas que abren una puerta. A fines de los años setenta y en los ochenta, en el Brief Family Therapy Center de Milwaukee, la trabajadora social <strong>Insoo Kim Berg</strong> y el terapeuta <strong>Steve de Shazer</strong>, con su equipo, fueron armando un enfoque que se fija menos en cómo empezó el problema y más en <strong>lo que la persona quiere</strong> y <strong>lo que ya le sirve</strong>. Lo llamaron terapia breve centrada en soluciones. Tiene parentesco con la tradición de Milton Erickson y con la terapia sistémica.</p>
+        <p><strong>Sobre el respaldo.</strong> Es un enfoque muy usado en consulta, escuelas y coaching. Las revisiones de estudios encuentran resultados alentadores en problemas leves a moderados, con investigaciones de calidad dispareja y muestras chicas, y sin evidencia de que supere a otros enfoques. Estos ejercicios toman sus preguntas como invitación a reflexionar.</p>
+        <p><strong>Un aviso.</strong> No pretenden minimizar el sufrimiento. Si estás pasando por una pérdida reciente, una situación de violencia o un malestar intenso, buscá primero acompañamiento y contención.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin forzar.</strong> Si una pregunta te incomoda, saltala o volvé otro día.</li>
+        <li><strong>Sin registro.</strong> Lo que escribas queda en tu dispositivo.</li>
+        <li><strong>Con lo chico.</strong> Se busca el paso siguiente, no cambiar todo de golpe.</li>
+      </ul>
+    </div>
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio"><a href="#milagro">La pregunta del milagro</a><a href="#escalas">Escalas del 0 al 10</a><a href="#excepciones">Excepciones</a><a href="#recursos">Recursos propios</a><a href="#integrar">Integrar lo practicado</a><a href="#siete-dias">Plan de 7 días</a><a href="#mitos">Mitos y verdades</a></nav>
+    <section class="lab-estacion revelar" id="milagro" aria-labelledby="t-milagro">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-milagro">La pregunta del milagro</h2>
+      <p class="lab-estacion__bajada">Es la pregunta más conocida de De Shazer: «Imaginá que esta noche, mientras dormís, ocurre un milagro y el problema que te trajo acá queda resuelto. Como dormías, no sabés que pasó. ¿Qué sería lo primero que notarías al despertar? ¿Qué notarían los demás?». No se trata de soñar despierto, sino de darle forma concreta a lo que querés. Escribí con detalle, en lo que se vería, se haría y se sentiría.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="sol-milagro" data-lab-form-titulo="La pregunta del milagro" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="sol-milagro-1">Lo primero que notaría al despertarme a la mañana siguiente</label><textarea class="lab-texto" id="sol-milagro-1" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="sol-milagro-2">Qué haría distinto durante ese día, desde que me levanto</label><textarea class="lab-texto" id="sol-milagro-2" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="sol-milagro-3">Qué notaría la gente cercana, y cómo me trataría</label><textarea class="lab-texto" id="sol-milagro-3" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="sol-milagro-4">Qué parte de ese día, aunque sea un poco, ya pasó alguna vez</label><textarea class="lab-texto" id="sol-milagro-4" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="sol-milagro-5">Una pequeña señal del milagro que podría ensayar esta semana</label><input class="lab-campo" id="sol-milagro-5" type="text" autocomplete="off"></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="escalas" aria-labelledby="t-escalas">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-escalas">Escalas del 0 al 10</h2>
+      <p class="lab-estacion__bajada">Una escala vuelve concreto lo vago: 0 es lo peor que viviste con este tema y 10 es el milagro. Elegí dónde estás hoy. Lo interesante no es el número sino lo que viene después: <strong>qué hace que sea un tantos y no menos</strong> y <strong>qué señal marcaría un punto más</strong>. Es un recurso conversacional, no una medición con puntos de corte.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="sol-escala" data-lab-form-titulo="Mi escala" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="sol-escala-1">El tema que voy a medir</label><input class="lab-campo" id="sol-escala-1" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="sol-escala-2">Dónde estoy hoy, de 0 a 10</label><input class="lab-campo" id="sol-escala-2" type="text" autocomplete="off" placeholder="Por ejemplo, 4"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="sol-escala-3">Qué hace que esté en ese número y no en uno más bajo</label><textarea class="lab-texto" id="sol-escala-3" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="sol-escala-4">Cómo sería un punto más: qué se notaría, qué haría yo</label><textarea class="lab-texto" id="sol-escala-4" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="sol-escala-5">El paso siguiente más chico que podría dar esta semana</label><input class="lab-campo" id="sol-escala-5" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="sol-escala-6">Quién podría ayudarme con ese paso, y cómo se lo pido</label><input class="lab-campo" id="sol-escala-6" type="text" autocomplete="off"></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+      <div class="lab-tarjeta" data-lab-quiz="soluciones-preguntas">
+        <p class="lab-tarjeta__titulo">¿Qué pregunta ayuda?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones lab-quiz__opciones--columna" role="group" aria-label="Elegí una respuesta"></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente situación</button></div>
+      </div>
+    </section>
+    <section class="lab-estacion revelar" id="excepciones" aria-labelledby="t-excepciones">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-excepciones">Excepciones</h2>
+      <p class="lab-estacion__bajada">Una <strong>excepción</strong> es un momento en que el problema estuvo ausente o pesó menos, aunque fuera un rato. En lugar de preguntar por qué ocurre siempre, se pregunta cuándo no. No niega el problema: busca lo que ya está pasando para repetirlo con más intención.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="sol-excepciones" data-lab-form-titulo="Excepciones" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="sol-excepciones-1">El problema, en una frase</label><input class="lab-campo" id="sol-excepciones-1" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="sol-excepciones-2">Un momento reciente en que estuvo menos presente o me pesó menos</label><textarea class="lab-texto" id="sol-excepciones-2" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="sol-excepciones-3">Qué estaba haciendo, con quién y dónde</label><textarea class="lab-texto" id="sol-excepciones-3" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="sol-excepciones-4">Qué hice distinto, aunque haya parecido casual</label><textarea class="lab-texto" id="sol-excepciones-4" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="sol-excepciones-5">Cómo podría repetir una parte de eso, aunque sea chica</label><textarea class="lab-texto" id="sol-excepciones-5" rows="2"></textarea></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="recursos" aria-labelledby="t-recursos">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-recursos">Recursos propios</h2>
+      <p class="lab-estacion__bajada">Casi todos tenemos más recursos de los que contamos: cosas que sabemos, gente que nos sostiene, cosas que ya hicimos en otras épocas difíciles. Las preguntas de afrontamiento parten de ahí: «¿cómo hiciste para seguir?». Hacerlas no es decir que lo estás haciendo bien: es dar crédito a lo que ya hiciste.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="sol-recursos" data-lab-form-titulo="Mis recursos" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="sol-recursos-1">Algo difícil que ya atravesé y cómo hice para seguir</label><textarea class="lab-texto" id="sol-recursos-1" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="sol-recursos-2">Tres cosas que sé hacer o que me salen bien, aunque no parezcan relacionadas con esto</label><textarea class="lab-texto" id="sol-recursos-2" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="sol-recursos-3">Personas, lugares o hábitos que me sostuvieron alguna vez</label><textarea class="lab-texto" id="sol-recursos-3" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="sol-recursos-4">Cuál de esos recursos podría usar ahora y cómo</label><textarea class="lab-texto" id="sol-recursos-4" rows="2"></textarea></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="integrar" aria-labelledby="t-integrar">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-integrar">Integrar lo practicado</h2>
+      <p class="lab-estacion__bajada">Antes del plan, juntá lo que fuiste viendo.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="sol-integrar" data-lab-form-titulo="Lo que integro" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="sol-integrar-1">Lo que quiero, dicho en términos de lo que haría o notaría</label><textarea class="lab-texto" id="sol-integrar-1" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="sol-integrar-2">Una excepción que me llamó la atención</label><textarea class="lab-texto" id="sol-integrar-2" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="sol-integrar-3">El recurso propio que voy a usar</label><input class="lab-campo" id="sol-integrar-3" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="sol-integrar-4">El paso siguiente más chico, y cuándo lo doy</label><input class="lab-campo" id="sol-integrar-4" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="sol-integrar-5">Cuándo voy a volver a mirar la escala</label><input class="lab-campo" id="sol-integrar-5" type="text" autocomplete="off"></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete-dias">
+      <p class="lab-estacion__num">06</p>
+      <h2 id="t-siete-dias">Plan de 7 días</h2>
+      <p class="lab-estacion__bajada">Una práctica chica por día. Marcá las que vayas haciendo; queda guardado solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-plan="centrado-en-soluciones">
+        <ol class="lab-plan">
+          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Milagro.</strong> Respondé la pregunta del milagro con detalle, por escrito.</span></label></li>
+          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Señal.</strong> Elegí una señal chica del milagro y ensayala hoy.</span></label></li>
+          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Escala.</strong> Ubicate de 0 a 10 y anotá qué hace que no sea un número más bajo.</span></label></li>
+          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Excepciones.</strong> Buscá un momento de hoy o de esta semana en que el problema pesó menos y anotá qué pasó.</span></label></li>
+          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Recursos.</strong> Recordá algo difícil que ya pasaste y qué te ayudó.</span></label></li>
+          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Paso siguiente.</strong> Da el paso más chico que identificaste, o pedile ayuda a alguien.</span></label></li>
+          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Volver a medir.</strong> Repetí la escala, comparala con el día 3 y definí un nuevo paso. Si el malestar sigue fuerte, pensá en consultar.</span></label></li>
+        </ol>
+        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
+        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+      </div>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">07</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas habituales sobre este enfoque y sobre cómo usar sus preguntas. ¿Mito o verdad?</p>
+      <div class="lab-tarjeta" data-lab-quiz="soluciones-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Estos ejercicios ayudan a ordenar el siguiente paso en problemas cotidianos, pero no reemplazan una consulta. No son para minimizar un sufrimiento intenso, un duelo reciente ni una situación de violencia. Si sentís desesperanza o pensamientos de hacerte daño, mirá <a href="/ayuda-urgente/">ayuda urgente</a> o llamá al Centro de Asistencia al Suicida, 135 (CABA y GBA) o 0800-345-1435 (todo el país). Si querés trabajar esto acompañado, podés <a href="/contacto/">escribirme</a>. Para seguir: <a href="/recursos/terapia-sistemica/">terapia sistémica</a> y <a href="/recursos/terapia-de-pareja/">terapia de pareja</a>.</p>
+    </aside>
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>De Shazer, S. (1985). <em>Keys to Solution in Brief Therapy</em>. W. W. Norton.</li>
+        <li>De Shazer, S. (1988). <em>Clues: Investigating Solutions in Brief Therapy</em>. W. W. Norton.</li>
+        <li>Berg, I. K. y Miller, S. D. (1992). <em>Working with the Problem Drinker: A Solution-Focused Approach</em>. W. W. Norton.</li>
+        <li>Gingerich, W. J. y Peterson, L. T. (2013). «Effectiveness of solution-focused brief therapy: A systematic qualitative review of controlled outcome studies». <em>Research on Social Work Practice</em>, 23(3), 266-283.</li>
+        <li>Kim, J. S. (2008). «Examining the effectiveness of solution-focused brief therapy: A meta-analysis». <em>Research on Social Work Practice</em>, 18(2), 107-116.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}
