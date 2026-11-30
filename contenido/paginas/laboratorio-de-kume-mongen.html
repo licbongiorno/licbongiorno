@@ -1,0 +1,201 @@
+<!--{
+  "ruta": "/laboratorio-de-kume-mongen/",
+  "titulo": "Laboratorio de küme mongen: equilibrio con otros y con el lugar",
+  "descripcion": "Küme mongen, el buen vivir mapuche: una rueda de equilibrio personal, comunitario y con el lugar, qué te desequilibra y un plan.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Küme mongen",
+      "/laboratorio-de-kume-mongen/"
+    ]
+  ],
+  "antetitulo": "Laboratorio",
+  "h1": "Laboratorio de <em>küme mongen</em>",
+  "bajada": "El küme mongen es, para el pueblo mapuche, la vida buena en equilibrio con las personas, la comunidad y la tierra. Ejercicios para mirar tus equilibrios y tu vínculo con el lugar donde vivís, con respeto y sin apropiarte de una cosmovisión viva.",
+  "respuesta": "El laboratorio de küme mongen ofrece ejercicios sobre el equilibrio personal, comunitario y con el lugar y la naturaleza, inspirados en la idea mapuche de la vida buena: una rueda de equilibrio, un quiz para ubicar qué ámbito está más flojo, una estación sobre lo que desequilibra, otra sobre el vínculo con el lugar donde se vive, una viñeta y un plan de 7 días. El küme mongen es un concepto de un pueblo vivo; el laboratorio lo toma como inspiración, sin imitar rituales ni presentarlo como técnica o tratamiento.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-tematicos-7.js",
+    "escenas.js"
+  ],
+  "wa_tema": "el laboratorio de küme mongen",
+  "articulos": [
+    "cosmovision-mapuche-y-kume-mongen",
+    "mapa-de-los-saberes-psicologicos-de-los-pueblos-originarios",
+    "sumak-kawsay-y-el-buen-vivir",
+    "pachamama-y-la-tierra",
+    "psicologia-de-la-naturaleza",
+    "duelo-ecologico"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>En el sur de la Argentina y de Chile, el pueblo mapuche («gente de la tierra») nombra con la expresión <strong>küme mongen</strong> la vida buena o armoniosa: un equilibrio entre las personas, la comunidad, la tierra y las fuerzas que la habitan. Es una idea de un pueblo vivo, que sus integrantes discuten y viven de maneras distintas, y que forma parte de una cosmovisión más amplia que incluye su espiritualidad, su lengua y su historia.</p>
+        <p>Este laboratorio no te propone «hacer küme mongen», ni imitar rituales, ni usar símbolos que no son nuestros. Toma, con respeto y sin apropiarse, una intuición que muchas tradiciones comparten y que la psicología también explora: el bienestar no depende solo de lo que pasa dentro de una persona, sino de tres equilibrios que se influyen: el personal, el comunitario y el que se tiene con el lugar y la naturaleza. La psicología ambiental encontró, por ejemplo, que el tiempo en entornos naturales se asocia con mejoras modestas en la atención y el ánimo (Berman, Jonides y Kaplan, 2008), aunque los efectos son heterogéneos. Y los estudios sobre <strong>apego al lugar</strong> (Scannell y Gifford, 2010) muestran que los vínculos con los lugares son parte de la identidad.</p>
+        <p>Los ejercicios proponen una rueda de equilibrio propia, una mirada a lo que te desequilibra, una forma de conocer mejor el lugar donde vivís y un plan de 7 días. Son prácticas de reflexión, no un tratamiento. Y una aclaración final: idealizar a los pueblos originarios como portadores de una armonía perfecta es otra forma de no verlos.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con respeto.</strong> Una cosmovisión viva no es una técnica para aplicar.</li>
+        <li><strong>Sin registro.</strong> Lo que escribas queda en tu dispositivo.</li>
+        <li><strong>Con criterio.</strong> El equilibrio no se alcanza solo con voluntad: a veces hace falta ayuda.</li>
+      </ul>
+    </div>
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#rueda">La rueda de equilibrio</a>
+      <a href="#quiz">¿Qué ámbito se desequilibró?</a>
+      <a href="#desequilibrio">¿Qué me desequilibra?</a>
+      <a href="#lugar">Un vínculo con el lugar donde vivo</a>
+      <a href="#vineta">Viñeta: Camila y el barrio</a>
+      <a href="#integrar">Integrar lo practicado</a>
+      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+    <section class="lab-estacion revelar" id="rueda" aria-labelledby="t-rueda">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-rueda">La rueda de equilibrio: persona, comunidad y lugar</h2>
+      <p class="lab-estacion__bajada">Una aclaración: esta rueda es una herramienta nuestra, para ordenar la reflexión, y no un símbolo ni una práctica mapuche. Toma de la idea de küme mongen solo la intuición de que el bienestar depende de varios equilibrios a la vez. Puntuá cada ámbito del 1 al 10 según cómo estás hoy y anotá qué lo sostiene. No hay puntaje «bueno»: sirve para ver cuál está más flojo.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="kume-rueda" data-lab-form-titulo="Mi rueda de equilibrio" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="kum-rueda-1">Equilibrio personal (cuerpo, descanso, ánimo): puntaje del 1 al 10</label><input class="lab-campo" id="kum-rueda-1" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="kum-rueda-2">Qué lo sostiene y qué lo debilita</label><textarea class="lab-texto" id="kum-rueda-2" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="kum-rueda-3">Equilibrio comunitario (familia, amistades, barrio, trabajo, grupos): puntaje del 1 al 10</label><input class="lab-campo" id="kum-rueda-3" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="kum-rueda-4">Qué lo sostiene y qué lo debilita</label><textarea class="lab-texto" id="kum-rueda-4" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="kum-rueda-5">Equilibrio con el lugar y la naturaleza (donde vivo, lo que me rodea, lo vivo): puntaje del 1 al 10</label><input class="lab-campo" id="kum-rueda-5" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="kum-rueda-6">Qué lo sostiene y qué lo debilita</label><textarea class="lab-texto" id="kum-rueda-6" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="kum-rueda-7">El ámbito que hoy está más flojo</label><input class="lab-campo" id="kum-rueda-7" type="text" autocomplete="off"></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="quiz" aria-labelledby="t-quiz">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-quiz">¿Qué ámbito se desequilibró?</h2>
+      <p class="lab-estacion__bajada">Los tres ámbitos se influyen entre sí: cuando uno falla, los demás lo sienten. En cada escena, elegí el que parece más comprometido. A veces hay más de uno; el quiz propone la lectura más razonable.</p>
+      <div class="lab-tarjeta" data-lab-quiz="kume-ambitos">
+        <p class="lab-tarjeta__titulo">¿Qué ámbito está más flojo?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones lab-quiz__opciones--columna" role="group" aria-label="Elegí una respuesta"></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente escena</button></div>
+      </div>
+    </section>
+    <section class="lab-estacion revelar" id="desequilibrio" aria-labelledby="t-desequilibrio">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-desequilibrio">Qué me desequilibra</h2>
+      <p class="lab-estacion__bajada">Sin dramatismo y sin buscar culpables: se trata de ubicar qué te saca de eje, cómo lo notás y qué ya te ayudó a volver. Si algo de esto te cuesta mucho, la estación no reemplaza una consulta.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="kume-desequilibrio" data-lab-form-titulo="Lo que me desequilibra" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="kum-deseq-1">Lo que más me saca de eje en este momento</label><textarea class="lab-texto" id="kum-deseq-1" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="kum-deseq-2">Cómo lo noto en el cuerpo, en el ánimo o en mis vínculos</label><textarea class="lab-texto" id="kum-deseq-2" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="kum-deseq-3">El ámbito que arrastra a los otros (personal, comunitario o con el lugar)</label><input class="lab-campo" id="kum-deseq-3" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="kum-deseq-4">Qué me ayudó otras veces a recuperar el equilibrio</label><textarea class="lab-texto" id="kum-deseq-4" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="kum-deseq-5">Qué necesito pedir o dejar de sostener</label><textarea class="lab-texto" id="kum-deseq-5" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="kum-deseq-6">Una persona con quien podría hablarlo</label><input class="lab-campo" id="kum-deseq-6" type="text" autocomplete="off"></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="lugar" aria-labelledby="t-lugar">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-lugar">Un vínculo con el lugar donde vivo</h2>
+      <p class="lab-estacion__bajada">La psicología ambiental estudió el <strong>apego al lugar</strong> (Scannell y Gifford, 2010) y los efectos de la naturaleza cercana sobre la atención y el ánimo (Berman, Jonides y Kaplan, 2008), con resultados modestos y desparejos. Esta estación te propone conocer mejor el lugar donde vivís. Dos cuidados: informate sobre qué pueblo vivió y vive en ese territorio, y no entres a lugares sagrados ni imites ceremonias ajenas; si querés acercarte, hacelo por invitación y con quienes lo practican.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="kume-lugar" data-lab-form-titulo="Mi vínculo con el lugar" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="kum-lugar-1">Dónde vivo (barrio, ciudad, paraje)</label><input class="lab-campo" id="kum-lugar-1" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="kum-lugar-2">Lo que sé de ese lugar: de dónde viene el agua, qué árboles y aves hay, qué río o arroyo pasa cerca</label><textarea class="lab-texto" id="kum-lugar-2" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="kum-lugar-3">Lo que no sé y me gustaría averiguar, incluido qué pueblo originario vivió y vive en el territorio</label><textarea class="lab-texto" id="kum-lugar-3" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="kum-lugar-4">Un lugar verde, de agua o abierto al que podría ir seguido, aunque sea chico</label><input class="lab-campo" id="kum-lugar-4" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="kum-lugar-5">Una acción pequeña de cuidado del lugar: regar, separar residuos, limpiar, plantar, sumarme a una huerta</label><textarea class="lab-texto" id="kum-lugar-5" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="kum-lugar-6">Con quién podría hacerlo y cuándo</label><input class="lab-campo" id="kum-lugar-6" type="text" autocomplete="off"></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="vineta" aria-labelledby="t-vineta">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-vineta">Viñeta para pensar: Camila y el barrio nuevo</h2>
+      <p class="lab-estacion__bajada">Una situación inventada para pensar los tres equilibrios al mismo tiempo. Leela y respondé con calma.</p>
+      <div class="lab-tarjeta">
+        <p class="lab-tarjeta__titulo">Viñeta para pensar</p>
+        <p>Camila tiene 34 años y hace ocho meses se mudó a una ciudad más grande por trabajo. Vive en un departamento interior, sin balcón, y sale de casa a las siete para volver de noche. Mantiene el gimnasio y duerme bien.</p>
+        <p>Habla con su familia por videollamada los domingos, pero no conoce a nadie del edificio ni del barrio. No sabe cómo se llaman sus vecinos, ni dónde hay una plaza cerca. Cuando le preguntan qué le pasa, dice que está bien, pero que «algo no encaja».</p>
+        <p>Un sábado, casi por casualidad, entra a una feria de plantas del barrio y se queda una hora charlando con una señora que vende esquejes.</p>
+        <p class="lab-nota">Situación inventada, con fines ilustrativos: no describe a ninguna persona real.</p>
+      </div>
+      <form class="lab-tarjeta lab-armador" data-lab-form="kume-vineta-camila" data-lab-form-titulo="Mis respuestas sobre Camila" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="kum-vineta-1">¿Qué ámbitos de Camila parecen estar bien y cuáles flojos?</label><textarea class="lab-texto" id="kum-vineta-1" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="kum-vineta-2">¿Qué pudo haberle dado esa feria que no tenía?</label><textarea class="lab-texto" id="kum-vineta-2" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="kum-vineta-3">¿Qué pasos pequeños podría dar para conocer su barrio y arraigarse?</label><textarea class="lab-texto" id="kum-vineta-3" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="kum-vineta-4">¿Me pasó algo parecido al mudarme o al cambiar de etapa?</label><input class="lab-campo" id="kum-vineta-4" type="text" autocomplete="off"></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="integrar" aria-labelledby="t-integrar">
+      <p class="lab-estacion__num">06</p>
+      <h2 id="t-integrar">Integrar lo practicado</h2>
+      <p class="lab-estacion__bajada">Antes del plan de 7 días, juntá lo que fuiste descubriendo en las estaciones anteriores.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="kume-integrar" data-lab-form-titulo="Lo que integro sobre mi equilibrio" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="kum-integrar-1">Lo que descubrí sobre mis tres equilibrios</label><textarea class="lab-texto" id="kum-integrar-1" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="kum-integrar-2">El ámbito que quiero cuidar primero</label><input class="lab-campo" id="kum-integrar-2" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="kum-integrar-3">Una acción chica con otras personas</label><input class="lab-campo" id="kum-integrar-3" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="kum-integrar-4">Una acción chica con el lugar donde vivo</label><input class="lab-campo" id="kum-integrar-4" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="kum-integrar-5">Algo que voy a dejar de sostener, o de postergar, esta semana</label><input class="lab-campo" id="kum-integrar-5" type="text" autocomplete="off"></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete-dias">
+      <p class="lab-estacion__num">07</p>
+      <h2 id="t-siete-dias">Plan de 7 días</h2>
+      <p class="lab-estacion__bajada">Una práctica por día. Marcá las que vayas haciendo; queda guardado solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-plan="kume">
+        <ol class="lab-plan">
+          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. La rueda.</strong> Completá la rueda de equilibrio, sin juzgarte, y elegí el ámbito más flojo.</span></label></li>
+          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Cuerpo y descanso.</strong> Elegí un gesto simple: dormir un poco antes, tomar agua, caminar diez minutos sin pantalla.</span></label></li>
+          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Un vínculo.</strong> Escribile o llamá a alguien de tu comunidad (familia, amigos, vecinos) con quien hace tiempo no hablás.</span></label></li>
+          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Salir a mirar.</strong> Pasá un rato en un lugar verde o abierto, aunque sea una plaza o una vereda con árboles, y observá qué ves y qué oís.</span></label></li>
+          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Conocer el lugar.</strong> Averiguá una cosa del lugar donde vivís: de dónde viene el agua, qué río hay cerca, qué pueblo vivió ahí.</span></label></li>
+          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Un gesto de cuidado.</strong> Hacé algo pequeño por el lugar o por el barrio: regar, recoger residuos, saludar a un vecino nuevo.</span></label></li>
+          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Revisar.</strong> Volvé a completar la rueda y compará. Anotá qué cambió y qué querés sostener.</span></label></li>
+        </ol>
+        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
+        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+      </div>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">08</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas habituales sobre el küme mongen, el equilibrio y el vínculo con la naturaleza. ¿Mito o verdad?</p>
+      <div class="lab-tarjeta" data-lab-quiz="kume-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Estos ejercicios ayudan a mirar tu equilibrio, pero no reemplazan una consulta, y ninguna idea de armonía debería usarse para decirle a alguien que «con equilibrio» se resuelve lo que le pasa: eso sería un <a href="/recursos/bypass-espiritual/">bypass espiritual</a>. Si sentís desesperanza o pensamientos de hacerte daño, mirá <a href="/ayuda-urgente/">ayuda urgente</a> o llamá al Centro de Asistencia al Suicida, 135 (CABA y GBA) o 0800-345-1435 (todo el país). Si la pérdida de un lugar o el cambio del ambiente te pesa mucho, podés <a href="/contacto/">escribirme</a>. Para seguir: el artículo sobre la <a href="/recursos/cosmovision-mapuche-y-kume-mongen/">cosmovisión mapuche y el küme mongen</a>, el <a href="/recursos/mapa-de-los-saberes-psicologicos-de-los-pueblos-originarios/">mapa de los saberes psicológicos de los pueblos originarios</a>, el artículo sobre <a href="/recursos/sumak-kawsay-y-el-buen-vivir/">sumak kawsay y buen vivir</a>, <a href="/recursos/psicologia-de-la-naturaleza/">psicología de la naturaleza</a> y <a href="/recursos/duelo-ecologico/">duelo ecológico</a>.</p>
+    </aside>
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Citarella, L. (ed.) (1995). <em>Medicinas y culturas en la Araucanía</em>. Editorial Sudamericana.</li>
+        <li>Berman, M. G., Jonides, J. y Kaplan, S. (2008). «The cognitive benefits of interacting with nature». <em>Psychological Science</em>, 19(12), 1207-1212.</li>
+        <li>Scannell, L. y Gifford, R. (2010). «Defining place attachment: A tripartite organizing framework». <em>Journal of Environmental Psychology</em>, 30(1), 1-10.</li>
+        <li>Kaplan, R. y Kaplan, S. (1989). <em>The Experience of Nature: A Psychological Perspective</em>. Cambridge University Press.</li>
+        <li>Cunsolo, A. y Ellis, N. R. (2018). «Ecological grief as a mental health response to climate change-related loss». <em>Nature Climate Change</em>, 8, 275-281.</li>
+        <li>Acosta, A. (2013). <em>El buen vivir: sumak kawsay, una oportunidad para imaginar otros mundos</em>. Icaria.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

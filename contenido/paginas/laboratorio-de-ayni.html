@@ -1,0 +1,199 @@
+<!--{
+  "ruta": "/laboratorio-de-ayni/",
+  "titulo": "Laboratorio de ayni: dar y recibir en equilibrio",
+  "descripcion": "Ayni, la reciprocidad andina: un mapa de dar y recibir, dónde hay desequilibrio, cómo pedir y recibir, y una minka con otros.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Ayni",
+      "/laboratorio-de-ayni/"
+    ]
+  ],
+  "antetitulo": "Laboratorio",
+  "h1": "Laboratorio de <em>ayni</em>",
+  "bajada": "En los Andes, el ayni es la reciprocidad: se ayuda y se espera ser ayudado. Ejercicios para mirar cómo circula lo que das y lo que recibís, aprender a pedir y pensar algo para hacer con otros, sin apropiarte de una tradición viva.",
+  "respuesta": "El laboratorio de ayni ofrece ejercicios sobre la reciprocidad en los vínculos, inspirados en una idea de los pueblos andinos: un mapa de lo que se da y se recibe, un quiz para distinguir desequilibrios de otras situaciones, una estación para aprender a pedir y a recibir, otra para pensar una minka (una tarea para hacer con otros), una viñeta y un plan de 7 días. El ayni y la minka son prácticas de pueblos que las viven; el laboratorio los toma como pregunta, no como técnica ni tratamiento.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-tematicos-7.js",
+    "escenas.js"
+  ],
+  "wa_tema": "el laboratorio de ayni",
+  "articulos": [
+    "ayni-y-minka",
+    "sumak-kawsay-y-el-buen-vivir",
+    "mapa-de-los-saberes-psicologicos-de-los-pueblos-originarios",
+    "limites-sanos-en-los-vinculos",
+    "pachamama-y-la-tierra"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Hay vínculos en los que damos tanto que ya ni nos damos cuenta, y otros en los que recibimos y nunca nos preguntamos qué nos toca devolver. En los Andes, una de las ideas que organiza la vida en comunidad es el <strong>ayni</strong>: la reciprocidad, «se ayuda y se espera ser ayudado». No es una actitud positiva ni un intercambio de favores con cuenta corriente. Es una norma social concreta, con obligaciones, que sostienen los pueblos que la practican, y que forma parte de lo que se conoce como buen vivir (sumak kawsay, suma qamaña).</p>
+        <p>Este laboratorio no pretende enseñarte el ayni ni practicarlo como un ritual. Toma la idea como una pregunta para mirar tus propios vínculos: ¿cómo circula lo que doy y lo que recibo? La psicología social tiene ideas que conversan con esa pregunta. Alvin Gouldner (1960) describió la <strong>norma de reciprocidad</strong> como una regla presente en casi todas las sociedades. Bram Buunk y Wilmar Schaufeli (1999) revisaron cómo los vínculos muy desequilibrados, sobre todo cuando uno da de más durante mucho tiempo, se asocian con más malestar. Y Stephanie Brown y colaboradores (2003) encontraron, en un estudio con parejas mayores, que quienes ayudaban a otros tenían menos riesgo de morir en los cinco años siguientes, aunque es un estudio observacional y no prueba que dar cause vivir más.</p>
+        <p>Los ejercicios proponen un mapa de lo que das y recibís, una mirada a los desequilibrios, un entrenamiento para pedir y para recibir, una «minka» pensada con otros y un plan de 7 días. Son prácticas de reflexión, no un tratamiento. Y una aclaración necesaria: el ayni es de los pueblos que lo viven. Acá lo tomamos con respeto, sin idealizarlo y sin presentarlo como un método.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin cuentas.</strong> No se trata de llevar un debe y un haber, sino de ver cómo circula.</li>
+        <li><strong>Sin registro.</strong> Lo que escribas queda en tu dispositivo.</li>
+        <li><strong>Con criterio.</strong> Dar no es obligarse a aguantar: el maltrato no es reciprocidad.</li>
+      </ul>
+    </div>
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#mapa">El mapa de dar y recibir</a>
+      <a href="#quiz">¿Dónde hay desequilibrio?</a>
+      <a href="#pedir">Aprender a pedir y a recibir</a>
+      <a href="#minka">Una minka: algo para hacer con otros</a>
+      <a href="#vineta">Viñeta: Lucía y la mudanza</a>
+      <a href="#integrar">Integrar lo practicado</a>
+      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+    <section class="lab-estacion revelar" id="mapa" aria-labelledby="t-mapa">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-mapa">El mapa de lo que doy y lo que recibo</h2>
+      <p class="lab-estacion__bajada">Empezá por un inventario honesto. Pensá en tus vínculos cercanos y en lo que circula en cada uno: tiempo, escucha, plata, cuidado, favores, compañía. No se trata de llevar una contabilidad fría, sino de ver el panorama completo, incluido lo que das sin que nadie lo note y lo que recibís sin darte cuenta.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="ayni-mapa" data-lab-form-titulo="Mi mapa de dar y recibir" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="ayn-mapa-1">Las personas a las que más les doy (tiempo, escucha, ayuda, plata) y qué les doy</label><textarea class="lab-texto" id="ayn-mapa-1" rows="2" placeholder="Mi hermana, una amiga, mis compañeros de trabajo…"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="ayn-mapa-2">Las personas de las que más recibo y qué recibo</label><textarea class="lab-texto" id="ayn-mapa-2" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="ayn-mapa-3">Lo que doy y casi nadie ve ni agradece</label><textarea class="lab-texto" id="ayn-mapa-3" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="ayn-mapa-4">Lo que recibo y nunca agradecí del todo</label><textarea class="lab-texto" id="ayn-mapa-4" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="ayn-mapa-5">Un vínculo donde siento que hay buena circulación, en las dos direcciones</label><input class="lab-campo" id="ayn-mapa-5" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="ayn-mapa-6">Un vínculo donde siento que algo está torcido</label><input class="lab-campo" id="ayn-mapa-6" type="text" autocomplete="off"></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="quiz" aria-labelledby="t-quiz">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-quiz">¿Dónde hay desequilibrio?</h2>
+      <p class="lab-estacion__bajada">Dar y recibir no se mide con una balanza: la reciprocidad puede darse en monedas distintas y a lo largo del tiempo. Pero a veces el desequilibrio es real, y a veces lo que parece desequilibrio es otra cosa. En cada escena, elegí la lectura más razonable; en la vida real se mezclan.</p>
+      <div class="lab-tarjeta" data-lab-quiz="ayni-desequilibrio">
+        <p class="lab-tarjeta__titulo">¿Qué pasa en este vínculo?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones lab-quiz__opciones--columna" role="group" aria-label="Elegí una respuesta"></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente escena</button></div>
+      </div>
+    </section>
+    <section class="lab-estacion revelar" id="pedir" aria-labelledby="t-pedir">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-pedir">Aprender a pedir y a recibir</h2>
+      <p class="lab-estacion__bajada">A muchas personas les cuesta menos dar que pedir. Hay un hallazgo curioso: Francis Flynn y Vanessa Lake (2008) mostraron en experimentos que solemos subestimar cuánta gente acepta un pedido directo de ayuda. Esta estación te propone preparar un pedido concreto y pensar cómo recibir el «sí» sin salir corriendo a devolverlo.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="ayni-pedir" data-lab-form-titulo="Un pedido que quiero hacer" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="ayn-pedir-1">Algo que necesito y vengo postergando pedir</label><input class="lab-campo" id="ayn-pedir-1" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="ayn-pedir-2">A quién se lo podría pedir</label><input class="lab-campo" id="ayn-pedir-2" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="ayn-pedir-3">Qué imagino que va a pasar si lo pido</label><textarea class="lab-texto" id="ayn-pedir-3" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="ayn-pedir-4">Qué evidencia tengo, de otras veces, de cómo respondió esa persona o gente parecida</label><textarea class="lab-texto" id="ayn-pedir-4" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="ayn-pedir-5">Cómo lo diría en una o dos frases, concretas y sin disculparme de más</label><textarea class="lab-texto" id="ayn-pedir-5" rows="2" placeholder="Necesito que me acompañes el jueves al trámite. ¿Podés?"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="ayn-pedir-6">Cómo me gustaría recibir la ayuda: agradecer, sin sentir que quedo en deuda para siempre</label><textarea class="lab-texto" id="ayn-pedir-6" rows="2"></textarea></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="minka" aria-labelledby="t-minka">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-minka">Una minka: algo para hacer con otros</h2>
+      <p class="lab-estacion__bajada">En el mundo andino, la <strong>minka</strong> es el trabajo colectivo para el bien común, una práctica de los pueblos que la viven, con sus reglas y obligaciones. No la vamos a «aplicar» como un ejercicio. Lo que sí podés hacer es tomarla como pregunta: ¿qué tarea de tu entorno se resolvería mejor entre varios que cargada por una sola persona? Pensá algo chico y real: arreglar la vereda, organizar una olla, una mudanza, una limpieza del lugar compartido.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="ayni-minka" data-lab-form-titulo="Mi minka, pensada con otros" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="ayn-minka-1">La tarea o el problema común que podría resolverse entre varios</label><input class="lab-campo" id="ayn-minka-1" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="ayn-minka-2">Quiénes podrían sumarse (vecinos, familia, compañeros)</label><textarea class="lab-texto" id="ayn-minka-2" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="ayn-minka-3">Una primera acción pequeña y concreta, con día y hora posibles</label><textarea class="lab-texto" id="ayn-minka-3" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="ayn-minka-4">Cómo repartir para que nadie cargue con todo ni quede afuera</label><textarea class="lab-texto" id="ayn-minka-4" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="ayn-minka-5">A quién le voy a proponer esto, y cuándo</label><input class="lab-campo" id="ayn-minka-5" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="ayn-minka-6">Cómo nos vamos a agradecer o celebrar al terminar</label><textarea class="lab-texto" id="ayn-minka-6" rows="2"></textarea></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="vineta" aria-labelledby="t-vineta">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-vineta">Viñeta para pensar: Lucía y la mudanza</h2>
+      <p class="lab-estacion__bajada">Una situación inventada para mirar cómo circula lo que damos y recibimos. Leela y respondé con calma.</p>
+      <div class="lab-tarjeta">
+        <p class="lab-tarjeta__titulo">Viñeta para pensar</p>
+        <p>Lucía tiene 38 años y es la que siempre ayuda: les pasó apuntes a sus compañeras, cuidó a los hijos de una prima, acompañó a un amigo a cada turno médico. Cuando alguien le pregunta cómo está, responde «bien, bien» y cambia de tema.</p>
+        <p>El mes pasado le avisaron que tiene que mudarse en diez días. Pensó en llamar a su amigo del turno médico y no lo hizo: «no quiero molestar». Cargó cajas sola tres noches. En la cuarta, un vecino que apenas conocía la vio con el lavarropas en la escalera y le ofreció una mano.</p>
+        <p>Lucía aceptó y, a la vez, se sintió incómoda: sentía que ahora le debía algo. Esa noche, además, se dio cuenta de que algunas personas de su vida probablemente habrían querido ayudarla.</p>
+        <p class="lab-nota">Situación inventada, con fines ilustrativos: no describe a ninguna persona real.</p>
+      </div>
+      <form class="lab-tarjeta lab-armador" data-lab-form="ayni-vineta-lucia" data-lab-form-titulo="Mis respuestas sobre Lucía" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="ayn-vineta-1">¿Qué le cuesta a Lucía de pedir y qué cree que pasaría si lo hiciera?</label><textarea class="lab-texto" id="ayn-vineta-1" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="ayn-vineta-2">¿Qué pudo haber recibido el vecino al ayudar?</label><textarea class="lab-texto" id="ayn-vineta-2" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="ayn-vineta-3">¿Qué podría hacer Lucía con esa sensación de deuda?</label><textarea class="lab-texto" id="ayn-vineta-3" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="ayn-vineta-4">¿Me pasa algo parecido a Lucía? ¿En qué situaciones?</label><input class="lab-campo" id="ayn-vineta-4" type="text" autocomplete="off"></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="integrar" aria-labelledby="t-integrar">
+      <p class="lab-estacion__num">06</p>
+      <h2 id="t-integrar">Integrar lo practicado</h2>
+      <p class="lab-estacion__bajada">Antes del plan de 7 días, juntá lo que fuiste descubriendo en las estaciones anteriores.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="ayni-integrar" data-lab-form-titulo="Lo que integro sobre dar y recibir" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="ayn-integrar-1">Lo que descubrí sobre cómo circula lo que doy y lo que recibo</label><textarea class="lab-texto" id="ayn-integrar-1" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="ayn-integrar-2">El vínculo que más necesita reequilibrarse</label><input class="lab-campo" id="ayn-integrar-2" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="ayn-integrar-3">Algo que me gustaría pedir esta semana</label><input class="lab-campo" id="ayn-integrar-3" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="ayn-integrar-4">Una persona a la que quiero agradecerle algo concreto</label><input class="lab-campo" id="ayn-integrar-4" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="ayn-integrar-5">Algo que podría hacer con otros (mi minka)</label><input class="lab-campo" id="ayn-integrar-5" type="text" autocomplete="off"></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete-dias">
+      <p class="lab-estacion__num">07</p>
+      <h2 id="t-siete-dias">Plan de 7 días</h2>
+      <p class="lab-estacion__bajada">Una práctica por día. Marcá las que vayas haciendo; queda guardado solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-plan="ayni">
+        <ol class="lab-plan">
+          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Inventario.</strong> Anotá tres cosas que diste y tres que recibiste en la última semana, aunque sean mínimas.</span></label></li>
+          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Notar.</strong> Registrá un gesto de cuidado que alguien tuvo con vos y que habrías pasado por alto.</span></label></li>
+          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Agradecer.</strong> Agradecele a alguien algo puntual, diciendo qué hizo y qué significó para vos.</span></label></li>
+          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Pedir algo chico.</strong> Hacé un pedido pequeño y concreto a alguien de confianza, sin disculparte de más.</span></label></li>
+          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Recibir.</strong> Si alguien te ofrece ayuda o un halago, probá decir «gracias» sin devolver nada de inmediato.</span></label></li>
+          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Un límite.</strong> Si algo que das te está agotando, anotá una forma concreta de dar menos o de decir que no.</span></label></li>
+          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Una minka.</strong> Proponele a un par de personas una tarea chica para hacer juntos, o sumate a una que ya exista.</span></label></li>
+        </ol>
+        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
+        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+      </div>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">08</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas habituales sobre el ayni, la reciprocidad y el dar y recibir. ¿Mito o verdad?</p>
+      <div class="lab-tarjeta" data-lab-quiz="ayni-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Estos ejercicios ayudan a mirar tus vínculos, pero no reemplazan una consulta. Una relación en la que hay maltrato, amenazas o control no es una cuestión de dar y recibir: si te pasa, en Argentina podés llamar a la Línea 144, y si estás en peligro, al 911. Si sentís desesperanza o pensamientos de hacerte daño, mirá <a href="/ayuda-urgente/">ayuda urgente</a> o llamá al Centro de Asistencia al Suicida, 135 (CABA y GBA) o 0800-345-1435 (todo el país). Si te cuesta pedir o poner límites, podés <a href="/contacto/">escribirme</a>. Para seguir: el artículo sobre <a href="/recursos/ayni-y-minka/">ayni y minka</a>, el del <a href="/recursos/sumak-kawsay-y-el-buen-vivir/">sumak kawsay y el buen vivir</a>, el <a href="/recursos/mapa-de-los-saberes-psicologicos-de-los-pueblos-originarios/">mapa de los saberes psicológicos de los pueblos originarios</a>, el de <a href="/recursos/limites-sanos-en-los-vinculos/">límites sanos en los vínculos</a> y el <a href="/laboratorio-de-vinculos/">laboratorio de vínculos</a>.</p>
+    </aside>
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Gouldner, A. W. (1960). «The norm of reciprocity: A preliminary statement». <em>American Sociological Review</em>, 25(2), 161-178.</li>
+        <li>Buunk, B. P. y Schaufeli, W. B. (1999). «Reciprocity in interpersonal relationships: An evolutionary perspective on its importance for health and well-being». <em>European Review of Social Psychology</em>, 10(1), 259-291.</li>
+        <li>Brown, S. L., Nesse, R. M., Vinokur, A. D. y Smith, D. M. (2003). «Providing social support may be more beneficial than receiving it: Results from a prospective study of mortality». <em>Psychological Science</em>, 14(4), 320-327.</li>
+        <li>Flynn, F. J. y Lake, V. K. B. (2008). «If you need help, just ask: Underestimating compliance with direct requests for help». <em>Journal of Personality and Social Psychology</em>, 95(1), 128-143.</li>
+        <li>Acosta, A. (2013). <em>El buen vivir: sumak kawsay, una oportunidad para imaginar otros mundos</em>. Icaria.</li>
+        <li>Walsh, C. (2009). <em>Interculturalidad, Estado, Sociedad: luchas (de)coloniales de nuestra época</em>. Universidad Andina Simón Bolívar / Abya-Yala.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}
