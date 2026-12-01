@@ -1286,3 +1286,6 @@
       pintarCapa(); cz.scrollIntoView({ behavior: "smooth", block: "start" }); }
   });
 })();
+
+/* Botón de imprimir (fichas del Atlas y otras páginas). */
+document.addEventListener("click", function (ev) { if (ev.target.closest && ev.target.closest("[data-imprimir]")) window.print(); });

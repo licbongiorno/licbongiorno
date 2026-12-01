@@ -1778,3 +1778,26 @@ a.lab-filtro { display: inline-flex; align-items: center; text-decoration: none;
 .cz-comp-cols h3 { font-size: 1rem; margin: 0 0 .3rem; }
 .cz-comp-cols ul { list-style: none; padding: 0; margin: 0; display: grid; gap: .3rem; }
 .cz-comp-cols small { color: var(--texto-2); }
+/* Juegos del cerebro */
+.jg-preg { font-size: 1.05rem; margin: 0 0 .5rem; }
+.jg-arma .cz-svg { max-height: 420px; }
+.jg-homunculo { list-style: none; padding: 0; margin: 0; display: grid; gap: .3rem; }
+.jg-homunculo li { position: relative; padding: .2rem .5rem; font-size: .9rem; z-index: 0; }
+.jg-homunculo li::before { content: ""; position: absolute; inset: 0 auto 0 0; width: var(--w); background: var(--terracota-suave); border-radius: 6px; z-index: -1; }
+.jr-zona { display: grid; place-items: center; min-height: 11rem; border-radius: 14px; background: var(--arena); font-size: 1.25rem; font-family: var(--f-display); text-align: center; padding: 1rem; cursor: pointer; user-select: none; color: var(--tinta); }
+.jr-zona.espera { background: #C9705F; color: #fff; } .jr-zona.ya { background: #4F8A6F; color: #fff; } .jr-zona.temprano { background: var(--terracota-suave); }
+.jr-zona:focus-visible { outline: 3px solid var(--foco); outline-offset: 2px; }
+.jg-mt-pant { font-family: var(--f-display); font-size: clamp(2rem, 9vw, 3.5rem); text-align: center; min-height: 1.5em; margin: .3rem 0; }
+.jg-mt form { display: flex; flex-wrap: wrap; gap: .5rem; justify-content: center; align-items: center; }
+.jg-mt input { font: inherit; font-size: 1.3rem; letter-spacing: .2em; padding: .4rem .6rem; border-radius: 10px; border: 1px solid var(--linea); width: 10rem; background: var(--papel); color: var(--texto); }
+/* Atlas: modo docente (impresión) */
+.cz-imprimir { margin: 0 0 1rem; }
+@media print {
+  .barra-movil, .volver-arriba, .cz-imprimir, .pie, .portada__deco, .cz-recorridos, .cz-barra, .cz-capas, .cz-capas-sel, .cz-ayuda, .cz-leyenda, .cz-indice, [data-cz-ficha] .cz-cerrar, .cz-preguntas, .cz3d, .sn-controles { display: none !important; }
+  .cz-ficha { grid-template-columns: 1fr !important; gap: 1rem; }
+  .cz-ficha__fig { position: static !important; max-width: 70%; margin: 0 auto; }
+  .cz-mini { border: 0; } .cz-fen[hidden] { display: block !important; }
+  .seccion { padding: .5rem 0 !important; } a { color: #000; text-decoration: none; }
+  .cz-nivel { border: 1px solid #000; color: #000 !important; }
+  h2, h3 { break-after: avoid; } li, p { break-inside: avoid; }
+}
