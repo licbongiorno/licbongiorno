@@ -482,10 +482,74 @@ COR["textura"] = _s
 _b, _s = plegar(ax_cont, 62, saltar=lambda pt: abs(pt[0] - 280) < 12)
 AXV["piezas"] = [{"d": _b, "c": "blanca"}]
 AXV["textura"] = _s
-for _v, _fix in ((COR, {"putamen": (204, 214), "globo-palido": (234, 262)}), (AXV, {"putamen": (190, 262), "globo-palido": (220, 330), "insula": (150, 220)})):
+# ------------------------------------------------------------------ inferior (desde abajo), anterior arriba
+IX = 230
+INF_IZQ = [(226, 70), (212, 46), (160, 44), (112, 78), (84, 140), (78, 210), (92, 244), (122, 252), (96, 262), (78, 320), (74, 400),
+           (90, 480), (120, 545), (170, 585), (210, 596), (226, 586), (226, 300)]
+def par4(id_, pts, etq=None, capa=1, recorte=True):
+    return reg(id_, suave(pts) + " " + suave(espejo(pts, IX)), etq or centro(pts), recorte, capa)
+def par4p(id_, pts, etq, capa=0):
+    return reg(id_, poli(pts) + " " + poli(espejo(pts, IX)), etq, True, capa)
+CEREB_INF = [(226, 448), (190, 432), (140, 440), (104, 480), (100, 535), (130, 576), (180, 590), (226, 582)]
+inf = [par4p("lobulo-frontal", [(0, 0), (226, 0), (226, 248), (0, 248)], (150, 120)),
+       par4p("lobulo-temporal", [(0, 248), (176, 248), (190, 470), (0, 470)], (110, 380)),
+       par4p("lobulo-occipital", [(0, 470), (226, 470), (226, 640), (0, 640)], (96, 520)),
+       par4("orbitofrontal", [(112, 84), (170, 62), (200, 80), (204, 200), (168, 232), (112, 222), (92, 160)], (150, 150)),
+       par4("cpf-ventromedial", [(204, 62), (224, 62), (224, 226), (206, 224)], (215, 140)),
+       par4("polo-temporal", [(96, 262), (128, 254), (150, 270), (142, 300), (104, 300)], (124, 280)),
+       par4("fusiforme", [(128, 306), (160, 302), (172, 460), (140, 462)], (150, 390)),
+       par4("parahipocampal", [(168, 282), (192, 286), (198, 420), (176, 424), (166, 330)], (183, 360)),
+       reg("hipofisis", elipse(230, 266, 10, 9), (230, 266), False),
+       reg("cuerpos-mamilares", elipse(222, 292, 6, 6) + " " + elipse(238, 292, 6, 6), (230, 292), False),
+       reg("hipotalamo", suave([(214, 276), (246, 276), (250, 286), (210, 286)]), (230, 281), False, 0),
+       reg("mesencefalo", suave([(200, 300), (260, 300), (266, 318), (194, 318)]), (230, 309), False),
+       reg("puente", suave([(194, 320), (266, 320), (274, 350), (256, 376), (204, 376), (186, 350)]), (230, 348), False),
+       reg("bulbo", suave([(210, 378), (250, 378), (246, 440), (214, 440)]), (230, 410), False),
+       reg("cerebelo", suave(CEREB_INF) + " " + suave(espejo(CEREB_INF, IX)), (160, 520), False)]
+INF = {"vertical": True, "id": "inferior", "nombre": "Inferior", "viewBox": "0 0 460 640",
+       "contorno": suave(INF_IZQ) + " " + suave(espejo(INF_IZQ, IX)), "surcos": [], "orientacion": ["Anterior", "Posterior"], "regiones": inf,
+       "nota": "El encéfalo visto desde abajo. Adelante, la corteza orbitofrontal y el giro recto; a los costados, los lóbulos temporales con el fusiforme y el parahipocampal; al centro, el quiasma óptico, la hipófisis, los cuerpos mamilares y el tronco; atrás, el cerebelo, que tapa buena parte del lóbulo occipital."}
+INF["piezas"] = [{"d": suave(CEREB_INF) + " " + suave(espejo(CEREB_INF, IX)), "c": "cerebelo", "sobre": True},
+                 {"d": suave([(194, 320), (266, 320), (274, 350), (256, 376), (204, 376), (186, 350)]), "c": "tronco", "sobre": True},
+                 {"d": suave([(210, 378), (250, 378), (246, 440), (214, 440)]), "c": "tronco", "sobre": True},
+                 {"d": suave([(200, 300), (260, 300), (266, 318), (194, 318)]), "c": "tronco", "sobre": True}]
+INF["clips"] = {"cerebelo": suave(CEREB_INF) + " " + suave(espejo(CEREB_INF, IX))}
+_exc = [[(186, 270), (274, 270), (280, 450), (180, 450)]]
+_pr_inf = [[(204, 60), (206, 220)], [(150, 250), (176, 300), (180, 450)], [(128, 300), (126, 460)]]
+INF["textura"] = (laminas(None, 430, 600, 6, 71, 10, 90, 370)
+                  + [{"d": "M212,70 L206,205", "c": "nervio", "clip": "contorno"}, {"d": "M248,70 L254,205", "c": "nervio", "clip": "contorno"},
+                     {"d": "M200,226 Q230,250 260,226 M200,274 Q230,250 260,274 M196,224 L176,214 M264,224 L284,214 M196,276 L180,296 M264,276 L280,296", "c": "nervio", "clip": "contorno"}]
+                  + meandros(INF_IZQ, _pr_inf, 70, 81, excluir=_exc + [CEREB_INF]) + meandros(espejo(INF_IZQ, IX), [espejo(x, IX) for x in _pr_inf], 70, 82, excluir=[CEREB_INF and espejo(CEREB_INF, IX)] + _exc)
+                  + surcos(_pr_inf + [espejo(x, IX) for x in _pr_inf], 83))
+for _t in INF["textura"]:
+    if _t["c"] == "folia":
+        _t["clip"] = "cerebelo"
+
+# ------------------------------------------------------------------ coronal anterior (amígdala y accumbens)
+cor2 = [reg("lobulo-temporal", poli([(40, 258), (152, 246), (250, 332), (230, 420), (40, 420)]) + " " + poli(espejo([(40, 258), (152, 246), (250, 332), (230, 420), (40, 420)], CX)), (110, 330), True, 0),
+        par("insula", [(150, 196), (168, 192), (174, 282), (154, 286)]),
+        par("caudado", [(236, 140), (268, 136), (276, 200), (250, 214), (232, 184)]),
+        par("putamen", [(188, 184), (222, 172), (234, 248), (200, 262), (182, 222)]),
+        par("globo-palido", [(230, 214), (244, 220), (244, 246), (232, 250)]),
+        par("accumbens", [(244, 222), (270, 214), (282, 238), (258, 252)]),
+        par("amigdala", [(192, 300), (230, 296), (240, 322), (214, 336), (194, 324)]),
+        reg("septum", suave([(312, 150), (328, 150), (328, 214), (312, 214)]), (320, 182)),
+        reg("cuerpo-calloso", "M244,124 Q320,100 396,124 L396,140 Q320,120 244,140Z", (320, 118)),
+        reg("cingulada-anterior", suave([(262, 96), (316, 84), (316, 106), (264, 118)]) + " " + suave(espejo([(262, 96), (316, 84), (316, 106), (264, 118)], CX)), (290, 100), True),
+        reg("hipotalamo", suave([(298, 256), (342, 256), (338, 282), (302, 282)]), (320, 268))]
+COR2 = {"id": "coronal-anterior", "nombre": "Corte coronal anterior", "viewBox": "0 0 640 440", "contorno": COR["contorno"],
+        "surcos": ["M320,42 L320,96"], "orientacion": ["Izquierda", "Derecha"], "regiones": cor2,
+        "ventriculos": [suave([(270, 140), (308, 136), (308, 196), (282, 206)]), suave(espejo([(270, 140), (308, 136), (308, 196), (282, 206)], CX))],
+        "nota": "Rebanada vertical un poco más adelante que la anterior, a la altura de la amígdala y del núcleo accumbens, donde se unen el caudado y el putamen. En el centro, el septum separa los dos ventrículos laterales."}
+_b, _s = plegar(cor_cont, 54, saltar=lambda pt: pt[1] > 284 and abs(pt[0] - 320) < 100 or (pt[1] < 60 and abs(pt[0] - 320) < 10))
+COR2["piezas"] = [{"d": _b, "c": "blanca"}]
+COR2["textura"] = _s
+COR2["clips"] = {}
+
+for _v, _fix in ((COR2, {"putamen": (205, 200), "globo-palido": (226, 270), "accumbens": (266, 238)}), (COR, {"putamen": (204, 214), "globo-palido": (234, 262)}), (AXV, {"putamen": (190, 262), "globo-palido": (220, 330), "insula": (150, 220)})):
     for _r in _v["regiones"]:
         if _r["id"] in _fix:
             _r["etq"] = list(_fix[_r["id"]])
-VISTAS = [LAT, LATD, MED, SUP, COR, AXV]
+VISTAS = [LAT, LATD, MED, SUP, INF, COR, COR2, AXV]
 Path(__file__).resolve().parent.parent.joinpath("contenido/cerebro/vistas.json").write_text(json.dumps(VISTAS, ensure_ascii=False), encoding="utf-8")
 print("vistas:", [v["id"] for v in VISTAS], sum(len(v["regiones"]) for v in VISTAS), "regiones")
