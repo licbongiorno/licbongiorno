@@ -1,0 +1,91 @@
+<!--{
+  "ruta": "/ilusiones-visuales-y-cerebro/",
+  "titulo": "Ilusiones visuales: qué revelan sobre el cerebro",
+  "descripcion": "Siete ilusiones interactivas explicadas: Müller-Lyer, Ebbinghaus, Kanizsa, el cubo de Necker, la pared del café y el efecto Stroop. Ver es predecir.",
+  "prioridad": 0.6,
+  "migas": [["Recursos", "/recursos/"], ["Laboratorios", "/laboratorios/"], ["Ilusiones visuales", "/ilusiones-visuales-y-cerebro/"]],
+  "antetitulo": "Juego",
+  "h1": "Ilusiones visuales: <em>ver es predecir</em>",
+  "bajada": "Siete experimentos para hacer con tus propios ojos. Cada uno muestra que el cerebro no fotografía el mundo: lo interpreta con lo que sabe y lo que espera.",
+  "respuesta": "Las ilusiones visuales muestran que la percepción no es un registro pasivo: el cerebro combina la información de los ojos con el contexto y con expectativas aprendidas. Por eso dos líneas iguales parecen distintas, vemos bordes que no existen o un mismo cubo cambia de orientación. No son fallas: revelan cómo trabaja normalmente el sistema visual.",
+  "scripts": ["ilusiones.js"],
+  "wa_tema": "las ilusiones visuales",
+  "articulos": ["la-escuela-de-la-gestalt", "neuropsicologia"]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor contenedor--texto">
+    <div class="prosa">
+      <p>Abrís los ojos y el mundo aparece, completo y nítido. Parece que la vista funciona como una cámara. Pero entre la luz que llega a la retina y lo que finalmente ves hay mucho trabajo: la información pasa por el <a href="/atlas/cerebro-y-mente/talamo/">tálamo</a>, llega a la <a href="/atlas/cerebro-y-mente/v1/">corteza visual primaria</a> y se reparte en <a href="/atlas/cerebro-y-mente/visual-asociativa/">áreas visuales asociativas</a> que se ocupan de bordes, formas, profundidad, color y movimiento.</p>
+      <p>En el siglo XIX, Hermann von Helmholtz propuso que percibir implica una especie de <em>inferencia inconsciente</em>: el cerebro completa lo que falta con lo que es más probable. Hoy varias teorías, como el procesamiento predictivo, retoman esa idea. Siguen siendo modelos en discusión, pero las ilusiones son un buen lugar para verla en acción. Además, conectan con lo que la <a href="/recursos/la-escuela-de-la-gestalt/">escuela de la Gestalt</a> describió hace cien años: percibimos totalidades, no puntos sueltos.</p>
+      <p>Probá cada una antes de leer la explicación. Y si querés seguir explorando, el <a href="/atlas/cerebro-y-mente/">Atlas del cerebro y la mente</a> muestra dónde está cada región que se menciona.</p>
+    </div>
+  </div>
+</section>
+
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor contenedor--texto">
+    <article class="il-bloque" id="muller-lyer">
+      <h2>1. Las flechas de Müller-Lyer</h2>
+      <p>Dos líneas, dos tipos de puntas. Ajustá la de abajo hasta que te parezcan iguales y después medí.</p>
+      <div class="il-caja" data-ilusion="muller-lyer"></div>
+      <details class="il-porque"><summary>¿Por qué pasa?</summary><p>Franz Carl Müller-Lyer la publicó en 1889. Una explicación muy citada dice que las puntas funcionan como señales de profundidad, como las aristas de un rincón o de una esquina vista desde afuera. Pero no hay acuerdo: la ilusión aparece también con variantes sin perspectiva, y su intensidad cambia entre culturas y edades. Lo seguro es que el contexto modifica la longitud percibida.</p></details>
+    </article>
+
+    <article class="il-bloque" id="ebbinghaus">
+      <h2>2. Los círculos de Ebbinghaus</h2>
+      <p>¿Cuál de los dos círculos naranjas es más grande?</p>
+      <div class="il-caja" data-ilusion="ebbinghaus"></div>
+      <details class="il-porque"><summary>¿Por qué pasa?</summary><p>El tamaño se percibe por comparación: rodeado de círculos grandes, el central parece chico; rodeado de chicos, parece grande. Lleva el nombre de Hermann Ebbinghaus, el mismo que estudió la curva del olvido. Hay un debate interesante sobre si la mano, al intentar agarrar el círculo, se deja engañar tanto como los ojos: los resultados son mixtos.</p></details>
+    </article>
+
+    <article class="il-bloque" id="contraste">
+      <h2>3. El mismo gris</h2>
+      <p>Dos cuadrados sobre un fondo que va de oscuro a claro.</p>
+      <div class="il-caja" data-ilusion="contraste"></div>
+      <details class="il-porque"><summary>¿Por qué pasa?</summary><p>El sistema visual no mide la luz absoluta sino contrastes y relaciones. Esto ayuda a reconocer el color real de los objetos aunque cambie la iluminación. Una versión famosa es el tablero de Edward Adelson, del MIT, en el que dos casillas idénticas parecen blanca y negra por la sombra de un cilindro. Lo mismo explica el debate viral del vestido azul o blanco de 2015: cada persona suponía una iluminación distinta.</p></details>
+    </article>
+
+    <article class="il-bloque" id="kanizsa">
+      <h2>4. El triángulo que no está</h2>
+      <p>¿Ves un triángulo blanco por delante?</p>
+      <div class="il-caja" data-ilusion="kanizsa"></div>
+      <details class="il-porque"><summary>¿Por qué pasa?</summary><p>Gaetano Kanizsa la popularizó en la década de 1950. Son contornos ilusorios: el cerebro prefiere la explicación más simple, que un triángulo tape tres círculos, a la de tres piezas recortadas justo así por casualidad. Hay neuronas de áreas visuales tempranas que responden a estos bordes que nadie dibujó.</p></details>
+    </article>
+
+    <article class="il-bloque" id="cafe">
+      <h2>5. La pared del café</h2>
+      <p>¿Las filas están inclinadas?</p>
+      <div class="il-caja" data-ilusion="cafe"></div>
+      <details class="il-porque"><summary>¿Por qué pasa?</summary><p>Richard Gregory y Priscilla Heard la describieron en 1979 a partir de las baldosas de un café de Bristol. Las filas son paralelas. La inclinación surge cuando las juntas tienen una luminosidad intermedia entre las baldosas claras y oscuras: así se combinan las señales de borde en la corteza visual temprana. Si cambiás el color de las juntas, la ilusión se apaga.</p></details>
+    </article>
+
+    <article class="il-bloque" id="necker">
+      <h2>6. El cubo de Necker</h2>
+      <p>Mirá el cubo unos segundos. ¿Qué cara está adelante?</p>
+      <div class="il-caja" data-ilusion="necker"></div>
+      <details class="il-porque"><summary>¿Por qué pasa?</summary><p>Louis Albert Necker lo describió en 1832. El dibujo admite dos lecturas en tres dimensiones igual de válidas, y la percepción alterna entre ellas sin que cambie nada en la imagen. Es un ejemplo de percepción biestable: muestra que lo que vemos es una hipótesis que el cerebro elige, y que puede cambiar.</p></details>
+    </article>
+
+    <article class="il-bloque" id="stroop">
+      <h2>7. El efecto Stroop</h2>
+      <p>No es una ilusión visual, sino un conflicto entre dos procesos: leer y nombrar colores. Hacé las dos rondas y compará los tiempos.</p>
+      <div class="il-caja" data-ilusion="stroop"></div>
+      <details class="il-porque"><summary>¿Por qué pasa?</summary><p>John Ridley Stroop lo publicó en 1935. Leer es tan automático que la palabra se procesa aunque no quieras, y hay que frenar esa respuesta para decir el color. En ese control participan regiones como la <a href="/atlas/cerebro-y-mente/cingulada-anterior/">corteza cingulada anterior</a> y la <a href="/atlas/cerebro-y-mente/cpf-dorsolateral/">prefrontal dorsolateral</a>. Es una de las tareas más usadas en psicología para estudiar la atención y el control inhibitorio. Esta versión casera no mide nada clínico: es para sentir el efecto.</p></details>
+    </article>
+
+    <div class="prosa">
+      <h2>Lo que nos dicen las ilusiones</h2>
+      <p>Las ilusiones no son errores de un sistema defectuoso. Son el precio de un sistema rápido que trabaja con supuestos razonables: que la luz viene de arriba, que los objetos tienen bordes continuos, que el tamaño depende de la distancia. Casi siempre esos supuestos aciertan. Las ilusiones son los casos raros en que no, y por eso nos dejan ver cómo trabaja la percepción por dentro.</p>
+      <p>Algo parecido pasa con otras experiencias: también los recuerdos, las emociones y la manera en que leemos a los demás se construyen con lo que esperamos. Si te interesa, seguí con el <a href="/juego-mito-o-verdad-del-cerebro/">juego de mitos y verdades sobre el cerebro</a> o con el <a href="/atlas/cerebro-y-mente/">Atlas</a>.</p>
+      <h2>Fuentes</h2>
+      <ul>
+        <li>Gregory, R. L. y Heard, P. (1979). Border locking and the Café Wall illusion. <em>Perception</em>, 8(4), 365–380.</li>
+        <li>Kanizsa, G. (1976). Subjective contours. <em>Scientific American</em>, 234(4), 48–52.</li>
+        <li>Stroop, J. R. (1935). Studies of interference in serial verbal reactions. <em>Journal of Experimental Psychology</em>, 18(6), 643–662.</li>
+        <li>MacLeod, C. M. (1991). Half a century of research on the Stroop effect: an integrative review. <em>Psychological Bulletin</em>, 109(2), 163–203.</li>
+        <li>Gregory, R. L. (1997). Knowledge in perception and illusion. <em>Philosophical Transactions of the Royal Society B</em>, 352(1358), 1121–1127.</li>
+        <li>Purves, D. et al. (eds.) (2018). <em>Neuroscience</em> (6.ª ed.). Oxford University Press.</li>
+      </ul>
+    </div>
+  </div>
+</section>
