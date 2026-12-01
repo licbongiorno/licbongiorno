@@ -1,0 +1,138 @@
+<!--{
+  "ruta": "/juego-mito-o-verdad-del-cerebro/",
+  "titulo": "Mito o verdad: juego sobre el cerebro y los neuromitos",
+  "descripcion": "Juego de tres rondas sobre el cerebro: el 10 %, los hemisferios, el cerebro reptiliano, la dopamina y más, con explicación y fuente en cada respuesta.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Mito o verdad: el cerebro",
+      "/juego-mito-o-verdad-del-cerebro/"
+    ]
+  ],
+  "antetitulo": "Juego",
+  "h1": "Mito o verdad: <em>el cerebro</em>",
+  "bajada": "Tres rondas de siete afirmaciones sobre el cerebro, de esas que circulan en charlas, cursos y redes. Elegí si es mito o verdad y leé la explicación y la fuente de cada respuesta.",
+  "respuesta": "Mito o verdad: el cerebro es un juego de tres rondas con siete afirmaciones cada una sobre neuromitos y datos reales: el 10 % del cerebro, el cerebro izquierdo y derecho, el cerebro reptiliano, la dopamina y el placer, los estilos de aprendizaje, la madurez a los 25 años, la neurogénesis adulta, el efecto Mozart, el sueño, el alcohol, la multitarea y otros. Cada respuesta trae su explicación y su fuente. Al final hay enlaces a la serie Neuromitos.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-tematicos-7.js",
+    "escenas.js"
+  ],
+  "wa_tema": "el juego Mito o verdad: el cerebro",
+  "articulos": [
+    "neuropsicologia",
+    "la-memoria",
+    "que-es-la-inteligencia"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>«Usamos solo el 10 % del cerebro.» «Soy de cerebro derecho.» «Tengo un cerebro reptiliano.» Son frases que escuchamos en charlas, en cursos y en redes, dichas con seguridad. Algunas son <strong>neuromitos</strong>: ideas sobre el cerebro que suenan científicas pero no se sostienen con la evidencia. Otras, en cambio, tienen un fondo de verdad, o son más complicadas de lo que parecen.</p>
+        <p>Este juego tiene tres rondas de siete afirmaciones. En cada una elegís <em>Mito</em> o <em>Verdad</em> y recibís una explicación con su fuente. Algunas respuestas llevan matices: la ciencia del cerebro avanza y no todo es blanco o negro. Si querés más datos de cada tema, al final hay enlaces a la serie <strong>Neuromitos</strong> y al <a href="/atlas/cerebro-y-mente/">Atlas del cerebro y la mente</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Tres rondas.</strong> Siete afirmaciones cada una.</li>
+        <li><strong>Con fuente.</strong> Cada respuesta cita de dónde sale.</li>
+        <li><strong>Sin registro.</strong> No se guarda tu puntaje.</li>
+      </ul>
+    </div>
+    <nav class="lab-estaciones revelar" aria-label="Rondas del juego">
+      <a href="#ronda-1">Ronda 1: los clásicos</a>
+      <a href="#ronda-2">Ronda 2: cuerpo, sueño y atención</a>
+      <a href="#ronda-3">Ronda 3: números y cerebros</a>
+      <a href="#neuromitos">Serie Neuromitos</a>
+    </nav>
+    <section class="lab-estacion revelar" id="ronda-1" aria-labelledby="t-ronda-1">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-ronda-1">Ronda 1: los clásicos</h2>
+      <p class="lab-estacion__bajada">Siete ideas que seguro escuchaste alguna vez.</p>
+      <div class="lab-tarjeta" data-lab-quiz="neuromitos-ronda-1">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente afirmación</button></div>
+      </div>
+    </section>
+    <section class="lab-estacion revelar" id="ronda-2" aria-labelledby="t-ronda-2">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-ronda-2">Ronda 2: cuerpo, sueño y atención</h2>
+      <p class="lab-estacion__bajada">Sueño, alcohol, multitarea, música y un par de datos verdaderos.</p>
+      <div class="lab-tarjeta" data-lab-quiz="neuromitos-ronda-2">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente afirmación</button></div>
+      </div>
+    </section>
+    <section class="lab-estacion revelar" id="ronda-3" aria-labelledby="t-ronda-3">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-ronda-3">Ronda 3: números y cerebros</h2>
+      <p class="lab-estacion__bajada">Cuántas neuronas hay, quién tiene un cerebro más grande y otras sorpresas.</p>
+      <div class="lab-tarjeta" data-lab-quiz="neuromitos-ronda-3">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente afirmación</button></div>
+      </div>
+    </section>
+    <section class="lab-estacion revelar" id="neuromitos" aria-labelledby="t-neuromitos">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-neuromitos">Para seguir: la serie Neuromitos</h2>
+      <div class="prosa">
+        <p>Cada neuromito de la serie tiene su propio texto, con la historia de la idea, qué dice la investigación y por qué sigue circulando.</p>
+        <ul>
+          <li><a href="/recursos/neuromito-usamos-el-10-por-ciento-del-cerebro/">Neuromito: usamos el 10 % del cerebro</a></li>
+          <li><a href="/recursos/neuromito-cerebro-izquierdo-y-cerebro-derecho/">Neuromito: cerebro izquierdo y cerebro derecho</a></li>
+          <li><a href="/recursos/neuromito-el-cerebro-reptiliano/">Neuromito: el cerebro reptiliano</a></li>
+          <li><a href="/recursos/neuromito-la-dopamina-es-el-placer/">Neuromito: la dopamina es el placer</a></li>
+          <li><a href="/recursos/neuromito-estilos-de-aprendizaje/">Neuromito: estilos de aprendizaje</a></li>
+          <li><a href="/recursos/neuromito-el-cerebro-madura-a-los-25/">Neuromito: el cerebro madura a los 25</a></li>
+        </ul>
+        <p>También podés explorar el <a href="/atlas/cerebro-y-mente/">Atlas del cerebro y la mente</a>: por ejemplo, las fichas del <a href="/atlas/cerebro-y-mente/hipocampo/">hipocampo</a>, del <a href="/atlas/cerebro-y-mente/accumbens/">núcleo accumbens</a> y del <a href="/atlas/cerebro-y-mente/cuerpo-calloso/">cuerpo calloso</a>, tres estructuras que aparecen en este juego.</p>
+      </div>
+    </section>
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Este juego es divulgación, no una evaluación. Un dato sobre el cerebro promedio no dice nada sobre tu caso: si te preocupa tu memoria, tu atención o tu ánimo, una consulta con un profesional sirve más que cualquier afirmación general. Podés <a href="/contacto/">escribirme</a> si querés consultar, o mirar <a href="/ayuda-urgente/">ayuda urgente</a> si estás atravesando un momento difícil. Para seguir: <a href="/recursos/neuropsicologia/">neuropsicología</a>, <a href="/recursos/la-memoria/">la memoria</a> y <a href="/recursos/que-es-la-inteligencia/">qué es la inteligencia</a>.</p>
+    </aside>
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Fuentes del juego</h2>
+      <ul>
+        <li>Beyerstein, B. L. (1999). «Whence cometh the myth that we only use ten percent of our brains?». En S. Della Sala (ed.), <em>Mind Myths</em>. Wiley.</li>
+        <li>Nielsen, J. A., Zielinski, B. A., Ferguson, M. A., Lainhart, J. E. y Anderson, J. S. (2013). «An evaluation of the left-brain vs. right-brain hypothesis with resting state functional connectivity MRI». <em>PLoS ONE</em>, 8(8), e71275.</li>
+        <li>Cesario, J., Johnson, D. J. y Eisthen, H. L. (2020). «Your brain is not an onion with a tiny reptile inside». <em>Current Directions in Psychological Science</em>, 29(3), 255-260.</li>
+        <li>Berridge, K. C. y Robinson, T. E. (1998). «What is the role of dopamine in reward: hedonic impact, reward learning, or incentive salience?». <em>Brain Research Reviews</em>, 28(3), 309-369.</li>
+        <li>Pashler, H., McDaniel, M., Rohrer, D. y Bjork, R. (2008). «Learning styles: concepts and evidence». <em>Psychological Science in the Public Interest</em>, 9(3), 105-119.</li>
+        <li>Casey, B. J., Jones, R. M. y Hare, T. A. (2008). «The adolescent brain». <em>Annals of the New York Academy of Sciences</em>, 1124, 111-126.</li>
+        <li>Sorrells, S. F. y colaboradores (2018). «Human hippocampal neurogenesis drops sharply in children to undetectable levels in adults». <em>Nature</em>, 555, 377-381. Boldrini, M. y colaboradores (2018). «Human hippocampal neurogenesis persists throughout aging». <em>Cell Stem Cell</em>, 22(4), 589-599.</li>
+        <li>Pietschnig, J., Voracek, M. y Formann, A. K. (2010). «Mozart effect–Shmozart effect: a meta-analysis». <em>Intelligence</em>, 38(3), 314-323.</li>
+        <li>Diekelmann, S. y Born, J. (2010). «The memory function of sleep». <em>Nature Reviews Neuroscience</em>, 11(2), 114-126.</li>
+        <li>Harper, C. (2009). «The neuropathology of alcohol-related brain damage». <em>Alcohol and Alcoholism</em>, 44(2), 136-140.</li>
+        <li>Rubinstein, J. S., Meyer, D. E. y Evans, J. E. (2001). «Executive control of cognitive processes in task switching». <em>Journal of Experimental Psychology: Human Perception and Performance</em>, 27(4), 763-797.</li>
+        <li>Raichle, M. E. y Gusnard, D. A. (2002). «Appraising the brain's energy budget». <em>PNAS</em>, 99(16), 10237-10239.</li>
+        <li>Pascual-Leone, A., Amedi, A., Fregni, F. y Merabet, L. B. (2005). «The plastic human brain cortex». <em>Annual Review of Neuroscience</em>, 28, 377-401.</li>
+        <li>Maguire, E. A. y colaboradores (2000). «Navigation-related structural change in the hippocampi of taxi drivers». <em>PNAS</em>, 97(8), 4398-4403.</li>
+        <li>Azevedo, F. A. C. y colaboradores (2009). «Equal numbers of neuronal and nonneuronal cells make the human brain an isometrically scaled-up primate brain». <em>Journal of Comparative Neurology</em>, 513(5), 532-541.</li>
+        <li>von Bartheld, C. S., Bahney, J. y Herculano-Houzel, S. (2016). «The search for true numbers of neurons and glial cells in the human brain». <em>Journal of Comparative Neurology</em>, 524(18), 3865-3895.</li>
+        <li>Pietschnig, J., Penke, L., Wicherts, J. M., Zeiler, M. y Voracek, M. (2015). «Meta-analysis of associations between human brain volume and intelligence differences». <em>Neuroscience &amp; Biobehavioral Reviews</em>, 57, 411-432.</li>
+        <li>Joel, D. y colaboradores (2015). «Sex beyond the genitalia: the human brain mosaic». <em>PNAS</em>, 112(50), 15468-15473.</li>
+        <li>Loftus, E. F. y Palmer, J. C. (1974). «Reconstruction of automobile destruction». <em>Journal of Verbal Learning and Verbal Behavior</em>, 13(5), 585-589.</li>
+        <li>Cowen, P. J. y Browning, M. (2015). «What has serotonin to do with depression?». <em>World Psychiatry</em>, 14(2), 158-160.</li>
+        <li>Erickson, K. I. y colaboradores (2011). «Exercise training increases size of hippocampus and improves memory». <em>PNAS</em>, 108(7), 3017-3022.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

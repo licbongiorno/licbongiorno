@@ -1732,3 +1732,17 @@ a.lab-filtro { display: inline-flex; align-items: center; text-decoration: none;
   .cz--panel .cz-panel { transform: none; }
   .cz3d-lienzo { height: 62vh; }
 }
+
+/* Ilusiones visuales */
+.il-bloque { margin: 0 0 2.5rem; }
+.il-caja { background: var(--papel); border: 1px solid var(--linea); border-radius: 16px; padding: 1rem; color: var(--tinta); }
+.il-svg { width: 100%; height: auto; max-height: 300px; display: block; margin: 0 auto; }
+.il-controles { display: flex; flex-wrap: wrap; gap: .6rem; align-items: center; margin-top: .75rem; }
+.il-controles label { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; font-size: .95rem; }
+.il-controles input[type="range"] { width: min(18rem, 100%); }
+.il-salida { margin: .6rem 0 0; font-size: .95rem; color: var(--texto-2); min-height: 1.2em; }
+.il-porque { margin-top: .75rem; } .il-porque summary { cursor: pointer; font-weight: 600; color: var(--accion); }
+.il-stroop { font-family: var(--f-display); font-size: clamp(2rem, 8vw, 3.2rem); text-align: center; min-height: 1.4em; margin: .5rem 0; font-weight: 700; letter-spacing: .04em; }
+.il-ayuda { font-size: .9rem; color: var(--texto-2); margin: 0; text-align: center; }
+.il-colores { display: flex; flex-wrap: wrap; gap: .5rem; justify-content: center; }
+.il-colores button { font: inherit; padding: .5rem 1rem; border-radius: 999px; border: 2px solid var(--c); background: var(--papel); color: var(--tinta); cursor: pointer; min-width: 6rem; }
