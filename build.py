@@ -569,6 +569,7 @@ NAV = [
         ("Artículos", "/recursos/", "Psicología para la vida cotidiana"),
         ("Psicologías del mundo", "/psicologias-del-mundo/", "Mapas y glosarios de tradiciones de todo el mundo"),
         ("Atlas del cerebro y la mente", "/atlas/cerebro-y-mente/", "Anatomía, redes, emociones y neurotransmisores"),
+        ("En la cultura", "/en-la-cultura/", "Películas, series, libros y música para pensar"),
         ("Línea de tiempo de la psicología", "/linea-de-tiempo-de-la-psicologia/", "De la filosofía antigua a la inteligencia artificial"),
         ("Glosario junguiano", "/glosario-junguiano/", "Sombra, arquetipos, individuación…"),
         ("Glosario de psicoterapia", "/glosario-clinico/", "Encuadre, transferencia, apego…"),
@@ -2866,6 +2867,14 @@ def pagina_explorar():
 </div></div></section>'''
 
 
+def _cult_territorio(tid):
+    obras = [o for o in CULTURA if tid in o.get("terr", [])][:3] if "CULTURA" in globals() else []
+    if not obras:
+        return ""
+    return (f'<section class="seccion"><div class="contenedor"><h2>Para verlo en la <em>cultura</em></h2><div class="cult-lista cult-lista--3">'
+            f'{"".join(cult_tarjeta(o) for o in obras)}</div><p><a class="enlace-flecha" href="/en-la-cultura/">Ver todas las obras {{{{icono_flecha}}}}</a></p></div></section>')
+
+
 def pagina_territorio(t, nombres):
     arts, labs = _items_territorio(t["id"])
     rmap = {r["clave"]: r for r in RUTAS}
@@ -2884,6 +2893,7 @@ def pagina_territorio(t, nombres):
 {f'<h2 style="margin-top:2.5rem">Rutas de aprendizaje</h2><ol class="recorrido__pasos">{rutas}</ol>' if rutas else ""}
 {f'<h2 style="margin-top:2.5rem">Laboratorios para practicar</h2><ul class="terr-labs">{labs_html}</ul>' if labs_html else ""}
 </div></section>
+{_cult_territorio(t["id"])}
 <section class="seccion seccion--suave"><div class="contenedor">
 <h2>Artículos de este territorio <small>({len(arts)})</small></h2>
 <div class="articulos">{"".join(tarjetas)}</div>
@@ -3206,6 +3216,7 @@ def cz_ficha(e):
 {f'<p><strong>Conceptos:</strong> {esc(", ".join(e.get("conceptos", [])))}.</p>' if e.get("conceptos") else ""}
 {f'<h2>Artículos relacionados</h2><ul>{_cz_articulos(e.get("articulos", []))}</ul>' if _cz_articulos(e.get("articulos", [])) else ""}
 {f'<p><strong>Autores:</strong> {autores}</p>' if autores else ""}
+{bloque_cultura(f"{CZ_RUTA}{e['id']}/")}
 <h2>Referencias</h2>{_cz_refs_html(e.get("refs", []))}
 <p><a class="enlace-flecha" href="{CZ_RUTA}">Volver al atlas {{{{icono_flecha}}}}</a></p>
 </div></div></div></section>'''
@@ -3226,6 +3237,7 @@ def cz_fenomeno(f):
 <h2>Qué tan sólido es lo que sabemos</h2><ul class="cz-ev">{_cz_evidencia(f.get("evidencia", []))}</ul>
 {f'<p><strong>Conceptos para profundizar:</strong> {esc(", ".join(f.get("conceptos", [])))}.</p>' if f.get("conceptos") else ""}
 {f'<h2>Para seguir leyendo</h2><ul>{_cz_articulos(f.get("articulos", []))}</ul>' if _cz_articulos(f.get("articulos", [])) else ""}
+{bloque_cultura(f"{CZ_RUTA}fenomenos/{f['id']}/")}
 <h2>Referencias</h2>{_cz_refs_html(f.get("refs", []))}
 <p><a class="enlace-flecha" href="{CZ_RUTA}#comprender">Otras preguntas {{{{icono_flecha}}}}</a></p>
 </div></div></div></section>'''
@@ -3277,6 +3289,106 @@ def cz_construir(mapa, nombres):
         escribir(r, pagina(meta, reemplazos(portada(meta) + cz_fenomeno(f) + f'<section class="seccion"><div class="contenedor contenedor--texto">{faq_html(meta_faq, "Preguntas frecuentes")}</div></section>', r), r))
         mapa.append((r, 0.6, "yearly"))
         nombres[r] = f["titulo"]
+
+
+# --------------------------------------------------------------------------- «En la cultura»: películas, series, libros y música vinculados a los contenidos
+CULT_TIPOS = [("película", "Cine"), ("serie", "Series"), ("documental", "Documentales"), ("libro", "Libros"), ("canción", "Música"), ("disco", "Música"),
+              ("historieta", "Historieta"), ("teatro", "Teatro"), ("pintura", "Pintura")]
+CULT_ICONO = {"película": "🎬", "serie": "📺", "documental": "🎥", "libro": "📖", "canción": "🎵", "disco": "🎵", "historieta": "💬", "teatro": "🎭", "pintura": "🎨"}
+
+
+def _cult_urls_validas():
+    urls = {a["ruta"] for a in ARTICULOS if a["publicado"]} | {l["ruta"] for l in LABORATORIOS}
+    for f in (CONTENIDO / "paginas").glob("*.html"):
+        try:
+            urls.add(leer_pagina(f)[0]["ruta"])
+        except Exception:
+            pass
+    if CZ:
+        urls |= {f'{CZ_RUTA}{e["id"]}/' for e in CZ["est"]} | {f'{CZ_RUTA}fenomenos/{f["id"]}/' for f in CZ["fen"]} | {CZ_RUTA}
+    return urls
+
+
+def _cult_cargar():
+    f = CONTENIDO / "cultura.json"
+    if not f.exists():
+        return [], {}
+    obras = json.loads(f.read_text(encoding="utf-8"))
+    validas = _cult_urls_validas()
+    por_ruta = {}
+    art_terr = {a["ruta"]: a.get("territorios", []) for a in ARTICULOS}
+    lab_terr = {l["ruta"]: territorios_lab(l) for l in LABORATORIOS}
+    for o in obras:
+        malas = [u for u in o.get("temas", []) if u not in validas]
+        if malas:
+            print(f"  aviso cultura: {o['id']} enlaza a URL inexistente: {', '.join(malas)}")
+        o["temas"] = [u for u in o.get("temas", []) if u in validas]
+        o["terr"] = sorted({t for u in o["temas"] for t in art_terr.get(u, []) + lab_terr.get(u, [])})
+        for u in o["temas"]:
+            por_ruta.setdefault(u, []).append(o)
+    return obras, por_ruta
+
+
+CULTURA, CULTURA_POR_RUTA = _cult_cargar()
+
+
+def _cult_titulo(o):
+    return f'<em>{esc(o["titulo"])}</em>' if o["tipo"] not in ("canción",) else f'«{esc(o["titulo"])}»'
+
+
+def cult_tarjeta(o, nombres=None, completa=False):
+    extra = ""
+    if o.get("mirada"):
+        extra += f'<p class="cult-mirada"><strong>Mirada crítica:</strong> {inline_md(o["mirada"])}</p>'
+    if o.get("aviso"):
+        extra += f'<p class="cult-aviso"><strong>Aviso:</strong> {esc(o["aviso"])}</p>'
+    temas = ""
+    if completa and nombres is not None:
+        ts = [f'<a href="{u}">{esc(nombres.get(u, u))}</a>' for u in o["temas"][:4]]
+        temas = f'<p class="cult-temas">Para pensarlo con: {" · ".join(ts)}</p>' if ts else ""
+    orig = f' <span class="cult-orig">({esc(o["original"])})</span>' if o.get("original") else ""
+    return (f'<article class="cult-tarjeta" data-tipo="{esc(o["tipo"])}" data-terr="{" ".join(o.get("terr", []))}">'
+            f'<p class="cult-tipo"><span aria-hidden="true">{CULT_ICONO.get(o["tipo"], "•")}</span> {esc(o["tipo"].capitalize())} · {esc(str(o.get("anio", "")))} · {esc(o.get("pais", ""))}</p>'
+            f'<h3>{_cult_titulo(o)}{orig}</h3><p class="cult-autor">{esc(o.get("autor", ""))}</p><p>{inline_md(o["nota"])}</p>{extra}{temas}</article>')
+
+
+def bloque_cultura(ruta, n=4):
+    obras = CULTURA_POR_RUTA.get(ruta, [])
+    if not obras:
+        return ""
+    # Variedad de tipos primero, después el resto.
+    vistos, orden = set(), []
+    for o in obras:
+        if o["tipo"] not in vistos:
+            orden.append(o); vistos.add(o["tipo"])
+    orden += [o for o in obras if o not in orden]
+    return (f'<aside class="cult-caja" aria-label="Para verlo en la cultura"><p class="cult-caja__t">Para verlo en la cultura</p>'
+            f'<div class="cult-lista">{"".join(cult_tarjeta(o) for o in orden[:n])}</div>'
+            f'<p class="cult-mas"><a href="/en-la-cultura/">Más películas, series, libros y música {{{{icono_flecha}}}}</a></p></aside>')
+
+
+def pagina_cultura(nombres):
+    tipos = []
+    for t, n in CULT_TIPOS:
+        if any(o["tipo"] == t for o in CULTURA) and n not in [x[1] for x in tipos]:
+            tipos.append((t, n))
+    grupo = {}
+    for t, n in CULT_TIPOS:
+        grupo.setdefault(n, []).append(t)
+    chips_t = '<button type="button" data-cult-tipo="" aria-pressed="true">Todo</button>' + "".join(
+        f'<button type="button" data-cult-tipo="{" ".join(grupo[n])}" aria-pressed="false">{esc(n)}</button>' for _, n in tipos)
+    chips_r = '<button type="button" data-cult-terr="" aria-pressed="true">Todos los temas</button>' + "".join(
+        f'<button type="button" data-cult-terr="{t["id"]}" aria-pressed="false">{esc(t["nombre"])}</button>' for t in TERRITORIOS)
+    obras = sorted(CULTURA, key=lambda o: (o["titulo"].lower()))
+    return f'''<section class="seccion" style="padding-top:0"><div class="contenedor contenedor--texto"><div class="prosa">
+<p>Lo que leemos sobre la mente se entiende de otra manera cuando lo vemos en una película, lo escuchamos en una canción o lo encontramos en una novela. Esta es una selección de obras para pensar con lo que trabajamos en el sitio: la memoria, el miedo, el duelo, los vínculos, la sombra, el sentido.</p>
+<p>No son ilustraciones clínicas ni recomendaciones terapéuticas: el arte no diagnostica y muchas veces exagera o se equivoca. Cuando una obra transmite una idea errónea o estigmatizante, lo señalo en la <strong>mirada crítica</strong>; cuando trata temas sensibles, hay un <strong>aviso</strong>. Si algo te moviliza, hablalo con alguien de confianza.</p>
+</div></div></section>
+<section class="seccion" style="padding-top:0"><div class="contenedor">
+<div class="cult-filtros" data-cult-filtros><div role="group" aria-label="Tipo de obra">{chips_t}</div><div role="group" aria-label="Tema">{chips_r}</div>
+<p class="cult-cuenta" aria-live="polite" data-cult-cuenta>{len(obras)} obras</p></div>
+<div class="cult-grilla" data-cult-grilla>{"".join(cult_tarjeta(o, nombres, completa=True) for o in obras)}</div>
+</div></section>'''
 
 
 def cz_de_articulo(slug_art):
@@ -3373,7 +3485,7 @@ def render_articulo(a):
     if caja_labs:
         i_corte = cuerpo_md.find('<h2 id="para-seguir-leyendo">')
         cuerpo_md = cuerpo_md + caja_labs if i_corte < 0 else cuerpo_md[:i_corte] + caja_labs + cuerpo_md[i_corte:]
-    caja_ubicar = bloque_ubicar_articulo(a["archivo"][:-3])
+    caja_ubicar = bloque_ubicar_articulo(a["archivo"][:-3]) + bloque_cultura(a["ruta"])
     if caja_ubicar:
         i_corte = cuerpo_md.find('<h2 id="para-seguir-leyendo">')
         cuerpo_md = cuerpo_md + caja_ubicar if i_corte < 0 else cuerpo_md[:i_corte] + caja_ubicar + cuerpo_md[i_corte:]
@@ -3581,6 +3693,9 @@ def construir():
         og_pag = f'og/pagina-{ruta.strip("/").replace("/", "-")}.jpg'
         if "og" not in meta and (RAIZ / "assets/img" / og_pag).exists():
             meta["og"] = og_pag
+        cult = bloque_cultura(ruta)
+        if cult:
+            cuerpo += f'<section class="seccion"><div class="contenedor contenedor--texto">{cult}</div></section>'
         if meta.get("articulos"):
             cuerpo += leer_mas(meta["articulos"])
         if ruta in MOTIVOS_HUB:
@@ -3626,6 +3741,20 @@ def construir():
 
     # Atlas del cerebro y la mente.
     cz_construir(mapa, nombres)
+
+    # En la cultura: obras vinculadas a los contenidos.
+    if CULTURA:
+        ruta = "/en-la-cultura/"
+        meta = {"titulo": "Psicología en el cine, las series, los libros y la música",
+                "descripcion": "Películas, series, documentales, libros y canciones para pensar la memoria, el miedo, el duelo, los vínculos y el sentido, con mirada crítica.",
+                "migas": [("En la cultura", ruta)], "tipo_pagina": "CollectionPage", "antetitulo": "En la cultura",
+                "h1": "Para verlo en la <em>cultura</em>", "bajada": "Películas, series, libros y música para articular lo que leés y practicás en el sitio con lo que ya viste, escuchaste o te falta descubrir.",
+                "schema_extra": [{"@type": "ItemList", "name": "Obras para pensar la psicología", "numberOfItems": len(CULTURA),
+                                  "itemListElement": [{"@type": "ListItem", "position": i + 1, "item": {"@type": "CreativeWork", "name": o["titulo"], "creator": o.get("autor", ""), "dateCreated": str(o.get("anio", ""))}}
+                                                      for i, o in enumerate(sorted(CULTURA, key=lambda o: o["titulo"].lower())[:100])]}]}
+        escribir(ruta, pagina(meta, reemplazos(portada(meta) + pagina_cultura(nombres), ruta), ruta))
+        mapa.append((ruta, 0.7, "monthly"))
+        nombres[ruta] = "En la cultura"
 
     # Explorar: mandala de territorios y una página por territorio.
     if TERRITORIOS:
