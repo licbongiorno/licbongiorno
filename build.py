@@ -3364,7 +3364,7 @@ def bloque_cultura(ruta, n=4):
     orden += [o for o in obras if o not in orden]
     return (f'<aside class="cult-caja" aria-label="Para verlo en la cultura"><p class="cult-caja__t">Para verlo en la cultura</p>'
             f'<div class="cult-lista">{"".join(cult_tarjeta(o) for o in orden[:n])}</div>'
-            f'<p class="cult-mas"><a href="/en-la-cultura/">Más películas, series, libros y música {{{{icono_flecha}}}}</a></p></aside>')
+            f'<p class="cult-mas"><a class="enlace-flecha" href="/en-la-cultura/">Más películas, series, libros y música {{{{icono_flecha}}}}</a></p></aside>')
 
 
 def pagina_cultura(nombres):
