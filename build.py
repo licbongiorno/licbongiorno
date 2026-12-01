@@ -583,6 +583,7 @@ NAV = [
         ("El mapa de lo que me habita", "/el-mapa-de-lo-que-me-habita/", "Un recorrido para pensarte en nueve estaciones"),
         ("Mapa de laboratorios", "/mapa-de-laboratorios/", "Todos los laboratorios por enfoque y por tema"),
         ("Práctica del día", "/practica-del-dia/", "Un ejercicio breve para hoy"),
+        ("Mi recorrido", "/mi-recorrido/", "Tus guardados, tu avance y tu diario privado"),
     ]),
 ]
 
@@ -3846,6 +3847,30 @@ def construir():
 
     # Atlas del cerebro y la mente.
     cz_construir(mapa, nombres)
+
+    # Mi recorrido (todo en el navegador de cada persona).
+    ruta = "/mi-recorrido/"
+    datos_rutas = json.dumps([{"u": f'/rutas/{r["clave"]}/', "t": r["titulo"], "p": [x[0] for x in r["pasos"]]} for r in RUTAS], ensure_ascii=False).replace("</", "<\\/")
+    meta = {"titulo": "Mi recorrido: guardados, avance y diario privado",
+            "descripcion": "Tus artículos y laboratorios guardados, lo que leíste, el avance en las rutas y un diario privado. Todo queda solo en tu dispositivo.",
+            "migas": [("Mi recorrido", ruta)], "tipo_pagina": "WebPage", "antetitulo": "Tu espacio", "h1": "Mi <em>recorrido</em>",
+            "bajada": "Lo que guardaste, lo que leíste y lo que vas escribiendo. Sin cuentas ni registros: queda solo en este dispositivo."}
+    cuerpo_mr = f'''<section class="seccion" style="padding-top:0"><div class="contenedor contenedor--texto mr" data-mi-recorrido>
+<p class="cz-aviso">Privacidad: todo lo de esta página se guarda en el almacenamiento local de tu navegador. No se envía a ningún servidor, no lo veo yo ni nadie más, y se pierde si borrás los datos del navegador o usás otro dispositivo.</p>
+<h2>Guardados</h2><div data-mr-guardados></div>
+<h2>Rutas en curso</h2><div data-mr-rutas></div>
+<h2>Leídos recientemente</h2><div data-mr-leidos></div>
+<h2 id="diario">Diario privado</h2>
+<p>Un lugar para anotar lo que te quedó de una lectura, de una práctica o del día. Escribí con libertad: nadie más lo va a leer.</p>
+<form data-mr-form class="mr-form"><label class="visualmente-oculto" for="mr-texto">Nueva entrada</label><textarea id="mr-texto" rows="5" placeholder="Hoy noté que…"></textarea><button type="submit" class="boton">Guardar entrada</button></form>
+<div data-mr-entradas></div>
+<p class="mr-acciones"><button type="button" class="boton boton--secundario" data-mr-exportar>Descargar mi diario (.txt)</button> <button type="button" class="boton boton--secundario" data-mr-borrar-todo>Borrar todo</button></p>
+<script type="application/json" data-mr-rutas-datos>{datos_rutas}</script>
+<noscript><p>Esta página necesita JavaScript para mostrar lo que guardaste en tu dispositivo.</p></noscript>
+</div></section>'''
+    escribir(ruta, pagina(meta, reemplazos(portada(meta) + cuerpo_mr, ruta), ruta))
+    mapa.append((ruta, 0.3, "yearly"))
+    nombres[ruta] = "Mi recorrido"
 
     # Práctica del día.
     if PRACTICAS:

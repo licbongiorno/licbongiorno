@@ -1851,3 +1851,19 @@ a.lab-filtro { display: inline-flex; align-items: center; text-decoration: none;
 .practica__origen, .practica__pie { font-size: .88rem; color: var(--texto-2); margin: .6rem 0 0; }
 .practicas-grilla { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(18rem, 1fr)); margin-bottom: 2rem; }
 .practica--chica { border-left-width: 3px; padding: 1rem 1.1rem; } .practica--chica h3 { font-size: 1.1rem; }
+
+/* Mi recorrido */
+.guardar { font: inherit; font-size: .85rem; margin-top: 1rem; padding: .4rem .9rem; border-radius: 999px; border: 1px solid var(--linea); background: var(--papel); color: var(--texto); cursor: pointer; }
+.guardar[aria-pressed="true"] { background: var(--terracota-suave); border-color: var(--terracota); }
+.guardar-ver { font-size: .85rem; margin-left: .8rem; }
+.mr h2 { margin-top: 2rem; }
+.mr-lista { list-style: none; padding: 0; } .mr-lista li { padding: .5rem 0; border-bottom: 1px solid var(--linea); display: flex; flex-wrap: wrap; gap: .3rem .6rem; align-items: center; }
+.mr-lista small { color: var(--texto-2); }
+.mr-quitar { border: 0; background: none; color: var(--texto-2); font-size: 1.2rem; cursor: pointer; margin-left: auto; }
+.mr-barra { flex: 1 1 8rem; max-width: 12rem; height: .5rem; border-radius: 999px; background: var(--arena); overflow: hidden; } .mr-barra span { display: block; height: 100%; background: var(--salvia); }
+.mr-vacio { color: var(--texto-2); }
+.mr-form { display: grid; gap: .6rem; margin: 1rem 0; } .mr-form textarea { font: inherit; padding: .8rem; border-radius: 12px; border: 1px solid var(--linea); background: var(--papel); color: var(--texto); }
+.mr-form .boton { justify-self: start; }
+.mr-entrada { background: var(--papel); border: 1px solid var(--linea); border-radius: 12px; padding: .8rem 1rem; margin: .6rem 0; }
+.mr-fecha { display: flex; font-size: .8rem; color: var(--texto-2); margin: 0 0 .3rem; }
+.mr-acciones { margin-top: 1.5rem; display: flex; flex-wrap: wrap; gap: .5rem; }
