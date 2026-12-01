@@ -67,7 +67,7 @@ Se puede aprender, practicar y mejorar habilidades concretas, y el cerebro cambi
 
 ## Para seguir leyendo
 
-- Beyerstein, B. L. (1999). Whence cometh the myth that we only use 10% of our brains? En S. Della Sala (ed.), *Mind Myths: Exploring Popular Assumptions About the Mind and Brain*. Wiley.
+- Beyerstein, B. L. (1999). Whence cometh the myth that we only use 10% of our brains? En S. Della Sala (ed.), *Mind Myths: Exploring Popular Assumptions About the Mind and Brain* (pp. 3-24). Wiley.
 - Herculano-Houzel, S. (2002). Do you know your brain? A survey on public neuroscience literacy at the closing of the decade of the brain. *The Neuroscientist*, 8(2), 98–110.
 - Kolb, B. y Whishaw, I. Q. (2021). *Fundamentals of Human Neuropsychology* (8.ª ed.). Worth.
 - Kandel, E. R., Koester, J. D., Mack, S. H. y Siegelbaum, S. A. (eds.) (2021). *Principles of Neural Science* (6.ª ed.). McGraw-Hill.

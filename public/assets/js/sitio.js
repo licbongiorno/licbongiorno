@@ -1010,7 +1010,16 @@
   }
   function verVista(id) {
     cz.querySelectorAll("[data-cz-vista]").forEach(function (b) { b.setAttribute("aria-selected", b.getAttribute("data-cz-vista") === id ? "true" : "false"); });
-    cz.querySelectorAll("[data-cz-panel]").forEach(function (p) { p.hidden = p.getAttribute("data-cz-panel") !== id; });
+    cz.querySelectorAll("[data-cz-panel]").forEach(function (p) {
+      var activo = p.getAttribute("data-cz-panel") === id;
+      p.hidden = !activo;
+      var src = activo && p.getAttribute("data-cz-src");
+      if (src) {
+        p.removeAttribute("data-cz-src");
+        fetch(src).then(function (r) { return r.text(); }).then(function (h) { p.innerHTML = h; aplicar(); if (etq && !etq.checked) cz.classList.add("sin-etq"); })
+          .catch(function () { p.innerHTML = '<p class="cz-aviso">No se pudo cargar esta vista.</p>'; p.setAttribute("data-cz-src", src); });
+      }
+    });
     zoom(0);
     if (id === "3d") abrir3d();
   }
@@ -1019,7 +1028,8 @@
     var act = vistaActual(), mejor = act, max = -1, actN = 0;
     cz.querySelectorAll("[data-cz-panel]").forEach(function (p) {
       if (p.getAttribute("data-cz-panel") === "3d") return;
-      var n = 0; ids.forEach(function (id) { if (p.querySelector('.cz-reg[data-id="' + id + '"]')) n++; });
+      var vid = p.getAttribute("data-cz-panel");
+      var n = 0; ids.forEach(function (id) { if (D && D.E[id] && D.E[id].v.indexOf(vid) > -1) n++; });
       if (p.getAttribute("data-cz-panel") === act) actN = n;
       if (n > max) { max = n; mejor = p.getAttribute("data-cz-panel"); }
     });
