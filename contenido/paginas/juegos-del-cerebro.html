@@ -1,0 +1,82 @@
+<!--{
+  "ruta": "/juegos-del-cerebro/",
+  "titulo": "Juegos del cerebro: ubicación, reflejos, memoria y homúnculo",
+  "descripcion": "Juegos para aprender sobre el cerebro: ubicar lóbulos y áreas, medir tu tiempo de reacción y tu memoria de trabajo, y conocer el homúnculo de la corteza.",
+  "prioridad": 0.6,
+  "migas": [["Recursos", "/recursos/"], ["Laboratorios", "/laboratorios/"], ["Juegos del cerebro", "/juegos-del-cerebro/"]],
+  "antetitulo": "Juego",
+  "h1": "Juegos del <em>cerebro</em>",
+  "bajada": "Cuatro experiencias breves para aprender jugando: dónde está cada región, cuánto tardás en reaccionar, cuánto entra en tu memoria de trabajo y por qué tus labios ocupan más corteza que tu espalda.",
+  "respuesta": "Los juegos del cerebro proponen ubicar lóbulos y áreas en un dibujo, medir el tiempo de reacción y la amplitud de la memoria de trabajo, y conocer el homúnculo de la corteza motora y sensorial. Son actividades educativas: no miden nada clínico ni sirven para diagnosticar.",
+  "scripts": ["juegos-cerebro.js"],
+  "wa_tema": "los juegos del cerebro",
+  "articulos": ["la-memoria", "neuropsicologia", "phineas-gage"]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor contenedor--texto">
+    <div class="prosa">
+      <p>Jugar también es una forma seria de aprender. Estos cuatro juegos te invitan a mirar el cerebro desde afuera, con el dibujo del <a href="/atlas/cerebro-y-mente/">Atlas</a>, y desde adentro, con lo que pasa cuando reaccionás o recordás. Nada de lo que hagas se guarda. Y ningún resultado dice algo sobre tu inteligencia o tu salud: son experimentos caseros, con todas sus limitaciones.</p>
+    </div>
+
+    <article class="il-bloque" id="arma">
+      <h2>1. Armá el cerebro</h2>
+      <p>Te voy a pedir una región: tocala en el dibujo del hemisferio izquierdo. También podés recorrer las regiones con la tecla Tab y elegir con Enter.</p>
+      <div class="il-caja cz-mini jg-arma" data-juego-arma data-src="/atlas/cerebro-y-mente/vistas/lateral-izquierda.txt">
+        <p class="jg-preg" data-arma-preg aria-live="polite">Cargando el dibujo…</p>
+        <div data-arma-lienzo></div>
+        <p class="il-salida" data-arma-res aria-live="polite"></p>
+      </div>
+      <details class="il-porque"><summary>Para tener en cuenta</summary><p>Los límites entre lóbulos se trazan a partir de surcos y convenciones anatómicas: en el cerebro real no hay líneas pintadas, y la ubicación exacta de áreas como Broca o la corteza auditiva varía de persona a persona. Las funciones, además, dependen de redes: saber dónde está una región es solo el primer paso.</p></details>
+    </article>
+
+    <article class="il-bloque" id="homunculo">
+      <h2>2. El homúnculo: tu cuerpo según la corteza</h2>
+      <p>En la década de 1930, el neurocirujano Wilder Penfield estimuló con suaves corrientes eléctricas la corteza de pacientes despiertos durante operaciones de epilepsia. Al estimular la franja <a href="/atlas/cerebro-y-mente/motora-primaria/">motora primaria</a>, se movía una parte del cuerpo; en la <a href="/atlas/cerebro-y-mente/somatosensorial-primaria/">somatosensorial</a>, la persona sentía un hormigueo en algún lugar. Así descubrió que el cuerpo está «mapeado» en orden a lo largo de esas franjas, de los pies (arriba y adentro) a la cara y la lengua (abajo y afuera).</p>
+      <p>Lo sorprendente es la proporción: las manos, los labios y la lengua ocupan mucha más corteza que la espalda o las piernas, porque necesitan mucha más precisión. Si se dibuja un cuerpo con esas proporciones aparece el famoso <em>homúnculo</em>, de manos y labios enormes.</p>
+      <div class="il-caja">
+        <ol class="jg-homunculo" aria-label="Orden aproximado del cuerpo en la corteza motora, de arriba hacia abajo, con su representación relativa">
+          <li style="--w:14%">Dedos del pie</li><li style="--w:16%">Pierna</li><li style="--w:14%">Cadera y tronco</li><li style="--w:18%">Hombro y brazo</li>
+          <li style="--w:40%">Mano</li><li style="--w:78%">Dedos</li><li style="--w:50%">Pulgar</li><li style="--w:18%">Cuello y frente</li>
+          <li style="--w:40%">Cara</li><li style="--w:72%">Labios</li><li style="--w:30%">Mandíbula</li><li style="--w:56%">Lengua</li><li style="--w:22%">Deglución</li>
+        </ol>
+        <p class="il-ayuda">Las barras son una representación aproximada y cualitativa, no medidas exactas. El mapa real varía entre personas y cambia con la práctica.</p>
+      </div>
+      <h3>Experimento casero: dos puntos</h3>
+      <p>Pedile a alguien que, con los ojos de vos cerrados, toque tu piel con las dos puntas de un clip abierto (o dos escarbadientes), a veces con una punta y a veces con las dos, separándolas de a poco. En la yema de los dedos vas a distinguir dos puntos aunque estén a pocos milímetros; en la espalda pueden estar a varios centímetros y sentirse como uno solo. Esa diferencia refleja, en parte, cuánta piel le toca a cada neurona y cuánta corteza se dedica a cada zona.</p>
+      <details class="il-porque"><summary>Un matiz</summary><p>El homúnculo es un mapa simplificado. Investigaciones más recientes muestran que la corteza motora no es una lista ordenada de músculos sino un mapa de acciones que se superponen, con zonas que coordinan movimientos complejos. Y el mapa cambia: los músicos o las personas que perdieron una extremidad muestran reorganizaciones, un ejemplo de <a href="/recursos/neuromito-el-cerebro-madura-a-los-25/">plasticidad a lo largo de la vida</a>.</p></details>
+    </article>
+
+    <article class="il-bloque" id="reaccion">
+      <h2>3. Tiempo de reacción</h2>
+      <p>Tocá el recuadro y esperá: cuando se ponga verde, tocalo lo más rápido que puedas. Son cinco intentos.</p>
+      <div class="il-caja" data-juego-reaccion>
+        <div class="jr-zona" tabindex="0" role="button" data-tr-zona></div>
+        <p class="il-salida" data-tr-res aria-live="polite"></p>
+      </div>
+      <details class="il-porque"><summary>¿Qué estás midiendo?</summary><p>Entre que la pantalla cambia y tu dedo se mueve, la señal tiene que llegar del ojo al <a href="/atlas/cerebro-y-mente/talamo/">tálamo</a> y a la <a href="/atlas/cerebro-y-mente/v1/">corteza visual</a>, pasar por áreas que deciden responder, llegar a la <a href="/atlas/cerebro-y-mente/motora-primaria/">corteza motora</a>, bajar por la <a href="/atlas/cerebro-y-mente/medula-espinal/">médula</a> y los nervios hasta los músculos. Todo en un cuarto de segundo, más o menos. Los primeros estudios de tiempos de reacción, en el siglo XIX, fueron parte del nacimiento de la psicología experimental.</p></details>
+    </article>
+
+    <article class="il-bloque" id="memoria">
+      <h2>4. ¿Cuánto entra en tu memoria de trabajo?</h2>
+      <p>Vas a ver dígitos de a uno. Cuando terminen, escribí la secuencia. Si acertás, la siguiente tiene un dígito más; con dos errores seguidos, termina.</p>
+      <div class="il-caja jg-mt" data-juego-memoria>
+        <p class="jg-mt-pant" data-mt-pant aria-live="polite">Listo para empezar</p>
+        <form data-mt-form hidden><label>Secuencia: <input type="text" inputmode="numeric" autocomplete="off"></label> <button type="submit" class="boton">Comprobar</button></form>
+        <div class="il-controles"><button type="button" class="boton boton--secundario" data-mt-empezar>Empezar</button></div>
+        <p class="il-salida" data-mt-res aria-live="polite"></p>
+      </div>
+      <details class="il-porque"><summary>¿Qué es la memoria de trabajo?</summary><p>Es la capacidad de mantener y manipular información durante unos segundos, como un número de teléfono mientras lo marcás. George Miller propuso en 1956 el célebre «siete, más o menos dos»; investigaciones posteriores, como las de Nelson Cowan, sugieren que el límite real ronda los cuatro «bloques» de información cuando no podemos repetirla ni agruparla. En la memoria de trabajo participan, entre otras, la <a href="/atlas/cerebro-y-mente/cpf-dorsolateral/">corteza prefrontal dorsolateral</a> y la <a href="/atlas/cerebro-y-mente/parietal-posterior/">parietal posterior</a>. Si te interesa, seguí con <a href="/recursos/la-memoria/">la memoria</a>.</p></details>
+    </article>
+
+    <div class="prosa">
+      <h2>Fuentes</h2>
+      <ul>
+        <li>Penfield, W. y Boldrey, E. (1937). Somatic motor and sensory representation in the cerebral cortex of man as studied by electrical stimulation. <em>Brain</em>, 60(4), 389–443.</li>
+        <li>Weinstein, S. (1968). Intensive and extensive aspects of tactile sensitivity as a function of body part, sex and laterality. En D. R. Kenshalo (ed.), <em>The Skin Senses</em>. Charles C. Thomas.</li>
+        <li>Miller, G. A. (1956). The magical number seven, plus or minus two. <em>Psychological Review</em>, 63(2), 81–97.</li>
+        <li>Cowan, N. (2001). The magical number 4 in short-term memory. <em>Behavioral and Brain Sciences</em>, 24(1), 87–114.</li>
+        <li>Baddeley, A. (2000). The episodic buffer: a new component of working memory? <em>Trends in Cognitive Sciences</em>, 4(11), 417–423.</li>
+      </ul>
+    </div>
+  </div>
+</section>

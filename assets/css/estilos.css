@@ -1747,3 +1747,57 @@ a.lab-filtro { display: inline-flex; align-items: center; text-decoration: none;
 .il-ayuda { font-size: .9rem; color: var(--texto-2); margin: 0; text-align: center; }
 .il-colores { display: flex; flex-wrap: wrap; gap: .5rem; justify-content: center; }
 .il-colores button { font: inherit; padding: .5rem 1rem; border-radius: 999px; border: 2px solid var(--c); background: var(--papel); color: var(--tinta); cursor: pointer; min-width: 6rem; }
+
+/* Sinapsis animada */
+.sn { margin: 1.5rem 0 2rem; background: var(--papel); border: 1px solid var(--linea); border-radius: 16px; padding: 1rem; }
+.sn-svg { width: 100%; height: auto; display: block; }
+.sn-pre { fill: #E7D3C1; stroke: var(--piedra-oscura); stroke-width: 1.2; }
+.sn-post { fill: #DCE3D0; stroke: var(--piedra-oscura); stroke-width: 1.2; }
+.sn-txt { font-size: 13px; fill: var(--tinta); text-anchor: middle; font-family: var(--f-serif); }
+.sn-txt--chico { font-size: 10.5px; fill: var(--piedra-oscura); font-style: italic; }
+.sn-ves { fill: #F6EDE2; stroke: #B48B6E; stroke-width: 1.4; transition: transform .5s ease; transform-box: fill-box; transform-origin: center; }
+.sn-ves.fusion { transform: translateY(36px) scale(.7); }
+.sn-nt { fill: #E08E4F; }
+.sn-rec path { fill: #8E7FA8; stroke: #5d4f75; stroke-width: 1; transition: fill .2s; }
+.sn-rec.activo path { fill: #E08E4F; }
+.sn-rec.bloq path { fill: #9a9a9a; }
+.sn-rec.bloq::after { content: ""; }
+.sn-trans { fill: #6F8AA3; } .sn-trans.bloq { fill: #b9b9b9; stroke: #B5524A; stroke-width: 2; }
+.sn-controles { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin-top: .6rem; }
+.sn-controles span { display: flex; flex-wrap: wrap; gap: .35rem; }
+.sn-controles [data-sn-modo] { font: inherit; font-size: .85rem; padding: .35rem .75rem; border-radius: 999px; border: 1px solid var(--linea); background: var(--beige); color: var(--texto); cursor: pointer; }
+.sn-controles [data-sn-modo][aria-pressed="true"] { background: var(--accion); color: var(--beige); border-color: var(--accion); }
+.sn figcaption { margin-top: .6rem; font-size: .95rem; }
+/* Atlas: comparar */
+.cz-comp { display: grid; gap: .5rem; }
+.cz-comp label { display: flex; gap: .5rem; align-items: center; }
+.cz-comp select { font: inherit; font-size: .9rem; padding: .35rem .5rem; border-radius: 10px; border: 1px solid var(--linea); background: var(--papel); color: var(--texto); width: 100%; }
+.cz-comp span, .cz-comp-ley span { flex: none; display: inline-block; width: .9rem; height: .9rem; border-radius: 50%; background: var(--c); vertical-align: -2px; }
+.cz-comp-ley { font-size: .9rem; margin: .7rem 0; }
+.cz-comp-cols { display: grid; grid-template-columns: 1fr 1fr; gap: .8rem; }
+.cz-comp-cols h3 { font-size: 1rem; margin: 0 0 .3rem; }
+.cz-comp-cols ul { list-style: none; padding: 0; margin: 0; display: grid; gap: .3rem; }
+.cz-comp-cols small { color: var(--texto-2); }
+/* Juegos del cerebro */
+.jg-preg { font-size: 1.05rem; margin: 0 0 .5rem; }
+.jg-arma .cz-svg { max-height: 420px; }
+.jg-homunculo { list-style: none; padding: 0; margin: 0; display: grid; gap: .3rem; }
+.jg-homunculo li { position: relative; padding: .2rem .5rem; font-size: .9rem; z-index: 0; }
+.jg-homunculo li::before { content: ""; position: absolute; inset: 0 auto 0 0; width: var(--w); background: var(--terracota-suave); border-radius: 6px; z-index: -1; }
+.jr-zona { display: grid; place-items: center; min-height: 11rem; border-radius: 14px; background: var(--arena); font-size: 1.25rem; font-family: var(--f-display); text-align: center; padding: 1rem; cursor: pointer; user-select: none; color: var(--tinta); }
+.jr-zona.espera { background: #C9705F; color: #fff; } .jr-zona.ya { background: #4F8A6F; color: #fff; } .jr-zona.temprano { background: var(--terracota-suave); }
+.jr-zona:focus-visible { outline: 3px solid var(--foco); outline-offset: 2px; }
+.jg-mt-pant { font-family: var(--f-display); font-size: clamp(2rem, 9vw, 3.5rem); text-align: center; min-height: 1.5em; margin: .3rem 0; }
+.jg-mt form { display: flex; flex-wrap: wrap; gap: .5rem; justify-content: center; align-items: center; }
+.jg-mt input { font: inherit; font-size: 1.3rem; letter-spacing: .2em; padding: .4rem .6rem; border-radius: 10px; border: 1px solid var(--linea); width: 10rem; background: var(--papel); color: var(--texto); }
+/* Atlas: modo docente (impresión) */
+.cz-imprimir { margin: 0 0 1rem; }
+@media print {
+  .barra-movil, .volver-arriba, .cz-imprimir, .pie, .portada__deco, .cz-recorridos, .cz-barra, .cz-capas, .cz-capas-sel, .cz-ayuda, .cz-leyenda, .cz-indice, [data-cz-ficha] .cz-cerrar, .cz-preguntas, .cz3d, .sn-controles { display: none !important; }
+  .cz-ficha { grid-template-columns: 1fr !important; gap: 1rem; }
+  .cz-ficha__fig { position: static !important; max-width: 70%; margin: 0 auto; }
+  .cz-mini { border: 0; } .cz-fen[hidden] { display: block !important; }
+  .seccion { padding: .5rem 0 !important; } a { color: #000; text-decoration: none; }
+  .cz-nivel { border: 1px solid #000; color: #000 !important; }
+  h2, h3 { break-after: avoid; } li, p { break-inside: avoid; }
+}

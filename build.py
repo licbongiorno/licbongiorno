@@ -847,6 +847,8 @@ LABORATORIOS = [
      "descripcion": "Qué es la interocepción, escaneo corporal guiado, contar latidos sin tomarse el pulso, registro de señales y emociones, mitos y verdades y plan de 7 días."},
     {"titulo": "Mito o verdad: el cerebro", "ruta": "/juego-mito-o-verdad-del-cerebro/", "tipo": "Juego",
      "descripcion": "Tres rondas de siete afirmaciones sobre neuromitos y datos reales del cerebro, con explicación y fuente en cada respuesta, y enlaces a la serie Neuromitos."},
+    {"titulo": "Juegos del cerebro", "ruta": "/juegos-del-cerebro/", "tipo": "Juego",
+     "descripcion": "Armá el cerebro ubicando lóbulos y áreas, el homúnculo y el experimento de los dos puntos, tiempo de reacción y memoria de trabajo."},
     {"titulo": "Laboratorio de Zhuangzi", "ruta": "/laboratorio-de-zhuangzi/", "tipo": "Zhuangzi",
      "descripcion": "El sueño de la mariposa como ejercicio de perspectivas, un quiz sobre lo que parece inútil y sostiene, «la alegría de los peces», un plan de 7 días y mitos y verdades."},
     {"titulo": "Laboratorio de pensamiento dialéctico", "ruta": "/laboratorio-de-pensamiento-dialectico/", "tipo": "Pensamiento dialéctico",
@@ -1064,6 +1066,7 @@ TEMAS_LAB = {
     "/ilusiones-visuales-y-cerebro/": "Aprendizaje y cambio",
     "/laboratorio-de-interocepcion/": "Cuerpo y respiración",
     "/juego-mito-o-verdad-del-cerebro/": "Aprendizaje y cambio",
+    "/juegos-del-cerebro/": "Aprendizaje y cambio",
     "/laboratorio-de-seneca/": "Filosofía en práctica", "/laboratorio-de-marco-aurelio/": "Filosofía en práctica",
     "/laboratorio-de-la-vida-que-no-es-breve/": "Filosofía en práctica",
     "/laboratorio-de-la-angustia/": "Filosofía en práctica", "/laboratorio-de-virtudes/": "Filosofía en práctica",
@@ -3120,7 +3123,7 @@ def cz_pagina_principal():
     <div class="cz-tabs" role="tablist" aria-label="Vistas anatómicas">{tabs}</div>
     <div class="cz-herr"><label class="cz-buscar"><span class="visualmente-oculto">Buscar una estructura</span><input type="search" list="cz-nombres" placeholder="Buscar: tálamo, ínsula…" data-cz-buscar></label><datalist id="cz-nombres">{nombres_dl}</datalist>
     <button type="button" data-cz-zoom="1" aria-label="Acercar">+</button><button type="button" data-cz-zoom="-1" aria-label="Alejar">−</button><button type="button" data-cz-zoom="0">Centrar</button>
-    <label><input type="checkbox" data-cz-etq checked> Etiquetas</label><button type="button" data-cz-quiz>Repasá</button><button type="button" data-cz-pc aria-label="Pantalla completa">⛶</button></div>
+    <label><input type="checkbox" data-cz-etq checked> Etiquetas</label><button type="button" data-cz-quiz>Repasá</button><button type="button" data-cz-comparar>Comparar</button><button type="button" data-cz-pc aria-label="Pantalla completa">⛶</button></div>
   </div>
   <div class="cz-capas" role="group" aria-label="Capas"><span>Capa:</span>{capas}</div>
   <label class="cz-capas-sel">Capa: <select data-cz-capa-sel><option value="">Ninguna</option>{"".join(f'<option value="{c["id"]}">{esc(c["nombre"])}</option>' for c in CZ["capas"])}</select></label>
@@ -3140,6 +3143,8 @@ def cz_pagina_principal():
 <ul class="cz-tarjetas">
 <li class="cz-tarjeta"><p class="antetitulo">Juego</p><h3><a href="/ilusiones-visuales-y-cerebro/">Ilusiones visuales</a></h3><p>Siete experimentos para tus propios ojos: el cerebro no fotografía, predice.</p></li>
 <li class="cz-tarjeta"><p class="antetitulo">Juego</p><h3><a href="/juego-mito-o-verdad-del-cerebro/">¿Mito o verdad?</a></h3><p>Tres rondas de afirmaciones sobre el cerebro, con la explicación de cada respuesta.</p></li>
+<li class="cz-tarjeta"><p class="antetitulo">Docentes</p><h3><a href="/atlas/cerebro-y-mente/docentes/">El Atlas en el aula</a></h3><p>Secuencias didácticas, fichas para imprimir y cuidados al trabajar estos temas.</p></li>
+<li class="cz-tarjeta"><p class="antetitulo">Juego</p><h3><a href="/juegos-del-cerebro/">Juegos del cerebro</a></h3><p>Armá el cerebro, el homúnculo, tu tiempo de reacción y tu memoria de trabajo.</p></li>
 <li class="cz-tarjeta"><p class="antetitulo">Laboratorio</p><h3><a href="/laboratorio-de-interocepcion/">Interocepción</a></h3><p>Percibir el cuerpo desde adentro: escaneo, latidos y señales que acompañan a las emociones.</p></li>
 <li class="cz-tarjeta"><p class="antetitulo">Serie · 6 artículos</p><h3><a href="/recursos/neuromito-usamos-el-10-por-ciento-del-cerebro/">Neuromitos</a></h3><p>El 10 %, los hemisferios, el cerebro reptiliano, la dopamina, los estilos de aprendizaje y los 25 años.</p></li>
 <li class="cz-tarjeta"><p class="antetitulo">Serie · 6 artículos</p><h3><a href="/recursos/phineas-gage/">Casos que cambiaron la neurociencia</a></h3><p>Phineas Gage, Tan, H. M., los pacientes de cerebro dividido, Clive Wearing y S. M.</p></li>
@@ -3154,7 +3159,11 @@ def cz_pagina_principal():
 <p>Más que zonas aisladas, el cerebro funciona en redes: conjuntos de regiones alejadas que se activan juntas. Estas seis son las más estudiadas con neuroimagen en reposo y en tareas.</p>
 <ul class="cz-tarjetas">{redes}</ul></div></section>
 <section class="seccion seccion--suave" id="neurotransmisores"><div class="contenedor contenedor--texto"><h2>Neurotransmisores y <em>neuromoduladores</em></h2>
-<p>Ninguna de estas sustancias es «la molécula de» una emoción. Cada una participa en muchos procesos según dónde actúa y sobre qué receptor.</p>{nts}</div></section>
+<p>Ninguna de estas sustancias es «la molécula de» una emoción. Cada una participa en muchos procesos según dónde actúa y sobre qué receptor.</p>
+<figure class="sn" data-sinapsis><div class="sn-controles"><button type="button" class="boton" data-sn-disparar>Disparar la señal</button>
+<span role="group" aria-label="Qué mostrar"><button type="button" data-sn-modo="normal">Normal</button><button type="button" data-sn-modo="isrs">Con un ISRS</button><button type="button" data-sn-modo="antag">Con un antagonista (cafeína)</button></span></div>
+<figcaption data-sn-info aria-live="polite"></figcaption><p class="cz-aviso">Esquema genérico con fines educativos: no muestra un neurotransmisor ni un fármaco en particular con precisión, y no reemplaza la indicación de un profesional.</p></figure>
+{nts}</div></section>
 <section class="seccion" id="desarrollo"><div class="contenedor"><h2>El cerebro a lo largo de la <em>vida</em></h2><ul class="cz-tarjetas">{des}</ul></div></section>
 <section class="seccion seccion--suave"><div class="contenedor contenedor--texto">
 <h2>Para seguir leyendo en el sitio</h2><ul class="cz-arts">{_cz_articulos(arts)}</ul>
@@ -3181,6 +3190,7 @@ def cz_ficha(e):
     return f'''<section class="seccion" style="padding-top:0"><div class="contenedor"><div class="cz-ficha">
 <div class="cz-ficha__fig">{figs or '<p class="cz-aviso">Esta estructura no aparece en los esquemas del encéfalo: es parte del sistema nervioso fuera del cráneo o está en la profundidad.</p>'}</div>
 <div class="cz-ficha__txt prosa">
+<p class="cz-imprimir"><button type="button" class="boton boton--secundario" data-imprimir>Imprimir o guardar en PDF</button> <a href="{CZ_RUTA}docentes/">Guía para docentes</a></p>
 <p><strong>Dónde está.</strong> {inline_md(e.get("ubicacion", ""))}</p>
 <h2>Qué funciones cumple</h2><ul>{lis(e.get("funciones", []))}</ul>
 <h2>Con qué se conecta</h2><ul>{lis(e.get("conexiones", []))}</ul>
@@ -3207,6 +3217,7 @@ def cz_fenomeno(f):
     return f'''<section class="seccion" style="padding-top:0"><div class="contenedor"><div class="cz-ficha">
 <div class="cz-ficha__fig"><figure class="cz-mini">{cz_svg(v, marcar=tuple(f["estructuras"]), interactivo=False)}<figcaption>{esc(v["nombre"])}: regiones que participan</figcaption></figure></div>
 <div class="cz-ficha__txt prosa">
+<p class="cz-imprimir"><button type="button" class="boton boton--secundario" data-imprimir>Imprimir o guardar en PDF</button> <a href="{CZ_RUTA}docentes/">Guía para docentes</a></p>
 <p>{inline_md(f["explicacion"])}</p>
 <h2>Qué procesos intervienen</h2><ul>{"".join(f"<li>{inline_md(x)}</li>" for x in f["procesos"])}</ul>
 <p><strong>Estructuras:</strong> {_cz_enlaces_est(f["estructuras"])}</p>
@@ -3225,7 +3236,7 @@ def cz_construir(mapa, nombres):
         return
     ruta = CZ_RUTA
     meta = {"titulo": "Atlas del cerebro y la mente: anatomía y psicología", "descripcion": "Atlas interactivo del cerebro: vistas anatómicas, funciones, emociones, redes, neurotransmisores y qué pasa con el miedo, la memoria o el amor.",
-            "migas": [("Atlas del cerebro y la mente", ruta)], "tipo_pagina": "CollectionPage", "antetitulo": "Atlas",
+            "migas": [("Atlas del cerebro y la mente", ruta)], "tipo_pagina": "CollectionPage", "antetitulo": "Atlas", "scripts": ["sinapsis.js"],
             "schema_extra": [{"@type": "LearningResource", "name": "Atlas del cerebro y la mente", "url": f"{URL}{CZ_RUTA}", "inLanguage": "es",
                               "learningResourceType": ["atlas interactivo", "modelo 3D", "recorridos guiados"], "educationalLevel": "público general",
                               "about": [{"@type": "Thing", "name": n} for n in ("Neuroanatomía", "Neurociencia cognitiva", "Neurociencia afectiva", "Psicología")],
@@ -3234,7 +3245,7 @@ def cz_construir(mapa, nombres):
     escribir(ruta, pagina(meta, reemplazos(portada(meta) + cz_pagina_principal(), ruta), ruta))
     (SALIDA / ruta.strip("/") / "datos.json").write_text(cz_datos_json(), encoding="utf-8")
     (SALIDA / ruta.strip("/") / "vistas").mkdir(parents=True, exist_ok=True)
-    for v in CZ["vistas"][1:]:
+    for v in CZ["vistas"]:
         (SALIDA / ruta.strip("/") / "vistas" / f'{v["id"]}.txt').write_text(cz_svg(v) + f'<p class="cz-nota">{esc(v["nota"])}</p>', encoding="utf-8")
     if CZ.get("modelo3d"):
         (SALIDA / ruta.strip("/") / "modelo3d.json").write_text(json.dumps({"corteza": CZ["modelo3d"]["corteza"], "mapa": CZ["modelo3d"]["mapa"]}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
