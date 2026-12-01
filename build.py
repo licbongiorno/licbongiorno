@@ -2930,7 +2930,8 @@ def _cz_cargar():
             inv.get(s, {}).get("nt", []).append(t["id"])
     return {"E": E, "est": est, "fen": fen.get("fenomenos", []), "capas": fen.get("capas", []), "nt": nq.get("neurotransmisores", []),
             "redes": nq.get("redes", []), "desarrollo": nq.get("desarrollo", []), "autores": nq.get("autores", []), "glosario": nq.get("glosario", []),
-            "refs": refs, "vistas": vistas, "en_vistas": en_vistas, "inv": inv}
+            "refs": refs, "vistas": vistas, "en_vistas": en_vistas, "inv": inv,
+            "recorridos": leer("recorridos.json").get("recorridos", []), "modelo3d": leer("modelo3d.json") or None}
 
 
 CZ = _cz_cargar()
@@ -3033,13 +3034,33 @@ def cz_datos_json():
                       "v": CZ["en_vistas"].get(e["id"], [])}
     capas = [{"id": c["id"], "n": c["nombre"], "d": c.get("desc", ""), "g": [{"id": g["id"], "n": g["nombre"], "c": g.get("color", "#A3B18A"), "e": g["estructuras"], "d": g.get("desc", "")} for g in c["grupos"]]} for c in CZ["capas"]]
     fen = {f["id"]: {"n": f["titulo"], "e": f["estructuras"]} for f in CZ["fen"]}
-    return json.dumps({"E": E, "capas": capas, "fen": fen}, ensure_ascii=False, separators=(",", ":"))
+    m3 = []
+    if CZ.get("modelo3d"):
+        mp = CZ["modelo3d"]["mapa"]
+        for k, e in E.items():
+            if k not in mp:
+                e["m3"] = "no está segmentada en el modelo; mirala en los esquemas."
+            elif mp[k]["aprox"]:
+                e["m3"] = "se muestra de forma aproximada, dentro de una región más amplia."
+            else:
+                m3.append(k)
+    rec = [{"id": r["id"], "titulo": r["titulo"], "pasos": r["pasos"]} for r in CZ.get("recorridos", [])]
+    return json.dumps({"E": E, "capas": capas, "fen": fen, "m3": m3, "rec": rec}, ensure_ascii=False, separators=(",", ":"))
 
 
 def cz_pagina_principal():
     vistas = CZ["vistas"]
     tabs = "".join(f'<button type="button" role="tab" data-cz-vista="{v["id"]}" aria-selected="{"true" if i == 0 else "false"}">{esc(v["nombre"])}</button>' for i, v in enumerate(vistas))
     svgs = "".join(f'<div class="cz-vista" data-cz-panel="{v["id"]}"{"" if i == 0 else " hidden"}>{cz_svg(v)}<p class="cz-nota">{esc(v["nota"])}</p></div>' for i, v in enumerate(vistas))
+    if CZ.get("modelo3d"):
+        tabs += '<button type="button" role="tab" data-cz-vista="3d" aria-selected="false" class="cz-tab3d">Ver en 3D</button>'
+        svgs += (f'<div class="cz-vista" data-cz-panel="3d" hidden><div class="cz3d" data-cz-3d data-modulo="/assets/js/cerebro-3d.js?v={VERSION}" '
+                 f'data-glb="/assets/modelos/cerebro.glb?v={VERSION}" data-mapa="{CZ_RUTA}modelo3d.json"><p class="cz3d-cargando">Cargando el modelo 3D…</p></div>'
+                 f'<p class="cz-nota">Modelo anatómico de <a href="https://dbarchive.biosciencedbc.jp/en/bodyparts3d/" rel="noopener">BodyParts3D</a> (© DBCLS, licencia CC BY-SA 2.1 Japón), simplificado para la web. '
+                 f'Arrastrá para rotar, pellizcá o usá la rueda para acercar, y desmarcá «Corteza» para ver las estructuras profundas. Algunas regiones, como el núcleo accumbens o los núcleos del tronco, no están segmentadas en el modelo.</p></div>')
+    recs = "".join(f'<li><button type="button" data-cz-tour="{r["id"]}"><strong>{esc(r["titulo"])}</strong><span>{esc(r.get("bajada", ""))}</span><small>{len(r["pasos"])} pasos</small></button></li>'
+                   for r in CZ.get("recorridos", []))
+    nombres_dl = "".join(f'<option value="{esc(e["nombre"])}">' for e in sorted(CZ["est"], key=lambda e: e["nombre"]))
     capas = '<button type="button" data-cz-capa="" aria-pressed="true">Ninguna</button>' + "".join(f'<button type="button" data-cz-capa="{c["id"]}" aria-pressed="false">{esc(c["nombre"])}</button>' for c in CZ["capas"])
     lista = ""
     for sid, snom in CZ_SISTEMAS:
@@ -3069,13 +3090,17 @@ def cz_pagina_principal():
                    | {r for t in CZ["redes"] for r in t.get("refs", [])} | {r for t in CZ["desarrollo"] for r in t.get("refs", [])}, key=lambda i: CZ["refs"].get(i, i))
     arts = sorted({s for e in CZ["est"] for s in e.get("articulos", [])} | {s for f in CZ["fen"] for s in f.get("articulos", [])})
     return f'''<section class="seccion" style="padding-top:0"><div class="contenedor">
+{f'<div class="cz-recorridos"><h2>Recorridos <em>guiados</em></h2><p>Si no sabés por dónde empezar, seguí una historia paso a paso: el atlas cambia de vista y va iluminando lo que se cuenta.</p><ul>{recs}</ul></div>' if recs else ""}
 <div class="cz" data-cz data-cz-datos="{CZ_RUTA}datos.json">
   <div class="cz-barra">
     <div class="cz-tabs" role="tablist" aria-label="Vistas anatómicas">{tabs}</div>
-    <div class="cz-herr"><button type="button" data-cz-zoom="1" aria-label="Acercar">+</button><button type="button" data-cz-zoom="-1" aria-label="Alejar">−</button><button type="button" data-cz-zoom="0">Centrar</button>
-    <label><input type="checkbox" data-cz-etq checked> Etiquetas</label></div>
+    <div class="cz-herr"><label class="cz-buscar"><span class="visualmente-oculto">Buscar una estructura</span><input type="search" list="cz-nombres" placeholder="Buscar: tálamo, ínsula…" data-cz-buscar></label><datalist id="cz-nombres">{nombres_dl}</datalist>
+    <button type="button" data-cz-zoom="1" aria-label="Acercar">+</button><button type="button" data-cz-zoom="-1" aria-label="Alejar">−</button><button type="button" data-cz-zoom="0">Centrar</button>
+    <label><input type="checkbox" data-cz-etq checked> Etiquetas</label><button type="button" data-cz-quiz>Repasá</button><button type="button" data-cz-pc aria-label="Pantalla completa">⛶</button></div>
   </div>
   <div class="cz-capas" role="group" aria-label="Capas"><span>Capa:</span>{capas}</div>
+  <label class="cz-capas-sel">Capa: <select data-cz-capa-sel><option value="">Ninguna</option>{"".join(f'<option value="{c["id"]}">{esc(c["nombre"])}</option>' for c in CZ["capas"])}</select></label>
+  <p class="cz-ayuda">Tocá una región para ver qué hace. Para acercar: botones, Ctrl + rueda, doble clic o pellizco; con zoom, arrastrá para moverte.</p>
   <div class="cz-leyenda" data-cz-leyenda hidden></div>
   <div class="cz-cuerpo">
     <div class="cz-lienzo">{svgs}</div>
@@ -3106,6 +3131,7 @@ def cz_pagina_principal():
 </div></section>
 <section class="seccion" id="glosario"><div class="contenedor contenedor--texto"><h2>Glosario</h2><dl class="cz-glosario">{glos}</dl>
 <h2 style="margin-top:2.5rem">Bibliografía</h2><p>Manuales, revisiones y artículos revisados por pares citados en el Atlas.</p>{_cz_refs_html(todas)}
+<p class="cz-aviso">Modelo 3D: BodyParts3D, © The Database Center for Life Science (DBCLS), licencia <a href="https://creativecommons.org/licenses/by-sa/2.1/jp/deed.es" rel="noopener">CC BY-SA 2.1 Japón</a>; mallas simplificadas y reagrupadas para este atlas. Visor: three.js (licencia MIT).</p>
 <p class="cz-aviso">Este atlas es divulgación: no sirve para diagnosticar ni reemplaza una consulta. Si algo de lo que leés te preocupa, hablalo con un profesional de la salud.</p>
 </div></section>'''
 
@@ -3171,6 +3197,8 @@ def cz_construir(mapa, nombres):
             "h1": "Atlas del cerebro y la <em>mente</em>", "bajada": "El cerebro como estructura biológica, la mente como experiencia y la psicología como una forma de entender lo que nos pasa. Explorá sin apuro."}
     escribir(ruta, pagina(meta, reemplazos(portada(meta) + cz_pagina_principal(), ruta), ruta))
     (SALIDA / ruta.strip("/") / "datos.json").write_text(cz_datos_json(), encoding="utf-8")
+    if CZ.get("modelo3d"):
+        (SALIDA / ruta.strip("/") / "modelo3d.json").write_text(json.dumps({"corteza": CZ["modelo3d"]["corteza"], "mapa": CZ["modelo3d"]["mapa"]}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     mapa.append((ruta, 0.8, "monthly"))
     nombres[ruta] = "Atlas del cerebro y la mente"
     for e in CZ["est"]:
