@@ -79,6 +79,4 @@ TEMA .prosa--articulo > p:first-of-type::first-letter { color: var(--salvia-prof
 TEMA .urgencia--principal .urgencia__icono { background: rgba(240,164,107,.14); }
 TEMA .volver-arriba { background: var(--arena); }
 TEMA .conversor select { border-color: rgba(236,230,220,.24); }
-TEMA .cz { --cz-tejido: #3A362F; --cz-region: #4A5540; --cz-borde: #A9A398; }
-TEMA .cz-mini { --cz-tejido: #3A362F; --cz-region: #4A5540; --cz-borde: #A9A398; }
-TEMA .cz-vent { fill: #5A5348; }
+TEMA .cz, TEMA .cz-mini { --cz-t0: #4A3F36; --cz-t1: #41372F; --cz-t2: #362E28; --cz-surco: #1F1A16; --cz-surco2: #2A231E; --cz-blanca: #5A4E44; --cz-nucleo: #5C4D41; --cz-cereb: #463B32; --cz-liquido: #34424A; --cz-borde: #8C7A6A; }

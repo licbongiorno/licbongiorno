@@ -109,13 +109,13 @@ MED_CONTORNO = [(70, 215), (80, 160), (112, 108), (165, 72), (235, 50), (315, 44
                 (226, 288), (204, 264), (170, 262), (110, 256), (80, 238)]
 med = []
 med += [reg("vermis", suave([(420, 300), (470, 286), (540, 290), (580, 320), (570, 366), (510, 386), (450, 376), (416, 346)]), (500, 340)),
-        reg("mesencefalo", suave([(345, 232), (394, 228), (400, 266), (356, 272)]), (372, 250)),
-        reg("puente", suave([(350, 272), (400, 268), (408, 300), (392, 320), (360, 322), (338, 300)]), (372, 296)),
-        reg("bulbo", suave([(362, 322), (404, 318), (398, 384), (374, 386)]), (384, 352)),
-        reg("formacion-reticular", suave([(372, 238), (386, 238), (390, 370), (380, 372)]), (381, 336), capa=2),
-        reg("sgp", elipse(380, 246, 7, 6), (380, 246), capa=3),
-        reg("locus-coeruleus", elipse(394, 282, 5, 5), (394, 282), capa=3),
-        reg("nucleos-rafe", elipse(370, 300, 4, 15), (370, 300), capa=3)]
+        reg("mesencefalo", suave([(345, 232), (394, 228), (400, 266), (356, 272)]), (368, 262)),
+        reg("puente", suave([(350, 272), (400, 268), (408, 300), (392, 320), (360, 322), (338, 300)]), (392, 304)),
+        reg("bulbo", suave([(362, 322), (404, 318), (398, 384), (374, 386)]), (386, 374)),
+        reg("formacion-reticular", suave([(372, 238), (386, 238), (390, 370), (380, 372)]), (381, 344), capa=2),
+        reg("sgp", elipse(380, 246, 7, 6), (414, 240), capa=3),
+        reg("locus-coeruleus", elipse(394, 282, 5, 5), (416, 284), capa=3),
+        reg("nucleos-rafe", elipse(370, 300, 4, 15), (348, 296), capa=3)]
 med += [reg("lobulo-frontal", poli([(0, 0), (300, 0), (300, 100), (210, 110), (180, 300), (0, 300)]), (130, 110), True, 0),
         reg("lobulo-parietal", poli([(300, 0), (470, 0), (470, 80), (448, 200), (330, 100), (300, 100)]), (400, 60), True, 0),
         reg("lobulo-occipital", poli([(470, 0), (700, 0), (700, 400), (470, 300), (448, 200), (470, 80)]), (540, 140), True, 0),
@@ -189,7 +189,7 @@ axr = [par2p("lobulo-frontal", [(0, 0), (280, 0), (280, 150), (150, 232), (0, 23
        reg("cuerpo-calloso", "M232,176 Q280,150 328,176 L318,192 Q280,170 242,192Z M232,432 Q280,458 328,432 L318,418 Q280,440 242,418Z", (280, 170)),
        par2("v1", [(250, 560), (276, 556), (276, 596), (246, 590)]),
        par2("cingulada-anterior", [(258, 140), (276, 132), (276, 168), (260, 172)])]
-AXV = {"id": "axial", "nombre": "Corte axial", "viewBox": "0 0 560 640", "contorno": suave(ax_cont),
+AXV = {"vertical": True, "id": "axial", "nombre": "Corte axial", "viewBox": "0 0 560 640", "contorno": suave(ax_cont),
        "surcos": ["M280,42 L280,150", "M280,456 L280,598", suave([(76, 236), (110, 234), (140, 232)], False), suave([(484, 236), (450, 234), (420, 232)], False)],
        "ventriculos": [suave([(256, 200), (274, 196), (276, 258), (260, 262)]), suave(espejo([(256, 200), (274, 196), (276, 258), (260, 262)], AX)),
                        "M276,300 L284,300 L284,390 L276,390Z", suave([(240, 410), (262, 404), (250, 470), (232, 466)]), suave(espejo([(240, 410), (262, 404), (250, 470), (232, 466)], AX))],
@@ -198,7 +198,7 @@ AXV = {"id": "axial", "nombre": "Corte axial", "viewBox": "0 0 560 640", "contor
 
 # ------------------------------------------------------------------ superior (desde arriba), anterior arriba
 SX = 230
-SUP_IZQ = [(226, 45), (190, 42), (130, 62), (88, 120), (66, 200), (62, 300), (70, 410), (98, 500), (150, 560), (200, 580), (226, 578), (226, 300)]
+SUP_IZQ = [(226, 80), (220, 54), (196, 42), (130, 62), (88, 120), (66, 200), (62, 300), (70, 410), (98, 500), (150, 560), (196, 580), (220, 570), (226, 540), (226, 300)]
 def hemi(pts):
     return suave(pts + [(226, 575)])
 def par3(id_, pts, etq, capa=1, recorte=True):
@@ -213,11 +213,279 @@ sup = [par3("lobulo-frontal", [(0, 0), (230, 0), (230, 250), (0, 220)], (140, 13
        par3("somatosensorial-primaria", [(0, 228), (226, 262), (226, 290), (0, 258)], (110, 262)),
        par3("parietal-posterior", [(110, 290), (226, 300), (226, 450), (130, 440)], (178, 370))]
 L, R = SUP_IZQ, espejo(SUP_IZQ, SX)
-SUP = {"id": "superior", "nombre": "Superior", "viewBox": "0 0 460 620", "contorno": suave(L) + " " + suave(R),
+SUP = {"vertical": True, "id": "superior", "nombre": "Superior", "viewBox": "0 0 460 620", "contorno": suave(L) + " " + suave(R),
        "surcos": [],
        "orientacion": ["Anterior", "Posterior"], "regiones": sup,
        "nota": "Los dos hemisferios vistos desde arriba, separados por la cisura interhemisférica. El surco central separa el lóbulo frontal del parietal."}
 
+
+# ------------------------------------------------------------------ texturas: surcos, circunvoluciones, láminas del cerebelo, sustancia gris y blanca
+import math, random
+
+
+def remuestrear(pts, paso=5):
+    out = [pts[0]]
+    for (x0, y0), (x1, y1) in zip(pts, pts[1:]):
+        L = math.hypot(x1 - x0, y1 - y0)
+        n = max(1, int(L / paso))
+        for k in range(1, n + 1):
+            out.append((x0 + (x1 - x0) * k / n, y0 + (y1 - y0) * k / n))
+    return out
+
+
+def ondular(pts, amp=2.5, per=22, rnd=None, cerrado=False):
+    rnd = rnd or random.Random(1)
+    q = remuestrear(pts + ([pts[0]] if cerrado else []), 5)
+    fase = rnd.uniform(0, 6.28)
+    out, s = [], 0
+    for i, (x, y) in enumerate(q):
+        a, b = q[max(0, i - 1)], q[min(len(q) - 1, i + 1)]
+        dx, dy = b[0] - a[0], b[1] - a[1]
+        L = math.hypot(dx, dy) or 1
+        nx, ny = -dy / L, dx / L
+        if i:
+            s += math.hypot(x - q[i - 1][0], y - q[i - 1][1])
+        off = amp * math.sin(2 * math.pi * s / per + fase) + rnd.uniform(-.35, .35) * amp
+        if not cerrado and (i == 0 or i == len(q) - 1):
+            off = 0
+        out.append((x + nx * off, y + ny * off))
+    out = out[::2] if len(out) > 6 else out
+    return suave(out[:-1] if cerrado else out, cerrado)
+
+
+def dentro(pt, poly):
+    x, y = pt; c = False
+    for i in range(len(poly)):
+        x1, y1 = poly[i]; x2, y2 = poly[i - 1]
+        if (y1 > y) != (y2 > y) and x < (x2 - x1) * (y - y1) / (y2 - y1) + x1:
+            c = not c
+    return c
+
+
+def dispersar(poly, n, seed, largo=(24, 52), sesgo=None, excluir=(), banda=None):
+    """Surcos secundarios cortos dentro de un contorno: dan la textura de las circunvoluciones."""
+    rnd = random.Random(seed)
+    xs, ys = [p[0] for p in poly], [p[1] for p in poly]
+    out, intentos = [], 0
+    while len(out) < n and intentos < n * 60:
+        intentos += 1
+        c = (rnd.uniform(min(xs), max(xs)), rnd.uniform(min(ys), max(ys)))
+        if not dentro(c, poly) or any(dentro(c, e) for e in excluir):
+            continue
+        if banda and min(math.hypot(c[0] - p[0], c[1] - p[1]) for p in remuestrear(poly, 8)) > banda:
+            continue
+        ang = sesgo(c, rnd) if sesgo else rnd.uniform(0, math.pi)
+        L = rnd.uniform(*largo)
+        a = (c[0] - math.cos(ang) * L / 2, c[1] - math.sin(ang) * L / 2)
+        b = (c[0] + math.cos(ang) * L / 2, c[1] + math.sin(ang) * L / 2)
+        m = (c[0] + rnd.uniform(-5, 5), c[1] + rnd.uniform(-5, 5))
+        pts = [a, m, b]
+        if rnd.random() < .45:  # rama
+            ang2 = ang + rnd.choice([-1, 1]) * rnd.uniform(.7, 1.3)
+            pts = [a, m, b] if rnd.random() < .5 else [b, m, a]
+            out.append({"d": ondular([m, (m[0] + math.cos(ang2) * L * .4, m[1] + math.sin(ang2) * L * .4)], .6, 14, rnd), "c": "surco-fino", "clip": "contorno"})
+        out.append({"d": ondular(pts, .9, 22, rnd), "c": "surco-fino", "clip": "contorno"})
+    return out
+
+
+def meandros(poly, principales, n, seed, sep=12, largo=(50, 140), excluir=()):
+    """Surcos secundarios largos y sinuosos que no se cruzan: dejan entre ellos circunvoluciones de ancho parecido."""
+    rnd = random.Random(seed)
+    nube = {}
+    def agregar(pt):
+        nube.setdefault((int(pt[0] // sep), int(pt[1] // sep)), []).append(pt)
+    def cerca(pt, d=sep):
+        gx, gy = int(pt[0] // sep), int(pt[1] // sep)
+        for i in (-1, 0, 1):
+            for j in (-1, 0, 1):
+                for q in nube.get((gx + i, gy + j), []):
+                    if (q[0] - pt[0]) ** 2 + (q[1] - pt[1]) ** 2 < d * d:
+                        return True
+        return False
+    for pr in principales:
+        for pt in remuestrear(pr, 3):
+            agregar(pt)
+    borde = remuestrear(poly, 4)
+    for pt in borde:
+        agregar(pt)
+    xs, ys = [p[0] for p in poly], [p[1] for p in poly]
+    out, intentos = [], 0
+    while len(out) < n and intentos < n * 80:
+        intentos += 1
+        c = (rnd.uniform(min(xs), max(xs)), rnd.uniform(min(ys), max(ys)))
+        if not dentro(c, poly) or cerca(c, sep * 1.1) or any(dentro(c, e) for e in excluir):
+            continue
+        ang = rnd.uniform(0, 2 * math.pi)
+        tramo = [c]
+        for sentido in (1, -1):
+            pt, a = c, ang if sentido == 1 else ang + math.pi
+            camino = []
+            for _ in range(int(rnd.uniform(*largo) / 2 / 5)):
+                a += rnd.uniform(-.38, .38)
+                nxt = (pt[0] + 5 * math.cos(a), pt[1] + 5 * math.sin(a))
+                if not dentro(nxt, poly) or cerca(nxt, sep * .85) or any(dentro(nxt, e) for e in excluir):
+                    break
+                camino.append(nxt); pt = nxt
+            tramo = (camino[::-1] + tramo) if sentido == -1 else (tramo + camino)
+        if len(tramo) < 5:
+            continue
+        for pt in tramo:
+            agregar(pt)
+        out.append({"d": suave(tramo[::2] if len(tramo) > 6 else tramo, False), "c": "surco-fino", "clip": "contorno"})
+    return out
+
+
+def surcos(lista, rnd_seed=7, ancho="surco"):
+    rnd = random.Random(rnd_seed)
+    return [{"d": ondular(p, 1.3, 34, rnd), "c": ancho, "clip": "contorno"} for p in lista]
+
+
+def laminas(forma, y0, y1, paso, seed, curva=10, x0=0, x1=700, clip="cerebelo"):
+    rnd = random.Random(seed)
+    out = []
+    y = y0
+    while y < y1:
+        pts = [(x0, y + curva), ((x0 + x1) / 2, y - curva), (x1, y + curva)]
+        out.append({"d": ondular(pts, 1.2, 16, rnd), "c": "folia", "clip": clip})
+        y += paso + rnd.uniform(-1.5, 1.5)
+    return out
+
+
+def encoger(pts, d):
+    cx, cy = centro(pts)
+    out = []
+    for x, y in pts:
+        L = math.hypot(x - cx, y - cy) or 1
+        out.append((x - (x - cx) / L * d, y - (y - cy) / L * d))
+    return out
+
+
+# --- lateral
+_lat_frontal = lambda c, r: r.uniform(-.5, .5) if c[0] < 280 else (r.uniform(.9, 1.4) if c[0] < 400 else r.uniform(0, math.pi))
+CEREB_LAT = [(430, 318), (500, 296), (560, 286), (600, 302), (606, 342), (572, 376), (502, 388), (446, 368), (424, 342)]
+LAT["piezas"] = [{"d": suave(CEREB_LAT), "c": "cerebelo"}, {"d": suave([(378, 326), (424, 322), (434, 360), (404, 380), (380, 364)]), "c": "tronco"},
+                 {"d": suave([(392, 380), (426, 372), (422, 424), (400, 432)]), "c": "tronco"}]
+LAT["clips"] = {"cerebelo": suave(CEREB_LAT), "puente": suave([(378, 326), (424, 322), (434, 360), (404, 380), (380, 364)])}
+_LAT_PR = [[(188, 258), (290, 232), (385, 206), (418, 186)], [(348, 46), (334, 110), (306, 175), (292, 214)],
+           [(302, 50), (286, 120), (262, 214)], [(394, 52), (372, 122), (342, 200)], [(292, 92), (220, 80), (140, 108)],
+           [(276, 160), (210, 166), (128, 196)], [(372, 128), (440, 140), (500, 150), (545, 176)], [(214, 292), (330, 262), (470, 248), (505, 238)],
+           [(232, 316), (350, 300), (470, 284)], [(516, 152), (572, 196)], [(190, 258), (226, 236)]]
+LAT["textura"] = (laminas(CEREB_LAT, 280, 392, 6, 3, 16, 420, 610)
+                  + [{"d": ondular([(382, 334 + 8 * k), (430, 330 + 8 * k)], .8, 12), "c": "fibra", "clip": "puente"} for k in range(5)]
+                  + meandros(LAT_CONTORNO, _LAT_PR, 200, 11)
+                  + surcos(_LAT_PR))
+LAT["surcos"] = []
+
+# --- medial
+CEREB_MED = [(420, 300), (470, 286), (540, 290), (580, 320), (570, 366), (510, 386), (450, 376), (416, 346)]
+MED["piezas"] = [{"d": suave(CEREB_MED), "c": "cerebelo"}]
+MED["clips"] = {"cerebelo": suave(CEREB_MED)}
+arbor = []
+cx0, cy0 = 452, 336
+for ang in [-150, -120, -90, -60, -30, 0, 30, 60]:
+    a = math.radians(ang)
+    tip = (cx0 + 120 * math.cos(a), cy0 + 70 * math.sin(a))
+    arbor.append({"d": suave([(cx0, cy0), ((cx0 + tip[0]) / 2, (cy0 + tip[1]) / 2 + 3), tip], False), "c": "arbor", "clip": "cerebelo"})
+    for t in (.45, .7):
+        b = (cx0 + (tip[0] - cx0) * t, cy0 + (tip[1] - cy0) * t)
+        for sg in (-1, 1):
+            a2 = a + sg * .55
+            arbor.append({"d": suave([b, (b[0] + 22 * math.cos(a2), b[1] + 14 * math.sin(a2))], False), "c": "arbor-fina", "clip": "cerebelo"})
+_MED_PR = [[(202, 226), (196, 150), (240, 104), (320, 94), (362, 96), (372, 58)], [(458, 212), (520, 214), (586, 212)],
+           [(472, 74), (462, 150), (452, 202)], [(330, 46), (332, 66)], [(110, 232), (180, 230)]]
+MED["textura"] = (laminas(CEREB_MED, 280, 392, 6, 5, 6, 410, 590) + arbor
+                  + meandros(MED_CONTORNO, _MED_PR, 120, 21, excluir=[[(200, 215), (205, 125), (320, 112), (440, 120), (452, 215), (420, 330), (330, 330), (230, 300)]])
+                  + surcos(_MED_PR + [], 9))
+MED["surcos"] = []
+
+# --- superior
+SUP["textura"] = []
+for lado, pts in (("i", SUP_IZQ), ("d", espejo(SUP_IZQ, SX))):
+    m = (lambda p: p) if lado == "i" else (lambda p: espejo(p, SX))
+    SUP["textura"] += surcos([m([(66, 214), (150, 232), (226, 250)]), m([(66, 184), (150, 198), (220, 216)]), m([(70, 250), (150, 262), (222, 282)]),
+                              m([(150, 70), (152, 130), (158, 196)]), m([(105, 100), (100, 150), (96, 205)]), m([(110, 300), (150, 360), (170, 440)]),
+                              m([(226, 470), (150, 474), (80, 470)])], 31 if lado == "i" else 32)
+    _pr = [m([(66, 214), (150, 232), (226, 250)]), m([(66, 184), (150, 198), (220, 216)]), m([(70, 250), (150, 262), (222, 282)]),
+           m([(150, 70), (152, 130), (158, 196)]), m([(105, 100), (100, 150), (96, 205)]), m([(110, 300), (150, 360), (170, 440)]), m([(226, 470), (150, 474), (80, 470)])]
+    SUP["textura"] += meandros(pts, _pr, 130, 41 if lado == "i" else 42)
+SUP["clips"] = {}
+SUP["piezas"] = []
+
+# --- coronal: corteza (gris) con circunvoluciones y sustancia blanca adentro
+def seccion(cont, d_gris, seed):
+    rnd = random.Random(seed)
+    q = remuestrear(cont, 4)
+    cx, cy = centro(cont)
+    notches, i = [], 0
+    while i < len(q):
+        x, y = q[i]
+        L = math.hypot(x - cx, y - cy) or 1
+        ux, uy = (x - cx) / L, (y - cy) / L
+        k = rnd.uniform(d_gris * .7, d_gris * 1.6)
+        mid = (x - ux * k * .5 + rnd.uniform(-2.5, 2.5), y - uy * k * .5 + rnd.uniform(-2.5, 2.5))
+        notches.append({"d": suave([(x + ux * 2, y + uy * 2), mid, (x - ux * k, y - uy * k)], False), "c": "surco", "clip": "contorno"})
+        if rnd.random() < .35:
+            notches.append({"d": suave([mid, (mid[0] - ux * k * .35 + uy * 6, mid[1] - uy * k * .35 - ux * 6)], False), "c": "surco-fino", "clip": "contorno"})
+        i += rnd.randint(4, 8)
+    return None, notches
+
+COR["piezas"] = [{"d": ondular(encoger(cor_cont, 26), 8, 22, random.Random(52), cerrado=True), "c": "blanca"}]
+COR["textura"] = seccion(cor_cont, 24, 53)[1]
+COR["clips"] = {}
+COR["surcos"] = ["M320,42 L320,124"]
+AXV["piezas"] = [{"d": ondular(encoger(ax_cont, 26), 8, 22, random.Random(61), cerrado=True), "c": "blanca"}]
+AXV["textura"] = seccion(ax_cont, 24, 62)[1]
+AXV["clips"] = {}
+AXV["surcos"] = ["M280,42 L280,150", "M280,456 L280,598"]
+for v in (LAT, MED, SUP):
+    v.setdefault("piezas", [])
+# lateral derecha: espejo de lo anterior
+import re as _re2
+def _esp(d, ancho=640):
+    return _re2.sub(r"(-?[\d.]+),(-?[\d.]+)", lambda m: f"{ancho - float(m.group(1)):.1f},{m.group(2)}", d)
+LATD["piezas"] = [{"d": _esp(p["d"]), "c": p["c"]} for p in LAT["piezas"]]
+LATD["clips"] = {k: _esp(d) for k, d in LAT["clips"].items()}
+LATD["textura"] = [{**t, "d": _esp(t["d"])} for t in LAT["textura"]]
+LATD["surcos"] = []
+
+
+def plegar(cont, seed, saltar=lambda pt: False, paso=22):
+    """Corte: sustancia blanca con dedos hacia cada circunvolución y surcos profundos entre ellas."""
+    rnd = random.Random(seed)
+    q = remuestrear(cont + [cont[0]], 2)
+    cx, cy = centro(cont)
+    blanca, surcos_, s, prox, gir = [], [], 0, rnd.uniform(.5, 1) * paso, True
+    for i, (x, y) in enumerate(q):
+        if i:
+            s += math.hypot(x - q[i - 1][0], y - q[i - 1][1])
+        L = math.hypot(x - cx, y - cy) or 1
+        ux, uy = (x - cx) / L, (y - cy) / L
+        if s >= prox:
+            prox = s + paso * rnd.uniform(.75, 1.25)
+            if saltar((x, y)):
+                blanca.append((x - ux * 22, y - uy * 22))
+                continue
+            prof = rnd.uniform(20, 36)
+            blanca.append((x - ux * (prof + 6), y - uy * (prof + 6)))
+            curva = rnd.uniform(-4, 4)
+            surcos_.append({"d": suave([(x + ux * 2, y + uy * 2), (x - ux * prof * .5 + uy * curva, y - uy * prof * .5 - ux * curva), (x - ux * prof, y - uy * prof)], False), "c": "surco", "clip": "contorno"})
+            # mitad de la circunvolución siguiente: la blanca se acerca a la superficie
+            gir = True
+        elif gir and s >= prox - paso * .5:
+            blanca.append((x - ux * 9, y - uy * 9))
+            gir = False
+    return suave(blanca), surcos_
+
+_b, _s = plegar(cor_cont, 53, saltar=lambda pt: pt[1] > 284 and abs(pt[0] - 320) < 100 or (pt[1] < 60 and abs(pt[0] - 320) < 10))
+COR["piezas"] = [{"d": _b, "c": "blanca"}]
+COR["textura"] = _s
+_b, _s = plegar(ax_cont, 62, saltar=lambda pt: abs(pt[0] - 280) < 12)
+AXV["piezas"] = [{"d": _b, "c": "blanca"}]
+AXV["textura"] = _s
+for _v, _fix in ((COR, {"putamen": (204, 214), "globo-palido": (234, 262)}), (AXV, {"putamen": (190, 262), "globo-palido": (220, 330), "insula": (150, 220)})):
+    for _r in _v["regiones"]:
+        if _r["id"] in _fix:
+            _r["etq"] = list(_fix[_r["id"]])
 VISTAS = [LAT, LATD, MED, SUP, COR, AXV]
 Path(__file__).resolve().parent.parent.joinpath("contenido/cerebro/vistas.json").write_text(json.dumps(VISTAS, ensure_ascii=False), encoding="utf-8")
 print("vistas:", [v["id"] for v in VISTAS], sum(len(v["regiones"]) for v in VISTAS), "regiones")

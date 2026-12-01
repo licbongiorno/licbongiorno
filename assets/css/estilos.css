@@ -1600,7 +1600,8 @@ a.lab-filtro { display: inline-flex; align-items: center; text-decoration: none;
 .terr-otros a { display: inline-block; padding: .4rem .9rem; border-radius: 999px; border: 1px solid var(--linea); text-decoration: none; }
 
 /* ------------------------------------------------------------------ Atlas del cerebro y la mente */
-.cz, .cz-mini { --cz-tejido: #EFE7DA; --cz-region: #DCE3D0; --cz-borde: #8A8173; --cz-sel: #E08E4F; }
+.cz, .cz-mini { --cz-t0: #F1E4D6; --cz-t1: #E6D1BE; --cz-t2: #D7BBA4; --cz-surco: #9C7C68; --cz-surco2: #B4977F; --cz-blanca: #F7F0E6;
+  --cz-nucleo: #D9C0AA; --cz-cereb: #E4CDB9; --cz-liquido: #D3DEE2; --cz-borde: #8E705D; --cz-sel: #E08E4F; --cz-hover: #A3B18A; }
 .cz-leyenda[hidden], .cz-vista[hidden], .cz-fen[hidden] { display: none; }
 .cz-barra { display: flex; flex-wrap: wrap; gap: .75rem 1.25rem; align-items: center; justify-content: space-between; margin-bottom: .75rem; }
 .cz-tabs, .cz-capas, .cz-herr { display: flex; flex-wrap: wrap; gap: .4rem; align-items: center; }
@@ -1616,20 +1617,34 @@ a.lab-filtro { display: inline-flex; align-items: center; text-decoration: none;
 @media (min-width: 60rem) { .cz-cuerpo { grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr); align-items: start; } .cz-panel { position: sticky; top: 6rem; } }
 .cz-lienzo { background: var(--papel); border: 1px solid var(--linea); border-radius: 18px; padding: .75rem; overflow: hidden; touch-action: none; }
 .cz-svg { width: 100%; height: auto; max-height: 72vh; display: block; user-select: none; }
-.cz-base { fill: var(--cz-tejido); }
-.cz-borde { fill: none; stroke: var(--cz-borde); stroke-width: 1.6; pointer-events: none; }
-.cz-reg path { fill: var(--cz-region); fill-opacity: .85; stroke: var(--cz-borde); stroke-width: .7; transition: fill .2s ease, fill-opacity .2s ease; cursor: pointer; }
-.cz-reg--lobulo path { fill: var(--cz-tejido); fill-opacity: 1; stroke-opacity: .6; }
-.cz-reg--proy path { stroke-dasharray: 4 3; fill-opacity: .45; }
-.cz-reg--trazo path { fill: none; stroke: #9AA587; stroke-width: 6; stroke-linecap: round; }
-.cz-reg:hover path, .cz-reg:focus-visible path { fill: #C8D4B4; }
-.cz-reg:focus, .cz-reg:focus-visible { outline: none; } .cz-reg:focus-visible path { stroke: var(--foco); stroke-width: 2.2; }
-.cz-reg.en-capa path { fill: var(--c); fill-opacity: .8; }
-.cz-reg.atenuado path { fill-opacity: .35; }
-.cz-reg.sel path { fill: var(--cz-sel); fill-opacity: .9; stroke: #9A4E1C; stroke-width: 1.6; }
+.cz-base { stroke: none; }
+.cz-g0 { stop-color: var(--cz-t0); } .cz-g1 { stop-color: var(--cz-t1); } .cz-g2 { stop-color: var(--cz-t2); }
+.cz-borde { fill: none; stroke: var(--cz-borde); stroke-width: 1.8; pointer-events: none; }
+.cz-pieza { stroke: var(--cz-borde); stroke-width: 1.1; pointer-events: none; }
+.cz-pieza--cerebelo { fill: var(--cz-cereb); } .cz-pieza--tronco { fill: var(--cz-t1); } .cz-pieza--blanca { fill: var(--cz-blanca); stroke: none; }
+.cz-tex { pointer-events: none; }
+.cz-t { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.cz-t--sombra { stroke: var(--cz-surco); stroke-width: 7; opacity: .09; }
+.cz-t--surco { stroke: var(--cz-surco); stroke-width: 2; }
+.cz-t--surco-fino { stroke: var(--cz-surco2); stroke-width: 1.25; }
+.cz-t--folia { stroke: var(--cz-surco2); stroke-width: 1; }
+.cz-t--fibra { stroke: var(--cz-surco2); stroke-width: .8; opacity: .7; }
+.cz-t--arbor { stroke: var(--cz-blanca); stroke-width: 4.5; } .cz-t--arbor-fina { stroke: var(--cz-blanca); stroke-width: 2.2; }
+.cz-reg path { fill: var(--cz-nucleo); stroke: var(--cz-borde); stroke-width: .8; stroke-opacity: .8; transition: fill .2s ease, fill-opacity .2s ease; cursor: pointer; }
+.cz-reg--sup path { fill: transparent; stroke: transparent; }
+.cz-reg--sup:hover path { stroke: var(--cz-borde); stroke-opacity: .6; }
+.cz-reg--lobulo path { fill: transparent; stroke: none; }
+.cz-reg--proy path { stroke-dasharray: 4 3; fill-opacity: .5; }
+.cz-reg--trazo path { fill: none; stroke: var(--cz-blanca); stroke-width: 6; stroke-linecap: round; stroke-opacity: 1; }
+.cz-reg:hover path, .cz-reg:focus-visible path { fill: var(--cz-hover); fill-opacity: .55; }
+.cz-reg--trazo:hover path { fill: none; stroke: var(--cz-hover); }
+.cz-reg:focus, .cz-reg:focus-visible { outline: none; } .cz-reg:focus-visible path { stroke: var(--foco); stroke-width: 2.2; stroke-opacity: 1; stroke-dasharray: none; }
+.cz-reg.en-capa path { fill: var(--c); fill-opacity: .62; stroke-opacity: .7; stroke-dasharray: none; }
+.cz-reg.atenuado:not(.cz-reg--sup) path { fill-opacity: .55; }
+.cz-reg.sel path { fill: var(--cz-sel); fill-opacity: .72; stroke: #9A4E1C; stroke-width: 1.6; stroke-opacity: 1; stroke-dasharray: none; }
 .cz-reg--trazo.sel path, .cz-reg--trazo.en-capa path { fill: none; stroke: var(--c, var(--cz-sel)); }
-.cz-vent { fill: #C9BFAE; pointer-events: none; }
-.cz-surco { fill: none; stroke: var(--cz-borde); stroke-width: 1.3; stroke-linecap: round; pointer-events: none; }
+.cz-vent { fill: var(--cz-liquido); stroke: var(--cz-borde); stroke-width: .6; stroke-opacity: .5; pointer-events: none; }
+.cz-surco { fill: none; stroke: var(--cz-surco); stroke-width: 2; stroke-linecap: round; pointer-events: none; }
 .cz-etq { font-family: var(--f-sans, sans-serif); font-size: 9.5px; fill: var(--tinta); text-anchor: middle; pointer-events: none; paint-order: stroke; stroke: var(--papel); stroke-width: 2.5px; }
 .cz-etq--lobulo { display: none; }
 .cz.sin-etq .cz-etq { display: none; }

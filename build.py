@@ -2957,22 +2957,31 @@ def cz_svg(v, marcar=(), interactivo=True, color=None):
     partes = []
     for r in regs:
         nombre = CZ["E"].get(r["id"], {}).get("nombre", r["id"])
-        cls = "cz-reg" + (" cz-reg--lobulo" if r["capa"] == 0 else "") + (" cz-reg--trazo" if r["trazo"] else "") + (" cz-reg--proy" if r["proyeccion"] else "") + (" sel" if r["id"] in marcar else "")
+        cls = ("cz-reg" + (" cz-reg--lobulo" if r["capa"] == 0 else "") + (" cz-reg--sup" if r["recorte"] else "")
+               + (" cz-reg--trazo" if r["trazo"] else "") + (" cz-reg--proy" if r["proyeccion"] else "") + (" sel" if r["id"] in marcar else ""))
         cp = f' clip-path="url(#{cid})"' if r["recorte"] else ""
         attrs = f' tabindex="0" role="button" aria-label="{esc(nombre)}"' if interactivo else ""
         partes.append(f'<g class="{cls}" data-id="{r["id"]}"{attrs}{cp}><title>{esc(nombre)}</title><path d="{r["d"]}"/></g>')
+    clips = {"contorno": v["contorno"], **v.get("clips", {})}
+    defs = "".join(f'<clipPath id="{cid}{"" if k == "contorno" else "-" + k}"><path d="{d}"/></clipPath>' for k, d in clips.items())
+    defs += (f'<radialGradient id="{cid}-g" cx="45%" cy="38%" r="70%"><stop offset="0" class="cz-g0"/><stop offset=".75" class="cz-g1"/><stop offset="1" class="cz-g2"/></radialGradient>')
+    piezas = "".join(f'<path class="cz-pieza cz-pieza--{p["c"]}" d="{p["d"]}"/>' for p in v.get("piezas", []))
+    tex = "".join((f'<path class="cz-t cz-t--sombra" d="{t["d"]}" clip-path="url(#{cid}{"" if t.get("clip", "contorno") == "contorno" else "-" + t["clip"]})"/>' if t["c"] in ("surco", "surco-fino") and not v["id"] in ("coronal", "axial") else "") + f'<path class="cz-t cz-t--{t["c"]}" d="{t["d"]}" clip-path="url(#{cid}{"" if t.get("clip", "contorno") == "contorno" else "-" + t["clip"]})"/>' for t in v.get("textura", []))
     vent = "".join(f'<path class="cz-vent" d="{d}"/>' for d in v.get("ventriculos", []))
     surcos = "".join(f'<path class="cz-surco" d="{d}"/>' for d in v.get("surcos", []))
     etq = "".join(f'<text class="cz-etq{" cz-etq--lobulo" if r["capa"] == 0 else ""}" data-for="{r["id"]}" x="{r["etq"][0]}" y="{r["etq"][1]}">{esc(CZ_CORTO.get(r["id"], CZ["E"].get(r["id"], {}).get("nombre", r["id"])))}</text>'
                   for r in regs if interactivo or r["id"] in marcar)
     o1, o2 = v["orientacion"]
     vb = [float(x) for x in v["viewBox"].split()]
-    return (f'<svg class="cz-svg" viewBox="{v["viewBox"]}" data-vista="{v["id"]}" role="img" aria-label="Vista {esc(v["nombre"].lower())} del encéfalo (esquema)"'
-            f'{"" if interactivo else ""}><defs><clipPath id="{cid}"><path d="{v["contorno"]}"/></clipPath></defs>'
-            f'<g class="cz-mundo"><path class="cz-base" d="{v["contorno"]}"/>{"".join(partes)}{vent}{surcos}<path class="cz-borde" d="{v["contorno"]}"/>'
+    return (f'<svg class="cz-svg" viewBox="{v["viewBox"]}" data-vista="{v["id"]}" role="img" aria-label="Vista {esc(v["nombre"].lower())} del encéfalo (esquema)">'
+            f'<defs>{defs}</defs>'
+            f'<g class="cz-mundo"><path class="cz-base" d="{v["contorno"]}" fill="url(#{cid}-g)"/>{piezas}{"".join(partes)}{vent}'
+            f'<g class="cz-tex" aria-hidden="true">{tex}{surcos}</g><path class="cz-borde" d="{v["contorno"]}"/>'
             f'<g class="cz-etqs" aria-hidden="true">{etq}</g></g>'
-            f'<text class="cz-orient" x="{vb[0] + 10}" y="{vb[1] + vb[3] - 10}" aria-hidden="true">← {o1}</text>'
-            f'<text class="cz-orient" x="{vb[0] + vb[2] - 10}" y="{vb[1] + vb[3] - 10}" text-anchor="end" aria-hidden="true">{o2} →</text></svg>')
+            + (f'<text class="cz-orient" x="{vb[0] + 10}" y="{vb[1] + 20}" aria-hidden="true">↑ {o1}</text>'
+               f'<text class="cz-orient" x="{vb[0] + 10}" y="{vb[1] + vb[3] - 10}" aria-hidden="true">↓ {o2}</text>' if v.get("vertical") else
+               f'<text class="cz-orient" x="{vb[0] + 10}" y="{vb[1] + vb[3] - 10}" aria-hidden="true">← {o1}</text>'
+               f'<text class="cz-orient" x="{vb[0] + vb[2] - 10}" y="{vb[1] + vb[3] - 10}" text-anchor="end" aria-hidden="true">{o2} →</text>') + '</svg>')
 
 
 def _cz_refs_html(ids):
