@@ -1,7 +1,7 @@
 ---
 titulo: Neuromito: cerebro izquierdo y cerebro derecho
 titulo_seo: Neuromito: ¿cerebro izquierdo lógico y derecho creativo?
-descripcion: Qué hay de cierto en la idea de un hemisferio lógico y otro creativo: los estudios de Sperry y Gazzaniga, el trabajo de Nielsen et al. (2013) y sus límites.
+descripcion: Qué hay de cierto en un hemisferio lógico y otro creativo: Sperry, Gazzaniga, el estudio de Nielsen et al. (2013) y sus límites.
 resumen: Qué dicen los estudios de cerebro dividido, de dónde salió la división «lógico/creativo» y qué muestra la investigación actual sobre los hemisferios.
 categoria: Psicología contemporánea
 palabras_clave: neuromitos, hemisferios cerebrales, cerebro izquierdo, cerebro derecho, Sperry, Gazzaniga, lateralización, cuerpo calloso

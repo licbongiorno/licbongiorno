@@ -33,7 +33,7 @@ Tres líneas de trabajo cambiaron esa lectura.
 
 **Dopamina y predicción.** En un estudio de 1997, Wolfram Schultz, Peter Dayan y Read Montague propusieron que las neuronas dopaminérgicas del mesencéfalo (de la [sustancia negra](/atlas/cerebro-y-mente/sustancia-negra/) y áreas vecinas) señalan algo así como un error de predicción: disparan más cuando una recompensa es mejor que la esperada, y menos cuando es peor. Cuando la recompensa ya era esperada, la respuesta se traslada a la señal que la anticipa. Esa señal sirve para aprender qué conviene repetir.
 
-**Querer no es disfrutar.** Kent Berridge y Terry Robinson publicaron en 1998 una revisión titulada, en inglés, «¿Cuál es el papel de la dopamina en la recompensa: impacto hedónico, aprendizaje de recompensa o saliencia de incentivo?». Su propuesta: la dopamina contribuye sobre todo a la «saliencia de incentivo», el *querer* que vuelve atractivo algo y mueve a ir tras ello, y no tanto al *gustar*, el placer en sí. En animales con grandes pérdidas de dopamina se observaban reacciones de agrado ante un sabor dulce, aunque dejaban de buscar la comida. El placer en sí se asocia a otros sistemas, incluidos opioides y endocannabinoides, en pequeñas «zonas calientes» hedónicas; una revisión de [Kringelbach y Berridge (2009)](/atlas/cerebro-y-mente/orbitofrontal/) lo resume.
+**Querer no es disfrutar.** Kent Berridge y Terry Robinson publicaron en 1998 una revisión titulada, en inglés, «¿Cuál es el papel de la dopamina en la recompensa: impacto hedónico, aprendizaje de recompensa o saliencia de incentivo?». Su propuesta: la dopamina contribuye sobre todo a la «saliencia de incentivo», el *querer* que vuelve atractivo algo y mueve a ir tras ello, y no tanto al *gustar*, el placer en sí. En animales con grandes pérdidas de dopamina se observaban reacciones de agrado ante un sabor dulce, aunque dejaban de buscar la comida. El placer en sí se asocia a otros sistemas, incluidos opioides y endocannabinoides, en pequeñas «zonas calientes» hedónicas; una revisión de Kringelbach y Berridge (2009) lo resume.
 
 **Dopamina y movimiento.** En la enfermedad de Parkinson se pierden neuronas dopaminérgicas de la sustancia negra, y el síntoma más visible es motor: temblor, rigidez, lentitud. Si la dopamina fuera solo placer, esto no tendría explicación. En realidad, la dopamina interviene en el movimiento, la atención, el aprendizaje de hábitos y la motivación, según la vía de que se trate.
 
@@ -43,7 +43,7 @@ Un punto más: no hay «una» dopamina. Hay varias vías (como la nigroestriatal
 
 - **La dopamina interviene en la recompensa.** No es un mito que participe en los circuitos de motivación y aprendizaje.
 - **Los estímulos muy atractivos y repetidos pueden volverse difíciles de resistir.** En el modelo de Berridge y Robinson, el «querer» puede crecer aun cuando el disfrute disminuya; esa disociación se usa para entender la adicción. Volkow y colegas (2016) la discuten con matices.
-- **Las notificaciones sí enganchan.** Lo hace la incertidumbre de una recompensa posible, que mueve a seguir mirando. Eso se parece más a «querer» que a «placer».
+- **Las notificaciones pueden enganchar.** Una hipótesis frecuente es que pesa la incertidumbre de una recompensa posible, que mueve a seguir mirando. Eso se parece más a «querer» que a «placer», aunque se discute cuánto se aplica a las pantallas.
 
 ## El «ayuno de dopamina»
 
@@ -53,7 +53,7 @@ Se popularizó hacia 2019, a partir de un planteo del psicólogo Cameron Sepah, 
 
 Porque «dopamina = placer» tiñe de moral y de culpa cosas cotidianas, y alimenta productos y rituales de dudosa utilidad. Y porque entender la diferencia entre querer y disfrutar sirve para la vida diaria: a veces buscamos algo con insistencia y, al tenerlo, nos deja vacíos. No es un defecto personal; es cómo funciona el aprendizaje por recompensa.
 
-Podés ver las estructuras en el [atlas del cerebro y la mente](/atlas/cerebro-y-mente/) y sus [neurotransmisores](/atlas/cerebro-y-mente/), y practicar con el juego [Mito o verdad del cerebro](/juego-mito-o-verdad-del-cerebro/). Más sobre el marco, en [neuropsicología](/recursos/neuropsicologia/). Siguen en la serie: [el 10 % del cerebro](/recursos/neuromito-usamos-el-10-por-ciento-del-cerebro/), [los hemisferios](/recursos/neuromito-cerebro-izquierdo-y-cerebro-derecho/), [el cerebro reptiliano](/recursos/neuromito-el-cerebro-reptiliano/), [los estilos de aprendizaje](/recursos/neuromito-estilos-de-aprendizaje/) y [la madurez a los 25](/recursos/neuromito-el-cerebro-madura-a-los-25/).
+Podés ver las estructuras en el [atlas del cerebro y la mente](/atlas/cerebro-y-mente/), y practicar con el juego [Mito o verdad del cerebro](/juego-mito-o-verdad-del-cerebro/). Más sobre el marco, en [neuropsicología](/recursos/neuropsicologia/). Siguen en la serie: [el 10 % del cerebro](/recursos/neuromito-usamos-el-10-por-ciento-del-cerebro/), [los hemisferios](/recursos/neuromito-cerebro-izquierdo-y-cerebro-derecho/), [el cerebro reptiliano](/recursos/neuromito-el-cerebro-reptiliano/), [los estilos de aprendizaje](/recursos/neuromito-estilos-de-aprendizaje/) y [la madurez a los 25](/recursos/neuromito-el-cerebro-madura-a-los-25/).
 
 ## Preguntas frecuentes
 
