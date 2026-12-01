@@ -3120,7 +3120,7 @@ def cz_pagina_principal():
     <div class="cz-tabs" role="tablist" aria-label="Vistas anatómicas">{tabs}</div>
     <div class="cz-herr"><label class="cz-buscar"><span class="visualmente-oculto">Buscar una estructura</span><input type="search" list="cz-nombres" placeholder="Buscar: tálamo, ínsula…" data-cz-buscar></label><datalist id="cz-nombres">{nombres_dl}</datalist>
     <button type="button" data-cz-zoom="1" aria-label="Acercar">+</button><button type="button" data-cz-zoom="-1" aria-label="Alejar">−</button><button type="button" data-cz-zoom="0">Centrar</button>
-    <label><input type="checkbox" data-cz-etq checked> Etiquetas</label><button type="button" data-cz-quiz>Repasá</button><button type="button" data-cz-pc aria-label="Pantalla completa">⛶</button></div>
+    <label><input type="checkbox" data-cz-etq checked> Etiquetas</label><button type="button" data-cz-quiz>Repasá</button><button type="button" data-cz-comparar>Comparar</button><button type="button" data-cz-pc aria-label="Pantalla completa">⛶</button></div>
   </div>
   <div class="cz-capas" role="group" aria-label="Capas"><span>Capa:</span>{capas}</div>
   <label class="cz-capas-sel">Capa: <select data-cz-capa-sel><option value="">Ninguna</option>{"".join(f'<option value="{c["id"]}">{esc(c["nombre"])}</option>' for c in CZ["capas"])}</select></label>
@@ -3154,7 +3154,11 @@ def cz_pagina_principal():
 <p>Más que zonas aisladas, el cerebro funciona en redes: conjuntos de regiones alejadas que se activan juntas. Estas seis son las más estudiadas con neuroimagen en reposo y en tareas.</p>
 <ul class="cz-tarjetas">{redes}</ul></div></section>
 <section class="seccion seccion--suave" id="neurotransmisores"><div class="contenedor contenedor--texto"><h2>Neurotransmisores y <em>neuromoduladores</em></h2>
-<p>Ninguna de estas sustancias es «la molécula de» una emoción. Cada una participa en muchos procesos según dónde actúa y sobre qué receptor.</p>{nts}</div></section>
+<p>Ninguna de estas sustancias es «la molécula de» una emoción. Cada una participa en muchos procesos según dónde actúa y sobre qué receptor.</p>
+<figure class="sn" data-sinapsis><div class="sn-controles"><button type="button" class="boton" data-sn-disparar>Disparar la señal</button>
+<span role="group" aria-label="Qué mostrar"><button type="button" data-sn-modo="normal">Normal</button><button type="button" data-sn-modo="isrs">Con un ISRS</button><button type="button" data-sn-modo="antag">Con un antagonista (cafeína)</button></span></div>
+<figcaption data-sn-info aria-live="polite"></figcaption><p class="cz-aviso">Esquema genérico con fines educativos: no muestra un neurotransmisor ni un fármaco en particular con precisión, y no reemplaza la indicación de un profesional.</p></figure>
+{nts}</div></section>
 <section class="seccion" id="desarrollo"><div class="contenedor"><h2>El cerebro a lo largo de la <em>vida</em></h2><ul class="cz-tarjetas">{des}</ul></div></section>
 <section class="seccion seccion--suave"><div class="contenedor contenedor--texto">
 <h2>Para seguir leyendo en el sitio</h2><ul class="cz-arts">{_cz_articulos(arts)}</ul>
@@ -3225,7 +3229,7 @@ def cz_construir(mapa, nombres):
         return
     ruta = CZ_RUTA
     meta = {"titulo": "Atlas del cerebro y la mente: anatomía y psicología", "descripcion": "Atlas interactivo del cerebro: vistas anatómicas, funciones, emociones, redes, neurotransmisores y qué pasa con el miedo, la memoria o el amor.",
-            "migas": [("Atlas del cerebro y la mente", ruta)], "tipo_pagina": "CollectionPage", "antetitulo": "Atlas",
+            "migas": [("Atlas del cerebro y la mente", ruta)], "tipo_pagina": "CollectionPage", "antetitulo": "Atlas", "scripts": ["sinapsis.js"],
             "schema_extra": [{"@type": "LearningResource", "name": "Atlas del cerebro y la mente", "url": f"{URL}{CZ_RUTA}", "inLanguage": "es",
                               "learningResourceType": ["atlas interactivo", "modelo 3D", "recorridos guiados"], "educationalLevel": "público general",
                               "about": [{"@type": "Thing", "name": n} for n in ("Neuroanatomía", "Neurociencia cognitiva", "Neurociencia afectiva", "Psicología")],

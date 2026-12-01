@@ -1244,6 +1244,38 @@
   cz.addEventListener("click", function (ev) {
     if (ev.target.closest("[data-cz-quiz-sig]") && quiz) { quiz.i++; estado.sel = ""; pintar(null); preguntar(); }
   });
+  // --- comparar dos estructuras o dos fenómenos
+  var COMP = ["#8E7FA8", "#4F8A6F", "#E08E4F"];
+  function opcionesComparar(sel) {
+    var o = '<optgroup label="Fenómenos">' + Object.keys(D.fen).map(function (k) { return '<option value="f:' + k + '"' + ("f:" + k === sel ? " selected" : "") + ">" + esc(D.fen[k].n) + "</option>"; }).join("") + "</optgroup>";
+    o += '<optgroup label="Estructuras">' + Object.keys(D.E).sort(function (a, b) { return D.E[a].n.localeCompare(D.E[b].n); }).map(function (k) { return '<option value="e:' + k + '"' + ("e:" + k === sel ? " selected" : "") + ">" + esc(D.E[k].n) + "</option>"; }).join("") + "</optgroup>";
+    return o;
+  }
+  function idsDe(v) { var p = v.split(":"); return p[0] === "f" ? D.fen[p[1]].e : [p[1]]; }
+  function nombreDe(v) { var p = v.split(":"); return p[0] === "f" ? D.fen[p[1]].n : D.E[p[1]].n; }
+  function comparar(a, b) {
+    if (!D) return;
+    if (tour) salirTour(); if (quiz) salirQuiz();
+    a = a || "f:miedo"; b = b || "f:ansiedad";
+    var A = idsDe(a), B = idsDe(b);
+    estado.colores = {}; estado.sel = "";
+    A.forEach(function (id) { estado.colores[id] = COMP[0]; });
+    B.forEach(function (id) { estado.colores[id] = A.indexOf(id) > -1 ? COMP[2] : COMP[1]; });
+    estado.atenuar = true; aplicar(); mejorVista(A.concat(B));
+    function lista(ids, otros) { return "<ul>" + ids.map(function (id) { return D.E[id] ? '<li><button type="button" class="cz-chip" data-cz-sel="' + id + '">' + esc(D.E[id].n) + "</button>" + (otros.indexOf(id) > -1 ? " <small>(en ambos)</small>" : "") + "</li>" : ""; }).join("") + "</ul>"; }
+    var comunes = A.filter(function (id) { return B.indexOf(id) > -1; });
+    mostrarPanel('<button type="button" class="cz-cerrar" data-cz-cerrar aria-label="Cerrar comparación">×</button><p class="antetitulo">Comparar</p>' +
+      '<div class="cz-comp"><label><span style="--c:' + COMP[0] + '"></span><select data-cz-comp="a">' + opcionesComparar(a) + '</select></label>' +
+      '<label><span style="--c:' + COMP[1] + '"></span><select data-cz-comp="b">' + opcionesComparar(b) + "</select></label></div>" +
+      '<p class="cz-comp-ley"><span style="--c:' + COMP[2] + '"></span> En ambos: ' + (comunes.length ? comunes.map(function (id) { return esc(D.E[id] ? D.E[id].n : id); }).join(", ") : "ninguna región en común") + ".</p>" +
+      '<div class="cz-comp-cols"><div><h3>' + esc(nombreDe(a)) + "</h3>" + lista(A, B) + "</div><div><h3>" + esc(nombreDe(b)) + "</h3>" + lista(B, A) + "</div></div>" +
+      '<p class="cz-aviso">Que dos fenómenos compartan regiones no significa que sean lo mismo: las mismas zonas participan de procesos distintos según la red en la que trabajan.</p>');
+  }
+  cz.addEventListener("change", function (ev) {
+    var s = ev.target.closest && ev.target.closest("[data-cz-comp]"); if (!s) return;
+    comparar(cz.querySelector('[data-cz-comp="a"]').value, cz.querySelector('[data-cz-comp="b"]').value);
+  });
+  cz.addEventListener("click", function (ev) { if (ev.target.closest("[data-cz-comparar]")) comparar(); });
   // --- clics fuera del explorador
   document.addEventListener("click", function (ev) {
     var b = ev.target.closest("[data-cz-fen]"); if (b) { fen(b.getAttribute("data-cz-fen")); var p = document.getElementById("fen-" + b.getAttribute("data-cz-fen")); if (p) p.scrollIntoView({ behavior: "smooth", block: "nearest" }); return; }

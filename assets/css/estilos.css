@@ -1747,3 +1747,34 @@ a.lab-filtro { display: inline-flex; align-items: center; text-decoration: none;
 .il-ayuda { font-size: .9rem; color: var(--texto-2); margin: 0; text-align: center; }
 .il-colores { display: flex; flex-wrap: wrap; gap: .5rem; justify-content: center; }
 .il-colores button { font: inherit; padding: .5rem 1rem; border-radius: 999px; border: 2px solid var(--c); background: var(--papel); color: var(--tinta); cursor: pointer; min-width: 6rem; }
+
+/* Sinapsis animada */
+.sn { margin: 1.5rem 0 2rem; background: var(--papel); border: 1px solid var(--linea); border-radius: 16px; padding: 1rem; }
+.sn-svg { width: 100%; height: auto; display: block; }
+.sn-pre { fill: #E7D3C1; stroke: var(--piedra-oscura); stroke-width: 1.2; }
+.sn-post { fill: #DCE3D0; stroke: var(--piedra-oscura); stroke-width: 1.2; }
+.sn-txt { font-size: 13px; fill: var(--tinta); text-anchor: middle; font-family: var(--f-serif); }
+.sn-txt--chico { font-size: 10.5px; fill: var(--piedra-oscura); font-style: italic; }
+.sn-ves { fill: #F6EDE2; stroke: #B48B6E; stroke-width: 1.4; transition: transform .5s ease; transform-box: fill-box; transform-origin: center; }
+.sn-ves.fusion { transform: translateY(36px) scale(.7); }
+.sn-nt { fill: #E08E4F; }
+.sn-rec path { fill: #8E7FA8; stroke: #5d4f75; stroke-width: 1; transition: fill .2s; }
+.sn-rec.activo path { fill: #E08E4F; }
+.sn-rec.bloq path { fill: #9a9a9a; }
+.sn-rec.bloq::after { content: ""; }
+.sn-trans { fill: #6F8AA3; } .sn-trans.bloq { fill: #b9b9b9; stroke: #B5524A; stroke-width: 2; }
+.sn-controles { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin-top: .6rem; }
+.sn-controles span { display: flex; flex-wrap: wrap; gap: .35rem; }
+.sn-controles [data-sn-modo] { font: inherit; font-size: .85rem; padding: .35rem .75rem; border-radius: 999px; border: 1px solid var(--linea); background: var(--beige); color: var(--texto); cursor: pointer; }
+.sn-controles [data-sn-modo][aria-pressed="true"] { background: var(--accion); color: var(--beige); border-color: var(--accion); }
+.sn figcaption { margin-top: .6rem; font-size: .95rem; }
+/* Atlas: comparar */
+.cz-comp { display: grid; gap: .5rem; }
+.cz-comp label { display: flex; gap: .5rem; align-items: center; }
+.cz-comp select { font: inherit; font-size: .9rem; padding: .35rem .5rem; border-radius: 10px; border: 1px solid var(--linea); background: var(--papel); color: var(--texto); width: 100%; }
+.cz-comp span, .cz-comp-ley span { flex: none; display: inline-block; width: .9rem; height: .9rem; border-radius: 50%; background: var(--c); vertical-align: -2px; }
+.cz-comp-ley { font-size: .9rem; margin: .7rem 0; }
+.cz-comp-cols { display: grid; grid-template-columns: 1fr 1fr; gap: .8rem; }
+.cz-comp-cols h3 { font-size: 1rem; margin: 0 0 .3rem; }
+.cz-comp-cols ul { list-style: none; padding: 0; margin: 0; display: grid; gap: .3rem; }
+.cz-comp-cols small { color: var(--texto-2); }
