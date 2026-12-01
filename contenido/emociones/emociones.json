@@ -1,0 +1,4060 @@
+{
+ "familias": [
+  {
+   "id": "alegria",
+   "nombre": "Alegría",
+   "color": "#E6B655",
+   "desc": "Familia de estados agradables ligados al disfrute, al logro y a la sensación de que algo está bien. Va desde la calma suave hasta la euforia."
+  },
+  {
+   "id": "tristeza",
+   "nombre": "Tristeza",
+   "color": "#6F8AA3",
+   "desc": "Familia de estados ligados a la pérdida, la decepción y la falta de vínculo. Ayudan a procesar lo que importó y a pedir cuidado."
+  },
+  {
+   "id": "miedo",
+   "nombre": "Miedo",
+   "color": "#8E7FA8",
+   "desc": "Familia de respuestas ante amenazas reales o imaginadas, desde la inquietud hasta el terror. Preparan para protegerse, aunque a veces la alarma suena de más."
+  },
+  {
+   "id": "enojo",
+   "nombre": "Enojo",
+   "color": "#C9705F",
+   "desc": "Familia de emociones que aparecen ante injusticias, obstáculos o límites cruzados. Dan energía para defender lo importante y, mal canalizadas, dañan vínculos."
+  },
+  {
+   "id": "asco",
+   "nombre": "Asco",
+   "color": "#8AA06B",
+   "desc": "Familia de rechazos intensos ante lo que sentimos contaminante, físico o moral. Protegen de lo dañino y también pueden alimentar prejuicios."
+  },
+  {
+   "id": "sorpresa",
+   "nombre": "Sorpresa",
+   "color": "#E08E4F",
+   "desc": "Familia de estados de atención ante lo nuevo o inesperado, de la perplejidad al asombro. Orientan la mente a explorar y aprender."
+  },
+  {
+   "id": "verguenza-culpa",
+   "nombre": "Vergüenza y culpa",
+   "color": "#B78574",
+   "desc": "Emociones sociales y morales que surgen cuando sentimos haber fallado ante otros o ante nuestros valores. Cuidan los vínculos, aunque pueden volverse castigos."
+  },
+  {
+   "id": "amor-vinculo",
+   "nombre": "Amor y vínculo",
+   "color": "#D98FA0",
+   "desc": "Familia de afectos de cercanía, cuidado y pertenencia. Sostienen las relaciones que nos hacen sentir seguros."
+  }
+ ],
+ "emociones": [
+  {
+   "id": "alegria",
+   "nombre": "Alegría",
+   "familia": "alegria",
+   "intensidad": 2,
+   "definicion": "Estado de bienestar y energía que aparece cuando algo sale bien, cuando estamos con alguien querido o cuando el momento simplemente se siente bueno.",
+   "funcion": "Marca lo que nos hace bien y nos acerca a otras personas, y refuerza conductas que conviene repetir.",
+   "ayuda": "Cuando nos abre a explorar, jugar y compartir, y cuando fortalece vínculos.",
+   "complica": "Cuando se vuelve una obligación de estar bien siempre, o cuando tapa emociones que también necesitan lugar.",
+   "cuerpo": [
+    "cara",
+    "pecho",
+    "todo"
+   ],
+   "sensaciones": [
+    "sensación de ligereza",
+    "calor en el pecho",
+    "ganas de sonreír o moverte"
+   ],
+   "situaciones": [
+    "logro",
+    "cercania"
+   ],
+   "regular": [
+    "compartila con alguien",
+    "frená un momento para registrarla en el cuerpo",
+    "dejá espacio también para otras emociones"
+   ],
+   "vecinas": [
+    "contento",
+    "entusiasmo",
+    "euforia",
+    "gratitud"
+   ],
+   "cerebro": [
+    "f:emociones",
+    "accumbens",
+    "cpf-ventromedial"
+   ],
+   "articulos": [],
+   "labs": [
+    "/laboratorio-psicologia-positiva-emociones/"
+   ],
+   "cultura": [
+    "intensa-mente-2015"
+   ],
+   "refs": [
+    "nummenmaa2014",
+    "barrett2017",
+    "fredrickson2001"
+   ]
+  },
+  {
+   "id": "contento",
+   "nombre": "Contento",
+   "familia": "alegria",
+   "intensidad": 1,
+   "definicion": "Alegría tranquila y de baja intensidad, la de sentir que las cosas están bastante bien tal como están.",
+   "funcion": "Indica que lo importante está razonablemente cubierto y permite descansar de la búsqueda constante.",
+   "ayuda": "Cuando nos deja disfrutar lo que ya tenemos sin pedir más.",
+   "complica": "Cuando lo confundimos con conformismo y dejamos de atender algo que sí necesita cambio.",
+   "cuerpo": [
+    "pecho",
+    "cara"
+   ],
+   "sensaciones": [
+    "calma en el pecho",
+    "cuerpo relajado",
+    "sonrisa leve"
+   ],
+   "situaciones": [
+    "logro",
+    "cercania"
+   ],
+   "regular": [
+    "notalo en voz alta (\"estoy a gusto\")",
+    "dedicale unos minutos de atención",
+    "compartilo sin buscar nada más"
+   ],
+   "vecinas": [
+    "alegria",
+    "serenidad",
+    "alivio"
+   ],
+   "cerebro": [
+    "f:emociones",
+    "accumbens",
+    "cpf-ventromedial"
+   ],
+   "articulos": [],
+   "labs": [
+    "/laboratorio-psicologia-positiva-emociones/"
+   ],
+   "refs": [
+    "nummenmaa2014",
+    "barrett2017",
+    "fredrickson2001"
+   ]
+  },
+  {
+   "id": "entusiasmo",
+   "nombre": "Entusiasmo",
+   "familia": "alegria",
+   "intensidad": 2,
+   "definicion": "Energía y ganas de empezar o seguir con algo que nos importa y que vemos posible.",
+   "funcion": "Moviliza la acción hacia una meta valorada y sostiene el esfuerzo inicial.",
+   "ayuda": "Cuando impulsa proyectos y contagia a otros.",
+   "complica": "Cuando se dispara sin planificar y después se agota, o cuando se espera que dure igual todo el tiempo.",
+   "cuerpo": [
+    "pecho",
+    "piernas",
+    "todo"
+   ],
+   "sensaciones": [
+    "energía en el cuerpo",
+    "ganas de moverte",
+    "pensamientos acelerados y animados"
+   ],
+   "situaciones": [
+    "novedad",
+    "logro"
+   ],
+   "regular": [
+    "bajalo a pasos concretos",
+    "escribí qué necesitás para sostenerlo",
+    "descansá antes de que baje solo"
+   ],
+   "vecinas": [
+    "ilusion",
+    "alegria",
+    "esperanza"
+   ],
+   "cerebro": [
+    "f:emociones",
+    "accumbens",
+    "cpf-ventromedial"
+   ],
+   "articulos": [],
+   "labs": [
+    "/laboratorio-psicologia-positiva-emociones/"
+   ],
+   "refs": [
+    "nummenmaa2014",
+    "barrett2017",
+    "fredrickson2001"
+   ]
+  },
+  {
+   "id": "gratitud",
+   "nombre": "Gratitud",
+   "familia": "alegria",
+   "intensidad": 2,
+   "definicion": "Reconocimiento cálido hacia alguien (o algo) que nos dio o nos facilitó algo valioso.",
+   "funcion": "Fortalece los lazos y motiva a devolver y a cuidar lo recibido.",
+   "ayuda": "Cuando nos hace ver el apoyo que tenemos y mejora el vínculo.",
+   "complica": "Cuando se siente como deuda impagable o se exige de forma forzada (\"tenés que agradecer\").",
+   "cuerpo": [
+    "pecho",
+    "cara"
+   ],
+   "sensaciones": [
+    "calor en el pecho",
+    "ternura",
+    "ganas de decir gracias"
+   ],
+   "situaciones": [
+    "cercania"
+   ],
+   "regular": [
+    "decirlo o escribirlo concretamente",
+    "distinguirla de la obligación de agradecer",
+    "registrar detalles de lo recibido"
+   ],
+   "vecinas": [
+    "alegria",
+    "carino",
+    "ternura"
+   ],
+   "cerebro": [
+    "f:emociones",
+    "accumbens",
+    "cpf-ventromedial"
+   ],
+   "articulos": [],
+   "labs": [
+    "/laboratorio-psicologia-positiva-emociones/"
+   ],
+   "refs": [
+    "nummenmaa2014",
+    "barrett2017",
+    "fredrickson2001"
+   ]
+  },
+  {
+   "id": "orgullo",
+   "nombre": "Orgullo",
+   "familia": "alegria",
+   "intensidad": 2,
+   "definicion": "Satisfacción por algo logrado o por quienes somos, nuestros seres queridos o nuestro grupo.",
+   "funcion": "Señala que hicimos algo valorado socialmente y sostiene el esfuerzo por seguir mejorando.",
+   "ayuda": "Cuando reconoce un logro real y motiva a persistir.",
+   "complica": "Cuando se vuelve arrogancia, comparación constante o dependencia del aplauso.",
+   "cuerpo": [
+    "pecho",
+    "cabeza",
+    "cara"
+   ],
+   "sensaciones": [
+    "pecho expandido",
+    "postura más erguida",
+    "sonrisa"
+   ],
+   "situaciones": [
+    "logro"
+   ],
+   "regular": [
+    "reconocer el esfuerzo y no solo el resultado",
+    "compartirlo con quienes te acompañaron",
+    "diferenciar orgullo de soberbia"
+   ],
+   "vecinas": [
+    "alegria",
+    "entusiasmo",
+    "verguenza"
+   ],
+   "cerebro": [
+    "f:identidad",
+    "cpf-ventromedial",
+    "accumbens"
+   ],
+   "articulos": [],
+   "labs": [
+    "/laboratorio-psicologia-positiva-emociones/"
+   ],
+   "refs": [
+    "nummenmaa2014",
+    "barrett2017",
+    "fredrickson2001"
+   ]
+  },
+  {
+   "id": "esperanza",
+   "nombre": "Esperanza",
+   "familia": "alegria",
+   "intensidad": 2,
+   "definicion": "Confianza razonable en que algo mejor es posible, junto con la idea de que hay caminos para llegar.",
+   "funcion": "Sostiene la acción en situaciones difíciles y mantiene abierta la posibilidad de cambio.",
+   "ayuda": "Cuando acompaña planes concretos y ayuda a atravesar etapas duras.",
+   "complica": "Cuando es solo deseo sin acción o se convierte en espera pasiva.",
+   "cuerpo": [
+    "pecho",
+    "cabeza"
+   ],
+   "sensaciones": [
+    "ligereza en el pecho",
+    "mirada hacia adelante",
+    "inquietud suave"
+   ],
+   "situaciones": [
+    "perdida",
+    "incertidumbre"
+   ],
+   "regular": [
+    "dividir la meta en pasos",
+    "buscar apoyo",
+    "registrar pequeños avances"
+   ],
+   "vecinas": [
+    "ilusion",
+    "expectativa",
+    "alegria"
+   ],
+   "cerebro": [
+    "f:emociones",
+    "accumbens",
+    "cpf-ventromedial"
+   ],
+   "articulos": [],
+   "labs": [
+    "/laboratorio-psicologia-positiva-vinculos-y-sentido/"
+   ],
+   "refs": [
+    "nummenmaa2014",
+    "barrett2017",
+    "fredrickson2001"
+   ]
+  },
+  {
+   "id": "serenidad",
+   "nombre": "Serenidad",
+   "familia": "alegria",
+   "intensidad": 1,
+   "definicion": "Calma con una sensación de equilibrio, en la que el cuerpo y la mente no están en alerta.",
+   "funcion": "Permite recuperarse, pensar con claridad y estar presente con otras personas.",
+   "ayuda": "Cuando nos ayuda a descansar y decidir con más claridad.",
+   "complica": "Cuando se usa para evitar sentir algo que necesita atención.",
+   "cuerpo": [
+    "pecho",
+    "todo",
+    "cara"
+   ],
+   "sensaciones": [
+    "respiración lenta",
+    "músculos sueltos",
+    "mente más quieta"
+   ],
+   "situaciones": [
+    "cercania"
+   ],
+   "regular": [
+    "respiración lenta",
+    "caminar sin apuro",
+    "rutinas de descanso"
+   ],
+   "vecinas": [
+    "alivio",
+    "contento"
+   ],
+   "cerebro": [
+    "parasimpatico",
+    "f:cuerpo"
+   ],
+   "articulos": [
+    "respiracion-y-emociones"
+   ],
+   "labs": [
+    "/laboratorio-de-respiraciones/"
+   ],
+   "refs": [
+    "nummenmaa2014",
+    "barrett2017",
+    "fredrickson2001"
+   ]
+  },
+  {
+   "id": "diversion",
+   "nombre": "Diversión",
+   "familia": "alegria",
+   "intensidad": 2,
+   "definicion": "Alegría ligada al juego, la risa y lo placentero sin objetivo serio.",
+   "funcion": "Favorece el vínculo, alivia la tensión y permite explorar sin presión.",
+   "ayuda": "Cuando nos reconecta con otras personas y alivia el estrés.",
+   "complica": "Cuando se usa para evitar permanentemente lo que duele o a costa de otros.",
+   "cuerpo": [
+    "cara",
+    "pecho",
+    "todo"
+   ],
+   "sensaciones": [
+    "risa",
+    "energía liviana",
+    "ganas de seguir"
+   ],
+   "situaciones": [
+    "novedad",
+    "cercania"
+   ],
+   "regular": [
+    "jugar sin objetivo",
+    "reír con otros",
+    "reservar espacios de ocio"
+   ],
+   "vecinas": [
+    "alegria",
+    "euforia"
+   ],
+   "cerebro": [
+    "f:emociones",
+    "accumbens",
+    "cpf-ventromedial"
+   ],
+   "articulos": [],
+   "labs": [
+    "/laboratorio-psicologia-positiva-emociones/"
+   ],
+   "refs": [
+    "nummenmaa2014",
+    "barrett2017",
+    "fredrickson2001"
+   ]
+  },
+  {
+   "id": "alivio",
+   "nombre": "Alivio",
+   "familia": "alegria",
+   "intensidad": 2,
+   "definicion": "Descenso del malestar cuando algo temido o doloroso termina o resulta menos grave de lo previsto.",
+   "funcion": "Marca el fin de una amenaza y permite que el cuerpo recupere su calma.",
+   "ayuda": "Cuando permite descansar y recuperarse.",
+   "complica": "Cuando viene mezclado con culpa (por ejemplo, tras el final de una enfermedad larga) y no se lo reconoce.",
+   "cuerpo": [
+    "pecho",
+    "estomago",
+    "todo"
+   ],
+   "sensaciones": [
+    "suspiro",
+    "soltar la tensión",
+    "piernas flojas"
+   ],
+   "situaciones": [
+    "amenaza",
+    "incertidumbre"
+   ],
+   "regular": [
+    "dejar que el cuerpo suelte (respirar, estirarse)",
+    "permitir que convivan alivio y tristeza",
+    "descansar"
+   ],
+   "vecinas": [
+    "serenidad",
+    "contento"
+   ],
+   "cerebro": [
+    "parasimpatico"
+   ],
+   "articulos": [],
+   "labs": [
+    "/laboratorio-de-respiraciones/"
+   ],
+   "refs": [
+    "nummenmaa2014",
+    "barrett2017",
+    "fredrickson2001"
+   ]
+  },
+  {
+   "id": "euforia",
+   "nombre": "Euforia",
+   "familia": "alegria",
+   "intensidad": 3,
+   "definicion": "Alegría muy intensa y expansiva, con mucha energía y ganas de actuar o celebrar.",
+   "funcion": "Acompaña momentos excepcionales y refuerza fuertemente lo vivido.",
+   "ayuda": "Cuando se disfruta en un momento de celebración.",
+   "complica": "Cuando es persistente, desproporcionada y se acompaña de poco sueño o decisiones impulsivas; allí conviene consultar.",
+   "cuerpo": [
+    "todo",
+    "pecho",
+    "cabeza"
+   ],
+   "sensaciones": [
+    "energía desbordada",
+    "corazón rápido",
+    "ganas de moverte o hablar sin parar"
+   ],
+   "situaciones": [
+    "logro",
+    "novedad"
+   ],
+   "regular": [
+    "disfrutarla sin tomar decisiones grandes en caliente",
+    "dormir bien",
+    "avisar a alguien de confianza si se prolonga"
+   ],
+   "vecinas": [
+    "alegria",
+    "entusiasmo"
+   ],
+   "cerebro": [
+    "f:emociones",
+    "accumbens",
+    "cpf-ventromedial"
+   ],
+   "articulos": [],
+   "labs": [
+    "/laboratorio-psicologia-positiva-emociones/"
+   ],
+   "refs": [
+    "nummenmaa2014",
+    "barrett2017",
+    "fredrickson2001"
+   ]
+  },
+  {
+   "id": "ilusion",
+   "nombre": "Ilusión",
+   "familia": "alegria",
+   "intensidad": 2,
+   "definicion": "Esperanza mezclada con entusiasmo por algo que todavía no ocurrió pero que imaginamos con alegría.",
+   "funcion": "Alimenta la motivación y da sentido a lo que viene.",
+   "ayuda": "Cuando orienta proyectos y vínculos.",
+   "complica": "Cuando las expectativas son tan altas que la realidad decepciona.",
+   "cuerpo": [
+    "pecho",
+    "cabeza"
+   ],
+   "sensaciones": [
+    "cosquilleo",
+    "ganas de contarlo",
+    "pensamiento puesto en el futuro"
+   ],
+   "situaciones": [
+    "novedad",
+    "incertidumbre"
+   ],
+   "regular": [
+    "imaginar también los pasos concretos",
+    "contrastar con lo realista",
+    "cuidar expectativas"
+   ],
+   "vecinas": [
+    "esperanza",
+    "entusiasmo",
+    "decepcion"
+   ],
+   "cerebro": [
+    "f:emociones",
+    "accumbens",
+    "cpf-ventromedial"
+   ],
+   "articulos": [],
+   "labs": [
+    "/laboratorio-psicologia-positiva-emociones/"
+   ],
+   "refs": [
+    "nummenmaa2014",
+    "barrett2017",
+    "fredrickson2001"
+   ]
+  },
+  {
+   "id": "tristeza",
+   "nombre": "Tristeza",
+   "familia": "tristeza",
+   "intensidad": 2,
+   "definicion": "Estado de decaimiento y dolor ante una pérdida, una decepción o algo que no pudo ser.",
+   "funcion": "Indica que algo importante se perdió, baja el ritmo para procesar y mueve a pedir apoyo.",
+   "ayuda": "Cuando nos permite elaborar una pérdida y recibir consuelo.",
+   "complica": "Cuando se prolonga mucho, aísla y afecta el sueño, el apetito o el funcionamiento; ahí conviene consultar.",
+   "cuerpo": [
+    "pecho",
+    "garganta",
+    "cara"
+   ],
+   "sensaciones": [
+    "nudo en la garganta",
+    "peso en el pecho",
+    "ganas de llorar o de aislarte"
+   ],
+   "situaciones": [
+    "perdida"
+   ],
+   "regular": [
+    "llorar si surge",
+    "hablar con alguien de confianza",
+    "bajar el ritmo y cuidar el sueño y la comida"
+   ],
+   "vecinas": [
+    "pena",
+    "melancolia",
+    "desanimo",
+    "duelo"
+   ],
+   "cerebro": [
+    "f:emociones",
+    "cingulada-anterior",
+    "insula"
+   ],
+   "articulos": [
+    "distimia-la-tristeza-que-no-se-va",
+    "el-duelo-y-sus-tiempos"
+   ],
+   "labs": [
+    "/laboratorio-de-pena-y-enojo/"
+   ],
+   "cultura": [
+    "intensa-mente-2015",
+    "el-demonio-de-la-depresion-2001"
+   ],
+   "refs": [
+    "nummenmaa2014",
+    "barrett2017"
+   ]
+  },
+  {
+   "id": "pena",
+   "nombre": "Pena",
+   "familia": "tristeza",
+   "intensidad": 1,
+   "definicion": "Tristeza suave y a menudo compasiva, por algo o alguien que lastimó o se perdió.",
+   "funcion": "Conecta con lo que nos importa y despierta cuidado.",
+   "ayuda": "Cuando nos acerca a otros y mueve a ayudar.",
+   "complica": "Cuando se mezcla con lástima que distancia.",
+   "cuerpo": [
+    "pecho",
+    "garganta"
+   ],
+   "sensaciones": [
+    "suspiro",
+    "pecho oprimido",
+    "ganas de abrazar"
+   ],
+   "situaciones": [
+    "perdida",
+    "cercania"
+   ],
+   "regular": [
+    "acompañar sin arreglar",
+    "permitirte sentirla",
+    "actos pequeños de cuidado"
+   ],
+   "vecinas": [
+    "tristeza",
+    "compasion"
+   ],
+   "cerebro": [
+    "f:emociones",
+    "cingulada-anterior",
+    "insula"
+   ],
+   "articulos": [],
+   "labs": [
+    "/laboratorio-de-pena-y-enojo/"
+   ],
+   "refs": [
+    "nummenmaa2014",
+    "barrett2017"
+   ]
+  },
+  {
+   "id": "melancolia",
+   "nombre": "Melancolía",
+   "familia": "tristeza",
+   "intensidad": 1,
+   "definicion": "Tristeza serena, reflexiva y a veces dulce, ligada a lo que pasó o a lo que no fue.",
+   "funcion": "Invita a mirar hacia adentro y a darle sentido a lo vivido.",
+   "ayuda": "Cuando alimenta la creatividad y la reflexión.",
+   "complica": "Cuando se estanca y confunde con depresión clínica (término que históricamente también se usó para ella).",
+   "cuerpo": [
+    "pecho",
+    "cabeza"
+   ],
+   "sensaciones": [
+    "mirada perdida",
+    "peso suave",
+    "ganas de silencio"
+   ],
+   "situaciones": [
+    "perdida",
+    "incertidumbre"
+   ],
+   "regular": [
+    "escribir o hacer arte",
+    "caminar",
+    "hablarlo con alguien"
+   ],
+   "vecinas": [
+    "nostalgia",
+    "tristeza"
+   ],
+   "cerebro": [
+    "f:emociones",
+    "cingulada-anterior",
+    "insula"
+   ],
+   "articulos": [],
+   "labs": [
+    "/laboratorio-de-mono-no-aware/"
+   ],
+   "cultura": [
+    "melancolia-i-1514"
+   ],
+   "refs": [
+    "nummenmaa2014",
+    "barrett2017"
+   ]
+  },
+  {
+   "id": "nostalgia",
+   "nombre": "Nostalgia",
+   "familia": "tristeza",
+   "intensidad": 1,
+   "definicion": "Mezcla de calidez y tristeza al recordar tiempos, lugares o personas queridas del pasado.",
+   "funcion": "Refuerza el sentido de continuidad e identidad y recuerda los vínculos importantes.",
+   "ayuda": "Cuando nos hace sentir acompañados y con raíces.",
+   "complica": "Cuando idealiza el pasado y dificulta disfrutar el presente.",
+   "cuerpo": [
+    "pecho",
+    "garganta"
+   ],
+   "sensaciones": [
+    "calidez con un dejo triste",
+    "ojos húmedos",
+    "sonrisa nostálgica"
+   ],
+   "situaciones": [
+    "perdida",
+    "cercania"
+   ],
+   "regular": [
+    "compartir recuerdos",
+    "mirar fotos",
+    "llevar algo del pasado al presente"
+   ],
+   "vecinas": [
+    "melancolia",
+    "tristeza",
+    "desolacion"
+   ],
+   "cerebro": [
+    "f:emociones",
+    "cingulada-anterior",
+    "insula"
+   ],
+   "articulos": [],
+   "labs": [
+    "/laboratorio-de-saudade/"
+   ],
+   "cultura": [
+    "aftersun-2022"
+   ],
+   "refs": [
+    "nummenmaa2014",
+    "barrett2017"
+   ]
+  },
+  {
+   "id": "soledad",
+   "nombre": "Soledad",
+   "familia": "tristeza",
+   "intensidad": 2,
+   "definicion": "Sensación de estar desconectado o de no tener el vínculo que se necesita, aunque haya gente alrededor.",
+   "funcion": "Señala la necesidad de conexión y empuja a buscarla.",
+   "ayuda": "Cuando mueve a reencontrarse con personas.",
+   "complica": "Cuando se cronifica y lleva a retirarse más (mayor evitación), afectando la salud.",
+   "cuerpo": [
+    "pecho",
+    "estomago"
+   ],
+   "sensaciones": [
+    "vacío en el pecho",
+    "frío",
+    "inquietud"
+   ],
+   "situaciones": [
+    "rechazo",
+    "cercania"
+   ],
+   "regular": [
+    "dar un paso pequeño de contacto",
+    "actividades grupales",
+    "distinguir soledad elegida de no deseada"
+   ],
+   "vecinas": [
+    "tristeza",
+    "desolacion"
+   ],
+   "cerebro": [
+    "f:empatia",
+    "cingulada-anterior"
+   ],
+   "articulos": [
+    "la-soledad"
+   ],
+   "labs": [
+    "/laboratorio-de-soledad-y-conexion/"
+   ],
+   "cultura": [
+    "cien-anos-de-soledad-1967"
+   ],
+   "refs": [
+    "nummenmaa2014",
+    "barrett2017"
+   ]
+  },
+  {
+   "id": "desanimo",
+   "nombre": "Desánimo",
+   "familia": "tristeza",
+   "intensidad": 1,
+   "definicion": "Falta de energía y de ganas ante tareas o proyectos, con sensación de que esfuerzo no vale la pena.",
+   "funcion": "Puede indicar cansancio, sobrecarga o metas que ya no tienen sentido.",
+   "ayuda": "Cuando avisa que hace falta descanso o cambio de rumbo.",
+   "complica": "Cuando persiste semanas y se acompaña de otros síntomas: conviene consultar.",
+   "cuerpo": [
+    "todo",
+    "piernas",
+    "cabeza"
+   ],
+   "sensaciones": [
+    "cuerpo pesado",
+    "poca energía",
+    "cuesta empezar"
+   ],
+   "situaciones": [
+    "perdida",
+    "error-propio"
+   ],
+   "regular": [
+    "hacer una cosa mínima",
+    "descansar de verdad",
+    "buscar apoyo"
+   ],
+   "vecinas": [
+    "tristeza",
+    "aburrimiento",
+    "resignacion"
+   ],
+   "cerebro": [
+    "f:emociones",
+    "cingulada-anterior",
+    "insula"
+   ],
+   "articulos": [
+    "depresion-senales-y-tratamiento",
+    "activacion-conductual"
+   ],
+   "labs": [
+    "/laboratorio-de-animo/"
+   ],
+   "refs": [
+    "nummenmaa2014",
+    "barrett2017"
+   ]
+  },
+  {
+   "id": "decepcion",
+   "nombre": "Decepción",
+   "familia": "tristeza",
+   "intensidad": 2,
+   "definicion": "Tristeza porque algo o alguien no estuvo a la altura de lo que esperábamos.",
+   "funcion": "Ajusta expectativas y nos informa sobre qué valorábamos.",
+   "ayuda": "Cuando permite ver con más realismo.",
+   "complica": "Cuando se transforma en cinismo o desconfianza generalizada.",
+   "cuerpo": [
+    "pecho",
+    "estomago"
+   ],
+   "sensaciones": [
+    "golpe en el estómago",
+    "pecho hundido",
+    "bronca mezclada"
+   ],
+   "situaciones": [
+    "perdida",
+    "injusticia"
+   ],
+   "regular": [
+    "nombrar la expectativa",
+    "conversar con la otra persona",
+    "revisar qué era realista"
+   ],
+   "vecinas": [
+    "tristeza",
+    "enojo",
+    "ilusion"
+   ],
+   "cerebro": [
+    "f:emociones",
+    "cingulada-anterior",
+    "insula"
+   ],
+   "articulos": [],
+   "labs": [
+    "/laboratorio-de-pena-y-enojo/"
+   ],
+   "refs": [
+    "nummenmaa2014",
+    "barrett2017"
+   ]
+  },
+  {
+   "id": "duelo",
+   "nombre": "Duelo",
+   "familia": "tristeza",
+   "intensidad": 3,
+   "definicion": "Respuesta compleja a la pérdida de alguien o algo muy querido, con tristeza, nostalgia, enojo, culpa o alivio mezclados.",
+   "funcion": "Ayuda a adaptarse poco a poco a una vida sin lo perdido y a mantener un vínculo simbólico.",
+   "ayuda": "Cuando se transita con apoyo y tiempo propio.",
+   "complica": "Cuando se bloquea durante mucho tiempo o se exige que termine rápido.",
+   "cuerpo": [
+    "todo",
+    "pecho",
+    "garganta"
+   ],
+   "sensaciones": [
+    "oleadas de llanto",
+    "cansancio",
+    "vacío"
+   ],
+   "situaciones": [
+    "perdida"
+   ],
+   "regular": [
+    "rituales de despedida",
+    "acompañamiento",
+    "dejar que las oleadas vengan y se vayan"
+   ],
+   "vecinas": [
+    "tristeza",
+    "nostalgia",
+    "desolacion"
+   ],
+   "cerebro": [
+    "f:emociones",
+    "cingulada-anterior",
+    "insula"
+   ],
+   "articulos": [
+    "el-duelo-y-sus-tiempos",
+    "duelo-por-una-separacion",
+    "duelo-por-una-mascota",
+    "duelo-perinatal"
+   ],
+   "labs": [
+    "/laboratorio-de-duelo/"
+   ],
+   "cultura": [
+    "una-pena-en-observacion-1961",
+    "el-ano-del-pensamiento-magico-2005"
+   ],
+   "refs": [
+    "nummenmaa2014",
+    "barrett2017"
+   ]
+  },
+  {
+   "id": "desolacion",
+   "nombre": "Desolación",
+   "familia": "tristeza",
+   "intensidad": 3,
+   "definicion": "Tristeza muy profunda con sensación de vacío y de que nada puede consolar.",
+   "funcion": "Indica un dolor grande ante una pérdida enorme y llama a ser cuidados.",
+   "ayuda": "Cuando permite pedir y recibir compañía.",
+   "complica": "Cuando se prolonga, hay ideas de no querer vivir o desesperanza intensa.",
+   "cuerpo": [
+    "pecho",
+    "todo",
+    "garganta"
+   ],
+   "sensaciones": [
+    "vacío enorme",
+    "falta de aire",
+    "cansancio total"
+   ],
+   "situaciones": [
+    "perdida"
+   ],
+   "regular": [
+    "no estar solo",
+    "contacto con profesionales si hay ideas de hacerse daño",
+    "rutinas mínimas"
+   ],
+   "vecinas": [
+    "tristeza",
+    "duelo"
+   ],
+   "cerebro": [
+    "f:emociones",
+    "cingulada-anterior",
+    "insula"
+   ],
+   "articulos": [
+    "prevencion-del-suicidio"
+   ],
+   "labs": [
+    "/laboratorio-de-duelo/"
+   ],
+   "refs": [
+    "nummenmaa2014",
+    "barrett2017"
+   ]
+  },
+  {
+   "id": "aburrimiento",
+   "nombre": "Aburrimiento",
+   "familia": "tristeza",
+   "intensidad": 1,
+   "definicion": "Sensación de vacío o de falta de interés cuando nada nos atrae lo suficiente.",
+   "funcion": "Indica que la actividad actual no nos motiva y empuja a buscar algo con más sentido.",
+   "ayuda": "Cuando nos lleva a explorar o crear algo nuevo.",
+   "complica": "Cuando se tapa de inmediato con pantallas o consumo.",
+   "cuerpo": [
+    "cabeza",
+    "todo"
+   ],
+   "sensaciones": [
+    "inquietud",
+    "ganas de cambiar de actividad",
+    "pesadez"
+   ],
+   "situaciones": [
+    "novedad",
+    "incertidumbre"
+   ],
+   "regular": [
+    "probar algo nuevo",
+    "tolerar unos minutos sin estímulo",
+    "buscar desafíos medidos"
+   ],
+   "vecinas": [
+    "desanimo",
+    "curiosidad"
+   ],
+   "cerebro": [
+    "f:emociones",
+    "cingulada-anterior",
+    "insula"
+   ],
+   "articulos": [
+    "pantallas-y-redes-sociales"
+   ],
+   "labs": [
+    "/laboratorio-de-pantallas/"
+   ],
+   "refs": [
+    "nummenmaa2014",
+    "barrett2017"
+   ]
+  },
+  {
+   "id": "resignacion",
+   "nombre": "Resignación",
+   "familia": "tristeza",
+   "intensidad": 1,
+   "definicion": "Aceptación cansada de algo que no se puede cambiar, a veces con tristeza.",
+   "funcion": "Puede proteger de seguir luchando contra lo imposible.",
+   "ayuda": "Cuando es una aceptación activa que libera energía.",
+   "complica": "Cuando se trata de rendirse ante algo que sí se podía cambiar.",
+   "cuerpo": [
+    "pecho",
+    "todo"
+   ],
+   "sensaciones": [
+    "suspiro",
+    "hombros caídos",
+    "cuerpo cansado"
+   ],
+   "situaciones": [
+    "perdida",
+    "injusticia"
+   ],
+   "regular": [
+    "distinguir lo que depende de uno",
+    "buscar apoyo",
+    "reflexionar sobre qué sí se puede hacer"
+   ],
+   "vecinas": [
+    "desanimo",
+    "tristeza"
+   ],
+   "cerebro": [
+    "f:emociones",
+    "cingulada-anterior",
+    "insula"
+   ],
+   "articulos": [],
+   "labs": [
+    "/laboratorio-de-pena-y-enojo/"
+   ],
+   "refs": [
+    "nummenmaa2014",
+    "barrett2017"
+   ]
+  },
+  {
+   "id": "miedo",
+   "nombre": "Miedo",
+   "familia": "miedo",
+   "intensidad": 2,
+   "definicion": "Respuesta ante una amenaza percibida, presente o inminente, que prepara al cuerpo para huir, quedarse quieto o defenderse.",
+   "funcion": "Protege: aumenta la atención y moviliza energía para ponernos a salvo.",
+   "ayuda": "Cuando nos hace cuidar lo importante y reaccionar a un peligro real.",
+   "complica": "Cuando la alarma se dispara ante peligros que no son tales y lleva a evitar cosas valiosas.",
+   "cuerpo": [
+    "pecho",
+    "estomago",
+    "piernas",
+    "todo"
+   ],
+   "sensaciones": [
+    "corazón acelerado",
+    "manos frías o sudadas",
+    "ganas de huir o de quedarte inmóvil"
+   ],
+   "situaciones": [
+    "amenaza",
+    "incertidumbre"
+   ],
+   "regular": [
+    "respirar lento con exhalación larga",
+    "ubicarte en el presente (mirar 5 cosas)",
+    "acercarte de a poco a lo temido"
+   ],
+   "vecinas": [
+    "susto",
+    "ansiedad",
+    "panico",
+    "terror"
+   ],
+   "cerebro": [
+    "f:miedo",
+    "amigdala",
+    "insula"
+   ],
+   "articulos": [
+    "joseph-ledoux-y-el-miedo",
+    "fobias",
+    "respiracion-y-emociones"
+   ],
+   "labs": [
+    "/laboratorio-de-miedos-y-fobias/"
+   ],
+   "cultura": [
+    "intensa-mente-2015"
+   ],
+   "refs": [
+    "nummenmaa2014",
+    "barrett2017",
+    "ledoux2000"
+   ]
+  },
+  {
+   "id": "susto",
+   "nombre": "Susto",
+   "familia": "miedo",
+   "intensidad": 2,
+   "definicion": "Reacción breve y brusca ante algo inesperado que parece peligroso.",
+   "funcion": "Detiene lo que hacemos y prepara al cuerpo en una fracción de segundo.",
+   "ayuda": "Cuando nos protege de un peligro repentino.",
+   "complica": "Cuando deja el cuerpo en alerta mucho tiempo después.",
+   "cuerpo": [
+    "pecho",
+    "todo"
+   ],
+   "sensaciones": [
+    "sobresalto",
+    "corazón disparado",
+    "respiración cortada"
+   ],
+   "situaciones": [
+    "amenaza",
+    "novedad"
+   ],
+   "regular": [
+    "respirar y apoyar los pies",
+    "nombrar qué pasó",
+    "dejar que el temblor baje"
+   ],
+   "vecinas": [
+    "miedo",
+    "sobresalto",
+    "terror"
+   ],
+   "cerebro": [
+    "f:miedo",
+    "amigdala",
+    "insula"
+   ],
+   "articulos": [
+    "el-susto-y-la-perdida-del-alma"
+   ],
+   "labs": [
+    "/laboratorio-de-miedos-y-fobias/"
+   ],
+   "refs": [
+    "nummenmaa2014",
+    "barrett2017",
+    "ledoux2000"
+   ]
+  },
+  {
+   "id": "ansiedad",
+   "nombre": "Ansiedad",
+   "familia": "miedo",
+   "intensidad": 2,
+   "definicion": "Inquietud ante algo que todavía no ocurrió pero que imaginamos como amenaza, con tensión corporal y pensamientos anticipatorios.",
+   "funcion": "Prepara para lo que viene y mueve a planificar o evitar riesgos.",
+   "ayuda": "Cuando nos lleva a prepararnos (un examen, una entrevista).",
+   "complica": "Cuando se vuelve constante, desproporcionada y condiciona la vida diaria.",
+   "cuerpo": [
+    "pecho",
+    "estomago",
+    "cabeza",
+    "todo"
+   ],
+   "sensaciones": [
+    "nudo en el estómago",
+    "pensamientos que corren",
+    "tensión en hombros y mandíbula"
+   ],
+   "situaciones": [
+    "incertidumbre",
+    "amenaza"
+   ],
+   "regular": [
+    "respiración lenta",
+    "poner por escrito lo que preocupa",
+    "dividir tareas en pasos pequeños"
+   ],
+   "vecinas": [
+    "preocupacion",
+    "nerviosismo",
+    "angustia"
+   ],
+   "cerebro": [
+    "f:ansiedad",
+    "amigdala",
+    "cingulada-anterior"
+   ],
+   "articulos": [
+    "ansiedad-anticipatoria",
+    "ansiedad-generalizada",
+    "ansiedad-cuando-el-cuerpo-habla"
+   ],
+   "labs": [
+    "/laboratorio-de-ansiedad/"
+   ],
+   "refs": [
+    "nummenmaa2014",
+    "barrett2017",
+    "ledoux2000"
+   ]
+  },
+  {
+   "id": "angustia",
+   "nombre": "Angustia",
+   "familia": "miedo",
+   "intensidad": 3,
+   "definicion": "Malestar intenso y difuso, con opresión en el pecho o la garganta, sin un objeto claro del que protegerse.",
+   "funcion": "Señala que algo importante está en juego, aunque no sepamos bien qué.",
+   "ayuda": "Cuando se escucha y lleva a revisar algo de la vida.",
+   "complica": "Cuando se desborda o se tapa con distracciones sin entender de qué habla.",
+   "cuerpo": [
+    "pecho",
+    "garganta",
+    "estomago"
+   ],
+   "sensaciones": [
+    "opresión en el pecho",
+    "falta de aire",
+    "inquietud"
+   ],
+   "situaciones": [
+    "incertidumbre",
+    "perdida"
+   ],
+   "regular": [
+    "respiración lenta",
+    "hablarlo con alguien",
+    "ponerle palabras escribiendo"
+   ],
+   "vecinas": [
+    "ansiedad",
+    "panico",
+    "desolacion"
+   ],
+   "cerebro": [
+    "f:miedo",
+    "amigdala",
+    "insula"
+   ],
+   "articulos": [
+    "ansiedad-cuando-el-cuerpo-habla"
+   ],
+   "labs": [
+    "/laboratorio-de-la-angustia/"
+   ],
+   "cultura": [
+    "el-grito-1893"
+   ],
+   "refs": [
+    "nummenmaa2014",
+    "barrett2017",
+    "ledoux2000"
+   ]
+  },
+  {
+   "id": "panico",
+   "nombre": "Pánico",
+   "familia": "miedo",
+   "intensidad": 3,
+   "definicion": "Oleada súbita de miedo muy intenso con fuertes síntomas físicos, aun sin un peligro externo evidente.",
+   "funcion": "Es una alarma extrema que movilizó el cuerpo, aunque en el pánico recurrente la señal no se ajusta a la situación.",
+   "ayuda": "Cuando permite escapar de un peligro real.",
+   "complica": "Cuando aparecen ataques repetidos y miedo a volver a tenerlos.",
+   "cuerpo": [
+    "pecho",
+    "todo",
+    "cabeza"
+   ],
+   "sensaciones": [
+    "palpitaciones",
+    "falta de aire",
+    "temblor y mareo"
+   ],
+   "situaciones": [
+    "amenaza"
+   ],
+   "regular": [
+    "recordar que sube y baja en minutos",
+    "exhalar lento",
+    "consultar si se repite"
+   ],
+   "vecinas": [
+    "miedo",
+    "terror",
+    "angustia"
+   ],
+   "cerebro": [
+    "f:miedo",
+    "amigdala",
+    "insula"
+   ],
+   "articulos": [
+    "ataque-de-panico-que-hacer"
+   ],
+   "labs": [
+    "/laboratorio-de-ataques-de-panico/"
+   ],
+   "refs": [
+    "nummenmaa2014",
+    "barrett2017",
+    "ledoux2000"
+   ]
+  },
+  {
+   "id": "preocupacion",
+   "nombre": "Preocupación",
+   "familia": "miedo",
+   "intensidad": 1,
+   "definicion": "Pensamientos repetidos sobre posibles problemas futuros, con inquietud moderada.",
+   "funcion": "Ayuda a anticipar problemas y a resolverlos antes de que ocurran.",
+   "ayuda": "Cuando lleva a actuar y a resolver.",
+   "complica": "Cuando da vueltas sin resolver y desgasta.",
+   "cuerpo": [
+    "cabeza",
+    "estomago"
+   ],
+   "sensaciones": [
+    "mente que da vueltas",
+    "tensión leve",
+    "dificultad para soltar"
+   ],
+   "situaciones": [
+    "incertidumbre"
+   ],
+   "regular": [
+    "fijar un \"momento de preocuparse\"",
+    "distinguir lo que depende de uno",
+    "pasar a una acción concreta"
+   ],
+   "vecinas": [
+    "ansiedad",
+    "nerviosismo",
+    "inseguridad"
+   ],
+   "cerebro": [
+    "f:miedo",
+    "amigdala",
+    "insula"
+   ],
+   "articulos": [
+    "pensamientos-intrusivos"
+   ],
+   "labs": [
+    "/laboratorio-de-pensamientos-repetitivos/"
+   ],
+   "refs": [
+    "nummenmaa2014",
+    "barrett2017",
+    "ledoux2000"
+   ]
+  },
+  {
+   "id": "inseguridad",
+   "nombre": "Inseguridad",
+   "familia": "miedo",
+   "intensidad": 1,
+   "definicion": "Duda sobre las propias capacidades o sobre cómo nos ven los demás.",
+   "funcion": "Invita a prepararnos más y a tener en cuenta a los otros.",
+   "ayuda": "Cuando nos vuelve cuidadosos y receptivos.",
+   "complica": "Cuando paraliza o lleva a buscar aprobación constantemente.",
+   "cuerpo": [
+    "pecho",
+    "estomago"
+   ],
+   "sensaciones": [
+    "nudo en el estómago",
+    "voz que tiembla",
+    "dudas"
+   ],
+   "situaciones": [
+    "rechazo",
+    "incertidumbre",
+    "error-propio"
+   ],
+   "regular": [
+    "recordar logros previos",
+    "hacer pasos pequeños",
+    "hablarte como a una persona querida"
+   ],
+   "vecinas": [
+    "miedo",
+    "verguenza",
+    "timidez"
+   ],
+   "cerebro": [
+    "f:miedo",
+    "amigdala",
+    "insula"
+   ],
+   "articulos": [
+    "sindrome-del-impostor",
+    "autoestima-baja-senales-y-caminos"
+   ],
+   "labs": [
+    "/laboratorio-de-autocompasion/"
+   ],
+   "refs": [
+    "nummenmaa2014",
+    "barrett2017",
+    "ledoux2000"
+   ]
+  },
+  {
+   "id": "nerviosismo",
+   "nombre": "Nerviosismo",
+   "familia": "miedo",
+   "intensidad": 1,
+   "definicion": "Inquietud corporal y mental antes de algo importante.",
+   "funcion": "Activa energía para rendir ante un desafío.",
+   "ayuda": "Cuando mejora la concentración y el rendimiento.",
+   "complica": "Cuando es excesivo y bloquea.",
+   "cuerpo": [
+    "manos",
+    "pecho",
+    "estomago"
+   ],
+   "sensaciones": [
+    "manos sudadas",
+    "mariposas en el estómago",
+    "inquietud"
+   ],
+   "situaciones": [
+    "novedad",
+    "incertidumbre"
+   ],
+   "regular": [
+    "respirar lento",
+    "mover el cuerpo",
+    "reinterpretarlo como energía"
+   ],
+   "vecinas": [
+    "ansiedad",
+    "preocupacion"
+   ],
+   "cerebro": [
+    "f:miedo",
+    "amigdala",
+    "insula"
+   ],
+   "articulos": [],
+   "labs": [
+    "/laboratorio-de-ansiedad/"
+   ],
+   "refs": [
+    "nummenmaa2014",
+    "barrett2017",
+    "ledoux2000"
+   ]
+  },
+  {
+   "id": "terror",
+   "nombre": "Terror",
+   "familia": "miedo",
+   "intensidad": 3,
+   "definicion": "Miedo extremo ante una amenaza grave, con sensación de impotencia.",
+   "funcion": "Moviliza al máximo la defensa del organismo.",
+   "ayuda": "Cuando permite escapar de un peligro serio.",
+   "complica": "Cuando deja huellas persistentes tras vivencias traumáticas.",
+   "cuerpo": [
+    "todo",
+    "pecho",
+    "piernas"
+   ],
+   "sensaciones": [
+    "cuerpo paralizado o en fuga",
+    "corazón desbocado",
+    "sensación de irrealidad"
+   ],
+   "situaciones": [
+    "amenaza"
+   ],
+   "regular": [
+    "buscar seguridad primero",
+    "apoyo profesional si deja secuelas",
+    "regulación corporal posterior"
+   ],
+   "vecinas": [
+    "miedo",
+    "panico",
+    "susto"
+   ],
+   "cerebro": [
+    "f:miedo",
+    "f:trauma",
+    "sgp"
+   ],
+   "articulos": [
+    "estres-postraumatico",
+    "la-disociacion"
+   ],
+   "labs": [
+    "/laboratorio-de-trauma/"
+   ],
+   "refs": [
+    "nummenmaa2014",
+    "barrett2017",
+    "ledoux2000"
+   ]
+  },
+  {
+   "id": "desconfianza",
+   "nombre": "Desconfianza",
+   "familia": "miedo",
+   "intensidad": 1,
+   "definicion": "Sospecha de que alguien o algo puede dañarnos o engañarnos.",
+   "funcion": "Protege de ser lastimados.",
+   "ayuda": "Cuando se basa en señales reales.",
+   "complica": "Cuando se generaliza y aísla.",
+   "cuerpo": [
+    "estomago",
+    "cabeza"
+   ],
+   "sensaciones": [
+    "alerta",
+    "tensión",
+    "distancia"
+   ],
+   "situaciones": [
+    "amenaza",
+    "incertidumbre"
+   ],
+   "regular": [
+    "contrastar con hechos",
+    "ir probando de a poco",
+    "conversar lo que preocupa"
+   ],
+   "vecinas": [
+    "miedo",
+    "inseguridad"
+   ],
+   "cerebro": [
+    "f:miedo",
+    "amigdala",
+    "insula"
+   ],
+   "articulos": [],
+   "labs": [
+    "/laboratorio-de-vinculos/"
+   ],
+   "refs": [
+    "nummenmaa2014",
+    "barrett2017",
+    "ledoux2000"
+   ]
+  },
+  {
+   "id": "enojo",
+   "nombre": "Enojo",
+   "familia": "enojo",
+   "intensidad": 2,
+   "definicion": "Reacción ante algo que sentimos injusto, una barrera o una falta de respeto, con ganas de actuar para corregirlo.",
+   "funcion": "Marca límites y moviliza energía para defender lo que nos importa.",
+   "ayuda": "Cuando pone un límite o impulsa un reclamo justo.",
+   "complica": "Cuando se descarga de forma que daña vínculos o a uno mismo.",
+   "cuerpo": [
+    "pecho",
+    "cara",
+    "manos",
+    "cabeza"
+   ],
+   "sensaciones": [
+    "calor en la cara",
+    "mandíbula apretada",
+    "corazón rápido"
+   ],
+   "situaciones": [
+    "injusticia",
+    "rechazo"
+   ],
+   "regular": [
+    "pausa antes de responder",
+    "nombrar qué límite se cruzó",
+    "movimiento físico"
+   ],
+   "vecinas": [
+    "bronca",
+    "irritacion",
+    "furia",
+    "frustracion"
+   ],
+   "cerebro": [
+    "f:emociones",
+    "amigdala",
+    "orbitofrontal"
+   ],
+   "articulos": [
+    "el-enojo"
+   ],
+   "labs": [
+    "/laboratorio-de-pena-y-enojo/"
+   ],
+   "cultura": [
+    "relatos-salvajes-2014"
+   ],
+   "refs": [
+    "nummenmaa2014",
+    "barrett2017"
+   ]
+  },
+  {
+   "id": "irritacion",
+   "nombre": "Irritación",
+   "familia": "enojo",
+   "intensidad": 1,
+   "definicion": "Enojo leve que aparece por molestias pequeñas, sobre todo con cansancio o estrés.",
+   "funcion": "Avisa que algo molesta o que estamos sobrecargados.",
+   "ayuda": "Cuando indica necesidad de descanso o de un límite.",
+   "complica": "Cuando se descarga con quien no corresponde.",
+   "cuerpo": [
+    "cabeza",
+    "cara"
+   ],
+   "sensaciones": [
+    "tensión en la cara",
+    "paciencia corta",
+    "ruidos que molestan"
+   ],
+   "situaciones": [
+    "novedad",
+    "injusticia"
+   ],
+   "regular": [
+    "descansar",
+    "alejarse unos minutos",
+    "decir lo que necesitás"
+   ],
+   "vecinas": [
+    "enojo",
+    "fastidio",
+    "impaciencia"
+   ],
+   "cerebro": [
+    "f:emociones",
+    "amigdala",
+    "orbitofrontal"
+   ],
+   "articulos": [
+    "estres-laboral"
+   ],
+   "labs": [
+    "/laboratorio-de-estres/"
+   ],
+   "refs": [
+    "nummenmaa2014",
+    "barrett2017"
+   ]
+  },
+  {
+   "id": "bronca",
+   "nombre": "Bronca",
+   "familia": "enojo",
+   "intensidad": 2,
+   "definicion": "Enojo que aparece con impotencia ante algo que parece injusto o que no se puede cambiar.",
+   "funcion": "Muestra que algo importa y energiza el reclamo.",
+   "ayuda": "Cuando se canaliza en acción.",
+   "complica": "Cuando se acumula sin salida.",
+   "cuerpo": [
+    "pecho",
+    "cara",
+    "manos"
+   ],
+   "sensaciones": [
+    "calor",
+    "puños cerrados",
+    "ganas de gritar"
+   ],
+   "situaciones": [
+    "injusticia"
+   ],
+   "regular": [
+    "escribir lo que sentís",
+    "hacer ejercicio",
+    "hablar con alguien"
+   ],
+   "vecinas": [
+    "enojo",
+    "furia",
+    "frustracion"
+   ],
+   "cerebro": [
+    "f:emociones",
+    "amigdala",
+    "orbitofrontal"
+   ],
+   "articulos": [],
+   "labs": [
+    "/laboratorio-de-pena-y-enojo/"
+   ],
+   "refs": [
+    "nummenmaa2014",
+    "barrett2017"
+   ]
+  },
+  {
+   "id": "furia",
+   "nombre": "Furia",
+   "familia": "enojo",
+   "intensidad": 3,
+   "definicion": "Enojo muy intenso, con riesgo de perder el control sobre lo que decimos o hacemos.",
+   "funcion": "Moviliza una defensa extrema ante una amenaza o un daño grave.",
+   "ayuda": "Cuando permite protegerse de un daño real.",
+   "complica": "Cuando lleva a agredir o a actuar de forma que luego se lamenta.",
+   "cuerpo": [
+    "todo",
+    "cara",
+    "manos",
+    "pecho"
+   ],
+   "sensaciones": [
+    "calor intenso",
+    "temblor",
+    "visión estrecha"
+   ],
+   "situaciones": [
+    "injusticia",
+    "amenaza"
+   ],
+   "regular": [
+    "alejarse de la situación",
+    "exhalar lento",
+    "volver cuando baje la intensidad"
+   ],
+   "vecinas": [
+    "enojo",
+    "bronca"
+   ],
+   "cerebro": [
+    "amigdala",
+    "hipotalamo",
+    "sgp"
+   ],
+   "articulos": [],
+   "labs": [
+    "/laboratorio-de-pena-y-enojo/"
+   ],
+   "refs": [
+    "nummenmaa2014",
+    "barrett2017"
+   ]
+  },
+  {
+   "id": "rencor",
+   "nombre": "Rencor",
+   "familia": "enojo",
+   "intensidad": 2,
+   "definicion": "Enojo guardado a lo largo del tiempo hacia alguien que nos hizo daño.",
+   "funcion": "Recuerda lo que nos lastimó y evita que se repita.",
+   "ayuda": "Cuando nos protege de volver a ser dañados.",
+   "complica": "Cuando nos mantiene atados al daño y nos agota.",
+   "cuerpo": [
+    "pecho",
+    "estomago"
+   ],
+   "sensaciones": [
+    "pesadez",
+    "recuerdos recurrentes",
+    "dureza"
+   ],
+   "situaciones": [
+    "injusticia",
+    "perdida"
+   ],
+   "regular": [
+    "expresar lo que pasó",
+    "poner límites claros",
+    "trabajar el perdón si y cuando se quiera"
+   ],
+   "vecinas": [
+    "resentimiento",
+    "enojo",
+    "tristeza"
+   ],
+   "cerebro": [
+    "f:emociones",
+    "amigdala",
+    "orbitofrontal"
+   ],
+   "articulos": [],
+   "labs": [
+    "/laboratorio-del-perdon/"
+   ],
+   "refs": [
+    "nummenmaa2014",
+    "barrett2017"
+   ]
+  },
+  {
+   "id": "resentimiento",
+   "nombre": "Resentimiento",
+   "familia": "enojo",
+   "intensidad": 2,
+   "definicion": "Sensación persistente de agravio, mezcla de enojo y tristeza por haber sido tratado injustamente.",
+   "funcion": "Señala una herida que no se reconoció.",
+   "ayuda": "Cuando lleva a reclamar o a poner límites.",
+   "complica": "Cuando se vuelve un modo de ver las relaciones.",
+   "cuerpo": [
+    "pecho",
+    "estomago"
+   ],
+   "sensaciones": [
+    "amargura",
+    "tensión",
+    "rumiación"
+   ],
+   "situaciones": [
+    "injusticia"
+   ],
+   "regular": [
+    "nombrar el agravio",
+    "pedir reconocimiento",
+    "trabajarlo con ayuda"
+   ],
+   "vecinas": [
+    "rencor",
+    "enojo",
+    "envidia"
+   ],
+   "cerebro": [
+    "f:emociones",
+    "amigdala",
+    "orbitofrontal"
+   ],
+   "articulos": [],
+   "labs": [
+    "/laboratorio-de-pena-y-enojo/"
+   ],
+   "refs": [
+    "nummenmaa2014",
+    "barrett2017"
+   ]
+  },
+  {
+   "id": "frustracion",
+   "nombre": "Frustración",
+   "familia": "enojo",
+   "intensidad": 2,
+   "definicion": "Malestar cuando algo que queríamos lograr se bloquea o se demora.",
+   "funcion": "Indica que una meta importa y empuja a buscar otro camino.",
+   "ayuda": "Cuando lleva a ajustar el plan.",
+   "complica": "Cuando lleva a abandonar o a descargarse con otros.",
+   "cuerpo": [
+    "pecho",
+    "manos",
+    "cabeza"
+   ],
+   "sensaciones": [
+    "tensión",
+    "ganas de golpear la mesa",
+    "impaciencia"
+   ],
+   "situaciones": [
+    "error-propio",
+    "injusticia"
+   ],
+   "regular": [
+    "pausa",
+    "revisar la meta",
+    "dividir en pasos"
+   ],
+   "vecinas": [
+    "enojo",
+    "impaciencia",
+    "decepcion"
+   ],
+   "cerebro": [
+    "f:emociones",
+    "amigdala",
+    "orbitofrontal"
+   ],
+   "articulos": [],
+   "labs": [
+    "/laboratorio-dbt-tolerancia-al-malestar/"
+   ],
+   "refs": [
+    "nummenmaa2014",
+    "barrett2017"
+   ]
+  },
+  {
+   "id": "indignacion",
+   "nombre": "Indignación",
+   "familia": "enojo",
+   "intensidad": 2,
+   "definicion": "Enojo moral ante una injusticia o un trato inaceptable, hacia nosotros o hacia otros.",
+   "funcion": "Moviliza a defender valores y a reclamar justicia.",
+   "ayuda": "Cuando impulsa a actuar de manera constructiva.",
+   "complica": "Cuando se queda en queja constante o se descarga en cualquiera.",
+   "cuerpo": [
+    "pecho",
+    "cara"
+   ],
+   "sensaciones": [
+    "calor",
+    "energía",
+    "ganas de hablar"
+   ],
+   "situaciones": [
+    "injusticia"
+   ],
+   "regular": [
+    "canalizar en acción concreta",
+    "pausar antes de publicar o responder",
+    "buscar aliados"
+   ],
+   "vecinas": [
+    "enojo",
+    "asco-moral",
+    "bronca"
+   ],
+   "cerebro": [
+    "f:emociones",
+    "amigdala",
+    "orbitofrontal"
+   ],
+   "articulos": [],
+   "labs": [
+    "/laboratorio-de-pena-y-enojo/"
+   ],
+   "refs": [
+    "nummenmaa2014",
+    "barrett2017"
+   ]
+  },
+  {
+   "id": "impaciencia",
+   "nombre": "Impaciencia",
+   "familia": "enojo",
+   "intensidad": 1,
+   "definicion": "Dificultad para esperar o tolerar demoras.",
+   "funcion": "Indica urgencia por una meta.",
+   "ayuda": "Cuando impulsa a avanzar.",
+   "complica": "Cuando se apresura y genera errores o conflictos.",
+   "cuerpo": [
+    "cabeza",
+    "piernas"
+   ],
+   "sensaciones": [
+    "inquietud",
+    "mirar el reloj",
+    "tensión"
+   ],
+   "situaciones": [
+    "incertidumbre"
+   ],
+   "regular": [
+    "respiración lenta",
+    "dividir la espera",
+    "recordar para qué se espera"
+   ],
+   "vecinas": [
+    "irritacion",
+    "frustracion"
+   ],
+   "cerebro": [
+    "f:emociones",
+    "amigdala",
+    "orbitofrontal"
+   ],
+   "articulos": [],
+   "labs": [
+    "/laboratorio-de-regulacion/"
+   ],
+   "refs": [
+    "nummenmaa2014",
+    "barrett2017"
+   ]
+  },
+  {
+   "id": "envidia",
+   "nombre": "Envidia",
+   "familia": "enojo",
+   "intensidad": 2,
+   "definicion": "Malestar al comparar lo que tenemos con lo que otra persona tiene y que deseamos.",
+   "funcion": "Señala algo que valoramos y que querríamos para nosotros.",
+   "ayuda": "Cuando nos muestra deseos propios y nos motiva.",
+   "complica": "Cuando se transforma en hostilidad hacia el otro o en autoataque.",
+   "cuerpo": [
+    "pecho",
+    "estomago"
+   ],
+   "sensaciones": [
+    "punzada",
+    "incomodidad",
+    "rumiación"
+   ],
+   "situaciones": [
+    "rechazo",
+    "logro"
+   ],
+   "regular": [
+    "preguntar qué deseo hay detrás",
+    "enfocarte en tu camino",
+    "evitar comparaciones constantes"
+   ],
+   "vecinas": [
+    "celos",
+    "resentimiento",
+    "tristeza"
+   ],
+   "cerebro": [
+    "f:emociones",
+    "amigdala",
+    "orbitofrontal"
+   ],
+   "articulos": [
+    "la-envidia"
+   ],
+   "labs": [
+    "/laboratorio-de-pena-y-enojo/"
+   ],
+   "refs": [
+    "nummenmaa2014",
+    "barrett2017"
+   ]
+  },
+  {
+   "id": "asco",
+   "nombre": "Asco",
+   "familia": "asco",
+   "intensidad": 2,
+   "definicion": "Rechazo intenso ante algo que sentimos contaminante, como comida en mal estado, fluidos corporales o ciertas conductas.",
+   "funcion": "Protege de ingerir o contactar con lo que puede enfermarnos.",
+   "ayuda": "Cuando evita comida o contacto riesgoso.",
+   "complica": "Cuando se extiende a personas o grupos, o se vuelve tan intenso que limita la vida (por ejemplo, en algunas fobias).",
+   "cuerpo": [
+    "estomago",
+    "garganta",
+    "cara"
+   ],
+   "sensaciones": [
+    "náusea",
+    "nariz arrugada",
+    "ganas de apartarte"
+   ],
+   "situaciones": [
+    "contaminacion"
+   ],
+   "regular": [
+    "alejarte del estímulo",
+    "respirar por la boca",
+    "recordar que pasa en minutos"
+   ],
+   "vecinas": [
+    "repugnancia",
+    "repulsion",
+    "aversion"
+   ],
+   "cerebro": [
+    "insula"
+   ],
+   "articulos": [],
+   "labs": [
+    "/laboratorio-rueda-de-las-emociones/"
+   ],
+   "refs": [
+    "nummenmaa2014",
+    "barrett2017"
+   ]
+  },
+  {
+   "id": "repugnancia",
+   "nombre": "Repugnancia",
+   "familia": "asco",
+   "intensidad": 3,
+   "definicion": "Asco muy fuerte, casi físico, ante algo percibido como inmundo.",
+   "funcion": "Es una defensa fuerte frente a lo potencialmente dañino.",
+   "ayuda": "Cuando evita un peligro de contagio.",
+   "complica": "Cuando se transforma en rechazo moral exagerado.",
+   "cuerpo": [
+    "estomago",
+    "garganta"
+   ],
+   "sensaciones": [
+    "náuseas",
+    "arcadas",
+    "escalofrío"
+   ],
+   "situaciones": [
+    "contaminacion"
+   ],
+   "regular": [
+    "alejarse",
+    "limpiar",
+    "buscar aire"
+   ],
+   "vecinas": [
+    "asco",
+    "repulsion"
+   ],
+   "cerebro": [
+    "insula"
+   ],
+   "articulos": [],
+   "labs": [
+    "/laboratorio-rueda-de-las-emociones/"
+   ],
+   "refs": [
+    "nummenmaa2014",
+    "barrett2017"
+   ]
+  },
+  {
+   "id": "repulsion",
+   "nombre": "Repulsión",
+   "familia": "asco",
+   "intensidad": 2,
+   "definicion": "Impulso fuerte de alejarse de algo que provoca un rechazo visceral.",
+   "funcion": "Aparta de lo que resulta peligroso o desagradable.",
+   "ayuda": "Cuando evita lo dañino.",
+   "complica": "Cuando se aplica a lo simplemente distinto o desconocido.",
+   "cuerpo": [
+    "estomago",
+    "todo"
+   ],
+   "sensaciones": [
+    "tensión",
+    "retroceso",
+    "gesto de rechazo"
+   ],
+   "situaciones": [
+    "contaminacion",
+    "novedad"
+   ],
+   "regular": [
+    "distanciarse",
+    "nombrar qué provoca el rechazo",
+    "revisar si es real el riesgo"
+   ],
+   "vecinas": [
+    "asco",
+    "repugnancia",
+    "aversion"
+   ],
+   "cerebro": [
+    "insula"
+   ],
+   "articulos": [],
+   "labs": [
+    "/laboratorio-rueda-de-las-emociones/"
+   ],
+   "refs": [
+    "nummenmaa2014",
+    "barrett2017"
+   ]
+  },
+  {
+   "id": "aversion",
+   "nombre": "Aversión",
+   "familia": "asco",
+   "intensidad": 1,
+   "definicion": "Rechazo persistente hacia algo o alguien, aprendido o instintivo.",
+   "funcion": "Orienta a evitar lo que nos hizo mal.",
+   "ayuda": "Cuando nos protege de algo dañino.",
+   "complica": "Cuando nos aleja de cosas que serían buenas.",
+   "cuerpo": [
+    "estomago",
+    "cara"
+   ],
+   "sensaciones": [
+    "ganas de evitar",
+    "mueca",
+    "incomodidad"
+   ],
+   "situaciones": [
+    "contaminacion",
+    "error-propio"
+   ],
+   "regular": [
+    "exponerse de a poco si la evitación limita",
+    "reconocer qué la originó"
+   ],
+   "vecinas": [
+    "asco",
+    "desagrado",
+    "rechazo"
+   ],
+   "cerebro": [
+    "f:emociones",
+    "insula"
+   ],
+   "articulos": [
+    "fobias"
+   ],
+   "labs": [
+    "/laboratorio-de-miedos-y-fobias/"
+   ],
+   "refs": [
+    "nummenmaa2014",
+    "barrett2017"
+   ]
+  },
+  {
+   "id": "desagrado",
+   "nombre": "Desagrado",
+   "familia": "asco",
+   "intensidad": 1,
+   "definicion": "Molestia leve ante algo que no nos gusta.",
+   "funcion": "Orienta preferencias y límites.",
+   "ayuda": "Cuando ayuda a elegir y a decir que no.",
+   "complica": "Cuando se transforma en prejuicio.",
+   "cuerpo": [
+    "cara",
+    "estomago"
+   ],
+   "sensaciones": [
+    "gesto de disgusto",
+    "incomodidad leve"
+   ],
+   "situaciones": [
+    "novedad"
+   ],
+   "regular": [
+    "registrar y decir sin agresión"
+   ],
+   "vecinas": [
+    "aversion",
+    "fastidio"
+   ],
+   "cerebro": [
+    "f:emociones",
+    "insula"
+   ],
+   "articulos": [],
+   "labs": [
+    "/laboratorio-rueda-de-las-emociones/"
+   ],
+   "refs": [
+    "nummenmaa2014",
+    "barrett2017"
+   ]
+  },
+  {
+   "id": "desprecio",
+   "nombre": "Desprecio",
+   "familia": "asco",
+   "intensidad": 2,
+   "definicion": "Sentimiento de superioridad y rechazo hacia alguien que se considera inferior o indigno.",
+   "funcion": "Marca distancia moral o social.",
+   "ayuda": "Pocas veces ayuda, salvo cuando separa de conductas dañinas.",
+   "complica": "Daña vínculos: en el trabajo de Gottman se describe como señal de alto riesgo en las parejas.",
+   "cuerpo": [
+    "cara",
+    "pecho"
+   ],
+   "sensaciones": [
+    "labio levantado",
+    "mirada desde arriba",
+    "frialdad"
+   ],
+   "situaciones": [
+    "injusticia",
+    "rechazo"
+   ],
+   "regular": [
+    "buscar la necesidad detrás",
+    "expresar quejas sin descalificar",
+    "retirarse y volver con calma"
+   ],
+   "vecinas": [
+    "asco-moral",
+    "desden",
+    "enojo"
+   ],
+   "cerebro": [
+    "f:emociones",
+    "insula"
+   ],
+   "articulos": [
+    "el-metodo-gottman"
+   ],
+   "labs": [
+    "/laboratorio-gottman/"
+   ],
+   "refs": [
+    "nummenmaa2014",
+    "barrett2017"
+   ]
+  },
+  {
+   "id": "desden",
+   "nombre": "Desdén",
+   "familia": "asco",
+   "intensidad": 1,
+   "definicion": "Indiferencia altiva hacia algo que se juzga sin importancia.",
+   "funcion": "Reduce la importancia de lo que nos hiere.",
+   "ayuda": "Cuando protege de comparaciones sin sentido.",
+   "complica": "Cuando oculta heridas o ahoga el contacto.",
+   "cuerpo": [
+    "cara"
+   ],
+   "sensaciones": [
+    "gesto de desinterés",
+    "distancia",
+    "frialdad"
+   ],
+   "situaciones": [
+    "rechazo"
+   ],
+   "regular": [
+    "preguntarse qué hay debajo",
+    "expresar lo que duele"
+   ],
+   "vecinas": [
+    "desprecio",
+    "aversion"
+   ],
+   "cerebro": [
+    "f:emociones",
+    "insula"
+   ],
+   "articulos": [],
+   "labs": [
+    "/laboratorio-de-vinculos/"
+   ],
+   "refs": [
+    "nummenmaa2014",
+    "barrett2017"
+   ]
+  },
+  {
+   "id": "fastidio",
+   "nombre": "Fastidio",
+   "familia": "asco",
+   "intensidad": 1,
+   "definicion": "Molestia leve y persistente por algo repetitivo o invasivo.",
+   "funcion": "Avisa de un límite cercano.",
+   "ayuda": "Cuando nos ayuda a pedir un cambio.",
+   "complica": "Cuando se acumula hasta estallar.",
+   "cuerpo": [
+    "cabeza",
+    "cara"
+   ],
+   "sensaciones": [
+    "molestia",
+    "tensión",
+    "ganas de irte"
+   ],
+   "situaciones": [
+    "novedad",
+    "injusticia"
+   ],
+   "regular": [
+    "poner el límite temprano",
+    "tomar distancia un momento"
+   ],
+   "vecinas": [
+    "irritacion",
+    "hartazgo",
+    "desagrado"
+   ],
+   "cerebro": [
+    "f:emociones",
+    "insula"
+   ],
+   "articulos": [],
+   "labs": [
+    "/laboratorio-de-asertividad/"
+   ],
+   "refs": [
+    "nummenmaa2014",
+    "barrett2017"
+   ]
+  },
+  {
+   "id": "hartazgo",
+   "nombre": "Hartazgo",
+   "familia": "asco",
+   "intensidad": 2,
+   "definicion": "Sensación de saturación por algo que ya se soportó demasiado.",
+   "funcion": "Indica que se llegó a un límite y que algo tiene que cambiar.",
+   "ayuda": "Cuando impulsa a cambiar una situación.",
+   "complica": "Cuando estalla sin elaborar qué cambiar.",
+   "cuerpo": [
+    "todo",
+    "cabeza"
+   ],
+   "sensaciones": [
+    "cansancio",
+    "saturación",
+    "irritación"
+   ],
+   "situaciones": [
+    "injusticia",
+    "perdida"
+   ],
+   "regular": [
+    "identificar qué hay que cambiar",
+    "pedir ayuda",
+    "descansar"
+   ],
+   "vecinas": [
+    "fastidio",
+    "enojo",
+    "desanimo"
+   ],
+   "cerebro": [
+    "f:emociones",
+    "insula"
+   ],
+   "articulos": [
+    "burnout"
+   ],
+   "labs": [
+    "/laboratorio-de-burnout/"
+   ],
+   "refs": [
+    "nummenmaa2014",
+    "barrett2017"
+   ]
+  },
+  {
+   "id": "asco-moral",
+   "nombre": "Asco moral",
+   "familia": "asco",
+   "intensidad": 2,
+   "definicion": "Rechazo visceral ante conductas que se perciben como moralmente repugnantes.",
+   "funcion": "Señala valores que sentimos violados y refuerza normas del grupo.",
+   "ayuda": "Cuando acompaña la defensa de límites éticos.",
+   "complica": "Cuando se usa para deshumanizar a otros: la literatura señala que puede alimentar prejuicios.",
+   "cuerpo": [
+    "estomago",
+    "garganta",
+    "cara"
+   ],
+   "sensaciones": [
+    "náusea",
+    "rechazo",
+    "ganas de alejarse"
+   ],
+   "situaciones": [
+    "injusticia",
+    "contaminacion"
+   ],
+   "regular": [
+    "revisar si es juicio o información",
+    "conversar",
+    "distinguir conducta de persona"
+   ],
+   "vecinas": [
+    "asco",
+    "indignacion",
+    "desprecio"
+   ],
+   "cerebro": [
+    "f:emociones",
+    "insula",
+    "cpf-ventromedial"
+   ],
+   "articulos": [],
+   "labs": [
+    "/laboratorio-rueda-de-las-emociones/"
+   ],
+   "refs": [
+    "nummenmaa2014",
+    "barrett2017"
+   ]
+  },
+  {
+   "id": "sorpresa",
+   "nombre": "Sorpresa",
+   "familia": "sorpresa",
+   "intensidad": 2,
+   "definicion": "Reacción breve ante algo inesperado, que detiene lo que hacemos y dirige la atención.",
+   "funcion": "Reorienta la atención hacia lo nuevo y prepara para evaluar qué hacer.",
+   "ayuda": "Cuando nos permite reaccionar a un cambio.",
+   "complica": "Cuando deja sobrecargados si se encadenan demasiadas.",
+   "cuerpo": [
+    "cara",
+    "cabeza",
+    "pecho"
+   ],
+   "sensaciones": [
+    "cejas arriba",
+    "pausa",
+    "respiración suspendida"
+   ],
+   "situaciones": [
+    "novedad"
+   ],
+   "regular": [
+    "dejar pasar unos segundos antes de reaccionar",
+    "nombrar lo ocurrido",
+    "preguntar"
+   ],
+   "vecinas": [
+    "sobresalto",
+    "asombro",
+    "perplejidad"
+   ],
+   "cerebro": [
+    "f:emociones",
+    "cingulada-anterior",
+    "locus-coeruleus"
+   ],
+   "articulos": [],
+   "labs": [
+    "/laboratorio-de-emociones/"
+   ],
+   "cultura": [
+    "intensa-mente-2015"
+   ],
+   "refs": [
+    "nummenmaa2014",
+    "barrett2017",
+    "keltner2003"
+   ]
+  },
+  {
+   "id": "sobresalto",
+   "nombre": "Sobresalto",
+   "familia": "sorpresa",
+   "intensidad": 2,
+   "definicion": "Sacudida corporal súbita ante un estímulo inesperado, como un ruido fuerte.",
+   "funcion": "Es una reacción automática que prepara para una amenaza posible.",
+   "ayuda": "Cuando evita golpes o peligros.",
+   "complica": "Cuando se vuelve exagerado tras vivencias de peligro.",
+   "cuerpo": [
+    "todo",
+    "pecho"
+   ],
+   "sensaciones": [
+    "salto",
+    "corazón acelerado",
+    "parpadeo"
+   ],
+   "situaciones": [
+    "amenaza",
+    "novedad"
+   ],
+   "regular": [
+    "respirar",
+    "apoyarse en el suelo",
+    "comprobar que no hay peligro"
+   ],
+   "vecinas": [
+    "susto",
+    "sorpresa"
+   ],
+   "cerebro": [
+    "f:miedo"
+   ],
+   "articulos": [],
+   "labs": [
+    "/laboratorio-de-miedos-y-fobias/"
+   ],
+   "refs": [
+    "nummenmaa2014",
+    "barrett2017",
+    "keltner2003"
+   ]
+  },
+  {
+   "id": "asombro",
+   "nombre": "Asombro",
+   "familia": "sorpresa",
+   "intensidad": 2,
+   "definicion": "Sensación ante algo vasto o extraordinario que excede lo que sabíamos y nos hace sentir pequeños en el mejor sentido.",
+   "funcion": "Amplía la mirada y se vincula con humildad y conexión con otros.",
+   "ayuda": "Cuando inspira curiosidad y respeto.",
+   "complica": "Pocas veces complica, salvo cuando abruma o ante lo terrorífico.",
+   "cuerpo": [
+    "pecho",
+    "cara",
+    "todo"
+   ],
+   "sensaciones": [
+    "piel de gallina",
+    "boca abierta",
+    "silencio"
+   ],
+   "situaciones": [
+    "novedad"
+   ],
+   "regular": [
+    "salir a la naturaleza",
+    "mirar el cielo",
+    "escuchar música que conmueva"
+   ],
+   "vecinas": [
+    "admiracion",
+    "fascinacion"
+   ],
+   "cerebro": [
+    "f:emociones",
+    "cingulada-anterior",
+    "locus-coeruleus"
+   ],
+   "articulos": [],
+   "labs": [
+    "/laboratorio-de-naturaleza-y-psique/"
+   ],
+   "refs": [
+    "keltner2003",
+    "nummenmaa2014"
+   ]
+  },
+  {
+   "id": "admiracion",
+   "nombre": "Admiración",
+   "familia": "sorpresa",
+   "intensidad": 2,
+   "definicion": "Aprecio por la excelencia o la virtud de alguien.",
+   "funcion": "Nos orienta hacia modelos y valores.",
+   "ayuda": "Cuando inspira a mejorar.",
+   "complica": "Cuando se vuelve idealización o comparación dolorosa.",
+   "cuerpo": [
+    "pecho",
+    "cara"
+   ],
+   "sensaciones": [
+    "calor",
+    "sonrisa",
+    "ganas de aprender"
+   ],
+   "situaciones": [
+    "logro"
+   ],
+   "regular": [
+    "preguntar qué aprendemos de esa persona",
+    "agradecer",
+    "evitar compararte"
+   ],
+   "vecinas": [
+    "asombro",
+    "curiosidad",
+    "envidia"
+   ],
+   "cerebro": [
+    "f:emociones",
+    "cingulada-anterior",
+    "locus-coeruleus"
+   ],
+   "articulos": [],
+   "labs": [
+    "/laboratorio-psicologia-positiva-emociones/"
+   ],
+   "refs": [
+    "nummenmaa2014",
+    "barrett2017",
+    "keltner2003"
+   ]
+  },
+  {
+   "id": "curiosidad",
+   "nombre": "Curiosidad",
+   "familia": "sorpresa",
+   "intensidad": 1,
+   "definicion": "Deseo de saber o explorar algo nuevo.",
+   "funcion": "Impulsa el aprendizaje y la exploración.",
+   "ayuda": "Cuando nos abre a aprender.",
+   "complica": "Cuando nos hace postergar tareas o expone a riesgos.",
+   "cuerpo": [
+    "cabeza",
+    "cara"
+   ],
+   "sensaciones": [
+    "atención atraída",
+    "ganas de acercarte",
+    "energía"
+   ],
+   "situaciones": [
+    "novedad",
+    "incertidumbre"
+   ],
+   "regular": [
+    "dar tiempo a explorar",
+    "preguntar",
+    "anotar lo que despierta interés"
+   ],
+   "vecinas": [
+    "interes",
+    "fascinacion",
+    "sorpresa"
+   ],
+   "cerebro": [
+    "f:aprendizaje",
+    "accumbens"
+   ],
+   "articulos": [],
+   "labs": [
+    "/laboratorio-de-aprender-a-aprender/"
+   ],
+   "refs": [
+    "nummenmaa2014",
+    "barrett2017",
+    "keltner2003"
+   ]
+  },
+  {
+   "id": "interes",
+   "nombre": "Interés",
+   "familia": "sorpresa",
+   "intensidad": 1,
+   "definicion": "Atención sostenida hacia algo que nos resulta significativo.",
+   "funcion": "Sostiene la atención y el aprendizaje.",
+   "ayuda": "Cuando permite profundizar.",
+   "complica": "Cuando se vuelve obsesión que desplaza lo demás.",
+   "cuerpo": [
+    "cabeza"
+   ],
+   "sensaciones": [
+    "atención enfocada",
+    "ganas de seguir",
+    "energía tranquila"
+   ],
+   "situaciones": [
+    "novedad"
+   ],
+   "regular": [
+    "cuidar los tiempos",
+    "compartirlo",
+    "ponerse objetivos pequeños"
+   ],
+   "vecinas": [
+    "curiosidad",
+    "fascinacion"
+   ],
+   "cerebro": [
+    "f:aprendizaje"
+   ],
+   "articulos": [],
+   "labs": [
+    "/laboratorio-de-aprender-a-aprender/"
+   ],
+   "refs": [
+    "nummenmaa2014",
+    "barrett2017",
+    "keltner2003"
+   ]
+  },
+  {
+   "id": "perplejidad",
+   "nombre": "Perplejidad",
+   "familia": "sorpresa",
+   "intensidad": 1,
+   "definicion": "Desconcierto al no entender algo que no encaja con lo que sabíamos.",
+   "funcion": "Señala que hay que revisar lo que creíamos.",
+   "ayuda": "Cuando lleva a investigar.",
+   "complica": "Cuando se queda en confusión sin salida.",
+   "cuerpo": [
+    "cabeza",
+    "cara"
+   ],
+   "sensaciones": [
+    "ceño fruncido",
+    "pausa",
+    "ganas de preguntar"
+   ],
+   "situaciones": [
+    "incertidumbre",
+    "novedad"
+   ],
+   "regular": [
+    "preguntar",
+    "ordenar lo que se sabe",
+    "esperar antes de decidir"
+   ],
+   "vecinas": [
+    "confusion",
+    "sorpresa"
+   ],
+   "cerebro": [
+    "f:emociones",
+    "cingulada-anterior",
+    "locus-coeruleus"
+   ],
+   "articulos": [],
+   "labs": [
+    "/laboratorio-de-duda-y-percepcion/"
+   ],
+   "refs": [
+    "nummenmaa2014",
+    "barrett2017",
+    "keltner2003"
+   ]
+  },
+  {
+   "id": "confusion",
+   "nombre": "Confusión",
+   "familia": "sorpresa",
+   "intensidad": 1,
+   "definicion": "Falta de claridad sobre lo que ocurre o lo que queremos.",
+   "funcion": "Señala que falta información o tiempo para ordenar ideas.",
+   "ayuda": "Cuando lleva a pedir aclaraciones.",
+   "complica": "Cuando paraliza o se confunde con un problema de salud (si es repentina o intensa, consultar).",
+   "cuerpo": [
+    "cabeza"
+   ],
+   "sensaciones": [
+    "mente nublada",
+    "duda",
+    "cansancio"
+   ],
+   "situaciones": [
+    "incertidumbre"
+   ],
+   "regular": [
+    "escribir lo que sabés",
+    "pedir ayuda",
+    "dormir y volver a mirar"
+   ],
+   "vecinas": [
+    "perplejidad",
+    "desconcierto"
+   ],
+   "cerebro": [
+    "f:emociones",
+    "cingulada-anterior",
+    "locus-coeruleus"
+   ],
+   "articulos": [],
+   "labs": [
+    "/laboratorio-de-decisiones/"
+   ],
+   "refs": [
+    "nummenmaa2014",
+    "barrett2017",
+    "keltner2003"
+   ]
+  },
+  {
+   "id": "desconcierto",
+   "nombre": "Desconcierto",
+   "familia": "sorpresa",
+   "intensidad": 1,
+   "definicion": "Pérdida momentánea de orientación ante algo inesperado.",
+   "funcion": "Obliga a frenar y a reevaluar.",
+   "ayuda": "Cuando evita reaccionar de apuro.",
+   "complica": "Cuando se prolonga y bloquea.",
+   "cuerpo": [
+    "cabeza",
+    "cara"
+   ],
+   "sensaciones": [
+    "silencio",
+    "mirada perdida",
+    "sensación de desorientación"
+   ],
+   "situaciones": [
+    "novedad",
+    "incertidumbre"
+   ],
+   "regular": [
+    "respirar",
+    "pedir tiempo",
+    "preguntar"
+   ],
+   "vecinas": [
+    "confusion",
+    "perplejidad",
+    "sorpresa"
+   ],
+   "cerebro": [
+    "f:emociones",
+    "cingulada-anterior",
+    "locus-coeruleus"
+   ],
+   "articulos": [],
+   "labs": [
+    "/laboratorio-de-emociones/"
+   ],
+   "refs": [
+    "nummenmaa2014",
+    "barrett2017",
+    "keltner2003"
+   ]
+  },
+  {
+   "id": "fascinacion",
+   "nombre": "Fascinación",
+   "familia": "sorpresa",
+   "intensidad": 2,
+   "definicion": "Atracción intensa hacia algo que captura toda la atención.",
+   "funcion": "Absorbe la atención y favorece el aprendizaje profundo.",
+   "ayuda": "Cuando conduce a la creatividad y al conocimiento.",
+   "complica": "Cuando se vuelve consumo sin descanso.",
+   "cuerpo": [
+    "cabeza",
+    "cara"
+   ],
+   "sensaciones": [
+    "tiempo que pasa sin darte cuenta",
+    "ojos abiertos",
+    "ganas de saber más"
+   ],
+   "situaciones": [
+    "novedad"
+   ],
+   "regular": [
+    "poner límites de tiempo",
+    "compartir lo que descubrís"
+   ],
+   "vecinas": [
+    "asombro",
+    "curiosidad",
+    "interes"
+   ],
+   "cerebro": [
+    "accumbens"
+   ],
+   "articulos": [],
+   "labs": [
+    "/laboratorio-de-emociones/"
+   ],
+   "cultura": [
+    "fluir-1990"
+   ],
+   "refs": [
+    "nummenmaa2014",
+    "barrett2017",
+    "keltner2003"
+   ]
+  },
+  {
+   "id": "expectativa",
+   "nombre": "Expectativa",
+   "familia": "sorpresa",
+   "intensidad": 1,
+   "definicion": "Atención orientada a algo que esperamos que ocurra, con mezcla de ganas e inquietud.",
+   "funcion": "Prepara para lo que viene.",
+   "ayuda": "Cuando orienta planes.",
+   "complica": "Cuando fija demasiado cómo debería ser y genera decepción.",
+   "cuerpo": [
+    "pecho",
+    "estomago"
+   ],
+   "sensaciones": [
+    "cosquilleo",
+    "inquietud",
+    "mirada hacia adelante"
+   ],
+   "situaciones": [
+    "incertidumbre",
+    "novedad"
+   ],
+   "regular": [
+    "sostener flexibilidad",
+    "prepararse sin controlar",
+    "compartir lo esperado"
+   ],
+   "vecinas": [
+    "esperanza",
+    "ilusion",
+    "ansiedad"
+   ],
+   "cerebro": [
+    "f:emociones",
+    "cingulada-anterior",
+    "locus-coeruleus"
+   ],
+   "articulos": [],
+   "labs": [
+    "/laboratorio-de-flexibilidad-ante-expectativas/"
+   ],
+   "refs": [
+    "nummenmaa2014",
+    "barrett2017",
+    "keltner2003"
+   ]
+  },
+  {
+   "id": "verguenza",
+   "nombre": "Vergüenza",
+   "familia": "verguenza-culpa",
+   "intensidad": 2,
+   "definicion": "Emoción dolorosa ante la sensación de ser visto como defectuoso, inadecuado o expuesto frente a otros.",
+   "funcion": "Cuida nuestra pertenencia al grupo y nos mueve a adaptarnos a las normas.",
+   "ayuda": "Cuando nos ayuda a cuidar vínculos y a ajustar conductas.",
+   "complica": "Cuando se vuelve una vergüenza crónica sobre quiénes somos y lleva al aislamiento.",
+   "cuerpo": [
+    "cara",
+    "pecho",
+    "estomago"
+   ],
+   "sensaciones": [
+    "cara que se pone roja",
+    "ganas de desaparecer",
+    "mirada baja"
+   ],
+   "situaciones": [
+    "rechazo",
+    "error-propio"
+   ],
+   "regular": [
+    "hablarlo con alguien de confianza",
+    "tratarte con la amabilidad que le darías a otro",
+    "reconocer qué norma se rompió"
+   ],
+   "vecinas": [
+    "culpa",
+    "humillacion",
+    "bochorno"
+   ],
+   "cerebro": [
+    "f:emociones",
+    "cingulada-anterior",
+    "cpf-ventromedial"
+   ],
+   "articulos": [
+    "la-verguenza"
+   ],
+   "labs": [
+    "/laboratorio-de-culpa-y-verguenza/"
+   ],
+   "cultura": [
+    "los-dones-de-la-imperfeccion-2010"
+   ],
+   "refs": [
+    "nummenmaa2014",
+    "barrett2017",
+    "tangney2007"
+   ]
+  },
+  {
+   "id": "culpa",
+   "nombre": "Culpa",
+   "familia": "verguenza-culpa",
+   "intensidad": 2,
+   "definicion": "Malestar por haber hecho (o dejado de hacer) algo que contradice nuestros valores y dañó a alguien.",
+   "funcion": "Orienta a reparar y a cuidar los vínculos.",
+   "ayuda": "Cuando lleva a pedir disculpas y reparar.",
+   "complica": "Cuando es desproporcionada o se siente por cosas que no dependían de uno.",
+   "cuerpo": [
+    "pecho",
+    "estomago"
+   ],
+   "sensaciones": [
+    "peso en el pecho",
+    "rumiación",
+    "ganas de reparar"
+   ],
+   "situaciones": [
+    "error-propio"
+   ],
+   "regular": [
+    "revisar qué fue responsabilidad tuya",
+    "reparar si se puede",
+    "perdonarte"
+   ],
+   "vecinas": [
+    "remordimiento",
+    "arrepentimiento",
+    "verguenza"
+   ],
+   "cerebro": [
+    "f:emociones",
+    "cingulada-anterior",
+    "cpf-ventromedial"
+   ],
+   "articulos": [
+    "la-culpa"
+   ],
+   "labs": [
+    "/laboratorio-de-culpa-y-verguenza/"
+   ],
+   "cultura": [
+    "crimen-y-castigo-1866"
+   ],
+   "refs": [
+    "nummenmaa2014",
+    "barrett2017",
+    "tangney2007"
+   ]
+  },
+  {
+   "id": "remordimiento",
+   "nombre": "Remordimiento",
+   "familia": "verguenza-culpa",
+   "intensidad": 3,
+   "definicion": "Culpa intensa y persistente por un daño causado.",
+   "funcion": "Impulsa a asumir lo ocurrido y a cambiar.",
+   "ayuda": "Cuando lleva a reparar y a cambiar la conducta.",
+   "complica": "Cuando se vuelve castigo constante sin acciones reparatorias.",
+   "cuerpo": [
+    "pecho",
+    "estomago"
+   ],
+   "sensaciones": [
+    "dolor",
+    "pensamientos repetidos",
+    "ganas de deshacer"
+   ],
+   "situaciones": [
+    "error-propio"
+   ],
+   "regular": [
+    "asumir responsabilidad",
+    "reparar",
+    "buscar ayuda si es abrumador"
+   ],
+   "vecinas": [
+    "culpa",
+    "arrepentimiento"
+   ],
+   "cerebro": [
+    "f:emociones",
+    "cingulada-anterior",
+    "cpf-ventromedial"
+   ],
+   "articulos": [
+    "la-culpa"
+   ],
+   "labs": [
+    "/laboratorio-de-culpa-y-verguenza/"
+   ],
+   "refs": [
+    "nummenmaa2014",
+    "barrett2017",
+    "tangney2007"
+   ]
+  },
+  {
+   "id": "arrepentimiento",
+   "nombre": "Arrepentimiento",
+   "familia": "verguenza-culpa",
+   "intensidad": 2,
+   "definicion": "Pesar por una decisión o acto pasado y deseo de haber actuado distinto.",
+   "funcion": "Permite aprender de los errores.",
+   "ayuda": "Cuando orienta decisiones futuras.",
+   "complica": "Cuando se queda en lamentos sin aprendizaje.",
+   "cuerpo": [
+    "pecho",
+    "cabeza"
+   ],
+   "sensaciones": [
+    "pesar",
+    "pensamientos de \"si hubiera...\"",
+    "suspiros"
+   ],
+   "situaciones": [
+    "error-propio",
+    "perdida"
+   ],
+   "regular": [
+    "extraer qué aprender",
+    "reparar si cabe",
+    "aceptar lo que no se puede cambiar"
+   ],
+   "vecinas": [
+    "culpa",
+    "remordimiento",
+    "tristeza"
+   ],
+   "cerebro": [
+    "f:emociones",
+    "cingulada-anterior",
+    "cpf-ventromedial"
+   ],
+   "articulos": [],
+   "labs": [
+    "/laboratorio-de-culpa-y-verguenza/"
+   ],
+   "refs": [
+    "nummenmaa2014",
+    "barrett2017",
+    "tangney2007"
+   ]
+  },
+  {
+   "id": "humillacion",
+   "nombre": "Humillación",
+   "familia": "verguenza-culpa",
+   "intensidad": 3,
+   "definicion": "Experiencia de ser degradado o expuesto de forma injusta ante otros.",
+   "funcion": "Señala que un límite de dignidad fue violado.",
+   "ayuda": "Cuando impulsa a defenderse y a buscar apoyo.",
+   "complica": "Cuando deja huella de vergüenza y enojo prolongado.",
+   "cuerpo": [
+    "cara",
+    "pecho",
+    "estomago"
+   ],
+   "sensaciones": [
+    "cara caliente",
+    "ganas de desaparecer",
+    "rabia"
+   ],
+   "situaciones": [
+    "rechazo",
+    "injusticia"
+   ],
+   "regular": [
+    "buscar testigos de apoyo",
+    "hablar de lo ocurrido",
+    "poner límites"
+   ],
+   "vecinas": [
+    "verguenza",
+    "enojo",
+    "rechazo"
+   ],
+   "cerebro": [
+    "f:emociones",
+    "cingulada-anterior",
+    "cpf-ventromedial"
+   ],
+   "articulos": [
+    "acoso-escolar-y-laboral"
+   ],
+   "labs": [
+    "/laboratorio-de-culpa-y-verguenza/"
+   ],
+   "refs": [
+    "nummenmaa2014",
+    "barrett2017",
+    "tangney2007"
+   ]
+  },
+  {
+   "id": "bochorno",
+   "nombre": "Bochorno",
+   "familia": "verguenza-culpa",
+   "intensidad": 1,
+   "definicion": "Vergüenza leve y pasajera por un desliz o una situación embarazosa.",
+   "funcion": "Señala que rompimos una norma social y suele disculpar ante otros.",
+   "ayuda": "Cuando humaniza y facilita perdones.",
+   "complica": "Cuando se queda dando vueltas.",
+   "cuerpo": [
+    "cara"
+   ],
+   "sensaciones": [
+    "mejillas rojas",
+    "risa nerviosa",
+    "ganas de esconderse"
+   ],
+   "situaciones": [
+    "error-propio"
+   ],
+   "regular": [
+    "reírte de la situación",
+    "reconocerlo",
+    "seguir adelante"
+   ],
+   "vecinas": [
+    "verguenza",
+    "verguenza-ajena"
+   ],
+   "cerebro": [
+    "f:emociones",
+    "cingulada-anterior",
+    "cpf-ventromedial"
+   ],
+   "articulos": [],
+   "labs": [
+    "/laboratorio-de-culpa-y-verguenza/"
+   ],
+   "refs": [
+    "nummenmaa2014",
+    "barrett2017",
+    "tangney2007"
+   ]
+  },
+  {
+   "id": "timidez",
+   "nombre": "Timidez",
+   "familia": "verguenza-culpa",
+   "intensidad": 1,
+   "definicion": "Tendencia a sentirse incómodo o cohibido frente a otros, sobre todo en situaciones nuevas.",
+   "funcion": "Invita a la cautela social.",
+   "ayuda": "Cuando favorece la observación y la escucha.",
+   "complica": "Cuando limita vínculos deseados.",
+   "cuerpo": [
+    "cara",
+    "pecho",
+    "estomago"
+   ],
+   "sensaciones": [
+    "voz baja",
+    "tensión",
+    "ganas de retirarte"
+   ],
+   "situaciones": [
+    "novedad",
+    "rechazo"
+   ],
+   "regular": [
+    "pequeñas exposiciones graduales",
+    "prepararse",
+    "practicar con alguien de confianza"
+   ],
+   "vecinas": [
+    "verguenza",
+    "inseguridad",
+    "pudor"
+   ],
+   "cerebro": [
+    "f:emociones",
+    "cingulada-anterior",
+    "cpf-ventromedial"
+   ],
+   "articulos": [
+    "ansiedad-social"
+   ],
+   "labs": [
+    "/laboratorio-de-ansiedad-social/"
+   ],
+   "refs": [
+    "nummenmaa2014",
+    "barrett2017",
+    "tangney2007"
+   ]
+  },
+  {
+   "id": "pudor",
+   "nombre": "Pudor",
+   "familia": "verguenza-culpa",
+   "intensidad": 1,
+   "definicion": "Reserva respecto de lo íntimo, con incomodidad si se expone sin consentimiento.",
+   "funcion": "Cuida la privacidad.",
+   "ayuda": "Cuando resguarda la intimidad.",
+   "complica": "Cuando se transforma en vergüenza del propio cuerpo o deseo.",
+   "cuerpo": [
+    "cara",
+    "pecho"
+   ],
+   "sensaciones": [
+    "recato",
+    "incomodidad",
+    "ganas de cubrirte"
+   ],
+   "situaciones": [
+    "cercania"
+   ],
+   "regular": [
+    "respetar los ritmos propios",
+    "poner límites",
+    "hablar con confianza"
+   ],
+   "vecinas": [
+    "verguenza",
+    "timidez"
+   ],
+   "cerebro": [
+    "f:emociones",
+    "cingulada-anterior",
+    "cpf-ventromedial"
+   ],
+   "articulos": [],
+   "labs": [
+    "/laboratorio-de-culpa-y-verguenza/"
+   ],
+   "refs": [
+    "nummenmaa2014",
+    "barrett2017",
+    "tangney2007"
+   ]
+  },
+  {
+   "id": "verguenza-ajena",
+   "nombre": "Vergüenza ajena",
+   "familia": "verguenza-culpa",
+   "intensidad": 1,
+   "definicion": "Incomodidad que sentimos al ver a alguien pasar un momento embarazoso.",
+   "funcion": "Muestra nuestra capacidad de ponernos en el lugar de otro.",
+   "ayuda": "Cuando nos acerca y nos vuelve sensibles al otro.",
+   "complica": "Cuando nos lleva a evitar contenido o personas.",
+   "cuerpo": [
+    "cara",
+    "pecho",
+    "estomago"
+   ],
+   "sensaciones": [
+    "ganas de apartar la vista",
+    "encogimiento",
+    "incomodidad"
+   ],
+   "situaciones": [
+    "error-propio"
+   ],
+   "regular": [
+    "recordar que la persona es otra",
+    "mirar con compasión",
+    "cambiar el foco"
+   ],
+   "vecinas": [
+    "empatia",
+    "bochorno",
+    "verguenza"
+   ],
+   "cerebro": [
+    "f:empatia"
+   ],
+   "articulos": [],
+   "labs": [
+    "/laboratorio-de-culpa-y-verguenza/"
+   ],
+   "refs": [
+    "nummenmaa2014",
+    "barrett2017",
+    "tangney2007"
+   ]
+  },
+  {
+   "id": "rechazo",
+   "nombre": "Rechazo",
+   "familia": "verguenza-culpa",
+   "intensidad": 2,
+   "definicion": "Dolor al sentirse excluido, ignorado o no aceptado por otros.",
+   "funcion": "Señala la importancia de pertenecer y moviliza a reparar el vínculo.",
+   "ayuda": "Cuando nos lleva a buscar nuevas conexiones.",
+   "complica": "Cuando se interpreta como rechazo lo que no lo es, o se evita todo vínculo para no sufrirlo.",
+   "cuerpo": [
+    "pecho",
+    "estomago",
+    "garganta"
+   ],
+   "sensaciones": [
+    "dolor en el pecho",
+    "nudo en la garganta",
+    "ganas de alejarte"
+   ],
+   "situaciones": [
+    "rechazo"
+   ],
+   "regular": [
+    "compartirlo con alguien",
+    "no tomarlo como definición de vos",
+    "buscar vínculos seguros"
+   ],
+   "vecinas": [
+    "tristeza",
+    "verguenza",
+    "soledad"
+   ],
+   "cerebro": [
+    "cingulada-anterior",
+    "insula"
+   ],
+   "articulos": [],
+   "labs": [
+    "/laboratorio-de-soledad-y-conexion/"
+   ],
+   "refs": [
+    "nummenmaa2014",
+    "barrett2017",
+    "tangney2007",
+    "eisenberger2003"
+   ]
+  },
+  {
+   "id": "amor",
+   "nombre": "Amor",
+   "familia": "amor-vinculo",
+   "intensidad": 3,
+   "definicion": "Conjunto de afectos y conductas de cuidado, apego y compromiso hacia otra persona, de formas muy variadas según la relación y la cultura.",
+   "funcion": "Sostiene los vínculos de cuidado y cooperación, esenciales en la especie.",
+   "ayuda": "Cuando da seguridad y crecimiento mutuo.",
+   "complica": "Cuando se vuelve dependencia, control o sacrificio de uno mismo.",
+   "cuerpo": [
+    "pecho",
+    "todo",
+    "cara"
+   ],
+   "sensaciones": [
+    "calor en el pecho",
+    "ganas de cercanía",
+    "ternura"
+   ],
+   "situaciones": [
+    "cercania"
+   ],
+   "regular": [
+    "cuidar espacios propios",
+    "comunicar necesidades",
+    "dar y recibir cuidado"
+   ],
+   "vecinas": [
+    "carino",
+    "ternura",
+    "enamoramiento",
+    "apego"
+   ],
+   "cerebro": [
+    "f:enamoramiento",
+    "hipotalamo",
+    "accumbens"
+   ],
+   "articulos": [
+    "dependencia-emocional",
+    "el-apego"
+   ],
+   "labs": [
+    "/laboratorio-del-amor-como-arte/"
+   ],
+   "cultura": [
+    "el-arte-de-amar-1956"
+   ],
+   "refs": [
+    "nummenmaa2014",
+    "barrett2017"
+   ]
+  },
+  {
+   "id": "carino",
+   "nombre": "Cariño",
+   "familia": "amor-vinculo",
+   "intensidad": 1,
+   "definicion": "Afecto cálido y cotidiano por alguien, expresado en gestos de cuidado.",
+   "funcion": "Mantiene cercanos los lazos del día a día.",
+   "ayuda": "Cuando nutre vínculos.",
+   "complica": "Cuando se transforma en obligación.",
+   "cuerpo": [
+    "pecho",
+    "cara"
+   ],
+   "sensaciones": [
+    "calor",
+    "sonrisa",
+    "ganas de abrazar"
+   ],
+   "situaciones": [
+    "cercania"
+   ],
+   "regular": [
+    "expresarlo con gestos",
+    "decirlo",
+    "dedicar tiempo"
+   ],
+   "vecinas": [
+    "amor",
+    "ternura",
+    "gratitud"
+   ],
+   "cerebro": [
+    "f:enamoramiento",
+    "f:empatia",
+    "hipotalamo"
+   ],
+   "articulos": [],
+   "labs": [
+    "/laboratorio-de-vinculos/"
+   ],
+   "refs": [
+    "nummenmaa2014",
+    "barrett2017"
+   ]
+  },
+  {
+   "id": "ternura",
+   "nombre": "Ternura",
+   "familia": "amor-vinculo",
+   "intensidad": 1,
+   "definicion": "Sensación suave de cuidado ante algo frágil o querido.",
+   "funcion": "Motiva a proteger y cuidar.",
+   "ayuda": "Cuando nos acerca a quienes necesitan cuidado.",
+   "complica": "Cuando se confunde con sobreprotección.",
+   "cuerpo": [
+    "pecho",
+    "cara"
+   ],
+   "sensaciones": [
+    "ablandamiento",
+    "sonrisa",
+    "ganas de abrazar"
+   ],
+   "situaciones": [
+    "cercania"
+   ],
+   "regular": [
+    "acompañar sin invadir",
+    "expresarla",
+    "cuidar sin controlar"
+   ],
+   "vecinas": [
+    "carino",
+    "compasion",
+    "amor"
+   ],
+   "cerebro": [
+    "f:enamoramiento",
+    "f:empatia",
+    "hipotalamo"
+   ],
+   "articulos": [],
+   "labs": [
+    "/laboratorio-de-amor-bondadoso/"
+   ],
+   "refs": [
+    "nummenmaa2014",
+    "barrett2017"
+   ]
+  },
+  {
+   "id": "enamoramiento",
+   "nombre": "Enamoramiento",
+   "familia": "amor-vinculo",
+   "intensidad": 3,
+   "definicion": "Estado intenso de atracción y foco en una persona, con ilusión, deseo y a veces ansiedad.",
+   "funcion": "Favorece el acercamiento y el inicio de un vínculo.",
+   "ayuda": "Cuando conduce a conocer y construir una relación.",
+   "complica": "Cuando idealiza o genera dependencia y sufrimiento.",
+   "cuerpo": [
+    "pecho",
+    "estomago",
+    "todo"
+   ],
+   "sensaciones": [
+    "mariposas",
+    "pensamientos recurrentes",
+    "energía y ansiedad"
+   ],
+   "situaciones": [
+    "cercania",
+    "novedad"
+   ],
+   "regular": [
+    "conocer a la persona real",
+    "cuidar sueño y rutinas",
+    "hablar de expectativas"
+   ],
+   "vecinas": [
+    "amor",
+    "deseo",
+    "ilusion"
+   ],
+   "cerebro": [
+    "f:enamoramiento",
+    "accumbens",
+    "hipotalamo"
+   ],
+   "articulos": [],
+   "labs": [
+    "/laboratorio-del-amor-como-arte/"
+   ],
+   "cultura": [
+    "antes-del-amanecer-1995"
+   ],
+   "refs": [
+    "nummenmaa2014",
+    "barrett2017"
+   ]
+  },
+  {
+   "id": "compasion",
+   "nombre": "Compasión",
+   "familia": "amor-vinculo",
+   "intensidad": 2,
+   "definicion": "Sensibilidad ante el sufrimiento de otros (o propio), junto con el deseo de aliviarlo.",
+   "funcion": "Moviliza el cuidado y la ayuda.",
+   "ayuda": "Cuando se acompaña con acción y límites.",
+   "complica": "Cuando agota (fatiga por compasión) si no hay autocuidado.",
+   "cuerpo": [
+    "pecho",
+    "garganta"
+   ],
+   "sensaciones": [
+    "calor",
+    "ablandamiento",
+    "ganas de ayudar"
+   ],
+   "situaciones": [
+    "perdida",
+    "cercania"
+   ],
+   "regular": [
+    "prácticas de compasión",
+    "cuidarte para cuidar",
+    "actos pequeños de ayuda"
+   ],
+   "vecinas": [
+    "empatia",
+    "ternura",
+    "pena"
+   ],
+   "cerebro": [
+    "f:empatia",
+    "insula"
+   ],
+   "articulos": [
+    "meditacion-metta-compasion",
+    "kristin-neff"
+   ],
+   "labs": [
+    "/laboratorio-de-compasion-y-tonglen/"
+   ],
+   "cultura": [
+    "la-mente-compasiva-2009"
+   ],
+   "refs": [
+    "nummenmaa2014",
+    "barrett2017",
+    "neff2003"
+   ]
+  },
+  {
+   "id": "empatia",
+   "nombre": "Empatía",
+   "familia": "amor-vinculo",
+   "intensidad": 2,
+   "definicion": "Capacidad de sentir con o comprender lo que otra persona vive.",
+   "funcion": "Facilita la conexión y la cooperación.",
+   "ayuda": "Cuando permite acompañar y comprender.",
+   "complica": "Cuando se transforma en contagio emocional que desborda.",
+   "cuerpo": [
+    "pecho",
+    "cara"
+   ],
+   "sensaciones": [
+    "resonancia",
+    "gestos que se espejan",
+    "atención al otro"
+   ],
+   "situaciones": [
+    "cercania"
+   ],
+   "regular": [
+    "escuchar sin arreglar",
+    "cuidar tus límites",
+    "distinguir lo tuyo de lo del otro"
+   ],
+   "vecinas": [
+    "compasion",
+    "verguenza-ajena",
+    "ternura"
+   ],
+   "cerebro": [
+    "f:empatia",
+    "insula",
+    "cingulada-anterior"
+   ],
+   "articulos": [
+    "la-empatia"
+   ],
+   "labs": [
+    "/laboratorio-de-mentalizacion/"
+   ],
+   "refs": [
+    "nummenmaa2014",
+    "barrett2017"
+   ]
+  },
+  {
+   "id": "confianza",
+   "nombre": "Confianza",
+   "familia": "amor-vinculo",
+   "intensidad": 2,
+   "definicion": "Disposición a apoyarnos en alguien y a mostrar vulnerabilidad esperando cuidado.",
+   "funcion": "Permite cooperar y profundizar vínculos.",
+   "ayuda": "Cuando se construye en la experiencia.",
+   "complica": "Cuando se da sin criterios o se bloquea tras traiciones.",
+   "cuerpo": [
+    "pecho",
+    "todo"
+   ],
+   "sensaciones": [
+    "relajación",
+    "apertura",
+    "seguridad"
+   ],
+   "situaciones": [
+    "cercania"
+   ],
+   "regular": [
+    "dar pasos graduales",
+    "observar la coherencia",
+    "hablar de lo que necesitás"
+   ],
+   "vecinas": [
+    "apego",
+    "amor",
+    "desconfianza"
+   ],
+   "cerebro": [
+    "f:enamoramiento",
+    "f:empatia",
+    "hipotalamo"
+   ],
+   "articulos": [
+    "el-apego"
+   ],
+   "labs": [
+    "/laboratorio-de-vinculos/"
+   ],
+   "refs": [
+    "nummenmaa2014",
+    "barrett2017"
+   ]
+  },
+  {
+   "id": "apego",
+   "nombre": "Apego",
+   "familia": "amor-vinculo",
+   "intensidad": 2,
+   "definicion": "Lazo afectivo de búsqueda de cercanía y seguridad con figuras significativas.",
+   "funcion": "Brinda protección y base segura para explorar.",
+   "ayuda": "Cuando da seguridad.",
+   "complica": "Cuando se vive con angustia o evitación persistente en los vínculos.",
+   "cuerpo": [
+    "pecho",
+    "estomago"
+   ],
+   "sensaciones": [
+    "necesidad de cercanía",
+    "alivio al reencontrarse",
+    "malestar en la separación"
+   ],
+   "situaciones": [
+    "cercania",
+    "perdida"
+   ],
+   "regular": [
+    "conversar sobre la relación",
+    "cultivar vínculos seguros",
+    "buscar terapia si hay patrones dolorosos"
+   ],
+   "vecinas": [
+    "amor",
+    "confianza",
+    "celos"
+   ],
+   "cerebro": [
+    "f:enamoramiento",
+    "f:empatia",
+    "hipotalamo"
+   ],
+   "articulos": [
+    "el-apego",
+    "apego-ansioso-y-evitativo",
+    "john-bowlby"
+   ],
+   "labs": [
+    "/laboratorio-del-desarrollo-y-el-apego/"
+   ],
+   "refs": [
+    "nummenmaa2014",
+    "barrett2017"
+   ]
+  },
+  {
+   "id": "celos",
+   "nombre": "Celos",
+   "familia": "amor-vinculo",
+   "intensidad": 2,
+   "definicion": "Malestar por temor a perder el afecto de alguien ante un tercero real o imaginado.",
+   "funcion": "Señalan la importancia del vínculo y motivan a cuidarlo.",
+   "ayuda": "Cuando abren una conversación honesta.",
+   "complica": "Cuando derivan en control, vigilancia o violencia.",
+   "cuerpo": [
+    "pecho",
+    "estomago"
+   ],
+   "sensaciones": [
+    "nudo",
+    "ganas de controlar",
+    "pensamientos intrusivos"
+   ],
+   "situaciones": [
+    "perdida",
+    "rechazo",
+    "incertidumbre"
+   ],
+   "regular": [
+    "hablar sin acusar",
+    "revisar inseguridades",
+    "no controlar ni vigilar"
+   ],
+   "vecinas": [
+    "envidia",
+    "apego",
+    "inseguridad"
+   ],
+   "cerebro": [
+    "f:enamoramiento",
+    "f:empatia",
+    "hipotalamo"
+   ],
+   "articulos": [
+    "los-celos"
+   ],
+   "labs": [
+    "/laboratorio-de-celos/"
+   ],
+   "cultura": [
+    "otelo-1604"
+   ],
+   "refs": [
+    "nummenmaa2014",
+    "barrett2017"
+   ]
+  },
+  {
+   "id": "pertenencia",
+   "nombre": "Pertenencia",
+   "familia": "amor-vinculo",
+   "intensidad": 2,
+   "definicion": "Sensación de formar parte de un grupo y de ser aceptado en él.",
+   "funcion": "Brinda apoyo, identidad y seguridad.",
+   "ayuda": "Cuando da sostén y sentido.",
+   "complica": "Cuando exige ocultar quién sos.",
+   "cuerpo": [
+    "pecho",
+    "todo"
+   ],
+   "sensaciones": [
+    "calidez",
+    "tranquilidad",
+    "ganas de participar"
+   ],
+   "situaciones": [
+    "cercania"
+   ],
+   "regular": [
+    "participar en comunidades",
+    "dar y recibir",
+    "cuidar la autenticidad"
+   ],
+   "vecinas": [
+    "confianza",
+    "soledad",
+    "rechazo"
+   ],
+   "cerebro": [
+    "f:identidad"
+   ],
+   "articulos": [],
+   "labs": [
+    "/laboratorio-de-soledad-y-conexion/"
+   ],
+   "refs": [
+    "nummenmaa2014",
+    "barrett2017"
+   ]
+  },
+  {
+   "id": "deseo",
+   "nombre": "Deseo",
+   "familia": "amor-vinculo",
+   "intensidad": 2,
+   "definicion": "Impulso de acercarse a algo o alguien que nos atrae, incluyendo el deseo sexual.",
+   "funcion": "Orienta la búsqueda de vínculos y placer.",
+   "ayuda": "Cuando se vive con consentimiento y disfrute.",
+   "complica": "Cuando genera culpa por mandatos o se impone sin respeto.",
+   "cuerpo": [
+    "pecho",
+    "estomago",
+    "todo"
+   ],
+   "sensaciones": [
+    "calor",
+    "atención en el otro",
+    "activación"
+   ],
+   "situaciones": [
+    "cercania",
+    "novedad"
+   ],
+   "regular": [
+    "comunicar",
+    "respetar límites",
+    "ir a tu propio ritmo"
+   ],
+   "vecinas": [
+    "enamoramiento",
+    "amor"
+   ],
+   "cerebro": [
+    "accumbens",
+    "hipotalamo"
+   ],
+   "articulos": [
+    "sexualidad"
+   ],
+   "labs": [
+    "/laboratorio-del-amor-como-arte/"
+   ],
+   "refs": [
+    "nummenmaa2014",
+    "barrett2017"
+   ]
+  }
+ ],
+ "refs": {
+  "ekman1992": "Ekman, P. (1992). An argument for basic emotions. Cognition and Emotion, 6(3-4), 169–200.",
+  "ekman1971": "Ekman, P. y Friesen, W. V. (1971). Constants across cultures in the face and emotion. Journal of Personality and Social Psychology, 17(2), 124–129.",
+  "barrett2006": "Barrett, L. F. (2006). Are emotions natural kinds? Perspectives on Psychological Science, 1(1), 28–58.",
+  "barrett2017": "Barrett, L. F. (2017). How Emotions Are Made: The Secret Life of the Brain. Houghton Mifflin Harcourt.",
+  "barrett2019": "Barrett, L. F., Adolphs, R., Marsella, S., Martinez, A. M. y Pollak, S. D. (2019). Emotional expressions reconsidered: challenges to inferring emotion from human facial movements. Psychological Science in the Public Interest, 20(1), 1–68.",
+  "lindquist2012": "Lindquist, K. A., Wager, T. D., Kober, H., Bliss-Moreau, E. y Barrett, L. F. (2012). The brain basis of emotion: a meta-analytic review. Behavioral and Brain Sciences, 35(3), 121–143.",
+  "plutchik1980": "Plutchik, R. (1980). Emotion: A Psychoevolutionary Synthesis. Harper & Row.",
+  "nummenmaa2014": "Nummenmaa, L., Glerean, E., Hari, R. y Hietanen, J. K. (2014). Bodily maps of emotions. Proceedings of the National Academy of Sciences, 111(2), 646–651.",
+  "russell1980": "Russell, J. A. (1980). A circumplex model of affect. Journal of Personality and Social Psychology, 39(6), 1161–1178.",
+  "cowen2017": "Cowen, A. S. y Keltner, D. (2017). Self-report captures 27 distinct categories of emotion bridged by continuous gradients. Proceedings of the National Academy of Sciences, 114(38), E7900–E7909.",
+  "gendron2014": "Gendron, M., Roberson, D., van der Vyver, J. M. y Barrett, L. F. (2014). Perceptions of emotion from facial expressions are not culturally universal: evidence from a remote culture. Emotion, 14(2), 251–262.",
+  "gross1998": "Gross, J. J. (1998). The emerging field of emotion regulation: an integrative review. Review of General Psychology, 2(3), 271–299.",
+  "fredrickson2001": "Fredrickson, B. L. (2001). The role of positive emotions in positive psychology: the broaden-and-build theory of positive emotions. American Psychologist, 56(3), 218–226.",
+  "keltner2003": "Keltner, D. y Haidt, J. (2003). Approaching awe, a moral, spiritual, and aesthetic emotion. Cognition and Emotion, 17(2), 297–314.",
+  "tangney2007": "Tangney, J. P., Stuewig, J. y Mashek, D. J. (2007). Moral emotions and moral behavior. Annual Review of Psychology, 58, 345–372.",
+  "eisenberger2003": "Eisenberger, N. I., Lieberman, M. D. y Williams, K. D. (2003). Does rejection hurt? An fMRI study of social exclusion. Science, 302(5643), 290–292.",
+  "mesquita1992": "Mesquita, B. y Frijda, N. H. (1992). Cultural variations in emotions: a review. Psychological Bulletin, 112(2), 179–204.",
+  "lomas2016": "Lomas, T. (2016). Towards a positive cross-cultural lexicography: enriching our emotional landscape through 216 «untranslatable» words pertaining to well-being. The Journal of Positive Psychology, 11(5), 546–558.",
+  "neff2003": "Neff, K. D. (2003). Self-compassion: an alternative conceptualization of a healthy attitude toward oneself. Self and Identity, 2(2), 85–101.",
+  "ledoux2000": "LeDoux, J. E. (2000). Emotion circuits in the brain. Annual Review of Neuroscience, 23, 155–184.",
+  "craig2009": "Craig, A. D. (2009). How do you feel — now? The anterior insula and human awareness. Nature Reviews Neuroscience, 10(1), 59–70."
+ }
+}

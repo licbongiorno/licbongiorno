@@ -1867,3 +1867,43 @@ a.lab-filtro { display: inline-flex; align-items: center; text-decoration: none;
 .mr-entrada { background: var(--papel); border: 1px solid var(--linea); border-radius: 12px; padding: .8rem 1rem; margin: .6rem 0; }
 .mr-fecha { display: flex; font-size: .8rem; color: var(--texto-2); margin: 0 0 .3rem; }
 .mr-acciones { margin-top: 1.5rem; display: flex; flex-wrap: wrap; gap: .5rem; }
+
+/* Atlas de las emociones */
+.em { display: grid; gap: 1.5rem; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 60rem) { .em { grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); align-items: start; } .em-panel { position: sticky; top: 6rem; } }
+.em-rueda { width: 100%; height: auto; max-height: 82vh; display: block; }
+.em-fam path { fill: var(--c); opacity: .85; }
+.em-fam text { font-family: var(--f-display); font-size: 8px; fill: #fff; text-anchor: middle; dominant-baseline: middle; pointer-events: none; }
+.em-emo path { fill: var(--c); opacity: .38; transition: opacity .2s ease; }
+.em-emo text { font-size: 7.5px; fill: var(--tinta); dominant-baseline: middle; pointer-events: none; }
+.em-emo:hover path, .em-emo:focus-visible path { opacity: .85; }
+.em-emo:focus-visible { outline: none; } .em-emo:focus-visible path { stroke: var(--foco); stroke-width: 1.5; }
+.em-centro { fill: var(--papel); stroke: var(--linea); } .em-centro-t { font-family: var(--f-display); font-style: italic; font-size: 10px; text-anchor: middle; fill: var(--texto); }
+.em-panel { background: var(--papel); border: 1px solid var(--linea); border-radius: 18px; padding: 1.2rem; display: grid; grid-template-columns: 1fr 7.5rem; gap: 1rem; }
+.em-panel__txt h2 { margin: .2rem 0 .5rem; }
+.em-cuerpo { width: 100%; height: auto; display: block; }
+.em-zona > * { fill: var(--arena-2); stroke: var(--piedra-oscura); stroke-width: 1; transition: fill .25s ease; }
+.em-zona.on > * { fill: var(--c, #E08E4F); fill-opacity: .8; }
+.em-q .em-zona { cursor: pointer; } .em-q .em-zona:focus-visible { outline: none; } .em-q .em-zona:focus-visible > * { stroke: var(--foco); stroke-width: 3; }
+.em-mini .em-cuerpo { max-width: 14rem; margin: 0 auto; }
+.em-q { display: grid; gap: 1.5rem; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 50rem) { .em-q { grid-template-columns: 14rem minmax(0, 1fr); } }
+.em-q__cuerpo .em-cuerpo { max-width: 12rem; margin: 0 auto .8rem; }
+.em-q__chips { display: flex; flex-wrap: wrap; gap: .35rem; }
+.em-q__chips button { font: inherit; font-size: .85rem; padding: .35rem .8rem; border-radius: 999px; border: 1px solid var(--linea); background: var(--papel); color: var(--texto); cursor: pointer; }
+.em-q__chips button[aria-pressed="true"] { background: var(--accion); color: var(--beige); border-color: var(--accion); }
+.em-q__res { margin-top: 1rem; }
+.em-q__lista { list-style: none; padding: 0; display: grid; gap: .5rem; }
+.em-q__lista li { background: var(--papel); border: 1px solid var(--linea); border-left: 5px solid var(--c); border-radius: 12px; padding: .6rem .9rem; }
+.em-q__lista a { font-family: var(--f-display); font-size: 1.1rem; } .em-q__lista span { display: block; font-size: .9rem; color: var(--texto-2); }
+.em-familias { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr)); }
+.em-familia { background: var(--papel); border: 1px solid var(--linea); border-top: 5px solid var(--c); border-radius: 14px; padding: 1rem 1.1rem; }
+.em-familia h3 { margin: 0 0 .3rem; } .em-familia p { font-size: .9rem; color: var(--texto-2); }
+.em-familia ul { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: .3rem .8rem; }
+.em-palabras { list-style: none; padding: 0; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); }
+.em-palabra { background: var(--papel); border: 1px solid var(--linea); border-radius: 14px; padding: 1rem 1.1rem; }
+.em-palabra p { margin: .2rem 0; font-size: .92rem; }
+.em-palabra__p { font-family: var(--f-display); font-size: 1.4rem !important; font-style: italic; }
+.em-palabra__i { font-size: .78rem !important; letter-spacing: .04em; text-transform: uppercase; color: var(--texto-2); }
+.em-palabra__e { font-size: .85rem !important; }
+@media (max-width: 40rem) { .em-panel { grid-template-columns: 1fr 5.5rem; } }
