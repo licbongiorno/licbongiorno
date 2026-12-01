@@ -3336,6 +3336,10 @@ def _cult_titulo(o):
     return f'<em>{esc(o["titulo"])}</em>' if o["tipo"] not in ("canción",) else f'«{esc(o["titulo"])}»'
 
 
+def _cult_anio(a):
+    return f"c. {-a} a. C." if isinstance(a, int) and a < 0 else str(a)
+
+
 def cult_tarjeta(o, nombres=None, completa=False):
     extra = ""
     if o.get("mirada"):
@@ -3348,7 +3352,7 @@ def cult_tarjeta(o, nombres=None, completa=False):
         temas = f'<p class="cult-temas">Para pensarlo con: {" · ".join(ts)}</p>' if ts else ""
     orig = f' <span class="cult-orig">({esc(o["original"])})</span>' if o.get("original") else ""
     return (f'<article class="cult-tarjeta" data-tipo="{esc(o["tipo"])}" data-terr="{" ".join(o.get("terr", []))}">'
-            f'<p class="cult-tipo"><span aria-hidden="true">{CULT_ICONO.get(o["tipo"], "•")}</span> {esc(o["tipo"].capitalize())} · {esc(str(o.get("anio", "")))} · {esc(o.get("pais", ""))}</p>'
+            f'<p class="cult-tipo"><span aria-hidden="true">{CULT_ICONO.get(o["tipo"], "•")}</span> {esc(o["tipo"].capitalize())} · {esc(_cult_anio(o.get("anio", "")))} · {esc(o.get("pais", ""))}</p>'
             f'<h3>{_cult_titulo(o)}{orig}</h3><p class="cult-autor">{esc(o.get("autor", ""))}</p><p>{inline_md(o["nota"])}</p>{extra}{temas}</article>')
 
 
@@ -3750,7 +3754,7 @@ def construir():
                 "migas": [("En la cultura", ruta)], "tipo_pagina": "CollectionPage", "antetitulo": "En la cultura",
                 "h1": "Para verlo en la <em>cultura</em>", "bajada": "Películas, series, libros y música para articular lo que leés y practicás en el sitio con lo que ya viste, escuchaste o te falta descubrir.",
                 "schema_extra": [{"@type": "ItemList", "name": "Obras para pensar la psicología", "numberOfItems": len(CULTURA),
-                                  "itemListElement": [{"@type": "ListItem", "position": i + 1, "item": {"@type": "CreativeWork", "name": o["titulo"], "creator": o.get("autor", ""), "dateCreated": str(o.get("anio", ""))}}
+                                  "itemListElement": [{"@type": "ListItem", "position": i + 1, "item": {"@type": "CreativeWork", "name": o["titulo"], "creator": o.get("autor", ""), "dateCreated": _cult_anio(o.get("anio", ""))}}
                                                       for i, o in enumerate(sorted(CULTURA, key=lambda o: o["titulo"].lower())[:100])]}]}
         escribir(ruta, pagina(meta, reemplazos(portada(meta) + pagina_cultura(nombres), ruta), ruta))
         mapa.append((ruta, 0.7, "monthly"))
