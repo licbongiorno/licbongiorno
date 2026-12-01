@@ -1289,3 +1289,23 @@
 
 /* Botón de imprimir (fichas del Atlas y otras páginas). */
 document.addEventListener("click", function (ev) { if (ev.target.closest && ev.target.closest("[data-imprimir]")) window.print(); });
+
+/* En la cultura: filtros por tipo de obra y por territorio. */
+(function () {
+  var f = document.querySelector("[data-cult-filtros]"); if (!f) return;
+  var tipo = "", terr = "", cuenta = f.querySelector("[data-cult-cuenta]"), tarjetas = document.querySelectorAll("[data-cult-grilla] .cult-tarjeta");
+  function aplicar() {
+    var n = 0, tipos = tipo ? tipo.split(" ") : null;
+    tarjetas.forEach(function (t) {
+      var ok = (!tipos || tipos.indexOf(t.getAttribute("data-tipo")) > -1) && (!terr || (" " + t.getAttribute("data-terr") + " ").indexOf(" " + terr + " ") > -1);
+      t.hidden = !ok; if (ok) n++;
+    });
+    cuenta.textContent = n === 1 ? "1 obra" : n + " obras";
+  }
+  f.addEventListener("click", function (ev) {
+    var b = ev.target.closest("button"); if (!b) return;
+    if (b.hasAttribute("data-cult-tipo")) { tipo = b.getAttribute("data-cult-tipo"); f.querySelectorAll("[data-cult-tipo]").forEach(function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); }); }
+    if (b.hasAttribute("data-cult-terr")) { terr = b.getAttribute("data-cult-terr"); f.querySelectorAll("[data-cult-terr]").forEach(function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); }); }
+    aplicar();
+  });
+})();

@@ -1801,3 +1801,25 @@ a.lab-filtro { display: inline-flex; align-items: center; text-decoration: none;
   .cz-nivel { border: 1px solid #000; color: #000 !important; }
   h2, h3 { break-after: avoid; } li, p { break-inside: avoid; }
 }
+
+/* En la cultura */
+.cult-caja { margin: 2rem 0; padding: 1.1rem 1.2rem; border-radius: 16px; background: var(--salvia-bruma); border: 1px solid var(--linea); }
+.cult-caja__t { font-family: var(--f-display); font-size: 1.25rem; margin: 0 0 .7rem; }
+.cult-lista { display: grid; gap: .8rem; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); }
+.cult-tarjeta { background: var(--papel); border: 1px solid var(--linea); border-radius: 14px; padding: .9rem 1rem; display: flex; flex-direction: column; gap: .25rem; }
+.cult-tarjeta h3 { font-size: 1.08rem; margin: 0; line-height: 1.3; }
+.cult-tarjeta p { margin: 0; font-size: .92rem; }
+.cult-tipo { font-size: .78rem !important; letter-spacing: .04em; text-transform: uppercase; color: var(--texto-2); }
+.cult-autor { color: var(--texto-2); font-size: .88rem !important; }
+.cult-orig { font-weight: 400; font-size: .85rem; color: var(--texto-2); }
+.cult-mirada { border-left: 3px solid var(--terracota); padding-left: .6rem; margin-top: .3rem !important; }
+.cult-aviso { color: var(--terracota-profunda); font-size: .85rem !important; }
+.cult-temas { font-size: .85rem !important; margin-top: auto !important; padding-top: .4rem; }
+.cult-mas { margin: .8rem 0 0; font-size: .92rem; }
+.cult-filtros { display: grid; gap: .5rem; margin-bottom: 1.2rem; }
+.cult-filtros [role="group"] { display: flex; flex-wrap: wrap; gap: .4rem; }
+.cult-filtros button { font: inherit; font-size: .85rem; padding: .35rem .8rem; border-radius: 999px; border: 1px solid var(--linea); background: var(--papel); color: var(--texto); cursor: pointer; }
+.cult-filtros button[aria-pressed="true"] { background: var(--accion); color: var(--beige); border-color: var(--accion); }
+.cult-cuenta { font-size: .85rem; color: var(--texto-2); margin: 0; }
+.cult-grilla { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); }
+.cult-tarjeta[hidden] { display: none; }
