@@ -569,6 +569,7 @@ NAV = [
         ("Artículos", "/recursos/", "Psicología para la vida cotidiana"),
         ("Psicologías del mundo", "/psicologias-del-mundo/", "Mapas y glosarios de tradiciones de todo el mundo"),
         ("Atlas del cerebro y la mente", "/atlas/cerebro-y-mente/", "Anatomía, redes, emociones y neurotransmisores"),
+        ("Atlas de las emociones", "/atlas/emociones/", "Rueda, cuerpo y palabras del mundo"),
         ("En la cultura", "/en-la-cultura/", "Películas, series, libros y música para pensar"),
         ("Línea de tiempo de la psicología", "/linea-de-tiempo-de-la-psicologia/", "De la filosofía antigua a la inteligencia artificial"),
         ("Glosario junguiano", "/glosario-junguiano/", "Sombra, arquetipos, individuación…"),
@@ -3492,6 +3493,185 @@ def pagina_cultura(nombres):
 </div></section>'''
 
 
+# --------------------------------------------------------------------------- Atlas de las emociones (/atlas/emociones/)
+EM_RUTA = "/atlas/emociones/"
+EM_DIR = CONTENIDO / "emociones"
+EM = json.loads((EM_DIR / "emociones.json").read_text(encoding="utf-8")) if (EM_DIR / "emociones.json").exists() else None
+EM_PAL = json.loads((EM_DIR / "palabras.json").read_text(encoding="utf-8")) if (EM_DIR / "palabras.json").exists() else []
+EM_ZONAS = {"cabeza": "Cabeza", "cara": "Cara", "garganta": "Garganta", "pecho": "Pecho", "estomago": "Estómago", "brazos": "Brazos", "manos": "Manos", "piernas": "Piernas"}
+EM_SITU = {"perdida": "Una pérdida", "amenaza": "Un peligro o amenaza", "logro": "Un logro", "injusticia": "Una injusticia", "rechazo": "Un rechazo",
+           "cercania": "Cercanía con alguien", "novedad": "Algo nuevo o inesperado", "error-propio": "Un error propio", "contaminacion": "Algo desagradable o repulsivo",
+           "incertidumbre": "Incertidumbre"}
+
+
+def em_cuerpo_svg(zonas=(), color="#E08E4F", interactivo=False):
+    """Silueta simple con zonas. «todo» ilumina todas."""
+    if "todo" in zonas:
+        zonas = tuple(EM_ZONAS)
+    Z = {"cabeza": '<ellipse cx="100" cy="40" rx="30" ry="33"/>', "cara": '<ellipse cx="100" cy="52" rx="17" ry="19"/>',
+         "garganta": '<rect x="88" y="78" width="24" height="24" rx="6"/>', "pecho": '<path d="M62,104 Q100,96 138,104 L134,178 L66,178Z"/>',
+         "estomago": '<path d="M66,180 L134,180 L130,246 Q100,254 70,246Z"/>',
+         "brazos": '<path d="M60,106 L46,110 L28,228 L42,232 L64,140Z M140,106 L154,110 L172,228 L158,232 L136,140Z"/>',
+         "manos": '<ellipse cx="34" cy="246" rx="11" ry="15"/><ellipse cx="166" cy="246" rx="11" ry="15"/>',
+         "piernas": '<path d="M72,250 L98,252 L96,388 L74,388Z M128,250 L102,252 L104,388 L126,388Z"/>'}
+    partes = ""
+    for z, d in Z.items():
+        on = z in zonas
+        attrs = f' data-zona="{z}" tabindex="0" role="button" aria-pressed="false" aria-label="{EM_ZONAS[z]}"' if interactivo else ""
+        partes += f'<g class="em-zona{" on" if on else ""}"{attrs} style="--c:{color}"><title>{EM_ZONAS[z]}</title>{d}</g>'
+    return f'<svg class="em-cuerpo" viewBox="0 0 200 400" role="{"group" if interactivo else "img"}" aria-label="Silueta del cuerpo{" con zonas resaltadas" if zonas and not interactivo else ""}">{partes}</svg>'
+
+
+def em_rueda_svg():
+    import math
+    fams = EM["familias"]
+    por = {f["id"]: [e for e in EM["emociones"] if e["familia"] == f["id"]] for f in fams}
+    total = sum(len(v) for v in por.values())
+    a0, out_f, out_e = -math.pi / 2, "", ""
+    def arco(r1, r2, t1, t2):
+        lg = 1 if t2 - t1 > math.pi else 0
+        p = lambda r, t: f"{r * math.cos(t):.1f},{r * math.sin(t):.1f}"
+        return f"M{p(r1, t1)} L{p(r2, t1)} A{r2},{r2} 0 {lg} 1 {p(r2, t2)} L{p(r1, t2)} A{r1},{r1} 0 {lg} 0 {p(r1, t1)}Z"
+    for f in fams:
+        es = por[f["id"]]
+        span = 2 * math.pi * len(es) / total
+        t1, t2 = a0, a0 + span
+        tm = (t1 + t2) / 2
+        rot = math.degrees(tm) + (180 if math.cos(tm) < 0 else 0)
+        out_f += (f'<g class="em-fam" style="--c:{f["color"]}"><path d="{arco(46, 118, t1 + .004, t2 - .004)}"/>'
+                  f'<text transform="translate({100 * 0 + 82 * math.cos(tm):.1f},{82 * math.sin(tm):.1f}) rotate({rot:.1f})">{esc(f["nombre"])}</text></g>')
+        paso = span / len(es)
+        for i, e in enumerate(es):
+            u1, u2 = t1 + i * paso, t1 + (i + 1) * paso
+            um = (u1 + u2) / 2
+            rot2 = math.degrees(um) + (180 if math.cos(um) < 0 else 0)
+            anchor = "start" if math.cos(um) >= 0 else "end"
+            out_e += (f'<a class="em-emo" href="{EM_RUTA}{e["id"]}/" data-em="{e["id"]}" style="--c:{f["color"]}" aria-label="{esc(e["nombre"])}">'
+                      f'<path d="{arco(122, 222 - (3 - e.get("intensidad", 2)) * 10, u1 + .003, u2 - .003)}"/>'
+                      f'<text transform="translate({126 * math.cos(um):.1f},{126 * math.sin(um):.1f}) rotate({rot2:.1f})" text-anchor="{anchor}">{esc(e["nombre"])}</text></a>')
+        a0 = t2
+    return (f'<svg class="em-rueda" viewBox="-235 -235 470 470" role="group" aria-label="Rueda de las emociones">{out_f}{out_e}'
+            f'<circle r="42" class="em-centro"/><text class="em-centro-t" y="-2">¿Qué</text><text class="em-centro-t" y="12">sentís?</text></svg>')
+
+
+def _em_enlaces_cerebro(ids):
+    out = []
+    for i in ids:
+        if i.startswith("f:") and CZ:
+            f = next((x for x in CZ["fen"] if x["id"] == i[2:]), None)
+            if f:
+                out.append(f'<a href="{CZ_RUTA}fenomenos/{f["id"]}/">{esc(f["titulo"])}</a>')
+        elif CZ and i in CZ["E"]:
+            out.append(f'<a href="{CZ_RUTA}{i}/">{esc(CZ["E"][i]["nombre"])}</a>')
+    return " · ".join(out)
+
+
+def em_datos_json():
+    fam = {f["id"]: f for f in EM["familias"]}
+    E = {e["id"]: {"n": e["nombre"], "f": fam[e["familia"]]["nombre"], "c": fam[e["familia"]]["color"], "d": e["definicion"], "fn": e["funcion"],
+                   "z": e["cuerpo"], "s": e["sensaciones"], "si": e["situaciones"], "r": e["regular"]} for e in EM["emociones"]}
+    return json.dumps(E, ensure_ascii=False, separators=(",", ":"))
+
+
+def em_pagina_principal():
+    fams = EM["familias"]
+    lista = ""
+    for f in fams:
+        es = [e for e in EM["emociones"] if e["familia"] == f["id"]]
+        lista += (f'<div class="em-familia" style="--c:{f["color"]}"><h3>{esc(f["nombre"])}</h3><p>{esc(f["desc"])}</p><ul>'
+                  + "".join(f'<li><a href="{EM_RUTA}{e["id"]}/">{esc(e["nombre"])}</a></li>' for e in es) + "</ul></div>")
+    zonas_btn = "".join(f'<button type="button" data-q-zona="{k}" aria-pressed="false">{v}</button>' for k, v in EM_ZONAS.items())
+    situ_btn = "".join(f'<button type="button" data-q-situ="{k}" aria-pressed="false">{v}</button>' for k, v in EM_SITU.items())
+    pal = "".join(f'<li class="em-palabra"><p class="em-palabra__p">{esc(p["palabra"])}</p><p class="em-palabra__i">{esc(p["idioma"])} · {esc(p["pais_region"])}</p>'
+                  f'<p>{esc(p["significado"])}</p>'
+                  + (f'<p class="em-palabra__e">Cercana a: <a href="{EM_RUTA}{p["emocion"]}/">{esc(next((e["nombre"] for e in EM["emociones"] if e["id"] == p["emocion"]), p["emocion"]))}</a></p>' if p.get("emocion") else "")
+                  + (f'<p class="em-palabra__e"><a href="{p["enlace"]}">Saber más</a></p>' if p.get("enlace") else "") + "</li>" for p in EM_PAL)
+    refs = "".join(f"<li>{inline_md(v)}</li>" for v in EM["refs"].values())
+    return f'''<section class="seccion" style="padding-top:0"><div class="contenedor">
+<div class="em" data-em-atlas data-src="{EM_RUTA}datos.json">
+  <div class="em-rueda-caja">{em_rueda_svg()}</div>
+  <aside class="em-panel" aria-live="polite" data-em-panel>
+    <div class="em-panel__txt" data-em-txt><p class="antetitulo">Rueda de las emociones</p><h2>Pasá por una emoción</h2>
+    <p>La rueda agrupa {len(EM["emociones"])} emociones en {len(fams)} familias. Cuanto más afuera llega el sector, más intensa suele ser la emoción. A la derecha se ilumina dónde suele sentirse en el cuerpo.</p></div>
+    <div class="em-panel__cuerpo" data-em-cuerpo>{em_cuerpo_svg()}</div>
+  </aside>
+</div>
+<p class="cz-aviso">La rueda es un mapa didáctico, no una clasificación científica cerrada: hay distintos modelos de las emociones y siguen en debate. Las zonas del cuerpo resumen reportes promedio de investigaciones como la de Nummenmaa y colegas (2014); cada persona las vive a su manera.</p>
+</div></section>
+<section class="seccion seccion--suave" id="que-siento"><div class="contenedor"><h2>¿Qué estoy <em>sintiendo</em>?</h2>
+<p>A veces la emoción llega primero como sensación. Marcá dónde la sentís y qué tipo de situación estás viviendo: te sugiero emociones posibles para que pruebes cuál se parece más a lo tuyo.</p>
+<div class="em-q" data-em-q>
+  <div class="em-q__cuerpo">{em_cuerpo_svg(interactivo=True)}<div class="em-q__chips" role="group" aria-label="Zonas del cuerpo">{zonas_btn}</div></div>
+  <div class="em-q__situ"><h3>¿Qué está pasando?</h3><div class="em-q__chips" role="group" aria-label="Tipo de situación">{situ_btn}</div>
+  <div class="em-q__res" aria-live="polite" data-q-res><p>Elegí al menos una zona o una situación.</p></div></div>
+</div>
+<p class="cz-aviso">Es una herramienta para ponerle palabras a lo que sentís, no un diagnóstico. Si lo que sentís es muy intenso o no se va, hablalo con alguien de confianza o con un profesional.</p>
+</div></section>
+<section class="seccion" id="familias"><div class="contenedor"><h2>Todas las <em>emociones</em></h2><div class="em-familias">{lista}</div></div></section>
+<section class="seccion seccion--suave" id="palabras"><div class="contenedor"><h2>Palabras del <em>mundo</em></h2>
+<p>Cada lengua recorta las emociones a su manera. Estas palabras nombran experiencias que en castellano necesitan una frase entera.</p><ul class="em-palabras">{pal}</ul></div></section>
+<section class="seccion"><div class="contenedor contenedor--texto"><h2>Para seguir</h2>
+<p>Las emociones también tienen su lado en el cerebro: mirá el fenómeno <a href="/atlas/cerebro-y-mente/fenomenos/emociones/">las emociones en el Atlas del cerebro</a>, practicá con la <a href="/laboratorio-rueda-de-las-emociones/">rueda de las emociones</a> o el <a href="/laboratorio-de-emociones/">laboratorio de emociones</a>, y leé sobre <a href="/recursos/interocepcion/">interocepción</a>.</p>
+<h2>Referencias</h2><ol class="cz-refs">{refs}</ol></div></section>'''
+
+
+def em_ficha(e):
+    fam = next(f for f in EM["familias"] if f["id"] == e["familia"])
+    lis = lambda xs: "".join(f"<li>{inline_md(x)}</li>" for x in xs)
+    vecinas = " · ".join(f'<a href="{EM_RUTA}{v}/">{esc(x["nombre"])}</a>' for v in e.get("vecinas", []) for x in EM["emociones"] if x["id"] == v)
+    arts = _cz_articulos(e.get("articulos", []))
+    labs = "".join(f'<li><a href="{u}">{esc(next((l["titulo"] for l in LABORATORIOS if l["ruta"] == u), u))}</a></li>' for u in e.get("labs", []))
+    obras = [o for o in CULTURA if o["id"] in e.get("cultura", [])]
+    cult = (f'<aside class="cult-caja"><p class="cult-caja__t">Para verlo en la cultura</p><div class="cult-lista">{"".join(cult_tarjeta(o) for o in obras[:4])}</div></aside>') if obras else ""
+    pals = [p for p in EM_PAL if p.get("emocion") == e["id"]]
+    pal = ("<h2>En otras lenguas</h2><ul>" + "".join(f'<li><strong>{esc(p["palabra"])}</strong> ({esc(p["idioma"])}): {esc(p["significado"])}</li>' for p in pals) + "</ul>") if pals else ""
+    cer = _em_enlaces_cerebro(e.get("cerebro", []))
+    refs = "".join(f"<li>{inline_md(EM['refs'][r])}</li>" for r in e.get("refs", []) if r in EM["refs"])
+    return f'''<section class="seccion" style="padding-top:0"><div class="contenedor"><div class="cz-ficha">
+<div class="cz-ficha__fig"><figure class="cz-mini em-mini">{em_cuerpo_svg(tuple(e["cuerpo"]), fam["color"])}<figcaption>Dónde suele sentirse (reportes promedio)</figcaption></figure></div>
+<div class="cz-ficha__txt prosa">
+<p class="cz-imprimir"><button type="button" class="boton boton--secundario" data-imprimir>Imprimir o guardar en PDF</button></p>
+<p><strong>Qué es.</strong> {inline_md(e["definicion"])}</p>
+<p><strong>Para qué sirve.</strong> {inline_md(e["funcion"])}</p>
+<h2>Cuándo ayuda y cuándo complica</h2><p><strong>Ayuda</strong> {inline_md(e["ayuda"][0].lower() + e["ayuda"][1:])}</p><p><strong>Complica</strong> {inline_md(e["complica"][0].lower() + e["complica"][1:])}</p>
+<h2>Cómo suele sentirse</h2><ul>{lis(e["sensaciones"])}</ul>
+<h2>Cómo acompañarla</h2><ul>{lis(e["regular"])}</ul>
+{f'<p><strong>Emociones vecinas:</strong> {vecinas}</p>' if vecinas else ""}
+{f'<p><strong>En el cerebro:</strong> {cer}</p>' if cer else ""}
+{pal}
+{f'<h2>Para practicar</h2><ul>{labs}</ul>' if labs else ""}
+{f'<h2>Para leer</h2><ul>{arts}</ul>' if arts else ""}
+{cult}
+<p class="cz-aviso">Ninguna emoción es buena o mala en sí misma: todas tienen una función. Si una emoción te desborda seguido o dura mucho tiempo, vale la pena hablarlo con un profesional.</p>
+{f'<h2>Referencias</h2><ol class="cz-refs">{refs}</ol>' if refs else ""}
+<p><a class="enlace-flecha" href="{EM_RUTA}">Volver a la rueda de las emociones {{{{icono_flecha}}}}</a></p>
+</div></div></div></section>'''
+
+
+def em_construir(mapa, nombres):
+    if not EM:
+        return
+    ruta = EM_RUTA
+    meta = {"titulo": "Atlas de las emociones: rueda, cuerpo y palabras del mundo",
+            "descripcion": "Más de 80 emociones en una rueda interactiva: qué son, para qué sirven, dónde se sienten en el cuerpo, cómo acompañarlas y palabras de otras culturas.",
+            "migas": [("Atlas de las emociones", ruta)], "tipo_pagina": "CollectionPage", "antetitulo": "Atlas", "scripts": ["emociones.js"],
+            "h1": "Atlas de las <em>emociones</em>", "bajada": "Ponerle nombre a lo que sentís ya es empezar a entenderlo. Explorá las emociones por familia, por el cuerpo o por lo que estás viviendo."}
+    escribir(ruta, pagina(meta, reemplazos(portada(meta) + em_pagina_principal(), ruta), ruta))
+    (SALIDA / ruta.strip("/") / "datos.json").write_text(em_datos_json(), encoding="utf-8")
+    mapa.append((ruta, 0.8, "monthly"))
+    nombres[ruta] = "Atlas de las emociones"
+    fam = {f["id"]: f for f in EM["familias"]}
+    for e in EM["emociones"]:
+        r = f'{ruta}{e["id"]}/'
+        meta = {"titulo": _cz_titulo(e["nombre"], ["{n}: qué es, para qué sirve y cómo acompañarla", "{n}: qué es y cómo se siente", "{n}: la emoción explicada", "{n} en el atlas de las emociones"]),
+                "descripcion": _cz_desc(e["definicion"] + " " + e["funcion"]), "migas": [("Atlas de las emociones", ruta), (e["nombre"], r)],
+                "tipo_pagina": "WebPage", "antetitulo": "Emoción · " + fam[e["familia"]]["nombre"], "h1": esc(e["nombre"]), "bajada": esc(e["definicion"]),
+                "schema_extra": [{"@type": "DefinedTerm", "name": e["nombre"], "description": e["definicion"], "url": f"{URL}{r}", "inDefinedTermSet": f"{URL}{ruta}"}]}
+        escribir(r, pagina(meta, reemplazos(portada(meta) + em_ficha(e), r), r))
+        mapa.append((r, 0.5, "yearly"))
+        nombres[r] = e["nombre"]
+
+
 def cz_de_articulo(slug_art):
     """Estructuras y fenómenos del atlas que citan a un artículo (relación inversa)."""
     if not CZ:
@@ -3847,6 +4027,8 @@ def construir():
 
     # Atlas del cerebro y la mente.
     cz_construir(mapa, nombres)
+    # Atlas de las emociones.
+    em_construir(mapa, nombres)
 
     # Mi recorrido (todo en el navegador de cada persona).
     ruta = "/mi-recorrido/"
