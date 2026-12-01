@@ -1,7 +1,7 @@
 ---
 titulo: Henry Molaison, el paciente H. M.: el hombre que cambió la ciencia de la memoria
 titulo_seo: Henry Molaison (H. M.) y la ciencia de la memoria
-descripcion: La historia de Henry Molaison, el paciente H. M., que tras una cirugía en 1953 perdió la capacidad de formar recuerdos nuevos y enseñó cómo funciona la memoria.
+descripcion: La historia de Henry Molaison, el paciente H. M., que tras una cirugía en 1953 no pudo formar recuerdos nuevos y enseñó cómo funciona la memoria.
 resumen: Una operación para frenar su epilepsia dejó a Henry Molaison sin poder fijar recuerdos nuevos. Su caso mostró que hay varios sistemas de memoria y que el hipocampo es clave para formar recuerdos.
 categoria: Historia de la psicología
 palabras_clave: Henry Molaison, paciente H. M., amnesia anterógrada, hipocampo, Brenda Milner, Suzanne Corkin, Scoville, memoria declarativa, memoria procedimental
@@ -41,7 +41,7 @@ Eso mostró que existe una memoria de habilidades y hábitos, que luego se llam�
 
 ## Suzanne Corkin y las décadas de estudio
 
-Desde 1966, la neurocientífica Suzanne Corkin, que había trabajado con Milner, lo estudió en el MIT durante más de cuarenta años, junto con muchos otros investigadores. Le hicieron cientos de pruebas y estudios de imágenes. Henry aceptaba participar y, según quienes lo trataron, era amable, bien dispuesto y con un humor sereno: le gustaban los crucigramas y la charla. Su tutor legal, un pariente, daba el consentimiento para las investigaciones. Corkin escribió sobre esa relación en *Permanent Present Tense* (2013), un libro cuidadoso con la persona y con las preguntas éticas del caso.
+Desde la década de 1960, la neurocientífica Suzanne Corkin, que había trabajado con Milner, lo estudió en el MIT durante décadas, junto con muchos otros investigadores. Le hicieron cientos de pruebas y estudios de imágenes. Henry aceptaba participar y, según quienes lo trataron, era amable, bien dispuesto y con un humor sereno: le gustaban los crucigramas y la charla. Su tutor legal, un pariente, daba el consentimiento para las investigaciones. Corkin escribió sobre esa relación en *Permanent Present Tense* (2013), un libro cuidadoso con la persona y con las preguntas éticas del caso.
 
 Su nombre se mantuvo en reserva para proteger su intimidad hasta su muerte, el 2 de diciembre de 2008. Ese día se supo que H. M. era Henry Molaison.
 

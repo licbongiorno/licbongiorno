@@ -1,7 +1,7 @@
 ---
 titulo: Clive Wearing, la memoria de siete segundos: amnesia, música y amor
 titulo_seo: Clive Wearing: la memoria de siete segundos
-descripcion: Clive Wearing, músico británico, perdió en 1985 la capacidad de formar recuerdos por una encefalitis. Qué se sabe de su amnesia, su música y el libro de su esposa.
+descripcion: Clive Wearing, músico británico, perdió en 1985 la capacidad de formar recuerdos por una encefalitis. Qué se sabe de su amnesia, su música y su esposa.
 resumen: Una encefalitis herpética en 1985 dejó a un músico y director de coros sin poder fijar recuerdos nuevos ni acceder a buena parte de su pasado, pero con la música y el vínculo con su esposa intactos.
 categoria: Historia de la psicología
 palabras_clave: Clive Wearing, Deborah Wearing, Forever Today, amnesia, encefalitis herpética, hipocampo, memoria procedimental, música y memoria, amnesia anterógrada y retrógrada
@@ -39,7 +39,7 @@ La explicación probable se apoya en lo que se aprendió a partir de H. M.: hay 
 
 Deborah Wearing, su esposa, estuvo a su lado durante todo el proceso: lo visitó en el hospital, lo acompañó en una larga búsqueda de lugares donde cuidarlo y registró la historia. En 2005 publicó *Forever Today: A Memoir of Love and Amnesia*, que cuenta tanto la enfermedad como el amor que sobrevive a ella. Es una voz esencial para el caso: no es un informe clínico, sino el testimonio de quien lo cuidó, y recuerda que detrás de la neurología hay una pareja y una vida concretas.
 
-Conviene recordar también que la historia está contada desde afuera. Clive, por su estado, no puede consentir ni opinar sobre cómo se cuenta su vida del modo en que lo haría otra persona. Por eso conviene hablar de él con tacto y sin espectáculo.
+Conviene recordar también que la historia está contada desde afuera, en buena parte por su esposa y por terceros. Por eso corresponde hablar de él con tacto y sin espectáculo.
 
 ## Por qué importa para la ciencia
 

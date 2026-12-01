@@ -1,7 +1,7 @@
 ---
 titulo: Los pacientes de cerebro dividido: Sperry, Gazzaniga y el intérprete
 titulo_seo: Cerebro dividido: Sperry, Gazzaniga y el intérprete
-descripcion: Qué mostraron los pacientes con el cuerpo calloso seccionado, qué ganó Roger Sperry con el Nobel de 1981 y por qué «hemisferio izquierdo y derecho» es un mito.
+descripcion: Qué mostraron los pacientes con el cuerpo calloso seccionado, qué ganó Sperry con el Nobel de 1981 y por qué «cerebro izquierdo y derecho» es un mito.
 resumen: Cortar el puente entre los hemisferios para frenar una epilepsia grave permitió, desde los años sesenta, estudiar qué hace cada lado del cerebro. Qué se aprendió, qué es el intérprete y qué mitos produjo.
 categoria: Historia de la psicología
 palabras_clave: cerebro dividido, split-brain, cuerpo calloso, Roger Sperry, Michael Gazzaniga, Joseph Bogen, callosotomía, intérprete del hemisferio izquierdo, lateralización, mito hemisferio derecho

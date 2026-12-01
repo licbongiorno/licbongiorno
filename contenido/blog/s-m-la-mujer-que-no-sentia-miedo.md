@@ -19,7 +19,7 @@ En una tienda de mascotas, una mujer se acerca a las serpientes y las toca con c
 
 ## Una enfermedad rarísima
 
-S. M. (se la conoce solo por esas iniciales, para proteger su privacidad) tiene la **enfermedad de Urbach-Wiethe**, o proteinosis lipoidea, una condición genética muy poco frecuente, con algo más de cuatrocientos casos descritos en el mundo. Entre sus consecuencias, en algunas personas se calcifican, se endurecen, las amígdalas de ambos lados. En el caso de S. M., eso destruyó casi por completo esas estructuras y dejó bastante intactas a las [zonas vecinas](/atlas/cerebro-y-mente/hipocampo/), como el hipocampo. La neurología la conocía por un hallazgo temprano de Daniel Tranel y Bradley Hyman (1990) sobre sus problemas de memoria emocional.
+S. M. (se la conoce solo por esas iniciales, para proteger su privacidad) tiene la **enfermedad de Urbach-Wiethe**, o proteinosis lipoidea, una condición genética muy poco frecuente, con algo más de cuatrocientos casos descritos en el mundo. Entre sus consecuencias, en algunas personas se calcifican, se endurecen, las amígdalas de ambos lados. En el caso de S. M., eso destruyó casi por completo esas estructuras y dejó bastante intactas a las [zonas vecinas](/atlas/cerebro-y-mente/hipocampo/), como el hipocampo. Daniel Tranel y Bradley Hyman publicaron en 1990 la primera descripción neuropsicológica de su caso.
 
 La [amígdala](/atlas/cerebro-y-mente/amigdala/) es un conjunto de núcleos que participa en detectar lo que es relevante o amenazante y en preparar respuestas del cuerpo. De allí viene su fama de «centro del miedo», que este caso ayudó a matizar mucho.
 
@@ -35,7 +35,7 @@ A lo largo de las décadas, un grupo de investigadores de la Universidad de Iowa
 
 El mismo grupo (Feinstein et al., 2013, *Nature Neuroscience*) hizo una pregunta distinta: ¿qué pasa si el miedo viene desde dentro del cuerpo y no de algo que se ve? En un procedimiento controlado, S. M. y otros dos pacientes con daño amigdalar (llamados A. M. y B. G.) inhalaron aire con una concentración alta de dióxido de carbono (35 %), que produce sensación de falta de aire. En personas sin lesión, eso suele causar ansiedad y a veces pánico.
 
-Los tres pacientes tuvieron ataques de pánico, y más intensos que los de un grupo de comparación. S. M. dijo que era la primera vez que sentía algo así en años. El estudio fue breve, supervisado y con consentimiento, y se interrumpió ante la señal de malestar.
+Los tres pacientes tuvieron ataques de pánico, y más a menudo que un grupo de comparación sin lesión. El procedimiento fue breve, supervisado y con consentimiento de los participantes.
 
 Una lectura es que la amígdala no es necesaria para el pánico que surge de señales internas del cuerpo y que, al contrario, quizás inhiba parcialmente ese miedo. Es una hipótesis: los autores la plantearon con cautela, con muy pocos pacientes. Se vincula con la [interocepción](/recursos/interocepcion/), la percepción de las señales internas, y con los circuitos del tronco cerebral y la ínsula, que se pueden mirar en el [Atlas del cerebro y la mente](/atlas/cerebro-y-mente/).
 

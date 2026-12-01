@@ -3121,6 +3121,14 @@ def cz_pagina_principal():
   </div>
   <div class="cz-indice"><h2 class="cz-indice__t">Todas las estructuras</h2>{lista}</div>
 </div></div></section>
+<section class="seccion" id="segui"><div class="contenedor"><h2>Seguí <em>explorando</em></h2>
+<ul class="cz-tarjetas">
+<li class="cz-tarjeta"><p class="antetitulo">Juego</p><h3><a href="/ilusiones-visuales-y-cerebro/">Ilusiones visuales</a></h3><p>Siete experimentos para tus propios ojos: el cerebro no fotografía, predice.</p></li>
+<li class="cz-tarjeta"><p class="antetitulo">Juego</p><h3><a href="/juego-mito-o-verdad-del-cerebro/">¿Mito o verdad?</a></h3><p>Tres rondas de afirmaciones sobre el cerebro, con la explicación de cada respuesta.</p></li>
+<li class="cz-tarjeta"><p class="antetitulo">Laboratorio</p><h3><a href="/laboratorio-de-interocepcion/">Interocepción</a></h3><p>Percibir el cuerpo desde adentro: escaneo, latidos y señales que acompañan a las emociones.</p></li>
+<li class="cz-tarjeta"><p class="antetitulo">Serie · 6 artículos</p><h3><a href="/recursos/neuromito-usamos-el-10-por-ciento-del-cerebro/">Neuromitos</a></h3><p>El 10 %, los hemisferios, el cerebro reptiliano, la dopamina, los estilos de aprendizaje y los 25 años.</p></li>
+<li class="cz-tarjeta"><p class="antetitulo">Serie · 6 artículos</p><h3><a href="/recursos/phineas-gage/">Casos que cambiaron la neurociencia</a></h3><p>Phineas Gage, Tan, H. M., los pacientes de cerebro dividido, Clive Wearing y S. M.</p></li>
+</ul></div></section>
 <section class="seccion seccion--suave" id="comprender"><div class="contenedor">
 <h2>¿Qué querés <em>comprender</em>?</h2>
 <p>Elegí una pregunta: se iluminan en el cerebro las regiones que participan y aparece una explicación que une cerebro, cuerpo y experiencia.</p>
