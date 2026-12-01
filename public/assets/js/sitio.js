@@ -1309,3 +1309,85 @@ document.addEventListener("click", function (ev) { if (ev.target.closest && ev.t
     aplicar();
   });
 })();
+
+/* Filtros de artículos en /recursos/: texto, territorio y tipo de saber (con ?saber= y ?tema= en la URL). */
+(function () {
+  var f = document.querySelector("[data-rf]"); if (!f) return;
+  var q = f.querySelector("[data-rf-q]"), cuenta = f.querySelector("[data-rf-cuenta]");
+  var tarjetas = Array.prototype.slice.call(document.querySelectorAll(".articulos .articulo-tarjeta"));
+  var terr = "", saber = "", t0 = null;
+  function norm(s) { return (s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, ""); }
+  var textos = tarjetas.map(function (t) { return norm(t.getAttribute("data-texto")); });
+  function marcar(attr, val) { f.querySelectorAll("[" + attr + "]").forEach(function (b) { b.setAttribute("aria-pressed", b.getAttribute(attr) === val ? "true" : "false"); }); }
+  function aplicar() {
+    var palabras = norm(q.value).split(/\s+/).filter(Boolean), n = 0;
+    tarjetas.forEach(function (t, i) {
+      var ok = (!terr || (" " + t.getAttribute("data-terr") + " ").indexOf(" " + terr + " ") > -1) && (!saber || t.getAttribute("data-saber") === saber) &&
+        palabras.every(function (p) { return textos[i].indexOf(p) > -1; });
+      t.hidden = !ok; if (ok) n++;
+    });
+    cuenta.textContent = n === tarjetas.length ? tarjetas.length + " artículos" : n + " de " + tarjetas.length + " artículos";
+  }
+  f.addEventListener("click", function (ev) {
+    var b = ev.target.closest("button"); if (!b) return;
+    if (b.hasAttribute("data-rf-terr")) { terr = b.getAttribute("data-rf-terr"); marcar("data-rf-terr", terr); }
+    if (b.hasAttribute("data-rf-saber")) { saber = b.getAttribute("data-rf-saber"); marcar("data-rf-saber", saber); }
+    aplicar();
+  });
+  q.addEventListener("input", function () { clearTimeout(t0); t0 = setTimeout(aplicar, 150); });
+  try { var u = new URLSearchParams(location.search); if (u.get("saber")) { saber = u.get("saber"); marcar("data-rf-saber", saber); } if (u.get("tema")) { terr = u.get("tema"); marcar("data-rf-terr", terr); } if (u.get("q")) q.value = u.get("q"); } catch (e) {}
+  aplicar();
+})();
+
+/* Práctica del día: elige según el día del año (en la hora local de cada persona). */
+(function () {
+  var cajas = document.querySelectorAll("[data-practica-dia]"); if (!cajas.length) return;
+  var temas = { calmarte: "Para calmarte", entenderte: "Para entenderte", vincularte: "Para vincularte", cuerpo: "Para el cuerpo", sentido: "Para el sentido", foco: "Para enfocarte" };
+  function esc(t) { var e = document.createElement("span"); e.textContent = t; return e.innerHTML; }
+  var hoy = new Date(), dia = Math.floor((hoy - new Date(hoy.getFullYear(), 0, 0)) / 864e5);
+  fetch(cajas[0].getAttribute("data-src")).then(function (r) { return r.json(); }).then(function (ps) {
+    var p = ps[dia % ps.length];
+    cajas.forEach(function (c) {
+      var h = c.querySelector("h2") ? "h2" : "h3";
+      c.querySelector("[data-practica-cuerpo]").innerHTML = '<p class="antetitulo">' + esc(temas[p.tema] || "") + " · " + esc(p.duracion) + "</p><" + h + ">" + esc(p.titulo) + "</" + h + "><p>" + esc(p.texto) + '</p><p class="practica__origen">Sale del <a href="' + p.origen + '">' + esc(p.origen_t) + "</a>.</p>";
+    });
+  }).catch(function () {});
+})();
+
+/* Escuchar el artículo con la voz del navegador (Web Speech API). Nada se envía a ningún servidor. */
+(function () {
+  var caja = document.querySelector("[data-escuchar]");
+  if (!caja || !("speechSynthesis" in window) || !window.SpeechSynthesisUtterance) return;
+  caja.hidden = false;
+  var play = caja.querySelector("[data-esc-play]"), stop = caja.querySelector("[data-esc-stop]"), estado = caja.querySelector("[data-esc-estado]");
+  var sintesis = window.speechSynthesis, partes = [], i = 0, activo = false, pausado = false;
+  function textos() {
+    var raiz = document.querySelector(".prosa--articulo"), out = [];
+    if (!raiz) return out;
+    var h1 = document.querySelector("h1"); if (h1) out.push(h1.textContent);
+    var els = raiz.querySelectorAll("h2, h3, p, li");
+    for (var k = 0; k < els.length; k++) {
+      var e = els[k];
+      if (e.id === "para-seguir-leyendo" || e.closest(".fuentes")) break;
+      if (e.closest("aside, .mapa-caja, .cult-caja, .destacado, .disparador, nav, details:not([open]), .indice, .faq, .escuchar")) continue;
+      var t = e.textContent.replace(/\s+/g, " ").trim(); if (t.length > 1) out.push(t);
+    }
+    return out;
+  }
+  function voz() { var vs = sintesis.getVoices(); return vs.filter(function (v) { return /^es[-_]AR/i.test(v.lang); })[0] || vs.filter(function (v) { return /^es/i.test(v.lang); })[0] || null; }
+  function decir() {
+    if (i >= partes.length) { terminar(); return; }
+    var u = new SpeechSynthesisUtterance(partes[i]); u.lang = "es-AR"; var v = voz(); if (v) u.voice = v; u.rate = 1;
+    u.onend = function () { if (activo && !pausado) { i++; decir(); } };
+    u.onerror = function () { if (activo) { i++; decir(); } };
+    sintesis.speak(u); estado.textContent = "Leyendo… " + Math.round(i / partes.length * 100) + " %";
+  }
+  function terminar() { activo = false; pausado = false; i = 0; sintesis.cancel(); play.textContent = "Escuchar este artículo"; stop.hidden = true; estado.textContent = ""; }
+  play.addEventListener("click", function () {
+    if (!activo) { partes = textos(); i = 0; activo = true; pausado = false; play.textContent = "Pausar"; stop.hidden = false; sintesis.cancel(); decir(); }
+    else if (!pausado) { pausado = true; sintesis.pause(); play.textContent = "Seguir"; estado.textContent = "En pausa"; }
+    else { pausado = false; sintesis.resume(); play.textContent = "Pausar"; estado.textContent = "Leyendo…"; }
+  });
+  stop.addEventListener("click", terminar);
+  window.addEventListener("pagehide", function () { sintesis.cancel(); });
+})();

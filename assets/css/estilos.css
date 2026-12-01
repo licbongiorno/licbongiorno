@@ -1823,3 +1823,31 @@ a.lab-filtro { display: inline-flex; align-items: center; text-decoration: none;
 .cult-cuenta { font-size: .85rem; color: var(--texto-2); margin: 0; }
 .cult-grilla { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); }
 .cult-tarjeta[hidden] { display: none; }
+
+/* Tipos de saber y filtros de recursos */
+.saber { display: inline-block; font-family: var(--f-sans, sans-serif); font-size: .72rem; letter-spacing: .04em; text-transform: uppercase; padding: .15rem .55rem; border-radius: 999px; border: 1px solid currentColor; text-decoration: none; margin-left: .4rem; vertical-align: middle; }
+.saber--ciencia { color: #3F6A73; } .saber--clinica { color: var(--salvia-profunda); } .saber--historia { color: #7A5C3E; }
+.saber--filosofia { color: #6B5A8E; } .saber--tradicion { color: var(--terracota-profunda); }
+.saber-linea { font-size: .85rem; color: var(--texto-2); margin: .2rem 0 0; } .saber-linea .saber { margin-left: .2rem; }
+.articulo-tarjeta .saber { margin: 0 0 0 .4rem; font-size: .65rem; }
+.saberes-lista { list-style: none; padding: 0; } .saberes-lista li { margin: 1.4rem 0; } .saberes-lista .saber { margin: 0; font-size: .8rem; }
+.rf { display: grid; gap: .55rem; margin: 0 0 1.5rem; }
+.rf-buscar input { font: inherit; width: 100%; max-width: 34rem; padding: .6rem 1rem; border-radius: 999px; border: 1px solid var(--linea); background: var(--papel); color: var(--texto); }
+.rf-grupo { display: flex; flex-wrap: wrap; gap: .35rem; align-items: center; } .rf-grupo > span { font-size: .85rem; color: var(--texto-2); margin-right: .2rem; }
+.rf-grupo button { font: inherit; font-size: .82rem; padding: .3rem .75rem; border-radius: 999px; border: 1px solid var(--linea); background: var(--papel); color: var(--texto); cursor: pointer; }
+.rf-grupo button[aria-pressed="true"] { background: var(--accion); color: var(--beige); border-color: var(--accion); }
+.rf-cuenta { font-size: .85rem; color: var(--texto-2); margin: 0; }
+.articulo-tarjeta[hidden] { display: none !important; }
+.mandala--portada { margin-bottom: 0; }
+.preguntas-lista--portada { grid-template-columns: 1fr; margin: .8rem 0; }
+
+/* Escuchar y práctica del día */
+.escuchar { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin-top: 1rem; }
+.escuchar .boton { font-size: .85rem; padding: .45rem 1rem; }
+.escuchar__estado { font-size: .85rem; color: var(--texto-2); }
+.practica { background: var(--papel); border: 1px solid var(--linea); border-left: 5px solid var(--salvia); border-radius: 16px; padding: 1.3rem 1.5rem; }
+.practica__cab { font-family: var(--f-display); font-size: 1.4rem; margin: 0 0 .3rem; }
+.practica h2, .practica h3 { margin: .2rem 0 .5rem; }
+.practica__origen, .practica__pie { font-size: .88rem; color: var(--texto-2); margin: .6rem 0 0; }
+.practicas-grilla { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(18rem, 1fr)); margin-bottom: 2rem; }
+.practica--chica { border-left-width: 3px; padding: 1rem 1.1rem; } .practica--chica h3 { font-size: 1.1rem; }
