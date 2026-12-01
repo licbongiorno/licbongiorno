@@ -582,6 +582,7 @@ NAV = [
         ("Tests y escalas", "/tests/", "Autoconocimiento, escalas breves y ejercicios"),
         ("El mapa de lo que me habita", "/el-mapa-de-lo-que-me-habita/", "Un recorrido para pensarte en nueve estaciones"),
         ("Mapa de laboratorios", "/mapa-de-laboratorios/", "Todos los laboratorios por enfoque y por tema"),
+        ("Práctica del día", "/practica-del-dia/", "Un ejercicio breve para hoy"),
     ]),
 ]
 
@@ -2479,8 +2480,9 @@ def articulos_lista(publicados_solo=False, limite=None, categoria=None):
         titulo = f'<a href="{a["ruta"]}">{esc(a["titulo"])}</a>' if enlace else esc(a["titulo"])
         vt = f' style="view-transition-name: t-{a["archivo"][:-3]}"' if enlace else ""
         estado = "" if a["publicado"] else '<span class="articulo-tarjeta__estado">En preparación</span>'
-        out.append(f'''<article class="articulo-tarjeta revelar">
-  <a class="articulo-tarjeta__cat" href="{ruta_categoria(a["categoria"])}">{esc(a["categoria"])}</a>
+        texto = esc(re.sub(r"\s+", " ", (a["titulo"] + " " + a["resumen"] + " " + a.get("palabras_clave", "")).lower()))
+        out.append(f'''<article class="articulo-tarjeta revelar" data-terr="{" ".join(a.get("territorios", []))}" data-saber="{saber_de(a)}" data-texto="{texto}">
+  <a class="articulo-tarjeta__cat" href="{ruta_categoria(a["categoria"])}">{esc(a["categoria"])}</a>{sello_saber(a)}
   <h3{vt}>{titulo}</h3>
   <p>{esc(a["resumen"])}</p>
   {estado}
@@ -3291,6 +3293,100 @@ def cz_construir(mapa, nombres):
         nombres[r] = f["titulo"]
 
 
+# --------------------------------------------------------------------------- práctica del día
+PRACTICAS = json.loads((CONTENIDO / "practicas.json").read_text(encoding="utf-8")) if (CONTENIDO / "practicas.json").exists() else []
+PRACT_TEMAS = {"calmarte": "Para calmarte", "entenderte": "Para entenderte", "vincularte": "Para vincularte", "cuerpo": "Para el cuerpo", "sentido": "Para el sentido", "foco": "Para enfocarte"}
+
+
+def _practica_html(pr, h="h3"):
+    return (f'<p class="antetitulo">{esc(PRACT_TEMAS.get(pr["tema"], ""))} · {esc(pr.get("duracion", ""))}</p><{h}>{esc(pr["titulo"])}</{h}>'
+            f'<p>{inline_md(pr["texto"])}</p><p class="practica__origen">Sale del <a href="{pr["origen"]}">{esc(pr["origen_t"])}</a>.</p>')
+
+
+def bloque_practica_del_dia():
+    if not PRACTICAS:
+        return ""
+    pr = PRACTICAS[__import__("datetime").date.today().timetuple().tm_yday % len(PRACTICAS)]
+    return (f'<section class="seccion seccion--papel" aria-labelledby="titulo-practica"><div class="contenedor contenedor--texto">'
+            f'<div class="practica" data-practica-dia data-src="/practica-del-dia/practicas.json"><p class="practica__cab" id="titulo-practica">Práctica del día</p>'
+            f'<div data-practica-cuerpo>{_practica_html(pr)}</div>'
+            f'<p class="practica__pie"><a class="enlace-flecha" href="/practica-del-dia/">Ver todas las prácticas {{{{icono_flecha}}}}</a></p></div></div></section>')
+
+
+def pagina_practicas():
+    grupos = ""
+    for k, n in PRACT_TEMAS.items():
+        ps = [p for p in PRACTICAS if p["tema"] == k]
+        if ps:
+            grupos += f'<h2 id="{k}">{esc(n)}</h2><div class="practicas-grilla">' + "".join(f'<article class="practica practica--chica" id="p-{p["id"]}">{_practica_html(p)}</article>' for p in ps) + "</div>"
+    return (f'<section class="seccion" style="padding-top:0"><div class="contenedor contenedor--texto">'
+            f'<div class="practica" data-practica-dia data-src="/practica-del-dia/practicas.json"><p class="practica__cab">Hoy</p><div data-practica-cuerpo>{_practica_html(PRACTICAS[0], "h2")}</div></div>'
+            f'<div class="prosa"><p>Cada día aparece una práctica distinta en la portada. Son ejercicios breves, de 2 a 10 minutos, que salen de los laboratorios del sitio. Si alguno te incomoda, dejalo: no hace falta forzar nada. Si estás atravesando un momento difícil, también podés <a href="/contacto/">consultarme</a>.</p></div>'
+            f'</div></section><section class="seccion seccion--suave"><div class="contenedor">{grupos}</div></section>')
+
+
+# --------------------------------------------------------------------------- tipos de saber
+SABERES = json.loads((CONTENIDO / "saberes.json").read_text(encoding="utf-8")) if (CONTENIDO / "saberes.json").exists() else {}
+SABER_NOMBRE = {"ciencia": "Investigación científica", "clinica": "Teoría y escuela clínica", "historia": "Historia y autores",
+                "filosofia": "Filosofía", "tradicion": "Tradición cultural o espiritual"}
+
+
+def saber_de(a):
+    return SABERES.get(a["archivo"][:-3], "")
+
+
+def sello_saber(a):
+    t = saber_de(a)
+    return f'<a class="saber saber--{t}" href="/tipos-de-saber/#{t}" title="Qué significa este tipo de saber">{esc(SABER_NOMBRE[t])}</a>' if t in SABER_NOMBRE else ""
+
+
+def bloque_filtros_recursos():
+    chips_t = '<button type="button" data-rf-terr="" aria-pressed="true">Todos</button>' + "".join(
+        f'<button type="button" data-rf-terr="{t["id"]}" aria-pressed="false">{esc(t["nombre"])}</button>' for t in TERRITORIOS)
+    chips_s = '<button type="button" data-rf-saber="" aria-pressed="true">Todos</button>' + "".join(
+        f'<button type="button" data-rf-saber="{k}" aria-pressed="false">{esc(v)}</button>' for k, v in SABER_NOMBRE.items())
+    return (f'<div class="rf" data-rf><label class="rf-buscar"><span class="visualmente-oculto">Buscar en los artículos</span>'
+            f'<input type="search" placeholder="Buscar en los artículos: duelo, Jung, ansiedad…" data-rf-q></label>'
+            f'<div class="rf-grupo" role="group" aria-label="Tema"><span>Tema:</span>{chips_t}</div>'
+            f'<div class="rf-grupo" role="group" aria-label="Tipo de saber"><span>Tipo de saber:</span>{chips_s}</div>'
+            f'<p class="rf-cuenta" aria-live="polite" data-rf-cuenta></p></div>')
+
+
+def bloque_mandala_portada():
+    if not TERRITORIOS:
+        return ""
+    conteos = {t["id"]: len(_items_territorio(t["id"])[0]) + len(_items_territorio(t["id"])[1]) for t in TERRITORIOS}
+    preguntas = [q for t in TERRITORIOS for q in t["preguntas"][:1]][:6]
+    pl = "".join(f'<li><a href="{u}">{esc(q)}</a></li>' for q, u in preguntas)
+    return f'''<section class="seccion" aria-labelledby="titulo-explorar">
+  <div class="contenedor"><div class="mandala mandala--portada" data-mandala>
+    <div class="mandala__lienzo">{mandala_svg(conteos)}</div>
+    <div class="mandala__info" aria-live="polite"><p class="antetitulo">Explorar</p><h2 id="titulo-explorar" data-mandala-titulo>¿Por dónde querés <em>entrar</em>?</h2>
+      <p data-mandala-desc>Seis territorios de la experiencia humana, entre el cuerpo, la psique y el sentido. Tocá un pétalo o empezá por una pregunta.</p>
+      <ul class="preguntas-lista preguntas-lista--portada" id="preguntas">{pl}</ul>
+      <p><a class="enlace-flecha" href="/explorar/">Explorar todos los territorios {{{{icono_flecha}}}}</a></p></div>
+  </div></div>
+</section>'''
+
+
+def pagina_tipos_saber():
+    from collections import Counter
+    c = Counter(SABERES.values())
+    TXT = {
+        "ciencia": "Artículos que se apoyan sobre todo en investigación empírica: estudios, revisiones, ensayos clínicos o neurociencia. La pregunta que guía es «¿qué muestran los datos?», y eso incluye decir qué no se sabe.",
+        "clinica": "Teorías y escuelas de psicoterapia: el psicoanálisis, la psicología analítica de Jung, la Gestalt, la sistémica, el humanismo o las terapias contextuales. Son marcos para comprender y acompañar el sufrimiento; algunos tienen investigación que los respalda y otros se sostienen sobre todo en la experiencia clínica.",
+        "historia": "Cómo se fue armando la psicología: autores, casos, escuelas y épocas. Sirve para entender de dónde vienen las ideas que usamos hoy, con sus aciertos y sus errores.",
+        "filosofia": "Preguntas sobre el sentido, la libertad, la ética o el conocimiento, desde los griegos hasta la filosofía contemporánea. La filosofía no se valida con experimentos: se piensa, se discute y se pone a prueba en la vida.",
+        "tradicion": "Psicologías de otras culturas, tradiciones espirituales y prácticas contemplativas: el budismo, el sufismo, las cosmovisiones originarias. Se presentan con respeto y en su contexto, sin confundirlas con ciencia ni reducirlas a técnicas."}
+    items = "".join(f'<li id="{k}"><span class="saber saber--{k}">{esc(v)}</span> <small>({c.get(k, 0)} artículos)</small><p>{TXT[k]}</p>'
+                    f'<p><a href="/recursos/?saber={k}">Ver los artículos de este tipo</a></p></li>' for k, v in SABER_NOMBRE.items())
+    return f'''<section class="seccion" style="padding-top:0"><div class="contenedor contenedor--texto"><div class="prosa">
+<p>En Lo Que Te Habita conviven saberes muy distintos: investigación científica, teorías clínicas, filosofía, historia y tradiciones de todo el mundo. Todos pueden ayudar a pensar lo que nos pasa, pero <strong>no son equivalentes</strong>: responden preguntas diferentes y se validan de maneras diferentes. Por eso cada artículo lleva un sello que indica cuál predomina.</p>
+<ul class="saberes-lista">{items}</ul>
+<p>El sello es orientativo: muchos artículos mezclan miradas, y elegí la que predomina. Si algo te genera dudas, lo mejor es leer las fuentes que cada artículo cita al final.</p>
+</div></div></section>'''
+
+
 # --------------------------------------------------------------------------- «En la cultura»: películas, series, libros y música vinculados a los contenidos
 CULT_TIPOS = [("película", "Cine"), ("serie", "Series"), ("documental", "Documentales"), ("libro", "Libros"), ("canción", "Música"), ("disco", "Música"),
               ("historieta", "Historieta"), ("teatro", "Teatro"), ("pintura", "Pintura")]
@@ -3517,9 +3613,11 @@ def render_articulo(a):
   <div class="contenedor--texto">
     {migas_html(migas)}
     <p class="antetitulo"><a href="{ruta_categoria(a["categoria"])}">{esc(a["categoria"])}</a></p>
+    {f'<p class="saber-linea">Tipo de saber: {sello_saber(a)}</p>' if sello_saber(a) else ""}
     <h1 style="view-transition-name: t-{a["archivo"][:-3]}">{esc(a["titulo"])}</h1>
     <p class="bajada">{esc(a["resumen"])}</p>
     <p class="articulo__meta"><span>Lectura de {esc(a.get("lectura", "6"))} minutos</span><span>Publicado en <time datetime="{a.get("revision", a.get("fecha", HOY))}">{esc(a.get("fecha_visible", a.get("fecha", HOY)))}</time></span>{f'<span>Revisado el <time datetime="{a["modificado"]}">{fecha_larga(a["modificado"])}</time></span>' if a["modificado"] > a.get("fecha", HOY) else ""}</p>
+    <div class="escuchar" data-escuchar hidden><button type="button" class="boton boton--secundario" data-esc-play>Escuchar este artículo</button><button type="button" class="boton boton--secundario" data-esc-stop hidden>Detener</button><span class="escuchar__estado" aria-live="polite" data-esc-estado></span></div>
   </div>
 </section>
 <div class="contenedor--texto prosa prosa--articulo" style="padding-bottom:var(--sec)">
@@ -3572,6 +3670,9 @@ def reemplazos(cuerpo, ruta):
         "faq_alta_gracia": lambda: bloque_faq(["primera-sesion", "duracion", "obra-social", "adolescentes", "como-solicitar"]),
         "faq_adultos": lambda: bloque_faq(["necesito-terapia", "nunca-hice-terapia", "primera-sesion", "online-vs-presencial", "confidencialidad"]),
         "resenas": bloque_resenas,
+        "filtros_recursos": bloque_filtros_recursos,
+        "mandala_portada": bloque_mandala_portada,
+        "practica_del_dia": bloque_practica_del_dia,
         "cta": lambda: bloque_cta(),
         "cta_motivos": lambda: bloque_cta("Si te reconocés en alguno de estos temas, <em>no tenés que esperar</em> a que empeore", ubicacion="motivos", suave=True),
         "cta_modalidades": lambda: bloque_cta("Elegí la modalidad que <em>mejor se adapte</em> a tu vida", ubicacion="modalidades", suave=True),
@@ -3745,6 +3846,29 @@ def construir():
 
     # Atlas del cerebro y la mente.
     cz_construir(mapa, nombres)
+
+    # Práctica del día.
+    if PRACTICAS:
+        ruta = "/practica-del-dia/"
+        meta = {"titulo": "Práctica del día: ejercicios breves de bienestar",
+                "descripcion": "Setenta prácticas de 2 a 10 minutos para calmarte, entenderte, vincularte, habitar el cuerpo y encontrar sentido. Una distinta cada día.",
+                "migas": [("Practicar", "/laboratorios/"), ("Práctica del día", ruta)], "tipo_pagina": "CollectionPage", "antetitulo": "Practicar",
+                "h1": "Práctica del <em>día</em>", "bajada": "Un ejercicio breve para hoy, y todos los demás para cuando los necesites."}
+        escribir(ruta, pagina(meta, reemplazos(portada(meta) + pagina_practicas(), ruta), ruta))
+        (SALIDA / "practica-del-dia" / "practicas.json").write_text(json.dumps([{k: p[k] for k in ("id", "titulo", "tema", "texto", "duracion", "origen", "origen_t")} for p in PRACTICAS], ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+        mapa.append((ruta, 0.6, "daily"))
+        nombres[ruta] = "Práctica del día"
+
+    # Tipos de saber.
+    if SABERES:
+        ruta = "/tipos-de-saber/"
+        meta = {"titulo": "Tipos de saber: ciencia, clínica, filosofía y tradiciones",
+                "descripcion": "Qué significa el sello de cada artículo: investigación científica, teoría clínica, historia, filosofía o tradición cultural, y por qué no son equivalentes.",
+                "migas": [("Recursos", "/recursos/"), ("Tipos de saber", ruta)], "tipo_pagina": "WebPage", "antetitulo": "Cómo leer este sitio",
+                "h1": "Tipos de <em>saber</em>", "bajada": "Ciencia, clínica, historia, filosofía y tradiciones: cinco maneras de pensar lo que nos pasa, que conviene no confundir."}
+        escribir(ruta, pagina(meta, reemplazos(portada(meta) + pagina_tipos_saber(), ruta), ruta))
+        mapa.append((ruta, 0.5, "yearly"))
+        nombres[ruta] = "Tipos de saber"
 
     # En la cultura: obras vinculadas a los contenidos.
     if CULTURA:
