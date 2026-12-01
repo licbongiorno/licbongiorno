@@ -3157,6 +3157,7 @@ def cz_pagina_principal():
 <ul class="cz-tarjetas">
 <li class="cz-tarjeta"><p class="antetitulo">Juego</p><h3><a href="/ilusiones-visuales-y-cerebro/">Ilusiones visuales</a></h3><p>Siete experimentos para tus propios ojos: el cerebro no fotografía, predice.</p></li>
 <li class="cz-tarjeta"><p class="antetitulo">Juego</p><h3><a href="/juego-mito-o-verdad-del-cerebro/">¿Mito o verdad?</a></h3><p>Tres rondas de afirmaciones sobre el cerebro, con la explicación de cada respuesta.</p></li>
+<li class="cz-tarjeta"><p class="antetitulo">Atlas</p><h3><a href="/atlas/emociones/">Atlas de las emociones</a></h3><p>84 emociones en una rueda, dónde se sienten en el cuerpo y palabras de otras culturas.</p></li>
 <li class="cz-tarjeta"><p class="antetitulo">Docentes</p><h3><a href="/atlas/cerebro-y-mente/docentes/">El Atlas en el aula</a></h3><p>Secuencias didácticas, fichas para imprimir y cuidados al trabajar estos temas.</p></li>
 <li class="cz-tarjeta"><p class="antetitulo">Juego</p><h3><a href="/juegos-del-cerebro/">Juegos del cerebro</a></h3><p>Armá el cerebro, el homúnculo, tu tiempo de reacción y tu memoria de trabajo.</p></li>
 <li class="cz-tarjeta"><p class="antetitulo">Laboratorio</p><h3><a href="/laboratorio-de-interocepcion/">Interocepción</a></h3><p>Percibir el cuerpo desde adentro: escaneo, latidos y señales que acompañan a las emociones.</p></li>
@@ -3241,6 +3242,7 @@ def cz_fenomeno(f):
 <h2>Qué tan sólido es lo que sabemos</h2><ul class="cz-ev">{_cz_evidencia(f.get("evidencia", []))}</ul>
 {f'<p><strong>Conceptos para profundizar:</strong> {esc(", ".join(f.get("conceptos", [])))}.</p>' if f.get("conceptos") else ""}
 {f'<h2>Para seguir leyendo</h2><ul>{_cz_articulos(f.get("articulos", []))}</ul>' if _cz_articulos(f.get("articulos", [])) else ""}
+{'<p class="destacado"><a href="/atlas/emociones/">Explorá las 84 emociones en el Atlas de las emociones</a>: qué son, dónde se sienten y cómo acompañarlas.</p>' if f["id"] in ("emociones", "miedo", "ansiedad", "empatia", "enamoramiento") else ""}
 {bloque_cultura(f"{CZ_RUTA}fenomenos/{f['id']}/")}
 <h2>Referencias</h2>{_cz_refs_html(f.get("refs", []))}
 <p><a class="enlace-flecha" href="{CZ_RUTA}#comprender">Otras preguntas {{{{icono_flecha}}}}</a></p>
