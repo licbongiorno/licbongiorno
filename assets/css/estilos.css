@@ -1687,4 +1687,48 @@ a.lab-filtro { display: inline-flex; align-items: center; text-decoration: none;
 .cz-mini figcaption { font-size: .85rem; color: var(--texto-2); text-align: center; }
 .cz-mini .cz-reg path { cursor: default; }
 
-@media (max-width: 40rem) { .cz-tabs, .cz-capas { flex-wrap: nowrap; overflow-x: auto; padding-bottom: .3rem; scrollbar-width: thin; } .cz-tabs button, .cz-capas button { white-space: nowrap; } }
+
+/* Atlas: 3D, recorridos, búsqueda, repaso y celular */
+.cz-tab3d { border-color: var(--terracota) !important; }
+.cz-tab3d[aria-selected="true"] { background: var(--terracota-profunda) !important; border-color: var(--terracota-profunda) !important; }
+.cz3d { position: relative; }
+.cz3d-barra { display: flex; flex-wrap: wrap; gap: .35rem; align-items: center; margin-bottom: .5rem; }
+.cz3d-barra button { font: inherit; font-size: .8rem; padding: .3rem .65rem; border-radius: 999px; border: 1px solid var(--linea); background: var(--beige); color: var(--texto); cursor: pointer; }
+.cz3d-barra button[aria-pressed="true"] { background: var(--accion); color: var(--beige); border-color: var(--accion); }
+.cz3d-barra label { font-size: .82rem; display: inline-flex; gap: .3rem; align-items: center; margin-left: .3rem; }
+.cz3d-lienzo { position: relative; height: min(68vh, 560px); border-radius: 12px; background: radial-gradient(circle at 50% 40%, var(--papel), var(--arena)); overflow: hidden; touch-action: none; }
+.cz3d-lienzo canvas { display: block; width: 100%; height: 100%; }
+.cz3d-tip { position: absolute; pointer-events: none; background: var(--tinta); color: var(--beige); font-size: .8rem; padding: .2rem .5rem; border-radius: 6px; white-space: nowrap; }
+.cz3d-cargando { padding: 3rem 1rem; text-align: center; color: var(--texto-2); }
+.cz3d.cargando .cz3d-cargando { animation: cz-pulso 1.4s ease-in-out infinite; }
+@keyframes cz-pulso { 50% { opacity: .45; } }
+.cz-buscar input { font: inherit; font-size: .85rem; padding: .4rem .8rem; border-radius: 999px; border: 1px solid var(--linea); background: var(--papel); color: var(--texto); width: 13rem; }
+.cz-ayuda { font-size: .82rem; color: var(--texto-2); margin: .1rem 0 .6rem; }
+.cz-capas-sel { display: none; font-size: .9rem; margin-bottom: .5rem; }
+.cz-capas-sel select { font: inherit; padding: .35rem .6rem; border-radius: 10px; border: 1px solid var(--linea); background: var(--papel); color: var(--texto); }
+.cz-cerrar { position: absolute; top: .6rem; right: .7rem; border: 0; background: none; font-size: 1.6rem; line-height: 1; cursor: pointer; color: var(--texto-2); }
+.cz-panel { position: relative; }
+.cz-tour-nav { display: flex; gap: .6rem; align-items: center; justify-content: space-between; margin-top: 1rem; flex-wrap: wrap; }
+.cz-tour-nav span { font-size: .85rem; color: var(--texto-2); }
+.cz-chips { display: flex; flex-wrap: wrap; gap: .35rem; }
+.cz-chip { font: inherit; font-size: .8rem; padding: .25rem .6rem; border-radius: 999px; border: 1px solid var(--terracota); background: var(--terracota-suave); color: var(--tinta); cursor: pointer; }
+.cz-recorridos { margin-bottom: 1.5rem; }
+.cz-recorridos h2 { margin-bottom: .3rem; }
+.cz-recorridos ul { list-style: none; padding: 0; display: grid; gap: .7rem; grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr)); }
+.cz-recorridos button { width: 100%; height: 100%; text-align: left; font: inherit; display: flex; flex-direction: column; gap: .25rem; padding: .9rem 1rem; border-radius: 14px;
+  border: 1px solid var(--linea); border-left: 4px solid var(--terracota); background: var(--papel); color: var(--texto); cursor: pointer; transition: transform .2s ease, box-shadow .2s ease; }
+.cz-recorridos button:hover, .cz-recorridos button:focus-visible { transform: translateY(-2px); box-shadow: var(--sombra); }
+.cz-recorridos strong { font-family: var(--f-display); font-size: 1.05rem; } .cz-recorridos span { font-size: .88rem; color: var(--texto-2); } .cz-recorridos small { font-size: .78rem; color: var(--texto-2); }
+.cz:fullscreen { background: var(--fondo); overflow: auto; padding: 1rem; }
+.cz:fullscreen .cz-indice { display: none; }
+.cz:fullscreen .cz-svg { max-height: 82vh; }
+.cz--quiz .cz-reg { cursor: crosshair; }
+@media (max-width: 40rem) {
+  .cz-tabs { flex-wrap: nowrap; overflow-x: auto; padding-bottom: .3rem; scrollbar-width: thin; } .cz-tabs button { white-space: nowrap; }
+  .cz-capas { display: none; } .cz-capas-sel { display: block; }
+  .cz-buscar input { width: 100%; } .cz-buscar { flex-basis: 100%; }
+  .cz-panel { position: fixed; left: 0; right: 0; bottom: 0; z-index: 60; max-height: 46vh; overflow: auto; border-radius: 18px 18px 0 0; box-shadow: 0 -10px 30px rgba(0,0,0,.18);
+    transform: translateY(110%); transition: transform .3s ease; }
+  .cz--panel .cz-panel { transform: none; }
+  .cz3d-lienzo { height: 62vh; }
+}

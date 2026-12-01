@@ -977,110 +977,193 @@
   });
 })();
 
-/* Atlas del cerebro y la mente: vistas, capas, selección, zoom y fenómenos. */
+/* Atlas del cerebro y la mente: vistas 2D y 3D, capas, selección, zoom, recorridos, búsqueda y repaso. */
 (function () {
   var cz = document.querySelector("[data-cz]");
   if (!cz) return;
-  var D = null, capa = "", grupo = "", sel = "", panel = cz.querySelector("[data-cz-ficha]"), panel0 = panel.innerHTML;
+  var D = null, capa = "", grupo = "", panel = cz.querySelector("[data-cz-ficha]");
   var leyenda = cz.querySelector("[data-cz-leyenda]");
-  fetch(cz.getAttribute("data-cz-datos")).then(function (r) { return r.json(); }).then(function (d) { D = d; leer(); });
-  function regs() { return document.querySelectorAll(".cz-reg"); }
-  function esc(t) { var e = document.createElement("span"); e.textContent = t; return e.innerHTML; }
+  var estado = { colores: {}, atenuar: false, sel: "" };
+  var recorridos = [], tour = null, quiz = null, modulo3d = null;
+  var chico = window.matchMedia("(max-width: 40rem)");
+  fetch(cz.getAttribute("data-cz-datos")).then(function (r) { return r.json(); }).then(function (d) { D = d; recorridos = d.rec || []; leer(); });
+  function regs() { return cz.querySelectorAll(".cz-reg"); }
+  function esc(t) { var e = document.createElement("span"); e.textContent = t == null ? "" : t; return e.innerHTML; }
   function vistaActual() { var b = cz.querySelector('[data-cz-vista][aria-selected="true"]'); return b && b.getAttribute("data-cz-vista"); }
+  function es3d() { return vistaActual() === "3d"; }
+  // --- estado compartido entre el dibujo y el 3D
+  function aplicar() {
+    var ids = Object.keys(estado.colores);
+    regs().forEach(function (g) {
+      var id = g.getAttribute("data-id"), c = estado.colores[id];
+      g.classList.toggle("en-capa", !!c);
+      g.classList.toggle("atenuado", estado.atenuar && !c && !g.classList.contains("cz-reg--lobulo"));
+      if (c) g.style.setProperty("--c", c); else g.style.removeProperty("--c");
+      g.classList.toggle("sel", id === estado.sel);
+    });
+    cz.dispatchEvent(new CustomEvent("cz:estado", { detail: estado }));
+    return ids;
+  }
+  function pintar(ids, color) {
+    estado.colores = {}; (ids || []).forEach(function (id) { estado.colores[id] = color; });
+    estado.atenuar = !!ids; aplicar();
+  }
   function verVista(id) {
     cz.querySelectorAll("[data-cz-vista]").forEach(function (b) { b.setAttribute("aria-selected", b.getAttribute("data-cz-vista") === id ? "true" : "false"); });
     cz.querySelectorAll("[data-cz-panel]").forEach(function (p) { p.hidden = p.getAttribute("data-cz-panel") !== id; });
     zoom(0);
+    if (id === "3d") abrir3d();
   }
-  function pintar(ids, color) {
-    regs().forEach(function (g) {
-      var en = ids && ids.indexOf(g.getAttribute("data-id")) > -1;
-      g.classList.toggle("en-capa", !!en);
-      g.classList.toggle("atenuado", !!ids && !en && !g.classList.contains("cz-reg--lobulo"));
-      if (en) g.style.setProperty("--c", color); else g.style.removeProperty("--c");
+  function mejorVista(ids) {
+    if (es3d()) return;
+    var act = vistaActual(), mejor = act, max = -1, actN = 0;
+    cz.querySelectorAll("[data-cz-panel]").forEach(function (p) {
+      if (p.getAttribute("data-cz-panel") === "3d") return;
+      var n = 0; ids.forEach(function (id) { if (p.querySelector('.cz-reg[data-id="' + id + '"]')) n++; });
+      if (p.getAttribute("data-cz-panel") === act) actN = n;
+      if (n > max) { max = n; mejor = p.getAttribute("data-cz-panel"); }
     });
+    if (actN < max) verVista(mejor);
   }
   function pintarCapa() {
     if (!D) return;
     var c = D.capas.filter(function (x) { return x.id === capa; })[0];
-    if (!c) { leyenda.hidden = true; pintar(null); return; }
+    var sel = cz.querySelector("[data-cz-capa-sel]"); if (sel) sel.value = capa;
+    if (!c) { leyenda.hidden = true; estado.colores = {}; estado.atenuar = false; aplicar(); return; }
     leyenda.hidden = false;
     leyenda.innerHTML = "<p>" + esc(c.d) + "</p>" + c.g.map(function (g) {
       return '<button type="button" data-cz-grupo="' + g.id + '" aria-pressed="' + (grupo === g.id) + '" style="--c:' + g.c + '" title="' + esc(g.d) + '">' + esc(g.n) + "</button>";
     }).join("");
-    regs().forEach(function (r) { r.classList.remove("en-capa", "atenuado"); r.style.removeProperty("--c"); });
     var gs = grupo ? c.g.filter(function (g) { return g.id === grupo; }) : c.g;
-    var todos = [];
-    gs.slice().reverse().forEach(function (g) {
-      g.e.forEach(function (id) { todos.push(id); document.querySelectorAll('.cz-reg[data-id="' + id + '"]').forEach(function (r) { r.classList.add("en-capa"); r.style.setProperty("--c", g.c); }); });
-    });
-    if (grupo) regs().forEach(function (r) { if (todos.indexOf(r.getAttribute("data-id")) < 0 && !r.classList.contains("cz-reg--lobulo")) r.classList.add("atenuado"); });
-    if (grupo) { var g0 = gs[0]; if (g0) mejorVista(g0.e); }
+    estado.colores = {};
+    gs.slice().reverse().forEach(function (g) { g.e.forEach(function (id) { estado.colores[id] = g.c; }); });
+    estado.atenuar = !!grupo; aplicar();
+    if (grupo && gs[0]) mejorVista(gs[0].e);
   }
-  function mejorVista(ids) {
-    var act = vistaActual(), mejor = act, max = -1;
-    cz.querySelectorAll("[data-cz-panel]").forEach(function (p) {
-      var n = 0; ids.forEach(function (id) { if (p.querySelector('.cz-reg[data-id="' + id + '"]')) n++; });
-      if (n > max || (n === max && p.getAttribute("data-cz-panel") === act)) { if (n > max) { max = n; mejor = p.getAttribute("data-cz-panel"); } }
-    });
-    var actN = 0; ids.forEach(function (id) { if (cz.querySelector('[data-cz-panel="' + act + '"] .cz-reg[data-id="' + id + '"]')) actN++; });
-    if (actN < max) verVista(mejor);
-  }
-  function seleccionar(id, desdeLista) {
-    sel = id;
-    regs().forEach(function (g) { g.classList.toggle("sel", g.getAttribute("data-id") === id); });
-    if (!D || !D.E[id]) return;
+  function fichaHTML(id) {
     var e = D.E[id];
-    if (e.v.length && e.v.indexOf(vistaActual()) < 0) verVista(e.v[0]);
-    panel.innerHTML = '<p class="antetitulo">' + esc(e.s) + "</p><h2>" + esc(e.n) + "</h2><p>" + esc(e.r) + "</p>" +
+    return '<p class="antetitulo">' + esc(e.s) + "</p><h2>" + esc(e.n) + "</h2><p>" + esc(e.r) + "</p>" +
       (e.u ? "<p><strong>Dónde está.</strong> " + esc(e.u) + "</p>" : "") +
       (e.f.length ? "<p><strong>Participa en:</strong></p><ul>" + e.f.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul>" : "") +
       (e.p ? "<p>" + esc(e.p) + "</p>" : "") +
       (e.a.length ? "<p><strong>Para leer:</strong></p><ul>" + e.a.map(function (a) { return '<li><a href="' + a[1] + '">' + esc(a[0]) + "</a></li>"; }).join("") + "</ul>" : "") +
-      (e.v.length ? "" : '<p class="cz-aviso">No aparece en los esquemas del encéfalo.</p>') +
+      (e.m3 ? '<p class="cz-aviso">En el modelo 3D: ' + esc(e.m3) + "</p>" : "") +
       '<p><a class="enlace-flecha" href="' + location.pathname.replace(/[^/]*$/, "") + id + '/">Ficha completa, con evidencia y referencias</a></p>';
-    if (desdeLista && window.matchMedia("(max-width: 60rem)").matches) panel.scrollIntoView({ behavior: "smooth", block: "start" });
-    try { history.replaceState(null, "", "#" + id); } catch (e) {}
   }
-  function leer() { var h = location.hash.slice(1); if (h && D && D.E[h]) seleccionar(h); else if (h.indexOf("fen-") === 0) fen(h.slice(4)); }
+  function mostrarPanel(html) { panel.innerHTML = html; cz.classList.add("cz--panel"); }
+  function seleccionar(id, desdeLista) {
+    if (!D || !D.E[id]) return;
+    if (quiz) return responderQuiz(id);
+    estado.sel = id; aplicar();
+    var e = D.E[id];
+    if (!es3d() && e.v.length && e.v.indexOf(vistaActual()) < 0) verVista(e.v[0]);
+    mostrarPanel('<button type="button" class="cz-cerrar" data-cz-cerrar aria-label="Cerrar">×</button>' + fichaHTML(id));
+    if (desdeLista && !chico.matches && window.matchMedia("(max-width: 60rem)").matches) panel.scrollIntoView({ behavior: "smooth", block: "start" });
+    try { history.replaceState(null, "", "#" + id); } catch (er) {}
+  }
+  function leer() {
+    var h = location.hash.slice(1);
+    if (h && D && D.E[h]) seleccionar(h); else if (h.indexOf("fen-") === 0) fen(h.slice(4)); else if (h.indexOf("rec-") === 0) empezarTour(h.slice(4));
+  }
+  // --- 3D a pedido
+  function abrir3d() {
+    if (modulo3d) return;
+    var cont = cz.querySelector("[data-cz-3d]");
+    modulo3d = "cargando";
+    cont.classList.add("cargando");
+    import(cont.getAttribute("data-modulo")).then(function (m) {
+      modulo3d = m.iniciar(cont, { glb: cont.getAttribute("data-glb"), mapa: cont.getAttribute("data-mapa"), elegir: function (id) { seleccionar(id); }, estado: estado, nombre: function (id) { return D && D.E[id] ? D.E[id].n : ""; } });
+      cz.addEventListener("cz:estado", function (ev) { modulo3d && modulo3d.actualizar && modulo3d.actualizar(ev.detail); });
+    }).catch(function () {
+      cont.innerHTML = '<p class="cz-aviso">No se pudo cargar el modelo 3D en este navegador. Podés seguir explorando con los esquemas.</p>';
+      modulo3d = null;
+    });
+  }
+  // --- clics
   cz.addEventListener("click", function (ev) {
-    var t = ev.target.closest("[data-cz-vista],[data-cz-capa],[data-cz-grupo],[data-cz-sel],[data-cz-zoom],.cz-reg");
+    var t = ev.target.closest("[data-cz-vista],[data-cz-capa],[data-cz-grupo],[data-cz-sel],[data-cz-zoom],[data-cz-cerrar],[data-cz-pc],[data-cz-quiz],[data-cz-tour-ir],.cz-reg");
     if (!t) return;
     if (t.hasAttribute("data-cz-vista")) verVista(t.getAttribute("data-cz-vista"));
     else if (t.hasAttribute("data-cz-capa")) { capa = t.getAttribute("data-cz-capa"); grupo = ""; cz.querySelectorAll("[data-cz-capa]").forEach(function (b) { b.setAttribute("aria-pressed", b === t ? "true" : "false"); }); pintarCapa(); }
     else if (t.hasAttribute("data-cz-grupo")) { grupo = grupo === t.getAttribute("data-cz-grupo") ? "" : t.getAttribute("data-cz-grupo"); pintarCapa(); }
     else if (t.hasAttribute("data-cz-sel")) seleccionar(t.getAttribute("data-cz-sel"), true);
     else if (t.hasAttribute("data-cz-zoom")) zoom(+t.getAttribute("data-cz-zoom"));
+    else if (t.hasAttribute("data-cz-cerrar")) { cz.classList.remove("cz--panel"); if (tour) salirTour(); if (quiz) salirQuiz(); }
+    else if (t.hasAttribute("data-cz-pc")) pantallaCompleta();
+    else if (t.hasAttribute("data-cz-quiz")) empezarQuiz();
+    else if (t.hasAttribute("data-cz-tour-ir")) pasoTour(+t.getAttribute("data-cz-tour-ir"));
     else if (!moviendo) seleccionar(t.getAttribute("data-id"));
   });
   cz.addEventListener("keydown", function (ev) {
     var t = ev.target.closest && ev.target.closest(".cz-reg");
     if (t && (ev.key === "Enter" || ev.key === " ")) { ev.preventDefault(); seleccionar(t.getAttribute("data-id")); }
   });
-  cz.querySelector("[data-cz-etq]").addEventListener("change", function (ev) { cz.classList.toggle("sin-etq", !ev.target.checked); });
-  // Zoom y desplazamiento sobre el viewBox de la vista activa.
+  var etq = cz.querySelector("[data-cz-etq]");
+  if (chico.matches) { etq.checked = false; cz.classList.add("sin-etq"); }
+  etq.addEventListener("change", function (ev) { cz.classList.toggle("sin-etq", !ev.target.checked); });
+  var capaSel = cz.querySelector("[data-cz-capa-sel]");
+  if (capaSel) capaSel.addEventListener("change", function () { capa = capaSel.value; grupo = ""; cz.querySelectorAll("[data-cz-capa]").forEach(function (b) { b.setAttribute("aria-pressed", b.getAttribute("data-cz-capa") === capa ? "true" : "false"); }); pintarCapa(); });
+  // --- buscador
+  var buscar = cz.querySelector("[data-cz-buscar]");
+  if (buscar) buscar.addEventListener("change", function () {
+    if (!D) return;
+    var q = buscar.value.trim().toLowerCase(); if (!q) return;
+    var id = Object.keys(D.E).filter(function (k) { return D.E[k].n.toLowerCase() === q; })[0] ||
+      Object.keys(D.E).filter(function (k) { return D.E[k].n.toLowerCase().indexOf(q) > -1; })[0];
+    if (id) { seleccionar(id); buscar.value = ""; } else buscar.setCustomValidity && (buscar.title = "No encontré esa estructura");
+  });
+  // --- pantalla completa
+  function pantallaCompleta() {
+    if (document.fullscreenElement) document.exitFullscreen(); else if (cz.requestFullscreen) cz.requestFullscreen().catch(function () {});
+  }
+  // --- zoom: botones, Ctrl + rueda, pellizco, doble toque, arrastre
   var esc0 = 1, ox = 0, oy = 0, moviendo = false;
   function svgAct() { return cz.querySelector('[data-cz-panel="' + vistaActual() + '"] svg'); }
-  function aplicar() { var s = svgAct(); if (!s) return; s.querySelector(".cz-mundo").setAttribute("transform", "translate(" + ox + " " + oy + ") scale(" + esc0 + ")"); }
-  function zoom(d) {
-    var s = svgAct(); if (!s) return;
-    var vb = s.viewBox.baseVal, cx = vb.x + vb.width / 2, cy = vb.y + vb.height / 2;
-    if (d === 0) { esc0 = 1; ox = 0; oy = 0; cz.querySelectorAll(".cz-mundo").forEach(function (m) { m.removeAttribute("transform"); }); return; }
-    var n = Math.min(4, Math.max(1, esc0 * (d > 0 ? 1.35 : 1 / 1.35)));
-    ox = cx - (cx - ox) * n / esc0; oy = cy - (cy - oy) * n / esc0; esc0 = n;
+  function aplicarZoom() { var s = svgAct(); if (!s) return; s.querySelector(".cz-mundo").setAttribute("transform", "translate(" + ox + " " + oy + ") scale(" + esc0 + ")"); }
+  function zoomEn(f, px, py) {
+    var n = Math.min(5, Math.max(1, esc0 * f));
+    ox = px - (px - ox) * n / esc0; oy = py - (py - oy) * n / esc0; esc0 = n;
     if (esc0 === 1) { ox = 0; oy = 0; }
-    aplicar();
+    aplicarZoom();
   }
-  var ini = null;
-  cz.querySelector(".cz-lienzo").addEventListener("pointerdown", function (ev) { if (esc0 > 1) { ini = [ev.clientX, ev.clientY, ox, oy]; moviendo = false; } });
-  window.addEventListener("pointermove", function (ev) {
-    if (!ini) return; var s = svgAct(); var k = s.viewBox.baseVal.width / s.getBoundingClientRect().width;
-    var dx = (ev.clientX - ini[0]) * k, dy = (ev.clientY - ini[1]) * k;
-    if (Math.abs(dx) + Math.abs(dy) > 4) moviendo = true;
-    ox = ini[2] + dx; oy = ini[3] + dy; aplicar();
+  function aSvg(s, cx, cy) { var r = s.getBoundingClientRect(), vb = s.viewBox.baseVal; return [vb.x + (cx - r.left) * vb.width / r.width, vb.y + (cy - r.top) * vb.height / r.height]; }
+  function zoom(d) {
+    if (es3d()) { if (modulo3d && modulo3d.zoom) modulo3d.zoom(d); return; }
+    var s = svgAct(); if (!s) return;
+    if (d === 0) { esc0 = 1; ox = 0; oy = 0; cz.querySelectorAll(".cz-mundo").forEach(function (m) { m.removeAttribute("transform"); }); return; }
+    var vb = s.viewBox.baseVal; zoomEn(d > 0 ? 1.35 : 1 / 1.35, vb.x + vb.width / 2, vb.y + vb.height / 2);
+  }
+  var lienzo = cz.querySelector(".cz-lienzo"), punteros = {}, ini = null, pinza = null;
+  lienzo.addEventListener("wheel", function (ev) {
+    if (es3d() || !(ev.ctrlKey || ev.metaKey || esc0 > 1)) return;
+    var s = svgAct(); if (!s) return; ev.preventDefault();
+    var p = aSvg(s, ev.clientX, ev.clientY); zoomEn(ev.deltaY < 0 ? 1.15 : 1 / 1.15, p[0], p[1]);
+  }, { passive: false });
+  lienzo.addEventListener("dblclick", function (ev) { if (es3d()) return; var s = svgAct(); if (!s) return; var p = aSvg(s, ev.clientX, ev.clientY); zoomEn(1.6, p[0], p[1]); });
+  lienzo.addEventListener("pointerdown", function (ev) {
+    if (es3d()) return;
+    punteros[ev.pointerId] = [ev.clientX, ev.clientY];
+    var ks = Object.keys(punteros);
+    if (ks.length === 2) { var a = punteros[ks[0]], b = punteros[ks[1]]; pinza = { d: Math.hypot(a[0] - b[0], a[1] - b[1]), e: esc0 }; ini = null; }
+    else if (esc0 > 1) { ini = [ev.clientX, ev.clientY, ox, oy]; moviendo = false; }
   });
-  window.addEventListener("pointerup", function () { ini = null; setTimeout(function () { moviendo = false; }, 0); });
-  // Fenómenos: ilumina las regiones y muestra la explicación.
+  window.addEventListener("pointermove", function (ev) {
+    if (!(ev.pointerId in punteros)) return;
+    punteros[ev.pointerId] = [ev.clientX, ev.clientY];
+    var s = svgAct(); if (!s) return;
+    var ks = Object.keys(punteros);
+    if (pinza && ks.length === 2) {
+      var a = punteros[ks[0]], b = punteros[ks[1]], d = Math.hypot(a[0] - b[0], a[1] - b[1]);
+      var p = aSvg(s, (a[0] + b[0]) / 2, (a[1] + b[1]) / 2); zoomEn(pinza.e * d / pinza.d / esc0, p[0], p[1]); moviendo = true; return;
+    }
+    if (!ini) return;
+    var k = s.viewBox.baseVal.width / s.getBoundingClientRect().width, dx = (ev.clientX - ini[0]) * k, dy = (ev.clientY - ini[1]) * k;
+    if (Math.abs(dx) + Math.abs(dy) > 4) moviendo = true;
+    ox = ini[2] + dx; oy = ini[3] + dy; aplicarZoom();
+  });
+  function soltar(ev) { delete punteros[ev.pointerId]; if (Object.keys(punteros).length < 2) pinza = null; ini = null; setTimeout(function () { moviendo = false; }, 0); }
+  window.addEventListener("pointerup", soltar); window.addEventListener("pointercancel", soltar);
+  // --- fenómenos
   function fen(id) {
     if (!D || !D.fen[id]) return;
     document.querySelectorAll("[data-cz-fen]").forEach(function (b) { b.setAttribute("aria-pressed", b.getAttribute("data-cz-fen") === id ? "true" : "false"); });
@@ -1089,8 +1172,72 @@
     cz.querySelectorAll("[data-cz-capa]").forEach(function (b) { b.setAttribute("aria-pressed", b.getAttribute("data-cz-capa") === "" ? "true" : "false"); });
     pintar(D.fen[id].e, "#E08E4F"); mejorVista(D.fen[id].e);
   }
+  // --- recorridos guiados
+  function empezarTour(id) {
+    var r = recorridos.filter(function (x) { return x.id === id; })[0]; if (!r) return;
+    if (quiz) salirQuiz();
+    tour = { r: r, i: 0 }; cz.classList.add("cz--tour"); pasoTour(0);
+    cz.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+  function pasoTour(i) {
+    if (!tour) return;
+    var r = tour.r; i = Math.max(0, Math.min(r.pasos.length - 1, i)); tour.i = i;
+    var p = r.pasos[i];
+    if (!es3d()) verVista(p.vista);
+    estado.sel = ""; pintar(p.resaltar, "#E08E4F");
+    var nombres = p.resaltar.map(function (id) { return D && D.E[id] ? '<button type="button" data-cz-sel="' + id + '" class="cz-chip">' + esc(D.E[id].n) + "</button>" : ""; }).join(" ");
+    mostrarPanel('<button type="button" class="cz-cerrar" data-cz-cerrar aria-label="Salir del recorrido">×</button>' +
+      '<p class="antetitulo">Recorrido · ' + esc(r.titulo) + "</p><h2>" + esc(p.titulo) + "</h2><p>" + esc(p.texto) + "</p>" +
+      (nombres ? '<p class="cz-chips">' + nombres + "</p>" : "") +
+      '<div class="cz-tour-nav"><button type="button" class="boton boton--secundario" data-cz-tour-ir="' + (i - 1) + '"' + (i === 0 ? " disabled" : "") + '>Anterior</button>' +
+      '<span aria-live="polite">Paso ' + (i + 1) + " de " + r.pasos.length + "</span>" +
+      (i < r.pasos.length - 1 ? '<button type="button" class="boton" data-cz-tour-ir="' + (i + 1) + '">Siguiente</button>' : '<button type="button" class="boton" data-cz-cerrar>Terminar</button>') + "</div>");
+    try { history.replaceState(null, "", "#rec-" + r.id); } catch (er) {}
+  }
+  function salirTour() { tour = null; cz.classList.remove("cz--tour", "cz--panel"); pintar(null); }
+  document.addEventListener("keydown", function (ev) {
+    if (!tour || /INPUT|SELECT|TEXTAREA/.test((ev.target.tagName || ""))) return;
+    if (ev.key === "ArrowRight") pasoTour(tour.i + 1); else if (ev.key === "ArrowLeft") pasoTour(tour.i - 1); else if (ev.key === "Escape") salirTour();
+  });
+  // --- repaso: ¿dónde está…?
+  function visiblesActuales() {
+    if (es3d()) return D && D.m3 ? D.m3.filter(function (id) { return D.E[id]; }) : [];
+    var ids = [];
+    cz.querySelectorAll('[data-cz-panel="' + vistaActual() + '"] .cz-reg:not(.cz-reg--lobulo)').forEach(function (g) { var id = g.getAttribute("data-id"); if (D.E[id] && ids.indexOf(id) < 0) ids.push(id); });
+    return ids;
+  }
+  function empezarQuiz() {
+    if (!D) return;
+    if (tour) salirTour();
+    var pool = visiblesActuales().sort(function () { return Math.random() - .5; }).slice(0, 8);
+    if (!pool.length) return;
+    quiz = { pool: pool, i: 0, ok: 0 }; etq.checked = false; cz.classList.add("sin-etq", "cz--quiz"); pintar(null); preguntar();
+  }
+  function preguntar() {
+    var id = quiz.pool[quiz.i];
+    mostrarPanel('<button type="button" class="cz-cerrar" data-cz-cerrar aria-label="Salir del repaso">×</button><p class="antetitulo">Repasá · ' + (quiz.i + 1) + " de " + quiz.pool.length +
+      "</p><h2>¿Dónde está " + esc(D.E[id].n.toLowerCase().replace(/^(el|la|los|las) /, function (m) { return m; })) + "?</h2><p>Tocalo en el dibujo. Las etiquetas están ocultas mientras repasás.</p>");
+  }
+  function responderQuiz(id) {
+    var ok = id === quiz.pool[quiz.i], correcto = quiz.pool[quiz.i];
+    if (ok) quiz.ok++;
+    estado.sel = correcto; estado.colores = {}; if (!ok) estado.colores[id] = "#B5524A"; estado.atenuar = false; aplicar();
+    var ult = quiz.i === quiz.pool.length - 1;
+    mostrarPanel('<button type="button" class="cz-cerrar" data-cz-cerrar aria-label="Salir del repaso">×</button><p class="antetitulo">Repasá · ' + (quiz.i + 1) + " de " + quiz.pool.length + "</p><h2>" +
+      (ok ? "¡Bien!" : "Casi") + "</h2><p>" + (ok ? "" : "Tocaste " + esc(D.E[id].n) + ". ") + "La respuesta era <strong>" + esc(D.E[correcto].n) + "</strong>: " + esc(D.E[correcto].r) + "</p>" +
+      (ult ? "<p><strong>Resultado: " + quiz.ok + " de " + quiz.pool.length + ".</strong></p><button type=\"button\" class=\"boton\" data-cz-quiz>Otra ronda</button>"
+        : '<button type="button" class="boton" data-cz-quiz-sig>Siguiente</button>'));
+    quiz.esperando = true;
+    if (ult) { quiz = null; cz.classList.remove("cz--quiz"); }
+  }
+  function salirQuiz() { quiz = null; cz.classList.remove("cz--quiz"); estado.sel = ""; pintar(null); }
+  cz.addEventListener("click", function (ev) {
+    if (ev.target.closest("[data-cz-quiz-sig]") && quiz) { quiz.i++; estado.sel = ""; pintar(null); preguntar(); }
+  });
+  // --- clics fuera del explorador
   document.addEventListener("click", function (ev) {
     var b = ev.target.closest("[data-cz-fen]"); if (b) { fen(b.getAttribute("data-cz-fen")); var p = document.getElementById("fen-" + b.getAttribute("data-cz-fen")); if (p) p.scrollIntoView({ behavior: "smooth", block: "nearest" }); return; }
+    var r = ev.target.closest("[data-cz-tour]"); if (r) { empezarTour(r.getAttribute("data-cz-tour")); return; }
     var g = ev.target.closest("[data-cz-capa-grupo]");
     if (g) { var pr = g.getAttribute("data-cz-capa-grupo").split(":"); capa = pr[0]; grupo = pr[1];
       cz.querySelectorAll("[data-cz-capa]").forEach(function (x) { x.setAttribute("aria-pressed", x.getAttribute("data-cz-capa") === capa ? "true" : "false"); });

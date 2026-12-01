@@ -1,0 +1,423 @@
+{
+ "recorridos": [
+  {
+   "id": "recuerdo",
+   "titulo": "El viaje de un recuerdo",
+   "bajada": "Un recuerdo no se guarda en un cajón: se forma, se consolida y se reconstruye cada vez que lo evocás, con la participación de muchas regiones.",
+   "pasos": [
+    {
+     "vista": "lateral-izquierda",
+     "resaltar": [
+      "v1",
+      "visual-asociativa",
+      "corteza-auditiva",
+      "somatosensorial-primaria"
+     ],
+     "titulo": "Entra la experiencia",
+     "texto": "Imaginá que estás en el cumpleaños de una amiga. La vista, los sonidos y el tacto llegan a las cortezas sensoriales, que procesan cada tipo de información por separado: color, voces, música. Todavía no hay recuerdo, solo una percepción que se arma en pedazos y se va integrando en redes más amplias."
+    },
+    {
+     "vista": "medial",
+     "resaltar": [
+      "talamo",
+      "hipotalamo"
+     ],
+     "titulo": "El tálamo, estación de relevo",
+     "texto": "Casi toda la información sensorial pasa por el tálamo, una estructura profunda que funciona como estación de relevo hacia la corteza. No es un simple cable: también modula qué se atiende. Lo que recibe una carga emocional o novedosa tiene más chances de ser retenido después."
+    },
+    {
+     "vista": "medial",
+     "resaltar": [
+      "parahipocampal",
+      "hipocampo",
+      "fornix"
+     ],
+     "titulo": "El hipocampo une los pedazos",
+     "texto": "La información de las cortezas asociativas converge, vía la región parahipocampal, en el hipocampo. Allí se ayuda a ligar el qué, el dónde y el cuándo en una memoria episódica, es decir, de un episodio vivido. El caso de H. M., con lesión hipocampal bilateral, mostró que sin esta región cuesta formar recuerdos nuevos."
+    },
+    {
+     "vista": "medial",
+     "resaltar": [
+      "amigdala",
+      "hipocampo"
+     ],
+     "titulo": "La emoción pesa",
+     "texto": "Si el cumpleaños fue muy emotivo, la amígdala, vecina del hipocampo, modula cuánto se fortalece ese recuerdo. Por eso solemos recordar mejor lo intenso que lo neutro. La relación no es una regla fija: el estrés muy alto también puede perjudicar la codificación."
+    },
+    {
+     "vista": "medial",
+     "resaltar": [
+      "hipocampo",
+      "hipotalamo",
+      "talamo"
+     ],
+     "titulo": "Dormir para consolidar",
+     "texto": "Durante el sueño, el hipocampo y la corteza parecen reactivar lo vivido, y eso favorece la consolidación: el recuerdo se vuelve más estable y menos dependiente del hipocampo. Es una idea con buen respaldo, aunque el detalle de cómo contribuye cada fase del sueño sigue en discusión."
+    },
+    {
+     "vista": "lateral-izquierda",
+     "resaltar": [
+      "lobulo-temporal",
+      "lobulo-parietal",
+      "lobulo-occipital",
+      "polo-temporal"
+     ],
+     "titulo": "Se reparte por la corteza",
+     "texto": "Con el tiempo, los componentes del recuerdo quedan distribuidos en las cortezas asociativas, las mismas que intervinieron al percibir: lo visual cerca de lo visual, lo verbal cerca del lenguaje. No hay un lugar único donde viva el recuerdo; lo que se guarda son patrones de conexión entre muchas neuronas."
+    },
+    {
+     "vista": "lateral-izquierda",
+     "resaltar": [
+      "cpf-dorsolateral",
+      "orbitofrontal"
+     ],
+     "titulo": "Evocar es reconstruir",
+     "texto": "Al recordar, la corteza prefrontal ayuda a buscar, seleccionar y verificar lo que aparece, mientras el hipocampo y las cortezas reactivan sus patrones. Cada evocación vuelve a armar el recuerdo con lo disponible, y por eso puede cambiar, mezclarse con información nueva o incluir detalles que no ocurrieron."
+    },
+    {
+     "vista": "medial",
+     "resaltar": [
+      "hipocampo",
+      "parahipocampal",
+      "cpf-ventromedial",
+      "precuneo"
+     ],
+     "titulo": "Un cierre con matices",
+     "texto": "Recordar es un proceso de red: percibir, ligar, consolidar y reconstruir involucran regiones coordinadas, y ninguna guarda el recuerdo por sí sola. Quedan preguntas abiertas: cuánto depende el recuerdo antiguo del hipocampo, y qué tan fielmente se conserva. Lo seguro es que la memoria es más creativa que un archivo."
+    }
+   ],
+   "refs": [
+    "squire2004",
+    "scoville1957",
+    "tulving1985",
+    "kandel2001",
+    "kandel2021",
+    "buckner2008"
+   ]
+  },
+  {
+   "id": "miedo",
+   "titulo": "Qué pasa cuando tenés miedo",
+   "bajada": "El miedo es una respuesta del cuerpo y de la mente que involucra varias redes, no un único centro.",
+   "pasos": [
+    {
+     "vista": "lateral-izquierda",
+     "resaltar": [
+      "v1",
+      "corteza-auditiva",
+      "visual-asociativa"
+     ],
+     "titulo": "Algo parece una amenaza",
+     "texto": "Vas caminando de noche y escuchás un ruido brusco detrás. La corteza sensorial empieza a procesar el sonido en detalle: qué es, de dónde viene. Ese análisis fino lleva tiempo, pero el cerebro no siempre espera a terminarlo para reaccionar."
+    },
+    {
+     "vista": "medial",
+     "resaltar": [
+      "talamo",
+      "amigdala"
+     ],
+     "titulo": "El atajo rápido",
+     "texto": "Desde el tálamo, la información puede llegar a la amígdala por una vía rápida y poco detallada, además de la vía cortical, más lenta y precisa. LeDoux describió este circuito en roedores; en humanos se lo considera un modelo útil, aunque simplifica la realidad."
+    },
+    {
+     "vista": "medial",
+     "resaltar": [
+      "amigdala",
+      "hipocampo"
+     ],
+     "titulo": "La amígdala evalúa la relevancia",
+     "texto": "La amígdala, un conjunto de núcleos del lóbulo temporal, ayuda a evaluar si un estímulo importa y a aprender qué señales anuncian peligro. El hipocampo aporta el contexto: dónde estás y qué ya viviste. Ninguna de las dos es el centro del miedo; son nodos de una red."
+    },
+    {
+     "vista": "medial",
+     "resaltar": [
+      "hipotalamo",
+      "sgp",
+      "amigdala"
+     ],
+     "titulo": "El cuerpo se prepara",
+     "texto": "Desde la amígdala se activan el hipotálamo y el tronco encefálico, incluida la sustancia gris periacueductal. Se acelera el corazón, se tensan los músculos y se libera cortisol, una hormona del eje del estrés (el sistema hipotálamo-hipófisis-suprarrenal). Esta respuesta prepara para huir, quedarse inmóvil o enfrentar."
+    },
+    {
+     "vista": "coronal",
+     "resaltar": [
+      "insula"
+     ],
+     "titulo": "La ínsula y la sensación corporal",
+     "texto": "La ínsula, plegada dentro del surco lateral, integra señales del interior del cuerpo. Participa en que sientas el corazón latir o el estómago cerrado. Para algunos modelos, esa percepción del cuerpo corporal es parte de lo que vivís como emoción, una idea todavía debatida."
+    },
+    {
+     "vista": "medial",
+     "resaltar": [
+      "cpf-ventromedial",
+      "amigdala",
+      "cingulada-anterior"
+     ],
+     "titulo": "La corteza regula",
+     "texto": "La corteza prefrontal ventromedial colabora en calmar la respuesta cuando descubrís que el ruido era un gato. Con la extinción, la señal aprende a asustar menos, aunque la memoria del miedo original no se borra: se compite con un aprendizaje nuevo."
+    },
+    {
+     "vista": "medial",
+     "resaltar": [
+      "amigdala",
+      "cpf-ventromedial",
+      "hipotalamo",
+      "sgp"
+     ],
+     "titulo": "Dos sistemas, un matiz",
+     "texto": "LeDoux y Pine (2016) proponen separar los circuitos que detectan amenazas y generan respuestas defensivas de los que producen el sentimiento consciente de miedo, que involucra la corteza. Es una hipótesis influyente. Lo que no sabemos aún es cómo se relacionan ambos sistemas ni cómo se traducen del animal al humano."
+    }
+   ],
+   "refs": [
+    "ledouxpine2016",
+    "ledoux2000",
+    "pessoa2017",
+    "mcewen1998",
+    "craig2009",
+    "feinstein2013"
+   ]
+  },
+  {
+   "id": "movimiento",
+   "titulo": "De la intención al movimiento",
+   "bajada": "Mover un brazo para agarrar una taza parece simple, pero requiere decidir, planificar, ejecutar y corregir con muchas regiones en juego.",
+   "pasos": [
+    {
+     "vista": "lateral-izquierda",
+     "resaltar": [
+      "cpf-dorsolateral",
+      "parietal-posterior"
+     ],
+     "titulo": "Decidir y ubicar",
+     "texto": "Querés tomar el mate. La corteza prefrontal dorsolateral interviene en elegir metas y en mantenerlas en mente, mientras el parietal posterior integra dónde está el objeto y dónde está tu mano. Así la intención se vuelve un plan con coordenadas, todavía sin ninguna orden hacia los músculos."
+    },
+    {
+     "vista": "superior",
+     "resaltar": [
+      "motora-suplementaria",
+      "premotora"
+     ],
+     "titulo": "Secuenciar y preparar",
+     "texto": "El área motora suplementaria participa en organizar secuencias y en iniciar movimientos autogenerados; la premotora ayuda a preparar movimientos guiados por lo que ves. Ambas arman el plan antes de que haya contracción muscular. Por eso estas áreas se activan incluso cuando solo imaginás el gesto o te preparás para hacerlo."
+    },
+    {
+     "vista": "medial",
+     "resaltar": [
+      "motora-primaria",
+      "motora-suplementaria"
+     ],
+     "titulo": "La corteza motora primaria",
+     "texto": "La motora primaria envía órdenes hacia la médula por el haz corticoespinal. Está organizada de forma aproximadamente somatotópica (mapa del cuerpo), como mostraron Penfield y Boldrey. El mapa es una guía general, no un tablero con casillas fijas: las zonas se superponen y cambian con la práctica."
+    },
+    {
+     "vista": "coronal",
+     "resaltar": [
+      "putamen",
+      "caudado",
+      "globo-palido",
+      "subtalamico"
+     ],
+     "titulo": "Los ganglios basales regulan",
+     "texto": "Los ganglios basales no ejecutan el movimiento: ayudan a seleccionar qué acción se activa y a suprimir las competidoras. Su deterioro, como en la enfermedad de Parkinson, altera el inicio y la fluidez del movimiento, lo que muestra su papel en la regulación. Aun así, funcionan dentro de bucles con la corteza y el tálamo."
+    },
+    {
+     "vista": "lateral-izquierda",
+     "resaltar": [
+      "cerebelo"
+     ],
+     "titulo": "El cerebelo afina",
+     "texto": "El cerebelo compara el movimiento planificado con el que realmente ocurre y corrige errores, lo que da precisión, coordinación y sincronía. También se lo vincula con el aprendizaje motor y, según algunos hallazgos, con funciones cognitivas, como el lenguaje y la atención."
+    },
+    {
+     "vista": "medial",
+     "resaltar": [
+      "mesencefalo",
+      "puente",
+      "bulbo",
+      "formacion-reticular"
+     ],
+     "titulo": "El tronco y la médula",
+     "texto": "Las órdenes bajan por el tronco encefálico, que además controla postura y equilibrio, hasta la médula espinal. Allí las motoneuronas activan los músculos. La médula también resuelve reflejos por su cuenta, sin esperar a la corteza, lo que explica por qué retirás la mano de algo caliente antes de decidirlo."
+    },
+    {
+     "vista": "lateral-izquierda",
+     "resaltar": [
+      "motora-primaria",
+      "cerebelo",
+      "premotora"
+     ],
+     "titulo": "Un circuito de ida y vuelta",
+     "texto": "Moverse es un bucle: lo que sentís al moverte vuelve y ajusta el plan. No hay una región que mande sola ni un orden estricto de pasos. Todavía se estudia cómo se coordinan estas redes y cómo se entrena un gesto hasta hacerlo sin pensar."
+    }
+   ],
+   "refs": [
+    "kandel2021",
+    "penfield1937",
+    "purves2018",
+    "schmahmann1998",
+    "langston1983",
+    "miller2001"
+   ]
+  },
+  {
+   "id": "habito",
+   "titulo": "Cómo se forma un hábito",
+   "bajada": "Un hábito es una conducta que, de tanto repetirse, pasa del control deliberado a la automatización, con cambios en los circuitos de los ganglios basales.",
+   "pasos": [
+    {
+     "vista": "lateral-izquierda",
+     "resaltar": [
+      "cpf-dorsolateral",
+      "orbitofrontal"
+     ],
+     "titulo": "Al principio, hay intención",
+     "texto": "Cuando empezás a ir al gimnasio, cada paso es deliberado: ponés la alarma, elegís el horario, decidís qué hacer. La corteza prefrontal ayuda a sostener la meta y evaluar las consecuencias de lo que hacés. En esta etapa la conducta es flexible, pero cuesta esfuerzo y atención."
+    },
+    {
+     "vista": "coronal",
+     "resaltar": [
+      "caudado"
+     ],
+     "titulo": "El caudado y la conducta dirigida",
+     "texto": "El caudado, junto con la prefrontal, participa en la conducta dirigida a metas, la que depende de saber qué resultado esperás. Yin y Knowlton (2006) la distinguen de los hábitos, sensibles a la repetición pero no al valor actual del resultado."
+    },
+    {
+     "vista": "coronal",
+     "resaltar": [
+      "sustancia-negra",
+      "putamen"
+     ],
+     "titulo": "Dopamina y aprendizaje",
+     "texto": "Las neuronas dopaminérgicas de la sustancia negra y del área vecina señalan, entre otras cosas, la diferencia entre lo que esperabas y lo que ocurrió. Esa señal de error de predicción refuerza lo que funcionó. La dopamina no es placer en sí misma: tiene que ver con aprender y motivar."
+    },
+    {
+     "vista": "coronal",
+     "resaltar": [
+      "caudado",
+      "putamen"
+     ],
+     "titulo": "El accumbens y la motivación",
+     "texto": "El accumbens, en el estriado ventral, interviene en la motivación y en dar valor a las señales asociadas con recompensas. Es un nodo entre emoción y acción, parte de lo que suele llamarse circuito de recompensa, aunque no se limita al placer: también participa en la anticipación y el esfuerzo. En esta vista coronal se ve el estriado, del que forma parte."
+    },
+    {
+     "vista": "coronal",
+     "resaltar": [
+      "putamen",
+      "globo-palido"
+     ],
+     "titulo": "Con la práctica, cambia el circuito",
+     "texto": "Con la repetición, el control tiende a pasar de los circuitos asociativos al circuito sensoriomotor, que incluye al putamen. Graybiel (2008) muestra que los ganglios basales pueden condensar una secuencia de acciones en un bloque que se dispara casi de una vez."
+    },
+    {
+     "vista": "lateral-izquierda",
+     "resaltar": [
+      "cpf-dorsolateral",
+      "premotora",
+      "cerebelo"
+     ],
+     "titulo": "El hábito consolidado",
+     "texto": "Con el tiempo, la conducta se ejecuta con poco esfuerzo atencional: llegás al gimnasio casi sin pensarlo. La corteza prefrontal ya no necesita sostener cada paso, aunque puede retomar el control si algo cambia, por ejemplo el horario o el lugar. Por eso un hábito cuesta modificarlo, pero no es imposible."
+    },
+    {
+     "vista": "coronal",
+     "resaltar": [
+      "caudado",
+      "putamen",
+      "sustancia-negra"
+     ],
+     "titulo": "Un cierre con matices",
+     "texto": "Un hábito no es una región sino un cambio en cómo cooperan varias redes La división entre conducta dirigida y habitual es útil, pero es un modelo con matices, sobre todo en humanos. Todavía se discute cuánto de ese control puede recuperarse deliberadamente."
+    }
+   ],
+   "refs": [
+    "graybiel2008",
+    "yin2006",
+    "schultz1997",
+    "berridge1998",
+    "haber2010",
+    "volkow2016"
+   ]
+  },
+  {
+   "id": "palabra",
+   "titulo": "Del sonido a la palabra",
+   "bajada": "Entender y decir una palabra involucra redes distribuidas que van más allá del esquema clásico de Broca y Wernicke.",
+   "pasos": [
+    {
+     "vista": "lateral-izquierda",
+     "resaltar": [
+      "corteza-auditiva"
+     ],
+     "titulo": "El sonido llega a la corteza",
+     "texto": "El sonido viaja del oído a la corteza auditiva primaria, en el lóbulo temporal. Ahí se procesan rasgos acústicos básicos, como frecuencia y duración. Todavía no hay palabra, solo un análisis físico de la señal que, aun así, ya es el primer paso hacia el sentido."
+    },
+    {
+     "vista": "lateral-izquierda",
+     "resaltar": [
+      "temporal-superior",
+      "corteza-auditiva"
+     ],
+     "titulo": "Se separa el habla del ruido",
+     "texto": "Las regiones del giro temporal superior analizan la señal con más detalle y ayudan a reconocer sonidos del habla y su estructura. Hickok y Poeppel (2007) describen esta etapa como la base común para las dos vías posteriores, la que lleva al significado y la que lleva a la articulación."
+    },
+    {
+     "vista": "lateral-izquierda",
+     "resaltar": [
+      "wernicke",
+      "union-temporoparietal"
+     ],
+     "titulo": "Wernicke y el sentido",
+     "texto": "La región de Wernicke, en la parte posterior del giro temporal superior, se asoció históricamente con la comprensión. Hoy se la ve como un nodo de una red más amplia, y su límite exacto es motivo de discusión entre especialistas."
+    },
+    {
+     "vista": "lateral-izquierda",
+     "resaltar": [
+      "giro-supramarginal",
+      "giro-angular"
+     ],
+     "titulo": "Palabras, sonidos y significado",
+     "texto": "Los giros supramarginal y angular, en el parietal inferior, participan en integrar sonido, lectura y significado. Se los vincula con la memoria fonológica y con el procesamiento léxico, aunque sus funciones se superponen con otras redes y su delimitación varía entre estudios."
+    },
+    {
+     "vista": "lateral-izquierda",
+     "resaltar": [
+      "broca",
+      "premotora"
+     ],
+     "titulo": "Broca y la producción",
+     "texto": "El área de Broca y la corteza premotora participan en planificar los movimientos articulatorios y en organizar la expresión. Intervienen también en la comprensión de oraciones complejas, de modo que no son solo un centro de producción: su papel se discute."
+    },
+    {
+     "vista": "lateral-izquierda",
+     "resaltar": [
+      "temporal-superior",
+      "wernicke",
+      "giro-supramarginal",
+      "premotora",
+      "broca"
+     ],
+     "titulo": "Dos vías, no un par de centros",
+     "texto": "El modelo de Hickok y Poeppel propone una vía ventral, que lleva el sonido al significado, y una dorsal, que lo vincula con la articulación. Superan así el esquema clásico de dos centros conectados, que dejaba afuera buena parte de lo que se sabe hoy."
+    },
+    {
+     "vista": "lateral-izquierda",
+     "resaltar": [
+      "wernicke",
+      "broca",
+      "giro-angular",
+      "temporal-superior"
+     ],
+     "titulo": "Integrar y no saberlo todo",
+     "texto": "Hablar y entender son procesos de red, con diferencias individuales y fuerte participación de ambos hemisferios en algunos aspectos. El modelo de doble vía es una hipótesis influyente, pero no cierra el tema: sigue discutiéndose qué hace exactamente cada nodo y cuánto aporta el hemisferio derecho."
+    }
+   ],
+   "refs": [
+    "hickok2007",
+    "kandel2021",
+    "purves2018",
+    "kolb2021",
+    "luria1973"
+   ]
+  }
+ ]
+}
