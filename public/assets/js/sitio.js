@@ -1391,3 +1391,74 @@ document.addEventListener("click", function (ev) { if (ev.target.closest && ev.t
   stop.addEventListener("click", terminar);
   window.addEventListener("pagehide", function () { sintesis.cancel(); });
 })();
+
+/* Mi recorrido: guardados, leídos, visitas para el avance de las rutas y diario privado. Todo queda en este dispositivo. */
+(function () {
+  var P = "lqth:";
+  function leer(k, def) { try { var v = localStorage.getItem(P + k); return v ? JSON.parse(v) : def; } catch (e) { return def; } }
+  function grabar(k, v) { try { localStorage.setItem(P + k, JSON.stringify(v)); return true; } catch (e) { return false; } }
+  var ruta = location.pathname, h1 = document.querySelector("h1");
+  var titulo = h1 ? h1.textContent.replace(/\s+/g, " ").trim() : document.title;
+  var tipo = /^\/recursos\/[^/]+\/$/.test(ruta) ? "Artículo" : /^\/(laboratorio|juego|ilusiones|test-|escala-|ejercicio-)/.test(ruta) ? "Práctica" :
+    /^\/atlas\/[^/]+\/.+/.test(ruta) ? "Atlas" : /^\/rutas\/[^/]+\/$/.test(ruta) ? "Ruta" : "";
+  // Visitas (para el avance de las rutas): solo rutas de contenido.
+  if (tipo) { var vis = leer("visitas", {}); vis[ruta] = { t: titulo, f: Date.now(), k: tipo }; grabar("visitas", vis); }
+  // Botón Guardar.
+  var port = document.querySelector(".portada .contenedor, .portada .contenedor--texto");
+  if (tipo && port) {
+    var b = document.createElement("button"); b.type = "button"; b.className = "guardar";
+    function pintar() { var g = leer("guardados", []); var esta = g.some(function (x) { return x.u === ruta; }); b.setAttribute("aria-pressed", esta ? "true" : "false"); b.innerHTML = (esta ? "★ Guardado" : "☆ Guardar") + '<span class="visualmente-oculto"> en Mi recorrido</span>'; }
+    b.addEventListener("click", function () {
+      var g = leer("guardados", []), i = -1;
+      g.forEach(function (x, j) { if (x.u === ruta) i = j; });
+      if (i > -1) g.splice(i, 1); else g.unshift({ u: ruta, t: titulo, k: tipo, f: Date.now() });
+      grabar("guardados", g); pintar();
+    });
+    pintar(); port.appendChild(b);
+    var a = document.createElement("a"); a.href = "/mi-recorrido/"; a.className = "guardar-ver"; a.textContent = "Mi recorrido"; port.appendChild(a);
+  }
+  // Leído: al llegar al final del artículo.
+  var fin = document.querySelector(".prosa--articulo .destacado--aviso");
+  if (tipo === "Artículo" && fin && "IntersectionObserver" in window) {
+    new IntersectionObserver(function (es, obs) {
+      if (es[0].isIntersecting) { var l = leer("leidos", {}); l[ruta] = { t: titulo, f: Date.now() }; grabar("leidos", l); obs.disconnect(); }
+    }).observe(fin);
+  }
+  // Página Mi recorrido.
+  var mr = document.querySelector("[data-mi-recorrido]"); if (!mr) return;
+  function esc(t) { var e = document.createElement("span"); e.textContent = t; return e.innerHTML; }
+  function fecha(ms) { return new Date(ms).toLocaleDateString("es-AR", { day: "numeric", month: "short", year: "numeric" }); }
+  function lista(items, vacio) { return items.length ? "<ul class='mr-lista'>" + items.join("") + "</ul>" : "<p class='mr-vacio'>" + vacio + "</p>"; }
+  function render() {
+    var g = leer("guardados", []), l = leer("leidos", {}), v = leer("visitas", {});
+    mr.querySelector("[data-mr-guardados]").innerHTML = lista(g.map(function (x) { return "<li><a href='" + x.u + "'>" + esc(x.t) + "</a> <small>" + esc(x.k) + " · " + fecha(x.f) + "</small> <button type='button' class='mr-quitar' data-mr-quitar='" + x.u + "' aria-label='Quitar de guardados'>×</button></li>"; }),
+      "Todavía no guardaste nada. Tocá «☆ Guardar» en cualquier artículo, laboratorio o ficha para tenerlo acá.");
+    var ls = Object.keys(l).map(function (u) { return [u, l[u]]; }).sort(function (a, b) { return b[1].f - a[1].f; }).slice(0, 30);
+    mr.querySelector("[data-mr-leidos]").innerHTML = lista(ls.map(function (x) { return "<li><a href='" + x[0] + "'>" + esc(x[1].t) + "</a> <small>" + fecha(x[1].f) + "</small></li>"; }), "Cuando termines de leer un artículo, va a aparecer acá.");
+    var rutas = JSON.parse(mr.querySelector("[data-mr-rutas-datos]").textContent), out = [];
+    rutas.forEach(function (r) {
+      var hechos = r.p.filter(function (u) { return v[u]; }).length;
+      if (hechos || v[r.u]) out.push("<li><a href='" + r.u + "'>" + esc(r.t) + "</a><span class='mr-barra' role='img' aria-label='" + hechos + " de " + r.p.length + " pasos'><span style='width:" + Math.round(hechos / r.p.length * 100) + "%'></span></span><small>" + hechos + " de " + r.p.length + " pasos</small></li>");
+    });
+    mr.querySelector("[data-mr-rutas]").innerHTML = lista(out, "Todavía no empezaste ninguna ruta. <a href='/rutas/'>Ver las rutas de aprendizaje</a>.");
+    var d = leer("diario", []);
+    mr.querySelector("[data-mr-entradas]").innerHTML = d.length ? d.map(function (e, i) { return "<article class='mr-entrada'><p class='mr-fecha'>" + fecha(e.f) + " <button type='button' class='mr-quitar' data-mr-borrar-entrada='" + i + "' aria-label='Borrar esta entrada'>×</button></p><p>" + esc(e.txt).replace(/\n/g, "<br>") + "</p></article>"; }).join("") : "<p class='mr-vacio'>Tu diario está vacío.</p>";
+  }
+  mr.addEventListener("click", function (ev) {
+    var q = ev.target.closest("[data-mr-quitar]"); if (q) { grabar("guardados", leer("guardados", []).filter(function (x) { return x.u !== q.getAttribute("data-mr-quitar"); })); render(); return; }
+    var be = ev.target.closest("[data-mr-borrar-entrada]"); if (be && confirm("¿Borrar esta entrada del diario?")) { var d = leer("diario", []); d.splice(+be.getAttribute("data-mr-borrar-entrada"), 1); grabar("diario", d); render(); return; }
+    if (ev.target.closest("[data-mr-exportar]")) {
+      var txt = leer("diario", []).slice().reverse().map(function (e) { return fecha(e.f) + "\n" + e.txt; }).join("\n\n———\n\n");
+      var a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([txt || "(diario vacío)"], { type: "text/plain;charset=utf-8" })); a.download = "mi-diario-lo-que-te-habita.txt"; document.body.appendChild(a); a.click(); a.remove();
+    }
+    if (ev.target.closest("[data-mr-borrar-todo]") && confirm("Se va a borrar todo lo guardado en este dispositivo: guardados, lecturas, avance y diario. ¿Seguro?")) {
+      ["guardados", "leidos", "visitas", "diario"].forEach(function (k) { try { localStorage.removeItem(P + k); } catch (e) {} }); render();
+    }
+  });
+  mr.querySelector("[data-mr-form]").addEventListener("submit", function (ev) {
+    ev.preventDefault(); var ta = ev.target.querySelector("textarea"), t = ta.value.trim(); if (!t) return;
+    var d = leer("diario", []); d.unshift({ f: Date.now(), txt: t }); if (!grabar("diario", d)) { alert("No se pudo guardar: tu navegador no permite almacenamiento local."); return; }
+    ta.value = ""; render();
+  });
+  render();
+})();
