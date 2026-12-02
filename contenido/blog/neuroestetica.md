@@ -35,7 +35,7 @@ En 2014, Zeki, Romaya, Benincasa y el matemático Michael Atiyah encontraron alg
 
 ## Ramachandran y sus «leyes»
 
-El neurólogo V. S. Ramachandran y Williams Hirstein publicaron en 1999 «The science of art», donde proponían ocho principios universales de la experiencia estética, como el «efecto de pico» (la exageración de un rasgo característico, igual que una caricatura que resulta más expresiva que el original), el agrupamiento perceptivo o el contraste. La propuesta fue muy citada y también muy criticada: se la considera una colección de hipótesis atractivas y poco puestas a prueba, y varios historiadores del arte le reprochan que la «ley» se parezca más a describir lo que ya sabían los artistas que a descubrir algo nuevo. Sirve como punto de partida, no como teoría establecida.
+El neurólogo V. S. Ramachandran y William Hirstein publicaron en 1999 «The science of art», donde proponían ocho principios universales de la experiencia estética, como el «efecto de pico» (la exageración de un rasgo característico, igual que una caricatura que resulta más expresiva que el original), el agrupamiento perceptivo o el contraste. La propuesta fue muy citada y también muy criticada: se la considera una colección de hipótesis atractivas y poco puestas a prueba, y varios historiadores del arte le reprochan que la «ley» se parezca más a describir lo que ya sabían los artistas que a descubrir algo nuevo. Sirve como punto de partida, no como teoría establecida.
 
 ## Chatterjee: un modelo más amplio
 
