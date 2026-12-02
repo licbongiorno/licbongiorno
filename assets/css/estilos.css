@@ -1907,3 +1907,41 @@ a.lab-filtro { display: inline-flex; align-items: center; text-decoration: none;
 .em-palabra__i { font-size: .78rem !important; letter-spacing: .04em; text-transform: uppercase; color: var(--texto-2); }
 .em-palabra__e { font-size: .85rem !important; }
 @media (max-width: 40rem) { .em-panel { grid-template-columns: 1fr 5.5rem; } }
+
+/* La psicología y otras disciplinas */
+.dc-lienzo { max-width: 760px; margin: 0 auto 1.5rem; }
+.dc-mapa { width: 100%; height: auto; display: block; font-family: var(--f-sans); }
+.dc-area { cursor: pointer; outline: none; }
+.dc-area line { stroke: var(--c); stroke-opacity: .35; stroke-width: 1.5; }
+.dc-nodo { fill: var(--c); fill-opacity: .18; stroke: var(--c); stroke-width: 2; transition: fill-opacity .2s; }
+.dc-punto { fill: var(--c); }
+.dc-punto--prox { fill: var(--papel); stroke: var(--c); stroke-width: 1.5; }
+.dc-num { font-size: 17px; font-weight: 700; fill: var(--texto); }
+.dc-etq { font-size: 15px; font-weight: 600; fill: var(--texto); }
+.dc-area:hover .dc-nodo, .dc-area:focus-visible .dc-nodo, .dc-area[aria-pressed="true"] .dc-nodo { fill-opacity: .55; }
+.dc-area:focus-visible .dc-nodo { stroke: var(--foco); stroke-width: 3; }
+.dc-mapa.filtrando .dc-area[aria-pressed="false"] { opacity: .35; }
+.dc-centro { fill: var(--accion); }
+.dc-centro-t { fill: var(--beige); font-family: var(--f-display); font-size: 17px; }
+.dc-filtros { margin-bottom: 1.5rem; }
+.dc-grupo { margin: 2rem 0; }
+.dc-grupo h2 { font-size: var(--t-h3); margin: 0 0 .3rem; padding-left: .7rem; border-left: 5px solid var(--c); }
+.dc-grupo__desc { color: var(--texto-2); margin: 0 0 1rem; }
+.dc-grilla { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr)); }
+.dc-tarjeta { padding: 1rem 1.1rem; border-radius: var(--r-m); background: var(--papel); border: 1px solid var(--linea); border-top: 4px solid var(--c); display: flex; flex-direction: column; }
+.dc-tarjeta h3 { font-size: 1.15rem; margin: .1rem 0 .4rem; }
+.dc-tarjeta h3 a { color: var(--texto); }
+.dc-tarjeta > p { margin: 0 0 .6rem; font-size: var(--t-sm); }
+.dc-tarjeta__area { font-family: var(--f-sans); font-size: .7rem !important; letter-spacing: .08em; text-transform: uppercase; color: var(--texto-2); margin: 0 !important; }
+.dc-tarjeta__pie { margin-top: auto !important; display: flex; gap: .5rem; flex-wrap: wrap; }
+.dc-tarjeta--prox { opacity: .78; border-style: dashed; border-top-style: solid; }
+.dc-estado { display: inline-block; font-family: var(--f-sans); font-size: .7rem; font-weight: 600; letter-spacing: .04em; padding: .15rem .55rem; border-radius: 999px; border: 1px solid currentColor; text-transform: none; }
+.dc-estado--consolidado { color: var(--salvia-profunda); }
+.dc-estado--emergente { color: #8A5A12; }
+.dc-estado--debate { color: #6B5A8E; }
+.dc-prox { font-family: var(--f-sans); font-size: .72rem; color: var(--texto-2); }
+.dc-leyenda { list-style: none; padding: 0; }
+.dc-leyenda li { margin: .4rem 0; }
+.dc-nav { border-left: 5px solid var(--c); }
+.dc-nav .dc-estado { margin-left: .3rem; vertical-align: middle; }
+@media (max-width: 560px) { .dc-etq { font-size: 21px; } .dc-num { font-size: 21px; } }
