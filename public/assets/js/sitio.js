@@ -1467,11 +1467,13 @@ document.addEventListener("click", function (ev) { if (ev.target.closest && ev.t
 (function () {
   var d = document.querySelector("[data-dc]"); if (!d) return;
   var area = "", estado = "", svg = d.querySelector(".dc-mapa"), cuenta = d.querySelector("[data-dc-cuenta]");
-  var tarjetas = d.querySelectorAll(".dc-tarjeta"), grupos = d.querySelectorAll("[data-dc-grupo]");
+  var tarjetas = d.querySelectorAll(".dc-tarjeta"), grupos = d.querySelectorAll("[data-dc-grupo]"), q = "", qi = d.querySelector("[data-dc-q]"), vacio = d.querySelector("[data-dc-vacio]");
+  function norm(x) { return (x || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, ""); }
   function marcar(sel, attr, val) { d.querySelectorAll(sel).forEach(function (x) { x.setAttribute("aria-pressed", x.getAttribute(attr) === val ? "true" : "false"); }); }
   function aplicar() {
     var n = 0;
-    tarjetas.forEach(function (t) { var ok = (!area || t.getAttribute("data-dc-area") === area) && (!estado || t.getAttribute("data-dc-estado") === estado); t.hidden = !ok; if (ok) n++; });
+    tarjetas.forEach(function (t) { var ok = (!area || t.getAttribute("data-dc-area") === area) && (!estado || t.getAttribute("data-dc-estado") === estado) && (!q || norm(t.getAttribute("data-dc-texto")).indexOf(q) > -1); t.hidden = !ok; if (ok) n++; });
+    if (vacio) vacio.hidden = n > 0;
     grupos.forEach(function (g) { g.hidden = !g.querySelector(".dc-tarjeta:not([hidden])"); });
     marcar("button[data-dc-area]", "data-dc-area", area); marcar("[data-dc-area-svg]", "data-dc-area-svg", area);
     marcar("button[data-dc-estado]", "data-dc-estado", estado);
@@ -1492,6 +1494,38 @@ document.addEventListener("click", function (ev) { if (ev.target.closest && ev.t
     var g = ev.target.closest && ev.target.closest("[data-dc-area-svg]");
     if (g && (ev.key === "Enter" || ev.key === " ")) { ev.preventDefault(); elegirArea(g.getAttribute("data-dc-area-svg"), true); }
   });
+  if (qi) qi.addEventListener("input", function () { q = norm(qi.value.trim()); aplicar(); });
   var h = location.hash.slice(1);
   if (h && d.querySelector('[data-dc-grupo="' + h + '"]')) { area = h; aplicar(); }
+})();
+
+/* Juego «¿Qué cruce es?». */
+(function () {
+  var j = document.querySelector("[data-dc-juego]"); if (!j) return;
+  var datos = JSON.parse(j.querySelector("[data-dc-j-datos]").textContent), i = 0, pts = 0;
+  var t = j.querySelector("[data-dc-j-t]"), op = j.querySelector("[data-dc-j-op]"), res = j.querySelector("[data-dc-j-res]"), sig = j.querySelector("[data-dc-j-sig]"), cuenta = j.querySelector("[data-dc-j-cuenta]");
+  for (var k = datos.length - 1; k > 0; k--) { var r = Math.floor(Math.random() * (k + 1)), tmp = datos[k]; datos[k] = datos[r]; datos[r] = tmp; }
+  datos = datos.slice(0, 8);
+  function mostrar() {
+    var p = datos[i]; cuenta.textContent = "Pregunta " + (i + 1) + " de " + datos.length; t.textContent = p.t; res.textContent = ""; sig.hidden = true; op.innerHTML = "";
+    p.op.slice().sort(function () { return Math.random() - .5; }).forEach(function (o) {
+      var b = document.createElement("button"); b.type = "button"; b.textContent = o;
+      b.addEventListener("click", function () {
+        var bien = o === p.ok; if (bien) pts++;
+        op.querySelectorAll("button").forEach(function (x) { x.disabled = true; if (x.textContent === p.ok) x.classList.add("ok"); else if (x === b) x.classList.add("mal"); });
+        res.innerHTML = (bien ? "¡Bien! " : "Era <strong></strong>. ") + "<span></span> <a></a>";
+        if (!bien) res.querySelector("strong").textContent = p.ok;
+        res.querySelector("span").textContent = p.d; var a = res.querySelector("a"); a.href = p.url; a.textContent = "Leer el artículo";
+        sig.hidden = false; sig.textContent = i < datos.length - 1 ? "Siguiente" : "Ver resultado"; sig.focus();
+      });
+      op.appendChild(b);
+    });
+  }
+  sig.addEventListener("click", function () {
+    i++;
+    if (i < datos.length) return mostrar();
+    cuenta.textContent = "Resultado"; t.textContent = "Acertaste " + pts + " de " + datos.length + ". Cada cruce tiene su artículo en el mapa de arriba."; op.innerHTML = ""; res.textContent = "";
+    sig.textContent = "Jugar de nuevo"; sig.onclick = function () { location.reload(); };
+  });
+  mostrar();
 })();

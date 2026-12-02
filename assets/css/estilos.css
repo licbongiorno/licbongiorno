@@ -1945,3 +1945,19 @@ a.lab-filtro { display: inline-flex; align-items: center; text-decoration: none;
 .dc-nav { border-left: 5px solid var(--c); }
 .dc-nav .dc-estado { margin-left: .3rem; vertical-align: middle; }
 @media (max-width: 560px) { .dc-etq { font-size: 21px; } .dc-num { font-size: 21px; } }
+.dc-buscar { display: block; margin-bottom: .4rem; }
+.dc-buscar input { width: 100%; max-width: 32rem; font: inherit; padding: .55rem .9rem; border-radius: 999px; border: 1px solid var(--linea); background: var(--papel); color: var(--texto); }
+.dc-tarjeta__cruces { font-size: .8rem !important; color: var(--texto-2); }
+.dc-tarjeta__cruces a { color: var(--texto-2); }
+.dc-nav__cruces { margin: .8rem 0 0; font-size: .85rem; }
+.dc-vacio { margin: 2rem 0; }
+.dc-juego { padding: 1.2rem; border-radius: var(--r-m); background: var(--papel); border: 1px solid var(--linea); }
+.dc-juego__cuenta { font-family: var(--f-sans); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: var(--texto-2); margin: 0 0 .4rem; }
+.dc-juego__t { font-size: var(--t-lg); margin: 0 0 1rem; }
+.dc-juego__op { display: grid; gap: .5rem; }
+.dc-juego__op button { font: inherit; text-align: left; padding: .7rem 1rem; border-radius: var(--r-s); border: 1px solid var(--linea); background: var(--fondo); color: var(--texto); cursor: pointer; }
+.dc-juego__op button:hover:not([disabled]) { border-color: var(--accion); }
+.dc-juego__op button.ok { background: var(--salvia-suave); border-color: var(--accion); color: var(--tinta); }
+.dc-juego__op button.mal { background: var(--terracota-suave); border-color: var(--terracota-profunda); color: var(--tinta); }
+.dc-juego__res { margin: .8rem 0 0; }
+.dc-juego [hidden] { display: none !important; }

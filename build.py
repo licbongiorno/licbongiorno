@@ -3536,16 +3536,70 @@ def _dc_tarjeta(c, area):
     nom, ayuda = DC_ESTADO[c["estado"]]
     existe = _dc_existe(c["articulo"])
     titulo = f'<a href="/recursos/{c["articulo"]}/">{esc(c["nombre"])}</a>' if existe else esc(c["nombre"])
-    return (f'<article class="dc-tarjeta{"" if existe else " dc-tarjeta--prox"}" data-dc-area="{c["area"]}" data-dc-estado="{c["estado"]}" style="--c:{area["color"]}">'
-            f'<p class="dc-tarjeta__area">{esc(area["nombre"])}</p><h3>{titulo}</h3><p>{esc(c["desc"])}</p>'
+    cr = _dc_cruces(c["id"])
+    enlaces = ", ".join(f'<a href="/recursos/{x["articulo"]}/">{esc(x["nombre"])}</a>' for x in cr[:3])
+    cr_html = f'<p class="dc-tarjeta__cruces">Se cruza con: {enlaces}</p>' if cr else ""
+    return (f'<article class="dc-tarjeta{"" if existe else " dc-tarjeta--prox"}" data-dc-area="{c["area"]}" data-dc-estado="{c["estado"]}" data-dc-texto="{esc((c["nombre"] + " " + c["desc"] + " " + area["nombre"]).lower())}" style="--c:{area["color"]}">'
+            f'<p class="dc-tarjeta__area">{esc(area["nombre"])}</p><h3>{titulo}</h3><p>{esc(c["desc"])}</p>{cr_html}'
             f'<p class="dc-tarjeta__pie"><span class="dc-estado dc-estado--{c["estado"]}" title="{esc(ayuda)}">{nom}</span>'
             f'{"" if existe else "<span class=dc-prox>Próximamente</span>"}</p></article>')
+
+
+def _dc_cruces(cid):
+    out = []
+    for a, b in DISC.get("cruces", []):
+        if cid in (a, b):
+            otro = b if a == cid else a
+            c = next((x for x in DISC["campos"] if x["id"] == otro), None)
+            if c and _dc_existe(c["articulo"]) and c not in out:
+                out.append(c)
+    return out
+
+
+DC_JUEGO = [
+    ("Una persona con colon irritable mejora con hipnosis dirigida al intestino.", "psicogastroenterologia-eje-intestino-cerebro", ["psiconutricion", "psicoendocrinologia"]),
+    ("Pacientes que ven árboles por la ventana piden menos analgésicos después de una cirugía.", "neuroarquitectura", ["psicologia-ambiental", "psicologia-del-color"]),
+    ("Las papas fritas parecen más crujientes si el sonido del mordisco se amplifica.", "neurogastronomia", ["psicologia-de-la-musica", "neuromarketing"]),
+    ("Alguien escribe en un foro cosas que jamás diría cara a cara.", "ciberpsicologia", ["psicologia-de-la-persuasion-y-la-desinformacion", "psicologia-politica"]),
+    ("Preferimos evitar perder 100 pesos a ganar 100 pesos.", "psicologia-economica-y-economia-conductual", ["psicologia-del-consumo-y-la-publicidad", "psicologia-educacional"]),
+    ("Un equipo enfrenta a una persona con fobia a volar a un avión simulado con un casco.", "realidad-virtual-en-psicoterapia", ["psicologia-del-turismo-y-los-viajes", "neuroergonomia"]),
+    ("Un grupo pinta para elaborar lo que no puede poner en palabras.", "arteterapia", ["neuroestetica", "psicologia-de-la-creatividad"]),
+    ("Se estudia por qué los adolescentes rinden peor en la escuela a primera hora.", "cronobiologia", ["psicologia-educacional", "psicoendocrinologia"]),
+    ("Gemelos criados en hogares distintos se parecen en algunos rasgos y en otros no.", "genetica-conductual-y-epigenetica", ["psicologia-evolucionista", "psicologia-de-la-familia"]),
+    ("Una campaña cambia el cartel de un hotel y más gente reutiliza las toallas.", "psicologia-de-la-conservacion", ["psicologia-del-consumo-y-la-publicidad", "psicologia-ambiental"]),
+    ("Tras una inundación, un equipo ofrece escucha, información y ayuda práctica sin forzar a nadie a contar lo vivido.", "psicologia-de-emergencias-y-desastres", ["psicologia-comunitaria", "psicologia-militar"]),
+    ("Un mensaje urgente del «banco» te pide confirmar la clave ya mismo.", "psicologia-de-la-ciberseguridad", ["psicologia-ux-e-interaccion-humano-computadora", "ciberpsicologia"]),
+    ("Seis personas viven 520 días encerradas simulando un viaje a Marte.", "psicologia-de-ambientes-extremos", ["psicologia-del-sueno", "neuroergonomia"]),
+    ("Un niño internado prepara su cirugía jugando con muñecos y un estetoscopio.", "psicologia-hospitalaria-y-pediatrica", ["psicologia-del-juego", "psicologia-odontologica"]),
+    ("Se investiga si leer ficción ayuda a entender lo que sienten los demás.", "literatura-y-psicologia", ["biblioterapia", "psicolinguistica"]),
+]
+
+
+def _dc_juego():
+    idx = {c["id"]: c for c in DISC["campos"]}
+    preg = []
+    for txt, ok, otros in DC_JUEGO:
+        otros = [o.replace("psicologia-comunitaria", "maritza-montero-y-la-psicologia-comunitaria") for o in otros]
+        if ok not in idx or not _dc_existe(idx[ok]["articulo"]) or any(o not in idx for o in otros):
+            continue
+        preg.append({"t": txt, "ok": idx[ok]["nombre"], "url": f'/recursos/{idx[ok]["articulo"]}/', "op": [idx[ok]["nombre"]] + [idx[o]["nombre"] for o in otros], "d": idx[ok]["desc"]})
+    return preg
+
+
+DC_FAQ = [
+    {"pregunta": "¿Qué es la psicología interdisciplinaria?", "respuesta": ["Es el trabajo de la psicología junto con otras disciplinas para estudiar un mismo problema desde varios ángulos. De esos cruces nacen campos propios, como la psiconeuroinmunología (psicología, neurología e inmunología) o la neuroarquitectura (neurociencia y diseño)."]},
+    {"pregunta": "¿Todos estos campos tienen la misma solidez científica?", "respuesta": ["No. Algunos tienen décadas de investigación y formación específica, como la psicooncología o la psicología del trabajo. Otros son emergentes, con resultados prometedores pero todavía limitados, y otros combinan investigación con arte, filosofía o activismo. Por eso cada campo lleva un sello: consolidado, emergente o en debate."]},
+    {"pregunta": "¿Puedo consultar a un psicólogo por un problema que también es médico?", "respuesta": ["Sí, y muchas veces es lo indicado: el dolor crónico, el colon irritable, el insomnio, una enfermedad oncológica o cardíaca se abordan mejor con un equipo que incluya atención psicológica. La psicología no reemplaza el tratamiento médico: lo complementa."]},
+    {"pregunta": "¿Cómo se forma alguien en uno de estos campos?", "respuesta": ["En general, después de la carrera de grado en Psicología, con posgrados, especializaciones o residencias en el área (por ejemplo, psicooncología, psicología del deporte o neuropsicología) y trabajo en equipos interdisciplinarios. Algunos campos emergentes todavía no tienen formación formal propia."]},
+]
 
 
 def pagina_disciplinas():
     areas = {a["id"]: a for a in DISC["areas"]}
     chips_a = '<button type="button" data-dc-area="" aria-pressed="true">Todas</button>' + "".join(
         f'<button type="button" data-dc-area="{a["id"]}" aria-pressed="false">{esc(a["nombre"])}</button>' for a in DISC["areas"])
+    buscar = ('<label class="rf-buscar dc-buscar"><span class="visualmente-oculto">Buscar un campo</span>'
+              '<input type="search" placeholder="Buscar: sueño, música, ciudad, inteligencia artificial…" data-dc-q></label>')
     chips_e = '<button type="button" data-dc-estado="" aria-pressed="true">Todos</button>' + "".join(
         f'<button type="button" data-dc-estado="{k}" aria-pressed="false">{v[0]}</button>' for k, v in DC_ESTADO.items())
     grupos = ""
@@ -3563,10 +3617,19 @@ def pagina_disciplinas():
 </div></div></section>
 <section class="seccion" style="padding-top:0"><div class="contenedor"><div class="dc" data-dc>
 <div class="dc-lienzo">{dc_svg()}</div>
-<div class="cult-filtros dc-filtros"><div role="group" aria-label="Área">{chips_a}</div><div role="group" aria-label="Solidez del campo">{chips_e}</div>
+<div class="cult-filtros dc-filtros">{buscar}<div role="group" aria-label="Área">{chips_a}</div><div role="group" aria-label="Solidez del campo">{chips_e}</div>
 <p class="cult-cuenta" aria-live="polite" data-dc-cuenta>{len(DISC["campos"])} campos</p></div>
 {grupos}
-</div></div></section>'''
+<p class="dc-vacio" data-dc-vacio hidden>No encontré campos con esa búsqueda. Probá con otra palabra o <a href="/recursos/">buscá en todos los artículos</a>.</p>
+</div></div></section>
+<section class="seccion seccion--suave" id="juego"><div class="contenedor contenedor--texto">
+<h2>Juego: ¿qué cruce es?</h2>
+<p>Te cuento una situación real o un hallazgo de investigación. Elegí qué campo lo estudia.</p>
+<div class="dc-juego" data-dc-juego><p class="dc-juego__cuenta" data-dc-j-cuenta aria-live="polite"></p><p class="dc-juego__t" data-dc-j-t></p><div class="dc-juego__op" data-dc-j-op role="group" aria-label="Opciones"></div><p class="dc-juego__res" data-dc-j-res aria-live="polite"></p>
+<p><button type="button" class="boton boton--secundario" data-dc-j-sig hidden>Siguiente</button></p>
+<script type="application/json" data-dc-j-datos>{json.dumps(_dc_juego(), ensure_ascii=False)}</script><noscript><p>El juego necesita JavaScript.</p></noscript></div>
+</div></section>
+<section class="seccion"><div class="contenedor contenedor--texto">{faq_html(DC_FAQ, "Preguntas frecuentes")}</div></section>'''
 
 
 def bloque_disciplina(slug_art):
@@ -3583,7 +3646,9 @@ def bloque_disciplina(slug_art):
     return (f'<nav class="serie-nav dc-nav" aria-label="La psicología y otras disciplinas" style="--c:{area["color"]}">'
             f'<p class="serie-nav__titulo"><a href="{DC_RUTA}">La psicología y otras disciplinas</a> · <a href="{DC_RUTA}#{area["id"]}">{esc(area["nombre"])}</a> · {i + 1} de {len(orden)}'
             f' <span class="dc-estado dc-estado--{c["estado"]}" title="{esc(DC_ESTADO[c["estado"]][1])}">{DC_ESTADO[c["estado"]][0]}</span></p>'
-            f'<div class="serie-nav__fila">{enl(i - 1, "ant") if i > 0 else "<span></span>"}{enl(i + 1, "sig") if i < len(orden) - 1 else ""}</div></nav>')
+            f'<div class="serie-nav__fila">{enl(i - 1, "ant") if i > 0 else "<span></span>"}{enl(i + 1, "sig") if i < len(orden) - 1 else ""}</div>'
+            + (('<p class="dc-nav__cruces">Se cruza con: ' + " · ".join(f'<a href="/recursos/{x["articulo"]}/">{esc(x["nombre"])}</a>' for x in _dc_cruces(c["id"])) + '</p>') if _dc_cruces(c["id"]) else "")
+            + '</nav>')
 
 
 # --------------------------------------------------------------------------- Atlas de las emociones (/atlas/emociones/)
