@@ -1,7 +1,7 @@
 ---
 titulo: Neurociencia computacional: modelos matemáticos del cerebro
 titulo_seo: Neurociencia computacional: qué es y qué explica
-descripcion: Qué es la neurociencia computacional: McCulloch y Pitts, Hodgkin y Huxley, los tres niveles de Marr, la dopamina como error de predicción y el procesamiento predictivo.
+descripcion: Qué es la neurociencia computacional: McCulloch y Pitts, Hodgkin y Huxley, niveles de Marr, dopamina como error de predicción y procesamiento predictivo.
 resumen: La neurociencia computacional usa modelos matemáticos para explicar cómo el cerebro procesa información. Repasa sus hitos, la dopamina como error de predicción y el procesamiento predictivo, con matices.
 categoria: Psicología contemporánea
 palabras_clave: neurociencia computacional, McCulloch y Pitts, Hodgkin y Huxley, David Marr, aprendizaje por refuerzo, dopamina, error de predicción, procesamiento predictivo

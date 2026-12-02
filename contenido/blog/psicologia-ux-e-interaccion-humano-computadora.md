@@ -1,7 +1,7 @@
 ---
 titulo: Psicología UX e interacción humano-computadora
-titulo_seo: Psicología UX y HCI: Norman, carga cognitiva y patrones oscuros
-descripcion: Cómo se cruzan psicología y diseño de interfaces: Norman, affordances, carga cognitiva, leyes de Hick y Fitts, y los patrones oscuros que manipulan al usuario.
+titulo_seo: Psicología UX y HCI: Norman y carga cognitiva
+descripcion: Psicología y diseño de interfaces: Norman, affordances, carga cognitiva, leyes de Hick y Fitts, y los patrones oscuros que manipulan al usuario.
 resumen: La interacción humano-computadora aplica la psicología cognitiva al diseño de interfaces. Repasa a Norman, los affordances, la carga cognitiva, las leyes de Hick y Fitts y los patrones oscuros.
 categoria: Psicología contemporánea
 palabras_clave: psicología UX, interacción humano-computadora, HCI, Donald Norman, affordances, carga cognitiva, ley de Hick, ley de Fitts, patrones oscuros

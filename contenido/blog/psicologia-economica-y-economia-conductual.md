@@ -1,5 +1,5 @@
 ---
-titulo: Psicología económica y economía conductual: cómo decidimos con plata
+titulo: Economía conductual: cómo decidimos cuando hay plata
 titulo_seo: Economía conductual: qué es y qué se discute
 descripcion: Qué es la economía conductual: Simon y la racionalidad limitada, Kahneman y Tversky, aversión a la pérdida, nudges y la crisis de replicación.
 resumen: La psicología económica y la economía conductual estudian cómo decidimos cuando hay plata en juego. Un recorrido por Simon, Kahneman y Tversky, la aversión a la pérdida, los nudges y lo que se discute hoy.

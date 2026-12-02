@@ -31,6 +31,8 @@ Pero la pregunta por lo estético en el cerebro es mucho más vieja. Gustav Fech
 
 En 2004, Hideaki Kawabata y Zeki pidieron a voluntarios que calificaran pinturas como bellas, neutras o feas mientras se les medía la actividad cerebral con resonancia magnética funcional. Las obras consideradas bellas se asociaron con mayor actividad en la corteza orbitofrontal medial. En 2011, Tomohiro Ishizu y Zeki encontraron que esa misma región respondía a la belleza de pinturas y de música, lo que sugería un mecanismo común. Es un resultado atractivo, aunque con muestras pequeñas y con una pregunta abierta: esa región también interviene en otras valoraciones placenteras, no solo estéticas.
 
+En 2014, Zeki, Romaya, Benincasa y el matemático Michael Atiyah encontraron algo parecido con ecuaciones: cuando matemáticos calificaban una fórmula como bella, se activaba la misma región. Aun así, hay que leerlo como una pista: no prueba que exista un «detector de belleza», sino que la valoración placentera de cosas muy distintas comparte alguna base.
+
 ## Ramachandran y sus «leyes»
 
 El neurólogo V. S. Ramachandran y Williams Hirstein publicaron en 1999 «The science of art», donde proponían ocho principios universales de la experiencia estética, como el «efecto de pico» (la exageración de un rasgo característico, igual que una caricatura que resulta más expresiva que el original), el agrupamiento perceptivo o el contraste. La propuesta fue muy citada y también muy criticada: se la considera una colección de hipótesis atractivas y poco puestas a prueba, y varios historiadores del arte le reprochan que la «ley» se parezca más a describir lo que ya sabían los artistas que a descubrir algo nuevo. Sirve como punto de partida, no como teoría establecida.
@@ -38,6 +40,8 @@ El neurólogo V. S. Ramachandran y Williams Hirstein publicaron en 1999 «The sc
 ## Chatterjee: un modelo más amplio
 
 El neurólogo Anjan Chatterjee, en *The Aesthetic Brain* (2013) y en artículos con Oshin Vartanian, propuso un marco que no se reduce a una región: la experiencia estética involucra tres grandes sistemas que interactúan, uno sensorial y motor, otro de emoción y valoración, y otro de significado y conocimiento. Este último importa: saber quién pintó algo, en qué contexto o qué quería decir cambia lo que sentimos.
+
+Otra idea que atraviesa el campo es la fluidez de procesamiento, planteada por Rolf Reber, Norbert Schwarz y Piotr Winkielman (2004): lo que el cerebro procesa con facilidad tiende a resultar más agradable. Ayuda a entender por qué nos atraen la simetría o lo familiar, pero tampoco explica por qué una obra desafiante y difícil de procesar puede conmovernos más que una obra fácil.
 
 ## El modo por defecto y el arte que conmueve
 

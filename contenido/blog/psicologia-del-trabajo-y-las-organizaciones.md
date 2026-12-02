@@ -1,5 +1,5 @@
 ---
-titulo: Psicología del trabajo y las organizaciones: qué pasa en el trabajo
+titulo: Psicología del trabajo y las organizaciones: qué pasa ahí
 titulo_seo: Psicología del trabajo y organizaciones: qué estudia
 descripcion: Qué estudia la psicología del trabajo y las organizaciones: Hawthorne, Herzberg, Karasek, Dejours y los riesgos psicosociales, con sus matices.
 resumen: La psicología del trabajo y las organizaciones estudia cómo el empleo moldea a las personas y cómo las personas moldean las organizaciones. Hawthorne, Herzberg, Karasek, Dejours y los riesgos psicosociales.

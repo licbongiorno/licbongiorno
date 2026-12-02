@@ -1,7 +1,7 @@
 ---
-titulo: Psicología criminológica: por qué se delinque y cómo se deja de hacerlo
+titulo: Psicología criminológica: riesgo, desistimiento y mitos
 titulo_seo: Psicología criminológica: riesgo y desistimiento
-descripcion: Qué estudia la psicología criminológica: factores de riesgo, desistimiento, reinserción, los mitos del perfilador del cine y el error histórico de Lombroso.
+descripcion: Qué estudia la psicología criminológica: factores de riesgo, desistimiento, reinserción, los mitos del perfilador del cine y el error de Lombroso.
 resumen: La psicología criminológica estudia por qué algunas personas delinquen y, sobre todo, cómo dejan de hacerlo. Factores de riesgo, desistimiento, reinserción y qué hay de cierto en el perfilador del cine.
 categoria: Psicología contemporánea
 palabras_clave: psicología criminológica, factores de riesgo, desistimiento, reinserción social, perfilador criminal, Lombroso, reincidencia, Moffitt, Sampson y Laub, riesgo-necesidad-responsividad
