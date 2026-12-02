@@ -58,7 +58,7 @@ En Argentina, la Ley 25.326 de protección de datos personales considera los dat
 - **Calidad y regulación.** Pocas apps pasan por controles como los de un dispositivo médico. Algunas sí son productos regulados, con indicaciones precisas, pero son la excepción.
 - **Equidad.** Pueden llegar a quien vive lejos o no puede pagar una consulta, pero también dejan afuera a quien no tiene buena conexión o dispositivo.
 - **Riesgos de las conversaciones con IA.** Respuestas inadecuadas ante situaciones de riesgo, falsa sensación de vínculo. Es un área en movimiento.
-- **Qué ingredientes funcionan.** Se investiga si lo que ayuda es la técnica, el hábito, la relación humana o todo junto, un debate que se conecta con los [factores comunes en psicoterapia](/recursos/como-elegir-psicologo/).
+- **Qué ingredientes funcionan.** Se investiga si lo que ayuda es la técnica, el hábito, la relación humana o todo junto, un debate clásico de la investigación en psicoterapia.
 
 ## En la vida cotidiana
 

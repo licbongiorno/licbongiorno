@@ -1,5 +1,5 @@
 ---
-titulo: Psicología de la paz y los conflictos: contacto, memoria y violencia
+titulo: Psicología de la paz y los conflictos: contacto y memoria
 titulo_seo: Psicología de la paz y los conflictos: qué se sabe
 descripcion: Psicología de la paz: hipótesis del contacto de Allport, Sherif y la Cueva de los Ladrones, comisiones de la verdad, memoria en Argentina y Galtung.
 resumen: La psicología de la paz estudia cómo se sostienen y cómo se reducen los conflictos entre grupos. Allport, Pettigrew y Tropp, Sherif, las comisiones de la verdad, la memoria en Argentina y la violencia estructural de Galtung, con sus matices.

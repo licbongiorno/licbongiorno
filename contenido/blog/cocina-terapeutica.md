@@ -1,5 +1,5 @@
 ---
-titulo: Cocina terapéutica: cocinar como parte del cuidado de la salud mental
+titulo: Cocina terapéutica: cocinar como parte del cuidado
 titulo_seo: Cocina terapéutica: qué es y qué evidencia tiene
 descripcion: Qué es la cocina terapéutica: terapia ocupacional, salud mental y rehabilitación, comensalidad y qué evidencia hay, que todavía es limitada.
 resumen: La cocina terapéutica usa tareas de cocina como actividad con sentido dentro de un tratamiento. Qué hace la terapia ocupacional, qué muestra la investigación sobre cocinar y comer juntos, y por qué la evidencia aún es limitada.

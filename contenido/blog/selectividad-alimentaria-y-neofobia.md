@@ -1,5 +1,5 @@
 ---
-titulo: Selectividad alimentaria y neofobia: cuándo es normal y cuándo consultar
+titulo: Selectividad alimentaria y neofobia: cuándo consultar
 titulo_seo: Selectividad alimentaria y neofobia en la infancia
 descripcion: Neofobia alimentaria en niños: por qué es esperable, qué dice Birch sobre la exposición repetida, qué es el TERIA (ARFID) y cuándo consultar.
 resumen: Rechazar alimentos nuevos es esperable en la infancia. Qué muestra la investigación sobre la exposición repetida, qué ayuda y qué empeora las cosas, qué es el TERIA o ARFID del DSM-5 y señales para consultar.

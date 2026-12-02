@@ -1,5 +1,5 @@
 ---
-titulo: Psicología de la conservación: por qué cuidamos (o no) la naturaleza
+titulo: Psicología de la conservación: por qué cuidamos la naturaleza
 titulo_seo: Psicología de la conservación: conducta y naturaleza
 descripcion: Qué estudia la psicología de la conservación: normas sociales, el caso de las toallas en hoteles, conexión con la naturaleza y la línea de base cambiante.
 resumen: La psicología de la conservación estudia cómo piensan, sienten y actúan las personas frente a la naturaleza. Saunders, normas sociales, el experimento de las toallas de Goldstein y Cialdini, conexión con la naturaleza y el shifting baseline de Pauly.
