@@ -47,7 +47,7 @@ Lo que mejor respaldo tiene es la terapia conductual, en particular el entrenami
 
 ## Qué se discute hoy
 
-- **Cuánto pesa el estrés.** Los estudios que lo asocian con brotes suelen basarse en lo que la gente recuerda, y puede haber un sesgo: recordamos el estrés que precedió a un brote. Hay trabajos con medidas objetivas, y los resultados son más matizados.
+- **Cuánto pesa el estrés.** Los estudios que lo asocian con brotes suelen basarse en lo que la gente recuerda, y puede haber un sesgo: recordamos el estrés que precedió a un brote. Por eso conviene leer esos datos con cautela.
 - **Quién llega a tratamiento.** Muchas personas con tricotilomanía o dermatilomanía nunca consultan por vergüenza, y quienes lo hacen llegan años después.
 - **Acceso.** Hay pocos equipos que integren dermatología y salud mental. Lo habitual es que la persona pase de un consultorio a otro.
 - **Estigma.** Una piel visible condiciona el trabajo, los vínculos y la intimidad. A veces es el principal problema, más que la enfermedad.

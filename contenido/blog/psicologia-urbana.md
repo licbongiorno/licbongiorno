@@ -1,7 +1,7 @@
 ---
 titulo: Psicología urbana: vivir en ciudades y su efecto en la mente
 titulo_seo: Psicología urbana: ciudad, soledad y salud mental
-descripcion: Qué estudia la psicología urbana: Simmel, la sobrecarga de Milgram, Jane Jacobs, Gehl, la soledad en la ciudad y lo que se sabe sobre urbanicidad y salud mental.
+descripcion: Qué estudia la psicología urbana: Simmel, la sobrecarga de Milgram, Jane Jacobs, Gehl, la soledad urbana y qué se sabe sobre ciudad y salud mental.
 resumen: Un recorrido por cómo se pensó la vida en la ciudad: la actitud blasé de Simmel, la sobrecarga de Milgram, los ojos en la calle de Jacobs y la evidencia actual sobre urbanicidad y salud mental.
 categoria: Psicología contemporánea
 palabras_clave: psicología urbana, Simmel, Milgram, sobrecarga, Jane Jacobs, Jan Gehl, soledad urbana, urbanicidad, salud mental

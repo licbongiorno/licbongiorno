@@ -4189,7 +4189,7 @@ def construir():
         ruta = DC_RUTA
         con_art = [c for c in DISC["campos"] if _dc_existe(c["articulo"])]
         meta = {"titulo": "La psicología y otras disciplinas: mapa de cruces",
-                "descripcion": "Psicogastroenterología, neuroarquitectura, ciberpsicología, neuroestética y más: cómo la psicología se cruza con la salud, el arte, la tecnología y la naturaleza.",
+                "descripcion": "Psicogastroenterología, neuroarquitectura, ciberpsicología, neuroestética y más: cómo se cruza la psicología con la salud, el arte y la tecnología.",
                 "migas": [("Aprender", "/recursos/"), ("Psicología y otras disciplinas", ruta)], "tipo_pagina": "CollectionPage", "antetitulo": "Aprender",
                 "h1": "La psicología y otras <em>disciplinas</em>", "bajada": "Un mapa de los campos donde la psicología se encuentra con la medicina, la arquitectura, la comida, la tecnología, las ciencias sociales, el arte y la naturaleza.",
                 "respuesta": "La psicología se cruza con muchas disciplinas y de esos cruces nacen campos propios: la psiconeuroinmunología con la medicina, la neuroarquitectura con el diseño, la ciberpsicología con la tecnología, la neuroestética con el arte o la ecopsicología con el ambiente. Algunos están consolidados y otros son emergentes o están en debate.",
