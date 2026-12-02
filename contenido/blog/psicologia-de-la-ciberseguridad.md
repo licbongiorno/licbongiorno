@@ -1,6 +1,6 @@
 ---
 titulo: Psicología de la ciberseguridad: por qué caemos en estafas
-titulo_seo: Psicología de la ciberseguridad: por qué caemos y cómo evitarlo
+titulo_seo: Psicología de la ciberseguridad: por qué caemos
 descripcion: Ingeniería social, Kevin Mitnick, phishing, urgencia, autoridad y estafas románticas: por qué caer no es falta de inteligencia y cómo protegerse.
 resumen: La mayoría de los ataques informáticos apuntan a las personas, no a las máquinas. Qué es la ingeniería social, cómo usan urgencia y autoridad, por qué caer no es falta de inteligencia y qué ayuda a protegerse.
 categoria: Psicología contemporánea
