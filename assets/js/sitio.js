@@ -1462,3 +1462,36 @@ document.addEventListener("click", function (ev) { if (ev.target.closest && ev.t
   });
   render();
 })();
+
+/* La psicología y otras disciplinas: mapa y filtros por área y por solidez. */
+(function () {
+  var d = document.querySelector("[data-dc]"); if (!d) return;
+  var area = "", estado = "", svg = d.querySelector(".dc-mapa"), cuenta = d.querySelector("[data-dc-cuenta]");
+  var tarjetas = d.querySelectorAll(".dc-tarjeta"), grupos = d.querySelectorAll("[data-dc-grupo]");
+  function marcar(sel, attr, val) { d.querySelectorAll(sel).forEach(function (x) { x.setAttribute("aria-pressed", x.getAttribute(attr) === val ? "true" : "false"); }); }
+  function aplicar() {
+    var n = 0;
+    tarjetas.forEach(function (t) { var ok = (!area || t.getAttribute("data-dc-area") === area) && (!estado || t.getAttribute("data-dc-estado") === estado); t.hidden = !ok; if (ok) n++; });
+    grupos.forEach(function (g) { g.hidden = !g.querySelector(".dc-tarjeta:not([hidden])"); });
+    marcar("button[data-dc-area]", "data-dc-area", area); marcar("[data-dc-area-svg]", "data-dc-area-svg", area);
+    marcar("button[data-dc-estado]", "data-dc-estado", estado);
+    if (svg) svg.classList.toggle("filtrando", !!area);
+    cuenta.textContent = n === 1 ? "1 campo" : n + " campos";
+  }
+  function elegirArea(a, ir) {
+    area = (a === area && ir) ? "" : a; aplicar();
+    if (ir && area) { var g = document.getElementById(area); if (g) g.scrollIntoView({ behavior: "smooth", block: "start" }); }
+  }
+  d.addEventListener("click", function (ev) {
+    var b = ev.target.closest("button, [data-dc-area-svg]"); if (!b) return;
+    if (b.hasAttribute("data-dc-area-svg")) return elegirArea(b.getAttribute("data-dc-area-svg"), true);
+    if (b.hasAttribute("data-dc-area")) { area = b.getAttribute("data-dc-area"); aplicar(); }
+    if (b.hasAttribute("data-dc-estado")) { estado = b.getAttribute("data-dc-estado"); aplicar(); }
+  });
+  d.addEventListener("keydown", function (ev) {
+    var g = ev.target.closest && ev.target.closest("[data-dc-area-svg]");
+    if (g && (ev.key === "Enter" || ev.key === " ")) { ev.preventDefault(); elegirArea(g.getAttribute("data-dc-area-svg"), true); }
+  });
+  var h = location.hash.slice(1);
+  if (h && d.querySelector('[data-dc-grupo="' + h + '"]')) { area = h; aplicar(); }
+})();

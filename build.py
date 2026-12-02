@@ -570,6 +570,7 @@ NAV = [
         ("Psicologías del mundo", "/psicologias-del-mundo/", "Mapas y glosarios de tradiciones de todo el mundo"),
         ("Atlas del cerebro y la mente", "/atlas/cerebro-y-mente/", "Anatomía, redes, emociones y neurotransmisores"),
         ("Atlas de las emociones", "/atlas/emociones/", "Rueda, cuerpo y palabras del mundo"),
+        ("Psicología y otras disciplinas", "/psicologia-y-otras-disciplinas/", "Salud, espacios, comida, tecnología, arte y más"),
         ("En la cultura", "/en-la-cultura/", "Películas, series, libros y música para pensar"),
         ("Línea de tiempo de la psicología", "/linea-de-tiempo-de-la-psicologia/", "De la filosofía antigua a la inteligencia artificial"),
         ("Glosario junguiano", "/glosario-junguiano/", "Sombra, arquetipos, individuación…"),
@@ -2861,6 +2862,7 @@ def pagina_explorar():
 <p>No hace falta saber si lo tuyo se llama apego, sombra o regulación emocional. Elegí la pregunta que más se parece a la tuya.</p>
 <ul class="preguntas-lista">{preguntas}</ul>
 <p style="margin-top:1.5rem"><a class="enlace-flecha" href="/por-donde-empezar/">¿No está tu pregunta? Te ayudo a elegir {{{{icono_flecha}}}}</a></p>
+<p><a class="enlace-flecha" href="/psicologia-y-otras-disciplinas/">O recorré la psicología y sus cruces con otras disciplinas {{{{icono_flecha}}}}</a></p>
 </div></section>
 <section class="seccion"><div class="contenedor contenedor--texto"><div class="prosa">
 <h2>Cómo leer el mandala</h2>
@@ -3495,6 +3497,94 @@ def pagina_cultura(nombres):
 </div></section>'''
 
 
+# --------------------------------------------------------------------------- La psicología y otras disciplinas
+DC_RUTA = "/psicologia-y-otras-disciplinas/"
+DISC = json.loads((CONTENIDO / "disciplinas.json").read_text(encoding="utf-8")) if (CONTENIDO / "disciplinas.json").exists() else None
+DC_ESTADO = {"consolidado": ("Consolidado", "Campo con trayectoria, formación específica e investigación sostenida."),
+             "emergente": ("Emergente", "Campo joven o en crecimiento: resultados prometedores, evidencia todavía limitada."),
+             "debate": ("En debate", "Mezcla investigación con filosofía, arte o activismo, o tiene controversias abiertas.")}
+
+
+def _dc_existe(slug):
+    return (CONTENIDO / "blog" / f"{slug}.md").exists()
+
+
+def dc_svg():
+    import math
+    areas = DISC["areas"]
+    n = len(areas)
+    out = ""
+    for i, a in enumerate(areas):
+        t = -math.pi / 2 + 2 * math.pi * i / n
+        x, y = 160 * math.cos(t), 140 * math.sin(t)
+        campos = [c for c in DISC["campos"] if c["area"] == a["id"]]
+        puntos = ""
+        for j, c in enumerate(campos):
+            u = t + (j - (len(campos) - 1) / 2) * .075
+            px, py = 250 * math.cos(u), 228 * math.sin(u)
+            puntos += f'<circle class="dc-punto{"" if _dc_existe(c["articulo"]) else " dc-punto--prox"}" cx="{px:.1f}" cy="{py:.1f}" r="4"><title>{esc(c["nombre"])}</title></circle>'
+        out += (f'<g class="dc-area" data-dc-area-svg="{a["id"]}" tabindex="0" role="button" aria-pressed="false" aria-label="{esc(a["nombre"])}: {len(campos)} campos" style="--c:{a["color"]}">'
+                f'<line x1="0" y1="0" x2="{x:.1f}" y2="{y:.1f}"/>{puntos}<circle class="dc-nodo" cx="{x:.1f}" cy="{y:.1f}" r="30"/>'
+                f'<text class="dc-num" x="{x:.1f}" y="{y + 6:.1f}" text-anchor="middle">{len(campos)}</text>'
+                f'<text class="dc-etq" x="{x:.1f}" y="{y + 50:.1f}" text-anchor="middle">{esc(a.get("corto", a["nombre"]))}</text></g>')
+    return (f'<svg class="dc-mapa" viewBox="-275 -250 550 510" role="group" aria-label="Mapa: la psicología en el centro y sus cruces con otras disciplinas">{out}'
+            f'<circle class="dc-centro" r="52"/><text class="dc-centro-t" y="5" text-anchor="middle">Psicología</text></svg>')
+
+
+def _dc_tarjeta(c, area):
+    nom, ayuda = DC_ESTADO[c["estado"]]
+    existe = _dc_existe(c["articulo"])
+    titulo = f'<a href="/recursos/{c["articulo"]}/">{esc(c["nombre"])}</a>' if existe else esc(c["nombre"])
+    return (f'<article class="dc-tarjeta{"" if existe else " dc-tarjeta--prox"}" data-dc-area="{c["area"]}" data-dc-estado="{c["estado"]}" style="--c:{area["color"]}">'
+            f'<p class="dc-tarjeta__area">{esc(area["nombre"])}</p><h3>{titulo}</h3><p>{esc(c["desc"])}</p>'
+            f'<p class="dc-tarjeta__pie"><span class="dc-estado dc-estado--{c["estado"]}" title="{esc(ayuda)}">{nom}</span>'
+            f'{"" if existe else "<span class=dc-prox>Próximamente</span>"}</p></article>')
+
+
+def pagina_disciplinas():
+    areas = {a["id"]: a for a in DISC["areas"]}
+    chips_a = '<button type="button" data-dc-area="" aria-pressed="true">Todas</button>' + "".join(
+        f'<button type="button" data-dc-area="{a["id"]}" aria-pressed="false">{esc(a["nombre"])}</button>' for a in DISC["areas"])
+    chips_e = '<button type="button" data-dc-estado="" aria-pressed="true">Todos</button>' + "".join(
+        f'<button type="button" data-dc-estado="{k}" aria-pressed="false">{v[0]}</button>' for k, v in DC_ESTADO.items())
+    grupos = ""
+    for a in DISC["areas"]:
+        cs = [c for c in DISC["campos"] if c["area"] == a["id"]]
+        cs.sort(key=lambda c: (not _dc_existe(c["articulo"]), c["nombre"].lower()))
+        grupos += (f'<section class="dc-grupo" id="{a["id"]}" data-dc-grupo="{a["id"]}" style="--c:{a["color"]}"><h2>{esc(a["nombre"])}</h2><p class="dc-grupo__desc">{esc(a["desc"])}</p>'
+                   f'<div class="dc-grilla">{"".join(_dc_tarjeta(c, a) for c in cs)}</div></section>')
+    leyenda = "".join(f'<li><span class="dc-estado dc-estado--{k}">{v[0]}</span> {esc(v[1])}</li>' for k, v in DC_ESTADO.items())
+    return f'''<section class="seccion" style="padding-top:0"><div class="contenedor contenedor--texto"><div class="prosa">
+<p>La psicología nunca estuvo sola. Nació entre la filosofía y la fisiología, y hoy trabaja codo a codo con la medicina, la arquitectura, la gastronomía, la informática, la economía, el arte o la ecología. De esos cruces salen campos con nombres a veces raros, como psicogastroenterología o neuroestética, que estudian algo muy concreto: cómo la mente se enlaza con el cuerpo, con los lugares que habitamos, con lo que comemos, con las máquinas y con los demás.</p>
+<p>No todos tienen la misma solidez. Por eso cada campo lleva un sello:</p>
+<ul class="dc-leyenda">{leyenda}</ul>
+<p>En el mapa, cada punto es un campo: los llenos ya tienen artículo y los huecos están en preparación. Tocá un área o usá los filtros para recorrerlos.</p>
+</div></div></section>
+<section class="seccion" style="padding-top:0"><div class="contenedor"><div class="dc" data-dc>
+<div class="dc-lienzo">{dc_svg()}</div>
+<div class="cult-filtros dc-filtros"><div role="group" aria-label="Área">{chips_a}</div><div role="group" aria-label="Solidez del campo">{chips_e}</div>
+<p class="cult-cuenta" aria-live="polite" data-dc-cuenta>{len(DISC["campos"])} campos</p></div>
+{grupos}
+</div></div></section>'''
+
+
+def bloque_disciplina(slug_art):
+    """Recuadro «Este campo es parte de…» con anterior y siguiente dentro del área."""
+    if not DISC:
+        return ""
+    c = next((x for x in DISC["campos"] if x["articulo"] == slug_art), None)
+    if not c:
+        return ""
+    area = next(a for a in DISC["areas"] if a["id"] == c["area"])
+    orden = [x for x in DISC["campos"] if x["area"] == c["area"] and _dc_existe(x["articulo"])]
+    i = orden.index(c)
+    enl = lambda j, txt: (f'<a class="serie-nav__{txt}" href="/recursos/{orden[j]["articulo"]}/"><small>{"← Anterior" if txt == "ant" else "Siguiente →"}</small>{esc(orden[j]["nombre"])}</a>')
+    return (f'<nav class="serie-nav dc-nav" aria-label="La psicología y otras disciplinas" style="--c:{area["color"]}">'
+            f'<p class="serie-nav__titulo"><a href="{DC_RUTA}">La psicología y otras disciplinas</a> · <a href="{DC_RUTA}#{area["id"]}">{esc(area["nombre"])}</a> · {i + 1} de {len(orden)}'
+            f' <span class="dc-estado dc-estado--{c["estado"]}" title="{esc(DC_ESTADO[c["estado"]][1])}">{DC_ESTADO[c["estado"]][0]}</span></p>'
+            f'<div class="serie-nav__fila">{enl(i - 1, "ant") if i > 0 else "<span></span>"}{enl(i + 1, "sig") if i < len(orden) - 1 else ""}</div></nav>')
+
+
 # --------------------------------------------------------------------------- Atlas de las emociones (/atlas/emociones/)
 EM_RUTA = "/atlas/emociones/"
 EM_DIR = CONTENIDO / "emociones"
@@ -3811,6 +3901,7 @@ def render_articulo(a):
   {indice_articulo(cuerpo_md)}
   {cuerpo_md}
   {bloque_serie(a["archivo"][:-3])}
+  {bloque_disciplina(a["archivo"][:-3])}
   {bloque_disparador_cierre(a["archivo"][:-3])}
   {faq_html(faq_items, "Preguntas frecuentes") if faq_items else ""}
   {bloque_consulta(a)}
@@ -4092,6 +4183,21 @@ def construir():
         escribir(ruta, pagina(meta, reemplazos(portada(meta) + pagina_cultura(nombres), ruta), ruta))
         mapa.append((ruta, 0.7, "monthly"))
         nombres[ruta] = "En la cultura"
+
+    # La psicología y otras disciplinas.
+    if DISC:
+        ruta = DC_RUTA
+        con_art = [c for c in DISC["campos"] if _dc_existe(c["articulo"])]
+        meta = {"titulo": "La psicología y otras disciplinas: mapa de cruces",
+                "descripcion": "Psicogastroenterología, neuroarquitectura, ciberpsicología, neuroestética y más: cómo se cruza la psicología con la salud, el arte y la tecnología.",
+                "migas": [("Aprender", "/recursos/"), ("Psicología y otras disciplinas", ruta)], "tipo_pagina": "CollectionPage", "antetitulo": "Aprender",
+                "h1": "La psicología y otras <em>disciplinas</em>", "bajada": "Un mapa de los campos donde la psicología se encuentra con la medicina, la arquitectura, la comida, la tecnología, las ciencias sociales, el arte y la naturaleza.",
+                "respuesta": "La psicología se cruza con muchas disciplinas y de esos cruces nacen campos propios: la psiconeuroinmunología con la medicina, la neuroarquitectura con el diseño, la ciberpsicología con la tecnología, la neuroestética con el arte o la ecopsicología con el ambiente. Algunos están consolidados y otros son emergentes o están en debate.",
+                "schema_extra": [{"@type": "ItemList", "name": "La psicología y otras disciplinas", "numberOfItems": len(con_art),
+                                  "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": c["nombre"], "url": f"{URL}/recursos/{c['articulo']}/"} for i, c in enumerate(con_art)]}]}
+        escribir(ruta, pagina(meta, reemplazos(portada(meta) + pagina_disciplinas(), ruta), ruta))
+        mapa.append((ruta, 0.7, "monthly"))
+        nombres[ruta] = "La psicología y otras disciplinas"
 
     # Explorar: mandala de territorios y una página por territorio.
     if TERRITORIOS:

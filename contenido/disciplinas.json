@@ -1,0 +1,582 @@
+{
+ "areas": [
+  {
+   "id": "salud",
+   "nombre": "Salud y cuerpo",
+   "color": "#C0634A",
+   "desc": "Cómo dialogan la mente y los órganos: intestino, corazón, piel, hormonas, sueño, defensas.",
+   "corto": "Salud"
+  },
+  {
+   "id": "espacios",
+   "nombre": "Arquitectura y espacios",
+   "color": "#8A6F4E",
+   "desc": "Cómo nos afectan las casas, los hospitales, las calles y las ciudades.",
+   "corto": "Espacios"
+  },
+  {
+   "id": "alimentacion",
+   "nombre": "Alimentación",
+   "color": "#C9953B",
+   "desc": "Lo que comemos, cómo lo comemos y por qué: hambre, placer, cultura y emociones.",
+   "corto": "Alimentación"
+  },
+  {
+   "id": "tecnologia",
+   "nombre": "Tecnología",
+   "color": "#4F7FA6",
+   "desc": "Pantallas, interfaces, videojuegos, realidad virtual e inteligencia artificial.",
+   "corto": "Tecnología"
+  },
+  {
+   "id": "sociales",
+   "nombre": "Ciencias sociales",
+   "color": "#6D5BA3",
+   "desc": "Política, economía, trabajo, escuela, ley, comunidad y cultura.",
+   "corto": "Sociedad"
+  },
+  {
+   "id": "arte",
+   "nombre": "Arte y creatividad",
+   "color": "#B4567E",
+   "desc": "Música, artes visuales, teatro, danza, lectura y el acto de crear.",
+   "corto": "Arte"
+  },
+  {
+   "id": "naturaleza",
+   "nombre": "Naturaleza y ambiente",
+   "color": "#5E8C5A",
+   "desc": "El vínculo con la tierra, las plantas, los animales y la crisis climática.",
+   "corto": "Naturaleza"
+  },
+  {
+   "id": "humanidades",
+   "nombre": "Humanidades y biología",
+   "color": "#4E8A8A",
+   "desc": "Filosofía, lenguaje, antropología y evolución: preguntas de fondo sobre la mente.",
+   "corto": "Humanidades"
+  }
+ ],
+ "campos": [
+  {
+   "id": "psicologia-de-la-salud",
+   "nombre": "Psicología de la salud",
+   "area": "salud",
+   "estado": "consolidado",
+   "desc": "Cómo los pensamientos, las emociones y los hábitos influyen en enfermar, cuidarse y recuperarse.",
+   "articulo": "psicologia-de-la-salud"
+  },
+  {
+   "id": "psicogastroenterologia-eje-intestino-cerebro",
+   "nombre": "Psicogastroenterología",
+   "area": "salud",
+   "estado": "consolidado",
+   "desc": "El diálogo entre intestino y cerebro: colon irritable, estrés digestivo y tratamientos psicológicos con buena evidencia. Lo de la microbiota y el ánimo, en cambio, sigue en estudio.",
+   "articulo": "psicogastroenterologia-eje-intestino-cerebro"
+  },
+  {
+   "id": "psiconeuroinmunologia",
+   "nombre": "Psiconeuroinmunología",
+   "area": "salud",
+   "estado": "consolidado",
+   "desc": "Cómo el estrés, los vínculos y el ánimo se relacionan con las defensas y la inflamación.",
+   "articulo": "psiconeuroinmunologia"
+  },
+  {
+   "id": "psicocardiologia",
+   "nombre": "Psicocardiología",
+   "area": "salud",
+   "estado": "consolidado",
+   "desc": "Corazón y emociones: estrés, hostilidad, depresión y recuperación después de un infarto.",
+   "articulo": "psicocardiologia"
+  },
+  {
+   "id": "psicodermatologia",
+   "nombre": "Psicodermatología",
+   "area": "salud",
+   "estado": "emergente",
+   "desc": "La piel como frontera emocional: psoriasis, dermatitis, picazón y conductas repetitivas sobre el cuerpo.",
+   "articulo": "psicodermatologia"
+  },
+  {
+   "id": "psicoendocrinologia",
+   "nombre": "Psicoendocrinología",
+   "area": "salud",
+   "estado": "consolidado",
+   "desc": "Hormonas y experiencia: cortisol, tiroides, ciclos y lo que se sabe de verdad, más allá de los mitos.",
+   "articulo": "psicoendocrinologia"
+  },
+  {
+   "id": "psicologia-del-sueno",
+   "nombre": "Psicología del sueño",
+   "area": "salud",
+   "estado": "consolidado",
+   "desc": "Dormir, soñar y descansar: ritmos, emociones y la terapia cognitivo-conductual para el insomnio.",
+   "articulo": "psicologia-del-sueno"
+  },
+  {
+   "id": "psicooncologia",
+   "nombre": "Psicooncología",
+   "area": "salud",
+   "estado": "consolidado",
+   "desc": "Acompañar a personas con cáncer y a sus familias, desde el diagnóstico hasta los cuidados paliativos.",
+   "articulo": "psicooncologia"
+  },
+  {
+   "id": "dolor-cronico-y-psicologia",
+   "nombre": "Psicología del dolor",
+   "area": "salud",
+   "estado": "consolidado",
+   "desc": "Por qué el dolor no es solo una señal del cuerpo y cómo se trabaja cuando se vuelve crónico.",
+   "articulo": "dolor-cronico-y-psicologia"
+  },
+  {
+   "id": "psicologia-perinatal",
+   "nombre": "Psicología perinatal",
+   "area": "salud",
+   "estado": "consolidado",
+   "desc": "Embarazo, parto, puerperio y los primeros vínculos.",
+   "articulo": "psicologia-perinatal"
+  },
+  {
+   "id": "psicologia-de-la-fertilidad-y-la-reproduccion",
+   "nombre": "Psicología de la fertilidad",
+   "area": "salud",
+   "estado": "consolidado",
+   "desc": "Búsqueda de embarazo, reproducción asistida, duelos y decisiones.",
+   "articulo": "psicologia-de-la-fertilidad-y-la-reproduccion"
+  },
+  {
+   "id": "sexualidad",
+   "nombre": "Sexología y psicología",
+   "area": "salud",
+   "estado": "consolidado",
+   "desc": "Deseo, placer, identidad y dificultades sexuales.",
+   "articulo": "sexualidad"
+  },
+  {
+   "id": "neuropsicologia",
+   "nombre": "Neuropsicología",
+   "area": "salud",
+   "estado": "consolidado",
+   "desc": "Cómo se relacionan el cerebro y las funciones mentales: memoria, atención, lenguaje.",
+   "articulo": "neuropsicologia"
+  },
+  {
+   "id": "psicogerontologia",
+   "nombre": "Psicogerontología",
+   "area": "salud",
+   "estado": "consolidado",
+   "desc": "Envejecer: cambios, recursos, viejismo y lo que la vejez también gana.",
+   "articulo": "psicogerontologia"
+  },
+  {
+   "id": "psicologia-de-la-rehabilitacion",
+   "nombre": "Psicología de la rehabilitación",
+   "area": "salud",
+   "estado": "consolidado",
+   "desc": "Discapacidad, lesiones y la reconstrucción de la vida después de un cambio en el cuerpo.",
+   "articulo": "psicologia-de-la-rehabilitacion"
+  },
+  {
+   "id": "psicologia-del-deporte",
+   "nombre": "Psicología del deporte",
+   "area": "salud",
+   "estado": "consolidado",
+   "desc": "Rendimiento, presión, lesiones y disfrute en la actividad física.",
+   "articulo": "psicologia-del-deporte"
+  },
+  {
+   "id": "neuroarquitectura",
+   "nombre": "Neuroarquitectura",
+   "area": "espacios",
+   "estado": "emergente",
+   "desc": "Qué pasa en el cuerpo y el cerebro cuando habitamos un espacio. Es un campo prometedor, con más hipótesis que certezas.",
+   "articulo": "neuroarquitectura"
+  },
+  {
+   "id": "psicologia-ambiental",
+   "nombre": "Psicología ambiental",
+   "area": "espacios",
+   "estado": "consolidado",
+   "desc": "La relación entre las personas y sus entornos: ruido, hacinamiento, apego al lugar, conducta proambiental.",
+   "articulo": "psicologia-ambiental"
+  },
+  {
+   "id": "diseno-biofilico",
+   "nombre": "Diseño biofílico",
+   "area": "espacios",
+   "estado": "emergente",
+   "desc": "Traer la naturaleza a los edificios: luz, plantas, vistas y materiales, y qué dice la evidencia.",
+   "articulo": "diseno-biofilico"
+  },
+  {
+   "id": "psicologia-urbana",
+   "nombre": "Psicología urbana",
+   "area": "espacios",
+   "estado": "consolidado",
+   "desc": "Vivir en la ciudad: anonimato, sobrecarga, encuentro, soledad y salud mental.",
+   "articulo": "psicologia-urbana"
+  },
+  {
+   "id": "psicogeografia",
+   "nombre": "Psicogeografía",
+   "area": "espacios",
+   "estado": "debate",
+   "desc": "Una práctica artística y política nacida con los situacionistas: caminar la ciudad para sentir cómo nos afecta.",
+   "articulo": "psicogeografia"
+  },
+  {
+   "id": "psiconutricion",
+   "nombre": "Psiconutrición",
+   "area": "alimentacion",
+   "estado": "emergente",
+   "desc": "El trabajo conjunto entre psicología y nutrición: emociones, hábitos y relación con la comida.",
+   "articulo": "psiconutricion"
+  },
+  {
+   "id": "neurogastronomia",
+   "nombre": "Neurogastronomía",
+   "area": "alimentacion",
+   "estado": "emergente",
+   "desc": "Cómo construye el cerebro el sabor: olfato, vista, sonido, memoria y expectativas en cada bocado.",
+   "articulo": "neurogastronomia"
+  },
+  {
+   "id": "alimentacion-intuitiva-y-comer-consciente",
+   "nombre": "Alimentación intuitiva y comer consciente",
+   "area": "alimentacion",
+   "estado": "emergente",
+   "desc": "Volver a escuchar el hambre y la saciedad, sin dietas, y lo que se sabe de su eficacia.",
+   "articulo": "alimentacion-intuitiva-y-comer-consciente"
+  },
+  {
+   "id": "trastornos-de-la-conducta-alimentaria",
+   "nombre": "Trastornos de la conducta alimentaria",
+   "area": "alimentacion",
+   "estado": "consolidado",
+   "desc": "Anorexia, bulimia, atracones: qué son y cómo se tratan.",
+   "articulo": "trastornos-de-la-conducta-alimentaria"
+  },
+  {
+   "id": "pantallas-y-redes-sociales",
+   "nombre": "Pantallas y redes sociales",
+   "area": "tecnologia",
+   "estado": "debate",
+   "desc": "Qué sabemos y qué no sobre el efecto de las redes en el ánimo, la atención y los vínculos.",
+   "articulo": "pantallas-y-redes-sociales"
+  },
+  {
+   "id": "ciberpsicologia",
+   "nombre": "Ciberpsicología",
+   "area": "tecnologia",
+   "estado": "emergente",
+   "desc": "Cómo pensamos, sentimos y nos vinculamos en entornos digitales: identidad en línea, desinhibición, ciberacoso.",
+   "articulo": "ciberpsicologia"
+  },
+  {
+   "id": "psicologia-ux-e-interaccion-humano-computadora",
+   "nombre": "Psicología UX e interacción humano-computadora",
+   "area": "tecnologia",
+   "estado": "consolidado",
+   "desc": "La psicología detrás del diseño de interfaces: atención, carga mental, errores y patrones oscuros.",
+   "articulo": "psicologia-ux-e-interaccion-humano-computadora"
+  },
+  {
+   "id": "psicologia-de-la-inteligencia-artificial",
+   "nombre": "Psicología e inteligencia artificial",
+   "area": "tecnologia",
+   "estado": "emergente",
+   "desc": "Qué pasa cuando conversamos con máquinas: confianza, apego, sesgos y límites de los chatbots en salud mental.",
+   "articulo": "psicologia-de-la-inteligencia-artificial"
+  },
+  {
+   "id": "neurociencia-computacional",
+   "nombre": "Neurociencia computacional",
+   "area": "tecnologia",
+   "estado": "consolidado",
+   "desc": "Modelos matemáticos de la mente y el cerebro: de las redes neuronales al cerebro que predice.",
+   "articulo": "neurociencia-computacional"
+  },
+  {
+   "id": "psicologia-de-los-videojuegos",
+   "nombre": "Psicología de los videojuegos",
+   "area": "tecnologia",
+   "estado": "emergente",
+   "desc": "Por qué jugamos, qué efectos tienen los juegos y cuándo el juego deja de ser juego.",
+   "articulo": "psicologia-de-los-videojuegos"
+  },
+  {
+   "id": "realidad-virtual-en-psicoterapia",
+   "nombre": "Realidad virtual en psicoterapia",
+   "area": "tecnologia",
+   "estado": "emergente",
+   "desc": "Exposición a fobias, dolor y entrenamiento de habilidades en mundos simulados.",
+   "articulo": "realidad-virtual-en-psicoterapia"
+  },
+  {
+   "id": "neuroergonomia",
+   "nombre": "Neuroergonomía",
+   "area": "tecnologia",
+   "estado": "emergente",
+   "desc": "El cerebro en el trabajo con máquinas: carga mental, fatiga y atención en pilotos, cirujanos o conductores.",
+   "articulo": "neuroergonomia"
+  },
+  {
+   "id": "kurt-lewin-y-la-psicologia-social",
+   "nombre": "Psicología social",
+   "area": "sociales",
+   "estado": "consolidado",
+   "desc": "Cómo nos influyen los demás: grupos, normas, prejuicios, liderazgo.",
+   "articulo": "kurt-lewin-y-la-psicologia-social"
+  },
+  {
+   "id": "maritza-montero-y-la-psicologia-comunitaria",
+   "nombre": "Psicología comunitaria",
+   "area": "sociales",
+   "estado": "consolidado",
+   "desc": "Trabajar con las comunidades y no solo para ellas: participación, fortalecimiento y transformación.",
+   "articulo": "maritza-montero-y-la-psicologia-comunitaria"
+  },
+  {
+   "id": "sociologia-clinica-y-psicosociologia",
+   "nombre": "Sociología clínica y psicosociología",
+   "area": "sociales",
+   "estado": "consolidado",
+   "desc": "Cómo se cruzan la historia social y la historia personal: clase, trabajo, vergüenza, trayectorias.",
+   "articulo": "sociologia-clinica-y-psicosociologia"
+  },
+  {
+   "id": "psicologia-politica",
+   "nombre": "Psicología política",
+   "area": "sociales",
+   "estado": "consolidado",
+   "desc": "Polarización, liderazgo, propaganda, ideología y participación ciudadana.",
+   "articulo": "psicologia-politica"
+  },
+  {
+   "id": "psicologia-economica-y-economia-conductual",
+   "nombre": "Psicología económica y economía conductual",
+   "area": "sociales",
+   "estado": "consolidado",
+   "desc": "Por qué no decidimos como dicen los manuales de economía: sesgos, dinero, consumo y empujoncitos.",
+   "articulo": "psicologia-economica-y-economia-conductual"
+  },
+  {
+   "id": "psicologia-forense-y-juridica",
+   "nombre": "Psicología jurídica y forense",
+   "area": "sociales",
+   "estado": "consolidado",
+   "desc": "La psicología en los tribunales: peritajes, testimonios, víctimas y justicia.",
+   "articulo": "psicologia-forense-y-juridica"
+  },
+  {
+   "id": "psicologia-criminologica",
+   "nombre": "Psicología criminológica",
+   "area": "sociales",
+   "estado": "consolidado",
+   "desc": "Qué se sabe sobre el delito, la violencia y la reinserción, más allá de los mitos del cine.",
+   "articulo": "psicologia-criminologica"
+  },
+  {
+   "id": "psicologia-del-trabajo-y-las-organizaciones",
+   "nombre": "Psicología del trabajo y las organizaciones",
+   "area": "sociales",
+   "estado": "consolidado",
+   "desc": "Trabajo, sentido, liderazgo, clima laboral, burnout y riesgos psicosociales.",
+   "articulo": "psicologia-del-trabajo-y-las-organizaciones"
+  },
+  {
+   "id": "psicologia-educacional",
+   "nombre": "Psicología educacional",
+   "area": "sociales",
+   "estado": "consolidado",
+   "desc": "Cómo se aprende y cómo se enseña: desarrollo, motivación, dificultades e inclusión.",
+   "articulo": "psicologia-educacional"
+  },
+  {
+   "id": "etnopsiquiatria-y-psicologia-transcultural",
+   "nombre": "Psicología intercultural",
+   "area": "sociales",
+   "estado": "consolidado",
+   "desc": "La cultura en el sufrimiento y en la cura: migración, diversidad y psicología fuera de Occidente.",
+   "articulo": "etnopsiquiatria-y-psicologia-transcultural"
+  },
+  {
+   "id": "psicologia-de-la-religion",
+   "nombre": "Psicología de la religión",
+   "area": "sociales",
+   "estado": "consolidado",
+   "desc": "Creencia, experiencia religiosa, ritual y espiritualidad, estudiadas sin juzgar su verdad.",
+   "articulo": "psicologia-de-la-religion"
+  },
+  {
+   "id": "arteterapia",
+   "nombre": "Arteterapia",
+   "area": "arte",
+   "estado": "consolidado",
+   "desc": "Pintar, dibujar o modelar como forma de elaborar lo que cuesta poner en palabras.",
+   "articulo": "arteterapia"
+  },
+  {
+   "id": "musicoterapia",
+   "nombre": "Musicoterapia",
+   "area": "arte",
+   "estado": "consolidado",
+   "desc": "La música como herramienta terapéutica, de la neonatología a las demencias.",
+   "articulo": "musicoterapia"
+  },
+  {
+   "id": "psicologia-de-la-musica",
+   "nombre": "Psicología de la música",
+   "area": "arte",
+   "estado": "consolidado",
+   "desc": "Por qué la música nos emociona, nos hace mover y nos trae recuerdos.",
+   "articulo": "psicologia-de-la-musica"
+  },
+  {
+   "id": "danza-movimiento-terapia",
+   "nombre": "Danza movimiento terapia",
+   "area": "arte",
+   "estado": "consolidado",
+   "desc": "El cuerpo en movimiento como camino de expresión y de cambio.",
+   "articulo": "danza-movimiento-terapia"
+  },
+  {
+   "id": "psicodrama",
+   "nombre": "Psicodrama",
+   "area": "arte",
+   "estado": "consolidado",
+   "desc": "Poner en escena la propia vida: el método de Moreno.",
+   "articulo": "psicodrama"
+  },
+  {
+   "id": "dramaterapia",
+   "nombre": "Dramaterapia",
+   "area": "arte",
+   "estado": "consolidado",
+   "desc": "Teatro, personajes y juego dramático con fines terapéuticos.",
+   "articulo": "dramaterapia"
+  },
+  {
+   "id": "neuroestetica",
+   "nombre": "Neuroestética",
+   "area": "arte",
+   "estado": "emergente",
+   "desc": "Qué pasa en el cerebro ante la belleza y el arte, y por qué conviene no reducir el arte al cerebro.",
+   "articulo": "neuroestetica"
+  },
+  {
+   "id": "psicologia-de-la-creatividad",
+   "nombre": "Psicología de la creatividad",
+   "area": "arte",
+   "estado": "consolidado",
+   "desc": "De dónde salen las ideas nuevas, cómo se cultivan y qué mitos conviene dejar atrás.",
+   "articulo": "psicologia-de-la-creatividad"
+  },
+  {
+   "id": "biblioterapia",
+   "nombre": "Biblioterapia",
+   "area": "arte",
+   "estado": "emergente",
+   "desc": "Leer para entenderse y para sanar: libros de autoayuda guiada y lectura literaria compartida.",
+   "articulo": "biblioterapia"
+  },
+  {
+   "id": "psicologia-de-la-naturaleza",
+   "nombre": "Psicología de la naturaleza",
+   "area": "naturaleza",
+   "estado": "consolidado",
+   "desc": "Por qué estar en contacto con la naturaleza nos hace bien, según la investigación.",
+   "articulo": "psicologia-de-la-naturaleza"
+  },
+  {
+   "id": "ecopsicologia",
+   "nombre": "Ecopsicología",
+   "area": "naturaleza",
+   "estado": "debate",
+   "desc": "Un movimiento que piensa la salud psíquica unida a la de la tierra. Combina investigación, filosofía y activismo.",
+   "articulo": "ecopsicologia"
+  },
+  {
+   "id": "shinrin-yoku",
+   "nombre": "Baños de bosque",
+   "area": "naturaleza",
+   "estado": "emergente",
+   "desc": "La práctica japonesa de caminar entre árboles con los sentidos abiertos.",
+   "articulo": "shinrin-yoku"
+  },
+  {
+   "id": "terapias-asistidas-con-animales",
+   "nombre": "Terapias asistidas con animales",
+   "area": "naturaleza",
+   "estado": "emergente",
+   "desc": "Perros, caballos y otros animales en tratamientos y escuelas: beneficios, límites y bienestar animal.",
+   "articulo": "terapias-asistidas-con-animales"
+  },
+  {
+   "id": "terapia-horticola",
+   "nombre": "Terapia hortícola",
+   "area": "naturaleza",
+   "estado": "emergente",
+   "desc": "Huertas y jardines como espacio terapéutico y comunitario.",
+   "articulo": "terapia-horticola"
+  },
+  {
+   "id": "psicologia-del-cambio-climatico",
+   "nombre": "Psicología del cambio climático",
+   "area": "naturaleza",
+   "estado": "consolidado",
+   "desc": "Ecoansiedad, negación, conducta proambiental y cómo actuar sin paralizarse.",
+   "articulo": "psicologia-del-cambio-climatico"
+  },
+  {
+   "id": "duelo-ecologico",
+   "nombre": "Duelo ecológico",
+   "area": "naturaleza",
+   "estado": "emergente",
+   "desc": "La tristeza por la pérdida de paisajes, especies y futuros.",
+   "articulo": "duelo-ecologico"
+  },
+  {
+   "id": "filosofia-de-la-mente",
+   "nombre": "Filosofía de la mente",
+   "area": "humanidades",
+   "estado": "consolidado",
+   "desc": "Qué es la mente, cómo se relaciona con el cuerpo y si una máquina podría tenerla.",
+   "articulo": "filosofia-de-la-mente"
+  },
+  {
+   "id": "fenomenologia-y-psicologia",
+   "nombre": "Fenomenología y psicología",
+   "area": "humanidades",
+   "estado": "consolidado",
+   "desc": "Describir la experiencia tal como se vive, antes de explicarla.",
+   "articulo": "fenomenologia-y-psicologia"
+  },
+  {
+   "id": "psicolinguistica",
+   "nombre": "Psicolingüística",
+   "area": "humanidades",
+   "estado": "consolidado",
+   "desc": "Cómo aprendemos, comprendemos y producimos el lenguaje, y cómo el lenguaje moldea el pensamiento.",
+   "articulo": "psicolinguistica"
+  },
+  {
+   "id": "psicologia-y-antropologia",
+   "nombre": "Psicología y antropología",
+   "area": "humanidades",
+   "estado": "consolidado",
+   "desc": "Lo universal y lo cultural en la mente: del trabajo de campo a la psicología cultural.",
+   "articulo": "psicologia-y-antropologia"
+  },
+  {
+   "id": "psicologia-evolucionista",
+   "nombre": "Psicología evolucionista",
+   "area": "humanidades",
+   "estado": "debate",
+   "desc": "Qué heredamos de la evolución y qué límites tiene explicar la conducta por su origen.",
+   "articulo": "psicologia-evolucionista"
+  }
+ ]
+}
