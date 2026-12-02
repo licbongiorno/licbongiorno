@@ -1,7 +1,7 @@
 ---
 titulo: Psicología del color: qué dice la investigación y qué es mito
 titulo_seo: Psicología del color: investigación y mitos
-descripcion: Goethe, el efecto del rojo, el rosa Baker-Miller que no replicó, diferencias culturales y la clasificación de Berlin y Kay: qué se sabe del color y la mente.
+descripcion: Goethe, el efecto del rojo, el rosa Baker-Miller que no replicó, diferencias culturales y Berlin y Kay: qué se sabe del color y la mente.
 resumen: Se dice que el azul calma y el rojo excita. La investigación real es más modesta y más interesante. Qué se sabe del color, qué no replicó y qué cambia según la cultura.
 categoria: Psicología contemporánea
 palabras_clave: psicología del color, Goethe, teoría de los colores, efecto del rojo, Elliot, rosa Baker-Miller, Berlin y Kay, diferencias culturales, mitos de marketing

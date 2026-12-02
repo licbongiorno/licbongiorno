@@ -17,7 +17,7 @@ Una persona con parálisis completa mira una pantalla e intenta escribir con la 
 
 ## Qué estudia el campo (y qué no es)
 
-La neurotecnología reúne dispositivos que registran la actividad del sistema nervioso o la modifican: desde el electroencefalograma (EEG) hasta implantes en la corteza, la estimulación cerebral profunda o la estimulación magnética transcraneal. Los **neuroderechos** son propuestas éticas y jurídicas para que las personas conserven el control sobre su actividad mental frente a esos dispositivos. Se discuten en la [neuroética](/recursos/filosofia-de-la-mente/), el derecho y la política pública.
+La neurotecnología reúne dispositivos que registran la actividad del sistema nervioso o la modifican: desde el electroencefalograma (EEG) hasta implantes en la corteza, la estimulación cerebral profunda o la estimulación magnética transcraneal. Los **neuroderechos** son propuestas éticas y jurídicas para que las personas conserven el control sobre su actividad mental frente a esos dispositivos. Se discuten en la neuroética, el derecho y la política pública.
 
 No se trata de ciencia ficción ni de que alguien pueda hoy «leer tu mente» a distancia. Es una discusión preventiva sobre tecnologías que avanzan y sobre datos que ya se recolectan.
 
