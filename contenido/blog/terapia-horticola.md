@@ -1,7 +1,7 @@
 ---
 titulo: Terapia hortícola y huertas comunitarias: qué dice la evidencia
 titulo_seo: Terapia hortícola y huertas: qué dice la evidencia
-descripcion: Qué es la terapia hortícola, su historia desde Benjamin Rush, su papel en la rehabilitación, las huertas comunitarias y qué evidencia hay sobre la jardinería.
+descripcion: Qué es la terapia hortícola: historia desde Benjamin Rush, papel en la rehabilitación, huertas comunitarias y qué evidencia hay sobre la jardinería.
 resumen: Trabajar con plantas y tierra acompaña tratamientos y procesos de rehabilitación desde hace siglos. Qué es la terapia hortícola, en qué se diferencia de la jardinería, qué estudios hay y qué límites tiene.
 categoria: Psicología contemporánea
 palabras_clave: terapia hortícola, horticultura terapéutica, huertas comunitarias, Benjamin Rush, jardinería y salud mental, rehabilitación, estrés, naturaleza, Soga meta-análisis

@@ -1,7 +1,7 @@
 ---
 titulo: Psicología del cambio climático: ecoansiedad y por qué cuesta actuar
 titulo_seo: Psicología del cambio climático y ecoansiedad
-descripcion: Qué estudia la psicología del cambio climático: ecoansiedad sin patologizar, el estudio de Hickman (2021), distancia psicológica, los dragones de la inacción y las normas sociales.
+descripcion: Psicología del cambio climático: ecoansiedad sin patologizar, estudio de Hickman (2021), distancia psicológica, dragones de la inacción y normas sociales.
 resumen: La crisis climática también se vive en la cabeza y en el cuerpo. Qué es la ecoansiedad, por qué no es una enfermedad, qué barreras psicológicas frenan la acción y qué ayuda a sostener el compromiso sin quemarse.
 categoria: Psicología contemporánea
 palabras_clave: psicología del cambio climático, ecoansiedad, ansiedad climática, Caroline Hickman, distancia psicológica, Robert Gifford, dragones de la inacción, normas sociales, duelo ecológico

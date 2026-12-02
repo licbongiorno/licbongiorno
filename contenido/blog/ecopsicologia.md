@@ -1,7 +1,7 @@
 ---
 titulo: Ecopsicología: qué es, de dónde viene y qué evidencia tiene
 titulo_seo: Ecopsicología: qué es y qué evidencia tiene
-descripcion: Qué es la ecopsicología de Theodore Roszak, su relación con Joanna Macy y la ecología profunda, y qué investigación hay detrás del vínculo con la naturaleza.
+descripcion: Qué es la ecopsicología de Theodore Roszak, su relación con Joanna Macy y la ecología profunda, y qué investigación hay sobre el vínculo con la naturaleza.
 resumen: La ecopsicología propone que el bienestar humano y el del planeta no se pueden pensar por separado. Un recorrido por Roszak, Macy y la ecología profunda, y una distinción necesaria entre movimiento e investigación.
 categoria: Psicología contemporánea
 palabras_clave: ecopsicología, Theodore Roszak, Joanna Macy, ecología profunda, Arne Naess, inconsciente ecológico, conexión con la naturaleza, trabajo que reconecta, psicología ambiental

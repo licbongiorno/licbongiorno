@@ -1,5 +1,5 @@
 ---
-titulo: Psiconutrición: la psicología de la alimentación, sin dietas ni culpa
+titulo: Psiconutrición: la psicología de la alimentación sin dietas
 titulo_seo: Psiconutrición y psicología de la alimentación
 descripcion: Qué es la psiconutrición: hambre física y emocional, comer emocional, trabajo en equipo entre psicología y nutrición, y qué aportó Claude Fischler.
 resumen: Comer no es solo nutrirse: es hábito, cultura, vínculo y emoción. Qué estudia la psicología de la alimentación, qué se sabe del comer emocional y cuándo conviene un equipo interdisciplinario.

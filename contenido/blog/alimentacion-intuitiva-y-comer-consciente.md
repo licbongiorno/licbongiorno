@@ -1,7 +1,7 @@
 ---
 titulo: Alimentación intuitiva y comer consciente: qué dice la evidencia
 titulo_seo: Alimentación intuitiva y mindful eating: evidencia
-descripcion: Qué proponen la alimentación intuitiva de Tribole y Resch y el mindful eating de Kristeller (MB-EAT), qué muestra la investigación y cuáles son sus límites.
+descripcion: Qué proponen la alimentación intuitiva de Tribole y Resch y el mindful eating de Kristeller (MB-EAT), qué muestra la investigación y sus límites.
 resumen: Dos enfoques que invitan a escuchar las señales del cuerpo en lugar de seguir reglas externas. Cómo nacieron, qué estudios los respaldan, para quién pueden no ser adecuados y cuándo hace falta ayuda profesional.
 categoria: Psicología contemporánea
 palabras_clave: alimentación intuitiva, comer consciente, mindful eating, Evelyn Tribole, Elyse Resch, Jean Kristeller, MB-EAT, atracones, hambre y saciedad, mindfulness

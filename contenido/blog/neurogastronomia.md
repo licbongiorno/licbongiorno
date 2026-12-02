@@ -1,7 +1,7 @@
 ---
 titulo: Neurogastronomía: cómo el cerebro construye el sabor
 titulo_seo: Neurogastronomía y psicogastronomía: el sabor
-descripcion: Qué es la neurogastronomía: Gordon Shepherd, la gastrofísica de Charles Spence, el sabor multisensorial y qué muestran los estudios sobre expectativas y precio.
+descripcion: Qué es la neurogastronomía: Gordon Shepherd, la gastrofísica de Charles Spence, el sabor multisensorial y qué muestran los estudios sobre expectativas.
 resumen: El sabor no está solo en la comida: lo arma el cerebro con olfato, gusto, tacto, oído, vista y expectativas. Qué estudian la neurogastronomía y la gastrofísica, con ejemplos y sus límites.
 categoria: Psicología contemporánea
 palabras_clave: neurogastronomía, psicogastronomía, gastrofísica, Gordon Shepherd, Charles Spence, sabor, olfato retronasal, integración multisensorial, expectativas, precio del vino
