@@ -1,7 +1,7 @@
 ---
 titulo: Psicología militar: del Army Alpha al trauma de guerra
 titulo_seo: Psicología militar: historia, trauma y ética
-descripcion: Qué es la psicología militar: los tests Army Alpha y Beta, del shell shock al TEPT, veteranos de Malvinas y el debate ético por la APA y el informe Hoffman.
+descripcion: Qué es la psicología militar: tests Army Alpha y Beta, del shell shock al TEPT, veteranos de Malvinas y el debate ético por la APA y el informe Hoffman.
 resumen: La psicología militar nació con los tests de inteligencia de 1917 y siguió con el estudio del trauma de guerra. Historia, evidencia sobre estrés postraumático, la experiencia de los ex combatientes de Malvinas y los dilemas éticos de psicólogos en las fuerzas.
 categoria: Psicología contemporánea
 palabras_clave: psicología militar, Army Alpha, Army Beta, Yerkes, shell shock, TEPT, daño moral, veteranos de Malvinas, informe Hoffman, APA, ética
@@ -53,7 +53,7 @@ Desde la clínica y desde los propios testimonios se describen estrés postraum�
 
 Después de los atentados del 11 de septiembre de 2001, el gobierno de Estados Unidos puso en marcha programas de interrogatorio con técnicas que organismos internacionales y un informe del Senado de ese país (2014) calificaron como tortura o trato cruel. Hubo psicólogos que participaron en su diseño y en su aplicación.
 
-En 2005 un grupo de trabajo de la Asociación Estadounidense de Psicología (APA), conocido por sus siglas PENS, concluyó que era compatible con la ética que psicólogos asesoraran interrogatorios de seguridad nacional. Una investigación periodística y el libro de James Risen *Pay Any Price* (2014) sembraron dudas, y la APA encargó una revisión independiente al abogado David Hoffman. El **informe Hoffman** (2015) concluyó que funcionarios de la asociación habían coordinado su política de ética con el Departamento de Defensa, de un modo que protegía los intereses del programa y no los de las personas detenidas. La APA pidió disculpas y ese año su consejo votó prohibir la participación de psicólogos en interrogatorios de seguridad nacional.
+En 2005 un grupo de trabajo de la Asociación Estadounidense de Psicología (APA), conocido por sus siglas PENS, concluyó que era compatible con la ética que psicólogos asesoraran interrogatorios de seguridad nacional. Una investigación periodística y el libro de James Risen *Pay Any Price* (2014) sembraron dudas, y la APA encargó una revisión independiente al abogado David Hoffman. El **informe Hoffman** (2015) concluyó que funcionarios de la asociación habían coordinado su política de ética con el Departamento de Defensa, para no limitar el papel de los psicólogos en esos interrogatorios. La APA pidió disculpas y ese año su consejo votó prohibir la participación de psicólogos en interrogatorios de seguridad nacional.
 
 El caso dejó una pregunta de fondo: la **doble lealtad**. Un profesional que cuida de la salud de alguien y a la vez responde ante una institución que quiere información o rendimiento está en una posición donde los intereses chocan. Las normas éticas coinciden en que la tortura nunca se justifica y en que el psicólogo no debe usar su saber para dañar. Sobre ética más en general, ver [bioética y psicología](/recursos/bioetica-y-psicologia/). Y sobre la obediencia a la autoridad, [Stanley Milgram](/recursos/stanley-milgram/).
 
