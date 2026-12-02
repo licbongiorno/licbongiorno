@@ -3614,6 +3614,7 @@ def pagina_disciplinas():
 <p>No todos tienen la misma solidez. Por eso cada campo lleva un sello:</p>
 <ul class="dc-leyenda">{leyenda}</ul>
 <p>En el mapa, cada punto es un campo: los llenos ya tienen artículo y los huecos están en preparación. Tocá un área o usá los filtros para recorrerlos.</p>
+<p>Si preferís un recorrido guiado, empezá por la ruta <a href="/rutas/mente-y-cuerpo/">Mente y cuerpo</a>: siete pasos por la salud, la biología y la alimentación.</p>
 </div></div></section>
 <section class="seccion" style="padding-top:0"><div class="contenedor"><div class="dc" data-dc>
 <div class="dc-lienzo">{dc_svg()}</div>
