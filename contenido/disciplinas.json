@@ -36,6 +36,13 @@
    "corto": "Sociedad"
   },
   {
+   "id": "comunicacion",
+   "nombre": "Comunicación y medios",
+   "corto": "Medios",
+   "color": "#3F6A73",
+   "desc": "Publicidad, consumo, periodismo, persuasión y desinformación."
+  },
+  {
    "id": "arte",
    "nombre": "Arte y creatividad",
    "color": "#B4567E",
@@ -50,10 +57,17 @@
    "corto": "Naturaleza"
   },
   {
+   "id": "vida",
+   "nombre": "Biología y evolución",
+   "corto": "Biología",
+   "color": "#7A8F3C",
+   "desc": "Genes, hormonas, ritmos, fármacos y otras especies: la mente como parte de la vida."
+  },
+  {
    "id": "humanidades",
-   "nombre": "Humanidades y biología",
+   "nombre": "Humanidades",
    "color": "#4E8A8A",
-   "desc": "Filosofía, lenguaje, antropología y evolución: preguntas de fondo sobre la mente.",
+   "desc": "Filosofía, lenguaje, antropología, historia y ética: preguntas de fondo sobre la mente.",
    "corto": "Humanidades"
   }
  ],
@@ -573,10 +587,274 @@
   {
    "id": "psicologia-evolucionista",
    "nombre": "Psicología evolucionista",
-   "area": "humanidades",
+   "area": "vida",
    "estado": "debate",
    "desc": "Qué heredamos de la evolución y qué límites tiene explicar la conducta por su origen.",
    "articulo": "psicologia-evolucionista"
+  },
+  {
+   "id": "psicobiologia",
+   "nombre": "Psicobiología",
+   "area": "vida",
+   "estado": "consolidado",
+   "desc": "Las bases biológicas de la conducta y la experiencia: neuronas, hormonas, genes y evolución.",
+   "articulo": "psicobiologia"
+  },
+  {
+   "id": "etologia-y-psicologia-comparada",
+   "nombre": "Etología y psicología comparada",
+   "area": "vida",
+   "estado": "consolidado",
+   "desc": "Qué aprendemos de la mente estudiando a otros animales: apego, juego, comunicación, cultura animal.",
+   "articulo": "etologia-y-psicologia-comparada"
+  },
+  {
+   "id": "genetica-conductual-y-epigenetica",
+   "nombre": "Genética conductual y epigenética",
+   "area": "vida",
+   "estado": "consolidado",
+   "desc": "Cuánto pesan los genes y el ambiente, y por qué la pregunta está mal planteada. Con lo que la epigenética sí y no dice.",
+   "articulo": "genetica-conductual-y-epigenetica"
+  },
+  {
+   "id": "cronobiologia",
+   "nombre": "Cronobiología",
+   "area": "vida",
+   "estado": "consolidado",
+   "desc": "Relojes internos, cronotipos, jet lag social y su relación con el ánimo.",
+   "articulo": "cronobiologia"
+  },
+  {
+   "id": "psicofarmacologia",
+   "nombre": "Psicofarmacología",
+   "area": "vida",
+   "estado": "consolidado",
+   "desc": "Cómo actúan los psicofármacos, qué se sabe de su eficacia y por qué la medicación y la psicoterapia no compiten.",
+   "articulo": "psicofarmacologia"
+  },
+  {
+   "id": "psicologia-del-consumo-y-la-publicidad",
+   "nombre": "Psicología del consumo y la publicidad",
+   "area": "comunicacion",
+   "estado": "consolidado",
+   "desc": "Por qué compramos lo que compramos: deseo, identidad, marcas y técnicas publicitarias.",
+   "articulo": "psicologia-del-consumo-y-la-publicidad"
+  },
+  {
+   "id": "neuromarketing",
+   "nombre": "Neuromarketing",
+   "area": "comunicacion",
+   "estado": "debate",
+   "desc": "Usar mediciones del cerebro para vender: lo que puede, lo que promete de más y sus problemas éticos.",
+   "articulo": "neuromarketing"
+  },
+  {
+   "id": "psicologia-de-los-medios-y-el-periodismo",
+   "nombre": "Psicología de los medios y el periodismo",
+   "area": "comunicacion",
+   "estado": "consolidado",
+   "desc": "Cómo nos afectan las noticias y cómo cubrir con cuidado el suicidio, la violencia y las catástrofes.",
+   "articulo": "psicologia-de-los-medios-y-el-periodismo"
+  },
+  {
+   "id": "psicologia-de-la-persuasion-y-la-desinformacion",
+   "nombre": "Persuasión y desinformación",
+   "area": "comunicacion",
+   "estado": "consolidado",
+   "desc": "Por qué creemos noticias falsas y teorías conspirativas, y qué ayuda a resistirlas.",
+   "articulo": "psicologia-de-la-persuasion-y-la-desinformacion"
+  },
+  {
+   "id": "psicologia-de-emergencias-y-desastres",
+   "nombre": "Psicología de emergencias y desastres",
+   "area": "salud",
+   "estado": "consolidado",
+   "desc": "Qué hacer y qué no después de una catástrofe: primeros auxilios psicológicos y recuperación comunitaria.",
+   "articulo": "psicologia-de-emergencias-y-desastres"
+  },
+  {
+   "id": "psicologia-hospitalaria-y-pediatrica",
+   "nombre": "Psicología hospitalaria y pediátrica",
+   "area": "salud",
+   "estado": "consolidado",
+   "desc": "Acompañar internaciones, cirugías y enfermedades en chicos, familias y equipos de salud.",
+   "articulo": "psicologia-hospitalaria-y-pediatrica"
+  },
+  {
+   "id": "psicologia-odontologica",
+   "nombre": "Psicología odontológica",
+   "area": "salud",
+   "estado": "emergente",
+   "desc": "El miedo al dentista, el bruxismo y cómo la psicología ayuda en la consulta odontológica.",
+   "articulo": "psicologia-odontologica"
+  },
+  {
+   "id": "psicologia-del-color",
+   "nombre": "Psicología del color",
+   "area": "espacios",
+   "estado": "debate",
+   "desc": "Qué se sabe de verdad sobre colores y emociones, y cuánto es marketing o cultura.",
+   "articulo": "psicologia-del-color"
+  },
+  {
+   "id": "psicologia-del-transito",
+   "nombre": "Psicología del tránsito",
+   "area": "espacios",
+   "estado": "consolidado",
+   "desc": "Conducta al volante, distracciones, enojo vial, percepción del riesgo y seguridad vial.",
+   "articulo": "psicologia-del-transito"
+  },
+  {
+   "id": "psicologia-del-turismo-y-los-viajes",
+   "nombre": "Psicología del turismo y los viajes",
+   "area": "espacios",
+   "estado": "emergente",
+   "desc": "Por qué viajamos, qué nos pasa lejos de casa y el regreso.",
+   "articulo": "psicologia-del-turismo-y-los-viajes"
+  },
+  {
+   "id": "cocina-terapeutica",
+   "nombre": "Cocina terapéutica",
+   "area": "alimentacion",
+   "estado": "emergente",
+   "desc": "Cocinar como espacio de cuidado, rehabilitación y encuentro, y lo que dice la evidencia.",
+   "articulo": "cocina-terapeutica"
+  },
+  {
+   "id": "selectividad-alimentaria-y-neofobia",
+   "nombre": "Selectividad alimentaria y neofobia",
+   "area": "alimentacion",
+   "estado": "consolidado",
+   "desc": "Chicos y adultos que comen muy pocos alimentos: de la etapa esperable al TERIA.",
+   "articulo": "selectividad-alimentaria-y-neofobia"
+  },
+  {
+   "id": "neurotecnologia-y-neuroderechos",
+   "nombre": "Neurotecnología y neuroderechos",
+   "area": "tecnologia",
+   "estado": "emergente",
+   "desc": "Leer y estimular el cerebro con máquinas: posibilidades reales y la protección de la privacidad mental.",
+   "articulo": "neurotecnologia-y-neuroderechos"
+  },
+  {
+   "id": "apps-de-salud-mental-y-telepsicologia",
+   "nombre": "Apps de salud mental y telepsicología",
+   "area": "tecnologia",
+   "estado": "emergente",
+   "desc": "Terapia por videollamada, aplicaciones de bienestar y qué mirar antes de usarlas.",
+   "articulo": "apps-de-salud-mental-y-telepsicologia"
+  },
+  {
+   "id": "psicologia-de-la-ciberseguridad",
+   "nombre": "Psicología de la ciberseguridad",
+   "area": "tecnologia",
+   "estado": "emergente",
+   "desc": "Por qué caemos en estafas digitales: ingeniería social, urgencia y confianza.",
+   "articulo": "psicologia-de-la-ciberseguridad"
+  },
+  {
+   "id": "duelo-migratorio",
+   "nombre": "Psicología de la migración",
+   "area": "sociales",
+   "estado": "consolidado",
+   "desc": "Migrar, duelar lo dejado y construir pertenencia en otro lugar.",
+   "articulo": "duelo-migratorio"
+  },
+  {
+   "id": "diversidad-sexual-e-identidad-de-genero",
+   "nombre": "Psicología del género y la diversidad",
+   "area": "sociales",
+   "estado": "consolidado",
+   "desc": "Identidades, orientaciones y el impacto del estigma en la salud mental.",
+   "articulo": "diversidad-sexual-e-identidad-de-genero"
+  },
+  {
+   "id": "psicologia-de-la-paz-y-los-conflictos",
+   "nombre": "Psicología de la paz y los conflictos",
+   "area": "sociales",
+   "estado": "consolidado",
+   "desc": "Cómo se escalan y se desactivan los conflictos, reconciliación y memoria.",
+   "articulo": "psicologia-de-la-paz-y-los-conflictos"
+  },
+  {
+   "id": "psicologia-del-humor",
+   "nombre": "Psicología del humor",
+   "area": "arte",
+   "estado": "consolidado",
+   "desc": "Por qué nos reímos, para qué sirve el humor y cuándo lastima.",
+   "articulo": "psicologia-del-humor"
+  },
+  {
+   "id": "cine-y-psicologia",
+   "nombre": "Cine y psicología",
+   "area": "arte",
+   "estado": "consolidado",
+   "desc": "Lo que el cine hace con nuestra mente, la cineterapia y cómo el cine retrata la salud mental.",
+   "articulo": "cine-y-psicologia"
+  },
+  {
+   "id": "literatura-y-psicologia",
+   "nombre": "Literatura y psicología",
+   "area": "arte",
+   "estado": "consolidado",
+   "desc": "Leer ficción, empatía y teoría de la mente, y los escritores que pensaron la psique.",
+   "articulo": "literatura-y-psicologia"
+  },
+  {
+   "id": "fotografia-terapeutica",
+   "nombre": "Fotografía terapéutica",
+   "area": "arte",
+   "estado": "emergente",
+   "desc": "Usar fotos propias y ajenas para pensar la identidad, la memoria y los vínculos.",
+   "articulo": "fotografia-terapeutica"
+  },
+  {
+   "id": "psicologia-del-juego",
+   "nombre": "Psicología del juego",
+   "area": "arte",
+   "estado": "consolidado",
+   "desc": "Jugar en la infancia y en la adultez: Winnicott, Huizinga, juego libre y juego terapéutico.",
+   "articulo": "psicologia-del-juego"
+  },
+  {
+   "id": "psicologia-de-la-conservacion",
+   "nombre": "Psicología de la conservación",
+   "area": "naturaleza",
+   "estado": "emergente",
+   "desc": "Cómo lograr que las personas cuiden especies y ecosistemas.",
+   "articulo": "psicologia-de-la-conservacion"
+  },
+  {
+   "id": "paisaje-sonoro-y-silencio",
+   "nombre": "Paisaje sonoro y silencio",
+   "area": "naturaleza",
+   "estado": "emergente",
+   "desc": "Ruido, sonidos naturales, silencio y su efecto en el cuerpo y la mente.",
+   "articulo": "paisaje-sonoro-y-silencio"
+  },
+  {
+   "id": "tecnicas-psicometricas",
+   "nombre": "Psicometría",
+   "area": "humanidades",
+   "estado": "consolidado",
+   "desc": "La matemática de medir la mente: tests, confiabilidad, validez y sus límites.",
+   "articulo": "tecnicas-psicometricas"
+  },
+  {
+   "id": "psicohistoria",
+   "nombre": "Psicohistoria",
+   "area": "humanidades",
+   "estado": "debate",
+   "desc": "Aplicar la psicología a personajes y procesos históricos: aportes y riesgos.",
+   "articulo": "psicohistoria"
+  },
+  {
+   "id": "bioetica-y-psicologia",
+   "nombre": "Bioética y psicología",
+   "area": "humanidades",
+   "estado": "consolidado",
+   "desc": "Consentimiento, confidencialidad, autonomía y dilemas en la práctica psicológica.",
+   "articulo": "bioetica-y-psicologia"
   }
  ]
 }

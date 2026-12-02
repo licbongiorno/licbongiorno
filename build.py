@@ -3516,11 +3516,12 @@ def dc_svg():
     out = ""
     for i, a in enumerate(areas):
         t = -math.pi / 2 + 2 * math.pi * i / n
-        x, y = 160 * math.cos(t), 140 * math.sin(t)
+        x, y = 165 * math.cos(t), 145 * math.sin(t)
         campos = [c for c in DISC["campos"] if c["area"] == a["id"]]
         puntos = ""
         for j, c in enumerate(campos):
-            u = t + (j - (len(campos) - 1) / 2) * .075
+            paso = min(.075, 2 * math.pi / n * .8 / max(len(campos) - 1, 1))
+            u = t + (j - (len(campos) - 1) / 2) * paso
             px, py = 250 * math.cos(u), 228 * math.sin(u)
             puntos += f'<circle class="dc-punto{"" if _dc_existe(c["articulo"]) else " dc-punto--prox"}" cx="{px:.1f}" cy="{py:.1f}" r="4"><title>{esc(c["nombre"])}</title></circle>'
         out += (f'<g class="dc-area" data-dc-area-svg="{a["id"]}" tabindex="0" role="button" aria-pressed="false" aria-label="{esc(a["nombre"])}: {len(campos)} campos" style="--c:{a["color"]}">'
