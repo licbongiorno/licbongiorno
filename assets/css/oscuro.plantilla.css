@@ -80,3 +80,5 @@ TEMA .urgencia--principal .urgencia__icono { background: rgba(240,164,107,.14); 
 TEMA .volver-arriba { background: var(--arena); }
 TEMA .conversor select { border-color: rgba(236,230,220,.24); }
 TEMA .cz, TEMA .cz-mini { --cz-t0: #4A3F36; --cz-t1: #41372F; --cz-t2: #362E28; --cz-surco: #1F1A16; --cz-surco2: #2A231E; --cz-blanca: #5A4E44; --cz-nucleo: #5C4D41; --cz-cereb: #463B32; --cz-liquido: #34424A; --cz-borde: #8C7A6A; }
+TEMA .ilus:not(.ilus--oscura) .ilus__svg, TEMA .articulo-tarjeta__img img, TEMA .dc-tarjeta__img { filter: brightness(.86) saturate(.92); }
+TEMA .portada__ilus .ilus__svg { box-shadow: none; }

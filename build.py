@@ -286,6 +286,7 @@ def figura_html(nombre):
 MAPA = json.loads((RAIZ / "contenido/mapa_autores.json").read_text(encoding="utf-8")) if (RAIZ / "contenido/mapa_autores.json").exists() else None
 MAPA_RUTA = "/recursos/mapa-de-la-psicologia/"
 import voces_sitio  # noqa: E402  «Voces que nos habitan»
+import ilustraciones as IL  # noqa: E402  sistema visual: una ilustración propia por artículo
 VOCES = voces_sitio.cargar(MAPA)
 
 
@@ -2397,7 +2398,7 @@ def leer_mas(slugs):
     arts = [a for s_ in slugs for a in ARTICULOS if a["archivo"][:-3] == s_ and (a["publicado"] or BORRADORES)]
     if not arts:
         return ""
-    items = "".join(f'''<article class="articulo-tarjeta">
+    items = "".join(f'''<article class="articulo-tarjeta">{miniatura(a)}
   <a class="articulo-tarjeta__cat" href="{ruta_categoria(a["categoria"])}">{esc(a["categoria"])}</a>
   <h3><a href="{a["ruta"]}">{esc(a["titulo"])}</a></h3>
   <p>{esc(a["resumen"])}</p>
@@ -2484,7 +2485,7 @@ def articulos_lista(publicados_solo=False, limite=None, categoria=None):
         vt = f' style="view-transition-name: t-{a["archivo"][:-3]}"' if enlace else ""
         estado = "" if a["publicado"] else '<span class="articulo-tarjeta__estado">En preparación</span>'
         texto = esc(re.sub(r"\s+", " ", (a["titulo"] + " " + a["resumen"] + " " + a.get("palabras_clave", "")).lower()))
-        out.append(f'''<article class="articulo-tarjeta revelar" data-terr="{" ".join(a.get("territorios", []))}" data-saber="{saber_de(a)}" data-texto="{texto}">
+        out.append(f'''<article class="articulo-tarjeta revelar" data-terr="{" ".join(a.get("territorios", []))}" data-saber="{saber_de(a)}" data-texto="{texto}">{miniatura(a)}
   <a class="articulo-tarjeta__cat" href="{ruta_categoria(a["categoria"])}">{esc(a["categoria"])}</a>{sello_saber(a)}
   <h3{vt}>{titulo}</h3>
   <p>{esc(a["resumen"])}</p>
@@ -2751,6 +2752,40 @@ def leer_articulos():
 
 
 ARTICULOS = leer_articulos()
+IL.asignar(ARTICULOS)
+
+
+# --------------------------------------------------------------------------- ilustraciones (ver ilustraciones.py y docs/08-SISTEMA-VISUAL.md)
+def miniatura(a):
+    """Miniatura 3:2 para tarjetas. Decorativa (alt vacío): el título de la tarjeta ya nombra el artículo."""
+    slug = a["archivo"][:-3]
+    if not IL.perfil(slug):
+        return ""
+    return (f'<div class="articulo-tarjeta__img" aria-hidden="true"><img src="/assets/img/ilus/{slug}.svg" alt="" '
+            f'width="600" height="400" loading="lazy" decoding="async"></div>')
+
+
+def figura_ilus(p, svg_inline, clase="ilus--portada"):
+    nombre, nota = IL.leyenda(p)
+    disc = f' · {esc(p["disciplina"])}' if p.get("disciplina") else ""
+    return (f'<figure class="ilus {clase}{" ilus--oscura" if p["oscuro"] else ""}">{svg_inline}'
+            f'<figcaption class="ilus__tipo"><strong>{nombre}</strong>{disc}<span> · {nota}</span></figcaption></figure>')
+
+
+def portada_ilus(a):
+    slug = a["archivo"][:-3]
+    p = IL.perfil(slug)
+    return figura_ilus(p, IL.svg(slug, "portada", inline=True)) if p else ""
+
+
+def ilus_internas(html_):
+    """Código corto {{ilustracion:motivo}} o {{ilustracion:motivo|disciplina}} → figura cuadrada interna."""
+    def sub(m):
+        if m.group(1) not in IL.MOTIVOS:
+            return m.group(0)
+        p, svg_ = IL.svg_motivo(m.group(0), m.group(1), m.group(2) or "psicologia")
+        return figura_ilus(p, svg_, "ilus--interna")
+    return re.sub(r"<p>\{\{ilustracion:(\w+)(?:\|(\w+))?\}\}</p>", sub, html_)
 
 
 # --------------------------------------------------------------------------- territorios y mandala (/explorar/)
@@ -2891,7 +2926,7 @@ def pagina_territorio(t, nombres):
     otros = "".join(f'<li><a href="/explorar/{o["id"]}/">{esc(o["nombre"])}</a></li>' for o in TERRITORIOS if o["id"] != t["id"])
     tarjetas = []
     for a in arts:
-        tarjetas.append(f'<article class="articulo-tarjeta revelar" data-cat="{esc(a["categoria"])}"><a class="articulo-tarjeta__cat" href="{ruta_categoria(a["categoria"])}">{esc(a["categoria"])}</a>'
+        tarjetas.append(f'<article class="articulo-tarjeta revelar" data-cat="{esc(a["categoria"])}">{miniatura(a)}<a class="articulo-tarjeta__cat" href="{ruta_categoria(a["categoria"])}">{esc(a["categoria"])}</a>'
                         f'<h3><a href="{a["ruta"]}">{esc(a["titulo"])}</a></h3><p>{esc(a["resumen"])}</p></article>')
     return f'''<section class="seccion" style="padding-top:0"><div class="contenedor contenedor--texto">
 <div class="prosa"><p>{inline_md(t["desc"])}</p></div>
@@ -3539,7 +3574,10 @@ def _dc_tarjeta(c, area):
     cr = _dc_cruces(c["id"])
     enlaces = ", ".join(f'<a href="/recursos/{x["articulo"]}/">{esc(x["nombre"])}</a>' for x in cr[:3])
     cr_html = f'<p class="dc-tarjeta__cruces">Se cruza con: {enlaces}</p>' if cr else ""
+    img = (f'<img class="dc-tarjeta__img" src="/assets/img/ilus/{c["articulo"]}.svg" alt="" width="600" height="400" loading="lazy" decoding="async">'
+           if existe and IL.perfil(c["articulo"]) else "")
     return (f'<article class="dc-tarjeta{"" if existe else " dc-tarjeta--prox"}" data-dc-area="{c["area"]}" data-dc-estado="{c["estado"]}" data-dc-texto="{esc((c["nombre"] + " " + c["desc"] + " " + area["nombre"]).lower())}" style="--c:{area["color"]}">'
+            f'{img}'
             f'<p class="dc-tarjeta__area">{esc(area["nombre"])}</p><h3>{titulo}</h3><p>{esc(c["desc"])}</p>{cr_html}'
             f'<p class="dc-tarjeta__pie"><span class="dc-estado dc-estado--{c["estado"]}" title="{esc(ayuda)}">{nom}</span>'
             f'{"" if existe else "<span class=dc-prox>Próximamente</span>"}</p></article>')
@@ -3914,7 +3952,7 @@ def bloque_consulta(a):
 def render_articulo(a):
     migas = [("Recursos", "/recursos/"), (a["categoria"], ruta_categoria(a["categoria"])), (a["titulo"], a["ruta"])]
     md_sin_faq, faq_items = extraer_faq(a["md"])
-    html_md = markdown(md_sin_faq)
+    html_md = ilus_internas(markdown(md_sin_faq))
     corte = html_md.find('<h2 id="para-seguir-leyendo">')
     cuerpo_md = enlazar_glosario(html_md) if corte < 0 else enlazar_glosario(html_md[:corte]) + html_md[corte:]
     caja_mapa = bloque_mapa(a["archivo"][:-3])
@@ -3948,8 +3986,7 @@ def render_articulo(a):
         'No está indexado en buscadores.</p>')
     cuerpo = f'''<div class="progreso-lectura" aria-hidden="true"><span></span></div>
 <article>
-<section class="portada">
-  <div class="portada__deco">{DECO_ENSO}</div>
+<section class="portada portada--ilustrada">
   <div class="contenedor--texto">
     {migas_html(migas)}
     <p class="antetitulo"><a href="{ruta_categoria(a["categoria"])}">{esc(a["categoria"])}</a></p>
@@ -3959,6 +3996,7 @@ def render_articulo(a):
     <p class="articulo__meta"><span>Lectura de {esc(a.get("lectura", "6"))} minutos</span><span>Publicado en <time datetime="{a.get("revision", a.get("fecha", HOY))}">{esc(a.get("fecha_visible", a.get("fecha", HOY)))}</time></span>{f'<span>Revisado el <time datetime="{a["modificado"]}">{fecha_larga(a["modificado"])}</time></span>' if a["modificado"] > a.get("fecha", HOY) else ""}</p>
     <div class="escuchar" data-escuchar hidden><button type="button" class="boton boton--secundario" data-esc-play>Escuchar este artículo</button><button type="button" class="boton boton--secundario" data-esc-stop hidden>Detener</button><span class="escuchar__estado" aria-live="polite" data-esc-estado></span></div>
   </div>
+  <div class="contenedor portada__ilus">{portada_ilus(a)}</div>
 </section>
 <div class="contenedor--texto prosa prosa--articulo" style="padding-bottom:var(--sec)">
   {aviso}
@@ -3983,6 +4021,7 @@ def render_articulo(a):
     meta = {
         "titulo": a.get("titulo_seo", a["titulo"]) , "descripcion": a["descripcion"], "migas": migas,
         "noindex": not a["publicado"], "con_consultorio": False, "og": og, "faq_items": faq_items,
+        **({"og_alt": f'{a["titulo"]}. {IL.perfil(a["archivo"][:-3])["alt"]}'} if og != "og-inicio.jpg" and IL.perfil(a["archivo"][:-3]) else {}),
         "figuras": "figura-articulo" in cuerpo_md,
         "articulo": {"fecha": a.get("fecha", HOY)}, "modificado": a["modificado"],
         "schema_extra": [{
@@ -4117,6 +4156,10 @@ def construir():
     fig_pub = SALIDA / "assets/css/figuras.css"
     fig_pub.write_text(minificar_css(fig_pub.read_text(encoding="utf-8")), encoding="utf-8")
     (SALIDA / "assets/css/oscuro.plantilla.css").unlink()
+    ilus_dir = SALIDA / "assets/img/ilus"
+    ilus_dir.mkdir(parents=True, exist_ok=True)
+    for s_ilus in IL.PERFILES:
+        (ilus_dir / f"{s_ilus}.svg").write_text(IL.svg(s_ilus, "mini"), encoding="utf-8")
     # PsicoQuiz: el banco de preguntas vive en contenido/psicoquiz.json y se publica como script versionado.
     banco = json.loads((RAIZ / "contenido/psicoquiz.json").read_text(encoding="utf-8"))
     (SALIDA / "assets/js/psicoquiz-banco.js").write_text(

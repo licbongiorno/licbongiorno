@@ -1961,3 +1961,25 @@ a.lab-filtro { display: inline-flex; align-items: center; text-decoration: none;
 .dc-juego__op button.mal { background: var(--terracota-suave); border-color: var(--terracota-profunda); color: var(--tinta); }
 .dc-juego__res { margin: .8rem 0 0; }
 .dc-juego [hidden] { display: none !important; }
+
+/* ---------- Sistema visual: ilustraciones propias por artículo (ilustraciones.py · docs/08-SISTEMA-VISUAL.md) ---------- */
+.ilus { margin: 0; }
+.ilus__svg { display: block; width: 100%; height: auto; aspect-ratio: 2 / 1; border-radius: var(--r-m); background: var(--papel); }
+.ilus__tipo { margin-top: .6rem; font-size: .74rem; letter-spacing: .02em; color: var(--texto-2); line-height: 1.45; }
+.ilus__tipo strong { font-weight: 600; letter-spacing: .08em; text-transform: uppercase; font-size: .68rem; }
+.portada--ilustrada { padding-bottom: clamp(1.5rem, 1rem + 2vw, 3rem); }
+.portada__ilus { margin-top: clamp(1.75rem, 1.2rem + 2vw, 3rem); max-width: 1180px; }
+.portada__ilus .ilus__svg { box-shadow: 0 30px 60px -40px rgba(38, 36, 31, .45); }
+.ilus--interna { margin: 2.2rem auto; max-width: 480px; }
+.ilus--interna .ilus__svg { aspect-ratio: 1; }
+.articulo-tarjeta__img { margin: -2rem -2rem 1.25rem; border-radius: var(--r-m) var(--r-m) 0 0; overflow: hidden; aspect-ratio: 3 / 2; background: var(--arena, #EDE5DA); }
+.articulo-tarjeta__img img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .8s var(--ease-out); }
+.articulo-tarjeta:hover .articulo-tarjeta__img img { transform: scale(1.035); }
+.dc-tarjeta__img { display: block; width: calc(100% + 2.2rem); max-width: none; height: auto; aspect-ratio: 3 / 2; margin: -1rem -1.1rem .8rem; object-fit: cover; }
+@media (max-width: 860px) {
+  .ilus__svg { aspect-ratio: 3 / 2; border-radius: 12px; }
+  .ilus__tipo span { display: none; }
+}
+@media (prefers-reduced-motion: reduce) { .articulo-tarjeta__img img { transition: none; } }
+@media print { .portada__ilus { max-width: 70%; } .articulo-tarjeta__img { display: none; } }
+.articulo-tarjeta .saber { align-self: flex-start; }
