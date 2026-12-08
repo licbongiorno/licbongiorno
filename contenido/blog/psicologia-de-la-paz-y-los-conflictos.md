@@ -77,7 +77,7 @@ Si un conflicto o un hecho de violencia vivido marcó tu vida o la de tu familia
 
 ## Para seguir
 
-Ubicá este campo en el [mapa de la psicología](/recursos/mapa-de-la-psicologia/) y buscá los términos en el [glosario clínico](/glosario-clinico/). Para mirar áreas vecinas: [Kurt Lewin y la psicología social](/recursos/kurt-lewin-y-la-psicologia-social/) y [Stanley Milgram](/recursos/stanley-milgram/).
+Ubicá este campo en el [mapa de la psicología](/recursos/mapa-de-la-psicologia/) y buscá los términos en el [glosario clínico](/glosario-clinico/). Para mirar áreas vecinas: [Kurt Lewin y la psicología social](/recursos/kurt-lewin-y-la-psicologia-social/) y [Stanley Milgram](/recursos/stanley-milgram/). Para llevar estas ideas a la convivencia cotidiana, [cultura de paz](/recursos/cultura-de-paz/) y el [laboratorio de cultura de paz](/laboratorio-de-cultura-de-paz/).
 
 ## Preguntas frecuentes
 

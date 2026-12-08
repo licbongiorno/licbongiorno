@@ -1,0 +1,173 @@
+<!--{
+  "ruta": "/laboratorio-calma-en-la-tormenta/",
+  "titulo": "Calma en la tormenta: dar paz a otros cuando estás mal",
+  "descripcion": "Ejercicios para acompañar a alguien en crisis aunque estés en tu propia tormenta: regularte primero, contener, frases que calman y cuidarte después.",
+  "prioridad": 0.6,
+  "migas": [["Recursos", "/recursos/"], ["Laboratorios", "/laboratorios/"], ["Paz interior", "/laboratorio-de-paz-interior/"], ["Calma en la tormenta", "/laboratorio-calma-en-la-tormenta/"]],
+  "antetitulo": "Laboratorio de paz · Acompañar",
+  "h1": "Calma en la tormenta: <em>dar paz aunque estés mal</em>",
+  "bajada": "No hace falta estar en paz para ofrecer un poco de paz. Ejercicios para regularte, acompañar a alguien en su desborde y cuidarte después, sin romperte en el intento.",
+  "respuesta": "El laboratorio calma en la tormenta propone ejercicios para acompañar a otra persona en crisis aun estando mal: un chequeo de cómo estás antes de acompañar; regularte primero con una exhalación larga y el contacto con el suelo; reconocer qué frases calman y cuáles agitan; preparar un plan basado en los primeros auxilios psicológicos de la OMS (observar, escuchar, conectar); contener sin volverse esponja, con las ideas de Wilfred Bion, Donald Winnicott y la diferencia entre malestar empático y compasión de Tania Singer y Olga Klimecki; y cuidarte después para prevenir la fatiga por compasión. Incluye un plan de 7 días. No reemplaza la ayuda profesional ni la de emergencia.",
+  "scripts": ["lab-base.js", "laboratorio-paz.js", "escenas.js"],
+  "wa_tema": "el laboratorio calma en la tormenta",
+  "articulos": ["dar-paz-en-medio-de-la-tormenta", "la-corregulacion", "wilfred-bion"]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Thich Nhat Hanh contaba que en los botes de refugiados que huían de Vietnam, cuando llegaba una tormenta, si todos entraban en pánico todo podía perderse; pero si una sola persona se mantenía en calma, eso alcanzaba para mostrarles a los demás un camino (<em>Ser paz</em>, 1987).</p>
+        <p>Muchas veces esa persona está, ella también, en su propia tormenta: la madre que calma a un hijo mientras tiene miedo, el que acompaña un duelo que también es suyo, quien cuida a un familiar al final de un día agotador. La buena noticia es que la calma que ayuda no es la ausencia de emociones: es una presencia más o menos estable. Las emociones se contagian, y la calma también. Este laboratorio te propone practicarla, y cuidarte. Para leer más, <a href="/recursos/dar-paz-en-medio-de-la-tormenta/">dar paz a otros cuando uno está en su propia tormenta</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Primero vos.</strong> Un minuto para tu cuerpo no es egoísmo.</li>
+        <li><strong>Suficientemente bueno.</strong> No hace falta acompañar perfecto.</li>
+        <li><strong>Sin registro.</strong> Lo que escribas queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#como-estoy">¿Cómo estoy?</a>
+      <a href="#primero-yo">Un minuto para mí</a>
+      <a href="#frases">Calma o agita</a>
+      <a href="#plan">Observar, escuchar, conectar</a>
+      <a href="#contener">Contener sin ser esponja</a>
+      <a href="#despues">Después</a>
+      <a href="#siete-dias">Plan de 7 días</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="como-estoy" aria-labelledby="t-como-estoy">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-como-estoy">¿Cómo estoy para acompañar?</h2>
+      <p class="lab-estacion__bajada">Antes de calmar a otro, conviene saber desde dónde. No para descalificarte, sino para elegir qué podés ofrecer hoy.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="¿Cómo estás ahora?">
+          <label class="opcion"><input type="radio" name="ce-estado" value="estable" checked><span>Estable, aunque preocupado</span></label>
+          <label class="opcion"><input type="radio" name="ce-estado" value="agitado"><span>Agitado, pero presente</span></label>
+          <label class="opcion"><input type="radio" name="ce-estado" value="desbordado"><span>Desbordado</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="estable"><p><strong>Podés ofrecer:</strong> presencia, escucha, ayuda concreta. Tu calma relativa es un recurso: usala sin apurarte.</p><p><strong>Cuidado:</strong> no confundir estar estable con tener que resolverlo todo. Escuchar primero.</p></div>
+        <div class="lab-panel" data-lab-panel="agitado" hidden><p><strong>Podés ofrecer:</strong> presencia breve y concreta. Antes, tomate un minuto para tu cuerpo (estación 2). Hablá menos y más despacio.</p><p><strong>Cuidado:</strong> está bien decir «a mí también me asusta» sin perder el ritmo. Lo que no ayuda es sumar desesperación a la desesperación.</p></div>
+        <div class="lab-panel" data-lab-panel="desbordado" hidden><p><strong>Podés ofrecer:</strong> lo más cuidadoso puede ser reconocerlo y pedir relevo: «necesito unos minutos y vuelvo», o pedirle a otra persona que tome tu lugar un rato. Retirarte para no dañar también es dar paz.</p><p><strong>Cuidado:</strong> si hay riesgo para la vida de alguien, no lo sostengas solo. Buscá <a href="/ayuda-urgente/">ayuda urgente</a>.</p></div>
+      </div>
+    </section>
+
+    <section class="lab-estacion revelar" id="primero-yo" aria-labelledby="t-primero-yo">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-primero-yo">Un minuto para tu cuerpo</h2>
+      <p class="lab-estacion__bajada">El cuerpo del otro lee el tuyo antes que tus palabras: la voz, el ritmo, la cara. Por eso empezar por uno no es egoísmo, es la primera intervención. Unos 15 segundos por paso; se puede hacer sin que nadie lo note.</p>
+      <div class="lab-tarjeta" data-lab-pasos data-lab-pasos-segundos="15">
+        <ol class="lab-pasos">
+          <li><strong>Pies.</strong> Sentí los dos pies apoyados en el suelo. Empujá un poco hacia abajo.</li>
+          <li><strong>Exhalar largo.</strong> Soltá el aire despacio, como si soplaras una vela sin apagarla. Dos o tres veces.</li>
+          <li><strong>Aflojar.</strong> Bajá los hombros y soltá la mandíbula.</li>
+          <li><strong>Nombrar.</strong> Decite por dentro qué sentís: «tengo miedo», «estoy cansada». Ponerle nombre ayuda a bajar la intensidad.</li>
+          <li><strong>Voz.</strong> Cuando hables, hacelo un poco más lento y más grave de lo que te sale.</li>
+          <li><strong>Elegir.</strong> Preguntate: «¿qué es lo más pequeño y útil que puedo ofrecer ahora?».</li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="lab-estacion revelar" id="frases" aria-labelledby="t-frases">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-frases">¿Esto calma o agita?</h2>
+      <p class="lab-estacion__bajada">Muchas frases bien intencionadas suman alarma o vergüenza. Otras, muy simples, ofrecen sostén. Para practicar: ¿qué hace cada una?</p>
+      <div class="lab-tarjeta" data-lab-quiz="calma-o-agita">
+        <p class="lab-tarjeta__titulo">¿Calma, agita o depende?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones lab-quiz__opciones--columna" role="group" aria-label="Elegí una respuesta"></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente frase</button></div>
+      </div>
+      <div class="lab-tarjeta" data-lab-azar="frases-calma" style="margin-top:1rem">
+        <p class="lab-tarjeta__titulo">Frases breves que sostienen</p>
+        <p class="lab-consigna lab-consigna--grande" data-lab-azar-texto aria-live="polite"></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-azar-otra>Otra frase</button></div>
+      </div>
+    </section>
+
+    <section class="lab-estacion revelar" id="plan" aria-labelledby="t-plan">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-plan">Observar, escuchar, conectar</h2>
+      <p class="lab-estacion__bajada">La guía de primeros auxilios psicológicos de la Organización Mundial de la Salud (2011) resume la tarea en tres verbos: <strong>observar</strong> qué pasa y qué se necesita, <strong>escuchar</strong> sin presionar, y <strong>conectar</strong> con información, personas y ayuda. Armá tu plan para una situación que conocés o que temés.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="mi-plan-para-acompanar" data-lab-form-titulo="Mi plan para acompañar" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="pl-quien">¿A quién quiero poder acompañar mejor? ¿En qué situación?</label><textarea class="lab-texto" id="pl-quien" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="pl-observar">Observar: ¿qué señales me dicen que está mal? ¿Hay algún riesgo que tenga que mirar primero?</label><textarea class="lab-texto" id="pl-observar" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="pl-escuchar">Escuchar: ¿qué le voy a decir para abrir? ¿Qué me conviene no decir?</label><textarea class="lab-texto" id="pl-escuchar" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="pl-conectar">Conectar: ¿con quién o con qué ayuda puedo vincularla? (otra persona, un profesional, un teléfono)</label><textarea class="lab-texto" id="pl-conectar" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="pl-concreto">Algo pequeño y concreto que puedo ofrecer</label><input class="lab-campo" id="pl-concreto" type="text" autocomplete="off" placeholder="Por ejemplo: un vaso de agua, quedarme hasta que se duerma, acompañarla al médico"></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+
+    <section class="lab-estacion revelar" id="contener" aria-labelledby="t-contener">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-contener">Contener sin volverse esponja</h2>
+      <p class="lab-estacion__bajada">Wilfred Bion describió la contención: recibir el malestar del otro, tolerarlo sin devolver el golpe y devolverlo de una forma más pensable. Winnicott habló de un sostén «suficientemente bueno», no perfecto. Tania Singer y Olga Klimecki (2014) distinguieron el <strong>malestar empático</strong>, que es sentir el dolor ajeno como propio y desgasta, de la <strong>compasión</strong>, que es calidez y deseo de ayudar sin fundirse. Lo que sigue es para separar lo que recibís de lo que te llevás.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="contener-sin-ser-esponja" data-lab-form-titulo="Contener sin ser esponja" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="cn-recibo">Lo que recibí del otro (su miedo, su enojo, su tristeza)</label><textarea class="lab-texto" id="cn-recibo" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="cn-devuelvo">Cómo se lo puedo devolver en palabras simples</label><input class="lab-campo" id="cn-devuelvo" type="text" autocomplete="off" placeholder="Por ejemplo: «Estás agotado de sostener todo solo»"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="cn-mio">Lo que es mío y necesito atender aparte</label><textarea class="lab-texto" id="cn-mio" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="cn-suelto">Lo que no me corresponde cargar</label><textarea class="lab-texto" id="cn-suelto" rows="2"></textarea></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+      <p class="lab-paso__ayuda" style="margin-top:1rem">Para entrenar la compasión que no se hunde, el <a href="/laboratorio-de-compasion-y-tonglen/">laboratorio de compasión y tonglen</a> y el de <a href="/laboratorio-de-ecuanimidad/">ecuanimidad</a>.</p>
+    </section>
+
+    <section class="lab-estacion revelar" id="despues" aria-labelledby="t-despues">
+      <p class="lab-estacion__num">06</p>
+      <h2 id="t-despues">Después de la tormenta: cuidarte</h2>
+      <p class="lab-estacion__bajada">Charles Figley describió en 1995 la fatiga por compasión: el desgaste de quienes cuidan a personas que sufren. No es un fracaso: es lo esperable si se da mucho sin reponerse. La paz que das se sostiene en la que recibís. Unos 60 segundos por paso.</p>
+      <div class="lab-tarjeta" data-lab-pasos data-lab-pasos-segundos="60">
+        <ol class="lab-pasos">
+          <li><strong>Descargar el cuerpo.</strong> Sacudí las manos, estirate, caminá un poco. El cuerpo guarda la tensión de la escena.</li>
+          <li><strong>Reconocer lo que hiciste.</strong> Nombrá una cosa que ofreciste, aunque haya sido poco: «me quedé», «escuché».</li>
+          <li><strong>Reconocer lo que no pudiste.</strong> Sin castigarte. Lo que no salió también es parte de acompañar.</li>
+          <li><strong>Hablarlo con alguien.</strong> Pensá a quién le podés contar cómo te quedaste, aunque sea por mensaje.</li>
+          <li><strong>Algo que te repare.</strong> Comer algo, una ducha, música, dormir. Elegí una y hacela hoy.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete-dias">
+      <p class="lab-estacion__num">07</p>
+      <h2 id="t-siete-dias">Plan de 7 días</h2>
+      <p class="lab-estacion__bajada">Una práctica por día. Marcá las que vayas haciendo; queda guardado solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-plan="paz-tormenta">
+        <ol class="lab-plan">
+          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. El minuto.</strong> Practicá «un minuto para tu cuerpo» tres veces, en momentos tranquilos.</span></label></li>
+          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. La voz.</strong> En una conversación cotidiana, hablá un poco más lento y notá el efecto.</span></label></li>
+          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Nombrar.</strong> Cuando alguien te cuente algo difícil, nombrá lo que siente antes de opinar.</span></label></li>
+          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Sin «calmate».</strong> Reemplazá el «calmate» o el «no es para tanto» por «estoy acá».</span></label></li>
+          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Mi plan.</strong> Completá «observar, escuchar, conectar» y agendá los teléfonos de ayuda.</span></label></li>
+          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Mi red.</strong> Escribile a alguien que te sostiene a vos.</span></label></li>
+          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Reparar.</strong> Hacé algo que te devuelva energía, sin culpa.</span></label></li>
+        </ol>
+        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
+        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si la persona a la que acompañás habla de quitarse la vida, se lastima o está en peligro, no lo sostengas solo: llamá a un servicio de emergencia o mirá los teléfonos de <a href="/ayuda-urgente/">ayuda urgente</a>. Si cuidar a otros te está agotando hace tiempo, la psicoterapia puede ser un lugar para vos. Podés <a href="/contacto/">escribirme</a>.</p>
+    </aside>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Thich Nhat Hanh (1987). <em>Being Peace</em> (en castellano, <em>Ser paz</em>).</li>
+        <li>Organización Mundial de la Salud (2011). <em>Primera ayuda psicológica: guía para trabajadores de campo</em>.</li>
+        <li>Hobfoll, S. E. y otros (2007). «Five essential elements of immediate and mid-term mass trauma intervention». <em>Psychiatry</em>, 70(4), 283-315.</li>
+        <li>Bion, W. R. (1962). <em>Aprendiendo de la experiencia</em>.</li>
+        <li>Winnicott, D. W. (1965). <em>Los procesos de maduración y el ambiente facilitador</em>.</li>
+        <li>Hatfield, E., Cacioppo, J. T. y Rapson, R. L. (1994). <em>Emotional Contagion</em>.</li>
+        <li>Lieberman, M. D. y otros (2007). «Putting feelings into words». <em>Psychological Science</em>, 18(5), 421-428.</li>
+        <li>Singer, T. y Klimecki, O. M. (2014). «Empathy and compassion». <em>Current Biology</em>, 24(18), R875-R878.</li>
+        <li>Figley, C. R. (Ed.) (1995). <em>Compassion Fatigue</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

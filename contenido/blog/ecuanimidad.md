@@ -68,7 +68,7 @@ Importante: si al decirlas sentís que te estás obligando a no sentir, parás. 
 
 Una escena habitual: una persona que cuida a un familiar enfermo, o que trabaja en salud, llega agotada, dividida entre «no puedo desconectar» y «ya no siento nada». Las dos son versiones de la misma dificultad: no hay un punto medio entre implicarse y quedar arrasado.
 
-Desde una mirada integrativa con base psicoanalítica y junguiana, se trabaja con los opuestos: apego y distancia, entrega y límite, querer salvar y aceptar los límites de lo que se puede. Jung hablaba de sostener la tensión de los opuestos hasta que surge una tercera posición. La ecuanimidad, en este sentido, no es la ausencia de tensión sino una forma de sostenerla. En sesión suele aparecer también el duelo por la omnipotencia: aceptar que no todo depende de uno puede doler antes de aliviar.
+Desde una mirada integrativa con base psicoanalítica y junguiana, se trabaja con los opuestos: apego y distancia, entrega y límite, querer salvar y aceptar los límites de lo que se puede. Jung hablaba de sostener la tensión de los opuestos hasta que surge una tercera posición. La ecuanimidad, en este sentido, no es la ausencia de tensión sino una forma de sostenerla. En sesión suele aparecer también el duelo por la omnipotencia: aceptar que no todo depende de uno puede doler antes de aliviar. Sobre cómo ofrecer calma a otros cuando uno también está mal, ver [dar paz a otros cuando uno está en su propia tormenta](/recursos/dar-paz-en-medio-de-la-tormenta/).
 
 ## Más sobre sus límites
 

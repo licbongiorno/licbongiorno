@@ -1,0 +1,161 @@
+<!--{
+  "ruta": "/laboratorio-de-cultura-de-paz/",
+  "titulo": "Laboratorio de cultura de paz: ejercicios para convivir",
+  "descripcion": "Ejercicios de cultura de paz: los tres tipos de violencia de Galtung, paz positiva, metas comunes, cooperación y una conversación restaurativa.",
+  "prioridad": 0.6,
+  "migas": [["Recursos", "/recursos/"], ["Laboratorios", "/laboratorios/"], ["Paz interior", "/laboratorio-de-paz-interior/"], ["Cultura de paz", "/laboratorio-de-cultura-de-paz/"]],
+  "antetitulo": "Laboratorio de paz · Convivir",
+  "h1": "Laboratorio de <em>cultura de paz</em>",
+  "bajada": "La paz no es solo que nadie se pegue. Ejercicios para mirar la violencia que no se ve, buscar metas comunes y reparar, en la familia, la escuela, el barrio o el trabajo.",
+  "respuesta": "El laboratorio de cultura de paz propone ejercicios para llevar la psicología de la paz a la vida cotidiana: distinguir violencia directa, estructural y cultural según Johan Galtung; pensar la paz negativa y la paz positiva en un espacio propio; buscar metas superordinadas como en el experimento de Muzafer Sherif; aplicar la idea de cooperación de Morton Deutsch; mirar un conflicto con la transformación de conflictos de John Paul Lederach; preparar una conversación restaurativa con las preguntas de Howard Zehr; y elegir gestos cotidianos de paz. Incluye un plan de 7 días.",
+  "scripts": ["lab-base.js", "laboratorio-paz.js", "escenas.js"],
+  "wa_tema": "el laboratorio de cultura de paz",
+  "articulos": ["cultura-de-paz", "psicologia-de-la-paz-y-los-conflictos"]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Un aula donde nadie se pega pero un grupo humilla todos los días a un compañero no está en paz. Un barrio sin peleas pero sin agua ni trabajo, tampoco. El sociólogo Johan Galtung propuso en 1969 distinguir la <strong>paz negativa</strong>, que es la ausencia de violencia directa, de la <strong>paz positiva</strong>, que es la presencia de justicia, cooperación y condiciones para vivir bien.</p>
+        <p>En 1999, las Naciones Unidas adoptaron una Declaración sobre una Cultura de Paz: valores, actitudes y formas de convivir que rechazan la violencia y apuestan por el diálogo. La psicología social aportó herramientas para construirla, desde la cooperación que estudió Morton Deutsch hasta las metas comunes de Muzafer Sherif. Este laboratorio las lleva a tu vida cotidiana. Para leer más, <a href="/recursos/cultura-de-paz/">cultura de paz</a> y <a href="/recursos/psicologia-de-la-paz-y-los-conflictos/">psicología de la paz y los conflictos</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Mirar más allá de uno.</strong> La paz también se construye entre muchos.</li>
+        <li><strong>Gestos chicos.</strong> La paz grande se hace con actos cotidianos.</li>
+        <li><strong>Sin registro.</strong> Lo que escribas queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#violencias">Tres violencias</a>
+      <a href="#paz-positiva">Mi paz positiva</a>
+      <a href="#metas">Metas comunes</a>
+      <a href="#transformar">Transformar un conflicto</a>
+      <a href="#reparar">Reparar el daño</a>
+      <a href="#gestos">Gestos de paz</a>
+      <a href="#siete-dias">Plan de 7 días</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="violencias" aria-labelledby="t-violencias">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-violencias">Tres violencias</h2>
+      <p class="lab-estacion__bajada">Galtung distinguió la violencia <strong>directa</strong> (alguien daña a otro), la <strong>estructural</strong> (una organización social desigual limita vidas sin un agresor visible) y, desde 1990, la <strong>cultural</strong> (ideas y símbolos que hacen parecer normales a las otras dos). ¿Cuál es cada una?</p>
+      <div class="lab-tarjeta" data-lab-quiz="galtung">
+        <p class="lab-tarjeta__titulo">¿Directa, estructural o cultural?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones lab-quiz__opciones--columna" role="group" aria-label="Elegí una respuesta"></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente situación</button></div>
+      </div>
+    </section>
+
+    <section class="lab-estacion revelar" id="paz-positiva" aria-labelledby="t-paz-positiva">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-paz-positiva">Paz negativa y paz positiva en mi lugar</h2>
+      <p class="lab-estacion__bajada">Elegí un espacio que habitás: tu casa, una escuela, un trabajo, un club, un barrio. Mirá qué violencia falta y qué paz falta.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="mi-paz-positiva" data-lab-form-titulo="Paz negativa y positiva en mi lugar" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="pv-lugar">El espacio que elijo</label><input class="lab-campo" id="pv-lugar" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="pv-negativa">Paz negativa: ¿hay violencia directa? (gritos, humillaciones, amenazas)</label><textarea class="lab-texto" id="pv-negativa" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="pv-estructural">¿Hay algo en cómo está organizado que deja siempre afuera a los mismos?</label><textarea class="lab-texto" id="pv-estructural" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="pv-positiva">Paz positiva: ¿qué haría que todos pudieran estar mejor ahí?</label><textarea class="lab-texto" id="pv-positiva" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="pv-aporte">Lo que puedo aportar yo</label><input class="lab-campo" id="pv-aporte" type="text" autocomplete="off"></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+
+    <section class="lab-estacion revelar" id="metas" aria-labelledby="t-metas">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-metas">Buscar una meta común</h2>
+      <p class="lab-estacion__bajada">En el campamento de la Cueva de los Ladrones (1954), Muzafer Sherif observó que el simple contacto no reducía la hostilidad entre dos grupos enfrentados, y que ayudaban más las <strong>metas superordinadas</strong>: objetivos que ninguno podía lograr solo. Morton Deutsch mostró que la cooperación tiende a engendrar cooperación, y la competencia destructiva, más competencia. Hoy esos estudios se leen con matices, pero la idea sigue siendo útil.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="meta-comun" data-lab-form-titulo="Una meta común" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="mc-conflicto">Un conflicto entre personas o grupos que conozco</label><textarea class="lab-texto" id="mc-conflicto" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="mc-cada-uno">Lo que quiere cada parte</label><textarea class="lab-texto" id="mc-cada-uno" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="mc-comun">Algo que a todos les importa y que nadie puede lograr solo</label><textarea class="lab-texto" id="mc-comun" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="mc-primer">Un primer paso compartido, pequeño y posible</label><input class="lab-campo" id="mc-primer" type="text" autocomplete="off"></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+
+    <section class="lab-estacion revelar" id="transformar" aria-labelledby="t-transformar">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-transformar">Transformar un conflicto, no solo cerrarlo</h2>
+      <p class="lab-estacion__bajada">John Paul Lederach, mediador en Centroamérica, Colombia e Irlanda del Norte, propuso hablar de <strong>transformación</strong> de conflictos: un conflicto es una señal de que algo en las relaciones necesita cambiar. Sugería mirar el episodio visible y, debajo, el patrón que lo repite. Unos 60 segundos por paso.</p>
+      <div class="lab-tarjeta" data-lab-pasos data-lab-pasos-segundos="60">
+        <ol class="lab-pasos">
+          <li><strong>El episodio.</strong> Recordá la última vez que estalló el conflicto. ¿Qué pasó, concretamente?</li>
+          <li><strong>El patrón.</strong> ¿Es la primera vez o se repite? ¿Qué tienen en común las veces anteriores?</li>
+          <li><strong>Las relaciones.</strong> ¿Qué dice este conflicto sobre cómo nos tratamos, quién decide, quién queda afuera?</li>
+          <li><strong>La red.</strong> ¿Quiénes más están implicados, aunque no estén en la pelea? ¿Quién podría tender un puente?</li>
+          <li><strong>La imaginación.</strong> Lederach habló de «imaginación moral»: imaginarse en una red que incluye al adversario. ¿Cómo sería la relación si el conflicto se transformara?</li>
+          <li><strong>Un riesgo.</strong> ¿Qué paso, algo incómodo, podrías dar vos hacia eso?</li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="lab-estacion revelar" id="reparar" aria-labelledby="t-reparar">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-reparar">Reparar el daño: una conversación restaurativa</h2>
+      <p class="lab-estacion__bajada">Howard Zehr propuso mirar el daño no solo como una falta a una norma, sino como algo que lastima personas y vínculos. La justicia restaurativa hace otras preguntas: ¿quién fue dañado?, ¿qué necesita?, ¿quién tiene que reparar?, ¿cómo? Sirve para preparar una conversación, si hiciste daño o si lo recibiste. No reemplaza la justicia cuando hay delitos ni obliga a nadie a perdonar.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="conversacion-restaurativa" data-lab-form-titulo="Una conversación restaurativa" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="cr-que">¿Qué pasó?</label><textarea class="lab-texto" id="cr-que" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="cr-quien">¿Quiénes resultaron afectados, y cómo?</label><textarea class="lab-texto" id="cr-quien" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="cr-necesita">¿Qué necesita quien fue dañado para que las cosas estén un poco mejor?</label><textarea class="lab-texto" id="cr-necesita" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="cr-reparar">¿Qué puede hacerse para reparar, y quién se hace cargo?</label><textarea class="lab-texto" id="cr-reparar" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="cr-futuro">¿Qué acordamos para que no se repita?</label><input class="lab-campo" id="cr-futuro" type="text" autocomplete="off"></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+      <p class="lab-paso__ayuda" style="margin-top:1rem">Sobre el perdón, que no es olvidar ni reconciliarse a la fuerza, está el <a href="/laboratorio-del-perdon/">laboratorio del perdón</a>.</p>
+    </section>
+
+    <section class="lab-estacion revelar" id="gestos" aria-labelledby="t-gestos">
+      <p class="lab-estacion__num">06</p>
+      <h2 id="t-gestos">Un gesto de paz para hoy</h2>
+      <p class="lab-estacion__bajada">La Declaración de la ONU sobre una Cultura de Paz habla de valores, actitudes y estilos de vida. Eso se hace con gestos chicos y repetidos. Elegí uno para hoy.</p>
+      <div class="lab-tarjeta" data-lab-azar="gestos-paz">
+        <p class="lab-tarjeta__titulo">Un gesto para hoy</p>
+        <p class="lab-consigna lab-consigna--grande" data-lab-azar-texto aria-live="polite"></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-azar-otra>Otro gesto</button></div>
+      </div>
+    </section>
+
+    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete-dias">
+      <p class="lab-estacion__num">07</p>
+      <h2 id="t-siete-dias">Plan de 7 días</h2>
+      <p class="lab-estacion__bajada">Una práctica por día. Marcá las que vayas haciendo; queda guardado solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-plan="paz-cultura">
+        <ol class="lab-plan">
+          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Ver.</strong> Notá un ejemplo de violencia cultural en lo que escuchás o ves hoy.</span></label></li>
+          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Escuchar.</strong> Escuchá hasta el final a alguien que piensa distinto, sin preparar la respuesta.</span></label></li>
+          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Cooperar.</strong> Proponé hacer algo en equipo donde antes se competía.</span></label></li>
+          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Meta común.</strong> Completá el ejercicio de la meta común con un conflicto cercano.</span></label></li>
+          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Reparar.</strong> Si dañaste a alguien, aunque sea poco, ofrecé reparar algo concreto.</span></label></li>
+          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Lo invisible.</strong> Agradecé a alguien cuyo trabajo nadie nota.</span></label></li>
+          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Sumarse.</strong> Buscá un proyecto común de tu barrio, escuela o trabajo y averiguá cómo participar.</span></label></li>
+        </ol>
+        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
+        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Construir paz no significa exponerse a situaciones peligrosas ni dialogar con quien te violenta. Si estás viviendo violencia, en casa, en la escuela o en el trabajo, lo primero es tu seguridad: mirá <a href="/ayuda-urgente/">ayuda urgente</a>. Sobre el acoso, <a href="/recursos/acoso-escolar-y-laboral/">acoso escolar y laboral</a>.</p>
+    </aside>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Galtung, J. (1969). «Violence, peace, and peace research». <em>Journal of Peace Research</em>, 6(3), 167-191.</li>
+        <li>Galtung, J. (1990). «Cultural violence». <em>Journal of Peace Research</em>, 27(3), 291-305.</li>
+        <li>Deutsch, M. (1973). <em>The Resolution of Conflict</em>. Yale University Press.</li>
+        <li>Sherif, M. y otros (1961). <em>Intergroup Conflict and Cooperation: The Robbers Cave Experiment</em>.</li>
+        <li>Lederach, J. P. (2005). <em>The Moral Imagination</em>. Oxford University Press.</li>
+        <li>Zehr, H. (2002). <em>The Little Book of Restorative Justice</em>.</li>
+        <li>Naciones Unidas (1999). Declaración y Programa de Acción sobre una Cultura de Paz, A/RES/53/243.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}
