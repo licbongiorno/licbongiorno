@@ -50,6 +50,21 @@ La paz llega cuando se puede hablar de eso: del miedo a no ser importante, del d
 
 Marshall Rosenberg propuso la comunicación no violenta (1999) como una forma de expresarse que reduce la defensividad del otro. Tiene cuatro pasos: describir un **hecho** sin juicios, nombrar lo que se **siente**, la **necesidad** que hay detrás y hacer un **pedido** concreto. «Cuando llegaste tarde y no avisaste, me preocupé, porque necesito saber que estás bien. ¿Me escribís la próxima vez?» dice lo mismo que «sos un desconsiderado», pero abre una conversación en lugar de una guerra. Más en [comunicación no violenta](/recursos/comunicacion-no-violenta/).
 
+## Cuando el otro se demora: la ansiedad de apego
+
+Una escena muy frecuente en la consulta: la pareja se demora o no contesta un mensaje, la ansiedad sube y la cabeza arma una historia («le pasó algo», «ya no le importo»). Cuando el otro aparece, sale el reclamo: «¿dónde estabas?, nunca avisás». El otro se siente acusado, se defiende o se aleja, y la distancia que se temía se agranda. Es el círculo entre quien persigue y quien se retira.
+
+John Bowlby llamó **protesta** a la reacción ante la separación de una figura de apego: llorar, buscar, reclamar. En las personas con apego ansioso, esa alarma suena fuerte y rápido. No es un defecto de carácter; suele ser algo aprendido en vínculos donde la cercanía no era previsible. El problema es que el reclamo, que busca recuperar la cercanía, muchas veces termina alejando.
+
+Lo que ayuda es atender la alarma antes de hablar:
+
+- **Notar y nombrar lo que pasa en el cuerpo:** «es mi ansiedad de apego». Es real, pero no es una prueba de que el otro no quiera.
+- **Separar lo que se sabe de lo que se imagina.** «Se demoró cuarenta minutos» es un dato; «está con otra persona» es una historia.
+- **Bajar la activación** antes de escribir: respirar largo, caminar, hacer algo con las manos. Un mensaje tranquilo vale más que diez ansiosos.
+- **Pasar del reclamo al pedido**, cuando los dos estén tranquilos: «cuando no sé de vos me angustio, es algo mío que estoy trabajando; ¿me avisás si te vas a demorar?».
+
+Del otro lado, quien recibe el reclamo puede ayudar respondiendo al miedo y no solo a la forma: «te asustaste porque no sabías de mí; estoy bien, estoy acá». Acordar algo simple, como un mensaje si se va a demorar, suele bajar mucho la ansiedad de los dos. Esto no significa aceptar el control: si los reclamos se vuelven vigilancia o prohibiciones, ya no es ansiedad sino un problema de poder en el vínculo. Para practicarlo, la estación [cuando el otro se demora](/laboratorio-de-paz-en-los-vinculos/#demora) del laboratorio. Para conocer tu estilo, el [test de estilos de apego](/test-de-estilos-de-apego/).
+
 ## Mentalizar: imaginar la mente del otro
 
 Peter Fonagy y Anthony Bateman llamaron mentalización a la capacidad de entender la conducta propia y ajena en términos de estados mentales: deseos, miedos, intenciones. En un conflicto, se pierde fácil: el otro se vuelve «malo» o «loco». Recuperar la curiosidad («¿qué le habrá pasado para reaccionar así?») no justifica lo que hizo, pero baja la temperatura y permite responder en lugar de reaccionar. Hay ejercicios en el [laboratorio de mentalización](/laboratorio-de-mentalizacion/).
@@ -75,11 +90,15 @@ Son cuatro formas de discutir que, en los estudios de John Gottman, predecían e
 ### ¿Cómo hacer las paces después de una pelea?
 Primero, esperar a que los dos estén más calmos. Después, reconocer la parte propia sin justificarla, escuchar cómo lo vivió el otro y acordar algo concreto para la próxima vez. Un gesto de reparación vale aunque sea pequeño.
 
+### ¿Qué hago si me angustio cuando mi pareja no contesta?
+Antes de escribir o reclamar, notá la ansiedad en el cuerpo, separá lo que sabés de lo que imaginás y bajá la activación con respiraciones largas o moviéndote. Después, cuando estén tranquilos, convertí el reclamo en un pedido concreto, por ejemplo que te avise si se va a demorar.
+
 ## Para seguir leyendo
 
 - Gottman, J. M. y Silver, N. (1999). *The Seven Principles for Making Marriage Work* (en castellano, *Siete reglas de oro para vivir en pareja*).
 - Gottman, J. M. (1994). *What Predicts Divorce?* Lawrence Erlbaum.
 - Tronick, E. Z. y Gianino, A. (1986). «Interactive mismatch and repair». *Zero to Three*, 6(3), 1-6.
+- Bowlby, J. (1973). *Attachment and Loss, vol. 2: Separation* (en castellano, *La separación afectiva*).
 - Johnson, S. (2008). *Hold Me Tight* (en castellano, *Abrázame fuerte*).
 - Bowen, M. (1978). *Family Therapy in Clinical Practice*.
 - Rosenberg, M. (1999). *Nonviolent Communication: A Language of Compassion*.
