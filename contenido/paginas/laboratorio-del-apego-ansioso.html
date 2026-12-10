@@ -1,0 +1,218 @@
+<!--{
+  "ruta": "/laboratorio-del-apego-ansioso/",
+  "titulo": "Laboratorio del apego ansioso: herramientas hacia la seguridad",
+  "descripcion": "Ejercicios para el apego ansioso: bajar la alarma, distinguir hechos de miedos, conductas de protesta, pedir directo, tolerar la espera y sostenerte.",
+  "prioridad": 0.6,
+  "migas": [["Recursos", "/recursos/"], ["Laboratorios", "/laboratorios/"], ["Apego seguro", "/laboratorio-de-apego-seguro/"], ["Apego ansioso", "/laboratorio-del-apego-ansioso/"]],
+  "antetitulo": "Laboratorio de apego · Ansioso",
+  "h1": "Del apego ansioso <em>a la seguridad</em>",
+  "bajada": "Cuando la alarma de apego suena fuerte, cada silencio parece un abandono. Herramientas para bajar el volumen, pedir lo que necesitás con palabras y aprender a sostenerte mientras tanto.",
+  "respuesta": "El laboratorio del apego ansioso propone herramientas para pasar de la hiperactivación a la seguridad: reconocer la alarma de apego en el cuerpo; bajar la activación con pasos guiados; separar hechos de interpretaciones, como propone la mentalización; reconocer las conductas de protesta, descritas por John Bowlby y popularizadas por Amir Levine y Rachel Heller, y convertirlas en pedidos directos; practicar tolerar la espera de forma gradual; usar frases ancla; ser el propio refugio con la autocompasión de Kristin Neff y Paul Gilbert; mirar la disponibilidad del otro antes que la intensidad, y seguir un plan de 7 días. No es un diagnóstico ni reemplaza la terapia.",
+  "scripts": ["lab-base.js", "laboratorio-apego.js"],
+  "wa_tema": "el laboratorio del apego ansioso",
+  "articulos": ["como-trabajar-el-apego-ansioso", "apego-ansioso-y-evitativo", "dependencia-emocional"]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>El celular boca arriba sobre la mesa. Lo mirás cada dos minutos. Escribiste hace una hora y nada. La cabeza ya armó tres historias, ninguna buena. Cuando por fin llega la respuesta («perdón, estaba en una reunión»), el alivio dura poco y queda un cansancio raro, como después de correr.</p>
+        <p>Eso que se activa tiene nombre: es la <strong>alarma de apego</strong>. En el apego ansioso suena fuerte y seguido, porque alguna vez aprendió que, para que el otro venga, había que insistir. No es exageración ni «intensidad»: es un sistema que se calibró para no perder. Este laboratorio no busca apagarla, sino que puedas escucharla sin que maneje vos. Para leer antes, <a href="/recursos/como-trabajar-el-apego-ansioso/">cómo trabajar el apego ansioso</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Tu necesidad es legítima.</strong> Lo que cambia es cómo la pedís.</li>
+        <li><strong>Primero el cuerpo.</strong> Con la alarma al máximo nadie piensa bien.</li>
+        <li><strong>Sin registro.</strong> Lo que escribas queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#alarma">La alarma en el cuerpo</a>
+      <a href="#bajar">Bajar el volumen</a>
+      <a href="#hechos">Hechos e historias</a>
+      <a href="#protesta">Protesta o pedido</a>
+      <a href="#pedir">Pedir directo</a>
+      <a href="#espera">Tolerar la espera</a>
+      <a href="#refugio">Ser tu propio refugio</a>
+      <a href="#disponible">Disponibilidad, no intensidad</a>
+      <a href="#siete-dias">Plan de 7 días</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="alarma" aria-labelledby="t-alarma">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-alarma">La alarma en el cuerpo</h2>
+      <p class="lab-estacion__bajada">Antes del pensamiento («no le importo») suele haber una sensación. Conocer tu señal temprana te da unos segundos de ventaja. Pensá en la última vez que se activó.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="mi-alarma-de-apego" data-lab-form-titulo="Mi alarma de apego" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="al-disparador">Qué la disparó</label><input class="lab-campo" id="al-disparador" type="text" autocomplete="off" placeholder="Por ejemplo: un «visto» sin respuesta, un tono seco, una salida sin mí"></div>
+        <fieldset class="lab-paso"><legend class="lab-paso__titulo">Lo que sentí en el cuerpo</legend><div class="opciones opciones--columna">
+          <label class="opcion"><input type="checkbox" name="al-cuerpo" value="Pecho apretado"><span>Pecho apretado</span></label>
+          <label class="opcion"><input type="checkbox" name="al-cuerpo" value="Nudo en el estómago"><span>Nudo en el estómago</span></label>
+          <label class="opcion"><input type="checkbox" name="al-cuerpo" value="Calor en la cara"><span>Calor en la cara</span></label>
+          <label class="opcion"><input type="checkbox" name="al-cuerpo" value="Manos inquietas, necesidad de agarrar el celular"><span>Manos inquietas, necesidad de agarrar el celular</span></label>
+          <label class="opcion"><input type="checkbox" name="al-cuerpo" value="Respiración corta"><span>Respiración corta</span></label>
+          <label class="opcion"><input type="checkbox" name="al-cuerpo" value="Ganas de llorar"><span>Ganas de llorar</span></label>
+        </div></fieldset>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="al-intensidad">Intensidad, del 0 al 10</label><input class="lab-campo" id="al-intensidad" type="number" min="0" max="10" inputmode="numeric"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="al-impulso">Lo que tuve ganas de hacer</label><input class="lab-campo" id="al-impulso" type="text" autocomplete="off" placeholder="Por ejemplo: escribir de nuevo, revisar su última conexión, llamar"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="al-antes">¿Cuándo sentí algo parecido antes, de chico o en otros vínculos?</label><textarea class="lab-texto" id="al-antes" rows="2"></textarea></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+
+    <section class="lab-estacion revelar" id="bajar" aria-labelledby="t-bajar">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-bajar">Bajar el volumen antes de actuar</h2>
+      <p class="lab-estacion__bajada">La idea no es dejar de sentir, sino pasar de un diez a un seis, que es donde se puede elegir. Estos pasos toman unos cuatro minutos. Si la escena es una demora o un mensaje sin respuesta, la estación <a href="/laboratorio-de-paz-en-los-vinculos/#demora">cuando el otro se demora</a> tiene una versión específica.</p>
+      <div class="lab-tarjeta" data-lab-pasos data-lab-pasos-segundos="40">
+        <ol class="lab-pasos">
+          <li><strong>Soltar el celular.</strong> Dejalo boca abajo o en otra habitación. Cada vez que lo mirás, la alarma se renueva.</li>
+          <li><strong>Exhalar largo.</strong> Inhalá en cuatro tiempos y exhalá en seis u ocho, cinco veces. La exhalación larga ayuda a que el cuerpo salga del modo alerta.</li>
+          <li><strong>Mover el cuerpo.</strong> Caminá, estirate, mojate la cara con agua fresca. La ansiedad es energía que pide salida.</li>
+          <li><strong>Nombrarla.</strong> «Esto es mi alarma de apego. Se activó porque me importa. No es una prueba de nada.»</li>
+          <li><strong>Una mano propia.</strong> Poné una mano en el pecho y decite algo que le dirías a un amigo en tu lugar.</li>
+          <li><strong>Volver a medir.</strong> ¿Cuánto está ahora, del 0 al 10? Si sigue alta, repetí o hacé algo que te absorba un rato.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="lab-estacion revelar" id="hechos" aria-labelledby="t-hechos">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-hechos">Hechos e historias</h2>
+      <p class="lab-estacion__bajada">La alarma completa los huecos con el peor guion. Peter Fonagy y Anthony Bateman llaman <strong>mentalizar</strong> a poder pensar los estados mentales propios y ajenos sin darlos por sabidos. Un primer paso es separar lo que viste de lo que imaginaste. Más en el <a href="/laboratorio-de-mentalizacion/">laboratorio de mentalización</a>.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="hechos-e-historias" data-lab-form-titulo="Hechos e historias" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="hh-hecho">Lo que pasó, como lo filmaría una cámara</label><input class="lab-campo" id="hh-hecho" type="text" autocomplete="off" placeholder="Por ejemplo: «Leyó mi mensaje a las 18 y no contestó hasta las 21»"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="hh-historia">La historia que armé</label><input class="lab-campo" id="hh-historia" type="text" autocomplete="off" placeholder="Por ejemplo: «Se está cansando de mí»"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="hh-otras">Tres explicaciones posibles más</label><textarea class="lab-texto" id="hh-otras" rows="3" placeholder="No hace falta creerlas: alcanza con que existan"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="hh-evidencia">¿Qué sé de cómo me trató esta persona en general, más allá de hoy?</label><textarea class="lab-texto" id="hh-evidencia" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="hh-preguntar">Si no lo sé, ¿cómo podría preguntarlo con curiosidad y sin acusar?</label><input class="lab-campo" id="hh-preguntar" type="text" autocomplete="off"></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+
+    <section class="lab-estacion revelar" id="protesta" aria-labelledby="t-protesta">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-protesta">¿Protesta o pedido?</h2>
+      <p class="lab-estacion__bajada">Bowlby observó que, ante la separación, los chicos primero <strong>protestan</strong>: lloran, buscan, se enojan. En los adultos la protesta toma otras formas: insistir, castigar con silencio, provocar celos, amenazar con irse. Amir Levine y Rachel Heller las llamaron <strong>conductas de protesta</strong>. Buscan la cercanía, pero suelen traer lo contrario. ¿Qué es cada frase?</p>
+      <div class="lab-tarjeta" data-lab-quiz="protesta-o-pedido">
+        <p class="lab-tarjeta__titulo">¿Protesta o pedido directo?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones lab-quiz__opciones--columna" role="group" aria-label="Elegí una respuesta"></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente frase</button></div>
+      </div>
+    </section>
+
+    <section class="lab-estacion revelar" id="pedir" aria-labelledby="t-pedir">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-pedir">Pedir directo</h2>
+      <p class="lab-estacion__bajada">Necesitar cercanía, mensajes o tiempo juntos no está mal. Lo que suele fallar es la forma: un pedido escondido en un reproche es difícil de cumplir. Un pedido directo dice qué sentís, qué es tuyo y qué necesitás, y deja al otro la libertad de responder. Su respuesta, además, te da información valiosa.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="pedir-directo" data-lab-form-titulo="Pedir directo" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="pd-necesito">Lo que necesito, en una palabra</label><input class="lab-campo" id="pd-necesito" type="text" autocomplete="off" placeholder="Por ejemplo: previsibilidad, cariño, tiempo, saber que importo"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="pd-conducta">Una conducta concreta que me ayudaría</label><input class="lab-campo" id="pd-conducta" type="text" autocomplete="off" placeholder="Por ejemplo: un mensaje si vas a llegar tarde"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="pd-mio">Lo que reconozco como mío</label><input class="lab-campo" id="pd-mio" type="text" autocomplete="off" placeholder="Por ejemplo: «Me angustio fácil con la incertidumbre, lo estoy trabajando»"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="pd-frase">El pedido completo, en voz alta</label><textarea class="lab-texto" id="pd-frase" rows="2" placeholder="Por ejemplo: «Me angustio cuando no sé de vos, es algo mío. Me ayudaría mucho un mensaje si te demorás. ¿Te parece posible?»"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="pd-respuesta">Después: ¿cómo respondió? ¿Qué me dice eso?</label><textarea class="lab-texto" id="pd-respuesta" rows="2"></textarea></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+
+    <section class="lab-estacion revelar" id="espera" aria-labelledby="t-espera">
+      <p class="lab-estacion__num">06</p>
+      <h2 id="t-espera">Tolerar la espera, de a escalones</h2>
+      <p class="lab-estacion__bajada">Cada vez que la ansiedad se alivia escribiendo de nuevo o revisando, aprende que era necesario hacerlo. Cada vez que esperás un poco y la ola baja sola, aprende otra cosa. La terapia cognitivo conductual usa esta lógica en la exposición gradual. Elegí tu escalón de hoy, ni muy fácil ni imposible.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Elegí tu escalón">
+          <label class="opcion"><input type="radio" name="es-escalon" value="e1" checked><span>Escalón 1</span></label>
+          <label class="opcion"><input type="radio" name="es-escalon" value="e2"><span>Escalón 2</span></label>
+          <label class="opcion"><input type="radio" name="es-escalon" value="e3"><span>Escalón 3</span></label>
+          <label class="opcion"><input type="radio" name="es-escalon" value="e4"><span>Escalón 4</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="e1"><p><strong>Esperar 15 minutos</strong> antes de mandar un segundo mensaje o revisar su última conexión. Mientras, hacé algo con las manos. Al final, anotá cuánto bajó la ansiedad.</p></div>
+        <div class="lab-panel" data-lab-panel="e2" hidden><p><strong>Esperar una hora</strong> con el celular en otra habitación, haciendo algo que te guste. Si a la hora seguís con ganas de escribir, escribí un solo mensaje, sin reproche.</p></div>
+        <div class="lab-panel" data-lab-panel="e3" hidden><p><strong>Una tarde sin vigilar:</strong> sin revisar redes, estados ni horas de conexión de esa persona. Si aparece el impulso, notalo, respirá y volvé a lo tuyo.</p></div>
+        <div class="lab-panel" data-lab-panel="e4" hidden><p><strong>Un plan propio:</strong> salir con amigos, un taller o un rato a solas planeado, sin mandar reportes ni pedir confirmaciones durante el plan. Tu vida también es un lugar donde estar.</p></div>
+      </div>
+      <div class="lab-tarjeta" data-lab-azar="frases-ancla" style="margin-top:1rem">
+        <p class="lab-tarjeta__titulo">Una frase ancla para la espera</p>
+        <p class="lab-consigna lab-consigna--grande" data-lab-azar-texto aria-live="polite"></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-azar-otra>Otra frase</button></div>
+      </div>
+    </section>
+
+    <section class="lab-estacion revelar" id="refugio" aria-labelledby="t-refugio">
+      <p class="lab-estacion__num">07</p>
+      <h2 id="t-refugio">Ser tu propio refugio</h2>
+      <p class="lab-estacion__bajada">Debajo del apego ansioso suele haber una creencia: «solo me calmo si el otro viene». Construir seguridad no es dejar de necesitar a nadie, sino sumar una figura más: vos mismo. Kristin Neff y Paul Gilbert desarrollaron prácticas de autocompasión que hacen eso: tratarte en el momento difícil como tratarías a alguien que querés. Más en el <a href="/laboratorio-de-autocompasion/">laboratorio de autocompasión</a>.</p>
+      <div class="lab-tarjeta" data-lab-pasos data-lab-pasos-segundos="40">
+        <p class="lab-tarjeta__titulo">Una pausa de autocompasión para la alarma</p>
+        <ol class="lab-pasos">
+          <li><strong>Reconocer.</strong> «Este es un momento de miedo. Tengo miedo de perder a alguien que me importa.»</li>
+          <li><strong>Humanidad compartida.</strong> «Mucha gente siente esto. No soy rara ni demasiado: soy alguien que quiere.»</li>
+          <li><strong>Contacto.</strong> Una mano en el pecho o abrazándote los brazos. El cuerpo también entiende los gestos propios.</li>
+          <li><strong>La voz que necesitás.</strong> «Estoy con vos. No te voy a dejar sola con esto. Vamos a esperar juntas a que baje.»</li>
+          <li><strong>Un cuidado concreto.</strong> ¿Qué podés hacer ahora por vos? Un té, una ducha, llamar a una amiga, salir a caminar.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="lab-estacion revelar" id="disponible" aria-labelledby="t-disponible">
+      <p class="lab-estacion__num">08</p>
+      <h2 id="t-disponible">Disponibilidad, no intensidad</h2>
+      <p class="lab-estacion__bajada">Para un sistema de apego en alerta, la incertidumbre se siente como pasión: la espera, el reencuentro, el alivio. Y una persona tranquila, constante, puede parecer «aburrida». Vale la pena mirar menos la intensidad y más la <strong>disponibilidad</strong>. Pensá en un vínculo actual o reciente.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="disponibilidad" data-lab-form-titulo="Disponibilidad, no intensidad" novalidate>
+        <fieldset class="lab-paso"><legend class="lab-paso__titulo">Con esta persona…</legend><div class="opciones opciones--columna">
+          <label class="opcion"><input type="checkbox" name="di-senal" value="Hace lo que dice que va a hacer"><span>Hace lo que dice que va a hacer</span></label>
+          <label class="opcion"><input type="checkbox" name="di-senal" value="Puedo decirle lo que necesito sin que se burle"><span>Puedo decirle lo que necesito sin que se burle</span></label>
+          <label class="opcion"><input type="checkbox" name="di-senal" value="Después de una pelea, vuelve y repara"><span>Después de una pelea, vuelve y repara</span></label>
+          <label class="opcion"><input type="checkbox" name="di-senal" value="Me presenta a su gente y me incluye en sus planes"><span>Me presenta a su gente y me incluye en sus planes</span></label>
+          <label class="opcion"><input type="checkbox" name="di-senal" value="Paso más tiempo esperando que estando"><span>Paso más tiempo esperando que estando</span></label>
+          <label class="opcion"><input type="checkbox" name="di-senal" value="Alterna mucha cercanía con desapariciones"><span>Alterna mucha cercanía con desapariciones</span></label>
+          <label class="opcion"><input type="checkbox" name="di-senal" value="Cuando pido algo, me hace sentir demasiado"><span>Cuando pido algo, me hace sentir «demasiado»</span></label>
+        </div></fieldset>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="di-noto">¿Qué noto cuando miro esta lista?</label><textarea class="lab-texto" id="di-noto" rows="2"></textarea></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+      <p class="lab-paso__ayuda" style="margin-top:.75rem">Las cuatro primeras son señales de disponibilidad; las tres últimas suelen mantener encendida la alarma. Un vínculo no se define por una lista, pero si la balanza se inclina hacia las últimas, quizás la pregunta no sea solo cómo calmarte, sino si este vínculo te da lo que necesitás.</p>
+    </section>
+
+    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete-dias">
+      <p class="lab-estacion__num">09</p>
+      <h2 id="t-siete-dias">Plan de 7 días</h2>
+      <p class="lab-estacion__bajada">Una práctica por día. Marcá las que vayas haciendo; queda guardado solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-plan="apego-ansioso">
+        <ol class="lab-plan">
+          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Señal.</strong> Registrá una vez la alarma: disparador, cuerpo, intensidad e impulso.</span></label></li>
+          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Bajar.</strong> Hacé los seis pasos antes de escribir o reclamar algo.</span></label></li>
+          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Historias.</strong> Separá un hecho de la historia que armaste y buscá tres explicaciones.</span></label></li>
+          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Pedido.</strong> Convertí una protesta en un pedido directo y decilo.</span></label></li>
+          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Escalón.</strong> Practicá un escalón de espera y anotá cómo bajó la ola.</span></label></li>
+          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Refugio propio.</strong> Hacé la pausa de autocompasión en un momento difícil.</span></label></li>
+          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Tu vida.</strong> Dedicá un rato a algo tuyo que no dependa de nadie más.</span></label></li>
+        </ol>
+        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
+        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> La ansiedad de apego no justifica controlar al otro, y tampoco tenés que aceptar que te controlen. Si en tu relación hay miedo, amenazas, revisión del celular o aislamiento, no es un tema de estilos: mirá el <a href="/laboratorio-de-violencia-en-el-vinculo/">laboratorio de violencia en el vínculo</a>. Si la angustia te desborda o aparecen pensamientos de hacerte daño, mirá <a href="/ayuda-urgente/">ayuda urgente</a>. Si querés trabajarlo en terapia, podés <a href="/contacto/">escribirme</a>.</p>
+    </aside>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Bowlby, J. (1973). <em>Attachment and Loss, Vol. 2: Separation: Anxiety and Anger</em> (en castellano, <em>La separación afectiva</em>).</li>
+        <li>Mikulincer, M., Shaver, P. R. y Pereg, D. (2003). «Attachment theory and affect regulation: The dynamics, development, and cognitive consequences of attachment-related strategies». <em>Motivation and Emotion</em>, 27(2), 77-102.</li>
+        <li>Levine, A. y Heller, R. (2010). <em>Attached</em> (en castellano, <em>Maneras de amar</em>).</li>
+        <li>Bateman, A. y Fonagy, P. (2016). <em>Mentalization-Based Treatment for Personality Disorders</em>. Oxford University Press.</li>
+        <li>Neff, K. (2011). <em>Self-Compassion</em> (en castellano, <em>Sé amable contigo mismo</em>).</li>
+        <li>Gilbert, P. (2009). <em>The Compassionate Mind</em> (en castellano, <em>La mente compasiva</em>).</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

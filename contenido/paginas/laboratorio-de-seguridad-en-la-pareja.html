@@ -1,0 +1,177 @@
+<!--{
+  "ruta": "/laboratorio-de-seguridad-en-la-pareja/",
+  "titulo": "Laboratorio de seguridad en la pareja: el apego entre dos",
+  "descripcion": "Ejercicios para un apego seguro en la pareja: el baile del que persigue y el que se aleja, girar hacia el otro, la conversación de apego y acuerdos.",
+  "prioridad": 0.6,
+  "migas": [["Recursos", "/recursos/"], ["Laboratorios", "/laboratorios/"], ["Apego seguro", "/laboratorio-de-apego-seguro/"], ["Seguridad en la pareja", "/laboratorio-de-seguridad-en-la-pareja/"]],
+  "antetitulo": "Laboratorio de apego · Pareja",
+  "h1": "Seguridad en la pareja: <em>el apego entre dos</em>",
+  "bajada": "Un ansioso y un evitativo pueden quererse mucho y lastimarse sin querer. Ejercicios de la terapia focalizada en las emociones y de la investigación de Gottman para que la pareja sea, para los dos, un lugar al que volver.",
+  "respuesta": "El laboratorio de seguridad en la pareja propone ejercicios para construir un apego seguro entre dos: reconocer el ciclo en el que uno persigue y el otro se aleja, descrito por Sue Johnson en la terapia focalizada en las emociones; nombrar el baile como enemigo común; practicar las tres preguntas de la seguridad, accesible, receptivo y comprometido; girar hacia los intentos de conexión, según John Gottman; armar la conversación de apego que Johnson llamó «abrázame fuerte»; sumar rituales de conexión; escribir acuerdos de seguridad, y seguir un plan de 7 días. Se puede hacer solo o en pareja. No sirve para vínculos con violencia.",
+  "scripts": ["lab-base.js", "laboratorio-apego.js"],
+  "wa_tema": "el laboratorio de seguridad en la pareja",
+  "articulos": ["apego-ansioso-y-evitativo", "terapia-focalizada-en-las-emociones", "el-metodo-gottman"]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Ella pregunta «¿estás bien?» por tercera vez. Él dice «sí» por tercera vez, y se va a la otra habitación. Ella lo sigue. Él sube el volumen de la tele. La discusión que viene va a ser sobre la tele, pero no es sobre la tele.</p>
+        <p>Sue Johnson, que desarrolló la <a href="/recursos/terapia-focalizada-en-las-emociones/">terapia focalizada en las emociones</a>, propuso mirar estas escenas desde el apego: debajo de casi toda pelea repetida hay una pregunta, «¿estás ahí para mí?». Uno la hace persiguiendo y el otro la responde alejándose, y los dos terminan solos. La seguridad en la pareja no depende de que los dos tengan un apego seguro de entrada: se puede construir de a dos. Para leer antes, <a href="/recursos/apego-ansioso-y-evitativo/">apego ansioso y evitativo</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Solo o de a dos.</strong> Sirve aunque tu pareja no quiera hacerlo.</li>
+        <li><strong>No hay culpables.</strong> El problema es el baile, no la persona.</li>
+        <li><strong>Sin registro.</strong> Lo que escriban queda en el dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#baile">El baile</a>
+      <a href="#enemigo">El enemigo común</a>
+      <a href="#are">Accesible, receptivo, comprometido</a>
+      <a href="#girar">Girar hacia el otro</a>
+      <a href="#abrazame">La conversación de apego</a>
+      <a href="#rituales">Rituales de conexión</a>
+      <a href="#acuerdos">Acuerdos de seguridad</a>
+      <a href="#siete-dias">Plan de 7 días</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="baile" aria-labelledby="t-baile">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-baile">El baile de los dos</h2>
+      <p class="lab-estacion__bajada">Johnson describió tres «diálogos demoníacos»: buscar al culpable (los dos atacan), la polca de la protesta (uno persigue, otro se retira) y congelarse y huir (los dos se alejan). El más frecuente es el segundo. ¿Cuál se parece al de ustedes?</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="¿Qué baile se parece al de ustedes?">
+          <label class="opcion"><input type="radio" name="bl-baile" value="persigue" checked><span>Uno persigue, el otro se retira</span></label>
+          <label class="opcion"><input type="radio" name="bl-baile" value="culpable"><span>Los dos atacamos</span></label>
+          <label class="opcion"><input type="radio" name="bl-baile" value="congelar"><span>Los dos nos alejamos</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="persigue"><p><strong>Cómo funciona:</strong> cuanto más reclama uno, más se cierra el otro; cuanto más se cierra, más reclama el primero. Quien persigue suele sentir «no le importo»; quien se retira, «nunca alcanza lo que hago». <strong>Lo que hay debajo:</strong> miedo a no importar de un lado, miedo a fallar o a ser desbordado del otro. Los dos están protegiendo el vínculo, cada uno a su manera.</p></div>
+        <div class="lab-panel" data-lab-panel="culpable" hidden><p><strong>Cómo funciona:</strong> cada uno se defiende atacando, y la discusión se vuelve una competencia por quién tiene la culpa. <strong>Lo que hay debajo:</strong> dos personas heridas que no se animan a mostrar la herida. <strong>Para probar:</strong> el que primero baje el tono y diga «me duele» suele cambiar la escena.</p></div>
+        <div class="lab-panel" data-lab-panel="congelar" hidden><p><strong>Cómo funciona:</strong> ya nadie reclama; los dos se cuidan de no tocar nada. Parece paz, pero es distancia. Johnson advierte que suele aparecer cuando quien perseguía se cansó. <strong>Para probar:</strong> no esperar a que el otro dé el primer paso. Una frase alcanza: «Te extraño, aunque estemos acá».</p></div>
+      </div>
+    </section>
+
+    <section class="lab-estacion revelar" id="enemigo" aria-labelledby="t-enemigo">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-enemigo">El baile como enemigo común</h2>
+      <p class="lab-estacion__bajada">La terapia narrativa propone externalizar el problema: «la persona no es el problema; el problema es el problema». Johnson hace algo parecido con el ciclo. Escribir el baile en tercera persona y ponerle un nombre ayuda a que los dos lo miren desde el mismo lado.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="nuestro-baile" data-lab-form-titulo="Nuestro baile" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="en-disparador">Lo que suele disparar el baile</label><input class="lab-campo" id="en-disparador" type="text" autocomplete="off" placeholder="Por ejemplo: llegar tarde, el celular, la familia de uno"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="en-yo">Cuando pasa, yo hago…</label><input class="lab-campo" id="en-yo" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="en-yo-siento">…porque por dentro siento</label><input class="lab-campo" id="en-yo-siento" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="en-otro">Y el otro hace…</label><input class="lab-campo" id="en-otro" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="en-otro-siente">…quizás porque por dentro siente</label><input class="lab-campo" id="en-otro-siente" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="en-nombre">Un nombre para el baile</label><input class="lab-campo" id="en-nombre" type="text" autocomplete="off" placeholder="Por ejemplo: «el tren fantasma», «la ola», «el remolino»"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="en-frase">Una frase para cuando aparezca</label><input class="lab-campo" id="en-frase" type="text" autocomplete="off" placeholder="Por ejemplo: «Otra vez el remolino. No sos vos contra mí, es el remolino contra nosotros»"></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+
+    <section class="lab-estacion revelar" id="are" aria-labelledby="t-are">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-are">Accesible, receptivo, comprometido</h2>
+      <p class="lab-estacion__bajada">Johnson resumió lo que hace segura a una figura de apego en tres preguntas: ¿estás <strong>accesible</strong> (puedo llegar a vos)?, ¿sos <strong>receptivo</strong> (respondés a lo que siento)?, ¿estás <strong>comprometido</strong> (valorás lo que soy y te quedás)? Respondelas pensando primero en lo que recibís y después en lo que das.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="accesible-receptivo-comprometido" data-lab-form-titulo="Accesible, receptivo, comprometido" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="ar-acc">Accesible: ¿cuándo siento que puedo llegar al otro, y cuándo no?</label><textarea class="lab-texto" id="ar-acc" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="ar-rec">Receptivo: ¿cuándo siento que responde a lo que me pasa?</label><textarea class="lab-texto" id="ar-rec" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="ar-com">Comprometido: ¿cuándo siento que le importo y que se queda?</label><textarea class="lab-texto" id="ar-com" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="ar-yo">Y yo: ¿en cuál de las tres me cuesta más estar para el otro?</label><textarea class="lab-texto" id="ar-yo" rows="2"></textarea></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+
+    <section class="lab-estacion revelar" id="girar" aria-labelledby="t-girar">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-girar">Girar hacia el otro</h2>
+      <p class="lab-estacion__bajada">John Gottman y Janice Driver observaron parejas durante un día en un departamento-laboratorio y registraron los pequeños <strong>intentos de conexión</strong>: un comentario, una pregunta, un gesto. Cada intento puede recibir tres respuestas: girar hacia, girar en contra o girar lejos. En su seguimiento, las parejas que seguían juntas años después habían girado hacia el otro mucho más seguido. ¿Qué pasa en cada escena?</p>
+      <div class="lab-tarjeta" data-lab-quiz="girar-hacia">
+        <p class="lab-tarjeta__titulo">¿Hacia, en contra o lejos?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones lab-quiz__opciones--columna" role="group" aria-label="Elegí una respuesta"></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente escena</button></div>
+      </div>
+    </section>
+
+    <section class="lab-estacion revelar" id="abrazame" aria-labelledby="t-abrazame">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-abrazame">La conversación de apego</h2>
+      <p class="lab-estacion__bajada">En la terapia focalizada en las emociones, el momento de cambio suele ser una conversación en la que quien se retiraba se anima a acercarse y quien perseguía se anima a pedir desde la vulnerabilidad, no desde el reproche. Johnson la llamó «abrázame fuerte». Elegí un momento tranquilo, no en medio de una pelea. Unos 60 segundos por paso.</p>
+      <div class="lab-tarjeta" data-lab-pasos data-lab-pasos-segundos="60">
+        <ol class="lab-pasos">
+          <li><strong>Invitar.</strong> «¿Tenés un rato? Quiero hablar de nosotros, no para pelear sino porque me importa.»</li>
+          <li><strong>Nombrar el baile.</strong> «Me doy cuenta de que cuando pasa tal cosa, yo hago esto y vos hacés aquello, y terminamos lejos.»</li>
+          <li><strong>Lo que siento debajo.</strong> En lugar de lo que el otro hace mal, lo que te pasa a vos: «Me asusto», «me siento chico», «me siento solo».</li>
+          <li><strong>Lo que necesito.</strong> Un pedido simple y vulnerable: «Necesito saber que te importo», «necesito que no te vayas cuando me enojo».</li>
+          <li><strong>Escuchar al otro.</strong> Preguntá qué le pasa a él o a ella en el baile, y escuchá sin corregir.</li>
+          <li><strong>Cerrar con un gesto.</strong> Un abrazo, una mano, un «gracias por escucharme». La conversación no tiene que resolver todo: alcanza con que los acerque.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="lab-estacion revelar" id="rituales" aria-labelledby="t-rituales">
+      <p class="lab-estacion__num">06</p>
+      <h2 id="t-rituales">Rituales de conexión</h2>
+      <p class="lab-estacion__bajada">La seguridad no se construye solo en las grandes conversaciones, sino en la repetición de pequeños gestos previsibles. Gottman habla de rituales de conexión: momentos que la pareja sabe que van a estar. Sacá uno y propónganlo para esta semana.</p>
+      <div class="lab-tarjeta" data-lab-azar="rituales-conexion">
+        <p class="lab-tarjeta__titulo">Un ritual para probar</p>
+        <p class="lab-consigna lab-consigna--grande" data-lab-azar-texto aria-live="polite"></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-azar-otra>Otro ritual</button></div>
+      </div>
+    </section>
+
+    <section class="lab-estacion revelar" id="acuerdos" aria-labelledby="t-acuerdos">
+      <p class="lab-estacion__num">07</p>
+      <h2 id="t-acuerdos">Acuerdos de seguridad</h2>
+      <p class="lab-estacion__bajada">Una pareja con un miembro más ansioso y otro más evitativo puede encontrar un punto medio con acuerdos concretos: lo que calma al ansioso suele ser la previsibilidad; lo que calma al evitativo, saber que tiene espacio. Escríbanlos juntos, si se puede, y revísenlos en un mes.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="acuerdos-de-seguridad" data-lab-form-titulo="Nuestros acuerdos de seguridad" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="ac-aviso">Sobre avisar y responder</label><input class="lab-campo" id="ac-aviso" type="text" autocomplete="off" placeholder="Por ejemplo: «Si alguno se demora más de media hora, manda un mensaje»"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="ac-espacio">Sobre el espacio de cada uno</label><input class="lab-campo" id="ac-espacio" type="text" autocomplete="off" placeholder="Por ejemplo: «Los martes cada uno hace lo suyo, sin culpa»"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="ac-pausa">Sobre las pausas en una discusión</label><input class="lab-campo" id="ac-pausa" type="text" autocomplete="off" placeholder="Por ejemplo: «Cualquiera puede pedir veinte minutos, y quien la pide es quien retoma»"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="ac-reparar">Sobre reparar</label><input class="lab-campo" id="ac-reparar" type="text" autocomplete="off" placeholder="Por ejemplo: «No nos vamos a dormir sin un gesto, aunque sigamos enojados»"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="ac-revisar">Fecha para revisarlos</label><input class="lab-campo" id="ac-revisar" type="text" autocomplete="off"></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+
+    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete-dias">
+      <p class="lab-estacion__num">08</p>
+      <h2 id="t-siete-dias">Plan de 7 días</h2>
+      <p class="lab-estacion__bajada">Una práctica por día. Marquen las que vayan haciendo; queda guardado solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-plan="seguridad-pareja">
+        <ol class="lab-plan">
+          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Baile.</strong> Identificá qué baile se repite y cuál es tu paso.</span></label></li>
+          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Nombre.</strong> Ponerle nombre al baile y compartirlo en un momento tranquilo.</span></label></li>
+          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Intentos.</strong> Notá los intentos de conexión del otro y girá hacia al menos tres.</span></label></li>
+          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Ritual.</strong> Probá un ritual de conexión.</span></label></li>
+          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Debajo.</strong> En un roce, decí lo que sentís debajo en lugar de lo que el otro hizo mal.</span></label></li>
+          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Conversación.</strong> Hagan la conversación de apego, aunque sea corta.</span></label></li>
+          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Acuerdos.</strong> Escriban juntos dos acuerdos de seguridad.</span></label></li>
+        </ol>
+        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
+        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Estos ejercicios son para parejas en las que los dos se respetan, aun con problemas. La terapia focalizada en las emociones no se recomienda cuando hay violencia: ahí lo primero es la seguridad, y la responsabilidad nunca es de quien la recibe. Mirá el <a href="/laboratorio-de-violencia-en-el-vinculo/">laboratorio de violencia en el vínculo</a> y <a href="/ayuda-urgente/">ayuda urgente</a>. Si el baile se repite y no logran salir, una <a href="/recursos/terapia-de-pareja/">terapia de pareja</a> puede ayudar. Si querés consultarlo, podés <a href="/contacto/">escribirme</a>.</p>
+    </aside>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Johnson, S. (2008). <em>Hold Me Tight: Seven Conversations for a Lifetime of Love</em> (en castellano, <em>Abrázame fuerte</em>).</li>
+        <li>Johnson, S. M. (2004). <em>The Practice of Emotionally Focused Couple Therapy: Creating Connection</em>. Brunner-Routledge.</li>
+        <li>Driver, J. L. y Gottman, J. M. (2004). «Daily marital interactions and positive affect during marital conflict among newlywed couples». <em>Family Process</em>, 43(3), 301-314.</li>
+        <li>Gottman, J. M. y Silver, N. (1999). <em>The Seven Principles for Making Marriage Work</em> (en castellano, <em>Siete reglas de oro para vivir en pareja</em>).</li>
+        <li>White, M. y Epston, D. (1990). <em>Narrative Means to Therapeutic Ends</em> (en castellano, <em>Medios narrativos para fines terapéuticos</em>).</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

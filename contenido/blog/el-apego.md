@@ -57,6 +57,8 @@ Para reflexionar sobre tu forma de vincularte (sin tests ni etiquetas), podés u
 
 Cómo se ve el apego en la pareja adulta, y por qué los estilos no son un destino, lo desarrollo en [apego ansioso y evitativo](/recursos/apego-ansioso-y-evitativo/).
 
+Para trabajarlo paso a paso: [la seguridad ganada](/recursos/seguridad-ganada/), [cómo trabajar el apego ansioso](/recursos/como-trabajar-el-apego-ansioso/), [cómo trabajar el apego evitativo](/recursos/como-trabajar-el-apego-evitativo/), [apego desorganizado y temeroso](/recursos/apego-desorganizado-y-temeroso/) y el [laboratorio de apego seguro](/laboratorio-de-apego-seguro/).
+
 ## Contexto histórico
 
 Bowlby trabajó en Londres, en la Clínica Tavistock, y en 1951 redactó para la Organización Mundial de la Salud el informe *Maternal Care and Mental Health*, sobre los efectos de la separación y de la crianza en instituciones en los niños. Antes de él, la teoría psicoanalítica explicaba el vínculo con la madre sobre todo por la alimentación. Bowlby tomó ideas de la etología (el estudio de Konrad Lorenz sobre la impronta) y mostró que el vínculo responde a una necesidad propia de protección. Los experimentos de Harry Harlow con monos, en los años cincuenta, reforzaron la idea: las crías preferían una figura blanda que no les daba leche a otra de alambre que sí. También pesaron las observaciones de [René Spitz](/recursos/rene-spitz/) sobre bebés criados en instituciones, y los registros de James y Joyce Robertson sobre niños pequeños separados de sus padres durante una internación.
