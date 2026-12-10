@@ -69,6 +69,10 @@ Puede ser más difícil, porque sus tendencias se activan mutuamente, pero enten
 ## Para seguir
 
 - [Test de estilos de apego](/test-de-estilos-de-apego/)
+- [Cómo trabajar el apego ansioso](/recursos/como-trabajar-el-apego-ansioso/)
+- [Cómo trabajar el apego evitativo](/recursos/como-trabajar-el-apego-evitativo/)
+- [La seguridad ganada](/recursos/seguridad-ganada/)
+- [Laboratorio de seguridad en la pareja](/laboratorio-de-seguridad-en-la-pareja/)
 - [El apego](/recursos/el-apego/)
 - [John Bowlby](/recursos/john-bowlby/)
 - [Dependencia emocional](/recursos/dependencia-emocional/)

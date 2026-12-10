@@ -1,0 +1,171 @@
+<!--{
+  "ruta": "/laboratorio-del-apego-temeroso-y-desorganizado/",
+  "titulo": "Laboratorio del apego temeroso y desorganizado",
+  "descripcion": "Ejercicios para el apego temeroso y desorganizado: volver al presente, la ventana de tolerancia, las partes que buscan y temen, y personas seguras.",
+  "prioridad": 0.6,
+  "migas": [["Recursos", "/recursos/"], ["Laboratorios", "/laboratorios/"], ["Apego seguro", "/laboratorio-de-apego-seguro/"], ["Apego temeroso y desorganizado", "/laboratorio-del-apego-temeroso-y-desorganizado/"]],
+  "antetitulo": "Laboratorio de apego · Temeroso y desorganizado",
+  "h1": "Apego temeroso: <em>querer y temer a la vez</em>",
+  "bajada": "Cuando quien tenía que cuidar también daba miedo, acercarse y alejarse se vuelven dos peligros. Ejercicios suaves para sentirte a salvo primero, entender el vaivén y construir, de a poco, vínculos que no asusten.",
+  "respuesta": "El laboratorio del apego temeroso y desorganizado propone ejercicios graduales para quienes desean la cercanía y a la vez le temen. Explica el apego desorganizado descrito por Mary Main y Judith Solomon y el miedo sin solución, según Main y Erik Hesse; el estilo temeroso de Kim Bartholomew, y la advertencia del consenso de Pehr Granqvist y colegas (2017) de no usar la desorganización como diagnóstico. Incluye anclajes para volver al presente, la ventana de tolerancia de Daniel Siegel, un mapa del vaivén entre acercarse y alejarse, un diálogo entre la parte que busca y la parte que se protege, criterios de personas seguras y un plan de 7 días. Se recomienda trabajarlo acompañado en terapia.",
+  "scripts": ["lab-base.js", "laboratorio-apego.js"],
+  "wa_tema": "el laboratorio del apego temeroso y desorganizado",
+  "articulos": ["apego-desorganizado-y-temeroso", "trauma-complejo", "la-ventana-de-tolerancia"]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Le escribís que lo extrañás y, apenas responde con cariño, te dan ganas de borrar el mensaje. Querés que te abracen y, cuando pasa, el cuerpo se pone rígido. Te alejás para protegerte y, a la distancia, la soledad duele tanto que volvés. Desde afuera puede parecer contradicción; desde adentro es agotador.</p>
+        <p>Mary Main y Judith Solomon describieron en los años ochenta un patrón de apego que no encajaba en los otros: bebés que, al reencontrarse con su cuidador, se acercaban y se frenaban, se quedaban quietos o hacían movimientos sin rumbo. Main y Erik Hesse lo explicaron como un <strong>miedo sin solución</strong>: cuando la figura que debería calmar es también fuente de miedo, no hay estrategia que funcione. En los adultos, Kim Bartholomew describió un estilo parecido, el <strong>temeroso</strong>. Este laboratorio va despacio, y empieza por la seguridad. Para leer antes, <a href="/recursos/apego-desorganizado-y-temeroso/">apego desorganizado y temeroso</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Primero, estar a salvo.</strong> Nada de esto se hace en medio de un vínculo que daña.</li>
+        <li><strong>Despacio.</strong> Si algo te desborda, frená y volvé a la primera estación.</li>
+        <li><strong>Sin registro.</strong> Lo que escribas queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#presente">Volver al presente</a>
+      <a href="#ventana">Tu ventana</a>
+      <a href="#vaiven">El vaivén</a>
+      <a href="#partes">Dos partes</a>
+      <a href="#seguras">Personas seguras</a>
+      <a href="#etiqueta">No es una etiqueta</a>
+      <a href="#siete-dias">Plan de 7 días</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="presente" aria-labelledby="t-presente">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-presente">Volver al presente</h2>
+      <p class="lab-estacion__bajada">Cuando un vínculo actual toca una herida vieja, el cuerpo puede reaccionar como si el peligro de entonces estuviera pasando ahora. Anclarse en el presente le recuerda al cuerpo dónde y cuándo está. Sacá un anclaje y hacelo despacio; si uno no te sirve, probá otro.</p>
+      <div class="lab-tarjeta" data-lab-azar="anclas-presente">
+        <p class="lab-tarjeta__titulo">Un anclaje para volver</p>
+        <p class="lab-consigna lab-consigna--grande" data-lab-azar-texto aria-live="polite"></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-azar-otra>Otro anclaje</button></div>
+      </div>
+    </section>
+
+    <section class="lab-estacion revelar" id="ventana" aria-labelledby="t-ventana">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-ventana">Tu ventana de tolerancia</h2>
+      <p class="lab-estacion__bajada">Daniel Siegel llamó <a href="/recursos/la-ventana-de-tolerancia/">ventana de tolerancia</a> al margen en el que podemos sentir sin desbordarnos. Por arriba está la hiperactivación (pánico, furia, urgencia); por abajo, la hipoactivación (desconexión, entumecimiento, «no estar»). En el apego temeroso es frecuente pasar de un extremo al otro en un mismo encuentro. ¿Dónde estás ahora?</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="¿Dónde estás ahora?">
+          <label class="opcion"><input type="radio" name="vt-zona" value="arriba" checked><span>Arriba: acelerado, en alerta</span></label>
+          <label class="opcion"><input type="radio" name="vt-zona" value="dentro"><span>Dentro: puedo sentir y pensar</span></label>
+          <label class="opcion"><input type="radio" name="vt-zona" value="abajo"><span>Abajo: apagado, lejos</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="arriba"><p><strong>Para bajar:</strong> exhalaciones largas, agua fresca en la cara o las muñecas, apretar y soltar los puños, caminar. Evitá tomar decisiones sobre el vínculo en este estado; no es el momento de escribir ni de terminar nada.</p></div>
+        <div class="lab-panel" data-lab-panel="dentro" hidden><p><strong>Buen momento</strong> para hacer las estaciones que siguen, escribir o hablar con alguien de confianza. Notá cómo se siente estar acá: es el lugar al que vas a ir aprendiendo a volver.</p></div>
+        <div class="lab-panel" data-lab-panel="abajo" hidden><p><strong>Para subir:</strong> movimiento suave (balancearte, golpecitos en brazos y piernas), un olor fuerte, algo ácido o un caramelo de menta, mirar alrededor y nombrar colores, decir en voz alta dónde estás. Si te desconectás seguido, es importante hablarlo con un profesional; mirá <a href="/recursos/la-disociacion/">la disociación</a>.</p></div>
+      </div>
+    </section>
+
+    <section class="lab-estacion revelar" id="vaiven" aria-labelledby="t-vaiven">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-vaiven">El mapa del vaivén</h2>
+      <p class="lab-estacion__bajada">Acercarse despierta el miedo a ser herido; alejarse despierta el miedo a quedarse solo. Ponerle palabras al ciclo ayuda a verlo desde un poco más afuera, y a anticiparlo. Pensá en un vínculo en el que te pase.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="el-mapa-del-vaiven" data-lab-form-titulo="El mapa del vaivén" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="va-cerca">Cuando el vínculo se acerca, siento…</label><input class="lab-campo" id="va-cerca" type="text" autocomplete="off" placeholder="Por ejemplo: miedo a que me lastime, a que vea quién soy"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="va-hago-cerca">…y entonces hago</label><input class="lab-campo" id="va-hago-cerca" type="text" autocomplete="off" placeholder="Por ejemplo: busco una pelea, desaparezco, me congelo"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="va-lejos">Cuando el vínculo se aleja, siento…</label><input class="lab-campo" id="va-lejos" type="text" autocomplete="off" placeholder="Por ejemplo: pánico, vacío, que no valgo nada"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="va-hago-lejos">…y entonces hago</label><input class="lab-campo" id="va-hago-lejos" type="text" autocomplete="off" placeholder="Por ejemplo: escribo sin parar, prometo cambiar, vuelvo"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="va-medio">¿Cómo sería un punto medio, ni tan cerca ni tan lejos?</label><textarea class="lab-texto" id="va-medio" rows="2" placeholder="Por ejemplo: vernos dos veces por semana, avisar cuando necesito espacio, hablar de lo que me asusta en vez de actuarlo"></textarea></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+
+    <section class="lab-estacion revelar" id="partes" aria-labelledby="t-partes">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-partes">Dos partes que quieren cuidarte</h2>
+      <p class="lab-estacion__bajada">Muchas terapias trabajan con la idea de que en una persona conviven partes con intenciones distintas: la terapia de esquemas habla de modos, los sistemas familiares internos de Richard Schwartz, de partes. En el apego temeroso suele haber una parte que busca cercanía y otra que la teme. Las dos intentan protegerte. En lugar de pelear con ellas, probá escucharlas. Más en el <a href="/laboratorio-de-esquemas/">laboratorio de esquemas</a>.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="dos-partes" data-lab-form-titulo="Dos partes que quieren cuidarme" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="pt-busca">La parte que busca cercanía quiere…</label><input class="lab-campo" id="pt-busca" type="text" autocomplete="off" placeholder="Por ejemplo: que alguien me quiera de verdad, no estar sola"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="pt-busca-miedo">…y tiene miedo de</label><input class="lab-campo" id="pt-busca-miedo" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="pt-protege">La parte que se protege quiere…</label><input class="lab-campo" id="pt-protege" type="text" autocomplete="off" placeholder="Por ejemplo: que nadie me vuelva a lastimar como antes"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="pt-protege-miedo">…y tiene miedo de</label><input class="lab-campo" id="pt-protege-miedo" type="text" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="pt-gracias">Lo que le agradezco a cada una</label><textarea class="lab-texto" id="pt-gracias" rows="2"></textarea></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="pt-acuerdo">Un pequeño acuerdo entre las dos</label><input class="lab-campo" id="pt-acuerdo" type="text" autocomplete="off" placeholder="Por ejemplo: «Me acerco de a poco, y si algo me asusta, lo digo antes de irme»"></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+
+    <section class="lab-estacion revelar" id="seguras" aria-labelledby="t-seguras">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-seguras">Personas seguras</h2>
+      <p class="lab-estacion__bajada">Cuando el amor se aprendió mezclado con miedo, lo conocido puede sentirse como química, y la calma, como algo raro. Por eso ayuda tener criterios. Una persona segura no es perfecta: es alguien con quien el miedo puede bajar con el tiempo. Pensá en alguien de tu vida.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="personas-seguras" data-lab-form-titulo="Personas seguras" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="ps-quien">La persona en la que pienso</label><input class="lab-campo" id="ps-quien" type="text" autocomplete="off" placeholder="Solo queda en tu pantalla"></div>
+        <fieldset class="lab-paso"><legend class="lab-paso__titulo">Con esta persona…</legend><div class="opciones opciones--columna">
+          <label class="opcion"><input type="checkbox" name="ps-senal" value="Puedo decir que no sin consecuencias"><span>Puedo decir que no sin consecuencias</span></label>
+          <label class="opcion"><input type="checkbox" name="ps-senal" value="Respeta cuando pido tiempo"><span>Respeta cuando pido tiempo</span></label>
+          <label class="opcion"><input type="checkbox" name="ps-senal" value="Su humor es bastante previsible"><span>Su humor es bastante previsible</span></label>
+          <label class="opcion"><input type="checkbox" name="ps-senal" value="Cuando se enoja, no me asusta"><span>Cuando se enoja, no me asusta</span></label>
+          <label class="opcion"><input type="checkbox" name="ps-senal" value="Repara después de un desencuentro"><span>Repara después de un desencuentro</span></label>
+          <label class="opcion"><input type="checkbox" name="ps-senal" value="Me siento en alerta casi siempre"><span>Me siento en alerta casi siempre</span></label>
+          <label class="opcion"><input type="checkbox" name="ps-senal" value="Me controla, me amenaza o me humilla"><span>Me controla, me amenaza o me humilla</span></label>
+        </div></fieldset>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="ps-noto">¿Qué noto?</label><textarea class="lab-texto" id="ps-noto" rows="2"></textarea></div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+      <p class="lab-paso__ayuda" style="margin-top:.75rem">Si marcaste las dos últimas, lo primero no es trabajar tu apego sino tu seguridad. Mirá el <a href="/laboratorio-de-violencia-en-el-vinculo/">laboratorio de violencia en el vínculo</a> y el <a href="/laboratorio-plan-de-seguridad/">plan de seguridad</a>.</p>
+    </section>
+
+    <section class="lab-estacion revelar" id="etiqueta" aria-labelledby="t-etiqueta">
+      <p class="lab-estacion__num">06</p>
+      <h2 id="t-etiqueta">No es una etiqueta</h2>
+      <p class="lab-estacion__bajada">Sobre el apego desorganizado circulan muchas ideas apuradas. En 2017, un grupo de más de cuarenta investigadores, encabezados por Pehr Granqvist, publicó un consenso para corregir algunas. Elegí la idea que te llegó y mirá qué dice la investigación.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones opciones--columna" role="radiogroup" aria-label="Elegí una idea">
+          <label class="opcion"><input type="radio" name="et-idea" value="maltrato" checked><span>«Si tenés apego desorganizado, te maltrataron»</span></label>
+          <label class="opcion"><input type="radio" name="et-idea" value="trastorno"><span>«Es un trastorno»</span></label>
+          <label class="opcion"><input type="radio" name="et-idea" value="siempre"><span>«Es para siempre»</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="maltrato"><p><strong>No necesariamente.</strong> El maltrato aumenta mucho la probabilidad de desorganización, pero también aparece por otras vías: duelos no resueltos de los padres, situaciones que los asustaban a ellos, separaciones traumáticas. Y no todos los chicos maltratados la presentan. Por eso el consenso advierte que no sirve para diagnosticar maltrato en un caso individual.</p></div>
+        <div class="lab-panel" data-lab-panel="trastorno" hidden><p><strong>No.</strong> Es una clasificación de investigación sobre cómo se organiza la conducta de apego, no un diagnóstico clínico. Sí se asocia, en promedio, con más dificultades después, como la disociación, pero esa asociación no es un destino individual.</p></div>
+        <div class="lab-panel" data-lab-panel="siempre" hidden><p><strong>No.</strong> Los estilos de apego cambian con nuevas experiencias. Los vínculos previsibles y reparadores, incluida la relación con un terapeuta, pueden ir dándole al sistema una estrategia que antes no tenía. Es un camino más largo y conviene hacerlo acompañado, pero es un camino.</p></div>
+      </div>
+    </section>
+
+    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete-dias">
+      <p class="lab-estacion__num">07</p>
+      <h2 id="t-siete-dias">Plan de 7 días</h2>
+      <p class="lab-estacion__bajada">Una práctica suave por día. Si un día no podés, no pasa nada: el plan espera. Queda guardado solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-plan="apego-temeroso">
+        <ol class="lab-plan">
+          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Anclaje.</strong> Elegí un anclaje que te sirva y practicalo dos veces, en calma.</span></label></li>
+          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Ventana.</strong> Tres veces en el día, preguntate si estás arriba, dentro o abajo.</span></label></li>
+          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Vaivén.</strong> Escribí tu ciclo de acercarte y alejarte.</span></label></li>
+          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Partes.</strong> Escuchá a la parte que busca y a la que se protege.</span></label></li>
+          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Una persona segura.</strong> Pasá un rato con alguien con quien te sientas tranquilo.</span></label></li>
+          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Decirlo.</strong> Contale a alguien de confianza algo de lo que te asusta, en una frase.</span></label></li>
+          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Cuidarte.</strong> Hacé algo que le haga bien a tu cuerpo: dormir, caminar, comer rico.</span></label></li>
+        </ol>
+        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
+        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Este estilo suele estar ligado a historias dolorosas, y revisarlas a solas puede desbordar. Estos ejercicios son para estabilizar, no para entrar en recuerdos traumáticos: eso conviene hacerlo con un profesional. Si estás en un vínculo con violencia, si te desconectás con frecuencia o si aparecen pensamientos de hacerte daño, mirá <a href="/ayuda-urgente/">ayuda urgente</a> o llamá al 135 (CABA y GBA) o al 0800-345-1435 (todo el país). Si querés trabajarlo en terapia, podés <a href="/contacto/">escribirme</a>.</p>
+    </aside>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Main, M. y Solomon, J. (1990). «Procedures for identifying infants as disorganized/disoriented during the Ainsworth Strange Situation». En M. T. Greenberg, D. Cicchetti y E. M. Cummings (eds.), <em>Attachment in the Preschool Years</em>. University of Chicago Press.</li>
+        <li>Main, M. y Hesse, E. (1990). «Parents' unresolved traumatic experiences are related to infant disorganized attachment status». En el mismo volumen.</li>
+        <li>Bartholomew, K. y Horowitz, L. M. (1991). «Attachment styles among young adults: a test of a four-category model». <em>Journal of Personality and Social Psychology</em>, 61(2), 226-244.</li>
+        <li>Granqvist, P., Sroufe, L. A., Dozier, M., Hesse, E., Steele, M., van IJzendoorn, M. y otros (2017). «Disorganized attachment in infancy: a review of the phenomenon and its implications for clinicians and policy-makers». <em>Attachment &amp; Human Development</em>, 19(6), 534-558.</li>
+        <li>Siegel, D. J. (1999). <em>The Developing Mind</em>. Guilford.</li>
+        <li>Schwartz, R. C. (1995). <em>Internal Family Systems Therapy</em>. Guilford.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}
