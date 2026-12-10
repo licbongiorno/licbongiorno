@@ -1983,3 +1983,43 @@ a.lab-filtro { display: inline-flex; align-items: center; text-decoration: none;
 @media (prefers-reduced-motion: reduce) { .articulo-tarjeta__img img { transition: none; } }
 @media print { .portada__ilus { max-width: 70%; } .articulo-tarjeta__img { display: none; } }
 .articulo-tarjeta .saber { align-self: flex-start; }
+/* ---------- Telón de entrada del inicio: el símbolo se dibuja y el velo se abre (una vez por sesión) ---------- */
+.telon-capa { display: none; }
+.telon .telon-capa { display: block; position: fixed; inset: 0; z-index: 200; pointer-events: auto; cursor: pointer;
+  animation: telon-fin 0s linear 4.2s forwards; }
+.telon__velo { position: absolute; left: 0; right: 0; height: 50.5%; background: var(--papel);
+  transition: transform 1.15s cubic-bezier(.77, 0, .18, 1); }
+.telon__velo--arriba { top: 0; }
+.telon__velo--abajo { bottom: 0; }
+.telon__velo--abajo::before { content: ""; position: absolute; left: 50%; top: 0; width: min(46vw, 420px); height: 1px;
+  background: linear-gradient(90deg, transparent, var(--terracota), transparent); transform: translateX(-50%) scaleX(0);
+  animation: telon-linea 1.4s var(--ease-out) 1.5s forwards; }
+.telon__centro { position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; gap: 1.4rem;
+  transition: opacity .6s var(--ease), transform 1s var(--ease-out); }
+.telon__svg { width: clamp(110px, 22vw, 168px); height: auto; color: var(--salvia-profunda); overflow: visible; }
+.telon__trazo { stroke-dasharray: 1; stroke-dashoffset: 1; animation: trazo .9s var(--ease-out) forwards;
+  animation-delay: calc(.15s + var(--i) * .07s); }
+.telon__trazo:first-child { animation-duration: 1.4s; }
+.telon__semilla { transform-box: fill-box; transform-origin: center; transform: scale(0);
+  animation: semilla .6s var(--ease-out) forwards; animation-delay: calc(.35s + var(--i) * .06s); }
+.telon__frase { margin: 0; font-family: var(--f-display); font-size: clamp(1.6rem, 1.1rem + 2.4vw, 2.6rem); letter-spacing: -.01em; color: var(--tinta); }
+.telon__frase span, .telon__frase em { display: inline-block; opacity: 0; transform: translateY(.5em); filter: blur(6px);
+  animation: telon-palabra 1s var(--ease-out) forwards; }
+.telon__frase span { animation-delay: 1.15s; }
+.telon__frase em { animation-delay: 1.45s; color: var(--salvia-profunda); }
+/* Apertura: a los 2.9 s por sí sola, o antes si la persona toca, hace clic, scrollea o aprieta una tecla. */
+.telon .telon-capa .telon__velo--arriba { animation: telon-sube 1.15s cubic-bezier(.77, 0, .18, 1) 2.9s forwards; }
+.telon .telon-capa .telon__velo--abajo { animation: telon-baja 1.15s cubic-bezier(.77, 0, .18, 1) 2.9s forwards; }
+.telon .telon-capa .telon__centro { animation: telon-centro .9s var(--ease) 2.75s forwards; }
+.telon-capa.abre .telon__velo--arriba { animation: telon-sube 1s cubic-bezier(.77, 0, .18, 1) forwards; }
+.telon-capa.abre .telon__velo--abajo { animation: telon-baja 1s cubic-bezier(.77, 0, .18, 1) forwards; }
+.telon-capa.abre .telon__centro { animation: telon-centro .5s var(--ease) forwards; }
+.telon-capa.abre { pointer-events: none; animation: telon-fin 0s linear 1s forwards; }
+@keyframes telon-sube { to { transform: translateY(-101%); } }
+@keyframes telon-baja { to { transform: translateY(101%); } }
+@keyframes telon-centro { to { opacity: 0; transform: scale(1.06); } }
+@keyframes telon-linea { to { transform: translateX(-50%) scaleX(1); } }
+@keyframes telon-palabra { to { opacity: 1; transform: none; filter: none; } }
+@keyframes telon-fin { to { visibility: hidden; pointer-events: none; } }
+@media (prefers-reduced-motion: reduce) { .telon .telon-capa { display: none; } }
+@media print { .telon-capa { display: none !important; } }

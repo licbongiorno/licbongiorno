@@ -112,7 +112,22 @@
 
   /* ---------- Entrada del hero ---------- */
   var hero = document.querySelector(".hero");
-  if (hero) requestAnimationFrame(function () { requestAnimationFrame(function () { hero.classList.add("listo"); }); });
+  var entrarHero = function () { if (hero) requestAnimationFrame(function () { requestAnimationFrame(function () { hero.classList.add("listo"); }); }); };
+  /* Telón de entrada (solo en el inicio, una vez por sesión): el hero entra cuando el velo se abre. */
+  var telon = document.documentElement.classList.contains("telon") && document.querySelector(".telon-capa");
+  if (telon) {
+    var abierto = false, quitar = ["click", "keydown", "wheel", "touchstart"];
+    var abrir = function () {
+      if (abierto) return;
+      abierto = true;
+      telon.classList.add("abre");
+      quitar.forEach(function (ev) { window.removeEventListener(ev, abrir); });
+      setTimeout(entrarHero, 350);
+      setTimeout(function () { document.documentElement.classList.remove("telon"); }, 1200);
+    };
+    quitar.forEach(function (ev) { window.addEventListener(ev, abrir, { passive: true }); });
+    setTimeout(abrir, 2900);
+  } else entrarHero();
 
   /* ---------- Escalonado automático en grillas y listas ---------- */
   document.querySelectorAll(".motivos, .rasgos, .articulos, .opiniones, .pasos, .otras-corrientes, .modalidades, .canales, .glosario, .relacionados ul").forEach(function (grupo) {
