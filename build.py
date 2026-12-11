@@ -79,7 +79,8 @@ REGLAS_ESPECULACION = json.dumps({"prerender": [{"source": "document", "where": 
 # Script en línea mínimo: marca que hay JS antes del primer pintado (evita parpadeos).
 JS_INLINE = ('var d=document.documentElement;d.classList.add("js");'
              'try{var t=localStorage.getItem("nb-tema");if(t==="oscuro"||t==="claro")d.setAttribute("data-tema",t)}catch(e){}'
-             'try{if(sessionStorage.getItem("nb-logo"))d.classList.add("logo-visto");else sessionStorage.setItem("nb-logo","1")}catch(e){}')
+             'try{if(sessionStorage.getItem("nb-logo"))d.classList.add("logo-visto");else sessionStorage.setItem("nb-logo","1")}catch(e){}'
+             'try{if(location.pathname==="/"&&!sessionStorage.getItem("nb-telon")&&!matchMedia("(prefers-reduced-motion: reduce)").matches){d.classList.add("telon");sessionStorage.setItem("nb-telon","1")}}catch(e){}')
 JS_INLINE_HASH = base64.b64encode(hashlib.sha256(JS_INLINE.encode()).digest()).decode()
 
 
@@ -123,6 +124,23 @@ ICON = {
 # Símbolo de marca: un círculo abierto (ensō: proceso, no clausura) que aloja una semilla (lo que te habita).
 SIMBOLO = ('<svg class="marca__simbolo" viewBox="0 0 512 512" aria-hidden="true">'
            '<path d="M117.4 394.6A196 196 0 1 1 394.6 394.6" fill="none" stroke="currentColor" stroke-width="46" stroke-linecap="round"/><path d="M236.5 304.2A52 52 0 1 1 275.5 304.2" fill="none" stroke="#B49A6E" stroke-width="10" stroke-linecap="round"/><line x1="256.0" y1="204.0" x2="256.0" y2="176.0" stroke="#B49A6E" stroke-width="10" stroke-linecap="round"/><path d="M286.0 181.8A80 80 0 1 1 226.0 181.8" fill="none" stroke="#B49A6E" stroke-width="10" stroke-linecap="round"/><line x1="256.0" y1="336.0" x2="256.0" y2="364.0" stroke="#B49A6E" stroke-width="10" stroke-linecap="round"/><path d="M215.5 356.1A108 108 0 1 1 296.5 356.1" fill="none" stroke="#B49A6E" stroke-width="10" stroke-linecap="round"/><line x1="256.0" y1="148.0" x2="256.0" y2="120.0" stroke="#B49A6E" stroke-width="10" stroke-linecap="round"/><path d="M306.9 129.9A136 136 0 1 1 205.1 129.9" fill="none" stroke="#B49A6E" stroke-width="10" stroke-linecap="round"/><line x1="256.0" y1="392.0" x2="256.0" y2="420.0" stroke="#B49A6E" stroke-width="10" stroke-linecap="round"/><path d="M194.6 408.1A164 164 0 1 1 317.4 408.1" fill="none" stroke="#B49A6E" stroke-width="10" stroke-linecap="round"/><circle cx="256.0" cy="232.0" r="19" fill="#B49A6E"/><circle cx="280.0" cy="256.0" r="19" fill="#B49A6E"/><circle cx="256.0" cy="280.0" r="19" fill="#B49A6E"/><circle cx="232.0" cy="256.0" r="19" fill="#B49A6E"/><circle cx="256" cy="256" r="12" fill="#B49A6E"/><path d="M256 270 L256 326" stroke="#B49A6E" stroke-width="9" stroke-linecap="round"/></svg>')
+
+
+
+def _simbolo_telon():
+    """El símbolo de marca preparado para dibujarse por partes en el telón de entrada del inicio."""
+    svg, n = SIMBOLO.replace('class="marca__simbolo"', 'class="telon__svg"'), [0]
+
+    def trazo(m):
+        n[0] += 1
+        return f'<{m.group(1)} class="telon__trazo" pathLength="1" style="--i:{n[0]}" '
+
+    def semilla(m):
+        n[0] += 1
+        return f'<circle class="telon__semilla" style="--i:{n[0]}" '
+    svg = re.sub(r"<(path|line) ", trazo, svg)
+    return re.sub(r"<circle ", semilla, svg)
+
 
 FORMAS = [  # formas orgánicas para las tarjetas (piedra, onda, hoja, círculo abierto)
     '<svg class="motivo__forma" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M8 25c0-8 6.5-13 13.5-13S33 16.5 33 23.5 27 32 19.5 32 8 31 8 25z"/></svg>',
@@ -4090,6 +4108,9 @@ def reemplazos(cuerpo, ruta):
         "arte_hero": lambda: ARTE_HERO,
         "deco_enso": lambda: DECO_ENSO,
         "simbolo": lambda: SIMBOLO,
+        "telon": lambda: (f'<div class="telon-capa" aria-hidden="true"><div class="telon__velo telon__velo--arriba"></div>'
+                          f'<div class="telon__velo telon__velo--abajo"></div><div class="telon__centro">{_simbolo_telon()}'
+                          '<p class="telon__frase"><span>Lo que</span> <em>te habita</em></p></div></div>'),
         "articulos": lambda: articulos_lista(),
         "articulos_3": lambda: articulos_lista(limite=3),
         "opiniones": bloque_opiniones,
