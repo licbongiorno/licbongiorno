@@ -113,20 +113,20 @@
   /* ---------- Entrada del hero ---------- */
   var hero = document.querySelector(".hero");
   var entrarHero = function () { if (hero) requestAnimationFrame(function () { requestAnimationFrame(function () { hero.classList.add("listo"); }); }); };
-  /* Telón de entrada (solo en el inicio, una vez por sesión): el hero entra cuando el velo se abre. */
+  /* Telón de entrada (solo en el inicio, una vez por sesión): el hero entra mientras el umbral se abre. */
   var telon = document.documentElement.classList.contains("telon") && document.querySelector(".telon-capa");
   if (telon) {
-    var abierto = false, quitar = ["click", "keydown", "wheel", "touchstart"];
-    var abrir = function () {
+    var abierto = false, gestos = ["click", "keydown", "wheel", "touchstart"], AUTO = 4600;
+    var cerrar = function () { document.documentElement.classList.remove("telon"); };
+    var abrir = function (ev) {
       if (abierto) return;
       abierto = true;
-      telon.classList.add("abre");
-      quitar.forEach(function (ev) { window.removeEventListener(ev, abrir); });
-      setTimeout(entrarHero, 350);
-      setTimeout(function () { document.documentElement.classList.remove("telon"); }, 1200);
+      gestos.forEach(function (g) { window.removeEventListener(g, abrir); });
+      if (ev) { telon.classList.add("abre"); setTimeout(entrarHero, 300); setTimeout(cerrar, 1450); }
+      else { setTimeout(entrarHero, 250); setTimeout(cerrar, 1450); }
     };
-    quitar.forEach(function (ev) { window.addEventListener(ev, abrir, { passive: true }); });
-    setTimeout(abrir, 2900);
+    gestos.forEach(function (g) { window.addEventListener(g, abrir, { passive: true }); });
+    setTimeout(abrir, AUTO);
   } else entrarHero();
 
   /* ---------- Escalonado automático en grillas y listas ---------- */
