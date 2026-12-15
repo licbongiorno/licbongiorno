@@ -142,6 +142,32 @@ def _simbolo_telon():
     return re.sub(r"<circle ", semilla, svg)
 
 
+# Lo que trae a alguien a consulta: flota en el telón y se acerca al centro, donde es escuchado.
+TELON_VOCES = ["la ansiedad", "un duelo", "un sueño que vuelve", "lo que se repite", "una pregunta que no se va",
+               "el enojo", "la pareja", "lo que callás", "una crisis", "el miedo", "un cambio de etapa", "el cansancio"]
+
+
+def telon_html():
+    """Telón de entrada del inicio: lo que nos habita se acerca, es escuchado, toma forma y abre un umbral."""
+    import math
+    voces = []
+    for i, v in enumerate(TELON_VOCES):
+        ang = -90 + i * (360 / len(TELON_VOCES)) + (11 if i % 2 else -7)
+        r = 1 if i % 2 else .82
+        x, y = math.cos(math.radians(ang)) * 38 * r, math.sin(math.radians(ang)) * 34 * r
+        voces.append(f'<span class="telon__voz" style="--x:{x:.1f};--y:{y:.1f};--i:{i}">{v}</span>')
+    return ('<div class="telon-capa">'
+            '<div class="telon__escena" aria-hidden="true">'
+            '<div class="telon__ondas"><i></i><i></i><i></i></div>'
+            f'<div class="telon__voces">{"".join(voces)}</div>'
+            f'<div class="telon__centro">{_simbolo_telon()}'
+            '<p class="telon__frase"><span>Lo que</span> <em>te habita</em></p>'
+            '<p class="telon__firma"><span>Lic. Nicolás Raúl Bongiorno, psicólogo clínico</span>'
+            '<span>Psicoterapia para adolescentes y adultos, en Alta Gracia y online</span></p></div>'
+            '<div class="telon__anillo"></div><div class="telon__avance"></div></div>'
+            '<button class="telon__saltar" type="button">Saltar introducción</button></div>')
+
+
 FORMAS = [  # formas orgánicas para las tarjetas (piedra, onda, hoja, círculo abierto)
     '<svg class="motivo__forma" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M8 25c0-8 6.5-13 13.5-13S33 16.5 33 23.5 27 32 19.5 32 8 31 8 25z"/></svg>',
     '<svg class="motivo__forma" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><ellipse cx="20" cy="22" rx="16" ry="5"/><ellipse cx="20" cy="22" rx="9" ry="2.6"/><circle cx="20" cy="12" r="3"/></svg>',
@@ -4108,9 +4134,7 @@ def reemplazos(cuerpo, ruta):
         "arte_hero": lambda: ARTE_HERO,
         "deco_enso": lambda: DECO_ENSO,
         "simbolo": lambda: SIMBOLO,
-        "telon": lambda: (f'<div class="telon-capa" aria-hidden="true"><div class="telon__velo telon__velo--arriba"></div>'
-                          f'<div class="telon__velo telon__velo--abajo"></div><div class="telon__centro">{_simbolo_telon()}'
-                          '<p class="telon__frase"><span>Lo que</span> <em>te habita</em></p></div></div>'),
+        "telon": lambda: telon_html(),
         "articulos": lambda: articulos_lista(),
         "articulos_3": lambda: articulos_lista(limite=3),
         "opiniones": bloque_opiniones,

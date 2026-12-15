@@ -1983,43 +1983,102 @@ a.lab-filtro { display: inline-flex; align-items: center; text-decoration: none;
 @media (prefers-reduced-motion: reduce) { .articulo-tarjeta__img img { transition: none; } }
 @media print { .portada__ilus { max-width: 70%; } .articulo-tarjeta__img { display: none; } }
 .articulo-tarjeta .saber { align-self: flex-start; }
-/* ---------- Telón de entrada del inicio: el símbolo se dibuja y el velo se abre (una vez por sesión) ---------- */
+/* ---------- Telón de entrada del inicio (una vez por sesión) ----------
+   Relato en cinco tiempos: una escucha que late (ondas), lo que trae a alguien a consulta se acerca al centro (voces),
+   toma forma en el símbolo, aparece la firma profesional y el centro se abre como un umbral hacia el inicio.
+   T = 4.6 s es la apertura automática; JS la adelanta con clic, toque, tecla, scroll o «Saltar introducción». */
+@property --iris { syntax: "<length>"; inherits: false; initial-value: 0px; }
 .telon-capa { display: none; }
-.telon .telon-capa { display: block; position: fixed; inset: 0; z-index: 200; pointer-events: auto; cursor: pointer;
-  animation: telon-fin 0s linear 4.2s forwards; }
-.telon__velo { position: absolute; left: 0; right: 0; height: 50.5%; background: var(--papel);
-  transition: transform 1.15s cubic-bezier(.77, 0, .18, 1); }
-.telon__velo--arriba { top: 0; }
-.telon__velo--abajo { bottom: 0; }
-.telon__velo--abajo::before { content: ""; position: absolute; left: 50%; top: 0; width: min(46vw, 420px); height: 1px;
-  background: linear-gradient(90deg, transparent, var(--terracota), transparent); transform: translateX(-50%) scaleX(0);
-  animation: telon-linea 1.4s var(--ease-out) 1.5s forwards; }
-.telon__centro { position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; gap: 1.4rem;
-  transition: opacity .6s var(--ease), transform 1s var(--ease-out); }
-.telon__svg { width: clamp(110px, 22vw, 168px); height: auto; color: var(--salvia-profunda); overflow: visible; }
+.telon .telon-capa { display: block; position: fixed; inset: 0; z-index: 200; animation: telon-fin 0s linear 6s forwards; }
+.telon__escena { position: absolute; inset: 0; overflow: hidden; cursor: pointer;
+  background: radial-gradient(ellipse 70% 60% at 50% 48%, var(--papel) 0%, var(--papel) 40%, var(--beige) 100%);
+  -webkit-mask-image: radial-gradient(circle at 50% 50%, transparent var(--iris), #000 calc(var(--iris) + 1px));
+  mask-image: radial-gradient(circle at 50% 50%, transparent var(--iris), #000 calc(var(--iris) + 1px)); }
+.telon__escena::after { content: ""; position: absolute; inset: 0; background-image: var(--grano, none); opacity: .5; pointer-events: none; }
+
+/* 1. Ondas: la escucha que late desde el centro */
+.telon__ondas i { position: absolute; left: 50%; top: 50%; width: 9rem; height: 9rem; margin: -4.5rem 0 0 -4.5rem; border-radius: 50%;
+  border: 1px solid var(--salvia); opacity: 0; transform: scale(.2); animation: telon-onda 2.6s var(--ease-out) forwards; }
+.telon__ondas i:nth-child(2) { animation-delay: .65s; border-color: #B49A6E; }
+.telon__ondas i:nth-child(3) { animation-delay: 1.3s; }
+
+/* 2. Voces: lo que nos trae se acerca y se disuelve en el centro, donde es escuchado */
+.telon__voz { position: absolute; left: 50%; top: 50%; white-space: nowrap; font-family: var(--f-serif); font-style: italic;
+  font-size: clamp(.95rem, .8rem + .6vw, 1.35rem); color: var(--tinta-suave); opacity: 0; will-change: transform, opacity, filter;
+  transform: translate(-50%, -50%) translate(calc(var(--x) * 1vw), calc(var(--y) * 1vh));
+  animation: telon-voz 2.3s cubic-bezier(.45, .05, .25, 1) forwards; animation-delay: calc(.15s + var(--i) * .11s); }
+.telon__voz:nth-child(3n) { font-size: clamp(1.1rem, .9rem + .9vw, 1.7rem); color: var(--tinta); }
+.telon__voz:nth-child(4n+1) { color: var(--salvia-profunda); }
+
+/* 3. Forma: el símbolo se dibuja */
+.telon__centro { position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; text-align: center;
+  gap: 1.25rem; padding: 1.5rem; }
+.telon__svg { width: clamp(104px, 20vw, 156px); height: auto; color: var(--salvia-profunda); overflow: visible;
+  transform: scale(.94); animation: telon-respira 3.4s var(--ease-out) 1.4s forwards; }
 .telon__trazo { stroke-dasharray: 1; stroke-dashoffset: 1; animation: trazo .9s var(--ease-out) forwards;
-  animation-delay: calc(.15s + var(--i) * .07s); }
-.telon__trazo:first-child { animation-duration: 1.4s; }
+  animation-delay: calc(1.45s + var(--i) * .065s); }
+.telon__trazo:first-child { animation-duration: 1.5s; animation-delay: 1.35s; }
 .telon__semilla { transform-box: fill-box; transform-origin: center; transform: scale(0);
-  animation: semilla .6s var(--ease-out) forwards; animation-delay: calc(.35s + var(--i) * .06s); }
-.telon__frase { margin: 0; font-family: var(--f-display); font-size: clamp(1.6rem, 1.1rem + 2.4vw, 2.6rem); letter-spacing: -.01em; color: var(--tinta); }
-.telon__frase span, .telon__frase em { display: inline-block; opacity: 0; transform: translateY(.5em); filter: blur(6px);
-  animation: telon-palabra 1s var(--ease-out) forwards; }
-.telon__frase span { animation-delay: 1.15s; }
-.telon__frase em { animation-delay: 1.45s; color: var(--salvia-profunda); }
-/* Apertura: a los 2.9 s por sí sola, o antes si la persona toca, hace clic, scrollea o aprieta una tecla. */
-.telon .telon-capa .telon__velo--arriba { animation: telon-sube 1.15s cubic-bezier(.77, 0, .18, 1) 2.9s forwards; }
-.telon .telon-capa .telon__velo--abajo { animation: telon-baja 1.15s cubic-bezier(.77, 0, .18, 1) 2.9s forwards; }
-.telon .telon-capa .telon__centro { animation: telon-centro .9s var(--ease) 2.75s forwards; }
-.telon-capa.abre .telon__velo--arriba { animation: telon-sube 1s cubic-bezier(.77, 0, .18, 1) forwards; }
-.telon-capa.abre .telon__velo--abajo { animation: telon-baja 1s cubic-bezier(.77, 0, .18, 1) forwards; }
-.telon-capa.abre .telon__centro { animation: telon-centro .5s var(--ease) forwards; }
-.telon-capa.abre { pointer-events: none; animation: telon-fin 0s linear 1s forwards; }
-@keyframes telon-sube { to { transform: translateY(-101%); } }
-@keyframes telon-baja { to { transform: translateY(101%); } }
-@keyframes telon-centro { to { opacity: 0; transform: scale(1.06); } }
-@keyframes telon-linea { to { transform: translateX(-50%) scaleX(1); } }
+  animation: semilla .6s var(--ease-out) forwards; animation-delay: calc(1.6s + var(--i) * .05s); }
+
+/* 4. Nombre y firma */
+.telon__frase { margin: 0; font-family: var(--f-display); font-size: clamp(1.9rem, 1.2rem + 3vw, 3.2rem); line-height: 1.05;
+  letter-spacing: -.015em; color: var(--tinta); }
+.telon__frase span, .telon__frase em { display: inline-block; opacity: 0; transform: translateY(.45em); filter: blur(8px);
+  animation: telon-palabra 1.1s var(--ease-out) forwards; }
+.telon__frase span { animation-delay: 2.45s; }
+.telon__frase em { animation-delay: 2.7s; color: var(--salvia-profunda); }
+.telon__firma { margin: .25rem 0 0; max-width: 34rem; text-wrap: balance; display: grid; gap: .45rem; font-family: var(--f-sans); color: var(--tinta-suave); }
+.telon__firma span { display: block; opacity: 0; transform: translateY(.6em); animation: telon-palabra .9s var(--ease-out) forwards; }
+.telon__firma span:first-child { font-size: clamp(.8rem, .74rem + .3vw, .95rem); font-weight: 600; letter-spacing: .04em; color: var(--tinta); animation-delay: 3.15s; }
+.telon__firma span:last-child { font-size: clamp(.78rem, .72rem + .25vw, .9rem); letter-spacing: .02em; animation-delay: 3.4s; }
+.telon__firma span:first-child::after { content: ""; display: block; width: 2.5rem; height: 1px; margin: .6rem auto 0;
+  background: linear-gradient(90deg, transparent, var(--terracota), transparent); transform: scaleX(0);
+  animation: telon-linea 1s var(--ease-out) 3.35s forwards; }
+
+/* Avance y salto */
+.telon__avance { position: absolute; left: 0; right: 0; bottom: 0; height: 2px; background: var(--salvia); opacity: .55;
+  transform-origin: 0 50%; transform: scaleX(0); animation: telon-avance 4.6s linear forwards; }
+.telon__saltar { position: absolute; right: clamp(1rem, 3vw, 2rem); bottom: clamp(1rem, 3vw, 1.75rem); z-index: 1;
+  font: 500 var(--t-xs) / 1 var(--f-sans); letter-spacing: .03em; color: var(--tinta-suave); background: transparent;
+  border: 1px solid var(--linea); border-radius: 999px; padding: .7rem 1.1rem; cursor: pointer; opacity: 0;
+  animation: telon-palabra .6s var(--ease) .9s forwards; transition: color .2s var(--ease), border-color .2s var(--ease); }
+.telon__saltar:hover { color: var(--tinta); border-color: var(--tinta-suave); }
+.telon__saltar:focus-visible { outline: 2px solid var(--foco); outline-offset: 3px; }
+
+/* 5. Umbral: el centro se abre en círculo, con un anillo cálido en el borde */
+.telon__anillo { position: absolute; left: 50%; top: 50%; width: 0; height: 0; border-radius: 50%; transform: translate(-50%, -50%);
+  box-shadow: 0 0 0 1px var(--terracota), 0 0 40px 2px rgba(244, 162, 97, .25); opacity: 0; pointer-events: none; }
+.telon .telon-capa .telon__escena { animation: telon-iris 1.35s cubic-bezier(.76, 0, .2, 1) 4.6s forwards; }
+.telon .telon-capa .telon__anillo { animation: telon-anillo 1.35s cubic-bezier(.76, 0, .2, 1) 4.6s forwards; }
+.telon .telon-capa .telon__centro { animation: telon-centro .7s var(--ease) 4.35s forwards; }
+.telon .telon-capa .telon__saltar { animation: telon-palabra .6s var(--ease) .9s forwards, telon-sale .4s var(--ease) 4.4s forwards; }
+/* Apertura adelantada: nombres de animación distintos para que arranquen en el momento del gesto. */
+.telon-capa.abre { pointer-events: none; animation: telon-fin 0s linear 1.4s forwards; }
+.telon-capa.abre .telon__escena { animation: telon-iris-ya 1.15s cubic-bezier(.76, 0, .2, 1) .15s forwards; }
+.telon-capa.abre .telon__anillo { animation: telon-anillo-ya 1.15s cubic-bezier(.76, 0, .2, 1) .15s forwards; }
+.telon-capa.abre .telon__centro { animation: telon-centro-ya .45s var(--ease) forwards; }
+.telon-capa.abre .telon__voces, .telon-capa.abre .telon__ondas, .telon-capa.abre .telon__avance { animation: telon-sale .35s var(--ease) forwards; }
+.telon-capa.abre .telon__saltar { animation: telon-sale .25s var(--ease) forwards; }
+
+@keyframes telon-onda { 0% { opacity: 0; transform: scale(.2); } 18% { opacity: .55; } 100% { opacity: 0; transform: scale(5.5); } }
+@keyframes telon-voz {
+  0% { opacity: 0; filter: blur(6px); transform: translate(-50%, -50%) translate(calc(var(--x) * 1.08vw), calc(var(--y) * 1.08vh)) scale(1.04); }
+  28% { opacity: .85; filter: blur(0); }
+  70% { opacity: .5; filter: blur(.5px); }
+  100% { opacity: 0; filter: blur(5px); transform: translate(-50%, -50%) translate(calc(var(--x) * .1vw), calc(var(--y) * .1vh)) scale(.62); } }
+@keyframes telon-respira { to { transform: scale(1); } }
 @keyframes telon-palabra { to { opacity: 1; transform: none; filter: none; } }
+@keyframes telon-linea { to { transform: scaleX(1); } }
+@keyframes telon-avance { to { transform: scaleX(1); } }
+@keyframes telon-centro { to { opacity: 0; transform: scale(1.05); filter: blur(4px); } }
+@keyframes telon-centro-ya { to { opacity: 0; transform: scale(1.05); filter: blur(4px); } }
+@keyframes telon-sale { to { opacity: 0; } }
+@keyframes telon-iris { 0% { --iris: 0px; opacity: 1; } 80% { opacity: 1; } 100% { --iris: 120vmax; opacity: 0; } }
+@keyframes telon-iris-ya { 0% { --iris: 0px; opacity: 1; } 80% { opacity: 1; } 100% { --iris: 120vmax; opacity: 0; } }
+@keyframes telon-anillo { 0% { width: 0; height: 0; opacity: 0; } 12% { opacity: 1; } 100% { width: 240vmax; height: 240vmax; opacity: 0; } }
+@keyframes telon-anillo-ya { 0% { width: 0; height: 0; opacity: 0; } 12% { opacity: 1; } 100% { width: 240vmax; height: 240vmax; opacity: 0; } }
 @keyframes telon-fin { to { visibility: hidden; pointer-events: none; } }
+@media (max-width: 40rem) { .telon__voz:nth-child(n+9) { display: none; } }
 @media (prefers-reduced-motion: reduce) { .telon .telon-capa { display: none; } }
 @media print { .telon-capa { display: none !important; } }
