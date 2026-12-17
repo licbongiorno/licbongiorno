@@ -50,6 +50,22 @@
 .lab-plan input:checked + span { color: var(--piedra-oscura); }
 .lab-plan input:checked + span strong { text-decoration: line-through; text-decoration-color: var(--terracota); }
 .lab-plan__progreso { margin: 1rem 0 0; font-family: var(--f-sans); font-weight: 600; color: var(--salvia-profunda); }
+.lab-recorrido { list-style: none; margin: 0; padding: 0; display: grid; gap: 1rem; counter-reset: fase; }
+.lab-fase { position: relative; padding: 1.2rem 1.25rem 1.25rem; border-radius: var(--r-s); background: var(--beige); border-left: 3px solid var(--linea); transition: border-color .2s, opacity .2s; }
+.lab-fase--actual { border-left-color: var(--terracota); }
+.lab-fase--hecha { border-left-color: var(--salvia-profunda); }
+.lab-fase__momento { margin: 0 0 .2rem; font-family: var(--f-sans); font-size: var(--t-sm); font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: var(--salvia-profunda); }
+.lab-fase h3 { margin: 0 0 .5rem; }
+.lab-fase__cuerpo p { margin: 0 0 .6rem; }
+.lab-fase__cuerpo ul { margin: 0 0 .6rem; padding-left: 1.1rem; display: grid; gap: .3rem; }
+.lab-fase details { margin: .4rem 0 .8rem; font-size: var(--t-sm); }
+.lab-fase summary { cursor: pointer; font-family: var(--f-sans); font-weight: 600; color: var(--terracota-profunda); }
+.lab-fase details p { margin: .5rem 0 0; }
+.lab-fase__senal { margin: .8rem 0 .6rem; font-size: var(--t-sm); color: var(--piedra-oscura); }
+.lab-fase .lab-texto { background: var(--papel); min-height: 5.5rem; }
+.lab-fase__hecha { display: flex; gap: .6rem; align-items: center; margin-top: .7rem; font-size: var(--t-sm); cursor: pointer; }
+.lab-fase__hecha input { width: 20px; height: 20px; accent-color: var(--salvia-profunda); }
+.lab-recorrido__progreso { margin: 1rem 0 0; font-family: var(--f-sans); font-weight: 600; color: var(--salvia-profunda); }
 .lab-cuidado { margin-top: 2.5rem; padding: 1.25rem 1.5rem; border-radius: var(--r-m); background: var(--terracota-suave); color: var(--tinta); font-size: var(--t-sm); }
 .lab-cuidado p { margin: 0; }
 @media (prefers-reduced-motion: no-preference) {

@@ -108,6 +108,55 @@
     actualizar();
   });
 
+  /* Recorridos: <div data-lab-recorrido="clave"> con <li data-fase> por momento. Cada fase tiene un título (h3),
+     una nota libre [data-fase-nota] y una casilla [data-fase-hecha]. Sin fechas ni días: avanza cuando la persona
+     lo decide. [data-recorrido-progreso], [data-recorrido-bajar] (descarga las notas) y [data-recorrido-reiniciar]. */
+  document.querySelectorAll("[data-lab-recorrido]").forEach(function (rec) {
+    var clave = "lab-recorrido-" + rec.getAttribute("data-lab-recorrido");
+    var fases = Array.prototype.slice.call(rec.querySelectorAll("[data-fase]")), total = fases.length;
+    var prog = rec.querySelector("[data-recorrido-progreso]");
+    var leer = function () { try { return JSON.parse(localStorage.getItem(clave) || "{}"); } catch (e) { return {}; } };
+    var datos = leer();
+    var escribir = function () { try { localStorage.setItem(clave, JSON.stringify(datos)); } catch (e) { /* sin almacenamiento */ } };
+    var actualizar = function () {
+      var hechas = 0, actual = -1;
+      fases.forEach(function (f, i) {
+        var c = f.querySelector("[data-fase-hecha]"), listo = !!(c && c.checked);
+        if (listo) hechas++; else if (actual < 0) actual = i;
+        f.classList.toggle("lab-fase--hecha", listo);
+        f.classList.toggle("lab-fase--actual", false);
+      });
+      if (actual >= 0) fases[actual].classList.add("lab-fase--actual");
+      rec.classList.toggle("completo", hechas === total);
+      if (prog) prog.textContent = hechas === total
+        ? "Recorriste los " + total + " momentos. No es un final: podés volver al primero con otra cosa propia."
+        : "Estás en el momento " + (actual + 1) + " de " + total + ". Sin apuro: cada uno lleva el tiempo que necesite.";
+    };
+    fases.forEach(function (f, i) {
+      var nota = f.querySelector("[data-fase-nota]"), c = f.querySelector("[data-fase-hecha]");
+      var d = datos[i] || {};
+      if (nota) { nota.value = d.nota || ""; nota.addEventListener("input", function () { datos[i] = datos[i] || {}; datos[i].nota = nota.value; escribir(); }); }
+      if (c) { c.checked = !!d.hecha; c.addEventListener("change", function () { datos[i] = datos[i] || {}; datos[i].hecha = c.checked; escribir(); actualizar(); }); }
+    });
+    var bajar = rec.querySelector("[data-recorrido-bajar]");
+    if (bajar) bajar.addEventListener("click", function () {
+      var titulo = (rec.getAttribute("data-recorrido-titulo") || document.title).trim();
+      var txt = titulo + "\n\n" + fases.map(function (f, i) {
+        var h = f.querySelector("h3"), nota = f.querySelector("[data-fase-nota]");
+        return (i + 1) + ". " + (h ? h.textContent.trim() : "") + "\n" + ((nota && nota.value.trim()) || "(sin notas)");
+      }).join("\n\n") + "\n";
+      LAB.guardarTexto("recorrido-" + rec.getAttribute("data-lab-recorrido") + ".txt", txt);
+    });
+    var reiniciar = rec.querySelector("[data-recorrido-reiniciar]");
+    if (reiniciar) reiniciar.addEventListener("click", function () {
+      if (!window.confirm("¿Borrar las notas y empezar el recorrido de nuevo?")) return;
+      datos = {}; escribir();
+      fases.forEach(function (f) { var n = f.querySelector("[data-fase-nota]"), c = f.querySelector("[data-fase-hecha]"); if (n) n.value = ""; if (c) c.checked = false; });
+      actualizar();
+    });
+    actualizar();
+  });
+
   /* Quizzes: <div data-lab-quiz="nombre"> con [data-lab-quiz-frase], [data-lab-quiz-opciones] (botones [data-lab-quiz-opcion]),
      [data-lab-quiz-resultado], [data-lab-quiz-marcador] y [data-lab-quiz-siguiente]. Se registra con LAB.quiz(nombre, items).
      Cada item: { t: "frase", r: "a"|"b" (o el índice de la opción correcta), e: "explicación", ops: ["opción 1", ...] (opcional) }.
