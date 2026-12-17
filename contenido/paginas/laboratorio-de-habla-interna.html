@@ -1,7 +1,7 @@
 <!--{
   "ruta": "/laboratorio-de-habla-interna/",
   "titulo": "Laboratorio de habla interna: cómo te hablás",
-  "descripcion": "Ejercicios sobre el habla interna de Vygotsky: escuchar cómo te hablás, guiarte en voz alta, hablarte en segunda persona, la voz crítica y un plan de 7 días.",
+  "descripcion": "Ejercicios sobre el habla interna de Vygotsky: escuchar cómo te hablás, guiarte en voz alta, hablarte en segunda persona, la voz crítica y un recorrido propio.",
   "prioridad": 0.6,
   "migas": [
     [
@@ -20,7 +20,7 @@
   "antetitulo": "Laboratorio",
   "h1": "Laboratorio de <em>habla interna</em>",
   "bajada": "Para Lev Vygotsky, el lenguaje con el que pensamos empezó siendo una conversación con otros. Ejercicios para escuchar cómo te hablás por dentro, usar esa voz para guiarte en tareas difíciles y aflojar la que solo critica.",
-  "respuesta": "El laboratorio de habla interna ofrece ejercicios sobre el diálogo interno: una práctica para escuchar cómo te hablás, un quiz para distinguir frases que instruyen, animan o critican, una estación para guiarte en voz alta en una tarea difícil, otra para hablarte en segunda persona como propone la investigación de Ethan Kross, otra para reescribir la voz crítica, una viñeta y un plan de 7 días. Parte de la teoría de Vygotsky y de la investigación actual sobre el habla interna. No es un tratamiento.",
+  "respuesta": "El laboratorio de habla interna ofrece ejercicios sobre el diálogo interno: una práctica para escuchar cómo te hablás, un quiz para distinguir frases que instruyen, animan o critican, una estación para guiarte en voz alta en una tarea difícil, otra para hablarte en segunda persona como propone la investigación de Ethan Kross, otra para reescribir la voz crítica, una viñeta y un recorrido propio. Parte de la teoría de Vygotsky y de la investigación actual sobre el habla interna. No es un tratamiento.",
   "scripts": [
     "lab-base.js",
     "laboratorio-tematicos-7.js",
@@ -56,7 +56,7 @@
       <a href="#voz-critica">La voz crítica y la voz amable</a>
       <a href="#vineta">Viñeta: Tomás y el examen</a>
       <a href="#integrar">Integrar lo practicado</a>
-      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#recorrido">Un recorrido propio</a>
       <a href="#mitos">Mitos y verdades</a>
     </nav>
     <section class="lab-estacion revelar" id="escuchar" aria-labelledby="t-escuchar">
@@ -152,7 +152,7 @@
     <section class="lab-estacion revelar" id="integrar" aria-labelledby="t-integrar">
       <p class="lab-estacion__num">07</p>
       <h2 id="t-integrar">Integrar lo practicado</h2>
-      <p class="lab-estacion__bajada">Antes del plan de 7 días, juntá lo que fuiste descubriendo en las estaciones anteriores.</p>
+      <p class="lab-estacion__bajada">Antes del recorrido propio, juntá lo que fuiste descubriendo en las estaciones anteriores.</p>
       <form class="lab-tarjeta lab-armador" data-lab-form="habla-integrar" data-lab-form-titulo="Lo que integro sobre cómo me hablo" novalidate>
         <div class="lab-paso"><label class="lab-paso__titulo" for="hin-integrar-1">Cómo es mi habla interna, según lo que observé</label><textarea class="lab-texto" id="hin-integrar-1" rows="2"></textarea></div>
         <div class="lab-paso"><label class="lab-paso__titulo" for="hin-integrar-2">La función que más uso: instruirme, animarme o criticarme</label><input class="lab-campo" id="hin-integrar-2" type="text" autocomplete="off"></div>
@@ -163,22 +163,70 @@
         <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
       </form>
     </section>
-    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">08</p>
-      <h2 id="t-siete">Plan de 7 días</h2>
-      <p class="lab-estacion__bajada">Una práctica por día. Marcá las que vayas haciendo; queda guardado solo en este navegador.</p>
-      <div class="lab-tarjeta" data-lab-plan="habla-interna">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Escuchar.</strong> Durante tres minutos, observá tu habla interna sin cambiarla y anotá qué tono tenía.</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Contar.</strong> Registrá a lo largo del día cuántas frases críticas te dijiste. Solo contalas.</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Guiarte.</strong> En una tarea difícil, decite los pasos en voz alta o en voz baja.</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Segunda persona.</strong> Ante algo que te preocupe, hablate de «vos» o por tu nombre y notá la diferencia.</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Reescribir.</strong> Tomá una frase crítica del día y reescribila con una voz firme y amable.</span></label></li>
-          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Sin palabras.</strong> Hacé un rato de actividad tranquila y notá cuánto pensás sin palabras.</span></label></li>
-          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Revisar.</strong> Anotá qué cambió en tu forma de hablarte durante la semana y qué querés seguir practicando.</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cinco momentos, sin fechas: escuchar cómo te hablás, distinguir el tono, guiarte en voz alta, hablarte en segunda persona y cambiar la voz crítica por una amable. Cada momento lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="de-habla-interna" data-recorrido-titulo="Recorrido de habla interna">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Escuchar</p>
+            <h3>Cómo te hablás</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#escuchar">escuchar cómo me hablo</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-habla-interna-1">Cómo me hablo…</label>
+            <textarea class="lab-texto" id="rc-de-habla-interna-1" rows="3" placeholder="Cómo me hablo…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando lo registraste.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Distinguir</p>
+            <h3>El tono</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé el <a href="#quiz">quiz</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-habla-interna-2">Lo que noté…</label>
+            <textarea class="lab-texto" id="rc-de-habla-interna-2" rows="3" placeholder="Lo que noté…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando distinguís instrucción, ánimo y crítica.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Practicar</p>
+            <h3>En voz alta</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#guiarse">guiarme en voz alta</a> en una tarea difícil.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-habla-interna-3">Cómo fue…</label>
+            <textarea class="lab-texto" id="rc-de-habla-interna-3" rows="3" placeholder="Cómo fue…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando lo probaste.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Distancia</p>
+            <h3>Segunda persona</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#distancia">hablarme en segunda persona</a>. Leé la <a href="#vineta">viñeta</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-habla-interna-4">Lo que me dije…</label>
+            <textarea class="lab-texto" id="rc-de-habla-interna-4" rows="3" placeholder="Lo que me dije…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando lo probaste.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 5 · Hacerlo propio</p>
+            <h3>La voz amable</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#voz-critica">la voz crítica y la voz amable</a> e <a href="#integrar">integrar lo practicado</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-habla-interna-5">Mi voz amable…</label>
+            <textarea class="lab-texto" id="rc-de-habla-interna-5" rows="3" placeholder="Mi voz amable…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> podés volver al momento 4.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 5.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
     <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">

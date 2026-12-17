@@ -1,7 +1,7 @@
 <!--{
   "ruta": "/laboratorio-de-nunchi/",
   "titulo": "Laboratorio de nunchi: leer el ambiente sin perderte",
-  "descripcion": "Ejercicios sobre el nunchi coreano: observar señales, distinguir percepción, suposición y proyección, preguntar en vez de adivinar y un plan de 7 días.",
+  "descripcion": "Ejercicios sobre el nunchi coreano: observar señales, distinguir percepción, suposición y proyección, preguntar en vez de adivinar y un recorrido propio.",
   "prioridad": 0.6,
   "migas": [
     [
@@ -20,7 +20,7 @@
   "antetitulo": "Laboratorio",
   "h1": "Laboratorio de <em>nunchi</em>",
   "bajada": "En Corea se llama nunchi (눈치) a la habilidad de captar el clima de una situación sin que nadie lo diga. Ejercicios para leer el ambiente con atención, distinguir lo que ves de lo que suponés y no perderte a vos en el camino.",
-  "respuesta": "El laboratorio de nunchi ofrece ejercicios para leer el ambiente sin perderte: una práctica guiada para observar señales no verbales, un quiz para distinguir percepción, suposición y proyección, una estación sobre la diferencia entre empatía, complacencia e hipervigilancia, otra para chequear preguntando en vez de adivinar, una viñeta y un plan de 7 días. El nunchi es un concepto cultural coreano; lo que tiene investigación psicológica es la percepción social y la mentalización. No es un tratamiento.",
+  "respuesta": "El laboratorio de nunchi ofrece ejercicios para leer el ambiente sin perderte: una práctica guiada para observar señales no verbales, un quiz para distinguir percepción, suposición y proyección, una estación sobre la diferencia entre empatía, complacencia e hipervigilancia, otra para chequear preguntando en vez de adivinar, una viñeta y un recorrido propio. El nunchi es un concepto cultural coreano; lo que tiene investigación psicológica es la percepción social y la mentalización. No es un tratamiento.",
   "scripts": [
     "lab-base.js",
     "laboratorio-tematicos-6.js",
@@ -57,7 +57,7 @@
       <a href="#chequear">Chequear en vez de adivinar</a>
       <a href="#vineta">Viñeta: Sofía y el radar</a>
       <a href="#integrar">Integrar lo practicado</a>
-      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#recorrido">Un recorrido propio</a>
       <a href="#mitos">Mitos y verdades</a>
     </nav>
     <section class="lab-estacion revelar" id="observar" aria-labelledby="t-observar">
@@ -156,7 +156,7 @@
     <section class="lab-estacion revelar" id="integrar" aria-labelledby="t-integrar">
       <p class="lab-estacion__num">07</p>
       <h2 id="t-integrar">Integrar lo practicado</h2>
-      <p class="lab-estacion__bajada">Antes del plan de 7 días, juntá lo que fuiste descubriendo en las estaciones anteriores.</p>
+      <p class="lab-estacion__bajada">Antes del recorrido propio, juntá lo que fuiste descubriendo en las estaciones anteriores.</p>
       <form class="lab-tarjeta lab-armador" data-lab-form="nunchi-integrar" data-lab-form-titulo="Lo que integro sobre leer el ambiente" novalidate>
         <div class="lab-paso"><label class="lab-paso__titulo" for="nch-integrar-1">Lo que noto cuando observo con más detalle y menos apuro</label><textarea class="lab-texto" id="nch-integrar-1" rows="2"></textarea></div>
         <div class="lab-paso"><label class="lab-paso__titulo" for="nch-integrar-2">Mis suposiciones o proyecciones más frecuentes</label><textarea class="lab-texto" id="nch-integrar-2" rows="2" placeholder="«Se enojaron conmigo», «les molesto»…"></textarea></div>
@@ -167,22 +167,71 @@
         <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
       </form>
     </section>
-    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">08</p>
-      <h2 id="t-siete">Plan de 7 días</h2>
-      <p class="lab-estacion__bajada">Una práctica por día. Marcá las que vayas haciendo; queda guardado solo en este navegador.</p>
-      <div class="lab-tarjeta" data-lab-plan="nunchi">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Observar.</strong> En una situación con otras personas, mirá durante cinco minutos el espacio, los gestos y las voces, sin sacar conclusiones.</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Dato y lectura.</strong> Anotá una escena separando lo que viste de lo que interpretaste.</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Otra lectura.</strong> Para una interpretación tuya del día, escribí dos explicaciones alternativas.</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Primero vos.</strong> Antes de entrar a una reunión o a tu casa, registrá cómo llegás: cuerpo, humor, cansancio.</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Preguntar.</strong> Chequeá una suposición con una pregunta abierta, empezando por lo que viste.</span></label></li>
-          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Apagar el radar.</strong> Elegí un rato en que no tengas que estar pendiente de nadie y notá qué pasa en el cuerpo.</span></label></li>
-          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Revisar.</strong> Anotá qué suposiciones se confirmaron, cuáles no y qué aprendiste de tu forma de leer a los demás.</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cinco momentos, sin fechas: observar señales, separar el dato de tu lectura, distinguir percepción de proyección, cuidar los límites y chequear. Cada momento lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="de-nunchi" data-recorrido-titulo="Recorrido de nunchi">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Observar</p>
+            <h3>Señales</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#observar">observar señales en una situación</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-nunchi-1">Lo que observé…</label>
+            <textarea class="lab-texto" id="rc-de-nunchi-1" rows="3" placeholder="Lo que observé…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando lo hiciste.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Separar</p>
+            <h3>Dato y lectura</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#registro">el dato, mi lectura y otra lectura posible</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-nunchi-2">Dato, lectura, otra lectura…</label>
+            <textarea class="lab-texto" id="rc-de-nunchi-2" rows="3" placeholder="Dato, lectura, otra lectura…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando separaste.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Distinguir</p>
+            <h3>Percepción o proyección</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé el <a href="#quiz">quiz</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-nunchi-3">Lo que noté…</label>
+            <textarea class="lab-texto" id="rc-de-nunchi-3" rows="3" placeholder="Lo que noté…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando distinguís.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Hacerlo propio</p>
+            <h3>Límites</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Leé <a href="#limites">nunchi y empatía, o complacencia e hipervigilancia</a> y la <a href="#vineta">viñeta</a>.</p>
+              <details><summary>Si se traba</summary><p>Si estás siempre en alerta, puede ser buen tema para consultar.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-nunchi-4">Mi tendencia…</label>
+            <textarea class="lab-texto" id="rc-de-nunchi-4" rows="3" placeholder="Mi tendencia…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando ves tu tendencia.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 5 · Experimentar</p>
+            <h3>Chequear</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#chequear">chequear en vez de adivinar</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-nunchi-5">Lo que chequeé…</label>
+            <textarea class="lab-texto" id="rc-de-nunchi-5" rows="3" placeholder="Lo que chequeé…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> podés volver al momento 2.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 5.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
     <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">

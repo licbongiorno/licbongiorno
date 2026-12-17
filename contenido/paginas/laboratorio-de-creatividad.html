@@ -7,7 +7,7 @@
   "antetitulo": "Laboratorio",
   "h1": "Laboratorio de <em>creatividad</em>",
   "bajada": "Consignas, juegos y desafíos para volver a jugar con las ideas. No hay respuestas correctas ni puntajes: solo un rato para mirar distinto.",
-  "respuesta": "El laboratorio de creatividad es un espacio gratuito con consignas, juegos y desafíos para entrenar la creatividad, una metahabilidad que potencia a todas las demás. Incluye combinaciones al azar, usos imposibles, escritura, el juego del garabato de Winnicott, imágenes simbólicas y un plan de siete días. Nada de lo que escribas o dibujes sale de tu dispositivo.",
+  "respuesta": "El laboratorio de creatividad es un espacio gratuito con consignas, juegos y desafíos para entrenar la creatividad, una metahabilidad que potencia a todas las demás. Incluye combinaciones al azar, usos imposibles, escritura, el juego del garabato de Winnicott, imágenes simbólicas y un recorrido propio. Nada de lo que escribas o dibujes sale de tu dispositivo.",
   "scripts": ["lab-base.js", "laboratorio-ampliados.js", "laboratorio.js"],
   "wa_tema": "el laboratorio de creatividad",
   "articulos": ["mihaly-csikszentmihalyi", "metahabilidades", "imaginacion-activa", "los-simbolos-segun-jung"]
@@ -44,7 +44,7 @@
       <a href="#garabato">El juego del garabato</a>
       <a href="#simbolos">Imágenes y símbolos</a>
       <a href="#cuerpo">Con el cuerpo</a>
-      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#recorrido">Un recorrido propio</a>
     <a href="#mitos">Mitos y verdades</a></nav>
 
     <section class="lab-estacion revelar" id="combinar" aria-labelledby="t-combinar">
@@ -179,22 +179,72 @@
       </div>
     </section>
 
-    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">08</p>
-      <h2 id="t-siete">Plan de 7 días</h2>
-      <p class="lab-estacion__bajada">Un desafío por día, de cinco a diez minutos. Marcá los que vayas haciendo; queda guardado solo en este navegador.</p>
-      <div class="lab-tarjeta" data-lab-plan="creatividad">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Cambiar la ruta.</strong> Hacé un trayecto de siempre por otro camino y anotá tres cosas nuevas que viste.</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Diez ideas malas.</strong> Pensá diez soluciones absurdas para un problema real. Después mirá si alguna esconde algo útil.</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Garabato.</strong> Hacé el juego del garabato y ponele un título a tu dibujo.</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Cocina sin receta.</strong> Prepará algo con lo que haya en la heladera, sin buscar instrucciones.</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Carta a un objeto.</strong> Escribile una carta breve a un objeto que te acompañe hace años.</span></label></li>
-          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Enseñar.</strong> Explicale a alguien algo que aprendiste esta semana, de una forma que no sea hablando.</span></label></li>
-          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Mirar atrás.</strong> ¿Qué desafío te costó más y cuál disfrutaste? ¿Qué te dice eso de vos?</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cinco momentos, sin fechas: soltar la mano, mirar distinto, jugar, buscar símbolos propios y crear algo tuyo. Cada momento lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="de-creatividad" data-recorrido-titulo="Recorrido creativo">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Soltar</p>
+            <h3>Combinar y usos imposibles</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#combinar">combinar</a> y <a href="#usos">usos imposibles</a>.</p>
+              <details><summary>Si se traba</summary><p>Si todo te parece tonto, seguí: la cantidad trae la calidad.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-creatividad-1">Lo que salió…</label>
+            <textarea class="lab-texto" id="rc-de-creatividad-1" rows="3" placeholder="Lo que salió…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando soltaste el juicio un rato.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Mirar</p>
+            <h3>Mirar distinto</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#mirar">mirar distinto</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-creatividad-2">Lo que vi…</label>
+            <textarea class="lab-texto" id="rc-de-creatividad-2" rows="3" placeholder="Lo que vi…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando viste algo nuevo.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Jugar</p>
+            <h3>El garabato y el cuerpo</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#garabato">el juego del garabato</a> y <a href="#cuerpo">con el cuerpo</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-creatividad-3">Cómo fue…</label>
+            <textarea class="lab-texto" id="rc-de-creatividad-3" rows="3" placeholder="Cómo fue…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando jugaste.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Hacerlo propio</p>
+            <h3>Tus símbolos</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#simbolos">imágenes y símbolos</a> con algo que te esté pasando.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-creatividad-4">Mi imagen…</label>
+            <textarea class="lab-texto" id="rc-de-creatividad-4" rows="3" placeholder="Mi imagen…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando apareció una imagen propia.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 5 · Crear</p>
+            <h3>Algo tuyo</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#escribir">escribir</a> o cualquier forma: creá algo a partir de esa imagen.</p>
+              <details><summary>Si se traba</summary><p>No tiene que ser bueno.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-creatividad-5">Lo que creé…</label>
+            <textarea class="lab-texto" id="rc-de-creatividad-5" rows="3" placeholder="Lo que creé…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> podés volver al momento 3 cuando quieras.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 5.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
 

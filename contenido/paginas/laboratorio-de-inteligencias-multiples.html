@@ -41,7 +41,7 @@
       <ul class="lab-reglas" aria-label="Cómo funciona"><li><strong>No es un test.</strong> Nadie va a decirte «sos tal inteligencia».</li><li><strong>Con evidencia.</strong> Hay una estación dedicada a lo que dice la investigación.</li><li><strong>Sin registro.</strong> Lo que escribas queda en tu dispositivo.</li></ul>
     </div>
 
-    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio"><a href="#ocho">Las ocho inteligencias</a><a href="#cual">¿Cuál es?</a><a href="#evidencia">Lo que dice la evidencia</a><a href="#mitos">Mito o verdad</a><a href="#otras">Otras propuestas</a><a href="#fortalezas">Mis fortalezas y actividades</a><a href="#creencias">Revisar una creencia</a><a href="#plan">Plan de 7 días</a></nav>
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio"><a href="#ocho">Las ocho inteligencias</a><a href="#cual">¿Cuál es?</a><a href="#evidencia">Lo que dice la evidencia</a><a href="#mitos">Mito o verdad</a><a href="#otras">Otras propuestas</a><a href="#fortalezas">Mis fortalezas y actividades</a><a href="#creencias">Revisar una creencia</a><a href="#recorrido">Un recorrido propio</a></nav>
 
     <section class="lab-estacion revelar" id="ocho" aria-labelledby="t-ocho">
       <p class="lab-estacion__num">01</p>
@@ -128,22 +128,59 @@
       </form>
     </section>
 
-    <section class="lab-estacion revelar" id="plan" aria-labelledby="t-plan">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">08</p>
-      <h2 id="t-plan">Plan de 7 días</h2>
-      <p class="lab-estacion__bajada">Una semana para ampliar la mirada sobre tus capacidades. Marcá los días que hagas.</p>
-      <div class="lab-tarjeta" data-lab-plan="inteligencias">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Observar.</strong> Anotá tres actividades de hoy en las que te sentiste competente.</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Un área nueva.</strong> Elegí una de las ocho áreas y hacé una actividad breve de ese tipo (dibujar, caminar por el parque, tararear una canción).</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Preguntar.</strong> Preguntale a alguien de confianza en qué te ve bien.</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Aprender mejor.</strong> Probá una técnica de estudio con evidencia, como explicarte algo en voz alta sin mirar los apuntes.</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Una creencia.</strong> Revisá una frase del estilo «no soy bueno para…» con el ejercicio de la estación 7.</span></label></li>
-          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Variedad.</strong> Presentá un contenido que estés aprendiendo de dos maneras distintas (leerlo y dibujarlo, por ejemplo).</span></label></li>
-          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Cierre.</strong> Releé lo escrito: ¿qué fortalezas querés cuidar y cuáles querés ejercitar?</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cuatro momentos, sin fechas: conocer las propuestas, mirar la evidencia, reconocer tus fortalezas y revisar una creencia sobre vos. Cada momento lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="de-inteligencias-multiples" data-recorrido-titulo="Recorrido de inteligencias">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Conocer</p>
+            <h3>Las propuestas</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Leé <a href="#ocho">las ocho inteligencias</a> y <a href="#otras">otras propuestas</a>. Hacé <a href="#cual">¿qué inteligencia describe?</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-inteligencias-multiples-1">Lo que aprendí…</label>
+            <textarea class="lab-texto" id="rc-de-inteligencias-multiples-1" rows="3" placeholder="Lo que aprendí…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando las conocés.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Revisar</p>
+            <h3>La evidencia</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Leé <a href="#evidencia">lo que dice la evidencia</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-inteligencias-multiples-2">Lo que me sorprendió…</label>
+            <textarea class="lab-texto" id="rc-de-inteligencias-multiples-2" rows="3" placeholder="Lo que me sorprendió…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando lo leíste.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Hacerlo propio</p>
+            <h3>Tus fortalezas</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#fortalezas">mis fortalezas y actividades</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-inteligencias-multiples-3">Mis fortalezas…</label>
+            <textarea class="lab-texto" id="rc-de-inteligencias-multiples-3" rows="3" placeholder="Mis fortalezas…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando las reconocés.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Experimentar</p>
+            <h3>Una creencia</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#creencias">revisar una creencia sobre mí</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-inteligencias-multiples-4">La creencia, cómo la revisé…</label>
+            <textarea class="lab-texto" id="rc-de-inteligencias-multiples-4" rows="3" placeholder="La creencia, cómo la revisé…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> podés volver al momento 3.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 4.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
 

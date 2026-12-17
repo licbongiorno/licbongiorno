@@ -1,7 +1,7 @@
 <!--{
   "ruta": "/laboratorio-centrado-en-soluciones/",
   "titulo": "Laboratorio centrado en soluciones: milagro, escalas, excepciones",
-  "descripcion": "Ejercicios de la terapia breve centrada en soluciones: la pregunta del milagro, escalas del 0 al 10, excepciones, recursos propios y un plan de 7 días.",
+  "descripcion": "Ejercicios de la terapia breve centrada en soluciones: la pregunta del milagro, escalas del 0 al 10, excepciones, recursos propios y un recorrido propio.",
   "prioridad": 0.6,
   "migas": [
     [
@@ -20,7 +20,7 @@
   "antetitulo": "Laboratorio",
   "h1": "Laboratorio <em>centrado en soluciones</em>",
   "bajada": "Mirar hacia lo que querés y hacia lo que ya funciona, en lugar de quedarte rodeando el problema. Preguntas de la terapia breve de Steve de Shazer e Insoo Kim Berg.",
-  "respuesta": "El laboratorio centrado en soluciones propone ejercicios inspirados en la terapia breve de Steve de Shazer e Insoo Kim Berg: la pregunta del milagro, las escalas del 0 al 10 con el paso siguiente, la búsqueda de excepciones (momentos en que el problema pesa menos), el inventario de recursos propios, un quiz de preguntas y un plan de 7 días. Es una práctica de reflexión para problemas cotidianos, no un tratamiento ni un reemplazo de la terapia.",
+  "respuesta": "El laboratorio centrado en soluciones propone ejercicios inspirados en la terapia breve de Steve de Shazer e Insoo Kim Berg: la pregunta del milagro, las escalas del 0 al 10 con el paso siguiente, la búsqueda de excepciones (momentos en que el problema pesa menos), el inventario de recursos propios, un quiz de preguntas y un recorrido propio. Es una práctica de reflexión para problemas cotidianos, no un tratamiento ni un reemplazo de la terapia.",
   "scripts": [
     "lab-base.js",
     "laboratorio-tematicos-7.js",
@@ -43,7 +43,7 @@
         <li><strong>Con lo chico.</strong> Se busca el paso siguiente, no cambiar todo de golpe.</li>
       </ul>
     </div>
-    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio"><a href="#milagro">La pregunta del milagro</a><a href="#escalas">Escalas del 0 al 10</a><a href="#excepciones">Excepciones</a><a href="#recursos">Recursos propios</a><a href="#integrar">Integrar lo practicado</a><a href="#siete-dias">Plan de 7 días</a><a href="#mitos">Mitos y verdades</a></nav>
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio"><a href="#milagro">La pregunta del milagro</a><a href="#escalas">Escalas del 0 al 10</a><a href="#excepciones">Excepciones</a><a href="#recursos">Recursos propios</a><a href="#integrar">Integrar lo practicado</a><a href="#recorrido">Un recorrido propio</a><a href="#mitos">Mitos y verdades</a></nav>
     <section class="lab-estacion revelar" id="milagro" aria-labelledby="t-milagro">
       <p class="lab-estacion__num">01</p>
       <h2 id="t-milagro">La pregunta del milagro</h2>
@@ -121,22 +121,63 @@
         <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
       </form>
     </section>
-    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete-dias">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">06</p>
-      <h2 id="t-siete-dias">Plan de 7 días</h2>
-      <p class="lab-estacion__bajada">Una práctica chica por día. Marcá las que vayas haciendo; queda guardado solo en este navegador.</p>
-      <div class="lab-tarjeta" data-lab-plan="centrado-en-soluciones">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Milagro.</strong> Respondé la pregunta del milagro con detalle, por escrito.</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Señal.</strong> Elegí una señal chica del milagro y ensayala hoy.</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Escala.</strong> Ubicate de 0 a 10 y anotá qué hace que no sea un número más bajo.</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Excepciones.</strong> Buscá un momento de hoy o de esta semana en que el problema pesó menos y anotá qué pasó.</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Recursos.</strong> Recordá algo difícil que ya pasaste y qué te ayudó.</span></label></li>
-          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Paso siguiente.</strong> Da el paso más chico que identificaste, o pedile ayuda a alguien.</span></label></li>
-          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Volver a medir.</strong> Repetí la escala, comparala con el día 3 y definí un nuevo paso. Si el malestar sigue fuerte, pensá en consultar.</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cuatro momentos, sin fechas: imaginar el milagro, medir dónde estás, buscar lo que ya funciona y dar un paso con tus recursos. Cada momento lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="centrado-en-soluciones" data-recorrido-titulo="Recorrido centrado en soluciones">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Imaginar</p>
+            <h3>El milagro</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#milagro">la pregunta del milagro</a> con detalle: qué sería lo primero que notarías, quién más lo notaría.</p>
+              <details><summary>Si se traba</summary><p>Si el milagro es «que el problema desaparezca», preguntate qué harías vos distinto ese día.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-centrado-en-soluciones-1">El día después del milagro…</label>
+            <textarea class="lab-texto" id="rc-centrado-en-soluciones-1" rows="3" placeholder="El día después del milagro…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando el día del milagro tiene escenas concretas.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Medir</p>
+            <h3>Escalas</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#escalas">escalas del 0 al 10</a>: dónde estás hoy y qué te tiene en ese número y no en uno más bajo.</p>
+              <details><summary>Si se traba</summary><p>Si estás en cero, preguntate cómo hacés para que no sea peor.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-centrado-en-soluciones-2">Mi número, qué me sostiene, un punto más sería…</label>
+            <textarea class="lab-texto" id="rc-centrado-en-soluciones-2" rows="3" placeholder="Mi número, qué me sostiene, un punto más sería…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando sabés qué sería un punto más.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Hacerlo propio</p>
+            <h3>Lo que ya funciona</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Buscá <a href="#excepciones">excepciones</a> y <a href="#recursos">recursos propios</a>: cuándo el problema fue menor y qué hiciste.</p>
+              <details><summary>Si se traba</summary><p>Las excepciones suelen ser pequeñas: buscalas igual.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-centrado-en-soluciones-3">Excepciones, recursos…</label>
+            <textarea class="lab-texto" id="rc-centrado-en-soluciones-3" rows="3" placeholder="Excepciones, recursos…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando encontraste algo que ya funciona.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Experimentar</p>
+            <h3>Hacer más de lo que funciona</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé más de eso que funcionó, en un paso pequeño. Después, <a href="#integrar">integrar lo practicado</a>.</p>
+              <details><summary>Si se traba</summary><p>Si no funcionó, hacé algo distinto: es la otra regla de este enfoque.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-centrado-en-soluciones-4">Lo que hice, cómo fue…</label>
+            <textarea class="lab-texto" id="rc-centrado-en-soluciones-4" rows="3" placeholder="Lo que hice, cómo fue…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> podés volver a la escala del momento 2 cuando quieras.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 4.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
     <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">

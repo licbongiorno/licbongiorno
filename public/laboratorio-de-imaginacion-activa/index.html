@@ -102,7 +102,7 @@
       <a href="#figura">Diálogo con una figura</a>
       <a href="#mandala">Tu mandala</a>
       <a href="#mirar">Mirar la imagen</a>
-      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#recorrido">Un recorrido propio</a>
     <a href="#mitos">Mitos y verdades</a></nav>
 
     <section class="lab-estacion revelar" id="pasos" aria-labelledby="t-pasos">
@@ -182,22 +182,60 @@
       </form>
     </section>
 
-    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">05</p>
-      <h2 id="t-siete">Plan de 7 días</h2>
-      <p class="lab-estacion__bajada">La imaginación activa se cultiva con regularidad, en dosis pequeñas. Marcá los días a medida que los hacés.</p>
-      <div class="lab-tarjeta" data-lab-plan="imaginacion">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Aquietarte.</strong> Cinco minutos sin hacer nada, observando lo que aparece.</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Una imagen.</strong> Elegí una imagen de un sueño o de una emoción y describila por escrito.</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. El mandala.</strong> Dibujá un mandala sin planearlo.</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Mirar.</strong> Respondé las preguntas de «Mirar la imagen».</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Dialogar.</strong> Escribí un diálogo breve con una figura interior.</span></label></li>
-          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Otro mandala.</strong> Dibujá otro y compará los dos.</span></label></li>
-          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Lo que cambió.</strong> Escribí qué te llevás de esta semana.</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cuatro momentos, sin fechas y con cuidado: conocer los pasos, dialogar con una figura, dibujar tu mandala y mirar la imagen. Si algo te desborda, frená: este trabajo se hace mejor acompañado. Cada momento lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="de-imaginacion-activa" data-recorrido-titulo="Recorrido de imaginación activa">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Conocer</p>
+            <h3>Los pasos</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Leé <a href="#pasos">los pasos de la imaginación activa</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-imaginacion-activa-1">Lo que entendí…</label>
+            <textarea class="lab-texto" id="rc-de-imaginacion-activa-1" rows="3" placeholder="Lo que entendí…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando los conocés.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Hacerlo propio</p>
+            <h3>Una figura</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#figura">un diálogo con una figura interior</a>.</p>
+              <details><summary>Si se traba</summary><p>Si la figura asusta, volvé al presente. No es obligatorio seguir.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-imaginacion-activa-2">El diálogo…</label>
+            <textarea class="lab-texto" id="rc-de-imaginacion-activa-2" rows="3" placeholder="El diálogo…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando dialogaste.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Crear</p>
+            <h3>Tu mandala</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#mandala">tu mandala</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-imaginacion-activa-3">Mi mandala…</label>
+            <textarea class="lab-texto" id="rc-de-imaginacion-activa-3" rows="3" placeholder="Mi mandala…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando lo hiciste.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Asimilar</p>
+            <h3>Mirar</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#mirar">mirar la imagen</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-imaginacion-activa-4">Lo que vi…</label>
+            <textarea class="lab-texto" id="rc-de-imaginacion-activa-4" rows="3" placeholder="Lo que vi…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> podés volver al momento 2 con otra figura.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 4.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
 

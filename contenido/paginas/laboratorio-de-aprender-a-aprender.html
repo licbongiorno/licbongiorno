@@ -32,7 +32,7 @@
       <a href="#evocar">Evocación activa</a>
       <a href="#espaciar">Repasos espaciados</a>
       <a href="#autoevaluacion">Autoevaluación</a>
-      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#recorrido">Un recorrido propio</a>
     </nav>
 
     <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
@@ -114,22 +114,61 @@
       </form>
     </section>
 
-    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">06</p>
-      <h2 id="t-siete">Plan de 7 días</h2>
-      <p class="lab-estacion__bajada">Para probar otra forma de estudiar. Queda guardado solo en este navegador.</p>
-      <div class="lab-tarjeta" data-lab-plan="aprender">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Cerrar el libro.</strong> Después de leer un tema, escribí todo lo que recordás.</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Planificar.</strong> Armá tus repasos espaciados para un tema.</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Preguntas propias.</strong> Escribí cinco preguntas de examen sobre lo que estudiás y respondelas sin mirar.</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Enseñar.</strong> Explicale un tema a alguien, o a una silla vacía.</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Intercalar.</strong> Mezclá dos temas o tipos de ejercicios en la misma sesión.</span></label></li>
-          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Sin pantallas.</strong> Una sesión de 25 minutos con el celular en otra habitación.</span></label></li>
-          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Mirar atrás.</strong> ¿Qué técnica te sirvió más esta semana?</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cuatro momentos, sin fechas: revisar cómo estudiás, probar técnicas con evidencia, evocar y espaciar. Cada momento lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="de-aprender-a-aprender" data-recorrido-titulo="Recorrido de aprender a aprender">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Revisar</p>
+            <h3>Cómo estudiás</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé la <a href="#autoevaluacion">autoevaluación</a>.</p>
+              <details><summary>Si se traba</summary><p>Releer y subrayar se siente útil, pero rinde poco.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-aprender-a-aprender-1">Cómo estudio…</label>
+            <textarea class="lab-texto" id="rc-de-aprender-a-aprender-1" rows="3" placeholder="Cómo estudio…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando ves tus hábitos.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Probar</p>
+            <h3>Técnicas</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Probá <a href="#tecnicas">técnicas que funcionan</a> con un tema real.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-aprender-a-aprender-2">La técnica, cómo fue…</label>
+            <textarea class="lab-texto" id="rc-de-aprender-a-aprender-2" rows="3" placeholder="La técnica, cómo fue…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando probaste alguna.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Hacerlo propio</p>
+            <h3>Evocar</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Practicá <a href="#evocar">evocación activa</a>: cerrá el material y recordá.</p>
+              <details><summary>Si se traba</summary><p>Que cueste es buena señal.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-aprender-a-aprender-3">Lo que pude recordar…</label>
+            <textarea class="lab-texto" id="rc-de-aprender-a-aprender-3" rows="3" placeholder="Lo que pude recordar…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando lo hiciste varias veces.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Sostener</p>
+            <h3>Espaciar</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Armá tu <a href="#espaciar">plan de repasos espaciados</a> y seguilo.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-aprender-a-aprender-4">Mi plan…</label>
+            <textarea class="lab-texto" id="rc-de-aprender-a-aprender-4" rows="3" placeholder="Mi plan…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> podés ajustar los intervalos.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 4.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
 

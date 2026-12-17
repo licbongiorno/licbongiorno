@@ -43,7 +43,7 @@
       <a href="#complejo">Cuando un complejo se activa</a>
       <a href="#tipos">Los tipos psicológicos</a>
       <a href="#inferior">La función inferior</a>
-      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#recorrido">Un recorrido propio</a>
     <a href="#mitos">Mitos y verdades</a></nav>
 
     <section class="lab-estacion revelar" id="asociacion" aria-labelledby="t-asociacion">
@@ -109,22 +109,62 @@
       </form>
     </section>
 
-    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">05</p>
-      <h2 id="t-siete">Plan de 7 días</h2>
-      <p class="lab-estacion__bajada">Una práctica por día. Marcá las que vayas haciendo; queda guardado solo en este navegador.</p>
-      <div class="lab-tarjeta" data-lab-plan="complejos-tipos">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Asociar.</strong> Hacé el experimento de asociación.</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Una palabra.</strong> Elegí la palabra en que más tardaste y escribí lo que te evoca.</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Una reacción.</strong> Registrá una reacción desproporcionada del día.</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Nombrar el complejo.</strong> Ponele nombre a ese complejo.</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Mi tipo.</strong> Notá qué función usás primero ante un problema.</span></label></li>
-          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. La otra función.</strong> Resolvé algo pequeño usando tu función inferior.</span></label></li>
-          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Un sueño.</strong> Anotá un sueño y buscá si aparece algo del complejo.</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cuatro momentos, sin fechas: experimentar la asociación, reconocer un complejo, conocer tu tipo y acercarte a tu función inferior. Cada momento lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="de-complejos-y-tipos" data-recorrido-titulo="Recorrido junguiano de complejos y tipos">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Experimentarlo</p>
+            <h3>La asociación</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#asociacion">el experimento de asociación</a>. Fijate en qué palabras tardaste o te trabaste.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-complejos-y-tipos-1">Las palabras, lo que me evocaron…</label>
+            <textarea class="lab-texto" id="rc-de-complejos-y-tipos-1" rows="3" placeholder="Las palabras, lo que me evocaron…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando encontraste alguna palabra cargada.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Hacerlo propio</p>
+            <h3>Un complejo</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#complejo">cuando un complejo se activa</a> con una reacción tuya desproporcionada.</p>
+              <details><summary>Si se traba</summary><p>Si toca algo doloroso, frená. Este trabajo se hace mejor acompañado.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-complejos-y-tipos-2">El complejo, cuándo se activa…</label>
+            <textarea class="lab-texto" id="rc-de-complejos-y-tipos-2" rows="3" placeholder="El complejo, cuándo se activa…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando reconocés un complejo.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Conocer</p>
+            <h3>Tu tipo</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Leé <a href="#tipos">los tipos psicológicos</a> y ubicate.</p>
+              <details><summary>Si se traba</summary><p>Los tipos no son cajas: son tendencias.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-complejos-y-tipos-3">Mi tipo…</label>
+            <textarea class="lab-texto" id="rc-de-complejos-y-tipos-3" rows="3" placeholder="Mi tipo…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando tenés una idea de tu tipo.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Experimentar</p>
+            <h3>La función inferior</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#inferior">la función inferior</a>: hacé algo con la función que menos usás.</p>
+              <details><summary>Si se traba</summary><p>Va a ser torpe: es lo esperable.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-complejos-y-tipos-4">Lo que hice…</label>
+            <textarea class="lab-texto" id="rc-de-complejos-y-tipos-4" rows="3" placeholder="Lo que hice…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> podés seguir con <a href="/laboratorio-de-sombra-y-arquetipos/">sombra y arquetipos</a>.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 4.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
 

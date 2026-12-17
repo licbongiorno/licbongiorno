@@ -1,7 +1,7 @@
 <!--{
   "ruta": "/laboratorio-de-andamiaje/",
   "titulo": "Laboratorio de andamiaje: aprender con andamios",
-  "descripcion": "Ejercicios para aprender con ayuda: la zona de desarrollo próximo de Vygotsky, el andamiaje, diseñar tus apoyos, retirarlos de a poco y un plan de 7 días.",
+  "descripcion": "Ejercicios para aprender con ayuda: la zona de desarrollo próximo de Vygotsky, el andamiaje, diseñar tus apoyos, retirarlos de a poco y un recorrido propio.",
   "prioridad": 0.6,
   "migas": [
     [
@@ -20,7 +20,7 @@
   "antetitulo": "Laboratorio",
   "h1": "Laboratorio de <em>andamiaje</em>",
   "bajada": "Lo que hoy hacés con ayuda puede ser lo que mañana hagas solo/a. Es la idea de la zona de desarrollo próximo de Vygotsky y del andamiaje que describieron Wood, Bruner y Ross. Ejercicios para aprender con apoyos y para saber cuándo sacarlos.",
-  "respuesta": "El laboratorio de andamiaje ofrece ejercicios para aprender algo con ayuda: elegir qué aprender, ubicar lo que podés hacer solo/a, lo que podés con ayuda y lo que todavía no, distinguir la ayuda que andamia de la que reemplaza, diseñar tus propios apoyos y retirarlos de a poco, más un plan de 7 días. Se basa en la zona de desarrollo próximo de Lev Vygotsky y en el andamiaje, término que usaron David Wood, Jerome Bruner y Gail Ross en 1976. No es un tratamiento.",
+  "respuesta": "El laboratorio de andamiaje ofrece ejercicios para aprender algo con ayuda: elegir qué aprender, ubicar lo que podés hacer solo/a, lo que podés con ayuda y lo que todavía no, distinguir la ayuda que andamia de la que reemplaza, diseñar tus propios apoyos y retirarlos de a poco, más un recorrido propio. Se basa en la zona de desarrollo próximo de Lev Vygotsky y en el andamiaje, término que usaron David Wood, Jerome Bruner y Gail Ross en 1976. No es un tratamiento.",
   "scripts": [
     "lab-base.js",
     "laboratorio-tematicos-5.js",
@@ -56,7 +56,7 @@
       <a href="#retirar">Retirar el andamio</a>
       <a href="#vineta">Viñeta: Elsa y el celular</a>
       <a href="#integrar">Integrar lo practicado</a>
-      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#recorrido">Un recorrido propio</a>
       <a href="#mitos">Mitos y verdades</a>
     </nav>
     <section class="lab-estacion revelar" id="elegir" aria-labelledby="t-elegir">
@@ -150,7 +150,7 @@
     <section class="lab-estacion revelar" id="integrar" aria-labelledby="t-integrar">
       <p class="lab-estacion__num">07</p>
       <h2 id="t-integrar">Integrar lo practicado</h2>
-      <p class="lab-estacion__bajada">Antes del plan de 7 días, juntá lo que fuiste descubriendo en las estaciones anteriores.</p>
+      <p class="lab-estacion__bajada">Antes del recorrido propio, juntá lo que fuiste descubriendo en las estaciones anteriores.</p>
       <form class="lab-tarjeta lab-armador" data-lab-form="andamiaje-integrar" data-lab-form-titulo="Lo que integro sobre aprender con andamios" novalidate>
         <div class="lab-paso"><label class="lab-paso__titulo" for="anj-integrar-1">Lo que quiero aprender</label><input class="lab-campo" id="anj-integrar-1" type="text" autocomplete="off"></div>
         <div class="lab-paso"><label class="lab-paso__titulo" for="anj-integrar-2">La parte que está en el borde de lo que puedo</label><textarea class="lab-texto" id="anj-integrar-2" rows="2"></textarea></div>
@@ -161,22 +161,72 @@
         <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
       </form>
     </section>
-    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">08</p>
-      <h2 id="t-siete">Plan de 7 días</h2>
-      <p class="lab-estacion__bajada">Una práctica por día. Marcá las que vayas haciendo; queda guardado solo en este navegador.</p>
-      <div class="lab-tarjeta" data-lab-plan="andamiaje">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Elegir.</strong> Definí algo concreto que quieras aprender y por qué te importa.</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Mapa.</strong> Separá lo que ya podés solo/a, lo que podés con ayuda y lo que todavía no.</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. El borde.</strong> Elegí la parte que casi te sale y escribila como un paso chico.</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Pedir ayuda.</strong> Pedile a alguien que sabe que te muestre esa parte una vez, o buscá una guía.</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Con apoyo.</strong> Practicá ese paso con la guía a mano o con la persona al lado.</span></label></li>
-          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Sin apoyo.</strong> Intentá el mismo paso sin ayuda y anotá dónde te trabás.</span></label></li>
-          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Revisar.</strong> Anotá qué andamio ya podés sacar y cuál es el próximo borde.</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cinco momentos, sin fechas: elegir qué aprender, mapear lo que podés, distinguir la ayuda que sostiene, armar andamios y retirarlos. Cada momento lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="de-andamiaje" data-recorrido-titulo="Recorrido de andamiaje">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Elegir</p>
+            <h3>Algo para aprender</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#elegir">elegir algo que querés aprender</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-andamiaje-1">Lo que quiero aprender…</label>
+            <textarea class="lab-texto" id="rc-de-andamiaje-1" rows="3" placeholder="Lo que quiero aprender…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando lo elegiste.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Mapear</p>
+            <h3>Lo que podés</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#mapa">el mapa de lo que podés solo, con ayuda y todavía no</a>.</p>
+              <details><summary>Si se traba</summary><p>La zona «con ayuda» es donde se aprende.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-andamiaje-2">Solo… Con ayuda… Todavía no…</label>
+            <textarea class="lab-texto" id="rc-de-andamiaje-2" rows="3" placeholder="Solo… Con ayuda… Todavía no…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando ves las tres zonas.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Distinguir</p>
+            <h3>Ayuda que andamia</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé el <a href="#quiz">quiz</a> y leé la <a href="#vineta">viñeta</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-andamiaje-3">Lo que noté…</label>
+            <textarea class="lab-texto" id="rc-de-andamiaje-3" rows="3" placeholder="Lo que noté…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando distinguís ayuda que sostiene de ayuda que reemplaza.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Hacerlo propio</p>
+            <h3>Tus andamios</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#disenar">diseñar tus propios andamios</a> y usalos.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-andamiaje-4">Mis andamios…</label>
+            <textarea class="lab-texto" id="rc-de-andamiaje-4" rows="3" placeholder="Mis andamios…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando los usaste.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 5 · Retirar</p>
+            <h3>Soltar el andamio</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#retirar">cómo retirar el andamio</a> y <a href="#integrar">integrar lo practicado</a>.</p>
+              <details><summary>Si se traba</summary><p>Si al retirarlo se cae, volvé a ponerlo un tiempo más.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-andamiaje-5">Lo que ya puedo solo…</label>
+            <textarea class="lab-texto" id="rc-de-andamiaje-5" rows="3" placeholder="Lo que ya puedo solo…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> podés volver al momento 1 con otro aprendizaje.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 5.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
     <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">

@@ -32,7 +32,7 @@
       <a href="#escena">Armar una escena</a>
       <a href="#inversion">Invertir los roles</a>
       <a href="#doble">El doble</a>
-      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#recorrido">Un recorrido propio</a>
     <a href="#mitos">Mitos y verdades</a></nav>
 
     <section class="lab-estacion revelar" id="instrumentos" aria-labelledby="t-instrumentos">
@@ -116,22 +116,60 @@
       </form>
     </section>
 
-    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">06</p>
-      <h2 id="t-siete">Plan de 7 días</h2>
-      <p class="lab-estacion__bajada">Una práctica por día. Marcá las que vayas haciendo; queda guardado solo en este navegador.</p>
-      <div class="lab-tarjeta" data-lab-plan="psicodrama">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Caldeamiento.</strong> Mové el cuerpo y la voz cinco minutos.</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Soliloquio.</strong> Decí en voz alta lo que no le decís a nadie.</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Una escena.</strong> Armá una escena con todos sus detalles.</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Inversión.</strong> Hablá desde la silla del otro.</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. El doble.</strong> Escribí lo que tu doble diría.</span></label></li>
-          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Espontaneidad.</strong> Respondé a algo cotidiano de una forma nueva.</span></label></li>
-          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Compartir.</strong> Contale a alguien qué descubriste, sin pedirle consejo.</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cuatro momentos, sin fechas y con cuidado: el psicodrama se hace en grupo y con un director. Esto es una aproximación para conocerlo. Cada momento lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="de-psicodrama" data-recorrido-titulo="Recorrido de psicodrama">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Conocer</p>
+            <h3>Instrumentos y técnicas</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Leé <a href="#instrumentos">los instrumentos</a> y <a href="#tecnicas">las técnicas</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-psicodrama-1">Lo que aprendí…</label>
+            <textarea class="lab-texto" id="rc-de-psicodrama-1" rows="3" placeholder="Lo que aprendí…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando los conocés.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Hacerlo propio</p>
+            <h3>Una escena</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#escena">armar una escena</a> con algo propio y de baja intensidad.</p>
+              <details><summary>Si se traba</summary><p>Elegí algo leve. Lo intenso se trabaja acompañado.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-psicodrama-2">La escena…</label>
+            <textarea class="lab-texto" id="rc-de-psicodrama-2" rows="3" placeholder="La escena…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando la armaste.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Experimentar</p>
+            <h3>Invertir roles</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#inversion">invertir los roles</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-psicodrama-3">Lo que vi desde el otro lugar…</label>
+            <textarea class="lab-texto" id="rc-de-psicodrama-3" rows="3" placeholder="Lo que vi desde el otro lugar…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando lo hiciste.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Asimilar</p>
+            <h3>El doble</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#doble">el doble</a>: qué diría alguien que dice lo que no te animás.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-psicodrama-4">Lo que dijo el doble…</label>
+            <textarea class="lab-texto" id="rc-de-psicodrama-4" rows="3" placeholder="Lo que dijo el doble…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> si te interesa, buscá un grupo de psicodrama.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 4.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
 

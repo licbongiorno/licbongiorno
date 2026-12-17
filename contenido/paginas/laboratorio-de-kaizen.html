@@ -20,7 +20,7 @@
   "antetitulo": "Laboratorio",
   "h1": "Laboratorio de <em>kaizen</em>",
   "bajada": "Kaizen es una palabra japonesa que se traduce como «mejora continua». Aplicada al cambio personal, propone avanzar en pasos tan chicos que cuesten poco. Ejercicios para ensayarlo, con los pies en la tierra.",
-  "respuesta": "El laboratorio de kaizen propone ejercicios para cambiar en pasos pequeños: una pregunta de un minuto, el paso más pequeño posible, el registro de avances mínimos y un plan de 7 días. Kaizen es un concepto cultural y de gestión, no una psicoterapia; Robert Maurer (2004) lo trasladó al cambio personal. El respaldo empírico más sólido para repetir acciones chicas viene de la psicología de los hábitos, como el estudio de Lally y colaboradores (2010).",
+  "respuesta": "El laboratorio de kaizen propone ejercicios para cambiar en pasos pequeños: una pregunta de un minuto, el paso más pequeño posible, el registro de avances mínimos y un recorrido propio. Kaizen es un concepto cultural y de gestión, no una psicoterapia; Robert Maurer (2004) lo trasladó al cambio personal. El respaldo empírico más sólido para repetir acciones chicas viene de la psicología de los hábitos, como el estudio de Lally y colaboradores (2010).",
   "scripts": [
     "lab-base.js",
     "laboratorio-tematicos-3.js",
@@ -56,7 +56,7 @@
       <a href="#si-entonces">Un plan «si… entonces…»</a>
       <a href="#vineta">Viñeta: Marcos y la guitarra</a>
       <a href="#integrar">Integrar lo practicado</a>
-      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#recorrido">Un recorrido propio</a>
       <a href="#mitos">Mitos y verdades</a>
     </nav>
     <section class="lab-estacion revelar" id="pregunta" aria-labelledby="t-pregunta">
@@ -154,7 +154,7 @@
     <section class="lab-estacion revelar" id="integrar" aria-labelledby="t-integrar">
       <p class="lab-estacion__num">07</p>
       <h2 id="t-integrar">Integrar lo practicado</h2>
-      <p class="lab-estacion__bajada">Antes del plan de 7 días, juntá lo que hiciste en las estaciones anteriores. Podés volver a este cuadro cada tanto.</p>
+      <p class="lab-estacion__bajada">Antes del recorrido propio, juntá lo que hiciste en las estaciones anteriores. Podés volver a este cuadro cada tanto.</p>
       <form class="lab-tarjeta lab-armador" data-lab-form="integrar-kaizen" data-lab-form-titulo="Lo que integro de kaizen" novalidate>
         <div class="lab-paso"><label class="lab-paso__titulo" for="kz-integrar-1">El cambio que elegí</label><input class="lab-campo" id="kz-integrar-1" type="text" autocomplete="off"></div>
         <div class="lab-paso"><label class="lab-paso__titulo" for="kz-integrar-2">Mi paso más pequeño y el momento en que lo hago</label><input class="lab-campo" id="kz-integrar-2" type="text" autocomplete="off"></div>
@@ -167,22 +167,71 @@
         <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
       </form>
     </section>
-    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">08</p>
-      <h2 id="t-siete">Plan de 7 días</h2>
-      <p class="lab-estacion__bajada">Una práctica por día. Marcá las que vayas haciendo; queda guardado solo en este navegador.</p>
-      <div class="lab-tarjeta" data-lab-plan="kaizen">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Una pregunta.</strong> Respondé la pregunta de un minuto y elegí un solo cambio.</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Achicar.</strong> Reducí ese cambio a una versión que lleve menos de dos minutos.</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Atarlo.</strong> Elegí un hábito de todos los días y hacé el paso justo después.</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Hacerlo.</strong> Hacé el paso, aunque te parezca poco. Anotá que lo hiciste.</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Preparar el terreno.</strong> Dejá a mano lo que necesitás para el paso de mañana.</span></label></li>
-          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Mirar qué pasó.</strong> Revisá tu registro: ¿cuándo fue fácil y cuándo no?</span></label></li>
-          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Ajustar.</strong> Decidí si lo dejás igual, lo hacés más chico o sumás un escalón mínimo.</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cinco momentos, sin fechas: hacer una pregunta chica, dar el paso más pequeño, distinguir paso de salto, registrar y planear. Cada momento lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="de-kaizen" data-recorrido-titulo="Recorrido kaizen">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Preguntar</p>
+            <h3>Un minuto</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#pregunta">la pregunta de un minuto</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-kaizen-1">Mi pregunta…</label>
+            <textarea class="lab-texto" id="rc-de-kaizen-1" rows="3" placeholder="Mi pregunta…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando tenés tu pregunta.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Experimentar</p>
+            <h3>El paso más pequeño</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#paso">el paso más pequeño posible</a>.</p>
+              <details><summary>Si se traba</summary><p>Si no sale, es demasiado grande. Achicalo.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-kaizen-2">El paso…</label>
+            <textarea class="lab-texto" id="rc-de-kaizen-2" rows="3" placeholder="El paso…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando lo diste.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Distinguir</p>
+            <h3>Paso o salto</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé el <a href="#quiz">quiz</a> y leé la <a href="#vineta">viñeta</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-kaizen-3">Lo que noté…</label>
+            <textarea class="lab-texto" id="rc-de-kaizen-3" rows="3" placeholder="Lo que noté…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando distinguís.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Sostener</p>
+            <h3>Registrar</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#registro">registrar avances mínimos</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-kaizen-4">Mis avances…</label>
+            <textarea class="lab-texto" id="rc-de-kaizen-4" rows="3" placeholder="Mis avances…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando tenés varios registros.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 5 · Hacerlo propio</p>
+            <h3>Si… entonces</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Armá <a href="#si-entonces">un plan «si… entonces…»</a> e <a href="#integrar">integrá</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-kaizen-5">Mi plan…</label>
+            <textarea class="lab-texto" id="rc-de-kaizen-5" rows="3" placeholder="Mi plan…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> podés agrandar el paso de a poco.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 5.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
     <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
