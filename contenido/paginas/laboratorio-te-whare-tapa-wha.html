@@ -1,7 +1,7 @@
 <!--{
   "ruta": "/laboratorio-te-whare-tapa-wha/",
   "titulo": "Laboratorio de Te Whare Tapa Whā: la casa de cuatro paredes",
-  "descripcion": "Ejercicios con el modelo maorí de Mason Durie: las cuatro paredes del bienestar, cuál está floja, apuntalamientos pequeños y un plan de 7 días.",
+  "descripcion": "Ejercicios con el modelo maorí de Mason Durie: las cuatro paredes del bienestar, cuál está floja, apuntalamientos pequeños y un recorrido propio.",
   "prioridad": 0.6,
   "migas": [
     [
@@ -20,7 +20,7 @@
   "antetitulo": "Laboratorio",
   "h1": "Laboratorio de <em>Te Whare Tapa Whā</em>",
   "bajada": "Te Whare Tapa Whā («la casa de cuatro lados») es un modelo de salud maorí propuesto por Mason Durie. Imagina el bienestar como una casa con cuatro paredes: cuerpo, mente y emociones, familia y espíritu. Ejercicios para revisar cuál está firme y cuál necesita un apuntalamiento.",
-  "respuesta": "El laboratorio de Te Whare Tapa Whā ofrece ejercicios con el modelo de salud maorí que el psiquiatra Mason Durie propuso a comienzos de los años ochenta: una autoevaluación de las cuatro paredes (taha tinana, taha hinengaro, taha whānau y taha wairua), un quiz para identificar qué pared está floja en distintas situaciones, una estación para pensar apuntalamientos pequeños, otra para mirar el suelo y el contexto, y un plan de 7 días. Es un modelo cultural y de salud pública de uso real en Nueva Zelanda, no una escala validada ni un tratamiento.",
+  "respuesta": "El laboratorio de Te Whare Tapa Whā ofrece ejercicios con el modelo de salud maorí que el psiquiatra Mason Durie propuso a comienzos de los años ochenta: una autoevaluación de las cuatro paredes (taha tinana, taha hinengaro, taha whānau y taha wairua), un quiz para identificar qué pared está floja en distintas situaciones, una estación para pensar apuntalamientos pequeños, otra para mirar el suelo y el contexto, y un recorrido propio. Es un modelo cultural y de salud pública de uso real en Nueva Zelanda, no una escala validada ni un tratamiento.",
   "scripts": [
     "lab-base.js",
     "laboratorio-tematicos-7.js",
@@ -54,7 +54,7 @@
       <a href="#apuntalar">Apuntalar una pared</a>
       <a href="#suelo">El suelo y el contexto</a>
       <a href="#integrar">Integrar lo practicado</a>
-      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#recorrido">Un recorrido propio</a>
       <a href="#mitos">Mitos y verdades</a>
     </nav>
     <section class="lab-estacion revelar" id="paredes" aria-labelledby="t-paredes">
@@ -118,7 +118,7 @@
     <section class="lab-estacion revelar" id="integrar" aria-labelledby="t-integrar">
       <p class="lab-estacion__num">05</p>
       <h2 id="t-integrar">Integrar lo practicado</h2>
-      <p class="lab-estacion__bajada">Antes del plan de 7 días, juntá lo que fuiste viendo en las estaciones anteriores.</p>
+      <p class="lab-estacion__bajada">Antes del recorrido propio, juntá lo que fuiste viendo en las estaciones anteriores.</p>
       <form class="lab-tarjeta lab-armador" data-lab-form="whare-integrar" data-lab-form-titulo="Lo que integro sobre mi casa" novalidate>
         <div class="lab-paso"><label class="lab-paso__titulo" for="whare-integrar-1">La pared más firme, y qué la sostiene</label><textarea class="lab-texto" id="whare-integrar-1" rows="2"></textarea></div>
         <div class="lab-paso"><label class="lab-paso__titulo" for="whare-integrar-2">La pared más floja, y qué descubrí sobre ella</label><textarea class="lab-texto" id="whare-integrar-2" rows="2"></textarea></div>
@@ -129,22 +129,70 @@
         <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
       </form>
     </section>
-    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">06</p>
-      <h2 id="t-siete">Plan de 7 días</h2>
-      <p class="lab-estacion__bajada">Una práctica por día, pensada para pasar por las cuatro paredes. Marcá las que vayas haciendo; queda guardado solo en este navegador.</p>
-      <div class="lab-tarjeta" data-lab-plan="te-whare-tapa-wha">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Mirar la casa.</strong> Hacé la autoevaluación de las cuatro paredes y anotá cuál sentís más floja.</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Tinana.</strong> Elegí un gesto mínimo para el cuerpo: tomar agua, estirarte, acostarte quince minutos antes.</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Hinengaro.</strong> Escribí durante cinco minutos lo que tenés en la cabeza o ponele nombre a una emoción del día.</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Whānau.</strong> Escribile o llamá a alguien de tu gente, sin motivo especial, solo para preguntar cómo está.</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Wairua.</strong> Dedicá un rato a algo que te dé sentido o te conecte con algo mayor: caminar entre árboles, escuchar música, un rito tuyo o de tu tradición.</span></label></li>
-          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Apuntalar.</strong> Repetí el puntal de la pared más floja y sumale a otra persona si se puede.</span></label></li>
-          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Volver a mirar.</strong> Repetí la autoevaluación, comparala con la del día 1 y anotá qué ajustarías. Si una pared sigue muy floja, pensá en consultar a un profesional.</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cinco momentos, sin fechas: mirar las cuatro paredes de tu casa, ver cuál está floja, apuntalarla, mirar el suelo e integrar. Cada momento lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="te-whare-tapa-wha" data-recorrido-titulo="Recorrido te whare tapa whā">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Mirar</p>
+            <h3>Las paredes</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#paredes">las cuatro paredes de mi casa</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-te-whare-tapa-wha-1">Mis paredes…</label>
+            <textarea class="lab-texto" id="rc-te-whare-tapa-wha-1" rows="3" placeholder="Mis paredes…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando las miraste.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Ver</p>
+            <h3>La floja</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé el <a href="#quiz">quiz</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-te-whare-tapa-wha-2">La pared floja…</label>
+            <textarea class="lab-texto" id="rc-te-whare-tapa-wha-2" rows="3" placeholder="La pared floja…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando la identificaste.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Hacerlo propio</p>
+            <h3>Apuntalar</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#apuntalar">apuntalar una pared</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-te-whare-tapa-wha-3">Lo que hice…</label>
+            <textarea class="lab-texto" id="rc-te-whare-tapa-wha-3" rows="3" placeholder="Lo que hice…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando lo hiciste.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Mirar</p>
+            <h3>El suelo</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#suelo">el suelo y el contexto</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-te-whare-tapa-wha-4">Mi suelo…</label>
+            <textarea class="lab-texto" id="rc-te-whare-tapa-wha-4" rows="3" placeholder="Mi suelo…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando lo miraste.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 5 · Asimilar</p>
+            <h3>Integrar</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#integrar">integrar lo practicado</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-te-whare-tapa-wha-5">Lo que me llevo…</label>
+            <textarea class="lab-texto" id="rc-te-whare-tapa-wha-5" rows="3" placeholder="Lo que me llevo…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> podés volver al momento que más te haya movido.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 5.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
     <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">

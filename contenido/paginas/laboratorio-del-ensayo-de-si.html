@@ -1,7 +1,7 @@
 <!--{
   "ruta": "/laboratorio-del-ensayo-de-si/",
   "titulo": "Laboratorio del ensayo de sí: Montaigne y el yo que se cansa",
-  "descripcion": "Ensayá una contradicción tuya, mirá cómo cambia tu yo en un día, detectá la autoexplotación y probá una pausa elegida, con plan de 7 días.",
+  "descripcion": "Ensayá una contradicción tuya, mirá cómo cambia tu yo en un día, detectá la autoexplotación y probá una pausa elegida, con recorrido propio.",
   "prioridad": 0.6,
   "migas": [
     [
@@ -20,7 +20,7 @@
   "antetitulo": "Laboratorio",
   "h1": "Laboratorio del <em>ensayo de sí</em>",
   "bajada": "Montaigne se tomó en serio una pregunta: «¿qué sé yo?». Ejercicios para ensayarte sin juzgarte, notar cuánto cambiás en un día y descubrir cuándo el «yo puedo» se volvió una exigencia que cansa.",
-  "respuesta": "El laboratorio del ensayo de sí propone ejercicios de reflexión inspirados en Michel de Montaigne y en Byung-Chul Han: escribir un ensayo breve sobre una contradicción propia, registrar cómo cambia el yo a lo largo de un día, un quiz de escenas para distinguir la autoexplotación (el «yo puedo» que cansa) del esfuerzo sano, una pausa de inactividad elegida y un plan de 7 días, más mitos y verdades. Son prácticas de autoobservación basadas en dos tradiciones filosóficas, no un tratamiento ni un diagnóstico.",
+  "respuesta": "El laboratorio del ensayo de sí propone ejercicios de reflexión inspirados en Michel de Montaigne y en Byung-Chul Han: escribir un ensayo breve sobre una contradicción propia, registrar cómo cambia el yo a lo largo de un día, un quiz de escenas para distinguir la autoexplotación (el «yo puedo» que cansa) del esfuerzo sano, una pausa de inactividad elegida y un recorrido propio, más mitos y verdades. Son prácticas de autoobservación basadas en dos tradiciones filosóficas, no un tratamiento ni un diagnóstico.",
   "scripts": [
     "lab-base.js",
     "laboratorio-tematicos-7.js",
@@ -49,7 +49,7 @@
       <a href="#quiz">¿Autoexplotación?</a>
       <a href="#pausa">La inactividad elegida</a>
       <a href="#integrar">Integrar lo practicado</a>
-      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#recorrido">Un recorrido propio</a>
       <a href="#mitos">Mitos y verdades</a>
     </nav>
     <section class="lab-estacion revelar" id="ensayo" aria-labelledby="t-ensayo">
@@ -122,22 +122,59 @@
         <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
       </form>
     </section>
-    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">06</p>
-      <h2 id="t-siete">Plan de 7 días</h2>
-      <p class="lab-estacion__bajada">Una práctica por día, de pocos minutos. Marcá las que vayas haciendo; queda guardado solo en este navegador. Si un día no podés, el plan espera.</p>
-      <div class="lab-tarjeta" data-lab-plan="ensayo">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Tantear.</strong> Escribí diez minutos sobre una contradicción tuya, sin llegar a ninguna conclusión.</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Cuatro yo.</strong> Anotá en cuatro momentos del día cómo estás y cómo te hablás.</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Una voz.</strong> Elegí la voz que más manda en tu día y escribile una pregunta, no un reproche.</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Tu «yo puedo».</strong> Anotá una cosa que hiciste hoy porque «podías» y no porque quisieras o debieras. ¿Qué pasaría si no la hacías?</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Pausa elegida.</strong> Diez minutos sin pantalla y sin objetivo. Después, anotá qué apareció.</span></label></li>
-          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Un «no» chico.</strong> Decí que no, o «después», a algo de baja importancia que te pidieron o que te pediste.</span></label></li>
-          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Releer.</strong> Releé tu ensayo del día 1 y agregale un párrafo: qué sabés ahora que no sabías.</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cuatro momentos, sin fechas: escribir sobre una contradicción, mirar el yo a lo largo de un día, revisar el «yo puedo» que cansa y elegir la inactividad. Cada momento lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="del-ensayo-de-si" data-recorrido-titulo="Recorrido del ensayo de sí">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Escribir</p>
+            <h3>Una contradicción</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#ensayo">un ensayo breve</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-del-ensayo-de-si-1">Mi ensayo…</label>
+            <textarea class="lab-texto" id="rc-del-ensayo-de-si-1" rows="3" placeholder="Mi ensayo…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando lo escribiste.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Observar</p>
+            <h3>Un día</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#dia">el yo a lo largo de un día</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-del-ensayo-de-si-2">Lo que vi…</label>
+            <textarea class="lab-texto" id="rc-del-ensayo-de-si-2" rows="3" placeholder="Lo que vi…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando lo hiciste.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Hacerlo propio</p>
+            <h3>El yo puedo</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#quiz">el «yo puedo» que cansa</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-del-ensayo-de-si-3">Lo que noté…</label>
+            <textarea class="lab-texto" id="rc-del-ensayo-de-si-3" rows="3" placeholder="Lo que noté…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando lo revisaste.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Experimentar</p>
+            <h3>Inactividad elegida</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#pausa">un momento de inactividad elegida</a> e <a href="#integrar">integrá</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-del-ensayo-de-si-4">Cómo fue…</label>
+            <textarea class="lab-texto" id="rc-del-ensayo-de-si-4" rows="3" placeholder="Cómo fue…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> podés volver al momento 1.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 4.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
     <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">

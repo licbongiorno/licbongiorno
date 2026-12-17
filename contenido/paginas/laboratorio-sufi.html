@@ -1,7 +1,7 @@
 <!--{
   "ruta": "/laboratorio-sufi/",
   "titulo": "Laboratorio sufí: revisar el día y observar el nafs",
-  "descripcion": "Ejercicios inspirados en prácticas sufíes: la muhasaba, observar el nafs, sabr y shukr, un cuento de Nasrudín, un quiz de mitos y un plan de 7 días.",
+  "descripcion": "Ejercicios inspirados en prácticas sufíes: la muhasaba, observar el nafs, sabr y shukr, un cuento de Nasrudín, un quiz de mitos y un recorrido propio.",
   "prioridad": 0.6,
   "migas": [
     [
@@ -20,7 +20,7 @@
   "antetitulo": "Laboratorio",
   "h1": "Laboratorio <em>sufí</em>",
   "bajada": "Ejercicios inspirados en prácticas reflexivas del sufismo, una tradición religiosa viva: la revisión del día, la observación de los impulsos, la paciencia, la gratitud y los cuentos de Nasrudín. Con respeto y sin imponer fe.",
-  "respuesta": "El laboratorio sufí propone ejercicios inspirados en prácticas reflexivas del sufismo, la dimensión mística del islam: la muhasaba (revisión del día), la observación del nafs (los impulsos), el sabr (paciencia) y el shukr (gratitud), y los cuentos de Nasrudín como espejo, con una integración final, un plan de 7 días y un quiz de mitos que incluye el origen discutido del eneagrama. Se presentan con respeto como parte de una tradición religiosa viva y adaptadas sin imponer fe; no son una terapia ni tienen estudios que prueben efectos.",
+  "respuesta": "El laboratorio sufí propone ejercicios inspirados en prácticas reflexivas del sufismo, la dimensión mística del islam: la muhasaba (revisión del día), la observación del nafs (los impulsos), el sabr (paciencia) y el shukr (gratitud), y los cuentos de Nasrudín como espejo, con una integración final, un recorrido propio y un quiz de mitos que incluye el origen discutido del eneagrama. Se presentan con respeto como parte de una tradición religiosa viva y adaptadas sin imponer fe; no son una terapia ni tienen estudios que prueben efectos.",
   "scripts": [
     "lab-base.js",
     "laboratorio-tematicos-7.js",
@@ -56,7 +56,7 @@
       <a href="#sabr-shukr">Paciencia y gratitud</a>
       <a href="#nasrudin">Nasrudín</a>
       <a href="#integrar">Integrar lo practicado</a>
-      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#recorrido">Un recorrido propio</a>
       <a href="#mitos">Mitos y verdades</a>
     </nav>
     <section class="lab-estacion revelar" id="muhasaba" aria-labelledby="t-muhasaba">
@@ -118,7 +118,7 @@
     <section class="lab-estacion revelar" id="integrar" aria-labelledby="t-integrar">
       <p class="lab-estacion__num">05</p>
       <h2 id="t-integrar">Integrar lo practicado</h2>
-      <p class="lab-estacion__bajada">Antes del plan de 7 días, juntá lo que fuiste viendo.</p>
+      <p class="lab-estacion__bajada">Antes del recorrido propio, juntá lo que fuiste viendo.</p>
       <form class="lab-tarjeta lab-armador" data-lab-form="sufi-integrar" data-lab-form-titulo="Lo que integro de estas prácticas" novalidate>
         <div class="lab-paso"><label class="lab-paso__titulo" for="sufi-integrar-1">Lo que descubrí en la revisión del día</label><textarea class="lab-texto" id="sufi-integrar-1" rows="2"></textarea></div>
         <div class="lab-paso"><label class="lab-paso__titulo" for="sufi-integrar-2">El impulso que más se repite y lo que parece querer</label><textarea class="lab-texto" id="sufi-integrar-2" rows="2"></textarea></div>
@@ -129,22 +129,70 @@
         <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
       </form>
     </section>
-    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete-dias">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">06</p>
-      <h2 id="t-siete-dias">Plan de 7 días</h2>
-      <p class="lab-estacion__bajada">Una práctica por día, de cinco a diez minutos. Marcá las que vayas haciendo; queda guardado solo en este navegador.</p>
-      <div class="lab-tarjeta" data-lab-plan="sufi">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Revisión.</strong> Al final del día, repasá en cinco minutos lo que hiciste, sin juzgarte, y elegí una sola cosa para mañana.</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Pausa.</strong> Cuando notes un impulso, esperá diez segundos antes de actuar y anotá qué querías.</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Gratitud.</strong> Anotá tres cosas por las que agradecés. Una puede ser muy chica.</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Paciencia.</strong> Elegí algo que te impacienta y preguntate qué parte depende de vos y cuál no.</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Cuento.</strong> Leé un cuento de Nasrudín y dejá que te haga una pregunta sin apurarte a responderla.</span></label></li>
-          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Reparar.</strong> Si hay alguien a quien le debés una disculpa o un gracias, hacelo hoy o planeá cómo.</span></label></li>
-          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Volver a mirar.</strong> Repasá la semana, anotá qué práctica te sirvió y cuál no, y decidí si seguís con alguna. Si la revisión te angustia, dejala.</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cinco momentos, sin fechas: revisar el día, observar el impulso, practicar paciencia y gratitud, mirarte en Nasrudín e integrar. Cada momento lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="sufi" data-recorrido-titulo="Recorrido sufí">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Revisar</p>
+            <h3>Muhasaba</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#muhasaba">la revisión del día</a> durante un tiempo.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-sufi-1">Mis revisiones…</label>
+            <textarea class="lab-texto" id="rc-sufi-1" rows="3" placeholder="Mis revisiones…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando tenés varias noches.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Observar</p>
+            <h3>El nafs</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#nafs">observar el nafs</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-sufi-2">Lo que noté…</label>
+            <textarea class="lab-texto" id="rc-sufi-2" rows="3" placeholder="Lo que noté…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando lo observaste.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Practicar</p>
+            <h3>Sabr y shukr</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#sabr-shukr">paciencia y gratitud</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-sufi-3">Cómo fue…</label>
+            <textarea class="lab-texto" id="rc-sufi-3" rows="3" placeholder="Cómo fue…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando lo practicaste.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Hacerlo propio</p>
+            <h3>Nasrudín</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#nasrudin">Nasrudín como espejo</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-sufi-4">Lo que vi…</label>
+            <textarea class="lab-texto" id="rc-sufi-4" rows="3" placeholder="Lo que vi…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando te viste.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 5 · Asimilar</p>
+            <h3>Integrar</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#integrar">integrar lo practicado</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-sufi-5">Lo que me llevo…</label>
+            <textarea class="lab-texto" id="rc-sufi-5" rows="3" placeholder="Lo que me llevo…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> podés volver al momento que más te haya movido.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 5.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
     <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">

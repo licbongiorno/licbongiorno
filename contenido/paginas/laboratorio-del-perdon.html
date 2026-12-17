@@ -7,7 +7,7 @@
   "antetitulo": "Laboratorio",
   "h1": "Laboratorio del <em>perdón y el cierre</em>",
   "bajada": "Perdonar no es olvidar, ni justificar, ni volver. Ejercicios para pensar qué hacer con un daño recibido, o causado, sin que nadie te apure.",
-  "respuesta": "El laboratorio del perdón y el cierre propone ejercicios basados en la psicología del perdón: qué es y qué no es perdonar, la diferencia entre perdón y reconciliación, el modelo de proceso de Robert Enright y Richard Fitzgibbons (2000), el modelo REACH de Everett Worthington (2003), la reparación de Melanie Klein (1937) cuando el daño lo causamos nosotros, una carta que no se envía y un plan de 7 días. Perdonar es una opción, no una obligación. No reemplaza el acompañamiento profesional.",
+  "respuesta": "El laboratorio del perdón y el cierre propone ejercicios basados en la psicología del perdón: qué es y qué no es perdonar, la diferencia entre perdón y reconciliación, el modelo de proceso de Robert Enright y Richard Fitzgibbons (2000), el modelo REACH de Everett Worthington (2003), la reparación de Melanie Klein (1937) cuando el daño lo causamos nosotros, una carta que no se envía y un recorrido propio. Perdonar es una opción, no una obligación. No reemplaza el acompañamiento profesional.",
   "scripts": ["lab-base.js", "laboratorio-perdon.js", "escenas.js"],
   "wa_tema": "el laboratorio del perdón y el cierre",
   "articulos": ["infidelidad", "la-culpa", "la-resiliencia"]
@@ -34,7 +34,7 @@
       <a href="#reach">Los pasos de REACH</a>
       <a href="#reparar">Cuando el daño lo causé yo</a>
       <a href="#carta">Una carta que no se envía</a>
-      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#recorrido">Un recorrido propio</a>
     </nav>
 
     <section class="lab-estacion revelar" id="que-es" aria-labelledby="t-que-es">
@@ -149,22 +149,73 @@
       </form>
     </section>
 
-    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">08</p>
-      <h2 id="t-siete">Plan de 7 días</h2>
-      <p class="lab-estacion__bajada">Una práctica por día, sin apuro. Marcá las que vayas haciendo; queda guardado solo en este navegador. Si alguna te desborda, salteala.</p>
-      <div class="lab-tarjeta" data-lab-plan="perdon">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Nombrar.</strong> Escribí en una frase qué daño te sigue pesando.</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Sentir.</strong> Dejá lugar al enojo o a la tristeza diez minutos, sin juzgarlos.</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Separar.</strong> Distinguí, en tu caso, perdonar de reconciliarte.</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. La carta.</strong> Escribí la carta que no se envía.</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. La otra historia.</strong> Pensá qué pudo llevar a esa persona a actuar así, sin justificarla.</span></label></li>
-          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Mi parte.</strong> Elegí algo que vos hayas dañado y pensá cómo repararlo.</span></label></li>
-          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Mirar adentro.</strong> ¿Cambió algo en el peso que llevás, aunque sea un poco?</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cinco momentos, sin fechas y sin obligación de perdonar: entender qué es, reconocer el daño, ver si estás listo, recorrer los pasos y escribir. Cada momento lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="del-perdon" data-recorrido-titulo="Recorrido del perdón">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Comprender</p>
+            <h3>Qué es</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Leé <a href="#que-es">qué es y qué no es perdonar</a> y <a href="#opciones">perdonar, reconciliarse o soltar</a>.</p>
+              <details><summary>Si se traba</summary><p>Perdonar no es reconciliarse ni olvidar.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-del-perdon-1">Lo que entendí…</label>
+            <textarea class="lab-texto" id="rc-del-perdon-1" rows="3" placeholder="Lo que entendí…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando lo entendés.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Reconocer</p>
+            <h3>El daño</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#descubrir">reconocer el daño</a>.</p>
+              <details><summary>Si se traba</summary><p>Si el daño fue grave, este trabajo se hace mejor acompañado.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-del-perdon-2">El daño…</label>
+            <textarea class="lab-texto" id="rc-del-perdon-2" rows="3" placeholder="El daño…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando lo reconociste.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Decidir</p>
+            <h3>¿Estás listo?</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#decidir">¿estoy listo?</a>.</p>
+              <details><summary>Si se traba</summary><p>Si no lo estás, está bien. Podés quedarte acá.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-del-perdon-3">Lo que decidí…</label>
+            <textarea class="lab-texto" id="rc-del-perdon-3" rows="3" placeholder="Lo que decidí…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando lo sabés.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Hacerlo propio</p>
+            <h3>REACH</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#reach">los pasos de REACH</a>. Si el daño lo causaste vos, <a href="#reparar">cuando el daño lo causé yo</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-del-perdon-4">Cómo fue…</label>
+            <textarea class="lab-texto" id="rc-del-perdon-4" rows="3" placeholder="Cómo fue…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando los recorriste.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 5 · Escribir</p>
+            <h3>Una carta</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#carta">una carta que no se envía</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-del-perdon-5">Mi carta…</label>
+            <textarea class="lab-texto" id="rc-del-perdon-5" rows="3" placeholder="Mi carta…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> podés volver al momento 3 cuando quieras.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 5.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
 

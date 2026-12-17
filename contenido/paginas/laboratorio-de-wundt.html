@@ -42,7 +42,7 @@
       <ul class="lab-reglas" aria-label="Cómo funciona"><li><strong>No es un experimento.</strong> Es una práctica de atención y descripción.</li><li><strong>Describir antes que interpretar.</strong> Primero qué ocurre; el porqué, después.</li><li><strong>Sin registro.</strong> Lo que escribas queda en tu dispositivo.</li></ul>
     </div>
 
-    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio"><a href="#leipzig">Leipzig, 1879</a><a href="#introspeccion">Introspección entrenada</a><a href="#dimensiones">Tres dimensiones del sentimiento</a><a href="#registro">Registro introspectivo</a><a href="#autoobservacion">Autoobservación</a><a href="#apercepcion">Apercepción</a><a href="#dos-psicologias">Dos psicologías</a><a href="#plan">Plan de 7 días</a></nav>
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio"><a href="#leipzig">Leipzig, 1879</a><a href="#introspeccion">Introspección entrenada</a><a href="#dimensiones">Tres dimensiones del sentimiento</a><a href="#registro">Registro introspectivo</a><a href="#autoobservacion">Autoobservación</a><a href="#apercepcion">Apercepción</a><a href="#dos-psicologias">Dos psicologías</a><a href="#recorrido">Un recorrido propio</a></nav>
 
     <section class="lab-estacion revelar" id="leipzig" aria-labelledby="t-leipzig">
       <p class="lab-estacion__num">01</p>
@@ -130,22 +130,59 @@
       </div>
     </section>
 
-    <section class="lab-estacion revelar" id="plan" aria-labelledby="t-plan">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">08</p>
-      <h2 id="t-plan">Plan de 7 días</h2>
-      <p class="lab-estacion__bajada">Una semana de autoobservación. Marcá los días que hagas.</p>
-      <div class="lab-tarjeta" data-lab-plan="wundt">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Un sonido.</strong> Hacé el ejercicio de autoobservación con un sonido cotidiano.</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Tres ejes.</strong> Describí un momento con placer, excitación y tensión.</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Cuerpo.</strong> Anotá dónde se sintió el sentimiento del día antes de ponerle nombre.</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Una espera.</strong> Observá la tensión en una espera (una cola, una respuesta) sin cambiar nada.</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Describir, no explicar.</strong> En una discusión o un malestar, escribí solo los hechos observados.</span></label></li>
-          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Atención.</strong> Elegí una conversación y notá cuándo la atención se va y cuándo la tomás.</span></label></li>
-          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Repasar.</strong> Releé los registros. ¿Qué patrones ves en tus tres ejes?</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cuatro momentos, sin fechas: conocer el método de Leipzig, entrenar la introspección, registrar las dimensiones del sentimiento y observar la atención. Cada momento lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="de-wundt" data-recorrido-titulo="Recorrido de Wundt">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Conocer</p>
+            <h3>El método</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Leé <a href="#leipzig">el método de Leipzig</a>, <a href="#introspeccion">introspección entrenada</a> y <a href="#dos-psicologias">dos psicologías</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-wundt-1">Lo que entendí…</label>
+            <textarea class="lab-texto" id="rc-de-wundt-1" rows="3" placeholder="Lo que entendí…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando lo entendés.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Practicar</p>
+            <h3>Las dimensiones</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Leé <a href="#dimensiones">las tres dimensiones</a> y hacé <a href="#registro">el registro introspectivo</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-wundt-2">Mis registros…</label>
+            <textarea class="lab-texto" id="rc-de-wundt-2" rows="3" placeholder="Mis registros…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando tenés varios registros.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Hacerlo propio</p>
+            <h3>Autoobservación</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#autoobservacion">un ejercicio de autoobservación</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-wundt-3">Lo que observé…</label>
+            <textarea class="lab-texto" id="rc-de-wundt-3" rows="3" placeholder="Lo que observé…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando lo hiciste.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Asimilar</p>
+            <h3>La atención</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#apercepcion">apercepción</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-wundt-4">Lo que tomó mi atención…</label>
+            <textarea class="lab-texto" id="rc-de-wundt-4" rows="3" placeholder="Lo que tomó mi atención…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> podés volver al momento 2.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 4.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
 

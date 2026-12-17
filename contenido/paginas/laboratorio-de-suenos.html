@@ -20,7 +20,7 @@
   "antetitulo": "Recorrido junguiano · Nivel 3",
   "h1": "Laboratorio de <em>sueños</em>",
   "bajada": "Registrar, ordenar, amplificar, dialogar y llevar a la vida. Herramientas de Jung y sus continuadores para escuchar lo que tus sueños dicen de vos.",
-  "respuesta": "El laboratorio de sueños propone trabajar los propios sueños desde la psicología analítica de Jung: registrarlos, ordenarlos según su estructura dramática (exposición, desarrollo, culminación y lisis), amplificar una imagen con mitos y cuentos, distinguir el nivel del objeto y el nivel del sujeto, preguntarse qué compensa el sueño, trabajar con series de sueños, comparar a Freud y Jung, mirar los sueños típicos sin diccionarios, dialogar con una figura del sueño y llevarlo a la vida con los cuatro pasos de Robert A. Johnson. Incluye un plan de 7 días para recordar más sueños.",
+  "respuesta": "El laboratorio de sueños propone trabajar los propios sueños desde la psicología analítica de Jung: registrarlos, ordenarlos según su estructura dramática (exposición, desarrollo, culminación y lisis), amplificar una imagen con mitos y cuentos, distinguir el nivel del objeto y el nivel del sujeto, preguntarse qué compensa el sueño, trabajar con series de sueños, comparar a Freud y Jung, mirar los sueños típicos sin diccionarios, dialogar con una figura del sueño y llevarlo a la vida con los cuatro pasos de Robert A. Johnson. Incluye un recorrido propio para recordar más sueños.",
   "scripts": [
     "lab-base.js",
     "laboratorio-ampliados.js",
@@ -47,7 +47,7 @@
       </ul>
     </div>
 
-    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio"><a href="#registro">Registrar el sueño</a><a href="#amplificar">Amplificar una imagen</a><a href="#dialogo">Dialogar con una figura del sueño</a><a href="#guardar">Guardar el sueño</a><a href="#drama">El sueño como un drama</a><a href="#sujeto-objeto">Nivel del objeto y nivel del sujeto</a><a href="#compensacion">Lo que el sueño compensa</a><a href="#series">Sueños en serie</a><a href="#freud-jung">Freud y Jung ante el sueño</a><a href="#tipicos">Sueños que mucha gente tiene</a><a href="#cuatro-pasos">Llevar el sueño a la vida</a><a href="#siete-dias">Plan de 7 días para recordar más sueños</a></nav>
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio"><a href="#registro">Registrar el sueño</a><a href="#amplificar">Amplificar una imagen</a><a href="#dialogo">Dialogar con una figura del sueño</a><a href="#guardar">Guardar el sueño</a><a href="#drama">El sueño como un drama</a><a href="#sujeto-objeto">Nivel del objeto y nivel del sujeto</a><a href="#compensacion">Lo que el sueño compensa</a><a href="#series">Sueños en serie</a><a href="#freud-jung">Freud y Jung ante el sueño</a><a href="#tipicos">Sueños que mucha gente tiene</a><a href="#cuatro-pasos">Llevar el sueño a la vida</a><a href="#recorrido">Un recorrido propio</a></nav>
 
     <form data-lab-form="mi-sueno" data-lab-form-titulo="Mi sueño" novalidate>
       <section class="lab-estacion revelar" id="registro" aria-labelledby="t-registro">
@@ -216,22 +216,72 @@
       </form>
     </section>
 
-    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">12</p>
-      <h2 id="t-siete">Plan de 7 días para recordar más sueños</h2>
-      <p class="lab-estacion__bajada">Recordar sueños es, en parte, un hábito: cuanta más atención les damos, más vuelven. Queda guardado solo en este navegador.</p>
-      <div class="lab-tarjeta" data-lab-plan="suenos">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. La intención.</strong> Antes de dormir, decite: «mañana quiero recordar un sueño».</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Quieto al despertar.</strong> Antes de moverte o mirar el celular, quedate un minuto buscando imágenes.</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Cuaderno en la mesa de luz.</strong> Anotá aunque sea una palabra o una sensación.</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Registro completo.</strong> Escribí un sueño entero con este laboratorio.</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Una imagen.</strong> Amplificá una imagen de un sueño.</span></label></li>
-          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Dibujarlo.</strong> Hacé un dibujo simple de una escena del sueño.</span></label></li>
-          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Releer.</strong> Mirá los sueños de la semana juntos: ¿algo se repite?</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cinco momentos, sin fechas: registrar, amplificar, dialogar, mirar el sueño como drama y como compensación, y seguir la serie. Cada momento lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="de-suenos" data-recorrido-titulo="Recorrido de sueños">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Registrar</p>
+            <h3>El sueño</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#registro">registrar el sueño</a> y <a href="#guardar">guardarlo</a>.</p>
+              <details><summary>Si se traba</summary><p>Si no recordás sueños, dejá un cuaderno al lado de la cama.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-suenos-1">Mi sueño…</label>
+            <textarea class="lab-texto" id="rc-de-suenos-1" rows="3" placeholder="Mi sueño…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando tenés uno registrado.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Ampliar</p>
+            <h3>Una imagen</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#amplificar">amplificar una imagen</a> y leé <a href="#drama">el sueño como un drama</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-suenos-2">La imagen, lo que evoca…</label>
+            <textarea class="lab-texto" id="rc-de-suenos-2" rows="3" placeholder="La imagen, lo que evoca…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando la imagen se abrió.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Hacerlo propio</p>
+            <h3>Dialogar</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#dialogo">dialogar con una figura del sueño</a> y leé <a href="#sujeto-objeto">objeto y sujeto</a>.</p>
+              <details><summary>Si se traba</summary><p>Si la figura asusta, no sigas.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-suenos-3">El diálogo…</label>
+            <textarea class="lab-texto" id="rc-de-suenos-3" rows="3" placeholder="El diálogo…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando dialogaste.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Comprender</p>
+            <h3>Lo que compensa</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Leé <a href="#compensacion">lo que el sueño compensa</a>, <a href="#freud-jung">Freud y Jung</a> y <a href="#tipicos">sueños típicos</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-suenos-4">Mi lectura…</label>
+            <textarea class="lab-texto" id="rc-de-suenos-4" rows="3" placeholder="Mi lectura…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando tenés una lectura.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 5 · Seguir</p>
+            <h3>La serie</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#series">sueños en serie</a> y <a href="#cuatro-pasos">los cuatro pasos</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-suenos-5">Lo que se repite…</label>
+            <textarea class="lab-texto" id="rc-de-suenos-5" rows="3" placeholder="Lo que se repite…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> los sueños siguen llegando: volvé al momento 1.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 5.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
 

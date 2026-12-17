@@ -41,7 +41,7 @@
       <ul class="lab-reglas" aria-label="Cómo funciona"><li><strong>Integrar no es mezclar.</strong> Hace falta un eje y un criterio.</li><li><strong>Con ejercicios.</strong> Un selector, dos quizzes y un formulario.</li><li><strong>Sin registro.</strong> Lo que escribas queda en tu dispositivo.</li></ul>
     </div>
 
-    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio"><a href="#factores">Factores comunes</a><a href="#vias">Cuatro vías</a><a href="#cual-via">¿Qué vía es?</a><a href="#etapas">Etapas del cambio</a><a href="#cual-etapa">¿En qué etapa?</a><a href="#necesito">Qué necesito de una terapia</a><a href="#serio">Cómo reconocer una integración seria</a><a href="#plan">Plan de 7 días</a></nav>
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio"><a href="#factores">Factores comunes</a><a href="#vias">Cuatro vías</a><a href="#cual-via">¿Qué vía es?</a><a href="#etapas">Etapas del cambio</a><a href="#cual-etapa">¿En qué etapa?</a><a href="#necesito">Qué necesito de una terapia</a><a href="#serio">Cómo reconocer una integración seria</a><a href="#recorrido">Un recorrido propio</a></nav>
 
     <section class="lab-estacion revelar" id="factores" aria-labelledby="t-factores">
       <p class="lab-estacion__num">01</p>
@@ -131,22 +131,60 @@
       </div>
     </section>
 
-    <section class="lab-estacion revelar" id="plan" aria-labelledby="t-plan">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">08</p>
-      <h2 id="t-plan">Plan de 7 días</h2>
-      <p class="lab-estacion__bajada">Una semana para prepararte a elegir y aprovechar una terapia. Marcá los días que hagas.</p>
-      <div class="lab-tarjeta" data-lab-plan="psicoterapia-integrativa">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Motivo.</strong> Escribí en pocas líneas qué te trae y cuánto hace que te preocupa.</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Etapa.</strong> Ubicá en qué etapa del cambio estás y qué te haría falta para avanzar.</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Lo que me ayudó.</strong> Anotá qué te ayudó antes (una persona, un lugar, una práctica) y qué no.</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Preferencias.</strong> Completá el formulario «qué necesito de una terapia».</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Preguntas.</strong> Escribí cuatro preguntas para la primera entrevista.</span></label></li>
-          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Informarte.</strong> Revisá la formación y el enfoque de uno o dos profesionales, y qué te resuena.</span></label></li>
-          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Decidir.</strong> Releé todo. ¿Qué paso concreto podés dar esta semana: pedir un turno, hablar con tu médico, sostener lo que ya estás haciendo?</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cuatro momentos, sin fechas: conocer lo que comparten las terapias, ubicarte en las etapas del cambio, saber qué necesitás y reconocer una integración seria. Cada momento lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="de-psicoterapia-integrativa" data-recorrido-titulo="Recorrido integrativo">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Conocer</p>
+            <h3>Lo común</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Leé <a href="#factores">los factores comunes</a>, <a href="#vias">las cuatro vías</a> y hacé <a href="#cual-via">¿qué vía es?</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-psicoterapia-integrativa-1">Lo que entendí…</label>
+            <textarea class="lab-texto" id="rc-de-psicoterapia-integrativa-1" rows="3" placeholder="Lo que entendí…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando lo entendés.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Ubicarte</p>
+            <h3>Tu etapa</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Leé <a href="#etapas">las etapas del cambio</a> y hacé <a href="#cual-etapa">¿en qué etapa está?</a> con tu situación.</p>
+              <details><summary>Si se traba</summary><p>Todas las etapas son válidas.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-psicoterapia-integrativa-2">Mi etapa…</label>
+            <textarea class="lab-texto" id="rc-de-psicoterapia-integrativa-2" rows="3" placeholder="Mi etapa…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando sabés en cuál estás.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Hacerlo propio</p>
+            <h3>Qué necesitás</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#necesito">qué necesito de una terapia</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-psicoterapia-integrativa-3">Lo que necesito…</label>
+            <textarea class="lab-texto" id="rc-de-psicoterapia-integrativa-3" rows="3" placeholder="Lo que necesito…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando lo escribiste.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Elegir</p>
+            <h3>Una integración seria</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Leé <a href="#serio">cómo reconocer una integración seria</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-psicoterapia-integrativa-4">Lo que voy a buscar…</label>
+            <textarea class="lab-texto" id="rc-de-psicoterapia-integrativa-4" rows="3" placeholder="Lo que voy a buscar…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> con esto podés elegir mejor un espacio terapéutico.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 4.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
 

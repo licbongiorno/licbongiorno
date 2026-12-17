@@ -20,7 +20,7 @@
   "antetitulo": "Laboratorio",
   "h1": "Laboratorio de <em>wu wei</em>",
   "bajada": "El wu wei (无为) es una idea taoísta que suele traducirse como «no forzar»: actuar acompañando lo que la situación pide, sin tensión de más. Ejercicios para notar dónde empujás de más, qué esfuerzo vale la pena y cómo soltar sin abandonar.",
-  "respuesta": "El laboratorio de wu wei ofrece ejercicios inspirados en el taoísmo chino: un registro de los lugares donde empujás de más, un quiz para distinguir el esfuerzo útil de la lucha inútil, una práctica breve de soltar con la respiración y el cuerpo, una acción hecha con menos fuerza, una integración, un plan de 7 días y un quiz de mitos y verdades. El wu wei es una idea de una tradición filosófica, no un tratamiento, y no hay investigación que pruebe que «vivir con wu wei» trate un trastorno.",
+  "respuesta": "El laboratorio de wu wei ofrece ejercicios inspirados en el taoísmo chino: un registro de los lugares donde empujás de más, un quiz para distinguir el esfuerzo útil de la lucha inútil, una práctica breve de soltar con la respiración y el cuerpo, una acción hecha con menos fuerza, una integración, un recorrido propio y un quiz de mitos y verdades. El wu wei es una idea de una tradición filosófica, no un tratamiento, y no hay investigación que pruebe que «vivir con wu wei» trate un trastorno.",
   "scripts": [
     "lab-base.js",
     "laboratorio-tematicos-7.js",
@@ -55,7 +55,7 @@
       <a href="#soltar">Una práctica de soltar</a>
       <a href="#accion">Una acción con menos fuerza</a>
       <a href="#integrar">Integrar lo practicado</a>
-      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#recorrido">Un recorrido propio</a>
       <a href="#mitos">Mitos y verdades</a>
     </nav>
     <section class="lab-estacion revelar" id="empujo" aria-labelledby="t-empujo">
@@ -128,7 +128,7 @@
     <section class="lab-estacion revelar" id="integrar" aria-labelledby="t-integrar">
       <p class="lab-estacion__num">05</p>
       <h2 id="t-integrar">Integrar lo practicado</h2>
-      <p class="lab-estacion__bajada">Antes del plan de 7 días, juntá lo que fuiste descubriendo en las estaciones anteriores.</p>
+      <p class="lab-estacion__bajada">Antes del recorrido propio, juntá lo que fuiste descubriendo en las estaciones anteriores.</p>
       <form class="lab-tarjeta lab-armador" data-lab-form="wuwei-integrar" data-lab-form-titulo="Lo que integro sobre el esfuerzo" novalidate>
         <div class="lab-paso"><label class="lab-paso__titulo" for="wu-integrar-1">Dónde empujo de más y me di cuenta recién ahora</label><textarea class="lab-texto" id="wu-integrar-1" rows="2"></textarea></div>
         <div class="lab-paso"><label class="lab-paso__titulo" for="wu-integrar-2">Un esfuerzo que sí vale la pena sostener</label><input class="lab-campo" id="wu-integrar-2" type="text" autocomplete="off"></div>
@@ -139,22 +139,71 @@
         <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
       </form>
     </section>
-    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete-dias">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">06</p>
-      <h2 id="t-siete-dias">Plan de 7 días</h2>
-      <p class="lab-estacion__bajada">Una práctica por día. Marcá las que vayas haciendo; queda guardado solo en este navegador.</p>
-      <div class="lab-tarjeta" data-lab-plan="wu-wei">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Notar.</strong> Registrá tres momentos del día en que empujaste de más: cuerpo tenso, repetir lo mismo con más fuerza, apurar lo que no se puede apurar.</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Dos columnas.</strong> Elegí una situación y dividí una hoja en «lo que depende de mí» y «lo que no». Dejá la segunda columna sin tocar.</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Aflojar.</strong> Hacé la práctica de tres minutos de la estación 3, en un momento tranquilo.</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Una acción.</strong> Hacé con un grado menos de fuerza la acción que elegiste. Mirá qué pasa.</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Una pausa.</strong> Antes de responder un mensaje o una discusión, hacé una pausa de tres respiraciones.</span></label></li>
-          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Un límite.</strong> Revisá si hay algo en lo que soltar sería evitar. Si lo hay, anotá un paso concreto o a quién pedirle ayuda.</span></label></li>
-          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Cierre.</strong> Anotá qué cambió en el cuerpo, en el sueño o en el ánimo esta semana, aunque sea poco, y qué te llevás.</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cinco momentos, sin fechas: ver dónde empujás de más, distinguir esfuerzo útil de lucha inútil, soltar en el cuerpo, actuar con menos fuerza e integrar. Cada momento lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="de-wu-wei" data-recorrido-titulo="Recorrido wu wei">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Observar</p>
+            <h3>Dónde empujás</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#empujo">¿dónde estoy empujando de más?</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-wu-wei-1">Dónde empujo…</label>
+            <textarea class="lab-texto" id="rc-de-wu-wei-1" rows="3" placeholder="Dónde empujo…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando lo ves.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Distinguir</p>
+            <h3>Útil o inútil</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé el <a href="#quiz">quiz</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-wu-wei-2">Lo que noté…</label>
+            <textarea class="lab-texto" id="rc-de-wu-wei-2" rows="3" placeholder="Lo que noté…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando distinguís.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Practicar</p>
+            <h3>Soltar</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#soltar">una práctica de soltar</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-wu-wei-3">Cómo fue…</label>
+            <textarea class="lab-texto" id="rc-de-wu-wei-3" rows="3" placeholder="Cómo fue…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando lo hiciste.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Hacerlo propio</p>
+            <h3>Menos fuerza</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#accion">una acción con menos fuerza</a>.</p>
+              <details><summary>Si se traba</summary><p>Wu wei no es abandonar.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-wu-wei-4">La acción…</label>
+            <textarea class="lab-texto" id="rc-de-wu-wei-4" rows="3" placeholder="La acción…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando la hiciste.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 5 · Asimilar</p>
+            <h3>Integrar</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#integrar">integrar lo practicado</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-wu-wei-5">Lo que me llevo…</label>
+            <textarea class="lab-texto" id="rc-de-wu-wei-5" rows="3" placeholder="Lo que me llevo…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> podés volver al momento que más te haya movido.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 5.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
     <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">

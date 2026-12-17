@@ -20,7 +20,7 @@
   "antetitulo": "Laboratorio",
   "h1": "Laboratorio de <em>Zhuangzi</em>",
   "bajada": "Zhuangzi es un texto taoísta chino lleno de relatos que invitan a mirar las cosas desde otro lugar. Inspira, pero no es una terapia. Ejercicios para ensayar el cambio de perspectiva, con paráfrasis claramente indicadas.",
-  "respuesta": "El laboratorio de Zhuangzi propone ejercicios inspirados en este texto taoísta chino: escribir una situación difícil desde tres miradas distintas a partir del sueño de la mariposa, un quiz sobre lo que parece inútil y sin embargo sostiene, un ejercicio para no dar por sabido lo que siente el otro a partir del relato de la alegría de los peces y un plan de 7 días. Los relatos se presentan en paráfrasis propia, basada en la traducción de James Legge (1891). No es una psicoterapia.",
+  "respuesta": "El laboratorio de Zhuangzi propone ejercicios inspirados en este texto taoísta chino: escribir una situación difícil desde tres miradas distintas a partir del sueño de la mariposa, un quiz sobre lo que parece inútil y sin embargo sostiene, un ejercicio para no dar por sabido lo que siente el otro a partir del relato de la alegría de los peces y un recorrido propio. Los relatos se presentan en paráfrasis propia, basada en la traducción de James Legge (1891). No es una psicoterapia.",
   "scripts": [
     "lab-base.js",
     "laboratorio-tematicos-4.js",
@@ -55,7 +55,7 @@
       <a href="#cocinero">El cocinero Ding</a>
       <a href="#vineta">Viñeta: Andrés y las miradas</a>
       <a href="#integrar">Integrar lo practicado</a>
-      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#recorrido">Un recorrido propio</a>
       <a href="#mitos">Mitos y verdades</a>
     </nav>
     <section class="lab-estacion revelar" id="mariposa" aria-labelledby="t-mariposa">
@@ -138,7 +138,7 @@
     <section class="lab-estacion revelar" id="integrar" aria-labelledby="t-integrar">
       <p class="lab-estacion__num">06</p>
       <h2 id="t-integrar">Integrar lo practicado</h2>
-      <p class="lab-estacion__bajada">Antes del plan de 7 días, juntá lo que fuiste descubriendo.</p>
+      <p class="lab-estacion__bajada">Antes del recorrido propio, juntá lo que fuiste descubriendo.</p>
       <form class="lab-tarjeta lab-armador" data-lab-form="integrar-zhuangzi" data-lab-form-titulo="Lo que integro de Zhuangzi" novalidate>
         <div class="lab-paso"><label class="lab-paso__titulo" for="zz-integrar-1">Una situación que ahora puedo mirar desde más de un lugar</label><textarea class="lab-texto" id="zz-integrar-1" rows="2"></textarea></div>
         <div class="lab-paso"><label class="lab-paso__titulo" for="zz-integrar-2">Algo que parecía inútil y resultó sostenerme</label><input class="lab-campo" id="zz-integrar-2" type="text" autocomplete="off"></div>
@@ -148,22 +148,70 @@
         <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
       </form>
     </section>
-    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">07</p>
-      <h2 id="t-siete">Plan de 7 días</h2>
-      <p class="lab-estacion__bajada">Una práctica por día. Marcá las que vayas haciendo; queda guardado solo en este navegador.</p>
-      <div class="lab-tarjeta" data-lab-plan="zhuangzi">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Una duda saludable.</strong> Elegí una certeza que tenés sobre alguien y preguntate qué evidencia concreta tenés.</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Tres miradas.</strong> Hacé el ejercicio del sueño de la mariposa con una situación que te preocupe.</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Un paseo sin destino.</strong> Caminá diez o quince minutos sin objetivo ni medición. Dejá que el camino lo decida.</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Algo inútil.</strong> Hacé algo que no sirva para nada productivo, solo porque te gusta.</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. La pregunta.</strong> Hacele a alguien una pregunta honesta, en vez de suponer su respuesta.</span></label></li>
-          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Otro lugar.</strong> Describí en tu cuaderno un problema actual como si se lo contaras a alguien dentro de diez años.</span></label></li>
-          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Revisar.</strong> Anotá qué cambió al mirar distinto y qué sigue pidiendo una acción concreta.</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cinco momentos, sin fechas: cambiar de mirada, valorar lo inútil, no dar por sabido, seguir las junturas e integrar. Cada momento lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="de-zhuangzi" data-recorrido-titulo="Recorrido de Zhuangzi">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Experimentarlo</p>
+            <h3>La mariposa</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#mariposa">el sueño de la mariposa</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-zhuangzi-1">Lo que vi…</label>
+            <textarea class="lab-texto" id="rc-de-zhuangzi-1" rows="3" placeholder="Lo que vi…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando lo hiciste.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Mirar</p>
+            <h3>Lo inútil</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#quiz">la utilidad de lo inútil</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-zhuangzi-2">Lo inútil que me sirve…</label>
+            <textarea class="lab-texto" id="rc-de-zhuangzi-2" rows="3" placeholder="Lo inútil que me sirve…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando lo viste.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Dudar</p>
+            <h3>Los peces</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#peces">la alegría de los peces</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-zhuangzi-3">Lo que daba por sabido…</label>
+            <textarea class="lab-texto" id="rc-de-zhuangzi-3" rows="3" placeholder="Lo que daba por sabido…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando lo hiciste.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Hacerlo propio</p>
+            <h3>El cocinero</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#cocinero">el cocinero Ding</a>. Leé la <a href="#vineta">viñeta</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-zhuangzi-4">La juntura…</label>
+            <textarea class="lab-texto" id="rc-de-zhuangzi-4" rows="3" placeholder="La juntura…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando encontraste una juntura.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 5 · Asimilar</p>
+            <h3>Integrar</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#integrar">integrar lo practicado</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-zhuangzi-5">Lo que me llevo…</label>
+            <textarea class="lab-texto" id="rc-de-zhuangzi-5" rows="3" placeholder="Lo que me llevo…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> podés volver al momento que más te haya movido.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 5.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
     <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">

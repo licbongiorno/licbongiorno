@@ -20,7 +20,7 @@
   "antetitulo": "Laboratorio",
   "h1": "Laboratorio del <em>palaver</em>",
   "bajada": "Palaver es el nombre que se dio, en varias regiones de África, a las conversaciones largas y colectivas para resolver un conflicto. Ejercicios para preparar una charla difícil, repartir la palabra, escuchar de verdad y buscar un acuerdo en familia, en pareja o en un grupo.",
-  "respuesta": "El laboratorio del palaver ofrece ejercicios para conversar y reparar: una estación para preparar una conversación difícil, otra para acordar turnos de palabra, una práctica de escucha hasta poder resumir lo que dijo el otro, una para buscar un acuerdo, un plan de 5 días y un quiz de mitos y verdades. El palaver es una práctica de resolución de conflictos asociada a distintos pueblos de África, con una historia colonial que conviene conocer; los ejercicios se apoyan en investigación sobre comunicación y mediación, y no son un tratamiento ni sirven en situaciones de violencia.",
+  "respuesta": "El laboratorio del palaver ofrece ejercicios para conversar y reparar: una estación para preparar una conversación difícil, otra para acordar turnos de palabra, una práctica de escucha hasta poder resumir lo que dijo el otro, una para buscar un acuerdo, un recorrido propio y un quiz de mitos y verdades. El palaver es una práctica de resolución de conflictos asociada a distintos pueblos de África, con una historia colonial que conviene conocer; los ejercicios se apoyan en investigación sobre comunicación y mediación, y no son un tratamiento ni sirven en situaciones de violencia.",
   "scripts": [
     "lab-base.js",
     "laboratorio-tematicos-7.js",
@@ -56,7 +56,7 @@
       <a href="#turnos">Turnos de palabra</a>
       <a href="#escuchar">Escuchar hasta poder resumir</a>
       <a href="#acuerdo">Buscar un acuerdo</a>
-      <a href="#cinco-dias">Plan de 5 días</a>
+      <a href="#recorrido">Un recorrido propio</a>
       <a href="#mitos">Mitos y verdades</a>
     </nav>
     <section class="lab-estacion revelar" id="preparar" aria-labelledby="t-preparar">
@@ -120,20 +120,59 @@
       </form>
       <p class="lab-nota">Si no hay acuerdo, no es un fracaso. A veces el resultado es entender mejor la diferencia, o ponerle un límite. Un acuerdo no debería obligar a nadie a tolerar algo que lo lastima; sobre eso, mirá el artículo de <a href="/recursos/limites-sanos-en-los-vinculos/">límites sanos</a>.</p>
     </section>
-    <section class="lab-estacion revelar" id="cinco-dias" aria-labelledby="t-cinco">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">05</p>
-      <h2 id="t-cinco">Plan de 5 días</h2>
-      <p class="lab-estacion__bajada">Una práctica por día, para llevar el ejercicio a una conversación real. Marcá las que vayas haciendo; queda guardado solo en este navegador.</p>
-      <div class="lab-tarjeta" data-lab-plan="palaver" data-lab-plan-unidad=" días">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Elegir.</strong> Elegí un desacuerdo concreto y pendiente, de intensidad moderada, y anotá qué querés que pase con la relación.</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Preparar.</strong> Completá la estación de preparación y escribí tu frase de apertura.</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Invitar.</strong> Proponé la conversación, con día, hora y reglas, sin reproches en la invitación.</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Conversar.</strong> Hablá por turnos y resumí al otro antes de contestar. Si te acelerás, pedí una pausa y volvé.</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Sostener.</strong> Revisá el acuerdo, agradecé lo que salió bien y anotá cuándo vuelven a conversar.</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cuatro momentos, sin fechas: preparar, ordenar los turnos, escuchar hasta poder resumir y buscar un acuerdo. Cada momento lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="del-palaver" data-recorrido-titulo="Recorrido del palaver">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Preparar</p>
+            <h3>La conversación</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#preparar">preparar una conversación difícil</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-del-palaver-1">Lo que preparé…</label>
+            <textarea class="lab-texto" id="rc-del-palaver-1" rows="3" placeholder="Lo que preparé…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando está preparada.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Ordenar</p>
+            <h3>Turnos</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#turnos">turnos de palabra</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-del-palaver-2">Cómo fue…</label>
+            <textarea class="lab-texto" id="rc-del-palaver-2" rows="3" placeholder="Cómo fue…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando lo probaste.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Hacerlo propio</p>
+            <h3>Escuchar</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#escuchar">escuchar hasta poder resumir</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-del-palaver-3">Lo que resumí…</label>
+            <textarea class="lab-texto" id="rc-del-palaver-3" rows="3" placeholder="Lo que resumí…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando lo hiciste.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Acordar</p>
+            <h3>Un acuerdo</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#acuerdo">buscar un acuerdo</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-del-palaver-4">El acuerdo…</label>
+            <textarea class="lab-texto" id="rc-del-palaver-4" rows="3" placeholder="El acuerdo…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> podés volver al momento 1.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 5 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 4.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
     <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">

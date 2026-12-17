@@ -31,7 +31,7 @@
       <a href="#sombra-dorada">La sombra dorada</a>
       <a href="#arquetipos">Mis arquetipos</a>
       <a href="#persona">Persona y sombra</a>
-      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#recorrido">Un recorrido propio</a>
     <a href="#mitos">Mitos y verdades</a></nav>
 
     <section class="lab-estacion revelar" id="me-molesta" aria-labelledby="t-molesta">
@@ -105,22 +105,60 @@
       </form>
     </section>
 
-    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">05</p>
-      <h2 id="t-siete">Plan de 7 días</h2>
-      <p class="lab-estacion__bajada">Una práctica por día. Queda guardado solo en este navegador.</p>
-      <div class="lab-tarjeta" data-lab-plan="sombra">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Registrar.</strong> Anotá cada vez que algo de otro te irrite de más.</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Preguntar.</strong> Elegí una de esas irritaciones y completá el diario de proyecciones.</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Admirar.</strong> Completá la sombra dorada con alguien que admirás.</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Un paso dorado.</strong> Hacé el paso pequeño que escribiste.</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Arquetipos.</strong> Elegí la figura de tu momento y respondé su pregunta.</span></label></li>
-          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Sin máscara.</strong> Mostrale a alguien de confianza algo que solés esconder.</span></label></li>
-          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Un sueño.</strong> Anotá un sueño y fijate si aparece alguna de estas figuras. Podés usar el <a href="/laboratorio-de-suenos/">laboratorio de sueños</a>.</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cuatro momentos, sin fechas y con cuidado: mirar lo que te molesta en otros, descubrir la sombra dorada, reconocer tus arquetipos y la máscara. Cada momento lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="de-sombra-y-arquetipos" data-recorrido-titulo="Recorrido de sombra">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Observar</p>
+            <h3>Lo que te molesta</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#me-molesta">lo que me molesta en otros</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-sombra-y-arquetipos-1">Lo que me molesta, lo que hay de mí…</label>
+            <textarea class="lab-texto" id="rc-de-sombra-y-arquetipos-1" rows="3" placeholder="Lo que me molesta, lo que hay de mí…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando ves algo propio en eso.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Descubrir</p>
+            <h3>La sombra dorada</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#sombra-dorada">la sombra dorada</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-sombra-y-arquetipos-2">Lo que admiro y no me permito…</label>
+            <textarea class="lab-texto" id="rc-de-sombra-y-arquetipos-2" rows="3" placeholder="Lo que admiro y no me permito…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando reconocés algo valioso negado.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Hacerlo propio</p>
+            <h3>Tus arquetipos</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#arquetipos">mis arquetipos</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-sombra-y-arquetipos-3">Mis arquetipos…</label>
+            <textarea class="lab-texto" id="rc-de-sombra-y-arquetipos-3" rows="3" placeholder="Mis arquetipos…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando los reconocés.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Integrar</p>
+            <h3>Persona y sombra</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#persona">persona y sombra</a>.</p>
+              <details><summary>Si se traba</summary><p>Si algo te desborda, este trabajo se hace mejor acompañado.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-sombra-y-arquetipos-4">Mi persona, mi sombra…</label>
+            <textarea class="lab-texto" id="rc-de-sombra-y-arquetipos-4" rows="3" placeholder="Mi persona, mi sombra…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> podés volver al momento 1.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 4.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
 

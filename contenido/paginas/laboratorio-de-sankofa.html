@@ -20,7 +20,7 @@
   "antetitulo": "Laboratorio",
   "h1": "Laboratorio de <em>sankofa</em>",
   "bajada": "Sankofa es una palabra akan, de Ghana, que invita a volver a buscar lo que quedó atrás. Ejercicios para revisar tu propia historia y tu familia, quedarte con lo que te sirve hoy y dejar ir lo que no.",
-  "respuesta": "El laboratorio de sankofa ofrece ejercicios para volver a la propia historia y traer al presente lo que sirve: una línea de vida, un inventario de herencias familiares (lo que querés conservar y lo que preferís no repetir), una carta a un antepasado o a quien fuiste, una estación para integrar lo descubierto, un plan de 5 días y un quiz de mitos y verdades. Sankofa es un concepto cultural akan, no una técnica terapéutica; los ejercicios son de reflexión y se apoyan en investigaciones sobre narrativa, escritura expresiva e historia familiar, de alcance limitado.",
+  "respuesta": "El laboratorio de sankofa ofrece ejercicios para volver a la propia historia y traer al presente lo que sirve: una línea de vida, un inventario de herencias familiares (lo que querés conservar y lo que preferís no repetir), una carta a un antepasado o a quien fuiste, una estación para integrar lo descubierto, un recorrido propio y un quiz de mitos y verdades. Sankofa es un concepto cultural akan, no una técnica terapéutica; los ejercicios son de reflexión y se apoyan en investigaciones sobre narrativa, escritura expresiva e historia familiar, de alcance limitado.",
   "scripts": [
     "lab-base.js",
     "laboratorio-tematicos-7.js",
@@ -55,7 +55,7 @@
       <a href="#herencias">Herencias: conservar y soltar</a>
       <a href="#carta">Una carta</a>
       <a href="#integrar">Traer al presente</a>
-      <a href="#cinco-dias">Plan de 5 días</a>
+      <a href="#recorrido">Un recorrido propio</a>
       <a href="#mitos">Mitos y verdades</a>
     </nav>
     <section class="lab-estacion revelar" id="linea" aria-labelledby="t-linea">
@@ -118,20 +118,59 @@
         <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
       </form>
     </section>
-    <section class="lab-estacion revelar" id="cinco-dias" aria-labelledby="t-cinco">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">05</p>
-      <h2 id="t-cinco">Plan de 5 días</h2>
-      <p class="lab-estacion__bajada">Una práctica breve por día. Marcá las que vayas haciendo; queda guardado solo en este navegador.</p>
-      <div class="lab-tarjeta" data-lab-plan="sankofa" data-lab-plan-unidad=" días">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Un hito.</strong> Escribí tres momentos que marcaron tu camino, aunque sean chicos.</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Una pregunta.</strong> Hacele una pregunta sobre el pasado a alguien de tu familia o de tu entorno, o buscá una foto o un documento.</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Conservar.</strong> Elegí una costumbre o un valor heredado y practicalo hoy.</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Soltar.</strong> Elegí un patrón que no querés repetir y anotá qué harías distinto la próxima vez.</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Agradecer.</strong> Escribí o decí un agradecimiento a alguien de tu historia, esté o no presente.</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cuatro momentos, sin fechas: volver a buscar lo que sirve del pasado para traerlo al presente. Cada momento lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="de-sankofa" data-recorrido-titulo="Recorrido sankofa">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Mirar atrás</p>
+            <h3>Tu línea de vida</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#linea">mi línea de vida</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-sankofa-1">Mi línea…</label>
+            <textarea class="lab-texto" id="rc-de-sankofa-1" rows="3" placeholder="Mi línea…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando la tenés.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Elegir</p>
+            <h3>Herencias</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#herencias">herencias familiares</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-sankofa-2">Lo que conservo, lo que no…</label>
+            <textarea class="lab-texto" id="rc-de-sankofa-2" rows="3" placeholder="Lo que conservo, lo que no…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando sabés qué conservar.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Hacerlo propio</p>
+            <h3>Una carta</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#carta">una carta a un antepasado o a quien fuiste</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-sankofa-3">Mi carta…</label>
+            <textarea class="lab-texto" id="rc-de-sankofa-3" rows="3" placeholder="Mi carta…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando la escribiste.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Traer</p>
+            <h3>Al presente</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#integrar">traer lo que sirve al presente</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-sankofa-4">Lo que traigo…</label>
+            <textarea class="lab-texto" id="rc-de-sankofa-4" rows="3" placeholder="Lo que traigo…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> podés volver al momento 1.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 5 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 4.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
     <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">

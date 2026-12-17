@@ -1,6 +1,6 @@
 /* Utilidades compartidas por los laboratorios (creatividad, comunicación no violenta, etc.).
    Todo ocurre en el navegador: no se envía nada a ningún servidor.
-   Lo único que se guarda (en localStorage, si está disponible) es el avance de los planes de 7 días. */
+   Lo único que se guarda (en localStorage, si está disponible) es el avance de los planes y recorridos y sus notas. */
 (function () {
   "use strict";
   var LAB = {};

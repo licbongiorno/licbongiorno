@@ -20,7 +20,7 @@
   "antetitulo": "Laboratorio",
   "h1": "Laboratorio del <em>marcador somático</em>",
   "bajada": "El neurocientífico Antonio Damasio propuso que el cuerpo participa en cómo decidimos: una opresión, un cosquilleo o un alivio que aparece antes de elegir. Ejercicios para registrar esas señales, distinguir cuándo ayudan y cuándo son miedo viejo, y decidir con cuerpo y con razón.",
-  "respuesta": "El laboratorio del marcador somático propone ejercicios inspirados en la hipótesis de Antonio Damasio: registrar la señal corporal ante tres decisiones, un quiz de escenas para distinguir una intuición con base en la experiencia de un miedo condicionado, una decisión trabajada con cuerpo y razón, un plan de 7 días y un juego de mitos y verdades. La hipótesis del marcador somático es influyente pero discutida; es una idea de la neurociencia, no una técnica terapéutica ni un método para decidir bien.",
+  "respuesta": "El laboratorio del marcador somático propone ejercicios inspirados en la hipótesis de Antonio Damasio: registrar la señal corporal ante tres decisiones, un quiz de escenas para distinguir una intuición con base en la experiencia de un miedo condicionado, una decisión trabajada con cuerpo y razón, un recorrido propio y un juego de mitos y verdades. La hipótesis del marcador somático es influyente pero discutida; es una idea de la neurociencia, no una técnica terapéutica ni un método para decidir bien.",
   "scripts": [
     "lab-base.js",
     "laboratorio-tematicos-7.js",
@@ -47,7 +47,7 @@
       <a href="#registro">Tres decisiones, tres señales</a>
       <a href="#escenas">¿Intuición útil o miedo condicionado?</a>
       <a href="#decision">Una decisión con cuerpo y con razón</a>
-      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#recorrido">Un recorrido propio</a>
       <a href="#mitos">Mitos y verdades</a>
     </nav>
     <section class="lab-estacion revelar" id="registro" aria-labelledby="t-registro">
@@ -95,22 +95,59 @@
         <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
       </form>
     </section>
-    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete-dias">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">04</p>
-      <h2 id="t-siete-dias">Plan de 7 días</h2>
-      <p class="lab-estacion__bajada">Una práctica por día. Marcá las que vayas haciendo; queda guardado solo en este navegador.</p>
-      <div class="lab-tarjeta" data-lab-plan="marcador-somatico">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Chequeo corporal.</strong> Tres veces en el día, frená un minuto y recorré el cuerpo de la cabeza a los pies sin cambiar nada.</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Decisiones chicas.</strong> Antes de elegir qué comer o qué ver, notá si el cuerpo te dice algo. Sin interpretar, solo anotá.</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Nombrar la señal.</strong> Describí la señal con palabras de sensación, no de emoción: «presión en el pecho», no «ansiedad».</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Intuición o alarma.</strong> Ante una señal fuerte, preguntate: ¿esto lo sé por experiencia o me asusta algo viejo?</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Pedir datos.</strong> Elegí una decisión pendiente y juntá una información concreta que te falte.</span></label></li>
-          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Respirar y volver.</strong> Si la señal es de alarma, hacé unas respiraciones lentas y volvé a mirar la decisión.</span></label></li>
-          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Revisar.</strong> Releé lo anotado: ¿qué señales resultaron útiles y cuáles fueron falsas alarmas?</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cuatro momentos, sin fechas: registrar las señales de tus decisiones, distinguir intuición de miedo, decidir con cuerpo y razón y revisar. Cada momento lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="del-marcador-somatico" data-recorrido-titulo="Recorrido del marcador somático">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Registrar</p>
+            <h3>Las señales</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#registro">tres decisiones, tres señales</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-del-marcador-somatico-1">Mis señales…</label>
+            <textarea class="lab-texto" id="rc-del-marcador-somatico-1" rows="3" placeholder="Mis señales…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando tenés tus señales.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Distinguir</p>
+            <h3>Intuición o miedo</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#escenas">¿intuición útil o miedo condicionado?</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-del-marcador-somatico-2">Lo que noté…</label>
+            <textarea class="lab-texto" id="rc-del-marcador-somatico-2" rows="3" placeholder="Lo que noté…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando distinguís.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Hacerlo propio</p>
+            <h3>Decidir</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#decision">una decisión con cuerpo y con razón</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-del-marcador-somatico-3">La decisión…</label>
+            <textarea class="lab-texto" id="rc-del-marcador-somatico-3" rows="3" placeholder="La decisión…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando decidiste.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Revisar</p>
+            <h3>Qué pasó</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Después de un tiempo, revisá cómo resultó la decisión y qué te dijo el cuerpo.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-del-marcador-somatico-4">Cómo resultó…</label>
+            <textarea class="lab-texto" id="rc-del-marcador-somatico-4" rows="3" placeholder="Cómo resultó…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> podés volver al momento 1.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 4.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
     <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">

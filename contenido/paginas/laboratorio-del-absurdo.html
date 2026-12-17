@@ -1,7 +1,7 @@
 <!--{
   "ruta": "/laboratorio-del-absurdo/",
   "titulo": "Laboratorio del absurdo: Camus y el sentido",
-  "descripcion": "Ejercicios con Camus: registrar un momento de «¿para qué?», distinguir absurdo de depresión, tu roca de Sísifo, la rebelión como compromiso y un plan de 7 días.",
+  "descripcion": "Ejercicios con Camus: registrar un momento de «¿para qué?», distinguir absurdo de depresión, tu roca de Sísifo, la rebelión como compromiso y un recorrido.",
   "prioridad": 0.6,
   "migas": [
     [
@@ -20,7 +20,7 @@
   "antetitulo": "Laboratorio",
   "h1": "Laboratorio del <em>absurdo</em>",
   "bajada": "Albert Camus llamó absurdo al choque entre nuestra necesidad de sentido y el silencio del mundo. Ejercicios para mirar tus momentos de «¿para qué?» con cuidado, distinguirlos de un malestar que pide ayuda y encontrar con qué compromiso vivir.",
-  "respuesta": "El laboratorio del absurdo ofrece ejercicios inspirados en Albert Camus y su ensayo El mito de Sísifo (1942): un registro de momentos de «¿para qué?», un quiz para distinguir una pregunta de sentido de una señal de que conviene consultar, una estación sobre tu roca de Sísifo cotidiana, otra sobre la rebelión como compromiso con lo que valorás y un plan de 7 días. Es una reflexión filosófica, no un tratamiento ni un instrumento clínico, y no reemplaza una consulta.",
+  "respuesta": "El laboratorio del absurdo ofrece ejercicios inspirados en Albert Camus y su ensayo El mito de Sísifo (1942): un registro de momentos de «¿para qué?», un quiz para distinguir una pregunta de sentido de una señal de que conviene consultar, una estación sobre tu roca de Sísifo cotidiana, otra sobre la rebelión como compromiso con lo que valorás y un recorrido propio. Es una reflexión filosófica, no un tratamiento ni un instrumento clínico, y no reemplaza una consulta.",
   "scripts": [
     "lab-base.js",
     "laboratorio-tematicos-7.js",
@@ -57,7 +57,7 @@
       <a href="#roca">Tu roca de Sísifo</a>
       <a href="#rebelion">Rebelión: decir sí a lo que valorás</a>
       <a href="#integrar">Integrar lo practicado</a>
-      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#recorrido">Un recorrido propio</a>
       <a href="#mitos">Mitos y verdades</a>
     </nav>
     <section class="lab-estacion revelar" id="momento" aria-labelledby="t-momento">
@@ -131,22 +131,71 @@
         <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
       </form>
     </section>
-    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete-dias">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">06</p>
-      <h2 id="t-siete-dias">Plan de 7 días</h2>
-      <p class="lab-estacion__bajada">Una práctica por día, suave. Marcá las que vayas haciendo; queda guardado solo en este navegador. Si en cualquier momento te sentís peor, frená y buscá ayuda.</p>
-      <div class="lab-tarjeta" data-lab-plan="absurdo">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Notar.</strong> Anotá un momento en que te preguntes «¿para qué?», sin responderlo.</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Mirar el cuerpo.</strong> Fijate cómo está tu sueño, tu comida y tu energía hoy. El ánimo también se apoya ahí.</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. La roca.</strong> Elegí una tarea repetida y hacela hoy con toda la atención que puedas.</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Compartir.</strong> Contale a alguien de confianza una de tus preguntas de sentido, o preguntale cómo lleva las suyas.</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Lo que valorás.</strong> Anotá tres cosas que valorás y que seguirías valorando aunque nadie las notara.</span></label></li>
-          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Un gesto.</strong> Hacé una cosa concreta a favor de eso que valorás, aunque sea mínima.</span></label></li>
-          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Revisar.</strong> Releé tus notas. ¿Qué te llevás? Si hubo días en que te sentiste muy mal, consultalo con un profesional.</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cinco momentos, sin fechas: mirar un momento de «¿para qué?», distinguirlo de una alarma, ver tu roca, rebelarte e integrar. Cada momento lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="del-absurdo" data-recorrido-titulo="Recorrido del absurdo">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Mirar</p>
+            <h3>¿Para qué?</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#momento">un momento de «¿para qué?»</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-del-absurdo-1">Mi momento…</label>
+            <textarea class="lab-texto" id="rc-del-absurdo-1" rows="3" placeholder="Mi momento…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando lo escribiste.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Distinguir</p>
+            <h3>¿Absurdo o alarma?</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#quiz">¿absurdo o señal de alarma?</a>.</p>
+              <details><summary>Si se traba</summary><p>Si pensás en quitarte la vida, buscá ayuda: <a href="/ayuda-urgente/">ayuda urgente</a>.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-del-absurdo-2">Lo que es…</label>
+            <textarea class="lab-texto" id="rc-del-absurdo-2" rows="3" placeholder="Lo que es…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando sabés qué es.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Hacerlo propio</p>
+            <h3>Tu roca</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#roca">tu roca de Sísifo</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-del-absurdo-3">Mi roca…</label>
+            <textarea class="lab-texto" id="rc-del-absurdo-3" rows="3" placeholder="Mi roca…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando la nombraste.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Rebelarse</p>
+            <h3>Decir sí</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#rebelion">rebelión</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-del-absurdo-4">Mi sí…</label>
+            <textarea class="lab-texto" id="rc-del-absurdo-4" rows="3" placeholder="Mi sí…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando lo hiciste.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 5 · Asimilar</p>
+            <h3>Integrar</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#integrar">integrar lo practicado</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-del-absurdo-5">Lo que me llevo…</label>
+            <textarea class="lab-texto" id="rc-del-absurdo-5" rows="3" placeholder="Lo que me llevo…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> podés volver al momento que más te haya movido.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 5.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
     <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">

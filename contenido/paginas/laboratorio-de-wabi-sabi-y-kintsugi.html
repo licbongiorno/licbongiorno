@@ -20,7 +20,7 @@
   "antetitulo": "Laboratorio",
   "h1": "Laboratorio de <em>wabi-sabi y kintsugi</em>",
   "bajada": "El wabi-sabi valora lo imperfecto y pasajero; el kintsugi repara lo roto con oro, sin esconder la fractura. Son metáforas bellas, no tratamientos. Ejercicios para jugar con ellas sin exigirte nada.",
-  "respuesta": "El laboratorio de wabi-sabi y kintsugi usa dos conceptos estéticos japoneses como metáforas: el wabi-sabi, una sensibilidad que encuentra belleza en lo imperfecto y lo pasajero, y el kintsugi, una técnica de reparación de cerámica con laca y oro. No son terapias, y conviene no idealizar el dolor. Incluye escritura sobre una grieta propia, un ejercicio de observación de objetos gastados, un quiz sobre perfeccionismo y cuidado, y un plan de 7 días.",
+  "respuesta": "El laboratorio de wabi-sabi y kintsugi usa dos conceptos estéticos japoneses como metáforas: el wabi-sabi, una sensibilidad que encuentra belleza en lo imperfecto y lo pasajero, y el kintsugi, una técnica de reparación de cerámica con laca y oro. No son terapias, y conviene no idealizar el dolor. Incluye escritura sobre una grieta propia, un ejercicio de observación de objetos gastados, un quiz sobre perfeccionismo y cuidado, y un recorrido propio.",
   "scripts": [
     "lab-base.js",
     "laboratorio-tematicos-3.js",
@@ -55,7 +55,7 @@
       <a href="#paseo">Caminata de atención</a>
       <a href="#idealizar">¿Idealizar o reconocer?</a>
       <a href="#vineta">Viñeta: Elena y la jarra</a>
-      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#recorrido">Un recorrido propio</a>
       <a href="#mitos">Mitos y verdades</a>
     </nav>
     <section class="lab-estacion revelar" id="grieta" aria-labelledby="t-grieta">
@@ -147,22 +147,71 @@
         <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
       </form>
     </section>
-    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">07</p>
-      <h2 id="t-siete">Plan de 7 días</h2>
-      <p class="lab-estacion__bajada">Una práctica por día. Marcá las que vayas haciendo; queda guardado solo en este navegador.</p>
-      <div class="lab-tarjeta" data-lab-plan="wabi-sabi-kintsugi">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Mirar un objeto.</strong> Elegí un objeto gastado y mirálo cinco minutos.</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Una grieta.</strong> Escribí una frase sobre algo que se rompió y hoy está reparado.</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Lo imperfecto a la vista.</strong> Dejá sin arreglar una imperfección chica por hoy y notá qué pasa.</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Cuidar algo.</strong> Arreglá o cuidá algo que tengas, sin buscar que quede como nuevo.</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Lo que me ayudó.</strong> Anotá quién o qué te ayudó a repararte en un momento difícil.</span></label></li>
-          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Una pausa.</strong> Hacé algo sin objetivo ni resultado, por diez minutos.</span></label></li>
-          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Mirar sin pulir.</strong> Mostrale a alguien algo tuyo que no está del todo terminado.</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cinco momentos, sin fechas: escribir sobre una grieta, mirar lo imperfecto, distinguir perfeccionismo de cuidado, caminar y no idealizar el dolor. Cada momento lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="de-wabi-sabi-y-kintsugi" data-recorrido-titulo="Recorrido wabi-sabi">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Hacerlo propio</p>
+            <h3>Una grieta</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#grieta">escribir sobre una grieta propia</a>.</p>
+              <details><summary>Si se traba</summary><p>Elegí una grieta que puedas mirar hoy.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-wabi-sabi-y-kintsugi-1">Mi grieta…</label>
+            <textarea class="lab-texto" id="rc-de-wabi-sabi-y-kintsugi-1" rows="3" placeholder="Mi grieta…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando la escribiste.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Mirar</p>
+            <h3>Lo imperfecto</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#observacion">encontrar belleza en lo imperfecto</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-wabi-sabi-y-kintsugi-2">Lo que vi…</label>
+            <textarea class="lab-texto" id="rc-de-wabi-sabi-y-kintsugi-2" rows="3" placeholder="Lo que vi…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando lo hiciste.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Distinguir</p>
+            <h3>Perfeccionismo o cuidado</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé el <a href="#quiz">quiz</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-wabi-sabi-y-kintsugi-3">Lo que noté…</label>
+            <textarea class="lab-texto" id="rc-de-wabi-sabi-y-kintsugi-3" rows="3" placeholder="Lo que noté…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando distinguís.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Caminar</p>
+            <h3>Lo gastado</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#paseo">una caminata de atención</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-wabi-sabi-y-kintsugi-4">Lo que vi…</label>
+            <textarea class="lab-texto" id="rc-de-wabi-sabi-y-kintsugi-4" rows="3" placeholder="Lo que vi…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando la hiciste.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 5 · Cuidar</p>
+            <h3>No idealizar</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#idealizar">¿idealizar el dolor o reconocerlo?</a> y leé la <a href="#vineta">viñeta</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-wabi-sabi-y-kintsugi-5">Lo que me llevo…</label>
+            <textarea class="lab-texto" id="rc-de-wabi-sabi-y-kintsugi-5" rows="3" placeholder="Lo que me llevo…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> podés volver al momento 1 con otra grieta.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 5.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
     <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">

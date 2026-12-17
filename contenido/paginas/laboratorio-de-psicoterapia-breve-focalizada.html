@@ -44,7 +44,7 @@
       <div class="lab-necesidades"><div class="lab-tarjeta lab-tarjeta--actual"><h3>Puerta de entrada: la psicoterapia breve</h3><p>Los tres ejes, el foco, la empresa oculta y el psiquismo creador, en un primer recorrido. Estás acá.</p></div><a class="lab-tarjeta" href="/laboratorio-fiorini-el-foco/"><h3>1. El foco y la situación</h3><p>Del motivo de consulta al conflicto, los tres planos de la situación y un foco que cambia.</p></a><a class="lab-tarjeta" href="/laboratorio-fiorini-intervenciones/"><h3>2. El yo y las intervenciones</h3><p>Las funciones del yo, las once intervenciones verbales, el encuadre y la relación de trabajo.</p></a><a class="lab-tarjeta" href="/laboratorio-fiorini-psiquismo-creador/"><h3>3. El psiquismo creador</h3><p>Los procesos terciarios, la tópica de lo dado a lo posible, forma y movimiento, y el proyecto.</p></a><a class="lab-tarjeta" href="/glosario-fiorini/"><h3>Glosario de conceptos</h3><p>Las palabras clave de Fiorini, explicadas una por una.</p></a></div>
     </section>
 
-    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio"><a href="#ejes">Los tres ejes</a><a href="#foco">Armar un foco</a><a href="#situacion">La situación</a><a href="#yo">Las funciones del yo</a><a href="#intervenciones">Las intervenciones</a><a href="#empresa">La empresa oculta</a><a href="#creador">El psiquismo creador</a><a href="#fases">Las fases de la creación</a><a href="#proyecto">Foco, situación y proyecto</a><a href="#siete-dias">Plan de 7 días</a></nav>
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio"><a href="#ejes">Los tres ejes</a><a href="#foco">Armar un foco</a><a href="#situacion">La situación</a><a href="#yo">Las funciones del yo</a><a href="#intervenciones">Las intervenciones</a><a href="#empresa">La empresa oculta</a><a href="#creador">El psiquismo creador</a><a href="#fases">Las fases de la creación</a><a href="#proyecto">Foco, situación y proyecto</a><a href="#recorrido">Un recorrido propio</a></nav>
 
     <section class="lab-estacion revelar" id="ejes" aria-labelledby="t-ejes">
       <p class="lab-estacion__num">01</p>
@@ -183,22 +183,71 @@
       </form>
     </section>
 
-    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete-dias">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">10</p>
-      <h2 id="t-siete-dias">Plan de 7 días</h2>
-      <p class="lab-estacion__bajada">Una práctica por día. Marcá las que vayas haciendo; queda guardado solo en este navegador.</p>
-      <div class="lab-tarjeta" data-lab-plan="fiorini">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. El motivo.</strong> Escribí con tus palabras qué te trae hoy.</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. El conflicto.</strong> Nombrá los dos polos del conflicto que intuís debajo.</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. La situación.</strong> Dibujá quiénes participan y qué lugar ocupás.</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. El foco.</strong> Armá tu foco y elegí qué dejar afuera.</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Tus capacidades.</strong> Anotá qué funciones del yo tenés disponibles.</span></label></li>
-          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. La empresa.</strong> Preguntate qué está intentando construir tu malestar.</span></label></li>
-          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. El proyecto.</strong> Escribí hacia dónde querés ir, y un primer paso.</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cinco momentos, sin fechas: pensar tu situación como lo haría una terapia focalizada. No reemplaza una consulta, pero ayuda a llegar con algo más claro. Cada momento lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="de-psicoterapia-breve-focalizada" data-recorrido-titulo="Recorrido de psicoterapia breve">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Explorar</p>
+            <h3>Los ejes</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Leé <a href="#ejes">los tres ejes del proceso</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-psicoterapia-breve-focalizada-1">Lo que entendí…</label>
+            <textarea class="lab-texto" id="rc-de-psicoterapia-breve-focalizada-1" rows="3" placeholder="Lo que entendí…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando los conocés.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Hacerlo propio</p>
+            <h3>Armar un foco</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#foco">armar un foco</a> con lo que te preocupa hoy.</p>
+              <details><summary>Si se traba</summary><p>Si todo parece importante, elegí lo que más urge.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-psicoterapia-breve-focalizada-2">Mi foco…</label>
+            <textarea class="lab-texto" id="rc-de-psicoterapia-breve-focalizada-2" rows="3" placeholder="Mi foco…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando tenés un foco.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Ampliar</p>
+            <h3>La situación</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#situacion">la situación</a> y <a href="#yo">las funciones del yo</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-psicoterapia-breve-focalizada-3">Mi situación…</label>
+            <textarea class="lab-texto" id="rc-de-psicoterapia-breve-focalizada-3" rows="3" placeholder="Mi situación…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando ves tu situación más completa.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Mirar</p>
+            <h3>La empresa oculta</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Leé <a href="#intervenciones">las intervenciones</a>, <a href="#empresa">la empresa oculta</a>, <a href="#creador">el psiquismo creador</a> y <a href="#fases">las fases de la creación</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-psicoterapia-breve-focalizada-4">Lo que encontré…</label>
+            <textarea class="lab-texto" id="rc-de-psicoterapia-breve-focalizada-4" rows="3" placeholder="Lo que encontré…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando encontraste algo nuevo en tu padecimiento.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 5 · Proyectar</p>
+            <h3>Foco y proyecto</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#proyecto">foco, situación y proyecto</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-psicoterapia-breve-focalizada-5">Mi proyecto…</label>
+            <textarea class="lab-texto" id="rc-de-psicoterapia-breve-focalizada-5" rows="3" placeholder="Mi proyecto…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> si te interesa trabajarlo, llevá esto a una consulta.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 5.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
 

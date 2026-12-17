@@ -7,7 +7,7 @@
   "antetitulo": "Laboratorio",
   "h1": "Laboratorio del <em>jardinero interior</em>",
   "bajada": "No solo arrancar lo que te daña: también sembrar, regar y darle tiempo a lo que crece. Ejercicios para cuidarte como cuidarías un jardín.",
-  "respuesta": "El laboratorio del jardinero interior propone ejercicios de autocuidado basados en la Gestalt (darse cuenta del presente, figura y fondo, contacto), en la tendencia actualizante y las condiciones de crecimiento de Carl Rogers, y en la idea de Donald Winnicott de un ambiente suficientemente bueno. Incluye un inventario de lo que nutre y lo que desgasta, una revisión de los cuatro terrenos de la vida, un riego guiado de cinco minutos, un plan de cultivo y un plan de 7 días. No es un plan alimentario ni reemplaza el acompañamiento profesional.",
+  "respuesta": "El laboratorio del jardinero interior propone ejercicios de autocuidado basados en la Gestalt (darse cuenta del presente, figura y fondo, contacto), en la tendencia actualizante y las condiciones de crecimiento de Carl Rogers, y en la idea de Donald Winnicott de un ambiente suficientemente bueno. Incluye un inventario de lo que nutre y lo que desgasta, una revisión de los cuatro terrenos de la vida, un riego guiado de cinco minutos, un plan de cultivo y un recorrido propio. No es un plan alimentario ni reemplaza el acompañamiento profesional.",
   "scripts": ["lab-base.js", "laboratorio-jardinero.js", "escenas.js"],
   "wa_tema": "el laboratorio del jardinero interior",
   "articulos": ["la-resiliencia", "la-soledad"]
@@ -34,7 +34,7 @@
       <a href="#riego">Un riego de cinco minutos</a>
       <a href="#suficiente">Lo suficientemente bueno</a>
       <a href="#cultivo">Mi plan de cultivo</a>
-      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#recorrido">Un recorrido propio</a>
     </nav>
 
     <section class="lab-estacion revelar" id="darse-cuenta" aria-labelledby="t-darse-cuenta">
@@ -144,22 +144,70 @@
       </form>
     </section>
 
-    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">08</p>
-      <h2 id="t-siete">Plan de 7 días</h2>
-      <p class="lab-estacion__bajada">Una práctica por día, en tu vida real. Marcá las que vayas haciendo; queda guardado solo en este navegador.</p>
-      <div class="lab-tarjeta" data-lab-plan="jardinero-interior">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Recorrer el terreno.</strong> Puntuá los cuatro terrenos y elegí uno para esta semana.</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Arrancar una maleza.</strong> Reducí algo que te desgasta, aunque sea por un día.</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Regar.</strong> Dedicá quince minutos a algo que te nutre.</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. El riego de cinco minutos.</strong> Hacé el ejercicio guiado una vez.</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Sembrar.</strong> Dá el primer paso, mínimo, de algo nuevo.</span></label></li>
-          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Un vínculo que nutre.</strong> Buscá a alguien con quien te sentís bien.</span></label></li>
-          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Mirar lo que creció.</strong> Anotá un cambio, por chico que sea.</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cinco momentos, sin fechas: darte cuenta sin juzgar, conocer tus terrenos, separar malezas de semillas, cuidar las condiciones y armar tu cultivo. Cada momento lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="del-jardinero-interior" data-recorrido-titulo="Recorrido del jardinero interior">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Observar</p>
+            <h3>Darse cuenta</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#darse-cuenta">darse cuenta o juzgarse</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-del-jardinero-interior-1">Lo que noté…</label>
+            <textarea class="lab-texto" id="rc-del-jardinero-interior-1" rows="3" placeholder="Lo que noté…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando lo distinguís.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Conocer</p>
+            <h3>Tus terrenos</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#terrenos">los cuatro terrenos</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-del-jardinero-interior-2">Mis terrenos…</label>
+            <textarea class="lab-texto" id="rc-del-jardinero-interior-2" rows="3" placeholder="Mis terrenos…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando los conocés.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Hacerlo propio</p>
+            <h3>Malezas y semillas</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#inventario">malezas y semillas</a> y <a href="#condiciones">condiciones para crecer</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-del-jardinero-interior-3">Malezas, semillas…</label>
+            <textarea class="lab-texto" id="rc-del-jardinero-interior-3" rows="3" placeholder="Malezas, semillas…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando lo tenés.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Practicar</p>
+            <h3>Regar</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#riego">un riego de cinco minutos</a> durante un tiempo. Leé <a href="#suficiente">lo suficientemente bueno</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-del-jardinero-interior-4">Cómo fue…</label>
+            <textarea class="lab-texto" id="rc-del-jardinero-interior-4" rows="3" placeholder="Cómo fue…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando lo sostuviste.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 5 · Sostener</p>
+            <h3>Tu cultivo</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#cultivo">mi plan de cultivo</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-del-jardinero-interior-5">Mi plan…</label>
+            <textarea class="lab-texto" id="rc-del-jardinero-interior-5" rows="3" placeholder="Mi plan…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> podés volver al momento 3 en cada estación.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 5.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
 

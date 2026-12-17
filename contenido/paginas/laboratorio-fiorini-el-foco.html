@@ -44,7 +44,7 @@
       <div class="lab-necesidades"><a class="lab-tarjeta" href="/laboratorio-de-psicoterapia-breve-focalizada/"><h3>Puerta de entrada: la psicoterapia breve</h3><p>Los tres ejes, el foco, la empresa oculta y el psiquismo creador, en un primer recorrido.</p></a><div class="lab-tarjeta lab-tarjeta--actual"><h3>1. El foco y la situación</h3><p>Del motivo de consulta al conflicto, los tres planos de la situación y un foco que cambia. Estás acá.</p></div><a class="lab-tarjeta" href="/laboratorio-fiorini-intervenciones/"><h3>2. El yo y las intervenciones</h3><p>Las funciones del yo, las once intervenciones verbales, el encuadre y la relación de trabajo.</p></a><a class="lab-tarjeta" href="/laboratorio-fiorini-psiquismo-creador/"><h3>3. El psiquismo creador</h3><p>Los procesos terciarios, la tópica de lo dado a lo posible, forma y movimiento, y el proyecto.</p></a><a class="lab-tarjeta" href="/glosario-fiorini/"><h3>Glosario de conceptos</h3><p>Las palabras clave de Fiorini, explicadas una por una.</p></a></div>
     </section>
 
-    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio"><a href="#motivo">El motivo de consulta</a><a href="#formas">Tres formas del motivo</a><a href="#conflicto">Del motivo al conflicto</a><a href="#planos">Los planos de la situación</a><a href="#cual-plano">¿Qué plano es?</a><a href="#actuales">Los determinantes actuales</a><a href="#densifica">Un foco que cambia</a><a href="#siete-dias">Plan de 7 días</a></nav>
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio"><a href="#motivo">El motivo de consulta</a><a href="#formas">Tres formas del motivo</a><a href="#conflicto">Del motivo al conflicto</a><a href="#planos">Los planos de la situación</a><a href="#cual-plano">¿Qué plano es?</a><a href="#actuales">Los determinantes actuales</a><a href="#densifica">Un foco que cambia</a><a href="#recorrido">Un recorrido propio</a></nav>
 
     <section class="lab-estacion revelar" id="motivo" aria-labelledby="t-motivo">
       <p class="lab-estacion__num">01</p>
@@ -143,22 +143,70 @@
       </form>
     </section>
 
-    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete-dias">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">08</p>
-      <h2 id="t-siete-dias">Plan de 7 días</h2>
-      <p class="lab-estacion__bajada">Una práctica por día. Marcá las que vayas haciendo; queda guardado solo en este navegador.</p>
-      <div class="lab-tarjeta" data-lab-plan="fiorini-1">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Las palabras.</strong> Escribí tu motivo de consulta tal como se lo dirías a alguien de confianza.</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. La forma.</strong> ¿Es más un síntoma, una crisis o algo a lo que no te podés adaptar?</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. ¿Por qué ahora?</strong> Anotá qué pasó en los últimos meses.</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Los dos polos.</strong> Nombrá el conflicto: quiero… y por otro lado…</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. El grupo.</strong> Dibujá a las personas que participan de la situación.</span></label></li>
-          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Lo actual.</strong> Elegí una cosa de hoy que reactiva el conflicto.</span></label></li>
-          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Una frase.</strong> Escribí tu foco en una sola frase.</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cinco momentos, sin fechas: pensar tu propio motivo de consulta como lo haría Fiorini. No reemplaza una consulta, pero ayuda a llegar más claro. Cada momento lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="fiorini-el-foco" data-recorrido-titulo="Recorrido del foco">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Nombrar</p>
+            <h3>El motivo</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Leé <a href="#motivo">el motivo de consulta</a> y <a href="#formas">tres formas</a>. Escribí el tuyo.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-fiorini-el-foco-1">Mi motivo…</label>
+            <textarea class="lab-texto" id="rc-fiorini-el-foco-1" rows="3" placeholder="Mi motivo…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando lo escribiste.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Profundizar</p>
+            <h3>Del motivo al conflicto</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#conflicto">del motivo al conflicto</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-fiorini-el-foco-2">El conflicto…</label>
+            <textarea class="lab-texto" id="rc-fiorini-el-foco-2" rows="3" placeholder="El conflicto…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando ves el conflicto.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Ampliar</p>
+            <h3>Los planos</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Leé <a href="#planos">los planos de la situación</a> y hacé <a href="#cual-plano">¿qué plano es?</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-fiorini-el-foco-3">Mis planos…</label>
+            <textarea class="lab-texto" id="rc-fiorini-el-foco-3" rows="3" placeholder="Mis planos…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando ves tus planos.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Hacerlo propio</p>
+            <h3>Lo actual</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#actuales">los determinantes actuales</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-fiorini-el-foco-4">Lo actual…</label>
+            <textarea class="lab-texto" id="rc-fiorini-el-foco-4" rows="3" placeholder="Lo actual…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando los ves.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 5 · Asimilar</p>
+            <h3>Un foco que cambia</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Leé <a href="#densifica">un foco que cambia</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-fiorini-el-foco-5">Mi foco hoy…</label>
+            <textarea class="lab-texto" id="rc-fiorini-el-foco-5" rows="3" placeholder="Mi foco hoy…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> podés llevar esto a una consulta.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 5.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
 

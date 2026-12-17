@@ -20,7 +20,7 @@
   "antetitulo": "Laboratorio",
   "h1": "Resolver <em>problemas</em>",
   "bajada": "Deudas, trabajo, conflictos, decisiones difíciles. Cuando un problema se instala, la cabeza da vueltas sin avanzar. Un método con respaldo para pasar de la preocupación al próximo paso.",
-  "respuesta": "El laboratorio de resolución de problemas se basa en la terapia de resolución de problemas de Thomas D'Zurilla y Arthur Nezu, que tiene buen respaldo para la depresión y el estrés, y en el programa Problem Management Plus de la Organización Mundial de la Salud. Incluye un resolvedor guiado en seis pasos que se guarda en el navegador (anotar los problemas y clasificarlos, definir uno, generar alternativas, evaluarlas con cuatro criterios, armar un plan y revisarlo), las cinco dimensiones de la actitud ante los problemas, distinguir problemas solucionables de los que no lo son, frenar antes de resolver, pensar en concreto en lugar de rumiar (Watkins), el contraste mental de Gabriele Oettingen, las intenciones de implementación de Peter Gollwitzer, problemas con otras personas, la sobrecarga mental, los problemas que no tienen solución y un plan de 7 días.",
+  "respuesta": "El laboratorio de resolución de problemas se basa en la terapia de resolución de problemas de Thomas D'Zurilla y Arthur Nezu, que tiene buen respaldo para la depresión y el estrés, y en el programa Problem Management Plus de la Organización Mundial de la Salud. Incluye un resolvedor guiado en seis pasos que se guarda en el navegador (anotar los problemas y clasificarlos, definir uno, generar alternativas, evaluarlas con cuatro criterios, armar un plan y revisarlo), las cinco dimensiones de la actitud ante los problemas, distinguir problemas solucionables de los que no lo son, frenar antes de resolver, pensar en concreto en lugar de rumiar (Watkins), el contraste mental de Gabriele Oettingen, las intenciones de implementación de Peter Gollwitzer, problemas con otras personas, la sobrecarga mental, los problemas que no tienen solución y un recorrido propio.",
   "scripts": [
     "lab-base.js",
     "laboratorio-problemas.js",
@@ -39,7 +39,7 @@
       <ul class="lab-reglas" aria-label="Cómo funciona"><li><strong>Un problema por vez.</strong> Elegí uno, aunque haya muchos.</li><li><strong>Escribir ayuda.</strong> En papel, el problema se ordena y se achica.</li><li><strong>Se guarda solo acá.</strong> Lo que escribas queda en este navegador.</li></ul>
     </div>
 
-    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio"><a href="#que-es">Qué es</a><a href="#actitud">Tu actitud</a><a href="#tipo">¿Se puede resolver?</a><a href="#frenar">Frenar antes</a><a href="#resolvedor">El resolvedor</a><a href="#definir">Definir bien</a><a href="#ideas">Generar ideas</a><a href="#concreto">Concreto, no rumiar</a><a href="#contraste">Deseo y obstáculo</a><a href="#si-entonces">Si… entonces</a><a href="#otros">Con otras personas</a><a href="#saturado">La cabeza saturada</a><a href="#sin-solucion">Lo que no se resuelve</a><a href="#siete-dias">Plan de 7 días</a></nav>
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio"><a href="#que-es">Qué es</a><a href="#actitud">Tu actitud</a><a href="#tipo">¿Se puede resolver?</a><a href="#frenar">Frenar antes</a><a href="#resolvedor">El resolvedor</a><a href="#definir">Definir bien</a><a href="#ideas">Generar ideas</a><a href="#concreto">Concreto, no rumiar</a><a href="#contraste">Deseo y obstáculo</a><a href="#si-entonces">Si… entonces</a><a href="#otros">Con otras personas</a><a href="#saturado">La cabeza saturada</a><a href="#sin-solucion">Lo que no se resuelve</a><a href="#recorrido">Un recorrido propio</a></nav>
 
     <section class="lab-estacion revelar" id="que-es" aria-labelledby="t-que-es">
       <p class="lab-estacion__num">01</p>
@@ -290,22 +290,71 @@
       </form><p class="lab-paso__ayuda">Más en el <a href="/laboratorio-de-ecuanimidad/">laboratorio de ecuanimidad</a>, el <a href="/laboratorio-act-abierto/">de ACT</a> y el <a href="/laboratorio-estoico/">estoico</a>.</p>
     </section>
 
-    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete-dias">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">14</p>
-      <h2 id="t-siete-dias">Plan de 7 días</h2>
-      <p class="lab-estacion__bajada">Una práctica por día. Marcá las que vayas haciendo; queda guardado solo en este navegador.</p>
-      <div class="lab-tarjeta" data-lab-plan="resolver-problemas">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. La lista.</strong> Anotá todos tus problemas en el resolvedor y clasificalos.</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Elegir uno.</strong> Elegí uno solucionable y definilo con hechos.</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Ideas.</strong> Generá al menos cinco alternativas, sin juzgarlas.</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Decidir.</strong> Puntualas y elegí, o combiná.</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Si… entonces.</strong> Armá el plan con un «si… entonces» para el obstáculo más probable.</span></label></li>
-          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Hacer.</strong> Dá el primer paso, aunque sea chico.</span></label></li>
-          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Revisar.</strong> Anotá qué pasó y ajustá. Después, elegí el próximo problema.</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cinco momentos, sin fechas: revisar tu actitud, ver si se puede resolver, definir bien el problema, generar ideas y pasar a la acción. Cada momento lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="de-resolucion-de-problemas" data-recorrido-titulo="Recorrido de resolución de problemas">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Revisar</p>
+            <h3>Tu actitud</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Leé <a href="#que-es">qué es</a> y hacé <a href="#actitud">tu actitud ante los problemas</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-resolucion-de-problemas-1">Mi actitud…</label>
+            <textarea class="lab-texto" id="rc-de-resolucion-de-problemas-1" rows="3" placeholder="Mi actitud…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando ves tu actitud.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Distinguir</p>
+            <h3>¿Se puede resolver?</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#tipo">¿se puede resolver?</a> y <a href="#frenar">frenar antes de resolver</a>. Si no se puede, leé <a href="#sin-solucion">cuando la cosa no tiene solución</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-resolucion-de-problemas-2">El problema, qué tipo es…</label>
+            <textarea class="lab-texto" id="rc-de-resolucion-de-problemas-2" rows="3" placeholder="El problema, qué tipo es…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando sabés qué tipo de problema es.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Hacerlo propio</p>
+            <h3>Definir</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#definir">definir bien el problema</a> y <a href="#concreto">pensar en concreto</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-resolucion-de-problemas-3">Mi problema, definido…</label>
+            <textarea class="lab-texto" id="rc-de-resolucion-de-problemas-3" rows="3" placeholder="Mi problema, definido…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando está bien definido.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Generar</p>
+            <h3>Ideas</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#ideas">generar ideas</a> y <a href="#resolvedor">el resolvedor</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-resolucion-de-problemas-4">Mis ideas, la elegida…</label>
+            <textarea class="lab-texto" id="rc-de-resolucion-de-problemas-4" rows="3" placeholder="Mis ideas, la elegida…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando elegiste una.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 5 · Experimentar</p>
+            <h3>Actuar</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#contraste">deseo y obstáculo</a> y <a href="#si-entonces">si… entonces</a>. Si es con otras personas, <a href="#otros">problemas con otras personas</a>.</p>
+              <details><summary>Si se traba</summary><p>Si estás saturado, leé <a href="#saturado">la estación correspondiente</a>.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-resolucion-de-problemas-5">Lo que hice…</label>
+            <textarea class="lab-texto" id="rc-de-resolucion-de-problemas-5" rows="3" placeholder="Lo que hice…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> podés volver al momento 3 con otro problema.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 5.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
 
