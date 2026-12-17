@@ -59,7 +59,11 @@ def aplicar(slug, datos):
     # El plan es la sección id="siete-dias"; si no existe, el último data-lab-plan que no sea una lista de casillas
     # (las listas llevan data-lab-plan-unidad="").
     sd = s.find('id="siete-dias"')
-    if sd >= 0:
+    rec = s.find('<section class="lab-estacion revelar" id="recorrido"')
+    if rec >= 0:
+        # Ya tiene recorrido: se reescribe en el mismo lugar.
+        m = s.find("data-lab-recorrido=", rec)
+    elif sd >= 0:
         m = s.find("data-lab-plan=", sd)
     else:
         candidatos = [x.start() for x in re.finditer(r"data-lab-plan=", s)
