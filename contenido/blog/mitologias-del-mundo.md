@@ -36,23 +36,23 @@ El filósofo Paul Ricoeur lo resumió en una frase: «el símbolo da que pensar�
 
 ## Un recorrido por las grandes mitologías
 
-**Grecia y Roma.** Es la mitología que más moldeó la psicología occidental: Edipo, Narciso, Eros y Psique, Prometeo. Sus dioses son pasiones y fuerzas con nombre propio. Los romanos adoptaron gran parte de ese panteón y le agregaron un énfasis en el deber, la fundación y la familia.
+**[Grecia y Roma](/recursos/mitologia-griega-y-romana/).** Es la mitología que más moldeó la psicología occidental: Edipo, Narciso, Eros y Psique, Prometeo. Sus dioses son pasiones y fuerzas con nombre propio. Los romanos adoptaron gran parte de ese panteón y le agregaron un énfasis en el deber, la fundación y la familia.
 
-**El mundo nórdico.** Un cosmos sostenido por un árbol, Yggdrasil, con dioses que saben que van a morir en el Ragnarök y aun así actúan. Odín entrega un ojo por sabiduría. Es una mitología del coraje frente a lo inevitable.
+**[El mundo nórdico](/recursos/mitologia-nordica/).** Un cosmos sostenido por un árbol, Yggdrasil, con dioses que saben que van a morir en el Ragnarök y aun así actúan. Odín entrega un ojo por sabiduría. Es una mitología del coraje frente a lo inevitable.
 
-**Mesopotamia y Egipto.** La *Epopeya de Gilgamesh*, quizás el relato escrito más antiguo, es la historia de un rey que, al perder a su amigo, sale a buscar la inmortalidad y vuelve aceptando su condición mortal. En Egipto, el sol muere cada noche y renace cada mañana, y Osiris, despedazado, es reunido por Isis.
+**[Mesopotamia](/recursos/mitologia-mesopotamica/) y [Egipto](/recursos/mitologia-egipcia/).** La *Epopeya de Gilgamesh*, quizás el relato escrito más antiguo, es la historia de un rey que, al perder a su amigo, sale a buscar la inmortalidad y vuelve aceptando su condición mortal. En Egipto, el sol muere cada noche y renace cada mañana, y Osiris, despedazado, es reunido por Isis.
 
-**India.** Ciclos inmensos de tiempo, dioses que crean, conservan y destruyen, y epopeyas como el *Ramayana* y el *Mahabharata*, en cuyo centro está la *Bhagavad Gita*: un guerrero paralizado ante una batalla que no quiere dar, y un diálogo sobre la acción y el deber.
+**[India](/recursos/mitologia-india/).** Ciclos inmensos de tiempo, dioses que crean, conservan y destruyen, y epopeyas como el *Ramayana* y el *Mahabharata*, en cuyo centro está la *Bhagavad Gita*: un guerrero paralizado ante una batalla que no quiere dar, y un diálogo sobre la acción y el deber.
 
-**China.** Una mitología más dispersa, mezclada con la historia y la filosofía: Pangu y el huevo cósmico, Nüwa que repara el cielo, Yu que encauza el diluvio, Hundun que muere cuando le abren los sentidos, y el Rey Mono de *Viaje al Oeste*.
+**[China](/recursos/mitologia-china/).** Una mitología más dispersa, mezclada con la historia y la filosofía: Pangu y el huevo cósmico, Nüwa que repara el cielo, Yu que encauza el diluvio, Hundun que muere cuando le abren los sentidos, y el Rey Mono de *Viaje al Oeste*.
 
-**Japón.** El *Kojiki* (712) cuenta la creación por la pareja Izanagi e Izanami, el descenso de Izanagi al mundo de los muertos y el encierro de la diosa del sol, Amaterasu, en una cueva de la que sale gracias a la risa de los dioses.
+**[Japón](/recursos/mitologia-japonesa/).** El *Kojiki* (712) cuenta la creación por la pareja Izanagi e Izanami, el descenso de Izanagi al mundo de los muertos y el encierro de la diosa del sol, Amaterasu, en una cueva de la que sale gracias a la risa de los dioses.
 
-**África.** No hay una mitología africana, sino cientos. Entre las más estudiadas están la yoruba, con sus orishas —Obatalá, Eshu, Yemayá, Obaluayé—, que viajaron a Cuba y Brasil; la akan, con la araña Anansi, dueña de todas las historias; y las grandes epopeyas cantadas por los griots, como la de Sundiata. Muchas son religiones vivas, no mitologías del pasado. Más en el [mapa de la psicología africana](/recursos/mapa-de-la-psicologia-africana/).
+**[África](/recursos/mitologias-africanas/).** No hay una mitología africana, sino cientos. Entre las más estudiadas están la yoruba, con sus orishas —Obatalá, Eshu, Yemayá, Obaluayé—, que viajaron a Cuba y Brasil; la akan, con la araña Anansi, dueña de todas las historias; y las grandes epopeyas cantadas por los griots, como la de Sundiata. Muchas son religiones vivas, no mitologías del pasado. Más en el [mapa de la psicología africana](/recursos/mapa-de-la-psicologia-africana/).
 
-**América.** El *Popol Vuh* maya k'iche', con los gemelos que vencen a los señores del inframundo; la cosmología mexica de los cinco soles; la Pachamama y la reciprocidad andina; los embaucadores de América del Norte, como Coyote. Más en el [mapa de la psicología mesoamericana](/recursos/mapa-de-la-psicologia-mesoamericana/).
+**[América](/recursos/mitologias-de-america/).** El *Popol Vuh* maya k'iche', con los gemelos que vencen a los señores del inframundo; la cosmología mexica de los cinco soles; la Pachamama y la reciprocidad andina; los embaucadores de América del Norte, como Coyote. Más en el [mapa de la psicología mesoamericana](/recursos/mapa-de-la-psicologia-mesoamericana/).
 
-**Oceanía.** Maui, que roba el fuego y frena al sol; Rangi y Papa, el cielo y la tierra separados por sus hijos; y en Australia, los relatos del *Dreaming*, que unen tierra, ley y parentesco y que solo pueden comprenderse desde los propios pueblos aborígenes.
+**[Oceanía](/recursos/mitologias-de-oceania/).** Maui, que roba el fuego y frena al sol; Rangi y Papa, el cielo y la tierra separados por sus hijos; y en Australia, los relatos del *Dreaming*, que unen tierra, ley y parentesco y que solo pueden comprenderse desde los propios pueblos aborígenes.
 
 ## Un sistema de símbolos
 
