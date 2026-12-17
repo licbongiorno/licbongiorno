@@ -1,0 +1,200 @@
+<!--{
+  "ruta": "/laboratorio-de-mitologias-del-mundo/",
+  "titulo": "Laboratorio de mitologías del mundo: pensar con los mitos",
+  "descripcion": "Ejercicios para pensar tu vida con mitos griegos, nórdicos, africanos, chinos, japoneses y americanos: tu pregunta, tu conflicto como mito y tu símbolo.",
+  "prioridad": 0.6,
+  "migas": [["Recursos", "/recursos/"], ["Laboratorios", "/laboratorios/"], ["Mitologías del mundo", "/laboratorio-de-mitologias-del-mundo/"]],
+  "antetitulo": "Recorrido junguiano · Mitos y símbolos",
+  "h1": "Laboratorio de <em>mitologías del mundo</em>",
+  "bajada": "Los mitos de todas las culturas son preguntas puestas en escena. Elegí la que estás viviendo, mirala desde varios rincones del mundo y contá tu conflicto como si fuera un mito.",
+  "respuesta": "El laboratorio de mitologías del mundo propone cuatro ejercicios para pensar la propia vida con mitos de distintas culturas: elegir la pregunta que se está viviendo y leer cómo la responden mitos griegos, nórdicos, africanos, chinos, japoneses y americanos; contar un conflicto personal con la estructura de un mito; pensar una contradicción entre dos opuestos, siguiendo la idea de Lévi-Strauss de que el mito media entre opuestos; y elegir un símbolo para amplificarlo, como propone la psicología junguiana. Es una herramienta de reflexión y no reemplaza una terapia.",
+  "scripts": ["lab-base.js", "laboratorio-ampliados.js"],
+  "wa_tema": "el laboratorio de mitologías del mundo",
+  "articulos": ["mitologias-del-mundo", "mitos-y-cuentos-jung", "arquetipos-en-la-vida-cotidiana", "los-simbolos-segun-jung", "james-hillman", "hayao-kawai"]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios usan mitos como herramientas para pensar, en la línea de la psicología junguiana y de la filosofía. No son interpretaciones de tu vida ni reemplazan una terapia. Varias de estas figuras pertenecen a religiones vivas: las tomamos con respeto, como relatos que hacen preguntas.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>¿Qué pregunta te estás haciendo en este momento de tu vida? Mucho antes de la psicología, los pueblos del mundo contestaron preguntas parecidas con historias: una diosa que baja al inframundo, un ingeniero que encauza un diluvio, una araña que compra todas las historias del mundo. Los mitos no te dicen qué hacer. Te muestran que tu pregunta es antigua, que otros la atravesaron, y que hay más de una manera de responderla.</p>
+        <p>Los símbolos que aparecen acá están explicados en el <a href="/glosario-de-mitologias-del-mundo/">glosario de mitologías del mundo</a>, y el enfoque, en <a href="/recursos/mitologias-del-mundo/">las mitologías del mundo como preguntas</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con tus palabras.</strong> No hay lecturas correctas.</li>
+        <li><strong>Sin apuro.</strong> Un mito se piensa en varios días.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#pregunta">La pregunta que estás viviendo</a>
+      <a href="#conflicto">Tu conflicto como mito</a>
+      <a href="#opuestos">Entre dos opuestos</a>
+      <a href="#simbolo">Tu símbolo</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="pregunta" aria-labelledby="t-pregunta">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-pregunta">La pregunta que estás viviendo</h2>
+      <p class="lab-estacion__bajada">Elegí la pregunta que más se parece a lo que te pasa. Vas a ver cómo la responden mitos de culturas distintas. No busques cuál es «la correcta»: fijate cuál te mueve algo.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Preguntas de la vida">
+          <label class="opcion"><input type="radio" name="mm-pregunta" value="perdida" checked><span>¿Cómo atravieso una pérdida?</span></label>
+          <label class="opcion"><input type="radio" name="mm-pregunta" value="oscuridad"><span>¿Cómo salgo de un lugar oscuro?</span></label>
+          <label class="opcion"><input type="radio" name="mm-pregunta" value="desborde"><span>¿Qué hago con lo que me desborda?</span></label>
+          <label class="opcion"><input type="radio" name="mm-pregunta" value="destino"><span>¿Qué elijo y qué me toca?</span></label>
+          <label class="opcion"><input type="radio" name="mm-pregunta" value="herida"><span>¿Cómo vivo con una herida?</span></label>
+          <label class="opcion"><input type="radio" name="mm-pregunta" value="repeticion"><span>¿Qué sentido tiene lo que se repite?</span></label>
+          <label class="opcion"><input type="radio" name="mm-pregunta" value="imagen"><span>¿Quién soy más allá de mi imagen?</span></label>
+          <label class="opcion"><input type="radio" name="mm-pregunta" value="regreso"><span>¿Cómo vuelvo a casa después de cambiar?</span></label>
+          <label class="opcion"><input type="radio" name="mm-pregunta" value="crecer"><span>¿Cómo crezco sin romper con los míos?</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="perdida">
+          <p><strong>Inanna (Sumeria).</strong> Baja al reino de su hermana y en cada una de las siete puertas le quitan algo, hasta quedar desnuda. Vuelve gracias a dos pequeñas criaturas que, en vez de pelear, acompañan el dolor de la reina del inframundo.</p>
+          <p><strong>Orfeo (Grecia).</strong> Baja a buscar a Eurídice y la pierde por mirar atrás antes de tiempo.</p>
+          <p><strong>Izanagi (Japón).</strong> Baja al Yomi a buscar a Izanami, la ve transformada por la muerte, huye y cierra el camino con una roca. Después se purifica en un río, y de ese baño nacen el sol, la luna y la tormenta.</p>
+          <p><strong>Preguntas:</strong> ¿qué te fueron quitando, puerta por puerta? ¿Hacia dónde estás mirando atrás? ¿Qué podría nacer, con el tiempo, del agua en la que te lavás?</p>
+        </div>
+        <div class="lab-panel" data-lab-panel="oscuridad">
+          <p><strong>Amaterasu (Japón).</strong> La diosa del sol se encierra en una cueva y el mundo queda a oscuras. No la sacan con órdenes: la diosa Uzume baila, los dioses ríen y Amaterasu, curiosa, se asoma.</p>
+          <p><strong>Deméter (Grecia).</strong> En duelo por su hija, no come ni habla, hasta que Yambe la hace reír y acepta beber.</p>
+          <p><strong>Ra (Egipto).</strong> El sol atraviesa cada noche el mundo subterráneo y combate a la serpiente Apofis. Cada mañana, renace.</p>
+          <p><strong>Preguntas:</strong> ¿quién sería tu Uzume, alguien que te despierte curiosidad sin exigirte? ¿Qué pequeña cosa te hizo asomarte últimamente? ¿Qué «serpiente» estás atravesando de noche?</p>
+        </div>
+        <div class="lab-panel" data-lab-panel="desborde">
+          <p><strong>Gun y Yu (China).</strong> Gun intenta frenar el diluvio con diques durante nueve años y fracasa. Yu cava canales y guía el agua hacia el mar.</p>
+          <p><strong>Utnapishtim (Mesopotamia).</strong> No detiene el diluvio: construye un barco y lleva lo que importa.</p>
+          <p><strong>Teseo (Grecia).</strong> Entra al laberinto sin perderse porque lleva el hilo de Ariadna.</p>
+          <p><strong>Preguntas:</strong> ¿dónde estás construyendo diques? ¿Qué cauce podría tener eso que sentís? ¿Qué es lo que tiene que entrar en tu barco? ¿Quién es tu hilo?</p>
+        </div>
+        <div class="lab-panel" data-lab-panel="destino">
+          <p><strong>Las Moiras (Grecia) y las Nornas (pueblos nórdicos).</strong> Hilan, miden y cortan el hilo de cada vida.</p>
+          <p><strong>El hilo rojo (China).</strong> Yue Lao ata a quienes están destinados a encontrarse.</p>
+          <p><strong>Eshu (yoruba).</strong> Con su sombrero de dos colores muestra que lo que «es» depende del lado del camino en que uno está.</p>
+          <p><strong>Preguntas:</strong> ¿qué parte de lo que estás viviendo no elegiste? ¿Qué parte sí depende de vos? Si la mirás desde la otra vereda, ¿de qué color es?</p>
+        </div>
+        <div class="lab-panel" data-lab-panel="herida">
+          <p><strong>Quirón (Grecia).</strong> Herido sin poder curarse, se vuelve maestro de medicina.</p>
+          <p><strong>Obaluayé (yoruba).</strong> Cubierto de paja para tapar las marcas de la enfermedad, es el que conoce la enfermedad y el que sana.</p>
+          <p><strong>Hiruko (Japón).</strong> Nace frágil y es abandonado en el mar; una tradición posterior lo encuentra convertido en Ebisu, dios de la buena fortuna.</p>
+          <p><strong>Preguntas:</strong> ¿qué te enseñó tu herida que no sabías? ¿Qué «paja» usás para taparla, y ante quién podrías mostrarla? ¿Quién te cuidó cuando fuiste a la deriva?</p>
+        </div>
+        <div class="lab-panel" data-lab-panel="repeticion">
+          <p><strong>Sísifo (Grecia).</strong> Empuja su roca para siempre. Camus propuso imaginarlo feliz.</p>
+          <p><strong>Wu Gang (China).</strong> Tala en la luna un árbol que vuelve a cerrarse cada vez.</p>
+          <p><strong>La rueda del tiempo (India y mundo mexica).</strong> Los mundos terminan y vuelven a empezar.</p>
+          <p><strong>Preguntas:</strong> ¿qué roca empujás todos los días? ¿Es una tarea que vale la pena aunque no termine, o una solución que dejó de funcionar? ¿Qué cambiaría si la miraras como Camus?</p>
+        </div>
+        <div class="lab-panel" data-lab-panel="imagen">
+          <p><strong>Narciso y Eco (Grecia).</strong> Uno se pierde en su reflejo; la otra solo puede repetir lo que dicen los demás.</p>
+          <p><strong>El espejo de Amaterasu (Japón).</strong> Verse reflejada la ayuda a salir de la cueva.</p>
+          <p><strong>Tezcatlipoca (mexica).</strong> Su espejo de obsidiana humeante muestra lo que los humanos son por dentro.</p>
+          <p><strong>Preguntas:</strong> ¿te parecés más a Narciso o a Eco? ¿Quién te devuelve una imagen que te ayuda a salir? ¿Qué vería en vos el espejo de Tezcatlipoca que no aparece en tus fotos?</p>
+        </div>
+        <div class="lab-panel" data-lab-panel="regreso">
+          <p><strong>Ulises (Grecia).</strong> Tarda diez años en volver y, al llegar, nadie lo reconoce.</p>
+          <p><strong>Rama (India).</strong> Catorce años en el bosque antes de regresar.</p>
+          <p><strong>Sundiata (Malí).</strong> El niño que no podía caminar vuelve del exilio para fundar un imperio.</p>
+          <p><strong>Preguntas:</strong> ¿de dónde estás volviendo? ¿Qué cambió en vos y qué cambió en el lugar? ¿Qué de lo que antes te faltaba hoy es una fuerza?</p>
+        </div>
+        <div class="lab-panel" data-lab-panel="crecer">
+          <p><strong>Rangi y Papa (maoríes).</strong> El cielo y la tierra están tan abrazados que sus hijos viven a oscuras, hasta que Tāne los separa. La lluvia son las lágrimas del cielo.</p>
+          <p><strong>Cronos (Grecia).</strong> Se traga a sus hijos para que no lo reemplacen.</p>
+          <p><strong>Odín (pueblos nórdicos).</strong> Entrega un ojo a cambio de sabiduría: se sacrifica él, no a los demás.</p>
+          <p><strong>Preguntas:</strong> ¿qué abrazo te deja sin luz? ¿Qué lágrimas cuesta tomar distancia? ¿Hay algo en tu familia, o en vos, que «se come» lo que intenta crecer?</p>
+        </div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="mi-pregunta-mitica" data-lab-form-titulo="Mi pregunta y sus mitos" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="mm-p-pregunta">Mi pregunta, con mis palabras</label><textarea class="lab-texto" id="mm-p-pregunta" rows="2"></textarea></div>
+          <div><label for="mm-p-mito">El mito que más me movió y por qué</label><textarea class="lab-texto" id="mm-p-mito" rows="2"></textarea></div>
+          <div><label for="mm-p-respuesta">Lo que ese mito me propone que no se me había ocurrido</label><textarea class="lab-texto" id="mm-p-respuesta" rows="2"></textarea></div>
+          <div><label for="mm-p-nueva">La pregunta nueva que me queda</label><textarea class="lab-texto" id="mm-p-nueva" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">A veces un mito sirve porque no nos gusta: si alguno te generó rechazo, también vale la pena anotar qué te molestó.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+
+    <section class="lab-estacion revelar" id="conflicto" aria-labelledby="t-conflicto">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-conflicto">Tu conflicto contado como mito</h2>
+      <p class="lab-estacion__bajada">Los mitos ponen los conflictos en escena: les dan un monstruo, un umbral, un aliado y una prueba. Contar lo que te pasa con esa forma no lo vuelve ficción: te da distancia para verlo y te muestra papeles que quizás no habías notado. Escribí en tercera persona, como si contaras la historia de otro.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="mi-conflicto-como-mito" data-lab-form-titulo="Mi conflicto contado como mito" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="mc-titulo">El título de tu mito</label><input class="lab-campo" id="mc-titulo" type="text" placeholder="Por ejemplo: La que cargaba el agua de todos" autocomplete="off"></div>
+        <div class="lab-tabla2">
+          <div><label for="mc-mundo">Había una vez… ¿cómo era el mundo antes del conflicto?</label><textarea class="lab-texto" id="mc-mundo" rows="2"></textarea></div>
+          <div><label for="mc-monstruo">El monstruo: ¿qué forma toma lo que amenaza? (un miedo, una situación, una voz)</label><textarea class="lab-texto" id="mc-monstruo" rows="2"></textarea></div>
+          <div><label for="mc-umbral">El umbral: ¿qué tiene que cruzar el protagonista?</label><textarea class="lab-texto" id="mc-umbral" rows="2"></textarea></div>
+          <div><label for="mc-aliado">El aliado o el hilo: ¿quién o qué lo conecta con la salida?</label><textarea class="lab-texto" id="mc-aliado" rows="2"></textarea></div>
+          <div><label for="mc-embaucador">El embaucador: ¿qué lo descoloca, le cambia los planes o le muestra otro lado?</label><textarea class="lab-texto" id="mc-embaucador" rows="2"></textarea></div>
+          <div><label for="mc-objeto">El objeto mágico: ¿qué recurso propio, a veces olvidado, tiene?</label><textarea class="lab-texto" id="mc-objeto" rows="2"></textarea></div>
+          <div><label for="mc-dique">¿Dónde está construyendo diques? ¿Dónde podría cavar canales, como Yu?</label><textarea class="lab-texto" id="mc-dique" rows="2"></textarea></div>
+          <div><label for="mc-tesoro">El tesoro escondido en el monstruo: como Susanoo encontró una espada en la cola de la serpiente, ¿qué valor puede haber en eso que asusta?</label><textarea class="lab-texto" id="mc-tesoro" rows="2"></textarea></div>
+        </div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="mc-final">Un final posible (no tiene que ser el definitivo)</label><textarea class="lab-texto" id="mc-final" rows="3"></textarea></div>
+        <p class="lab-nota">No todos los mitos terminan venciendo al monstruo. A veces se lo escucha, se lo engaña, se convive con él o se lo transforma. Si tu final es «todavía no sé», también es un final honesto.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+
+    <section class="lab-estacion revelar" id="opuestos" aria-labelledby="t-opuestos">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-opuestos">Entre dos opuestos</h2>
+      <p class="lab-estacion__bajada">El antropólogo Claude Lévi-Strauss sostuvo que los mitos sirven para pensar contradicciones que no se pueden eliminar —vida y muerte, naturaleza y cultura— poniendo figuras intermedias entre los opuestos. Jung, por su lado, habló de la <em>función trascendente</em>: cuando se sostiene la tensión entre dos opuestos, a veces aparece un tercero que no estaba en ninguno. Probalo con una tensión tuya.</p>
+      <form class="lab-tarjeta" data-lab-form="mis-opuestos" data-lab-form-titulo="Entre dos opuestos" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="mo-uno">Un polo (por ejemplo: quedarme, cuidar a otros, la seguridad)</label><textarea class="lab-texto" id="mo-uno" rows="2"></textarea></div>
+          <div><label for="mo-dos">El otro polo (por ejemplo: irme, cuidarme, la aventura)</label><textarea class="lab-texto" id="mo-dos" rows="2"></textarea></div>
+          <div><label for="mo-valor1">Lo valioso del primero</label><textarea class="lab-texto" id="mo-valor1" rows="2"></textarea></div>
+          <div><label for="mo-valor2">Lo valioso del segundo</label><textarea class="lab-texto" id="mo-valor2" rows="2"></textarea></div>
+          <div><label for="mo-figura">Una figura intermedia: ¿qué personaje viviría entre los dos? (como Perséfone, que vive arriba y abajo, o Cástor y Pólux, que se reparten los días)</label><textarea class="lab-texto" id="mo-figura" rows="2"></textarea></div>
+          <div><label for="mo-tercero">¿Qué tercera posibilidad aparece al mirarlo así?</label><textarea class="lab-texto" id="mo-tercero" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">No se trata de encontrar un punto medio tibio. Perséfone no es «medio feliz»: vive con plenitud dos mundos en tiempos distintos.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+
+    <section class="lab-estacion revelar" id="simbolo" aria-labelledby="t-simbolo">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-simbolo">Tu símbolo</h2>
+      <p class="lab-estacion__bajada">Jung llamaba <em>amplificación</em> a rodear una imagen con otras parecidas de mitos y cuentos, para que muestre más caras. Elegí el símbolo que más te llame hoy, sin pensarlo demasiado, y dejá que te haga sus preguntas.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Símbolos míticos">
+          <label class="opcion"><input type="radio" name="mm-simbolo" value="arbol" checked><span>El árbol del mundo</span></label>
+          <label class="opcion"><input type="radio" name="mm-simbolo" value="laberinto"><span>El laberinto</span></label>
+          <label class="opcion"><input type="radio" name="mm-simbolo" value="encrucijada"><span>La encrucijada</span></label>
+          <label class="opcion"><input type="radio" name="mm-simbolo" value="hilo"><span>El hilo</span></label>
+          <label class="opcion"><input type="radio" name="mm-simbolo" value="fuego"><span>El fuego</span></label>
+          <label class="opcion"><input type="radio" name="mm-simbolo" value="huevo"><span>El huevo</span></label>
+          <label class="opcion"><input type="radio" name="mm-simbolo" value="piel"><span>La piel</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="arbol"><p>Yggdrasil, la ceiba maya, el Ashvattha de raíces hacia arriba: el árbol une lo de arriba con lo de abajo y crece hacia el cielo en la medida en que hunde raíces.</p><p><strong>Preguntas:</strong> ¿cuáles son tus raíces? ¿Hacia dónde crecen tus ramas? ¿Qué parte de tu árbol está pidiendo cuidado?</p></div>
+        <div class="lab-panel" data-lab-panel="laberinto"><p>El laberinto de Creta guarda en el centro al Minotauro, lo que la familia de Minos escondía. No se resuelve en línea recta.</p><p><strong>Preguntas:</strong> ¿qué hay en el centro de tu laberinto? ¿Cuántas veces creíste llegar y volviste a girar? ¿Qué te mantiene conectado con la salida?</p></div>
+        <div class="lab-panel" data-lab-panel="encrucijada"><p>Eshu, Hermes y Hécate viven en los cruces de caminos: son mensajeros, abren y cierran puertas, y se ríen de quien cree que solo hay un lado.</p><p><strong>Preguntas:</strong> ¿frente a qué cruce estás? ¿Qué te diría el mensajero que no querés escuchar? ¿Qué perderías y qué ganarías en cada camino?</p></div>
+        <div class="lab-panel" data-lab-panel="hilo"><p>El hilo de Ariadna saca del laberinto; el de las Moiras mide la vida; el hilo rojo de Yue Lao une a quienes tienen que encontrarse; la Mujer Araña teje el orden del mundo.</p><p><strong>Preguntas:</strong> ¿qué hilo te sostiene hoy? ¿Con quién estás atado, para bien o para mal? ¿Qué estás tejiendo con tu vida?</p></div>
+        <div class="lab-panel" data-lab-panel="fuego"><p>Prometeo, Maui y el tlacuache roban el fuego para los demás y pagan un precio: un castigo, una quemadura, una cola pelada.</p><p><strong>Preguntas:</strong> ¿qué fuego conseguiste —un saber, una capacidad, una libertad— y qué te costó? ¿Para quién lo trajiste? ¿Qué marca te dejó?</p></div>
+        <div class="lab-panel" data-lab-panel="huevo"><p>Pangu duerme dieciocho mil años en un huevo antes de separar el cielo y la tierra. El huevo es lo que se gesta en silencio y tiene su propio tiempo.</p><p><strong>Preguntas:</strong> ¿qué se está gestando en vos que todavía no se ve? ¿Qué necesita para seguir incubando? ¿Qué pasaría si lo abrieras antes de tiempo?</p></div>
+        <div class="lab-panel" data-lab-panel="piel"><p>La selkie de las islas escocesas deja su piel de foca en la playa y, si se la esconden, no puede volver al mar. Clarissa Pinkola Estés la leyó como la imagen de quien pierde lo propio adaptándose a lo que otros esperan.</p><p><strong>Preguntas:</strong> ¿cuál es tu «piel», eso que te hace sentir en casa en vos? ¿Dónde la dejaste? ¿Qué necesitarías para ir a buscarla?</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="mi-simbolo" data-lab-form-titulo="Mi símbolo" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="ms-cual">El símbolo que elegí</label><textarea class="lab-texto" id="ms-cual" rows="2"></textarea></div>
+          <div><label for="ms-donde">¿Dónde aparece en mi vida? (un sueño, un recuerdo, un objeto, una frase)</label><textarea class="lab-texto" id="ms-donde" rows="2"></textarea></div>
+          <div><label for="ms-respuestas">Lo que respondí a sus preguntas</label><textarea class="lab-texto" id="ms-respuestas" rows="3"></textarea></div>
+          <div><label for="ms-gesto">Un gesto pequeño para esta semana que honre ese símbolo</label><textarea class="lab-texto" id="ms-gesto" rows="2"></textarea></div>
+        </div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+      <p class="lab-nota">Más símbolos, con sus mitos y sus límites, en el <a href="/glosario-de-mitologias-del-mundo/">glosario de mitologías del mundo</a>. Para pensar tu historia completa como un relato, seguí con el <a href="/laboratorio-mito-personal/">laboratorio de mito personal</a> y el <a href="/laboratorio-de-sombra-y-arquetipos/">laboratorio de sombra y arquetipos</a>.</p>
+    </section>
+  </div>
+  <div class="contenedor" style="margin-top:var(--sec)">{{> cta}}</div>
+</section>

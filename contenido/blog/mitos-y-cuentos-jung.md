@@ -57,6 +57,8 @@ En la práctica junguiana e integrativa, los mitos y los cuentos aparecen de for
 - **En el trabajo con el [mito personal](/laboratorio-mito-personal/):** qué historia se está viviendo, qué papel se asumió, cuál se podría cambiar.
 - **Con la escritura:** contar la propia historia como si fuera un cuento, con un protagonista, una prueba y un ayudante, ayuda a tomar distancia.
 
+Para ver cómo culturas muy distintas responden a las mismas preguntas, están [las mitologías del mundo](/recursos/mitologias-del-mundo/) y su [glosario de símbolos](/glosario-de-mitologias-del-mundo/).
+
 También hay una versión narrativa de la idea, que no es junguiana pero dialoga con ella: la [terapia narrativa](/recursos/terapia-narrativa/) trabaja con las historias que una persona se cuenta sobre sí misma y con las que podría contarse.
 
 ## Matices y límites

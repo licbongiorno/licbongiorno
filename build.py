@@ -291,6 +291,7 @@ GLOSARIOS_CULTURALES = [
     ("glosario-occidental.json", "/glosario-de-la-psicologia-occidental/", "Glosario de la psicología occidental", "Wundt, Fechner, Gestalt, apego…", "glosario_occidental"),
     ("glosario-egipcio.json", "/glosario-de-psicologia-del-antiguo-egipto/", "Glosario de psicología del antiguo Egipto", "Ka, ba, akh…", "glosario_egipcio"),
     ("glosario-mesoamericano.json", "/glosario-de-psicologia-mesoamericana/", "Glosario de psicología mesoamericana", "Tonalli, teyolia, ihiyotl…", "glosario_mesoamericano"),
+    ("glosario-mitologias.json", "/glosario-de-mitologias-del-mundo/", "Glosario de mitologías del mundo", "Árbol del mundo, embaucador, descenso…", "glosario_mitologias"),
 ]
 GLOSARIOS_CULTURALES = [(cargar_json(a), r, n, t, p) for a, r, n, t, p in GLOSARIOS_CULTURALES if (CONTENIDO / a).exists()]
 GLOSARIOS = [(GLOSARIO, "/glosario-junguiano/", "Glosario de psicología analítica junguiana"),
@@ -995,6 +996,8 @@ LABORATORIOS = [
      "descripcion": "Los pasos de la imaginación activa, un diálogo con una figura interior y un mandala para dibujar con simetría."},
     {"titulo": "Laboratorio de mito personal", "ruta": "/laboratorio-mito-personal/", "tipo": "Jung",
      "descripcion": "Tu viaje del héroe, tu línea de vida en capítulos y la figura de mito o cuento que te acompaña."},
+    {"titulo": "Laboratorio de mitologías del mundo", "ruta": "/laboratorio-de-mitologias-del-mundo/", "tipo": "Jung",
+     "descripcion": "La pregunta que estás viviendo en mitos de varias culturas, tu conflicto contado como mito, dos opuestos y tu símbolo."},
     {"titulo": "Laboratorio de sentido", "ruta": "/laboratorio-de-sentido/", "tipo": "Logoterapia",
      "descripcion": "Las tres vías del sentido de Frankl, preguntas de sentido, la pregunta invertida y una carta desde tu yo futuro."},
     {"titulo": "Laboratorio de escritura expresiva", "ruta": "/laboratorio-de-escritura-expresiva/", "tipo": "Escritura",
