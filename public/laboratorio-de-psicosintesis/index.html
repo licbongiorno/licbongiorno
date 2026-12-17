@@ -101,7 +101,7 @@
       <a href="#ejercicio-voluntad">Entrenar la voluntad</a>
       <a href="#modelo">El modelo ideal</a>
       <a href="#palabras">Palabras evocadoras</a>
-      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#recorrido">Un recorrido propio</a>
     </nav>
 
     <section class="lab-estacion revelar" id="huevo" aria-labelledby="t-huevo">
@@ -182,22 +182,75 @@
       </div>
     </section>
 
-    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">06</p>
-      <h2 id="t-siete">Plan de 7 días</h2>
-      <p class="lab-estacion__bajada">Una práctica por día. Marcá las que vayas haciendo; queda guardado solo en este navegador.</p>
-      <div class="lab-tarjeta" data-lab-plan="psicosintesis">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. El mapa.</strong> Recorré las regiones del huevo y anotá un contenido tuyo en cada una.</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. El yo.</strong> Hacé el ejercicio de desidentificación del laboratorio transpersonal.</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Un acto deliberado.</strong> Hacé algo pequeño solo porque lo elegís.</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Voluntad hábil.</strong> Hacé más fácil algo que te cuesta.</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. El modelo ideal.</strong> Imaginá la cualidad que querés cultivar.</span></label></li>
-          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Una palabra.</strong> Dejá una palabra evocadora a la vista todo el día.</span></label></li>
-          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Síntesis.</strong> ¿Qué parte de vos se integró un poco más esta semana?</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cinco momentos, sin fechas: explorar tu mapa, entrenar la voluntad, imaginar la cualidad que querés cultivar y dejar que algo se integre. Cada uno lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="de-psicosintesis" data-recorrido-titulo="Recorrido de psicosíntesis">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Explorar</p>
+            <h3>El mapa del huevo</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Recorré <a href="#huevo">el mapa del huevo</a> y anotá un contenido tuyo en cada región.</p>
+              <details><summary>Si se traba</summary><p>Si alguna región queda vacía, está bien. Assagioli decía que el mapa se va llenando con el tiempo.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-psicosintesis-1">Un contenido en cada región…</label>
+            <textarea class="lab-texto" id="rc-de-psicosintesis-1" rows="3" placeholder="Un contenido en cada región…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando tenés tu mapa.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Experimentarlo</p>
+            <h3>La voluntad</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Leé <a href="#voluntad">los aspectos de la voluntad</a>. Hacé algo pequeño solo porque lo elegís, como en <a href="#ejercicio-voluntad">entrenar la voluntad</a>.</p>
+              <details><summary>Si se traba</summary><p>La voluntad no es fuerza bruta. Si te cuesta, buscá hacer más fácil lo que te cuesta: eso es voluntad hábil.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-psicosintesis-2">Lo que elegí hacer…</label>
+            <textarea class="lab-texto" id="rc-de-psicosintesis-2" rows="3" placeholder="Lo que elegí hacer…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando hiciste un acto deliberado.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Hacerlo propio</p>
+            <h3>El modelo ideal</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Imaginá la cualidad que querés cultivar con <a href="#modelo">el modelo ideal</a>.</p>
+              <details><summary>Si se traba</summary><p>Si el modelo es demasiado perfecto, hacelo más humano. Tiene que poder ser vos.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-psicosintesis-3">La cualidad, la imagen…</label>
+            <textarea class="lab-texto" id="rc-de-psicosintesis-3" rows="3" placeholder="La cualidad, la imagen…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando tenés una imagen clara.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Cultivar</p>
+            <h3>Una palabra</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Elegí una de las <a href="#palabras">palabras evocadoras</a> y dejala a la vista durante un tiempo.</p>
+              <details><summary>Si se traba</summary><p>Si la palabra deja de decirte algo, cambiala.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-psicosintesis-4">La palabra, qué me evoca…</label>
+            <textarea class="lab-texto" id="rc-de-psicosintesis-4" rows="3" placeholder="La palabra, qué me evoca…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando la palabra empezó a acompañarte.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 5 · Asimilar</p>
+            <h3>Síntesis</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Escribí qué parte de vos se integró un poco más.</p>
+              <details><summary>Si se traba</summary><p>Si sentís que nada se integró, mirá qué parte se hizo más visible. Ver ya es el primer paso.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-psicosintesis-5">Lo que se integró…</label>
+            <textarea class="lab-texto" id="rc-de-psicosintesis-5" rows="3" placeholder="Lo que se integró…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> podés volver al momento 3 con otra cualidad.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 5.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
 

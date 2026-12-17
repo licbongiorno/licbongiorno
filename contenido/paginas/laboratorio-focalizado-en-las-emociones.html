@@ -7,7 +7,7 @@
   "antetitulo": "Laboratorio",
   "h1": "Laboratorio de <em>terapia focalizada en las emociones</em>",
   "bajada": "No todas las emociones son iguales: algunas guían, otras tapan a otras, otras quedaron atascadas. Ejercicios para llegar a la emoción de fondo y transformarla.",
-  "respuesta": "El laboratorio de terapia focalizada en las emociones propone ejercicios basados en Leslie Greenberg: distinguir emociones primarias adaptativas, primarias desadaptativas, secundarias e instrumentales; llegar desde la emoción que se ve a la de fondo y a la necesidad; cambiar una emoción con otra emoción; y los diálogos de dos sillas para la autocrítica y de silla vacía para los asuntos pendientes. Incluye un plan de 7 días. No reemplaza una terapia.",
+  "respuesta": "El laboratorio de terapia focalizada en las emociones propone ejercicios basados en Leslie Greenberg: distinguir emociones primarias adaptativas, primarias desadaptativas, secundarias e instrumentales; llegar desde la emoción que se ve a la de fondo y a la necesidad; cambiar una emoción con otra emoción; y los diálogos de dos sillas para la autocrítica y de silla vacía para los asuntos pendientes. Incluye un recorrido propio. No reemplaza una terapia.",
   "scripts": ["lab-base.js", "laboratorio-enfoques-2.js", "escenas.js"],
   "wa_tema": "el laboratorio de terapia focalizada en las emociones",
   "articulos": ["inteligencia-emocional", "el-enojo"]
@@ -32,7 +32,7 @@
       <a href="#capas">De la superficie al fondo</a>
       <a href="#transformar">Cambiar emoción con emoción</a>
       <a href="#sillas">Las sillas</a>
-      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#recorrido">Un recorrido propio</a>
     </nav>
 
     <section class="lab-estacion revelar" id="tipos" aria-labelledby="t-tipos">
@@ -111,22 +111,75 @@
       </form>
     </section>
 
-    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">06</p>
-      <h2 id="t-siete">Plan de 7 días</h2>
-      <p class="lab-estacion__bajada">Una práctica por día. Marcá las que vayas haciendo; queda guardado solo en este navegador.</p>
-      <div class="lab-tarjeta" data-lab-plan="focalizada-emociones">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Nombrar.</strong> Ponele nombre a tres emociones del día.</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Clasificar.</strong> ¿Fueron primarias, secundarias o instrumentales?</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Bajar una capa.</strong> Ante un enojo, buscá qué hay debajo.</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. La necesidad.</strong> Escribí qué necesidad expresa una emoción que se repite.</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Transformar.</strong> Hacé el ejercicio de cambiar emoción con emoción.</span></label></li>
-          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Dos sillas.</strong> Hacé el diálogo con tu crítico.</span></label></li>
-          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Pedir directo.</strong> En lugar de mostrar una emoción para conseguir algo, pedilo.</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cinco momentos, sin fechas: distinguir tipos de emoción, bajar de la superficie al fondo, encontrar la necesidad, transformar una emoción con otra y pedir directo. Cada uno lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="focalizado-en-las-emociones" data-recorrido-titulo="Recorrido focalizado en las emociones">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Experimentarlo</p>
+            <h3>Cuatro tipos</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Leé <a href="#tipos">los cuatro tipos de emoción</a> y hacé <a href="#reconocer">¿qué tipo es?</a>. Durante un tiempo, nombrá emociones y clasificalas: primarias, secundarias o instrumentales.</p>
+              <details><summary>Si se traba</summary><p>Si cuesta clasificar, preguntate: ¿es la primera reacción o aparece encima de otra?</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-focalizado-en-las-emociones-1">Emociones y su tipo…</label>
+            <textarea class="lab-texto" id="rc-focalizado-en-las-emociones-1" rows="3" placeholder="Emociones y su tipo…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando distinguís algunas emociones secundarias.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Bajar</p>
+            <h3>De la superficie al fondo</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Ante un enojo (o una emoción que suele tapar otra), hacé <a href="#capas">de la superficie al fondo</a>: buscá qué hay debajo.</p>
+              <details><summary>Si se traba</summary><p>Si lo de abajo es muy doloroso, no tenés que ir de una vez. Bajá de a capas.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-focalizado-en-las-emociones-2">Lo de arriba, lo de abajo…</label>
+            <textarea class="lab-texto" id="rc-focalizado-en-las-emociones-2" rows="3" placeholder="Lo de arriba, lo de abajo…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando encontraste algo debajo.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Hacerlo propio</p>
+            <h3>La necesidad</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Escribí qué necesidad expresa una emoción que se repite.</p>
+              <details><summary>Si se traba</summary><p>Si no aparece, preguntate qué te habría hecho bien en ese momento.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-focalizado-en-las-emociones-3">La emoción, la necesidad…</label>
+            <textarea class="lab-texto" id="rc-focalizado-en-las-emociones-3" rows="3" placeholder="La emoción, la necesidad…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando nombraste la necesidad.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Transformar</p>
+            <h3>Emoción con emoción</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#transformar">cambiar emoción con emoción</a>. Después probá <a href="#sillas">las sillas</a> con tu crítico.</p>
+              <details><summary>Si se traba</summary><p>Las sillas pueden movilizar mucho. Si te desborda, frená. Este trabajo se hace mejor acompañado.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-focalizado-en-las-emociones-4">Lo que pasó…</label>
+            <textarea class="lab-texto" id="rc-focalizado-en-las-emociones-4" rows="3" placeholder="Lo que pasó…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando sentiste un cambio emocional, aunque sea leve.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 5 · Asimilar</p>
+            <h3>Pedir directo</h3>
+            <div class="lab-fase__cuerpo">
+              <p>En lugar de mostrar una emoción para conseguir algo, pedilo directamente. Anotá qué pasó.</p>
+              <details><summary>Si se traba</summary><p>Si pedir directo da miedo, empezá con algo pequeño.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-focalizado-en-las-emociones-5">Lo que pedí, cómo fue…</label>
+            <textarea class="lab-texto" id="rc-focalizado-en-las-emociones-5" rows="3" placeholder="Lo que pedí, cómo fue…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> podés volver al momento 2 con otra emoción.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 5.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
 

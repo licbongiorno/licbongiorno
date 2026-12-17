@@ -31,7 +31,7 @@
       <a href="#ordenar">Ordenarlos</a>
       <a href="#brujula">Brújula</a>
       <a href="#rueda">Rueda de la vida</a>
-      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#recorrido">Un recorrido propio</a>
     <a href="#mitos">Mitos y verdades</a></nav>
 
     <div data-valores>
@@ -81,22 +81,75 @@
       </div>
     </section>
 
-    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">05</p>
-      <h2 id="t-siete">Plan de 7 días</h2>
-      <p class="lab-estacion__bajada">Pequeños pasos hacia lo que te importa. Queda guardado solo en este navegador.</p>
-      <div class="lab-tarjeta" data-lab-plan="valores">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Elegir.</strong> Elegí y ordená tus valores en este laboratorio.</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Una acción.</strong> Hacé la acción pequeña de tu valor número uno.</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Agenda.</strong> Mirá tu semana: ¿cuánto tiempo le das a lo que valorás?</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Decir que no.</strong> Rechazá algo que te aleja de tus valores.</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Otra acción.</strong> Hacé la acción de tu segundo valor.</span></label></li>
-          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. La rueda.</strong> Completá la rueda de la vida y elegí un área para cuidar.</span></label></li>
-          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Sentido.</strong> Escribí: ¿qué momento de esta semana tuvo más sentido y por qué?</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cinco momentos, sin fechas: elegir y ordenar tus valores, mirar cuánto lugar les das, actuar en su dirección, decir que no a lo que te aleja y revisar. Cada uno lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="de-valores" data-recorrido-titulo="Recorrido de valores">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Experimentarlo</p>
+            <h3>Elegir y ordenar</h3>
+            <div class="lab-fase__cuerpo">
+              <p><a href="#elegir">Elegí</a> y <a href="#ordenar">ordená</a> tus valores.</p>
+              <details><summary>Si se traba</summary><p>Si todos parecen importantes, preguntate cuál defenderías si tuvieras que elegir.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-valores-1">Mis valores, en orden…</label>
+            <textarea class="lab-texto" id="rc-de-valores-1" rows="3" placeholder="Mis valores, en orden…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando tenés tus valores ordenados.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Observar</p>
+            <h3>Tu agenda</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Mirá tu semana: ¿cuánto tiempo le das a lo que valorás? Completá <a href="#rueda">la rueda de la vida</a>.</p>
+              <details><summary>Si se traba</summary><p>Si la distancia es mucha, no te juzgues. Muchas veces la vida nos lleva por otros lados.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-valores-2">Lo que veo en mi agenda…</label>
+            <textarea class="lab-texto" id="rc-de-valores-2" rows="3" placeholder="Lo que veo en mi agenda…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando ves dónde está la distancia.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Experimentar</p>
+            <h3>Una acción</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Usá <a href="#brujula">la brújula</a> y hacé una acción pequeña en dirección a tu valor número uno.</p>
+              <details><summary>Si se traba</summary><p>Si no sale, achicala.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-valores-3">La acción, cómo fue…</label>
+            <textarea class="lab-texto" id="rc-de-valores-3" rows="3" placeholder="La acción, cómo fue…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando la hiciste.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Hacerlo propio</p>
+            <h3>Decir que no</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Rechazá algo que te aleja de tus valores.</p>
+              <details><summary>Si se traba</summary><p>Si decir que no es muy difícil, empezá con algo chico.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-valores-4">A qué dije que no…</label>
+            <textarea class="lab-texto" id="rc-de-valores-4" rows="3" placeholder="A qué dije que no…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando dijiste que no a algo.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 5 · Asimilar</p>
+            <h3>Sentido</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Escribí qué momento tuvo más sentido y por qué.</p>
+              <details><summary>Si se traba</summary><p>Si nada tuvo sentido, mirá si estás viviendo lejos de todos tus valores. Eso es importante.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-valores-5">El momento con más sentido…</label>
+            <textarea class="lab-texto" id="rc-de-valores-5" rows="3" placeholder="El momento con más sentido…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> podés volver al momento 3 con otro valor.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 5.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
 

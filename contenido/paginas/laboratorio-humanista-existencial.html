@@ -7,7 +7,7 @@
   "antetitulo": "Laboratorio humanista · Nivel 3, avanzado",
   "h1": "Humanista: <em>las preguntas existenciales</em>",
   "bajada": "La muerte, la libertad, la soledad y el sentido: preguntas que no tienen solución, pero sí una forma más honesta de vivir con ellas. Ejercicios desde la psicoterapia existencial.",
-  "respuesta": "El nivel avanzado del laboratorio humanista propone ejercicios basados en la psicoterapia existencial de Irvin Yalom (Existential Psychotherapy, 1980), que describe cuatro preocupaciones últimas de la existencia: la muerte, la libertad y la responsabilidad, el aislamiento existencial y la falta de sentido. Incluye un recorrido por cada una, ejercicios de reflexión y un plan de 7 días. Se conecta con los laboratorios de sentido (Frankl), libertad (Sartre) y encuentro (Buber). No reemplaza el acompañamiento profesional.",
+  "respuesta": "El nivel avanzado del laboratorio humanista propone ejercicios basados en la psicoterapia existencial de Irvin Yalom (Existential Psychotherapy, 1980), que describe cuatro preocupaciones últimas de la existencia: la muerte, la libertad y la responsabilidad, el aislamiento existencial y la falta de sentido. Incluye un recorrido por cada una, ejercicios de reflexión y un recorrido propio. Se conecta con los laboratorios de sentido (Frankl), libertad (Sartre) y encuentro (Buber). No reemplaza el acompañamiento profesional.",
   "scripts": ["lab-base.js", "laboratorio-humanista-niveles.js", "escenas.js"],
   "wa_tema": "el nivel avanzado del laboratorio humanista",
   "articulos": [
@@ -37,7 +37,7 @@
       <a href="#libertad">Libertad y responsabilidad</a>
       <a href="#aislamiento">Solos y juntos</a>
       <a href="#sentido">Crear sentido</a>
-      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#recorrido">Un recorrido propio</a>
     </nav>
 
     <section class="lab-estacion revelar" id="cuatro" aria-labelledby="t-cuatro">
@@ -115,22 +115,75 @@
       </form>
     </section>
 
-    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">06</p>
-      <h2 id="t-siete">Plan de 7 días</h2>
-      <p class="lab-estacion__bajada">Una práctica por día. Marcá las que vayas haciendo; queda guardado solo en este navegador.</p>
-      <div class="lab-tarjeta" data-lab-plan="humanista-existencial">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Los cuatro.</strong> Leé las cuatro preocupaciones y elegí la que más resuena hoy.</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Lo postergado.</strong> Hacé algo que venías postergando como si hubiera tiempo infinito.</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Decirlo.</strong> Decile a alguien algo importante que todavía no le dijiste.</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Elijo.</strong> Cambiá un «no tengo opción» por «elijo», y fijate qué pasa.</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Estar solo.</strong> Pasá una hora a solas sin pantallas, y notá qué aparece.</span></label></li>
-          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Encuentro.</strong> Tené una conversación de igual a igual, escuchando de verdad.</span></label></li>
-          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Comprometerse.</strong> Dá un paso concreto hacia algo con lo que te comprometés.</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cinco momentos, sin fechas, uno por cada dato de la existencia y uno para integrarlos: la finitud, la libertad, la soledad y el sentido. No son ejercicios para sentirse mejor sino para vivir más despierto. Cada uno lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="humanista-existencial" data-recorrido-titulo="Recorrido existencial">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Experimentarlo</p>
+            <h3>Los cuatro datos</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Leé <a href="#cuatro">los cuatro datos de la existencia</a> y elegí el que más resuena hoy. Escribí por qué ese.</p>
+              <details><summary>Si se traba</summary><p>Si los cuatro te angustian, elegí el que menos. La angustia existencial no se resuelve: se habita, y es mejor empezar por lo que se puede sostener.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-humanista-existencial-1">El dato que resuena, por qué…</label>
+            <textarea class="lab-texto" id="rc-humanista-existencial-1" rows="3" placeholder="El dato que resuena, por qué…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando elegiste uno.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Finitud</p>
+            <h3>Lo postergado</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#muerte">la finitud que despierta</a>. Hacé algo que venías postergando como si hubiera tiempo infinito, o decile a alguien algo importante que todavía no le dijiste.</p>
+              <details><summary>Si se traba</summary><p>Si pensar en la muerte te angustia mucho, no te quedes ahí. Yalom decía que la conciencia de la finitud puede despertar, pero no hace falta mirarla de frente todo el tiempo.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-humanista-existencial-2">Lo que postergaba, lo que hice…</label>
+            <textarea class="lab-texto" id="rc-humanista-existencial-2" rows="3" placeholder="Lo que postergaba, lo que hice…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando hiciste algo que postergabas.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Libertad</p>
+            <h3>Elijo</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#libertad">libertad y responsabilidad</a>. Cambiá un «no tengo opción» por «elijo», y fijate qué pasa.</p>
+              <details><summary>Si se traba</summary><p>Hay situaciones donde de verdad no hay opción. Ahí la libertad está en la actitud. No te culpes por lo que no depende de vos.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-humanista-existencial-3">Mi «no tengo opción», mi «elijo»…</label>
+            <textarea class="lab-texto" id="rc-humanista-existencial-3" rows="3" placeholder="Mi «no tengo opción», mi «elijo»…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando ves una elección donde antes veías una obligación.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Soledad</p>
+            <h3>Solos y juntos</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Pasá un rato a solas sin pantallas y notá qué aparece. Después tené una conversación de igual a igual, escuchando de verdad, como en <a href="#aislamiento">solos y juntos</a>.</p>
+              <details><summary>Si se traba</summary><p>Si la soledad se vuelve angustiante, acortá el tiempo. Si te sentís solo todo el tiempo, eso merece atención y compañía.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-humanista-existencial-4">Lo que apareció a solas, cómo fue el encuentro…</label>
+            <textarea class="lab-texto" id="rc-humanista-existencial-4" rows="3" placeholder="Lo que apareció a solas, cómo fue el encuentro…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando probaste las dos cosas.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 5 · Sentido</p>
+            <h3>Comprometerse</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#sentido">crear sentido</a>. Dá un paso concreto hacia algo con lo que te comprometés.</p>
+              <details><summary>Si se traba</summary><p>El sentido no se encuentra pensando: aparece haciendo. Si no sabés hacia dónde ir, comprometete con algo chico y mirá qué pasa.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-humanista-existencial-5">El paso, el compromiso…</label>
+            <textarea class="lab-texto" id="rc-humanista-existencial-5" rows="3" placeholder="El paso, el compromiso…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> los cuatro datos vuelven una y otra vez. Podés recorrerlos de nuevo cuando la vida te ponga delante otro.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 5.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
 

@@ -43,7 +43,7 @@
       <a href="#aceptacion">Aceptación incondicional</a>
       <a href="#cumbre">Experiencias cumbre</a>
       <a href="#crecer">Lo que me hace crecer</a>
-      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#recorrido">Un recorrido propio</a>
     </nav>
 
     <section class="lab-estacion revelar" id="yo-real" aria-labelledby="t-yo">
@@ -130,22 +130,77 @@
       </form>
     </section>
 
-    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">06</p>
-      <h2 id="t-siete">Plan de 7 días</h2>
-      <p class="lab-estacion__bajada">Una práctica por día. Queda guardado solo en este navegador.</p>
-      <div class="lab-tarjeta" data-lab-plan="humanista">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Cómo soy.</strong> Escribí cinco rasgos tuyos, sin juzgarlos.</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Los «debería».</strong> Anotá los «debería» que aparecen en tu día.</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Escuchar.</strong> Escuchá a alguien y devolvele lo que entendiste antes de opinar.</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Sin condiciones.</strong> Escribite una frase de aceptación incondicional.</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Ser auténtico.</strong> Decí algo que pensás de verdad, con cuidado, en vez de lo que se espera.</span></label></li>
-          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Un momento cumbre.</strong> Recordá y escribí una experiencia de plenitud.</span></label></li>
-          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Crecer.</strong> Hacé una cosa que te ayude a crecer.</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cinco momentos, sin fechas: mirar la distancia entre quien sos y quien creés que deberías ser, escuchar y ser escuchado, aceptarte sin condiciones, recordar tus momentos de plenitud y dar un paso hacia lo que te hace crecer. Cada uno lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="humanista" data-recorrido-titulo="Recorrido humanista">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Experimentarlo</p>
+            <h3>Yo real y yo ideal</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#yo-real">yo real y yo ideal</a>. Escribí cinco rasgos tuyos como son, sin juzgarlos, y cinco de cómo creés que deberías ser.</p>
+              <p>No intentes achicar la distancia: solo mirala. ¿De quién son los «debería»?</p>
+              <details><summary>Si se traba</summary><p>Si los rasgos reales te salen todos negativos, preguntate qué diría de vos alguien que te conoce y te quiere. Rogers decía que la imagen que tenemos de nosotros se arma con las miradas que recibimos.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-humanista-1">Cómo soy… Cómo creo que debería ser… De quién son esos «debería»…</label>
+            <textarea class="lab-texto" id="rc-humanista-1" rows="3" placeholder="Cómo soy… Cómo creo que debería ser… De quién son esos «debería»…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando ves la distancia entre los dos y de dónde vienen algunos «debería».</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Observar</p>
+            <h3>Escuchar y ser escuchado</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Practicá la <a href="#escucha">escucha empática</a> con alguien: devolvé lo que entendiste antes de opinar. Fijate también, durante un tiempo, cuándo te sentís escuchado de verdad y cuándo no.</p>
+              <details><summary>Si se traba</summary><p>Si te cuesta no aconsejar, anotá el consejo que ibas a dar y volvé a escuchar. Lo que importa es que el otro se sienta comprendido, no resuelto.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-humanista-2">Con quién practiqué, qué noté, cuándo me sentí escuchado…</label>
+            <textarea class="lab-texto" id="rc-humanista-2" rows="3" placeholder="Con quién practiqué, qué noté, cuándo me sentí escuchado…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando notaste la diferencia entre escuchar para responder y escuchar para comprender.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Hacerlo propio</p>
+            <h3>Sin condiciones</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé el ejercicio de <a href="#aceptacion">aceptación incondicional</a>. Elegí algo de vos que te cuesta aceptar y escribite una frase que lo mire sin condiciones: no porque esté bien, sino porque es parte tuya.</p>
+              <details><summary>Si se traba</summary><p>Aceptar no es resignarse ni dejar de cambiar. Rogers lo dijo así: «cuando me acepto tal como soy, entonces puedo cambiar». Si la frase no te sale, probá con «esto también soy yo».</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-humanista-3">Lo que me cuesta aceptar… Mi frase…</label>
+            <textarea class="lab-texto" id="rc-humanista-3" rows="3" placeholder="Lo que me cuesta aceptar… Mi frase…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando podés mirar esa parte con un poco menos de pelea.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Recordar</p>
+            <h3>Tus momentos cumbre</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Recordá y escribí una <a href="#cumbre">experiencia cumbre</a>: un momento de plenitud, de estar entero. Describí qué hacías, con quién, qué sentías en el cuerpo.</p>
+              <p>Preguntate qué tenía ese momento que falta hoy.</p>
+              <details><summary>Si se traba</summary><p>Si no aparece nada grande, buscá lo pequeño: una tarde, una conversación, un paisaje. Maslow encontró que las experiencias cumbre suelen ser cotidianas.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-humanista-4">El momento, qué tenía, qué falta hoy…</label>
+            <textarea class="lab-texto" id="rc-humanista-4" rows="3" placeholder="El momento, qué tenía, qué falta hoy…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando reconocés qué condiciones te ayudan a estar entero.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 5 · Experimentar</p>
+            <h3>Lo que te hace crecer</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Con lo que encontraste, elegí <a href="#crecer">una cosa que te ayude a crecer</a> y hacela. Puede ser decir algo que pensás de verdad, con cuidado, en vez de lo que se espera.</p>
+              <details><summary>Si se traba</summary><p>Si el paso te parece demasiado, recordá que para la mirada humanista el crecimiento es una tendencia natural: no se fuerza, se le hace lugar.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-humanista-5">Lo que hice, cómo fue…</label>
+            <textarea class="lab-texto" id="rc-humanista-5" rows="3" placeholder="Lo que hice, cómo fue…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> podés profundizar en los tres niveles: <a href="/laboratorio-humanista-rogers/">Rogers</a>, <a href="/laboratorio-humanista-necesidades/">necesidades</a> y <a href="/laboratorio-humanista-existencial/">existencial</a>.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 5.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
 

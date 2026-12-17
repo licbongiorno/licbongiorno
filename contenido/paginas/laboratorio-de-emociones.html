@@ -30,7 +30,7 @@
       <a href="#mapa">Mapa de emociones</a>
       <a href="#termometro">Termómetro</a>
       <a href="#diario">Diario emocional</a>
-      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#recorrido">Un recorrido propio</a>
     <a href="#mitos">Mitos y verdades</a></nav>
 
     <section class="lab-estacion revelar" id="mapa" aria-labelledby="t-mapa">
@@ -116,22 +116,75 @@
       </form>
     </section>
 
-    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">04</p>
-      <h2 id="t-siete">Plan de 7 días</h2>
-      <p class="lab-estacion__bajada">Una práctica por día. Queda guardado solo en este navegador.</p>
-      <div class="lab-tarjeta" data-lab-plan="emociones">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Tres palabras.</strong> Tres veces en el día, nombrá lo que sentís con una palabra precisa del mapa.</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. El cuerpo avisa.</strong> Notá dónde sentís cada emoción en el cuerpo.</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Termómetro.</strong> Medí la intensidad de una emoción fuerte antes de reaccionar.</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Diario.</strong> Completá una entrada del diario emocional.</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. ¿Qué pide?</strong> Ante una emoción, preguntate qué necesita y dáselo si podés.</span></label></li>
-          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Contarlo.</strong> Contale a alguien de confianza cómo te sentiste hoy.</span></label></li>
-          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Patrones.</strong> Releé lo que registraste: ¿qué se repite?</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cinco momentos, sin fechas: poner palabras, sentir en el cuerpo, medir la intensidad, escuchar qué pide y encontrar tus patrones. Cada uno lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="de-emociones" data-recorrido-titulo="Recorrido de emociones">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Experimentarlo</p>
+            <h3>Palabras precisas</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Varias veces al día, nombrá lo que sentís con una palabra precisa del <a href="#mapa">mapa de emociones</a>. Notá dónde la sentís en el cuerpo.</p>
+              <details><summary>Si se traba</summary><p>Si solo te salen «bien» o «mal», empezá por el cuerpo: tensión, calor, nudo, vacío. La palabra llega después.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-emociones-1">Emociones, dónde las siento…</label>
+            <textarea class="lab-texto" id="rc-de-emociones-1" rows="3" placeholder="Emociones, dónde las siento…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando tus palabras son más precisas que al principio.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Medir</p>
+            <h3>El termómetro</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Usá el <a href="#termometro">termómetro emocional</a> con una emoción fuerte antes de reaccionar.</p>
+              <details><summary>Si se traba</summary><p>Si en el momento te olvidás, medila después. Con la práctica se vuelve más automático.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-emociones-2">La emoción, la intensidad, qué hice…</label>
+            <textarea class="lab-texto" id="rc-de-emociones-2" rows="3" placeholder="La emoción, la intensidad, qué hice…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando pudiste medir antes de actuar.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Registrar</p>
+            <h3>El diario</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Completá entradas del <a href="#diario">diario emocional</a> durante un tiempo.</p>
+              <details><summary>Si se traba</summary><p>Si escribir es pesado, hacé entradas cortas: una línea alcanza.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-emociones-3">Mis entradas…</label>
+            <textarea class="lab-texto" id="rc-de-emociones-3" rows="3" placeholder="Mis entradas…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando tenés varias entradas.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Hacerlo propio</p>
+            <h3>Qué pide</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Ante una emoción, preguntate qué necesita y dáselo si podés. Contale a alguien de confianza cómo te sentiste.</p>
+              <details><summary>Si se traba</summary><p>Si lo que pide no se puede dar (por ejemplo, que alguien vuelva), preguntate qué necesidad hay detrás.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-emociones-4">La emoción, lo que pedía…</label>
+            <textarea class="lab-texto" id="rc-de-emociones-4" rows="3" placeholder="La emoción, lo que pedía…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando escuchaste lo que pedía una emoción.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 5 · Asimilar</p>
+            <h3>Patrones</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Releé tu diario. ¿Qué se repite? ¿Qué emociones aparecen más? ¿En qué situaciones?</p>
+              <details><summary>Si se traba</summary><p>Si aparece un patrón que te preocupa (mucha tristeza, mucho enojo), puede ser buen tema para consultar.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-emociones-5">Lo que se repite…</label>
+            <textarea class="lab-texto" id="rc-de-emociones-5" rows="3" placeholder="Lo que se repite…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> podés profundizar en <a href="/laboratorio-de-la-sabiduria-de-las-emociones/">la sabiduría de las emociones</a>.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 5.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
 

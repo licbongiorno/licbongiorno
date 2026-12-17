@@ -1,7 +1,7 @@
 <!--{
   "ruta": "/laboratorio-yo-tu/",
   "titulo": "Laboratorio Yo-Tú: Buber y la filosofía del diálogo",
-  "descripcion": "Ejercicios con Martin Buber: registrar vínculos Yo-Tú y Yo-Ello, volverte hacia alguien, confirmar, practicar la inclusión, plan de 7 días y quiz.",
+  "descripcion": "Ejercicios con Martin Buber: registrar vínculos Yo-Tú y Yo-Ello, volverte hacia alguien, confirmar, practicar la inclusión, recorrido propio y quiz.",
   "prioridad": 0.6,
   "migas": [
     ["Recursos", "/recursos/"],
@@ -11,7 +11,7 @@
   "antetitulo": "Laboratorio",
   "h1": "Laboratorio <em>Yo-Tú</em>",
   "bajada": "Martin Buber distinguió estar con alguien como persona entera (Yo-Tú) de relacionarse con él como función o cosa (Yo-Ello). Cuatro prácticas para mirar, sin juzgar, cómo estás presente en tus vínculos.",
-  "respuesta": "El laboratorio Yo-Tú ofrece ejercicios inspirados en la filosofía del diálogo de Martin Buber: un registro de un día para notar qué vínculos viviste como Yo-Tú y cuáles como Yo-Ello sin juzgarlos, una práctica de volverte hacia alguien con presencia y sin pantalla, la confirmación (decirle a alguien lo valioso de quién es, no de lo que hace), una conversación con inclusión (ver la situación desde el otro sin perder la propia), un plan de 7 días y un quiz de mitos y verdades. Es filosofía y reflexión personal, no un tratamiento.",
+  "respuesta": "El laboratorio Yo-Tú ofrece ejercicios inspirados en la filosofía del diálogo de Martin Buber: un registro de un día para notar qué vínculos viviste como Yo-Tú y cuáles como Yo-Ello sin juzgarlos, una práctica de volverte hacia alguien con presencia y sin pantalla, la confirmación (decirle a alguien lo valioso de quién es, no de lo que hace), una conversación con inclusión (ver la situación desde el otro sin perder la propia), un recorrido propio y un quiz de mitos y verdades. Es filosofía y reflexión personal, no un tratamiento.",
   "scripts": ["lab-base.js", "laboratorio-tematicos-7.js", "escenas.js"],
   "wa_tema": "el laboratorio Yo-Tú",
   "articulos": ["martin-buber", "la-empatia", "carl-rogers", "filosofia-del-dialogo", "yo-tu-y-yo-ello", "el-dialogo-buber-rogers", "confirmacion-y-psicoterapia-dialogica"]
@@ -34,7 +34,7 @@
       <a href="#volverse">Volverse hacia alguien</a>
       <a href="#confirmar">Confirmar</a>
       <a href="#inclusion">Inclusión</a>
-      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#recorrido">Un recorrido propio</a>
       <a href="#mitos">Mitos y verdades</a>
     </nav>
     <section class="lab-estacion revelar" id="registro" aria-labelledby="t-registro">
@@ -105,22 +105,75 @@
         <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
       </form>
     </section>
-    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">05</p>
-      <h2 id="t-siete">Plan de 7 días</h2>
-      <p class="lab-estacion__bajada">Una práctica por día. Marcá las que vayas haciendo; queda guardado solo en este navegador.</p>
-      <div class="lab-tarjeta" data-lab-plan="yo-tu">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Registro.</strong> Al final del día, anotá un vínculo vivido como Yo-Tú y uno como Yo-Ello, sin juzgar.</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Una pantalla menos.</strong> En una charla de hoy, dejá el teléfono fuera de la vista.</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Volverte hacia.</strong> Dedicale unos minutos de presencia entera a una persona.</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Mirar un Ello.</strong> Pensá en alguien a quien tratás como función (el que te atiende, el que te debe algo) y notá qué sabés de su vida.</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Confirmar.</strong> Decile a alguien algo valioso de quién es, no de lo que hace.</span></label></li>
-          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Inclusión.</strong> Escribí una situación pendiente desde tu lado y desde el del otro.</span></label></li>
-          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Revisar.</strong> ¿Qué momentos de encuentro aparecieron? ¿Cuál querés dejar espacio para que vuelva?</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cinco momentos, sin fechas: distinguir los dos tipos de relación, volverte hacia alguien, confirmar, incluir y revisar. Cada uno lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="yo-tu" data-recorrido-titulo="Recorrido Yo-Tú">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Experimentarlo</p>
+            <h3>Los dos tipos</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#registro">el día en dos tipos de relación</a>: al final del día, anotá un vínculo vivido como Yo-Tú y uno como Yo-Ello, sin juzgar.</p>
+              <details><summary>Si se traba</summary><p>Buber decía que vivimos inevitablemente en el Yo-Ello. No es un defecto: es la vida.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-yo-tu-1">Un Yo-Tú, un Yo-Ello…</label>
+            <textarea class="lab-texto" id="rc-yo-tu-1" rows="3" placeholder="Un Yo-Tú, un Yo-Ello…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando distinguís los dos tipos.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Volverse</p>
+            <h3>Presencia</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#volverse">volverse hacia alguien</a>. En una charla, dejá el teléfono fuera de la vista. Dedicale unos minutos de presencia entera a una persona.</p>
+              <details><summary>Si se traba</summary><p>Si te cuesta, empezá con poco tiempo.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-yo-tu-2">Con quién, cómo fue…</label>
+            <textarea class="lab-texto" id="rc-yo-tu-2" rows="3" placeholder="Con quién, cómo fue…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando tuviste un rato de presencia entera.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Hacerlo propio</p>
+            <h3>Mirar un Ello</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Pensá en alguien a quien tratás como función (el que te atiende, el que te debe algo) y notá qué sabés de su vida.</p>
+              <details><summary>Si se traba</summary><p>Si no sabés nada, es justamente lo que el ejercicio quiere mostrarte.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-yo-tu-3">A quién, qué noté…</label>
+            <textarea class="lab-texto" id="rc-yo-tu-3" rows="3" placeholder="A quién, qué noté…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando miraste a alguien de otra manera.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Confirmar</p>
+            <h3>Confirmar e incluir</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#confirmar">confirmar</a>: decile a alguien algo valioso de quién es. Después hacé <a href="#inclusion">inclusión</a> con una situación pendiente.</p>
+              <details><summary>Si se traba</summary><p>Si confirmar te da vergüenza, empezá por escrito.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-yo-tu-4">Lo que dije, la situación desde los dos lados…</label>
+            <textarea class="lab-texto" id="rc-yo-tu-4" rows="3" placeholder="Lo que dije, la situación desde los dos lados…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando probaste las dos.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 5 · Asimilar</p>
+            <h3>Encuentros</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Anotá qué momentos de encuentro aparecieron y cuál querés dejar espacio para que vuelva.</p>
+              <details><summary>Si se traba</summary><p>El encuentro no se fuerza. Se le hace lugar.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-yo-tu-5">Mis encuentros…</label>
+            <textarea class="lab-texto" id="rc-yo-tu-5" rows="3" placeholder="Mis encuentros…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> podés volver al momento 2 con otra persona.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 5.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
     <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">

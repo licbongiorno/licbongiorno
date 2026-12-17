@@ -7,7 +7,7 @@
   "antetitulo": "Psicología positiva · Nivel 3, avanzado",
   "h1": "Psicología positiva: <em>vínculos, esperanza y sentido</em>",
   "bajada": "El bienestar más duradero no se juega solo adentro de uno: se construye con otros y hacia algo que importa. Ejercicios para los vínculos, la esperanza y el sentido.",
-  "respuesta": "El nivel avanzado del laboratorio de psicología positiva propone ejercicios sobre relaciones, sentido y esperanza: la respuesta activa y constructiva a las buenas noticias (Gable, Reis, Impett y Asher, 2004), los actos de bondad concentrados en un día (Lyubomirsky, Sheldon y Schkade, 2005), la teoría de la esperanza de C. R. Snyder (2002), con metas, caminos y agencia, y el sentido como pilar del bienestar. Incluye un plan de 7 días. No reemplaza el acompañamiento profesional.",
+  "respuesta": "El nivel avanzado del laboratorio de psicología positiva propone ejercicios sobre relaciones, sentido y esperanza: la respuesta activa y constructiva a las buenas noticias (Gable, Reis, Impett y Asher, 2004), los actos de bondad concentrados en un día (Lyubomirsky, Sheldon y Schkade, 2005), la teoría de la esperanza de C. R. Snyder (2002), con metas, caminos y agencia, y el sentido como pilar del bienestar. Incluye un recorrido propio. No reemplaza el acompañamiento profesional.",
   "scripts": ["lab-base.js", "laboratorio-psicologia-positiva.js", "escenas.js"],
   "wa_tema": "el nivel avanzado de psicología positiva",
   "articulos": ["la-empatia", "la-soledad"]
@@ -31,7 +31,7 @@
       <a href="#bondad">Un día de bondad</a>
       <a href="#esperanza">La esperanza como camino</a>
       <a href="#sentido">Más allá de uno</a>
-      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#recorrido">Un recorrido propio</a>
     </nav>
 
     <section class="lab-estacion revelar" id="buenas-noticias" aria-labelledby="t-buenas-noticias">
@@ -93,22 +93,75 @@
       </form>
     </section>
 
-    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">05</p>
-      <h2 id="t-siete">Plan de 7 días</h2>
-      <p class="lab-estacion__bajada">Una práctica por día. Marcá las que vayas haciendo; queda guardado solo en este navegador.</p>
-      <div class="lab-tarjeta" data-lab-plan="pp-vinculos">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Preguntar.</strong> Cuando alguien te cuente algo bueno, hacé dos preguntas con entusiasmo.</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Notar.</strong> Observá cómo solés responder a las buenas noticias de otros.</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Día de bondad.</strong> Hacé cinco actos de bondad en el mismo día.</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Tres caminos.</strong> Completá el mapa de esperanza para una meta.</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Un vínculo.</strong> Buscá un rato de calidad con alguien que querés.</span></label></li>
-          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Pertenecer.</strong> Participá de algo colectivo: una actividad, un grupo, una ayuda.</span></label></li>
-          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Mirar la semana.</strong> ¿Qué momento te hizo sentir más conectado?</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cinco momentos, sin fechas: cómo respondés a lo bueno de otros, la bondad, la esperanza, los vínculos y la pertenencia. Cada uno lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="psicologia-positiva-vinculos-y-sentido" data-recorrido-titulo="Recorrido de vínculos y sentido">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Observar</p>
+            <h3>Cómo respondés</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Leé <a href="#buenas-noticias">responder a las buenas noticias</a>. Observá durante un tiempo cómo solés responder cuando alguien te cuenta algo bueno.</p>
+              <details><summary>Si se traba</summary><p>Si notás que respondés con poco entusiasmo, no es un defecto: muchas veces es cansancio o preocupación propia.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-psicologia-positiva-vinculos-y-sentido-1">Cómo respondo…</label>
+            <textarea class="lab-texto" id="rc-psicologia-positiva-vinculos-y-sentido-1" rows="3" placeholder="Cómo respondo…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando reconocés tu forma habitual de responder.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Experimentarlo</p>
+            <h3>Responder activamente</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Cuando alguien te cuente algo bueno, hacé dos preguntas con entusiasmo. Notá qué cambia en la conversación.</p>
+              <details><summary>Si se traba</summary><p>Si el entusiasmo no es real, no lo actúes. Hacé preguntas genuinas.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-psicologia-positiva-vinculos-y-sentido-2">Qué pregunté, qué pasó…</label>
+            <textarea class="lab-texto" id="rc-psicologia-positiva-vinculos-y-sentido-2" rows="3" placeholder="Qué pregunté, qué pasó…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando probaste responder distinto.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Bondad</p>
+            <h3>Un día de bondad</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#bondad">un día de bondad</a>: cinco actos de bondad en el mismo día.</p>
+              <details><summary>Si se traba</summary><p>Si te parece mucho, hacé uno. Lo importante es notar cómo te sentís después.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-psicologia-positiva-vinculos-y-sentido-3">Los actos, cómo me sentí…</label>
+            <textarea class="lab-texto" id="rc-psicologia-positiva-vinculos-y-sentido-3" rows="3" placeholder="Los actos, cómo me sentí…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando probaste.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Esperanza</p>
+            <h3>Tres caminos</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Completá <a href="#esperanza">el mapa de esperanza</a> para una meta: la meta, tres caminos posibles y qué te da energía para recorrerlos.</p>
+              <details><summary>Si se traba</summary><p>Si no aparecen caminos, preguntale a alguien. La esperanza también se construye con otros.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-psicologia-positiva-vinculos-y-sentido-4">La meta, los caminos…</label>
+            <textarea class="lab-texto" id="rc-psicologia-positiva-vinculos-y-sentido-4" rows="3" placeholder="La meta, los caminos…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando tenés tres caminos.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 5 · Asimilar</p>
+            <h3>Más allá de uno</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Participá de algo colectivo y leé <a href="#sentido">más allá de uno</a>. Escribí qué momento te hizo sentir más conectado.</p>
+              <details><summary>Si se traba</summary><p>Si no tenés grupos cercanos, buscá uno pequeño: una actividad barrial, un taller, una ayuda.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-psicologia-positiva-vinculos-y-sentido-5">Dónde participé, qué me conectó…</label>
+            <textarea class="lab-texto" id="rc-psicologia-positiva-vinculos-y-sentido-5" rows="3" placeholder="Dónde participé, qué me conectó…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> podés volver al momento 2 con otros vínculos.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 5.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
 

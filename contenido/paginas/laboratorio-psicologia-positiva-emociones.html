@@ -7,7 +7,7 @@
   "antetitulo": "Psicología positiva · Nivel 1, básico",
   "h1": "Psicología positiva: <em>emociones positivas</em>",
   "bajada": "La alegría, la gratitud, la calma o el interés no son un lujo: amplían la mirada y construyen recursos para los momentos difíciles. Ejercicios para cultivarlas.",
-  "respuesta": "El nivel básico del laboratorio de psicología positiva propone ejercicios sobre emociones positivas: la teoría de ampliar y construir de Barbara Fredrickson (2001), el ejercicio de tres cosas buenas y la carta de gratitud evaluados por Seligman, Steen, Park y Peterson (2005), y el saborear según Bryant y Veroff (2007). Incluye un plan de 7 días. No reemplaza el acompañamiento profesional.",
+  "respuesta": "El nivel básico del laboratorio de psicología positiva propone ejercicios sobre emociones positivas: la teoría de ampliar y construir de Barbara Fredrickson (2001), el ejercicio de tres cosas buenas y la carta de gratitud evaluados por Seligman, Steen, Park y Peterson (2005), y el saborear según Bryant y Veroff (2007). Incluye un recorrido propio. No reemplaza el acompañamiento profesional.",
   "scripts": ["lab-base.js", "laboratorio-ampliados.js", "laboratorio-psicologia-positiva.js", "escenas.js"],
   "wa_tema": "el nivel básico de psicología positiva",
   "articulos": ["la-resiliencia"]
@@ -31,7 +31,7 @@
       <a href="#saborear">Saborear</a>
       <a href="#pausa">Una pausa para saborear</a>
       <a href="#gratitud">La carta de gratitud</a>
-      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#recorrido">Un recorrido propio</a>
     <a href="#mitos">Mitos y verdades</a></nav>
 
     <section class="lab-estacion revelar" id="tres-cosas" aria-labelledby="t-tres-cosas">
@@ -111,22 +111,63 @@
       </form>
     </section>
 
-    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">05</p>
-      <h2 id="t-siete">Plan de 7 días</h2>
-      <p class="lab-estacion__bajada">Una práctica por día. Marcá las que vayas haciendo; queda guardado solo en este navegador.</p>
-      <div class="lab-tarjeta" data-lab-plan="pp-emociones">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Tres cosas buenas.</strong> Antes de dormir, con su porqué.</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Saborear el presente.</strong> Frená en un momento lindo y registralo.</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Tres cosas buenas.</strong> Otra vez, buscando cosas distintas.</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Saborear el pasado.</strong> Hacé la pausa guiada de la estación 03.</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Saborear el futuro.</strong> Planeá algo lindo para esta semana y anticipalo.</span></label></li>
-          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. La carta.</strong> Escribí la carta de gratitud.</span></label></li>
-          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Compartir.</strong> Contale a alguien algo bueno de la semana.</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cuatro momentos, sin fechas: notar lo bueno, saborearlo en el presente, el pasado y el futuro, agradecer y compartir. No se trata de pensar en positivo ni de tapar lo difícil, sino de entrenar la atención para que lo bueno también se registre. Cada momento lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="psicologia-positiva-emociones" data-recorrido-titulo="Recorrido de emociones positivas">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Experimentarlo</p>
+            <h3>Tres cosas buenas</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#tres-cosas">tres cosas buenas</a> durante varias noches, con su porqué. Buscá cosas distintas cada vez.</p>
+              <details><summary>Si se traba</summary><p>Si en un día difícil no encontrás nada, no mientas. Escribí algo mínimo y verdadero: un café, una llamada. Si los días buenos no aparecen nunca, puede ser algo más que merece atención.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-psicologia-positiva-emociones-1">Mis tres cosas, con su porqué…</label>
+            <textarea class="lab-texto" id="rc-psicologia-positiva-emociones-1" rows="3" placeholder="Mis tres cosas, con su porqué…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando notás que empezás a registrar cosas buenas durante el día, no solo a la noche.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Saborear</p>
+            <h3>Presente, pasado y futuro</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Leé <a href="#saborear">saborear</a>. Frená en un momento lindo y registralo con todos los sentidos. Hacé <a href="#pausa">la pausa para saborear</a> con un recuerdo. Planeá algo lindo y anticipalo.</p>
+              <details><summary>Si se traba</summary><p>Si saborear te da culpa o miedo («si disfruto, algo malo va a pasar»), anotalo. Es un miedo común y vale la pena mirarlo.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-psicologia-positiva-emociones-2">Lo que saboreé…</label>
+            <textarea class="lab-texto" id="rc-psicologia-positiva-emociones-2" rows="3" placeholder="Lo que saboreé…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando probaste saborear en los tres tiempos.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Hacerlo propio</p>
+            <h3>Gratitud</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Escribí <a href="#gratitud">la carta de gratitud</a> a alguien que te hizo un bien. Si podés, leésela.</p>
+              <details><summary>Si se traba</summary><p>Si la persona ya no está, escribila igual. Si leerla te da mucha vergüenza, mandala.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-psicologia-positiva-emociones-3">Mi carta…</label>
+            <textarea class="lab-texto" id="rc-psicologia-positiva-emociones-3" rows="3" placeholder="Mi carta…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando la escribiste.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Compartir</p>
+            <h3>Contar lo bueno</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Contale a alguien algo bueno que te pasó. Releé tus notas y fijate qué tipo de cosas te hacen bien.</p>
+              <details><summary>Si se traba</summary><p>Si contar lo bueno te parece presumir, recordá que compartir alegrías también construye vínculos.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-psicologia-positiva-emociones-4">Lo que compartí, lo que me hace bien…</label>
+            <textarea class="lab-texto" id="rc-psicologia-positiva-emociones-4" rows="3" placeholder="Lo que compartí, lo que me hace bien…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> podés seguir con <a href="/laboratorio-psicologia-positiva-fortalezas/">fortalezas</a> y <a href="/laboratorio-psicologia-positiva-vinculos-y-sentido/">vínculos y sentido</a>.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 4.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
 

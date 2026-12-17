@@ -7,7 +7,7 @@
   "antetitulo": "Laboratorio",
   "h1": "Laboratorio de la <em>sabiduría de las emociones</em>",
   "bajada": "El miedo, el enojo, la culpa, la envidia y la vergüenza no son fallas a eliminar: son señales. Ejercicios para aprender a leerlas y a resolver lo que indican.",
-  "respuesta": "El laboratorio de la sabiduría de las emociones propone ejercicios inspirados en el libro La sabiduría de las emociones (2000) del médico psicoterapeuta argentino Norberto Levy, para quien las emociones consideradas conflictivas son señales que indican un problema a resolver: el miedo, una desproporción entre la amenaza y los recursos; el enojo, un deseo frustrado por un obstáculo; la culpa, la transgresión de una norma propia. Incluye una balanza del miedo, ejercicios para el enojo, la culpa, la envidia y la vergüenza, un quiz para leer el tablero emocional y un plan de 7 días. No reemplaza el acompañamiento profesional.",
+  "respuesta": "El laboratorio de la sabiduría de las emociones propone ejercicios inspirados en el libro La sabiduría de las emociones (2000) del médico psicoterapeuta argentino Norberto Levy, para quien las emociones consideradas conflictivas son señales que indican un problema a resolver: el miedo, una desproporción entre la amenaza y los recursos; el enojo, un deseo frustrado por un obstáculo; la culpa, la transgresión de una norma propia. Incluye una balanza del miedo, ejercicios para el enojo, la culpa, la envidia y la vergüenza, un quiz para leer el tablero emocional y un recorrido propio. No reemplaza el acompañamiento profesional.",
   "scripts": ["lab-base.js", "laboratorio-sabiduria-emociones.js", "escenas.js"],
   "wa_tema": "el laboratorio de la sabiduría de las emociones",
   "articulos": ["la-culpa", "el-enojo", "inteligencia-emocional"]
@@ -34,7 +34,7 @@
       <a href="#envidia">Lo que dice la envidia</a>
       <a href="#verguenza">La vergüenza y la mirada</a>
       <a href="#leer">Leer el tablero</a>
-      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#recorrido">Un recorrido propio</a>
     </nav>
 
     <section class="lab-estacion revelar" id="tablero" aria-labelledby="t-tablero">
@@ -161,22 +161,75 @@
       </div>
     </section>
 
-    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">08</p>
-      <h2 id="t-siete">Plan de 7 días</h2>
-      <p class="lab-estacion__bajada">Una práctica por día. Marcá las que vayas haciendo; queda guardado solo en este navegador.</p>
-      <div class="lab-tarjeta" data-lab-plan="sabiduria-emociones">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. El tablero.</strong> Anotá qué luces se encendieron hoy y en qué momento.</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Miedo.</strong> Ante un miedo, preguntate qué recurso te falta y sumá uno.</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Enojo.</strong> Ante un enojo, nombrá el deseo y el obstáculo antes de actuar.</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Culpa.</strong> Revisá una culpa: ¿la norma es justa? ¿Toca reparar o revisar?</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Envidia.</strong> Escuchá una envidia y descubrí qué deseo trae.</span></label></li>
-          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Vergüenza.</strong> Mirá algo que te avergüenza con los ojos de alguien que te quiere.</span></label></li>
-          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Agradecer una señal.</strong> Elegí una emoción difícil de la semana y anotá qué te enseñó.</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cinco momentos, sin fechas: leer tu tablero, escuchar una emoción difícil, descubrir qué te dice y agradecerle. Cada uno lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="de-la-sabiduria-de-las-emociones" data-recorrido-titulo="Recorrido de la sabiduría de las emociones">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Experimentarlo</p>
+            <h3>El tablero</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Usá <a href="#tablero">el tablero de las emociones</a> durante un tiempo: anotá qué luces se encendieron y en qué momento.</p>
+              <details><summary>Si se traba</summary><p>Si no reconocés ninguna, empezá por el cuerpo: qué sentís y dónde.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-la-sabiduria-de-las-emociones-1">Las luces que se encendieron…</label>
+            <textarea class="lab-texto" id="rc-de-la-sabiduria-de-las-emociones-1" rows="3" placeholder="Las luces que se encendieron…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando reconocés tus luces más frecuentes.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Elegir</p>
+            <h3>La emoción que más aparece</h3>
+            <div class="lab-fase__cuerpo">
+              <p>De todas, elegí la emoción difícil que más aparece: <a href="#miedo">miedo</a>, <a href="#enojo">enojo</a>, <a href="#culpa">culpa</a>, <a href="#envidia">envidia</a> o <a href="#verguenza">vergüenza</a>.</p>
+              <details><summary>Si se traba</summary><p>Si te cuesta elegir, quedate con la que menos te gusta sentir.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-la-sabiduria-de-las-emociones-2">La emoción elegida…</label>
+            <textarea class="lab-texto" id="rc-de-la-sabiduria-de-las-emociones-2" rows="3" placeholder="La emoción elegida…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando elegiste una.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Hacerlo propio</p>
+            <h3>Qué dice</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé su ejercicio. El miedo pregunta qué recurso falta; el enojo, qué deseo y qué obstáculo; la culpa, si la norma es justa; la envidia, qué deseo trae; la vergüenza, cómo te mira alguien que te quiere.</p>
+              <details><summary>Si se traba</summary><p>Si la emoción es muy intensa, frená. Escucharla no significa quedarse en ella.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-la-sabiduria-de-las-emociones-3">Lo que me dice…</label>
+            <textarea class="lab-texto" id="rc-de-la-sabiduria-de-las-emociones-3" rows="3" placeholder="Lo que me dice…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando entendiste qué te dice.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Experimentar</p>
+            <h3>Actuar desde lo que dice</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé algo coherente con lo que dijo la emoción: sumar un recurso, pedir, reparar, revisar una norma, ir hacia un deseo.</p>
+              <details><summary>Si se traba</summary><p>Si no podés actuar, anotá qué te frena.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-la-sabiduria-de-las-emociones-4">Lo que hice…</label>
+            <textarea class="lab-texto" id="rc-de-la-sabiduria-de-las-emociones-4" rows="3" placeholder="Lo que hice…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando actuaste o sabés qué te frena.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 5 · Asimilar</p>
+            <h3>Agradecer una señal</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#leer">leer el tablero</a> con todo lo que registraste. Elegí una emoción difícil y anotá qué te enseñó.</p>
+              <details><summary>Si se traba</summary><p>Agradecer no es que te guste. Es reconocer que te dio información.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-la-sabiduria-de-las-emociones-5">Lo que me enseñó…</label>
+            <textarea class="lab-texto" id="rc-de-la-sabiduria-de-las-emociones-5" rows="3" placeholder="Lo que me enseñó…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> podés volver al momento 2 con otra emoción.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 5.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
 

@@ -7,7 +7,7 @@
   "antetitulo": "Logoterapia · Nivel 1, básico",
   "h1": "Logoterapia: <em>la voluntad de sentido</em>",
   "bajada": "Para Frankl, lo que más mueve a una persona no es el placer ni el poder, sino encontrar un sentido. Ejercicios para reconocer el vacío y las capacidades que permiten salir de él.",
-  "respuesta": "El nivel básico de logoterapia propone ejercicios basados en Viktor Frankl: la voluntad de sentido como motivación central del ser humano, el vacío existencial y sus formas (el aburrimiento, el conformismo, el totalitarismo), y las dos capacidades específicamente humanas que Frankl describió: el autodistanciamiento (tomar distancia de uno mismo, incluso con humor) y la autotrascendencia (orientarse hacia algo o alguien más allá de uno). Incluye un plan de 7 días. No reemplaza una terapia.",
+  "respuesta": "El nivel básico de logoterapia propone ejercicios basados en Viktor Frankl: la voluntad de sentido como motivación central del ser humano, el vacío existencial y sus formas (el aburrimiento, el conformismo, el totalitarismo), y las dos capacidades específicamente humanas que Frankl describió: el autodistanciamiento (tomar distancia de uno mismo, incluso con humor) y la autotrascendencia (orientarse hacia algo o alguien más allá de uno). Incluye un recorrido propio. No reemplaza una terapia.",
   "scripts": ["lab-base.js", "laboratorio-logoterapia-niveles.js", "escenas.js"],
   "wa_tema": "el nivel básico de logoterapia",
   "articulos": ["logoterapia-y-sentido"]
@@ -31,7 +31,7 @@
       <a href="#senales">¿Hay vacío en mi vida?</a>
       <a href="#distancia">Autodistanciamiento</a>
       <a href="#trascender">Autotrascendencia</a>
-      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#recorrido">Un recorrido propio</a>
     </nav>
 
     <section class="lab-estacion revelar" id="vacio" aria-labelledby="t-vacio">
@@ -99,22 +99,75 @@
       </form>
     </section>
 
-    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">05</p>
-      <h2 id="t-siete">Plan de 7 días</h2>
-      <p class="lab-estacion__bajada">Una práctica por día. Marcá las que vayas haciendo; queda guardado solo en este navegador.</p>
-      <div class="lab-tarjeta" data-lab-plan="logo-voluntad">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Notar el vacío.</strong> Registrá cuándo aparece el aburrimiento o el «¿para qué?».</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Lo que yo quiero.</strong> Hacé algo porque lo elegís, no porque se espera.</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Distancia.</strong> Observá un estado de ánimo como testigo.</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Humor.</strong> Encontrale algo gracioso a una preocupación tuya.</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Alguien.</strong> Hacé algo por alguien que te necesita.</span></label></li>
-          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Una tarea.</strong> Entregate a una tarea hasta olvidarte de vos.</span></label></li>
-          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. El para qué.</strong> Escribí para qué te levantás a la mañana, hoy.</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cinco momentos, sin fechas: notar el vacío, tomar distancia de tus estados de ánimo, salir de vos hacia algo o alguien y preguntarte para qué. Cada uno lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="logoterapia-voluntad-de-sentido" data-recorrido-titulo="Recorrido de la voluntad de sentido">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Experimentarlo</p>
+            <h3>El vacío</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Leé <a href="#vacio">el vacío existencial</a> y hacé <a href="#senales">¿hay vacío en mi vida?</a>. Durante un tiempo, registrá cuándo aparece el aburrimiento o el «¿para qué?».</p>
+              <details><summary>Si se traba</summary><p>Si el vacío es muy profundo o se acompaña de desesperanza, no lo trabajes solo. Buscá ayuda.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-logoterapia-voluntad-de-sentido-1">Cuándo aparece el vacío, qué estaba haciendo…</label>
+            <textarea class="lab-texto" id="rc-logoterapia-voluntad-de-sentido-1" rows="3" placeholder="Cuándo aparece el vacío, qué estaba haciendo…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando reconocés cuándo aparece.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Distanciarse</p>
+            <h3>Autodistanciamiento</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#distancia">autodistanciamiento</a>: observá un estado de ánimo como testigo. Encontrale algo gracioso a una preocupación tuya.</p>
+              <details><summary>Si se traba</summary><p>Frankl decía que el humor es una de las armas del alma. Si no te sale, no te fuerces: probá describir la preocupación como lo haría alguien que la mira de afuera.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-logoterapia-voluntad-de-sentido-2">El estado de ánimo, cómo se ve desde afuera…</label>
+            <textarea class="lab-texto" id="rc-logoterapia-voluntad-de-sentido-2" rows="3" placeholder="El estado de ánimo, cómo se ve desde afuera…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando pudiste ver un estado de ánimo sin ser él.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Hacerlo propio</p>
+            <h3>Lo que yo quiero</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé algo porque lo elegís, no porque se espera. Anotá qué cambió.</p>
+              <details><summary>Si se traba</summary><p>Si no sabés qué querés, preguntate qué harías si nadie te mirara.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-logoterapia-voluntad-de-sentido-3">Lo que elegí, cómo fue…</label>
+            <textarea class="lab-texto" id="rc-logoterapia-voluntad-de-sentido-3" rows="3" placeholder="Lo que elegí, cómo fue…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando hiciste algo elegido.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Trascender</p>
+            <h3>Hacia algo o alguien</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#trascender">autotrascendencia</a>. Hacé algo por alguien que te necesita o entregate a una tarea hasta olvidarte de vos.</p>
+              <details><summary>Si se traba</summary><p>Frankl decía que el sentido aparece cuando nos olvidamos de nosotros. Si la entrega no llega, elegí una tarea más concreta.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-logoterapia-voluntad-de-sentido-4">Por quién o por qué, cómo fue…</label>
+            <textarea class="lab-texto" id="rc-logoterapia-voluntad-de-sentido-4" rows="3" placeholder="Por quién o por qué, cómo fue…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando sentiste un rato de entrega.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 5 · Asimilar</p>
+            <h3>El para qué</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Escribí para qué te levantás a la mañana, hoy. No tiene que ser grande ni definitivo.</p>
+              <details><summary>Si se traba</summary><p>Si la respuesta es «no sé», está bien. El sentido no se encuentra de una vez: se responde cada día.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-logoterapia-voluntad-de-sentido-5">Mi para qué, hoy…</label>
+            <textarea class="lab-texto" id="rc-logoterapia-voluntad-de-sentido-5" rows="3" placeholder="Mi para qué, hoy…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> podés seguir con las <a href="/laboratorio-logoterapia-tecnicas/">técnicas</a> y el <a href="/laboratorio-logoterapia-optimismo-tragico/">optimismo trágico</a>.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 5.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
 
