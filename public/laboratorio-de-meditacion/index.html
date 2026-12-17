@@ -287,22 +287,75 @@
       </form>
     </section>
 
-    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">11</p>
-      <h2 id="t-siete">Plan de 7 días</h2>
-      <p class="lab-estacion__bajada">Una práctica distinta por día, de cinco a diez minutos. Queda guardado solo en este navegador.</p>
-      <div class="lab-tarjeta" data-lab-plan="meditacion">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Respiración,</strong> contando del uno al diez.</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Caminar</strong> despacio durante cinco minutos.</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Relajación progresiva</strong> antes de dormir.</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Anotar</strong> lo que aparece durante cinco minutos.</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Metta</strong> para vos y alguien querido.</span></label></li>
-          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Solo sentarse</strong> cinco minutos con el temporizador.</span></label></li>
-          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. El mandala</strong> y una nota en el registro.</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cinco momentos, sin fechas: probar varias formas, elegir una, sostenerla, atravesar las dificultades y registrar tu práctica. No hay una meditación correcta: hay la que podés sostener. Cada momento lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="de-meditacion" data-recorrido-titulo="Recorrido de meditación">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Explorar</p>
+            <h3>Probar</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Probá varias: <a href="#respiracion">la respiración</a>, <a href="#caminar">caminando</a>, <a href="#metta">metta</a>, <a href="#hojas">hojas en un río</a>, <a href="#relajacion">relajación</a>, <a href="#mandala">mandala</a>. Usá el <a href="#sesion">temporizador</a>.</p>
+              <details><summary>Si se traba</summary><p>Si una te angustia, dejala. Si estuviste atravesando un trauma, algunas formas pueden ser intensas.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-meditacion-1">Las que probé, cómo me fue…</label>
+            <textarea class="lab-texto" id="rc-de-meditacion-1" rows="3" placeholder="Las que probé, cómo me fue…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando probaste varias.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Elegir</p>
+            <h3>Una forma</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Elegí la que mejor te sentó y empezá con pocos minutos.</p>
+              <details><summary>Si se traba</summary><p>Si dudás, elegí la más simple.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-meditacion-2">La que elegí…</label>
+            <textarea class="lab-texto" id="rc-de-meditacion-2" rows="3" placeholder="La que elegí…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando elegiste.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Sostener</p>
+            <h3>Practicar</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Sostené la práctica un tiempo y anotala en el <a href="#registro">registro</a>.</p>
+              <details><summary>Si se traba</summary><p>Si un día no podés, no empezás de cero.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-meditacion-3">Mi registro…</label>
+            <textarea class="lab-texto" id="rc-de-meditacion-3" rows="3" placeholder="Mi registro…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando tenés varias sesiones.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Atravesar</p>
+            <h3>Las dificultades</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Cuando aparezcan dificultades (sueño, inquietud, aburrimiento), probá <a href="#anotar">anotar</a> o <a href="#palabra">una palabra que calma</a>. Probá también <a href="#zazen">solo sentarse</a>.</p>
+              <details><summary>Si se traba</summary><p>Las dificultades son parte de la práctica.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-meditacion-4">La dificultad, qué hice…</label>
+            <textarea class="lab-texto" id="rc-de-meditacion-4" rows="3" placeholder="La dificultad, qué hice…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando atravesaste alguna.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 5 · Asimilar</p>
+            <h3>Qué cambió</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Mirá tu registro y anotá qué cambió.</p>
+              <details><summary>Si se traba</summary><p>Si no cambió nada, está bien. La meditación no siempre muestra efectos rápido.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-meditacion-5">Lo que cambió…</label>
+            <textarea class="lab-texto" id="rc-de-meditacion-5" rows="3" placeholder="Lo que cambió…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> podés volver al momento 1 para probar otra forma.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 5.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
 

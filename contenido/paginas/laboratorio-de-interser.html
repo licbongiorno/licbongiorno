@@ -1,7 +1,7 @@
 <!--{
   "ruta": "/laboratorio-de-interser/",
   "titulo": "Laboratorio de interser: mirar lo que sostiene lo cotidiano",
-  "descripcion": "Ejercicios inspirados en Thich Nhat Hanh: caminar consciente, el interser de un objeto cotidiano, respirar con gathas y un plan de 7 días.",
+  "descripcion": "Ejercicios inspirados en Thich Nhat Hanh: caminar consciente, el interser de un objeto cotidiano, respirar con gathas y un recorrido propio.",
   "prioridad": 0.6,
   "migas": [
     [
@@ -20,7 +20,7 @@
   "antetitulo": "Laboratorio",
   "h1": "Laboratorio de <em>interser</em>",
   "bajada": "El monje vietnamita Thich Nhat Hanh llamó interser a la idea de que nada existe por sí solo. Ejercicios para llevarla a lo pequeño: caminar sin apuro, mirar una taza hasta ver el mundo que la hizo posible y respirar con versos breves. Con sus límites a la vista.",
-  "respuesta": "El laboratorio de interser ofrece ejercicios inspirados en Thich Nhat Hanh: una caminata consciente guiada, un registro para rastrear todo lo que hace posible un objeto cotidiano, una respiración guiada con versos breves (gathas), una estación sobre qué respaldo tiene la atención plena, un plan de 7 días y un quiz de mitos y verdades. El interser y el caminar consciente pertenecen a una tradición budista viva; la investigación sobre mindfulness es seria pero con matices, y ninguno de estos ejercicios reemplaza un tratamiento.",
+  "respuesta": "El laboratorio de interser ofrece ejercicios inspirados en Thich Nhat Hanh: una caminata consciente guiada, un registro para rastrear todo lo que hace posible un objeto cotidiano, una respiración guiada con versos breves (gathas), una estación sobre qué respaldo tiene la atención plena, un recorrido propio y un quiz de mitos y verdades. El interser y el caminar consciente pertenecen a una tradición budista viva; la investigación sobre mindfulness es seria pero con matices, y ninguno de estos ejercicios reemplaza un tratamiento.",
   "scripts": [
     "lab-base.js",
     "laboratorio-tematicos-7.js",
@@ -54,7 +54,7 @@
       <a href="#gathas">Respirar con gathas</a>
       <a href="#respaldo">Qué respaldo tiene</a>
       <a href="#integrar">Integrar lo practicado</a>
-      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#recorrido">Un recorrido propio</a>
       <a href="#mitos">Mitos y verdades</a>
     </nav>
     <section class="lab-estacion revelar" id="caminar" aria-labelledby="t-caminar">
@@ -144,7 +144,7 @@
     <section class="lab-estacion revelar" id="integrar" aria-labelledby="t-integrar">
       <p class="lab-estacion__num">05</p>
       <h2 id="t-integrar">Integrar lo practicado</h2>
-      <p class="lab-estacion__bajada">Antes del plan de 7 días, juntá lo que fuiste notando.</p>
+      <p class="lab-estacion__bajada">Antes del recorrido propio, juntá lo que fuiste notando.</p>
       <form class="lab-tarjeta lab-armador" data-lab-form="interser-integrar" data-lab-form-titulo="Lo que integro sobre el interser" novalidate>
         <div class="lab-paso"><label class="lab-paso__titulo" for="int-integrar-1">Lo que más me llamó la atención al caminar o al mirar el objeto</label><textarea class="lab-texto" id="int-integrar-1" rows="2"></textarea></div>
         <div class="lab-paso"><label class="lab-paso__titulo" for="int-integrar-2">Algo de mi vida diaria que ahora veo menos «mío» y más «de todos»</label><textarea class="lab-texto" id="int-integrar-2" rows="2"></textarea></div>
@@ -155,22 +155,62 @@
         <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
       </form>
     </section>
-    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">06</p>
-      <h2 id="t-siete">Plan de 7 días</h2>
-      <p class="lab-estacion__bajada">Una práctica por día, de pocos minutos. Marcá las que vayas haciendo; queda guardado solo en este navegador.</p>
-      <div class="lab-tarjeta" data-lab-plan="interser">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Tres respiraciones.</strong> Antes de levantarte, respirá tres veces notando que inhalás y que exhalás.</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Caminar cinco minutos.</strong> Caminá despacio un tramo corto, con la atención en los pies.</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Un objeto.</strong> Elegí uno y anotá cinco cosas o personas que hicieron posible que esté en tus manos.</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Una comida sin pantalla.</strong> Comé unos bocados despacio, notando el sabor y de dónde viene lo que comés.</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Un gatha.</strong> Elegí un verso breve y decilo con un gesto cotidiano, como lavarte las manos.</span></label></li>
-          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Escuchar.</strong> En una conversación, escuchá un rato sin preparar tu respuesta.</span></label></li>
-          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Agradecer.</strong> Agradecé a alguien o a algo que sostiene tu día sin que lo notes, y decidí qué práctica sigue.</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cuatro momentos, sin fechas: caminar consciente, mirar un objeto y todo lo que lo hizo posible, respirar con gathas e integrar. Cada momento lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="de-interser" data-recorrido-titulo="Recorrido de interser">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Experimentarlo</p>
+            <h3>Caminar</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Practicá <a href="#caminar">caminar consciente</a> en distintos lugares.</p>
+              <details><summary>Si se traba</summary><p>Si te aburre, caminá más lento.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-interser-1">Cómo fue…</label>
+            <textarea class="lab-texto" id="rc-de-interser-1" rows="3" placeholder="Cómo fue…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando lo practicaste.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Contemplar</p>
+            <h3>Un objeto</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#objeto">un objeto y todo lo que lo hizo posible</a>.</p>
+              <details><summary>Si se traba</summary><p>Empezá por algo simple: una taza, una fruta.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-interser-2">El objeto, lo que vi…</label>
+            <textarea class="lab-texto" id="rc-de-interser-2" rows="3" placeholder="El objeto, lo que vi…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando lo hiciste.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Practicar</p>
+            <h3>Gathas</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Practicá <a href="#gathas">respirar con gathas</a> en actividades cotidianas.</p>
+              <details><summary>Si se traba</summary><p>Si te olvidás, ponete un recordatorio.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-interser-3">Mis gathas…</label>
+            <textarea class="lab-texto" id="rc-de-interser-3" rows="3" placeholder="Mis gathas…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando las usaste.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Asimilar</p>
+            <h3>Integrar</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#integrar">integrar lo practicado</a>. Si te interesa, leé <a href="#respaldo">qué respaldo tiene</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-interser-4">Lo que me llevo…</label>
+            <textarea class="lab-texto" id="rc-de-interser-4" rows="3" placeholder="Lo que me llevo…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> podés volver al momento 2 con otro objeto.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 4.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
     <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">

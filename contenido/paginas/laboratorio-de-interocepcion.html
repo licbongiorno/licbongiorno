@@ -1,7 +1,7 @@
 <!--{
   "ruta": "/laboratorio-de-interocepcion/",
   "titulo": "Laboratorio de interocepción: escuchar el cuerpo por dentro",
-  "descripcion": "Ejercicios sobre interocepción: qué es, un escaneo corporal guiado, contar latidos sin tomarse el pulso, un registro de señales y emociones y un plan de 7 días.",
+  "descripcion": "Ejercicios sobre interocepción: qué es, un escaneo corporal guiado, contar latidos sin tomarse el pulso, un registro de señales y emociones y un recorrido.",
   "prioridad": 0.6,
   "migas": [
     [
@@ -20,7 +20,7 @@
   "antetitulo": "Laboratorio",
   "h1": "Laboratorio de <em>interocepción</em>",
   "bajada": "La interocepción es la percepción de las señales que vienen del interior del cuerpo: el latido, la respiración, el hambre, la tensión. Ejercicios para notarlas con curiosidad, ver cómo se mezclan con lo que sentís y llevar un registro, sin pretender medirte.",
-  "respuesta": "El laboratorio de interocepción propone una estación explicativa (qué es, la ínsula, Craig 2009 y el marco de Lisa Feldman Barrett), un escaneo corporal guiado, una versión casera de la tarea de conteo de latidos de Schandry (1981) con sus límites como medida, un registro de señales corporales y emociones, un quiz de mitos y verdades y un plan de 7 días. Son ejercicios de atención y reflexión, no una prueba ni un tratamiento, y no reemplazan una consulta.",
+  "respuesta": "El laboratorio de interocepción propone una estación explicativa (qué es, la ínsula, Craig 2009 y el marco de Lisa Feldman Barrett), un escaneo corporal guiado, una versión casera de la tarea de conteo de latidos de Schandry (1981) con sus límites como medida, un registro de señales corporales y emociones, un quiz de mitos y verdades y un recorrido propio. Son ejercicios de atención y reflexión, no una prueba ni un tratamiento, y no reemplazan una consulta.",
   "scripts": [
     "lab-base.js",
     "laboratorio-tematicos-7.js",
@@ -52,7 +52,7 @@
       <a href="#latidos">Contar latidos</a>
       <a href="#registro">Registro de señales y emociones</a>
       <a href="#mitos">Mitos y verdades</a>
-      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#recorrido">Un recorrido propio</a>
     </nav>
     <section class="lab-estacion revelar" id="que-es" aria-labelledby="t-que-es">
       <p class="lab-estacion__num">01</p>
@@ -150,22 +150,61 @@
         <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
       </div>
     </section>
-    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">06</p>
-      <h2 id="t-siete">Plan de 7 días</h2>
-      <p class="lab-estacion__bajada">Una práctica corta por día. Marcá las que vayas haciendo; queda guardado solo en este navegador. Si algún día no podés, seguí con el siguiente.</p>
-      <div class="lab-tarjeta" data-lab-plan="interocepcion">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Tres respiraciones.</strong> Tres veces en el día, notá cómo respirás sin cambiar nada. Anotá una palabra por cada vez.</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Escaneo corporal.</strong> Hacé el escaneo guiado, versión corta de cinco minutos si querés.</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Hambre y sed.</strong> Antes de comer o de tomar algo, preguntate cómo está tu cuerpo: ¿hambre, sed, aburrimiento, cansancio? Solo observá.</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Contar latidos.</strong> Probá la tarea de conteo una vez, sin puntaje. Anotá cómo te sentiste haciéndola.</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Registro.</strong> Completá el registro de señales y emociones dos veces: a la mañana y a la tarde.</span></label></li>
-          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Un cuerpo en movimiento.</strong> Caminá diez minutos notando los pies, la respiración y los brazos. Sin auriculares si se puede.</span></label></li>
-          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Mirar la semana.</strong> Releé tus registros. ¿Qué señales se repiten? ¿Qué te sorprendió? Elegí una práctica para sostener.</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cuatro momentos, sin fechas: entender qué es, escanear el cuerpo, contar latidos y registrar señales y emociones. Cada momento lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="de-interocepcion" data-recorrido-titulo="Recorrido de interocepción">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Comprender</p>
+            <h3>Qué es</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Leé <a href="#que-es">qué es la interocepción</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-interocepcion-1">Lo que entendí…</label>
+            <textarea class="lab-texto" id="rc-de-interocepcion-1" rows="3" placeholder="Lo que entendí…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando lo entendés.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Experimentarlo</p>
+            <h3>Escanear</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#escaneo">el escaneo corporal</a>.</p>
+              <details><summary>Si se traba</summary><p>Si notar el cuerpo te angustia, hacelo más corto.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-interocepcion-2">Lo que noté…</label>
+            <textarea class="lab-texto" id="rc-de-interocepcion-2" rows="3" placeholder="Lo que noté…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando lo hiciste.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Practicar</p>
+            <h3>Latidos</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#latidos">contar latidos</a>.</p>
+              <details><summary>Si se traba</summary><p>No importa si no los sentís.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-interocepcion-3">Cómo fue…</label>
+            <textarea class="lab-texto" id="rc-de-interocepcion-3" rows="3" placeholder="Cómo fue…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando lo probaste.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Hacerlo propio</p>
+            <h3>Señales y emociones</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Completá <a href="#registro">el registro de señales corporales y emociones</a> durante un tiempo.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-interocepcion-4">Mis registros…</label>
+            <textarea class="lab-texto" id="rc-de-interocepcion-4" rows="3" placeholder="Mis registros…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> podés seguir registrando.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 4.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
     <aside class="lab-cuidado revelar" aria-label="Un cuidado">

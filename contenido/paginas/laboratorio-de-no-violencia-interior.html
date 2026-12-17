@@ -7,7 +7,7 @@
   "antetitulo": "Laboratorio",
   "h1": "Laboratorio de <em>no violencia hacia uno mismo</em>",
   "bajada": "Ejercicios para notar cómo te hablás cuando te equivocás, de dónde aprendiste ese tono y cómo empezar a tratarte con firmeza y sin castigo.",
-  "respuesta": "El laboratorio de no violencia hacia uno mismo propone ejercicios basados en el psicoanálisis y en la terapia dialéctico-conductual: distinguir la autocrítica que ayuda de la autoagresión, rastrear el origen de la voz crítica (el superyó de Freud y la identificación con el agresor de Ferenczi), reconocer las formas no verbales de dañarse, registrar las propias frases, hacer una pausa cuando aparece la voz y practicar un trato validante y firme, al estilo de Marsha Linehan. Incluye un plan de 7 días. No reemplaza el acompañamiento profesional.",
+  "respuesta": "El laboratorio de no violencia hacia uno mismo propone ejercicios basados en el psicoanálisis y en la terapia dialéctico-conductual: distinguir la autocrítica que ayuda de la autoagresión, rastrear el origen de la voz crítica (el superyó de Freud y la identificación con el agresor de Ferenczi), reconocer las formas no verbales de dañarse, registrar las propias frases, hacer una pausa cuando aparece la voz y practicar un trato validante y firme, al estilo de Marsha Linehan. Incluye un recorrido propio. No reemplaza el acompañamiento profesional.",
   "scripts": ["lab-base.js", "laboratorio-no-violencia.js", "escenas.js"],
   "wa_tema": "el laboratorio de no violencia hacia uno mismo",
   "articulos": ["la-culpa", "la-resiliencia"]
@@ -34,7 +34,7 @@
       <a href="#registro">Mi registro</a>
       <a href="#pausa">Una pausa ante la voz</a>
       <a href="#reemplazo">Trato firme y respetuoso</a>
-      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#recorrido">Un recorrido propio</a>
     </nav>
 
     <section class="lab-estacion revelar" id="distinguir" aria-labelledby="t-distinguir">
@@ -149,22 +149,72 @@
       </div>
     </section>
 
-    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">07</p>
-      <h2 id="t-siete">Plan de 7 días</h2>
-      <p class="lab-estacion__bajada">Una práctica por día, en tu vida real. Marcá las que vayas haciendo; queda guardado solo en este navegador.</p>
-      <div class="lab-tarjeta" data-lab-plan="no-violencia-interior">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Escuchar la voz.</strong> Anotá, sin corregir, tres frases que te dijiste hoy.</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. ¿De quién es?</strong> Elegí una de esas frases y preguntate a quién te recuerda.</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Ponerle nombre.</strong> Cada vez que aparezca, nombrala: «ahí está la exigente».</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Un cuidado sin merecerlo.</strong> Hacé algo bueno por tu cuerpo sin haberlo «ganado».</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. La pausa.</strong> Usá la pausa de cinco pasos al menos una vez.</span></label></li>
-          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Reparar sin castigo.</strong> Ante un error, decí qué vas a hacer distinto, sin insulto agregado.</span></label></li>
-          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Mirar la semana.</strong> Releé tu registro: ¿cambió algo en el tono, aunque sea un poco?</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cinco momentos, sin fechas: distinguir autocrítica de autoagresión, ver de dónde viene la voz, registrar, hacer una pausa y practicar otro trato. Cada momento lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="de-no-violencia-interior" data-recorrido-titulo="Recorrido de no violencia interior">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Distinguir</p>
+            <h3>Ayuda o agresión</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#distinguir">¿autocrítica que ayuda o autoagresión?</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-no-violencia-interior-1">Lo que noté…</label>
+            <textarea class="lab-texto" id="rc-de-no-violencia-interior-1" rows="3" placeholder="Lo que noté…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando distinguís.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Comprender</p>
+            <h3>De dónde viene</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#origen">de dónde viene la voz</a> y leé <a href="#formas">las formas sin palabras</a>.</p>
+              <details><summary>Si se traba</summary><p>Si la voz viene de alguien que te dañó, puede ser buen tema para consultar.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-no-violencia-interior-2">De dónde viene…</label>
+            <textarea class="lab-texto" id="rc-de-no-violencia-interior-2" rows="3" placeholder="De dónde viene…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando sabés de dónde viene.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Observar</p>
+            <h3>Registrar</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Completá <a href="#registro">mi registro</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-no-violencia-interior-3">Mi registro…</label>
+            <textarea class="lab-texto" id="rc-de-no-violencia-interior-3" rows="3" placeholder="Mi registro…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando tenés varios días.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Practicar</p>
+            <h3>Una pausa</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#pausa">una pausa cuando aparece la voz</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-no-violencia-interior-4">Cómo fue…</label>
+            <textarea class="lab-texto" id="rc-de-no-violencia-interior-4" rows="3" placeholder="Cómo fue…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando la hiciste.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 5 · Hacerlo propio</p>
+            <h3>Otro trato</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Practicá <a href="#reemplazo">trato firme y respetuoso</a>.</p>
+              <details><summary>Si se traba</summary><p>Si te hacés daño físico, buscá ayuda: <a href="/ayuda-urgente/">ayuda urgente</a>.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-no-violencia-interior-5">Mi nuevo trato…</label>
+            <textarea class="lab-texto" id="rc-de-no-violencia-interior-5" rows="3" placeholder="Mi nuevo trato…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> podés volver al momento 4 cuando lo necesites.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 5.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
 

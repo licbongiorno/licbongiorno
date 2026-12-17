@@ -7,7 +7,7 @@
   "antetitulo": "Laboratorio de paz · Puerta de entrada",
   "h1": "Laboratorio de <em>paz interior</em>",
   "bajada": "Una paz que no pide que todo esté bien. Ejercicios de distintas escuelas psicológicas para hacer las paces con lo que sentís, con lo que no depende de vos y con vos mismo.",
-  "respuesta": "El laboratorio de paz interior reúne ejercicios de varias escuelas psicológicas: distinguir la paz de la anestesia, la evitación y la resignación; conocer qué entiende por paz el psicoanálisis (Freud, Klein, Winnicott), Jung, la terapia racional emotiva de Albert Ellis, la ACT de Steven Hayes, la psicología humanista de Carl Rogers, la logoterapia de Viktor Frankl, los estoicos y el budismo; mapear lo que quita y lo que da paz; pasar del «tengo que» al «preferiría»; separar lo que depende de uno; respirar con frases de Thich Nhat Hanh y seguir un plan de 7 días. No reemplaza el acompañamiento profesional.",
+  "respuesta": "El laboratorio de paz interior reúne ejercicios de varias escuelas psicológicas: distinguir la paz de la anestesia, la evitación y la resignación; conocer qué entiende por paz el psicoanálisis (Freud, Klein, Winnicott), Jung, la terapia racional emotiva de Albert Ellis, la ACT de Steven Hayes, la psicología humanista de Carl Rogers, la logoterapia de Viktor Frankl, los estoicos y el budismo; mapear lo que quita y lo que da paz; pasar del «tengo que» al «preferiría»; separar lo que depende de uno; respirar con frases de Thich Nhat Hanh y seguir un recorrido propio. No reemplaza el acompañamiento profesional.",
   "scripts": ["lab-base.js", "laboratorio-paz.js", "escenas.js"],
   "wa_tema": "el laboratorio de paz interior",
   "articulos": ["paz-interior-segun-las-escuelas-psicologicas", "la-falsa-paz", "ecuanimidad"]
@@ -42,7 +42,7 @@
       <a href="#exigencias">Del «tengo que» al «preferiría»</a>
       <a href="#depende">Lo que depende de mí</a>
       <a href="#respirar">Respirar con frases</a>
-      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#recorrido">Un recorrido propio</a>
     </nav>
 
     <section class="lab-estacion revelar" id="imitacion" aria-labelledby="t-imitacion">
@@ -153,22 +153,72 @@
       </div>
     </section>
 
-    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete-dias">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">07</p>
-      <h2 id="t-siete-dias">Plan de 7 días</h2>
-      <p class="lab-estacion__bajada">Una práctica por día. Marcá las que vayas haciendo; queda guardado solo en este navegador.</p>
-      <div class="lab-tarjeta" data-lab-plan="paz-interior">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Mapa.</strong> Completá «lo que me quita y lo que me da paz».</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Una exigencia.</strong> Transformá un «tengo que» en «preferiría».</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Hacer lugar.</strong> Cuando aparezca una emoción incómoda, nombrala y dejala estar un minuto.</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Lo que depende de mí.</strong> Separá lo que podés cambiar de lo que no en una preocupación.</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Congruencia.</strong> Decí algo que pensás, con cuidado, en lugar de callarlo.</span></label></li>
-          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Respirar.</strong> Tres veces en el día, cinco respiraciones con una frase.</span></label></li>
-          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Una puerta.</strong> Volvé a la escuela que más te resonó y respondé su pregunta por escrito.</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cinco momentos, sin fechas: distinguir la paz de su imitación, mapear lo que te la quita, cambiar exigencias por preferencias, separar lo que depende de vos y respirar. Cada momento lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="de-paz-interior" data-recorrido-titulo="Recorrido de paz interior">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Distinguir</p>
+            <h3>¿Paz o imitación?</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#imitacion">¿paz o una imitación?</a>.</p>
+              <details><summary>Si se traba</summary><p>La anestesia o la evitación se parecen a la paz.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-paz-interior-1">Lo que noté…</label>
+            <textarea class="lab-texto" id="rc-de-paz-interior-1" rows="3" placeholder="Lo que noté…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando ves la diferencia.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Mapear</p>
+            <h3>Lo que quita y lo que da</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#mapa">lo que me quita y lo que me da paz</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-paz-interior-2">Mi mapa…</label>
+            <textarea class="lab-texto" id="rc-de-paz-interior-2" rows="3" placeholder="Mi mapa…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando tenés tu mapa.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Hacerlo propio</p>
+            <h3>Del «tengo que» al «preferiría»</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#exigencias">del «tengo que» al «preferiría»</a>.</p>
+              <details><summary>Si se traba</summary><p>Algunos «tengo que» son reales.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-paz-interior-3">Mis cambios…</label>
+            <textarea class="lab-texto" id="rc-de-paz-interior-3" rows="3" placeholder="Mis cambios…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando cambiaste alguno.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Separar</p>
+            <h3>Lo que depende</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#depende">lo que depende de mí</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-paz-interior-4">Depende… No depende…</label>
+            <textarea class="lab-texto" id="rc-de-paz-interior-4" rows="3" placeholder="Depende… No depende…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando separaste.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 5 · Asimilar</p>
+            <h3>Respirar</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Practicá <a href="#respirar">respirar con frases</a>. Si querés profundizar, elegí una de <a href="#escuelas">las siete puertas</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-paz-interior-5">Lo que me llevo…</label>
+            <textarea class="lab-texto" id="rc-de-paz-interior-5" rows="3" placeholder="Lo que me llevo…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> podés volver al momento 2 cuando cambie tu mapa.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 5.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
 

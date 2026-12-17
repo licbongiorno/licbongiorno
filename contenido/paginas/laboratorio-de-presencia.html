@@ -31,7 +31,7 @@
       <a href="#anclaje">Anclaje 5-4-3-2-1</a>
       <a href="#escaneo">Escaneo corporal</a>
       <a href="#temporizador">Temporizador</a>
-      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#recorrido">Un recorrido propio</a>
     <a href="#mitos">Mitos y verdades</a></nav>
 
     <section class="lab-estacion revelar" id="respirar" aria-labelledby="t-respirar">
@@ -114,22 +114,62 @@
       </div>
     </section>
 
-    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">05</p>
-      <h2 id="t-siete">Plan de 7 días</h2>
-      <p class="lab-estacion__bajada">Una práctica corta por día. Queda guardado solo en este navegador.</p>
-      <div class="lab-tarjeta" data-lab-plan="presencia">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Un minuto de respiración</strong> con el ritmo calmante.</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Comer con atención.</strong> Los primeros tres bocados de una comida, sin pantallas.</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Anclaje 5-4-3-2-1</strong> en un momento de apuro.</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Escaneo corporal</strong> antes de dormir.</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Caminar presente.</strong> Cinco minutos sintiendo cada paso.</span></label></li>
-          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Tres minutos en silencio</strong> con el temporizador.</span></label></li>
-          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Una tarea cotidiana</strong> (lavar los platos, ducharte) con toda la atención.</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cuatro momentos, sin fechas: respirar, anclarte con los sentidos, recorrer el cuerpo y practicar con campana. Cada momento lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="de-presencia" data-recorrido-titulo="Recorrido de presencia">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Experimentarlo</p>
+            <h3>Respirar</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#respirar">la respiración guiada</a>.</p>
+              <details><summary>Si se traba</summary><p>Si te marea, respirá más suave.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-presencia-1">Cómo fue…</label>
+            <textarea class="lab-texto" id="rc-de-presencia-1" rows="3" placeholder="Cómo fue…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando lo hiciste.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Anclar</p>
+            <h3>5-4-3-2-1</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Practicá <a href="#anclaje">el anclaje 5-4-3-2-1</a> en distintos momentos.</p>
+              <details><summary>Si se traba</summary><p>Sirve mucho cuando la ansiedad sube.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-presencia-2">Cuándo lo usé…</label>
+            <textarea class="lab-texto" id="rc-de-presencia-2" rows="3" placeholder="Cuándo lo usé…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando lo usaste.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Recorrer</p>
+            <h3>El cuerpo</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#escaneo">el escaneo corporal</a>.</p>
+              <details><summary>Si se traba</summary><p>Si alguna zona da incomodidad, pasá a la siguiente.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-presencia-3">Lo que noté…</label>
+            <textarea class="lab-texto" id="rc-de-presencia-3" rows="3" placeholder="Lo que noté…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando lo hiciste.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Sostener</p>
+            <h3>Con campana</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Usá <a href="#temporizador">el temporizador con campana</a> para una práctica regular.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-presencia-4">Mi práctica…</label>
+            <textarea class="lab-texto" id="rc-de-presencia-4" rows="3" placeholder="Mi práctica…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> podés alargar los minutos a tu ritmo.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 4.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
 

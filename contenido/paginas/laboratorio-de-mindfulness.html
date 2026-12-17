@@ -39,7 +39,7 @@
       <a href="#rain">RAIN</a>
       <a href="#calendario">Calendario</a>
       <a href="#escucha">Escucha atenta</a>
-      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#recorrido">Un recorrido propio</a>
     <a href="#mitos">Mitos y verdades</a></nav>
 
     <section class="lab-estacion revelar" id="pasa" aria-labelledby="t-pasa">
@@ -232,22 +232,74 @@
       </div>
     </section>
 
-    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete-dias">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">11</p>
-      <h2 id="t-siete-dias">Plan de 7 días</h2>
-      <p class="lab-estacion__bajada">La atención plena se entrena en dosis pequeñas y frecuentes. Marcá los días a medida que los hacés.</p>
-      <div class="lab-tarjeta" data-lab-plan="mindfulness">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. La pasa.</strong> Comé algo chico con atención.</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Tres minutos.</strong> Hacé el espacio de respiración dos veces en el día.</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Una rutina.</strong> Salí del piloto automático en una rutina.</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Sonidos.</strong> Cinco minutos de escuchar sin nombrar.</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Una ola.</strong> Surfeá un impulso sin obedecerlo enseguida.</span></label></li>
-          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. RAIN.</strong> Usalo con algo que te duela un poco.</span></label></li>
-          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Escuchar.</strong> Practicá la escucha atenta en una conversación.</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cinco momentos, sin fechas: probarlo con una pasa, salir del piloto automático, practicar en lo cotidiano, usarlo con lo agradable y lo desagradable, y con lo que duele. Cada momento lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="de-mindfulness" data-recorrido-titulo="Recorrido de mindfulness">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Experimentarlo</p>
+            <h3>La pasa</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#pasa">la pasa</a>.</p>
+              <details><summary>Si se traba</summary><p>Si te parece ridículo, notalo y seguí.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-mindfulness-1">Lo que noté…</label>
+            <textarea class="lab-texto" id="rc-de-mindfulness-1" rows="3" placeholder="Lo que noté…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando lo hiciste.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Observar</p>
+            <h3>El piloto automático</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#piloto">salir del piloto automático</a> y <a href="#ojos-nuevos">ver con ojos nuevos</a>.</p>
+              <details><summary>Si se traba</summary><p>La mayor parte del día vamos en piloto automático. Es normal.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-mindfulness-2">Cuándo salí del piloto…</label>
+            <textarea class="lab-texto" id="rc-de-mindfulness-2" rows="3" placeholder="Cuándo salí del piloto…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando lo notaste varias veces.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Practicar</p>
+            <h3>En lo cotidiano</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Practicá <a href="#espacio">el espacio de tres minutos</a>, <a href="#sonidos">sonidos</a> y <a href="#tarea">una tarea cotidiana</a>.</p>
+              <details><summary>Si se traba</summary><p>Si te olvidás, usá recordatorios.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-mindfulness-3">Cómo fue…</label>
+            <textarea class="lab-texto" id="rc-de-mindfulness-3" rows="3" placeholder="Cómo fue…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando lo practicaste un tiempo.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Hacerlo propio</p>
+            <h3>Lo agradable y lo desagradable</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Completá <a href="#calendario">el calendario</a> y practicá <a href="#escucha">la escucha</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-mindfulness-4">Lo que noté…</label>
+            <textarea class="lab-texto" id="rc-de-mindfulness-4" rows="3" placeholder="Lo que noté…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando tenés varios registros.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 5 · Atravesar</p>
+            <h3>Lo que duele</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Cuando algo duela, usá <a href="#rain">RAIN</a>. Ante un impulso, <a href="#ola">surfear la ola</a>.</p>
+              <details><summary>Si se traba</summary><p>Si duele mucho, buscá acompañamiento.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-mindfulness-5">Lo que apareció…</label>
+            <textarea class="lab-texto" id="rc-de-mindfulness-5" rows="3" placeholder="Lo que apareció…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> podés volver al momento 3 cuando quieras.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 5.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
 

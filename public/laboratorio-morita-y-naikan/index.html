@@ -104,7 +104,7 @@
       <a href="#depende">¿Qué depende de mí?</a>
       <a href="#vineta">Viñeta: Valeria y el informe</a>
       <a href="#integrar">Integrar lo practicado</a>
-      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#recorrido">Un recorrido propio</a>
       <a href="#mitos">Mitos y verdades</a>
     </nav>
     <section class="lab-estacion revelar" id="controlar" aria-labelledby="t-controlar">
@@ -185,7 +185,7 @@
     <section class="lab-estacion revelar" id="integrar" aria-labelledby="t-integrar">
       <p class="lab-estacion__num">06</p>
       <h2 id="t-integrar">Integrar lo practicado</h2>
-      <p class="lab-estacion__bajada">Antes del plan de 7 días, mirá juntas las dos prácticas: la de Morita (actuar con la emoción presente) y la del Naikan (mirar una relación). Si salteaste el Naikan, completá solo la primera parte.</p>
+      <p class="lab-estacion__bajada">Antes del recorrido propio, mirá juntas las dos prácticas: la de Morita (actuar con la emoción presente) y la del Naikan (mirar una relación). Si salteaste el Naikan, completá solo la primera parte.</p>
       <form class="lab-tarjeta lab-armador" data-lab-form="integrar-morita-naikan" data-lab-form-titulo="Lo que integro de Morita y Naikan" novalidate>
         <div class="lab-paso"><label class="lab-paso__titulo" for="mn-integrar-1">De Morita: lo que me llevo sobre actuar con la emoción presente</label><textarea class="lab-texto" id="mn-integrar-1" rows="2"></textarea></div>
         <div class="lab-paso"><label class="lab-paso__titulo" for="mn-integrar-2">Una tarea en la que voy a practicarlo esta semana</label><input class="lab-campo" id="mn-integrar-2" type="text" autocomplete="off"></div>
@@ -196,22 +196,71 @@
         <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
       </form>
     </section>
-    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">07</p>
-      <h2 id="t-siete">Plan de 7 días</h2>
-      <p class="lab-estacion__bajada">Una práctica por día. Marcá las que vayas haciendo; queda guardado solo en este navegador.</p>
-      <div class="lab-tarjeta" data-lab-plan="morita-naikan">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Notar.</strong> Una vez por día, nombrá lo que sentís: «hay pereza», «hay miedo».</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Hacer igual.</strong> Elegí una tarea chica y hacela con la emoción presente.</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. La tarea de siempre.</strong> Cumplí con algo cotidiano sin esperar tener ganas.</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Prestar atención afuera.</strong> En una conversación o una tarea, llevá la atención a lo que tenés delante.</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Qué recibí.</strong> Anotá tres cosas concretas que recibiste hoy de alguien.</span></label></li>
-          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Qué di y qué causé.</strong> Anotá una cosa que diste y una molestia que causaste, sin juzgarte.</span></label></li>
-          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Un gesto.</strong> Hacé un gesto concreto para alguien, sin esperar nada a cambio.</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cinco momentos, sin fechas: distinguir controlar de actuar, practicar arugamama, hacer las tres preguntas de Naikan, separar lo que depende de vos e integrar. Cada momento lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="morita-y-naikan" data-recorrido-titulo="Recorrido Morita y Naikan">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Distinguir</p>
+            <h3>Controlar o actuar</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#controlar">¿controlar la emoción o actuar con ella presente?</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-morita-y-naikan-1">Lo que noté…</label>
+            <textarea class="lab-texto" id="rc-morita-y-naikan-1" rows="3" placeholder="Lo que noté…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando ves la diferencia.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Experimentar</p>
+            <h3>Arugamama</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Practicá <a href="#arugamama">arugamama</a>: hacé algo que tenés que hacer con la emoción presente.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-morita-y-naikan-2">Cómo fue…</label>
+            <textarea class="lab-texto" id="rc-morita-y-naikan-2" rows="3" placeholder="Cómo fue…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando lo hiciste.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Hacerlo propio</p>
+            <h3>Naikan</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#naikan">las tres preguntas</a> con alguien importante.</p>
+              <details><summary>Si se traba</summary><p>Si la relación tuvo abuso, Naikan no es el camino.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-morita-y-naikan-3">Mis respuestas…</label>
+            <textarea class="lab-texto" id="rc-morita-y-naikan-3" rows="3" placeholder="Mis respuestas…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando las respondiste.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Separar</p>
+            <h3>Lo que depende</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#depende">¿qué depende de mí y qué no?</a> y leé la <a href="#vineta">viñeta</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-morita-y-naikan-4">Depende… No depende…</label>
+            <textarea class="lab-texto" id="rc-morita-y-naikan-4" rows="3" placeholder="Depende… No depende…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando separaste.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 5 · Asimilar</p>
+            <h3>Integrar</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#integrar">integrar lo practicado</a>.</p>
+            </div>
+            <label class="visualmente-oculto" for="rc-morita-y-naikan-5">Lo que me llevo…</label>
+            <textarea class="lab-texto" id="rc-morita-y-naikan-5" rows="3" placeholder="Lo que me llevo…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> podés volver al momento 2 cuando quieras.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 5.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
     <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">

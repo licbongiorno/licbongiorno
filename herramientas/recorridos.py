@@ -20,13 +20,13 @@ def _fase(clave, n, total, f):
     rotulo = "Y después:" if ultima else "Cuándo pasar al siguiente:"
     cuerpo = "\n".join("              " + linea for linea in f["c"].strip().splitlines())
     e = html.escape(f["e"], quote=True)
+    traba = f'              <details><summary>Si se traba</summary><p>{f["s"]}</p></details>\n' if f.get("s") else ""
     return f'''          <li class="lab-fase" data-fase>
             <p class="lab-fase__momento">Momento {n} · {f["m"]}</p>
             <h3>{f["t"]}</h3>
             <div class="lab-fase__cuerpo">
 {cuerpo}
-              <details><summary>Si se traba</summary><p>{f["s"]}</p></details>
-            </div>
+{traba}            </div>
             <label class="visualmente-oculto" for="rc-{clave}-{n}">{e}</label>
             <textarea class="lab-texto" id="rc-{clave}-{n}" rows="3" placeholder="{e}" data-fase-nota></textarea>
             <p class="lab-fase__senal"><strong>{rotulo}</strong> {f["a"]}</p>
@@ -79,16 +79,20 @@ def aplicar(slug, datos):
     if idm:
         s = re.sub(r'<a href="#' + re.escape(idm.group(1)) + r'">[^<]*</a>',
                    f'<a href="#recorrido">{datos.get("titulo", "Un recorrido propio")}</a>', s)
-    s = re.sub(r"(?i)\bun plan de (7|siete) días\b", "un recorrido propio", s)
-    s = re.sub(r"(?i)\bplan de (7|siete) días\b", "recorrido propio", s)
+    s = re.sub(r"(?i)\bun plan de (5|7|cinco|siete) días\b", "un recorrido propio", s)
+    s = re.sub(r"(?i)\bplan de (5|7|cinco|siete) días\b", "recorrido propio", s)
+    # Si la descripción supera 160 caracteres, «un recorrido propio» pasa a «un recorrido».
+    d = re.search(r'"descripcion": "([^"]*)"', s)
+    if d and len(d.group(1)) > 160:
+        s = s[:d.start(1)] + d.group(1).replace("un recorrido propio", "un recorrido") + s[d.end(1):]
     ruta.write_text(s, encoding="utf-8")
     # Descripción del índice de laboratorios en build.py.
     b = RAIZ / "build.py"
     t = b.read_text(encoding="utf-8")
     patron = re.compile(r'("ruta": "/laboratorio-' + re.escape(slug) + r'/"[^{}]*?"descripcion": ")([^"]*)(")', re.S)
     mm = patron.search(t)
-    if mm and re.search(r"(?i)plan de (7|siete) días", mm.group(2)):
-        nueva = re.sub(r"(?i)\bun plan de (7|siete) días\b", "un recorrido propio", mm.group(2))
-        nueva = re.sub(r"(?i)\bplan de (7|siete) días\b", "recorrido propio", nueva)
+    if mm and re.search(r"(?i)plan de (5|7|cinco|siete) días", mm.group(2)):
+        nueva = re.sub(r"(?i)\bun plan de (5|7|cinco|siete) días\b", "un recorrido propio", mm.group(2))
+        nueva = re.sub(r"(?i)\bplan de (5|7|cinco|siete) días\b", "recorrido propio", nueva)
         t = t[:mm.start(2)] + nueva + t[mm.end(2):]
         b.write_text(t, encoding="utf-8")
