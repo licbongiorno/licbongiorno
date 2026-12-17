@@ -7,7 +7,7 @@
   "antetitulo": "Laboratorio ACT · Nivel 3, avanzado",
   "h1": "ACT: <em>comprometerse</em>",
   "bajada": "Saber qué te importa y moverte en esa dirección, aunque el miedo venga a bordo. Ejercicios de valores y acción comprometida, el tercer pilar de la flexibilidad.",
-  "respuesta": "El nivel avanzado del laboratorio ACT trabaja el pilar «comprometido» de la terapia de aceptación y compromiso: los valores como direcciones elegidas en distintas áreas de la vida, la metáfora de los pasajeros del colectivo y la acción comprometida, con el paso de FEAR (fusión, metas excesivas, evitación, lejanía de los valores) a DARE (defusión, aceptación, metas realistas, abrazar los valores) que propone Russ Harris. Incluye un plan de 7 días. No reemplaza una terapia.",
+  "respuesta": "El nivel avanzado del laboratorio ACT trabaja el pilar «comprometido» de la terapia de aceptación y compromiso: los valores como direcciones elegidas en distintas áreas de la vida, la metáfora de los pasajeros del colectivo y la acción comprometida, con el paso de FEAR (fusión, metas excesivas, evitación, lejanía de los valores) a DARE (defusión, aceptación, metas realistas, abrazar los valores) que propone Russ Harris. Incluye un recorrido propio. No reemplaza una terapia.",
   "scripts": ["lab-base.js", "laboratorio-ampliados.js", "laboratorio-act-niveles.js", "escenas.js"],
   "wa_tema": "el nivel avanzado del laboratorio ACT",
   "articulos": ["steven-c-hayes", "la-resiliencia"]
@@ -31,7 +31,7 @@
       <a href="#colectivo">Los pasajeros del colectivo</a>
       <a href="#fear">De FEAR a DARE</a>
       <a href="#accion">Mi acción comprometida</a>
-      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#recorrido">Un recorrido propio</a>
     <a href="#mitos">Mitos y verdades</a></nav>
 
     <section class="lab-estacion revelar" id="areas" aria-labelledby="t-areas">
@@ -104,22 +104,75 @@
       </form>
     </section>
 
-    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">05</p>
-      <h2 id="t-siete">Plan de 7 días</h2>
-      <p class="lab-estacion__bajada">Una práctica por día. Marcá las que vayas haciendo; queda guardado solo en este navegador.</p>
-      <div class="lab-tarjeta" data-lab-plan="act-comprometido">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Las áreas.</strong> Puntuá tus áreas y encontrá la mayor distancia.</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. El destino.</strong> Escribí qué valor querés honrar en esa área.</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Los pasajeros.</strong> Anotá qué pasajeros suben cuando querés ir hacia ahí.</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Un paso.</strong> Diseñá tu acción comprometida.</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Hacerlo.</strong> Dá el paso, con los pasajeros a bordo.</span></label></li>
-          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Revisar.</strong> ¿Qué obstáculo de FEAR apareció? Aplicá su antídoto.</span></label></li>
-          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Otro paso.</strong> Dá un segundo paso, igual de chico o un poco más.</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cinco momentos, sin fechas: encontrar dónde está la distancia entre lo que te importa y cómo vivís, ver quién se sube al colectivo, dar un paso, revisar los obstáculos y sostener el camino. Cada uno lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="act-comprometido" data-recorrido-titulo="Recorrido ACT: comprometido">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Explorar</p>
+            <h3>Dónde está la distancia</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#areas">valores en cada área</a> y encontrá el área donde la distancia entre lo que te importa y lo que hacés es mayor. Escribí qué valor querés honrar ahí.</p>
+              <details><summary>Si se traba</summary><p>Si todas las áreas parecen igual de lejos, elegí la que tenga un paso más fácil. Empezar donde se puede también es una decisión valiosa.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-act-comprometido-1">El área, la distancia, el valor…</label>
+            <textarea class="lab-texto" id="rc-act-comprometido-1" rows="3" placeholder="El área, la distancia, el valor…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando tenés un área y un valor elegidos.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Observar</p>
+            <h3>Los pasajeros</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Imaginá que vas hacia ese valor manejando un colectivo. Anotá qué <a href="#colectivo">pasajeros</a> se suben: qué pensamientos, recuerdos y emociones gritan desde atrás para que cambies de rumbo.</p>
+              <details><summary>Si se traba</summary><p>Si los pasajeros dan miedo, describilos con detalle: cómo hablan, qué dicen siempre. Conocerlos les quita algo de poder.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-act-comprometido-2">Mis pasajeros y lo que dicen…</label>
+            <textarea class="lab-texto" id="rc-act-comprometido-2" rows="3" placeholder="Mis pasajeros y lo que dicen…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando conocés a tus pasajeros principales.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Experimentar</p>
+            <h3>Un paso</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Diseñá <a href="#accion">tu acción comprometida</a>: qué, cuándo, dónde, con quién. Dala con los pasajeros a bordo.</p>
+              <details><summary>Si se traba</summary><p>Si no sale, no es un fracaso: es información sobre el tamaño del paso. Achicalo.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-act-comprometido-3">El paso, cómo fue…</label>
+            <textarea class="lab-texto" id="rc-act-comprometido-3" rows="3" placeholder="El paso, cómo fue…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando diste el paso, del tamaño que haya sido.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Revisar</p>
+            <h3>De FEAR a DARE</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Revisá qué obstáculo de <a href="#fear">FEAR</a> apareció: fusión, expectativas excesivas, evitación o alejarte de tus valores. Aplicá su antídoto.</p>
+              <details><summary>Si se traba</summary><p>Si aparecen todos, elegí uno. Trabajar un obstáculo a la vez alcanza.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-act-comprometido-4">El obstáculo, el antídoto…</label>
+            <textarea class="lab-texto" id="rc-act-comprometido-4" rows="3" placeholder="El obstáculo, el antídoto…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando sabés qué obstáculo te frena más y cómo responderle.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 5 · Sostener</p>
+            <h3>Otro paso</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Dá un segundo paso, igual de chico o un poco más grande. El compromiso no es una gran decisión: es volver a elegir la dirección después de cada desvío.</p>
+              <details><summary>Si se traba</summary><p>Si te desviaste, no hace falta empezar de cero. Solo volver a girar el volante.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-act-comprometido-5">El segundo paso, lo que aprendí del camino…</label>
+            <textarea class="lab-texto" id="rc-act-comprometido-5" rows="3" placeholder="El segundo paso, lo que aprendí del camino…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> podés seguir dando pasos en esta área o pasar a otra cuando quieras.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 5.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
 

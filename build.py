@@ -920,7 +920,7 @@ LABORATORIOS = [
     {"titulo": "Laboratorio de Zhuangzi", "ruta": "/laboratorio-de-zhuangzi/", "tipo": "Zhuangzi",
      "descripcion": "El sueño de la mariposa como ejercicio de perspectivas, un quiz sobre lo que parece inútil y sostiene, «la alegría de los peces», un plan de 7 días y mitos y verdades."},
     {"titulo": "Laboratorio de pensamiento dialéctico", "ruta": "/laboratorio-de-pensamiento-dialectico/", "tipo": "Pensamiento dialéctico",
-     "descripcion": "¿Todo o nada, o ambas cosas?, el «y» en lugar del «pero», tesis, antítesis y síntesis de un conflicto personal, un plan de 7 días y mitos y verdades."},
+     "descripcion": "¿Todo o nada, o ambas cosas?, el «y» en lugar del «pero», tesis, antítesis y síntesis de un conflicto personal, un recorrido propio y mitos y verdades."},
     {"titulo": "Laboratorio de Zeigarnik", "ruta": "/laboratorio-de-zeigarnik/", "tipo": "Pendientes",
      "descripcion": "Inventario de pendientes, cerrar, posponer con un plan o soltar, estacionar tareas antes de dormir, un plan de 7 días y mitos y verdades."},
     {"titulo": "Laboratorio de andamiaje", "ruta": "/laboratorio-de-andamiaje/", "tipo": "Andamiaje",

@@ -32,7 +32,7 @@
       <a href="#pausa">Pausa de autocompasión</a>
       <a href="#carta">Una carta para vos</a>
       <a href="#logros">Registro de logros</a>
-      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#recorrido">Un recorrido propio</a>
     <a href="#mitos">Mitos y verdades</a></nav>
 
     <section class="lab-estacion revelar" id="componentes" aria-labelledby="t-componentes">
@@ -121,22 +121,75 @@
       </form>
     </section>
 
-    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">06</p>
-      <h2 id="t-siete">Plan de 7 días</h2>
-      <p class="lab-estacion__bajada">Una práctica por día. Queda guardado solo en este navegador.</p>
-      <div class="lab-tarjeta" data-lab-plan="autocompasion">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Escuchar.</strong> Notá cuántas veces te criticás en el día. Solo contalas.</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Reescribir</strong> una frase de tu voz crítica.</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Pausa.</strong> Hacé la pausa de autocompasión en un momento difícil.</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Tres logros.</strong> Completá el registro antes de dormir.</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Un cuidado.</strong> Hacé algo amable por vos sin «merecerlo».</span></label></li>
-          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. La carta.</strong> Escribite la carta desde los ojos de alguien que te quiere.</span></label></li>
-          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Releer.</strong> Volvé a leer la carta y los logros de la semana.</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cinco momentos, sin fechas: escuchar cómo te hablás, reescribir esa voz, practicar la pausa en momentos difíciles, registrar lo que sí hay y escribirte. Cada uno lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="de-autocompasion" data-recorrido-titulo="Recorrido de autocompasión">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Experimentarlo</p>
+            <h3>Los tres componentes</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Leé <a href="#componentes">los tres componentes</a>. Después, durante un tiempo, contá cuántas veces te criticás por día. No cambies nada: solo contalas.</p>
+              <details><summary>Si se traba</summary><p>Si son muchísimas, no te critiques por eso también. Anotá el número y seguí.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-autocompasion-1">Cuántas veces, en qué situaciones…</label>
+            <textarea class="lab-texto" id="rc-de-autocompasion-1" rows="3" placeholder="Cuántas veces, en qué situaciones…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando tenés una idea de cuánto te criticás.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Observar</p>
+            <h3>Reescribir la voz crítica</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Elegí una frase típica de tu voz crítica y <a href="#voz-critica">reescribila</a> como se la dirías a alguien que querés en la misma situación.</p>
+              <details><summary>Si se traba</summary><p>Si la versión amable te parece mentira, buscá una que sea verdad y menos dura. No hace falta llegar a la amabilidad de golpe.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-autocompasion-2">La frase original, la reescrita…</label>
+            <textarea class="lab-texto" id="rc-de-autocompasion-2" rows="3" placeholder="La frase original, la reescrita…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando tenés una versión alternativa que te suena creíble.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Practicar</p>
+            <h3>La pausa</h3>
+            <div class="lab-fase__cuerpo">
+              <p>En un momento difícil, hacé la <a href="#pausa">pausa de autocompasión</a>: esto duele, a otros también les pasa, ¿qué necesito ahora?</p>
+              <details><summary>Si se traba</summary><p>Si no te acordás en el momento, hacela después. Practicarla en frío ayuda a que aparezca en caliente.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-autocompasion-3">Cuándo la hice, qué necesitaba…</label>
+            <textarea class="lab-texto" id="rc-de-autocompasion-3" rows="3" placeholder="Cuándo la hice, qué necesitaba…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando la usaste en una situación real.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Hacerlo propio</p>
+            <h3>Lo que sí hay</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Completá el <a href="#logros">registro de logros y cualidades</a> durante varias noches. Hacé algo amable por vos sin «merecerlo».</p>
+              <details><summary>Si se traba</summary><p>Si no encontrás logros, bajá la vara: levantarte, cumplir algo, cuidar a alguien. Contar lo chico es parte del ejercicio.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-autocompasion-4">Logros y cualidades…</label>
+            <textarea class="lab-texto" id="rc-de-autocompasion-4" rows="3" placeholder="Logros y cualidades…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando tenés un registro que puedas releer.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 5 · Asimilar</p>
+            <h3>Una carta para vos</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Escribite la <a href="#carta">carta</a> desde los ojos de alguien que te quiere. Releela junto con tus logros.</p>
+              <details><summary>Si se traba</summary><p>Si escribirla da tristeza, está bien. A veces la ternura que nos falta duele cuando aparece.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-autocompasion-5">Mi carta…</label>
+            <textarea class="lab-texto" id="rc-de-autocompasion-5" rows="3" placeholder="Mi carta…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> la autocompasión es una práctica, no un estado. Podés volver al momento 3 cuando lo necesites.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 5.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
 

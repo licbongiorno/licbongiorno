@@ -7,7 +7,7 @@
   "antetitulo": "Laboratorio DBT · Módulo 2",
   "h1": "DBT: <em>tolerancia al malestar</em>",
   "bajada": "Habilidades para atravesar un momento muy doloroso sin empeorarlo, y para aceptar lo que no se puede cambiar sin pelear contra la realidad.",
-  "respuesta": "El módulo de tolerancia al malestar del laboratorio de habilidades DBT propone ejercicios inspirados en la Terapia Dialéctico Conductual de Marsha Linehan. Incluye las habilidades de supervivencia a crisis (distraerse con sabiduría, autocalmarse con los sentidos, mejorar el momento) y las de aceptación de la realidad (aceptación radical, girar la mente, disposición frente a obstinación), con un kit sensorial, prácticas guiadas y un plan de 7 días. STOP, TIP y pros y contras están en el laboratorio de primeros auxilios. Es un recurso de práctica y no reemplaza un tratamiento DBT.",
+  "respuesta": "El módulo de tolerancia al malestar del laboratorio de habilidades DBT propone ejercicios inspirados en la Terapia Dialéctico Conductual de Marsha Linehan. Incluye las habilidades de supervivencia a crisis (distraerse con sabiduría, autocalmarse con los sentidos, mejorar el momento) y las de aceptación de la realidad (aceptación radical, girar la mente, disposición frente a obstinación), con un kit sensorial, prácticas guiadas y un recorrido propio. STOP, TIP y pros y contras están en el laboratorio de primeros auxilios. Es un recurso de práctica y no reemplaza un tratamiento DBT.",
   "scripts": ["lab-base.js", "laboratorio-dbt-tolerancia.js", "escenas.js"],
   "wa_tema": "el módulo de tolerancia al malestar de DBT",
   "articulos": ["autolesiones", "el-enojo", "la-resiliencia"]
@@ -38,7 +38,7 @@
       <a href="#mejorar">Mejorar el momento</a>
       <a href="#aceptacion">Aceptación radical</a>
       <a href="#girar">Girar la mente y disposición</a>
-      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#recorrido">Un recorrido propio</a>
     </nav>
 
     <div class="prosa revelar" style="margin-top:2rem"><h2>Para empezar: sobrevivir a la crisis</h2></div>
@@ -161,22 +161,75 @@
       </div>
     </section>
 
-    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">07</p>
-      <h2 id="t-siete">Plan de 7 días</h2>
-      <p class="lab-estacion__bajada">Una práctica por día, en calma, para que estén disponibles en la próxima crisis. Marcá las que vayas haciendo; queda guardado solo en este navegador.</p>
-      <div class="lab-tarjeta" data-lab-plan="dbt-tolerancia">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Mi kit.</strong> Completá el kit sensorial y juntá en un lugar algo para cada sentido.</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Distraerse.</strong> Ante un malestar chico, probá dos de las siete formas de distraerte.</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Un sentido.</strong> Dedicá diez minutos a calmarte con un solo sentido.</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Mejorar el momento.</strong> Elegí una forma de mejorar el momento y usala en algo que te pese.</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Aceptar algo chico.</strong> Aceptá radicalmente algo menor: el tránsito, la lluvia, una fila larga.</span></label></li>
-          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Girar la mente.</strong> Cada vez que notes que peleás con algo, girá la mente.</span></label></li>
-          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Manos dispuestas.</strong> Practicá la media sonrisa y las manos dispuestas durante cinco minutos.</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cinco momentos, sin fechas. Las habilidades de crisis se aprenden con malestares chicos, cuando estás tranquilo, para que estén a mano cuando llegue uno grande. Cada momento lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="dbt-tolerancia-al-malestar" data-recorrido-titulo="Recorrido DBT: tolerancia al malestar">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Preparar</p>
+            <h3>Tu kit</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Leé <a href="#crisis">¿es momento de habilidades de crisis?</a> y armá tu kit con <a href="#sentidos">algo para cada sentido</a>. Guardalo en un lugar fácil de encontrar.</p>
+              <details><summary>Si se traba</summary><p>Si no sabés qué te calma, probá cosas distintas y anotá qué funcionó. El kit se arma con la experiencia, no de una vez.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-dbt-tolerancia-al-malestar-1">Lo que puse en mi kit…</label>
+            <textarea class="lab-texto" id="rc-dbt-tolerancia-al-malestar-1" rows="3" placeholder="Lo que puse en mi kit…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando tenés un kit concreto, a mano.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Practicar con lo chico</p>
+            <h3>Distraerse y calmarse</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Ante malestares pequeños, probá dos de las formas de <a href="#distraerse">distraerte con sabiduría</a> y una de <a href="#mejorar">mejorar el momento</a>. Anotá cuál te sirvió más y cuál no.</p>
+              <details><summary>Si se traba</summary><p>Distraerse no es evitar: es darle tiempo al cuerpo para que baje la intensidad. Si lo usás siempre, en vez de solo en crisis, anotalo.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-dbt-tolerancia-al-malestar-2">Qué probé, qué funcionó…</label>
+            <textarea class="lab-texto" id="rc-dbt-tolerancia-al-malestar-2" rows="3" placeholder="Qué probé, qué funcionó…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando sabés cuáles te sirven a vos.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Aceptar lo chico</p>
+            <h3>Aceptación radical</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Practicá la <a href="#aceptacion">aceptación radical</a> con cosas menores: el tránsito, la lluvia, una fila larga. Cada vez que notes que peleás con algo que no se puede cambiar, <a href="#girar">girá la mente</a>.</p>
+              <details><summary>Si se traba</summary><p>Aceptar no es aprobar ni resignarse. Si sentís que aceptar es rendirte, empezá por algo que de verdad no dependa de vos.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-dbt-tolerancia-al-malestar-3">Lo que acepté, cómo se sintió…</label>
+            <textarea class="lab-texto" id="rc-dbt-tolerancia-al-malestar-3" rows="3" placeholder="Lo que acepté, cómo se sintió…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando pudiste aceptar algo pequeño sin pelear.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Hacerlo propio</p>
+            <h3>Algo que te pesa</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Elegí algo de tu vida que no se puede cambiar y que todavía duele. Escribí qué parte estás peleando y qué sería aceptarla. Probá la media sonrisa y las manos dispuestas mientras lo pensás.</p>
+              <details><summary>Si se traba</summary><p>Si es un dolor muy grande (una pérdida, un daño), no lo hagas solo de una vez. Volvé al kit cuando haga falta. Este trabajo se hace mejor acompañado.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-dbt-tolerancia-al-malestar-4">Lo que me pesa, qué peleo, qué sería aceptar…</label>
+            <textarea class="lab-texto" id="rc-dbt-tolerancia-al-malestar-4" rows="3" placeholder="Lo que me pesa, qué peleo, qué sería aceptar…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando pudiste acercarte un poco a aceptar, aunque no del todo.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 5 · Asimilar</p>
+            <h3>Tu plan para la próxima ola</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Releé tus notas y escribí tu plan para la próxima crisis: qué señales la anuncian, qué habilidad uses primero y a quién podés llamar.</p>
+              <details><summary>Si se traba</summary><p>Si sentís que tus crisis son muy fuertes, armá también un <a href="/laboratorio-plan-de-seguridad/">plan de seguridad</a> y buscá acompañamiento profesional.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-dbt-tolerancia-al-malestar-5">Señales, primera habilidad, a quién llamo…</label>
+            <textarea class="lab-texto" id="rc-dbt-tolerancia-al-malestar-5" rows="3" placeholder="Señales, primera habilidad, a quién llamo…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> el plan se ajusta con cada crisis. Volvé a él después de usarlo.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 5.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
 

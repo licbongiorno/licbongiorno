@@ -39,7 +39,7 @@
       <a href="#desapego">Sin engancharse</a>
       <a href="#canal">Cambiar de canal</a>
       <a href="#registro">Registro</a>
-      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#recorrido">Un recorrido propio</a>
     <a href="#mitos">Mitos y verdades</a></nav>
 
     <section class="lab-estacion revelar" id="bucle" aria-labelledby="t-bucle">
@@ -219,22 +219,75 @@
       </div>
     </section>
 
-    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete-dias">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">11</p>
-      <h2 id="t-siete-dias">Plan de 7 días</h2>
-      <p class="lab-estacion__bajada">Un ejercicio por día alcanza. La idea es entrenar el darse cuenta, que es lo que permite salir del bucle cada vez más rápido.</p>
-      <div class="lab-tarjeta" data-lab-plan="pensamientos">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Detectar.</strong> Cuando notes un pensamiento que vuelve, fijate si es un bucle.</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Nombrar.</strong> Ponele título a tu historia y contá cuántas veces vuelve.</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Tomar distancia.</strong> Usá «estoy teniendo el pensamiento de que…» tres veces.</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Gastar la palabra.</strong> Hacé los 30 segundos con la palabra que más pesa.</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Del por qué al cómo.</strong> Completá el formulario con un tema que te da vueltas.</span></label></li>
-          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Mirar sin engancharse.</strong> Practicá el ejercicio del tigre.</span></label></li>
-          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Revisar.</strong> Mirá tu registro de bucles: ¿qué patrones aparecen?</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cinco momentos, sin fechas: detectar el bucle, nombrarlo, tomar distancia, cambiar la pregunta y mirar los patrones. Cada uno lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="de-pensamientos-repetitivos" data-recorrido-titulo="Recorrido de los bucles">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Experimentarlo</p>
+            <h3>¿Estoy en un bucle?</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#bucle">¿estoy en un bucle?</a>. Cuando notes un pensamiento que vuelve, anotalo en el <a href="#registro">registro de bucles</a>.</p>
+              <details><summary>Si se traba</summary><p>Si sentís que pensar en algo te ayuda a resolverlo, puede que sí. La diferencia es si avanzás o das vueltas.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-pensamientos-repetitivos-1">Mis bucles…</label>
+            <textarea class="lab-texto" id="rc-de-pensamientos-repetitivos-1" rows="3" placeholder="Mis bucles…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando reconocés un bucle mientras ocurre.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Nombrar</p>
+            <h3>Ponerle nombre a la historia</h3>
+            <div class="lab-fase__cuerpo">
+              <p><a href="#historia">Ponele título</a> a tu historia y contá cuántas veces vuelve. Probá <a href="#distancia">«estoy teniendo el pensamiento de que…»</a> y <a href="#palabra">la palabra que se gasta</a>.</p>
+              <details><summary>Si se traba</summary><p>Si el título no ayuda, probá con <a href="#pantalla">el pensamiento en pantalla</a> o <a href="#colectivo">los pasajeros del colectivo</a>.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-pensamientos-repetitivos-2">El título, cuántas veces volvió…</label>
+            <textarea class="lab-texto" id="rc-de-pensamientos-repetitivos-2" rows="3" placeholder="El título, cuántas veces volvió…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando el bucle tiene nombre y lo reconocés cuando aparece.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Hacerlo propio</p>
+            <h3>Del por qué al cómo</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Llevá el tema que más te da vueltas a <a href="#como">del «por qué» al «cómo»</a>. Las preguntas por qué suelen alimentar el bucle; las preguntas cómo suelen sacar de él.</p>
+              <details><summary>Si se traba</summary><p>Si no hay ningún «cómo» posible (algo que no depende de vos), pasá al momento 4.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-pensamientos-repetitivos-3">Del por qué… al cómo…</label>
+            <textarea class="lab-texto" id="rc-de-pensamientos-repetitivos-3" rows="3" placeholder="Del por qué… al cómo…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando tenés un paso concreto o sabés que no lo hay.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Experimentar</p>
+            <h3>Mirar sin engancharse</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Practicá <a href="#desapego">mirar sin engancharse</a> y <a href="#canal">cambiar de canal</a> cuando el bucle aparezca.</p>
+              <details><summary>Si se traba</summary><p>Si el bucle vuelve enseguida, es normal. Cada vez que lo soltás, practicás.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-pensamientos-repetitivos-4">Cómo lo solté, cuánto duró…</label>
+            <textarea class="lab-texto" id="rc-de-pensamientos-repetitivos-4" rows="3" placeholder="Cómo lo solté, cuánto duró…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando pudiste soltar un bucle al menos una vez.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 5 · Asimilar</p>
+            <h3>Los patrones</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Mirá tu registro de bucles: ¿qué temas se repiten? ¿A qué hora? ¿Después de qué? Anotá lo que ves.</p>
+              <details><summary>Si se traba</summary><p>Si los bucles son muy frecuentes o te quitan el sueño, puede valer la pena consultar.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-pensamientos-repetitivos-5">Los patrones que veo…</label>
+            <textarea class="lab-texto" id="rc-de-pensamientos-repetitivos-5" rows="3" placeholder="Los patrones que veo…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> podés volver al momento 3 con otro tema.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 5.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
 

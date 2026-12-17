@@ -43,7 +43,7 @@
       <a href="#cuerda">Soltar la cuerda</a>
       <a href="#matriz">La matriz</a>
       <a href="#acciones">Acciones comprometidas</a>
-      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#recorrido">Un recorrido propio</a>
     <a href="#mitos">Mitos y verdades</a></nav>
 
     <section class="lab-estacion revelar" id="defusion" aria-labelledby="t-defusion">
@@ -125,22 +125,79 @@
       </form>
     </section>
 
-    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">06</p>
-      <h2 id="t-siete">Plan de 7 días</h2>
-      <p class="lab-estacion__bajada">La flexibilidad se entrena como un músculo. Una práctica por día.</p>
-      <div class="lab-tarjeta" data-lab-plan="act">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Notar.</strong> Cada vez que aparezca un pensamiento duro, decite «estoy teniendo el pensamiento de que…».</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Las hojas.</strong> Cinco minutos de hojas en el río.</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. La cuerda.</strong> Identificá una pelea interna y completá «soltar la cuerda».</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. La matriz.</strong> Completá los cuatro cuadrantes.</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Un valor.</strong> Elegí un valor y escribí tres acciones pequeñas.</span></label></li>
-          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Hacer.</strong> Hacé una de esas acciones, aunque aparezca el miedo.</span></label></li>
-          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Mirar.</strong> ¿Qué cambió cuando dejaste de pelear con lo que sentías?</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cinco momentos, sin fechas: tomar distancia de un pensamiento, ver cuánto cuesta pelear con lo que sentís, encontrar qué te importa, actuar con la incomodidad a bordo y mirar qué cambió. Cada uno lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="act" data-recorrido-titulo="Recorrido ACT">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Experimentarlo</p>
+            <h3>Tener un pensamiento, no serlo</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Elegí un pensamiento duro sobre vos («soy un desastre», «no voy a poder») y probá la <a href="#defusion">toma de distancia</a>: decilo tal cual, después «estoy teniendo el pensamiento de que…», después «noto que estoy teniendo el pensamiento de que…».</p>
+              <p>Seguí con unos minutos de <a href="#hojas">hojas en el río</a>. Fijate qué pasa con el peso del pensamiento, no con su contenido.</p>
+              <details><summary>Si se traba</summary><p>Si el pensamiento parece demasiado cierto para tomar distancia, no hace falta discutirlo. La ACT no pregunta si es verdad, sino si te sirve tomártelo al pie de la letra.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-act-1">El pensamiento, cómo cambió al tomar distancia…</label>
+            <textarea class="lab-texto" id="rc-act-1" rows="3" placeholder="El pensamiento, cómo cambió al tomar distancia…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando notaste, aunque sea un instante, el espacio entre vos y el pensamiento.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Observar</p>
+            <h3>Lo que cuesta pelear</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Durante un tiempo, observá a qué le hacés fuerza por dentro: una emoción, un recuerdo, una sensación. Anotá qué hacés para no sentirla y qué te cuesta eso: tiempo, vínculos, cosas que dejaste de hacer.</p>
+              <p>Llevá una de esas peleas al ejercicio de <a href="#cuerda">soltar la cuerda</a>.</p>
+              <details><summary>Si se traba</summary><p>Si te parece que no peleás con nada, mirá lo que evitás: lugares, conversaciones, decisiones postergadas. La evitación es la pelea más silenciosa.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-act-2">Con qué peleo, qué hago para no sentirlo, cuánto me cuesta…</label>
+            <textarea class="lab-texto" id="rc-act-2" rows="3" placeholder="Con qué peleo, qué hago para no sentirlo, cuánto me cuesta…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando ves con claridad una pelea interna y su costo.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Hacerlo propio</p>
+            <h3>Hacia dónde querés ir</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Completá <a href="#matriz">la matriz ACT</a> con tu situación: qué te importa, qué aparece adentro cuando vas hacia eso, qué hacés para alejarte y qué podrías hacer para acercarte.</p>
+              <p>Elegí un valor y escribilo como una dirección, no como una meta: «cuidar», «aprender», «estar cerca».</p>
+              <details><summary>Si se traba</summary><p>Si no sabés qué valorás, mirá lo que te duele: suele doler donde algo importa. También podés preguntarte qué querés que digan de vos las personas que querés.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-act-3">Mi matriz… El valor que elijo…</label>
+            <textarea class="lab-texto" id="rc-act-3" rows="3" placeholder="Mi matriz… El valor que elijo…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando tenés un valor elegido y una idea de qué acciones van hacia él.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Experimentar</p>
+            <h3>Actuar con la incomodidad a bordo</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Diseñá una <a href="#acciones">acción comprometida</a> pequeña, concreta y en dirección a tu valor. Hacela aunque aparezca el miedo, la duda o la vergüenza: no hace falta que se vayan, solo que no manejen.</p>
+              <p>Antes anotá qué esperás sentir; después, qué sentiste y qué hiciste igual.</p>
+              <details><summary>Si se traba</summary><p>Si no sale, achicá la acción a la mitad, y a la mitad otra vez si hace falta. Una acción mínima hecha vale más que una grande planificada.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-act-4">La acción, lo que sentí, lo que hice igual…</label>
+            <textarea class="lab-texto" id="rc-act-4" rows="3" placeholder="La acción, lo que sentí, lo que hice igual…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando hiciste algo valioso con la incomodidad presente.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 5 · Asimilar</p>
+            <h3>Qué cambió</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Releé tus notas. Preguntate qué cambió cuando dejaste de pelear con lo que sentías: no si sentís menos, sino si vivís más cerca de lo que te importa.</p>
+              <details><summary>Si se traba</summary><p>Si te encontrás de nuevo peleando, es parte del proceso. La flexibilidad no es un lugar al que se llega, sino un movimiento que se practica.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-act-5">Lo que cambió, lo que me llevo, el próximo paso…</label>
+            <textarea class="lab-texto" id="rc-act-5" rows="3" placeholder="Lo que cambió, lo que me llevo, el próximo paso…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> podés profundizar en los tres niveles: <a href="/laboratorio-act-abierto/">abierto</a>, <a href="/laboratorio-act-consciente/">consciente</a> y <a href="/laboratorio-act-comprometido/">comprometido</a>.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 5.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
 

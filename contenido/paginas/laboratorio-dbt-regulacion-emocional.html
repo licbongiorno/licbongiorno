@@ -7,7 +7,7 @@
   "antetitulo": "Laboratorio DBT · Módulo 3",
   "h1": "DBT: <em>regulación emocional</em>",
   "bajada": "Entender para qué sirve cada emoción, ponerle nombre a lo que sentís y armar una vida que te deje menos expuesto a que la emoción te desborde.",
-  "respuesta": "El módulo de regulación emocional del laboratorio de habilidades DBT propone ejercicios inspirados en la Terapia Dialéctico Conductual de Marsha Linehan: para qué sirven las emociones, un modelo para describirlas (disparador, interpretación, sensaciones, impulso, expresión y consecuencias), reducir la vulnerabilidad con las habilidades ABC (acumular emociones positivas, construir maestría y anticiparse), resolver problemas y un plan de 7 días. Verificar los hechos, acción opuesta y cuidar el cuerpo están en el laboratorio de primeros auxilios. Es un recurso de práctica y no reemplaza un tratamiento DBT.",
+  "respuesta": "El módulo de regulación emocional del laboratorio de habilidades DBT propone ejercicios inspirados en la Terapia Dialéctico Conductual de Marsha Linehan: para qué sirven las emociones, un modelo para describirlas (disparador, interpretación, sensaciones, impulso, expresión y consecuencias), reducir la vulnerabilidad con las habilidades ABC (acumular emociones positivas, construir maestría y anticiparse), resolver problemas y un recorrido propio. Verificar los hechos, acción opuesta y cuidar el cuerpo están en el laboratorio de primeros auxilios. Es un recurso de práctica y no reemplaza un tratamiento DBT.",
   "scripts": ["lab-base.js", "laboratorio-dbt-regulacion.js", "escenas.js"],
   "wa_tema": "el módulo de regulación emocional de DBT",
   "articulos": ["trastorno-limite-de-la-personalidad", "inteligencia-emocional", "el-enojo"]
@@ -37,7 +37,7 @@
       <a href="#maestria">Construir maestría</a>
       <a href="#anticiparse">Anticiparse</a>
       <a href="#problemas">Resolver el problema</a>
-      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#recorrido">Un recorrido propio</a>
     </nav>
 
     <div class="prosa revelar" style="margin-top:2rem"><h2>Para empezar: entender lo que sentís</h2></div>
@@ -142,22 +142,75 @@
       </form>
     </section>
 
-    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">07</p>
-      <h2 id="t-siete">Plan de 7 días</h2>
-      <p class="lab-estacion__bajada">Una práctica por día. Marcá las que vayas haciendo; queda guardado solo en este navegador.</p>
-      <div class="lab-tarjeta" data-lab-plan="dbt-regulacion">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Nombrar.</strong> Tres veces en el día, ponele nombre e intensidad a lo que sentís.</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Desarmar.</strong> Describí una emoción del día con los seis pasos.</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Algo agradable.</strong> Hacé algo agradable y prestale toda la atención.</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Maestría.</strong> Hacé un desafío pequeño y posible.</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Cuidar el cuerpo.</strong> Comé a horario, dormí lo suficiente y movete un poco.</span></label></li>
-          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Anticiparse.</strong> Ensayá en la imaginación una situación difícil que se viene.</span></label></li>
-          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Un paso de valor.</strong> Dá un paso hacia algo que te importa a largo plazo.</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cinco momentos, sin fechas: entender para qué sirve una emoción, describirla, ver qué te hace más vulnerable, construir lo que te sostiene y anticiparte. Cada uno lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="dbt-regulacion-emocional" data-recorrido-titulo="Recorrido DBT: regulación emocional">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Experimentarlo</p>
+            <h3>Nombrar</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Leé <a href="#funciones">para qué sirven las emociones</a>. Después, varias veces al día, ponele nombre e intensidad (del 0 al 10) a lo que sentís.</p>
+              <details><summary>Si se traba</summary><p>Si solo te salen «bien», «mal» o «estresado», usá una rueda de emociones o el <a href="/laboratorio-de-emociones/">laboratorio de emociones</a> para encontrar palabras más precisas.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-dbt-regulacion-emocional-1">Emociones, intensidades, momentos…</label>
+            <textarea class="lab-texto" id="rc-dbt-regulacion-emocional-1" rows="3" placeholder="Emociones, intensidades, momentos…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando podés nombrar lo que sentís con más precisión que antes.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Observar</p>
+            <h3>Desarmar una emoción</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Elegí una emoción fuerte reciente y <a href="#describir">describila con los seis pasos</a>: el disparador, la interpretación, las sensaciones, el impulso, lo que hiciste y lo que vino después.</p>
+              <details><summary>Si se traba</summary><p>Si cuesta encontrar el disparador, empezá por el final: lo que hiciste, y andá hacia atrás.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-dbt-regulacion-emocional-2">Los seis pasos de mi emoción…</label>
+            <textarea class="lab-texto" id="rc-dbt-regulacion-emocional-2" rows="3" placeholder="Los seis pasos de mi emoción…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando ves la cadena completa de una emoción.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Hacerlo propio</p>
+            <h3>Tu vulnerabilidad</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Revisá qué te hace más vulnerable, como en <a href="#vulnerabilidad">reducir la vulnerabilidad</a>: sueño, comida, enfermedad, sustancias, falta de movimiento. Elegí uno para cuidar.</p>
+              <details><summary>Si se traba</summary><p>Si todo parece estar mal, no cambies todo. Elegí lo más fácil.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-dbt-regulacion-emocional-3">Lo que me hace vulnerable, lo que elijo cuidar…</label>
+            <textarea class="lab-texto" id="rc-dbt-regulacion-emocional-3" rows="3" placeholder="Lo que me hace vulnerable, lo que elijo cuidar…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando elegiste algo concreto para cuidar y lo estás sosteniendo.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Construir</p>
+            <h3>Maestría y cosas agradables</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé algo agradable prestándole toda la atención, y un desafío pequeño y posible, como en <a href="#maestria">construir maestría</a>. Las emociones positivas no se esperan: se cultivan.</p>
+              <details><summary>Si se traba</summary><p>Si no disfrutás nada, hacelo igual, con atención. A veces el disfrute llega después de la acción.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-dbt-regulacion-emocional-4">Lo agradable que hice, el desafío…</label>
+            <textarea class="lab-texto" id="rc-dbt-regulacion-emocional-4" rows="3" placeholder="Lo agradable que hice, el desafío…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando tenés algunas experiencias que te sostienen.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 5 · Anticiparse</p>
+            <h3>La situación que se viene</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Ensayá en la imaginación una situación difícil que se viene, como en <a href="#anticiparse">anticiparse</a>. Si la emoción no encaja con los hechos, probá <a href="#problemas">resolver el problema</a> o la acción opuesta.</p>
+              <details><summary>Si se traba</summary><p>Si el ensayo te angustia mucho, hacelo más corto o con alguien al lado.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-dbt-regulacion-emocional-5">La situación, el ensayo, lo que haría…</label>
+            <textarea class="lab-texto" id="rc-dbt-regulacion-emocional-5" rows="3" placeholder="La situación, el ensayo, lo que haría…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> podés volver al momento 2 con otra emoción. Para las crisis, está la <a href="/laboratorio-dbt-tolerancia-al-malestar/">tolerancia al malestar</a>.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 5.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
 

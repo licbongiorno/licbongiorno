@@ -101,7 +101,7 @@
       <a href="#mis-esquemas">Los que reconozco</a>
       <a href="#modos">Los modos</a>
       <a href="#dialogo">Diálogo de modos</a>
-      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#recorrido">Un recorrido propio</a>
     </nav>
 
     <section class="lab-estacion revelar" id="dominios" aria-labelledby="t-dominios">
@@ -191,22 +191,75 @@
       </form>
     </section>
 
-    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">06</p>
-      <h2 id="t-siete">Plan de 7 días</h2>
-      <p class="lab-estacion__bajada">Una práctica por día. Marcá las que vayas haciendo; queda guardado solo en este navegador.</p>
-      <div class="lab-tarjeta" data-lab-plan="esquemas">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Los dominios.</strong> Leé los cinco y marcá cuál resuena más.</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Un esquema.</strong> Completá el ejercicio con el esquema que más reconocés.</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Cuándo se activa.</strong> Notá en qué momento del día aparece.</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. El modo.</strong> Cuando reacciones fuerte, preguntate qué modo está al mando.</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. El niño.</strong> Hacé algo de cuidado por tu niño vulnerable.</span></label></li>
-          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Un límite al crítico.</strong> Respondele con la voz del adulto sano.</span></label></li>
-          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Jugar.</strong> Dale espacio al niño feliz: algo solo por disfrute.</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cinco momentos, sin fechas: conocer los dominios, reconocer tu esquema, ver cuándo se activa, identificar el modo al mando y responder desde el adulto sano. Cada uno lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="de-esquemas" data-recorrido-titulo="Recorrido de esquemas">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Experimentarlo</p>
+            <h3>Los dominios</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Leé <a href="#dominios">los cinco dominios</a> y hacé <a href="#reconocer">¿qué esquema es?</a>. Marcá cuál resuena más.</p>
+              <details><summary>Si se traba</summary><p>Si resuenan varios, es normal. Elegí el que más te toque hoy.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-esquemas-1">El dominio que resuena, por qué…</label>
+            <textarea class="lab-texto" id="rc-de-esquemas-1" rows="3" placeholder="El dominio que resuena, por qué…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando tenés un dominio o un esquema que te resuena.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Hacerlo propio</p>
+            <h3>Tu esquema</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Completá <a href="#mis-esquemas">los que reconozco</a> con el esquema que más reconocés. Pensá qué necesidad de la infancia quedó sin cubrir.</p>
+              <details><summary>Si se traba</summary><p>Si aparecen recuerdos dolorosos, frená cuando lo necesites. Este trabajo se hace mejor acompañado.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-esquemas-2">Mi esquema, de dónde viene, qué necesidad no se cubrió…</label>
+            <textarea class="lab-texto" id="rc-de-esquemas-2" rows="3" placeholder="Mi esquema, de dónde viene, qué necesidad no se cubrió…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando entendés de dónde viene ese esquema.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Observar</p>
+            <h3>Cuándo se activa</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Durante un tiempo, notá cuándo se activa: qué situación, qué sentís, qué hacés. Fijate si te rendís a él, lo evitás o lo compensás.</p>
+              <details><summary>Si se traba</summary><p>Si no lo ves en el momento, revisá al final del día cuándo reaccionaste más fuerte de lo que la situación pedía.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-esquemas-3">Situación, emoción, reacción…</label>
+            <textarea class="lab-texto" id="rc-de-esquemas-3" rows="3" placeholder="Situación, emoción, reacción…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando reconocés tus disparadores.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Modos</p>
+            <h3>Quién está al mando</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Leé <a href="#modos">los modos</a>. Cuando reacciones fuerte, preguntate qué modo está al mando: el niño vulnerable, el crítico, el protector desapegado, el adulto sano.</p>
+              <details><summary>Si se traba</summary><p>Si cuesta identificarlos en el momento, hacelo después, con calma.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-esquemas-4">La escena, el modo al mando…</label>
+            <textarea class="lab-texto" id="rc-de-esquemas-4" rows="3" placeholder="La escena, el modo al mando…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando podés nombrar los modos en una escena tuya.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 5 · Experimentar</p>
+            <h3>El adulto sano</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé el <a href="#dialogo">diálogo de modos</a>: dale voz al crítico y respondele desde el adulto sano. Hacé algo de cuidado por tu niño vulnerable y algo solo por disfrute.</p>
+              <details><summary>Si se traba</summary><p>Si el adulto sano no aparece, imaginá cómo hablaría alguien sabio y cálido que conozcas.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-esquemas-5">El diálogo, el cuidado, el disfrute…</label>
+            <textarea class="lab-texto" id="rc-de-esquemas-5" rows="3" placeholder="El diálogo, el cuidado, el disfrute…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> el trabajo con esquemas es largo y suele necesitar acompañamiento. Si algo te movió mucho, vale la pena consultar.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 5.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
 

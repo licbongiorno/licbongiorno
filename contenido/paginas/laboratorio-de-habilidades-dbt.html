@@ -48,9 +48,9 @@
       <a href="#kit">Kit de crisis</a>
       <a href="#hechos">Verificar los hechos</a>
       <a href="#accion-opuesta">Acción opuesta</a>
-      <a href="#cuidados">Cuidar el cuerpo</a>
+      <a href="#recorrido">Un recorrido propio</a>
       <a href="#pedir">Pedir con claridad</a>
-      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#siete-dias">recorrido propio</a>
     </nav>
 
     <section class="lab-estacion revelar" id="atencion" aria-labelledby="t-atencion">
@@ -185,20 +185,76 @@
       </div>
     </section>
 
-    <section class="lab-estacion revelar" id="cuidados" aria-labelledby="t-cuidados">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">08 · Regulación emocional</p>
-      <h2 id="t-cuidados">Cuidar el cuerpo para cuidar las emociones</h2>
-      <p class="lab-estacion__bajada">Un cuerpo cansado, sin comer o enfermo es mucho más vulnerable a las emociones intensas. Linehan lo resume en un grupo de habilidades de cuidado básico. Marcá lo que hiciste hoy:</p>
-      <div class="lab-tarjeta" data-lab-plan="dbt-cuidados" data-lab-plan-unidad="">
-        <ul class="lab-plan">
-          <li><label><input type="checkbox" value="salud"> <span><strong>Atendí mi salud física</strong> (tomé la medicación indicada, fui al médico si hacía falta).</span></label></li>
-          <li><label><input type="checkbox" value="comer"> <span><strong>Comí de forma equilibrada</strong>, sin saltear comidas ni comer de más.</span></label></li>
-          <li><label><input type="checkbox" value="sustancias"> <span><strong>Evité el alcohol y otras sustancias</strong> que alteran el ánimo.</span></label></li>
-          <li><label><input type="checkbox" value="dormir"> <span><strong>Dormí lo suficiente</strong>, ni de menos ni de más.</span></label></li>
-          <li><label><input type="checkbox" value="mover"> <span><strong>Me moví</strong>: caminé, hice ejercicio o me estiré.</span></label></li>
-        </ul>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 5</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar un día nuevo</button></div>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cinco momentos, sin fechas, uno por cada familia de habilidades. Se practican primero con malestares chicos, para que estén a mano cuando llegue uno grande. Cada momento lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="de-habilidades-dbt" data-recorrido-titulo="Recorrido DBT">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Atención plena</p>
+            <h3>Observar sin juzgar</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#atencion">observar sin juzgar</a> con objetos cotidianos y después con emociones leves. Es la base de todo lo demás.</p>
+              <details><summary>Si se traba</summary><p>Si aparecen juicios, notalos y volvé a describir. Eso es la práctica.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-habilidades-dbt-1">Lo que observé…</label>
+            <textarea class="lab-texto" id="rc-de-habilidades-dbt-1" rows="3" placeholder="Lo que observé…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando podés observar una emoción sin engancharte enseguida.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Tolerancia</p>
+            <h3>Tu kit y el STOP</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Armá tu <a href="#kit">kit de crisis</a>. Practicá <a href="#stop">STOP</a> en situaciones de enojo leve, y probá <a href="#tip">TIP</a> o <a href="#pros-contras">pros y contras</a> cuando el impulso sea más fuerte.</p>
+              <details><summary>Si se traba</summary><p>Si en el momento te olvidás de todo, es normal. Anotá después qué hubiera servido; así se va grabando.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-habilidades-dbt-2">Mi kit, cuándo usé STOP, cómo fue…</label>
+            <textarea class="lab-texto" id="rc-de-habilidades-dbt-2" rows="3" placeholder="Mi kit, cuándo usé STOP, cómo fue…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando usaste al menos una habilidad en un momento de tensión real.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Regulación</p>
+            <h3>Verificar los hechos</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Ante una emoción fuerte, <a href="#hechos">verificá los hechos</a>: qué pasó exactamente y qué otras explicaciones hay. Si la emoción no encaja con los hechos, probá la <a href="#accion-opuesta">acción opuesta</a>.</p>
+              <p>Revisá también los <a href="#recorrido">Un recorrido propio</a> que más descuidás.</p>
+              <details><summary>Si se traba</summary><p>Si la emoción sí encaja con los hechos, no es un error: es una señal. Ahí corresponde resolver el problema, no cambiar la emoción.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-habilidades-dbt-3">Hechos, interpretaciones, acción opuesta…</label>
+            <textarea class="lab-texto" id="rc-de-habilidades-dbt-3" rows="3" placeholder="Hechos, interpretaciones, acción opuesta…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando pudiste separar hechos de interpretaciones en una situación propia.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Vínculos</p>
+            <h3>Pedir con claridad</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Armá un <a href="#pedir">pedido en cuatro pasos</a> y hacelo. Anotá qué temías y qué pasó.</p>
+              <details><summary>Si se traba</summary><p>Empezá con un pedido de bajo riesgo. La habilidad se construye de lo fácil a lo difícil.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-habilidades-dbt-4">El pedido, cómo fue…</label>
+            <textarea class="lab-texto" id="rc-de-habilidades-dbt-4" rows="3" placeholder="El pedido, cómo fue…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando hiciste el pedido.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 5 · Asimilar</p>
+            <h3>Tu caja de herramientas</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Releé tus notas y escribí qué habilidades te sirvieron más y en qué situaciones. Esa es tu caja de herramientas personal.</p>
+              <details><summary>Si se traba</summary><p>Si sentís que necesitás más que esto, la DBT completa incluye terapia individual, grupo de habilidades y acompañamiento entre sesiones.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-habilidades-dbt-5">Las habilidades que me sirven y cuándo…</label>
+            <textarea class="lab-texto" id="rc-de-habilidades-dbt-5" rows="3" placeholder="Las habilidades que me sirven y cuándo…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> podés profundizar en cada módulo: <a href="/laboratorio-dbt-atencion-plena/">atención plena</a>, <a href="/laboratorio-dbt-tolerancia-al-malestar/">tolerancia</a>, <a href="/laboratorio-dbt-regulacion-emocional/">regulación</a> y <a href="/laboratorio-dbt-efectividad-interpersonal/">efectividad interpersonal</a>.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+        </ol>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 5.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
 
@@ -222,7 +278,7 @@
 
     <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete">
       <p class="lab-estacion__num">10</p>
-      <h2 id="t-siete">Plan de 7 días</h2>
+      <h2 id="t-siete">recorrido propio</h2>
       <p class="lab-estacion__bajada">Una habilidad por día, en momentos tranquilos. Queda guardado solo en este navegador.</p>
       <div class="lab-tarjeta" data-lab-plan="dbt">
         <ol class="lab-plan">

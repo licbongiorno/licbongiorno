@@ -7,7 +7,7 @@
   "antetitulo": "Laboratorio ACT · Nivel 1, básico",
   "h1": "ACT: <em>abrirse</em>",
   "bajada": "Dejar de pelear con lo que sentís y pensás, para que deje de manejarte. Ejercicios de aceptación y defusión, el primer pilar de la flexibilidad psicológica.",
-  "respuesta": "El nivel básico del laboratorio ACT trabaja el pilar «abierto» de la terapia de aceptación y compromiso (Hayes, Strosahl y Wilson): la aceptación (hacer lugar a las emociones difíciles en lugar de luchar contra ellas) y la defusión (tomar distancia de los pensamientos). Incluye la escala de disposición, el ejercicio de expansión, nombrar la historia, la palabra repetida y la metáfora de las arenas movedizas, con un plan de 7 días. No reemplaza una terapia.",
+  "respuesta": "El nivel básico del laboratorio ACT trabaja el pilar «abierto» de la terapia de aceptación y compromiso (Hayes, Strosahl y Wilson): la aceptación (hacer lugar a las emociones difíciles en lugar de luchar contra ellas) y la defusión (tomar distancia de los pensamientos). Incluye la escala de disposición, el ejercicio de expansión, nombrar la historia, la palabra repetida y la metáfora de las arenas movedizas, con un recorrido propio. No reemplaza una terapia.",
   "scripts": ["lab-base.js", "laboratorio-act-niveles.js", "escenas.js"],
   "wa_tema": "el nivel básico del laboratorio ACT",
   "articulos": ["inteligencia-emocional"]
@@ -32,7 +32,7 @@
       <a href="#expansion">Hacer lugar</a>
       <a href="#historia">Nombrar la historia</a>
       <a href="#palabra">La palabra repetida</a>
-      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#recorrido">Un recorrido propio</a>
     </nav>
 
     <section class="lab-estacion revelar" id="arenas" aria-labelledby="t-arenas">
@@ -118,22 +118,65 @@
       </div>
     </section>
 
-    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">06</p>
-      <h2 id="t-siete">Plan de 7 días</h2>
-      <p class="lab-estacion__bajada">Una práctica por día. Marcá las que vayas haciendo; queda guardado solo en este navegador.</p>
-      <div class="lab-tarjeta" data-lab-plan="act-abierto">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. El costo.</strong> Completá el ejercicio del costo de evitar.</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. No patalear.</strong> Ante una molestia chica, dejá de pelear con ella durante un minuto.</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Hacer lugar.</strong> Hacé el ejercicio de expansión.</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Títulos.</strong> Ponele título a tres historias de tu mente.</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Gracias, mente.</strong> Cuando aparezca una historia, nombrala y seguí con lo tuyo.</span></label></li>
-          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. La palabra.</strong> Hacé el ejercicio de la palabra repetida.</span></label></li>
-          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Dispuesto.</strong> Hacé algo que evitabas, con la incomodidad a bordo.</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cuatro momentos, sin fechas: ver qué te cuesta evitar, practicar hacer lugar con lo chico, tomar distancia de tus historias y abrirte a algo que venías esquivando. Cada uno lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="act-abierto" data-recorrido-titulo="Recorrido ACT: abierto">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Experimentarlo</p>
+            <h3>Las arenas movedizas</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Leé <a href="#arenas">las arenas movedizas</a> y después hacé el ejercicio de <a href="#evitar">el costo de evitar</a> con algo que venís esquivando. Escribí qué ganás a corto plazo y qué perdés a largo plazo.</p>
+              <details><summary>Si se traba</summary><p>Si evitar te parece lo razonable, puede que a veces lo sea. La pregunta no es si evitás, sino si te está costando lo que te importa.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-act-abierto-1">Lo que evito, lo que gano, lo que pierdo…</label>
+            <textarea class="lab-texto" id="rc-act-abierto-1" rows="3" placeholder="Lo que evito, lo que gano, lo que pierdo…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando ves el costo de una evitación concreta.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Practicar con lo chico</p>
+            <h3>Hacer lugar</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Antes de ir a lo grande, practicá con molestias pequeñas: una fila, un ruido, una picazón. Dejá de pelear con ellas un minuto y hacé el ejercicio de <a href="#expansion">expansión</a>: respirá alrededor de la sensación, dale espacio, describila.</p>
+              <p>Cuando te salga con lo chico, probá con una emoción un poco más grande.</p>
+              <details><summary>Si se traba</summary><p>Hacer lugar no es que te guste. Si sentís que estás «aguantando», bajá la intensidad: elegí algo más chico.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-act-abierto-2">Con qué practiqué, qué pasó al hacer lugar…</label>
+            <textarea class="lab-texto" id="rc-act-abierto-2" rows="3" placeholder="Con qué practiqué, qué pasó al hacer lugar…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando pudiste quedarte con una incomodidad sin pelearla, aunque sea un rato.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Hacerlo propio</p>
+            <h3>Las historias de tu mente</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Identificá dos o tres historias que tu mente te cuenta seguido y <a href="#historia">ponele título</a> a cada una: «la historia del que no da la talla», «la historia de que todo sale mal». Cuando aparezcan, nombralas y seguí con lo tuyo.</p>
+              <p>Con la palabra que más pesa, hacé el ejercicio de <a href="#palabra">la palabra repetida</a>.</p>
+              <details><summary>Si se traba</summary><p>Si el título suena burlón, cambialo por uno más amable. No se trata de ridiculizar lo que sentís, sino de verlo como historia.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-act-abierto-3">Mis historias y sus títulos…</label>
+            <textarea class="lab-texto" id="rc-act-abierto-3" rows="3" placeholder="Mis historias y sus títulos…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando reconocés tus historias cuando aparecen.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Experimentar</p>
+            <h3>Dispuesto</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Volvé a lo que anotaste en el momento 1. Elegí un paso pequeño hacia eso que evitabas y dalo con la incomodidad a bordo. Anotá qué apareció y qué hiciste con eso.</p>
+              <details><summary>Si se traba</summary><p>Si es demasiado, buscá un paso intermedio. La disposición se gradúa: no es todo o nada.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-act-abierto-4">El paso, lo que apareció, lo que hice con eso…</label>
+            <textarea class="lab-texto" id="rc-act-abierto-4" rows="3" placeholder="El paso, lo que apareció, lo que hice con eso…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> podés volver al momento 2 con algo un poco más grande, o seguir con el nivel <a href="/laboratorio-act-consciente/">consciente</a>.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 4.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
 

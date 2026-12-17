@@ -1,13 +1,13 @@
 <!--{
   "ruta": "/laboratorio-dbt-atencion-plena/",
   "titulo": "DBT: atención plena, ejercicios del módulo",
-  "descripcion": "Módulo de atención plena de la DBT de Marsha Linehan: mente sabia, habilidades «qué» y «cómo», observar sin juzgar y un plan de 7 días.",
+  "descripcion": "Módulo de atención plena de la DBT de Marsha Linehan: mente sabia, habilidades «qué» y «cómo», observar sin juzgar y un recorrido propio.",
   "prioridad": 0.6,
   "migas": [["Recursos", "/recursos/"], ["Laboratorios", "/laboratorios/"], ["Habilidades DBT", "/laboratorio-de-habilidades-dbt/"], ["Atención plena", "/laboratorio-dbt-atencion-plena/"]],
   "antetitulo": "Laboratorio DBT · Módulo 1",
   "h1": "DBT: <em>atención plena</em>",
   "bajada": "La base de todas las demás habilidades: darte cuenta de lo que pasa adentro y afuera, sin quedar arrastrado por la emoción ni encerrado en la lógica fría.",
-  "respuesta": "El módulo de atención plena del laboratorio de habilidades DBT propone ejercicios inspirados en la Terapia Dialéctico Conductual de Marsha Linehan: los tres estados de la mente (emocional, razonable y sabia), las habilidades «qué» (observar, describir, participar) y las habilidades «cómo» (sin juzgar, una cosa a la vez, con efectividad), con prácticas guiadas, un ejercicio para transformar juicios en descripciones y un plan de 7 días. Es un recurso de práctica y no reemplaza un tratamiento DBT.",
+  "respuesta": "El módulo de atención plena del laboratorio de habilidades DBT propone ejercicios inspirados en la Terapia Dialéctico Conductual de Marsha Linehan: los tres estados de la mente (emocional, razonable y sabia), las habilidades «qué» (observar, describir, participar) y las habilidades «cómo» (sin juzgar, una cosa a la vez, con efectividad), con prácticas guiadas, un ejercicio para transformar juicios en descripciones y un recorrido propio. Es un recurso de práctica y no reemplaza un tratamiento DBT.",
   "scripts": ["lab-base.js", "laboratorio-dbt-atencion.js", "escenas.js"],
   "wa_tema": "el módulo de atención plena de DBT",
   "articulos": ["inteligencia-emocional", "marsha-linehan"]
@@ -37,7 +37,7 @@
       <a href="#como">Sin juzgar, una cosa a la vez, con efectividad</a>
       <a href="#juicios">De juicio a descripción</a>
       <a href="#mente-sabia">Consultar a la mente sabia</a>
-      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#recorrido">Un recorrido propio</a>
     </nav>
 
     <div class="prosa revelar" style="margin-top:2rem"><h2>Para empezar</h2></div>
@@ -147,22 +147,75 @@
       </div>
     </section>
 
-    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">07</p>
-      <h2 id="t-siete">Plan de 7 días</h2>
-      <p class="lab-estacion__bajada">Una práctica por día. Marcá las que vayas haciendo; queda guardado solo en este navegador.</p>
-      <div class="lab-tarjeta" data-lab-plan="dbt-atencion-plena">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. ¿Qué mente?</strong> Tres veces en el día, preguntate desde qué estado de la mente estás actuando.</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Observar.</strong> Hacé el minuto de observar al despertar.</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Describir.</strong> Describí una emoción del día solo con hechos y sensaciones.</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Contar juicios.</strong> Durante una hora, contá cuántos juicios hacés.</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Una cosa a la vez.</strong> Hacé una comida completa sin pantallas.</span></label></li>
-          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Participar.</strong> Entregate por completo a algo que te guste: bailar, cocinar, jugar.</span></label></li>
-          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Mente sabia.</strong> Consultá a la mente sabia sobre una decisión pendiente.</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cinco momentos, sin fechas. En DBT las habilidades se practican primero cuando estás tranquilo, para que estén a mano cuando las necesites. Cada momento lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="dbt-atencion-plena" data-recorrido-titulo="Recorrido DBT: atención plena">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Experimentarlo</p>
+            <h3>¿Desde qué mente?</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Leé <a href="#estados">los tres estados de la mente</a>. Durante un tiempo, preguntate varias veces al día desde dónde estás actuando: mente emocional, mente racional o mente sabia.</p>
+              <details><summary>Si se traba</summary><p>Si siempre te parece que estás en la racional, mirá el cuerpo: la mente emocional a veces se disfraza de razonamiento.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-dbt-atencion-plena-1">Cuándo, en qué mente estaba, cómo me di cuenta…</label>
+            <textarea class="lab-texto" id="rc-dbt-atencion-plena-1" rows="3" placeholder="Cuándo, en qué mente estaba, cómo me di cuenta…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando reconocés con cierta facilidad en qué estado estás.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Practicar el qué</p>
+            <h3>Observar, describir, participar</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#observar">un minuto de observar</a> con distintas cosas: un sonido, una fruta, una emoción leve. Después describí una emoción del día solo con hechos y sensaciones, como en <a href="#que">las habilidades «qué»</a>.</p>
+              <details><summary>Si se traba</summary><p>Si al describir aparecen interpretaciones («siento que me rechazan»), separalas: el rechazo es una interpretación; el nudo en el pecho, un hecho.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-dbt-atencion-plena-2">Lo que observé y describí…</label>
+            <textarea class="lab-texto" id="rc-dbt-atencion-plena-2" rows="3" placeholder="Lo que observé y describí…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando podés describir algo sin mezclarlo con lo que pensás de eso.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Practicar el cómo</p>
+            <h3>Sin juzgar, una cosa a la vez</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Elegí una de <a href="#como">las habilidades «cómo»</a>. Durante una hora, contá cuántos juicios hacés. Después pasá algunos de <a href="#juicios">juicio a descripción</a>.</p>
+              <details><summary>Si se traba</summary><p>Si te encontrás juzgándote por juzgar, contalo como un juicio más, sin agregarle otro.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-dbt-atencion-plena-3">Cuántos juicios, cuáles traduje…</label>
+            <textarea class="lab-texto" id="rc-dbt-atencion-plena-3" rows="3" placeholder="Cuántos juicios, cuáles traduje…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando ves cuántos juicios hacés y podés traducir alguno.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Hacerlo propio</p>
+            <h3>Participar</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Entregate por completo a algo que te guste: cocinar, bailar, jugar, caminar. Sin registrarlo ni evaluarlo. Al terminar, anotá cómo fue.</p>
+              <details><summary>Si se traba</summary><p>Si no podés soltarte, empezá con algo que hacías de chico o que hacés cuando nadie mira.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-dbt-atencion-plena-4">Qué hice, cómo fue estar entero ahí…</label>
+            <textarea class="lab-texto" id="rc-dbt-atencion-plena-4" rows="3" placeholder="Qué hice, cómo fue estar entero ahí…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando tuviste al menos un rato de participación completa.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 5 · Aplicar</p>
+            <h3>Consultar a la mente sabia</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Llevá una decisión pendiente al ejercicio de <a href="#mente-sabia">la mente sabia</a>. Anotá qué te dice la mente emocional, qué te dice la racional y qué aparece cuando las escuchás juntas.</p>
+              <details><summary>Si se traba</summary><p>Si la mente sabia no aparece, no la fuerces. A veces se escucha mejor después de dormir o caminar.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-dbt-atencion-plena-5">La decisión, lo que dice cada mente, lo que aparece…</label>
+            <textarea class="lab-texto" id="rc-dbt-atencion-plena-5" rows="3" placeholder="La decisión, lo que dice cada mente, lo que aparece…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> estas habilidades son la base de las otras de DBT: <a href="/laboratorio-dbt-tolerancia-al-malestar/">tolerancia al malestar</a>, <a href="/laboratorio-dbt-regulacion-emocional/">regulación emocional</a> y <a href="/laboratorio-dbt-efectividad-interpersonal/">efectividad interpersonal</a>.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 5.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
 
