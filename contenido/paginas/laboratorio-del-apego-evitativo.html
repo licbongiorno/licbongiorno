@@ -7,7 +7,7 @@
   "antetitulo": "Laboratorio de apego · Evitativo",
   "h1": "Del apego evitativo: <em>acercarse sin perderse</em>",
   "bajada": "Arreglarse solo fue, alguna vez, la forma más segura de estar. Herramientas para notar cuándo la distancia te protege y cuándo te deja solo, y para acercarte en dosis que puedas sostener.",
-  "respuesta": "El laboratorio del apego evitativo propone herramientas para pasar de la desactivación a la seguridad: reconocer las estrategias de distancia, como buscar defectos, idealizar a otro, retirarse sin avisar o minimizar lo que se siente; escuchar las señales del cuerpo, que según estudios como el de Mary Dozier y Roger Kobak (1992) se activa aunque la persona diga no sentir nada; revisar la historia de la autosuficiencia; ensayar dosis graduales de cercanía; pedir espacio con aviso y con regreso; quedarse cuando el otro sufre, respondiendo a sus intentos de conexión; entender, con Brooke Feeney, que aceptar la dependencia promueve la autonomía, y seguir un plan de 7 días. No es un diagnóstico ni reemplaza la terapia.",
+  "respuesta": "El laboratorio del apego evitativo propone herramientas para pasar de la desactivación a la seguridad: reconocer las estrategias de distancia, como buscar defectos, idealizar a otro, retirarse sin avisar o minimizar lo que se siente; escuchar las señales del cuerpo, que según estudios como el de Mary Dozier y Roger Kobak (1992) se activa aunque la persona diga no sentir nada; revisar la historia de la autosuficiencia; ensayar dosis graduales de cercanía; pedir espacio con aviso y con regreso; quedarse cuando el otro sufre, respondiendo a sus intentos de conexión; entender, con Brooke Feeney, que aceptar la dependencia promueve la autonomía, y seguir un recorrido propio. No es un diagnóstico ni reemplaza la terapia.",
   "scripts": ["lab-base.js", "laboratorio-apego.js"],
   "wa_tema": "el laboratorio del apego evitativo",
   "articulos": ["como-trabajar-el-apego-evitativo", "apego-ansioso-y-evitativo", "como-es-un-apego-seguro"]
@@ -34,7 +34,7 @@
       <a href="#avisar">Irse avisando</a>
       <a href="#quedarse">Quedarse cuando el otro sufre</a>
       <a href="#paradoja">La paradoja de la dependencia</a>
-      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#recorrido">Un recorrido propio</a>
     </nav>
 
     <section class="lab-estacion revelar" id="distancia" aria-labelledby="t-distancia">
@@ -148,22 +148,75 @@
       </form>
     </section>
 
-    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete-dias">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">08</p>
-      <h2 id="t-siete-dias">Plan de 7 días</h2>
-      <p class="lab-estacion__bajada">Una práctica por día. Marcá las que vayas haciendo; queda guardado solo en este navegador.</p>
-      <div class="lab-tarjeta" data-lab-plan="apego-evitativo">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Estrategias.</strong> Notá una estrategia de distancia en el día, sin juzgarte.</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Cuerpo.</strong> Hacé el recorrido corporal con una escena de cercanía o despedida.</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Una emoción.</strong> Nombrá en voz alta, a alguien, una emoción que sentiste hoy.</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Dosis.</strong> Probá una dosis de cercanía y registrala.</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Avisar.</strong> Si necesitás espacio, pedilo con aviso y con hora de regreso.</span></label></li>
-          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Quedarse.</strong> Cuando alguien te cuente algo difícil, escuchá sin resolver.</span></label></li>
-          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Dejarse ayudar.</strong> Aceptá una ayuda que podrías haber resuelto solo.</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cinco momentos, sin fechas: reconocer tus estrategias de distancia, escuchar al cuerpo, entender la historia de arreglarte solo, probar dosis de cercanía y quedarte. Cada momento lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="del-apego-evitativo" data-recorrido-titulo="Recorrido del apego evitativo">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Observar</p>
+            <h3>Estrategias de distancia</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Leé <a href="#distancia">estrategias de distancia</a> y notá cuáles usás.</p>
+              <details><summary>Si se traba</summary><p>Las estrategias te protegieron. No hace falta pelearte con ellas.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-del-apego-evitativo-1">Mis estrategias…</label>
+            <textarea class="lab-texto" id="rc-del-apego-evitativo-1" rows="3" placeholder="Mis estrategias…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando reconocés las tuyas.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Experimentarlo</p>
+            <h3>El cuerpo sí siente</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#cuerpo">el cuerpo sí siente</a>.</p>
+              <details><summary>Si se traba</summary><p>Si no sentís nada, quedate con la «nada». Es un comienzo.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-del-apego-evitativo-2">Lo que sentí…</label>
+            <textarea class="lab-texto" id="rc-del-apego-evitativo-2" rows="3" placeholder="Lo que sentí…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando registraste algo en el cuerpo.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Hacerlo propio</p>
+            <h3>La historia</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#historia">la historia de arreglarse solo</a> y leé <a href="#paradoja">la paradoja de la dependencia</a>.</p>
+              <details><summary>Si se traba</summary><p>Si aparecen recuerdos difíciles, frená cuando lo necesites.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-del-apego-evitativo-3">Mi historia…</label>
+            <textarea class="lab-texto" id="rc-del-apego-evitativo-3" rows="3" placeholder="Mi historia…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando entendés de dónde viene.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Experimentar</p>
+            <h3>Dosis de cercanía</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Probá <a href="#dosis">dosis de cercanía</a> y <a href="#avisar">irse avisando</a>.</p>
+              <details><summary>Si se traba</summary><p>Empezá con dosis chicas.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-del-apego-evitativo-4">La dosis, cómo fue…</label>
+            <textarea class="lab-texto" id="rc-del-apego-evitativo-4" rows="3" placeholder="La dosis, cómo fue…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando probaste una dosis.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 5 · Asimilar</p>
+            <h3>Quedarse</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Practicá <a href="#quedarse">quedarse cuando el otro sufre</a>.</p>
+              <details><summary>Si se traba</summary><p>Si es mucho, quedate un rato corto.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-del-apego-evitativo-5">Cómo me quedé…</label>
+            <textarea class="lab-texto" id="rc-del-apego-evitativo-5" rows="3" placeholder="Cómo me quedé…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> podés volver al momento 4 con dosis más grandes.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 5.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
 

@@ -7,7 +7,7 @@
   "antetitulo": "Laboratorio",
   "h1": "Laboratorio de <em>buen trato y paz</em>",
   "bajada": "Ejercicios para relacionarte sin atacar y sin someterte: decir que no en paz, validar al otro, reparar después de un conflicto y sostener microgestos de respeto.",
-  "respuesta": "El laboratorio de buen trato y paz propone ejercicios inspirados en las habilidades de efectividad interpersonal de la terapia dialéctico-conductual (Marsha Linehan): las pautas GIVE para cuidar la relación y FAST para sostener el respeto propio. Suma la validación, los cuatro patrones que según John Gottman deterioran los vínculos y sus antídotos, los intentos de reparación después de un conflicto, la mirada compasiva de Paul Gilbert y un plan de 7 días. No reemplaza el acompañamiento profesional.",
+  "respuesta": "El laboratorio de buen trato y paz propone ejercicios inspirados en las habilidades de efectividad interpersonal de la terapia dialéctico-conductual (Marsha Linehan): las pautas GIVE para cuidar la relación y FAST para sostener el respeto propio. Suma la validación, los cuatro patrones que según John Gottman deterioran los vínculos y sus antídotos, los intentos de reparación después de un conflicto, la mirada compasiva de Paul Gilbert y un recorrido propio. No reemplaza el acompañamiento profesional.",
   "scripts": ["lab-base.js", "laboratorio-buen-trato.js", "escenas.js"],
   "wa_tema": "el laboratorio de buen trato y paz",
   "articulos": ["la-empatia", "patrones-que-se-repiten-en-los-vinculos"]
@@ -33,7 +33,7 @@
       <a href="#decir-no">Decir no en paz</a>
       <a href="#reparar">Reparar después</a>
       <a href="#microgestos">Microgestos</a>
-      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#recorrido">Un recorrido propio</a>
     </nav>
 
     <section class="lab-estacion revelar" id="give-fast" aria-labelledby="t-give-fast">
@@ -130,22 +130,75 @@
       </div>
     </section>
 
-    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">07</p>
-      <h2 id="t-siete">Plan de 7 días</h2>
-      <p class="lab-estacion__bajada">Una práctica por día, en tu vida real. Marcá las que vayas haciendo; queda guardado solo en este navegador.</p>
-      <div class="lab-tarjeta" data-lab-plan="buen-trato">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Escuchar hasta el final.</strong> En una conversación, no interrumpas ni prepares la respuesta mientras el otro habla.</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Validar una vez.</strong> Decile a alguien «tiene sentido que te sientas así» y fijate qué pasa.</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Un aprecio en voz alta.</strong> Nombrá algo concreto que alguien hizo bien.</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Detectar un jinete.</strong> Notá cuándo aparece en vos la crítica, el desprecio, la defensa o la evasión.</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Un no en paz.</strong> Decí que no a algo pequeño, sin excusas largas y sin agresión.</span></label></li>
-          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Reparar.</strong> Volvé sobre una discusión reciente con una frase breve y verdadera.</span></label></li>
-          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Buen trato hacia vos.</strong> Tratate durante el día como trataste a los demás esta semana.</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cinco momentos, sin fechas: elegir qué cuidar en una conversación, validar, reconocer lo que deteriora, decir no en paz y reparar. Cada momento lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="de-buen-trato" data-recorrido-titulo="Recorrido de buen trato">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Explorar</p>
+            <h3>¿Qué cuidar?</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Leé <a href="#give-fast">GIVE y FAST</a> y pensá una conversación pendiente: ¿importa más cuidar la relación o tu respeto propio?</p>
+              <details><summary>Si se traba</summary><p>Si los dos importan igual, buscá el equilibrio entre los dos.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-buen-trato-1">La conversación, qué quiero cuidar…</label>
+            <textarea class="lab-texto" id="rc-de-buen-trato-1" rows="3" placeholder="La conversación, qué quiero cuidar…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando sabés qué querés cuidar.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Observar</p>
+            <h3>Los cuatro patrones</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Leé <a href="#jinetes">los cuatro patrones que deterioran un vínculo</a> y notá cuáles aparecen en tus vínculos, de tu lado.</p>
+              <details><summary>Si se traba</summary><p>Si solo los ves en el otro, preguntate qué diría esa persona de vos.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-buen-trato-2">El patrón que uso, con quién…</label>
+            <textarea class="lab-texto" id="rc-de-buen-trato-2" rows="3" placeholder="El patrón que uso, con quién…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando reconocés el tuyo.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Practicar</p>
+            <h3>Validar y microgestos</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Practicá <a href="#validar">validar al otro</a> y sumá <a href="#microgestos">microgestos de buen trato</a> en tu día.</p>
+              <details><summary>Si se traba</summary><p>Validar no es estar de acuerdo. Es decir «entiendo que lo vivas así».</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-buen-trato-3">A quién validé, qué microgestos sumé…</label>
+            <textarea class="lab-texto" id="rc-de-buen-trato-3" rows="3" placeholder="A quién validé, qué microgestos sumé…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando validaste a alguien.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Experimentar</p>
+            <h3>Decir no en paz</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#decir-no">decir no en paz</a> con algo real.</p>
+              <details><summary>Si se traba</summary><p>Si da culpa, notala sin seguirla. Un no claro también es buen trato.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-buen-trato-4">A qué dije que no, cómo fue…</label>
+            <textarea class="lab-texto" id="rc-de-buen-trato-4" rows="3" placeholder="A qué dije que no, cómo fue…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando dijiste un no.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 5 · Asimilar</p>
+            <h3>Reparar</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Después de un conflicto, hacé <a href="#reparar">reparar</a>.</p>
+              <details><summary>Si se traba</summary><p>Si el vínculo tiene violencia, el buen trato no alcanza: buscá ayuda.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-buen-trato-5">Cómo reparé…</label>
+            <textarea class="lab-texto" id="rc-de-buen-trato-5" rows="3" placeholder="Cómo reparé…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> podés volver al momento 3 con otro vínculo.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 5.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
 

@@ -103,7 +103,7 @@
       <a href="#cuerpo">Lo que dice el cuerpo</a>
       <a href="#escalera">Mi escalera asertiva</a>
       <a href="#ensayo">Ensayo de situaciones</a>
-      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#recorrido">Un recorrido propio</a>
     </nav>
 
     <section class="lab-estacion revelar" id="estilos" aria-labelledby="t-estilos">
@@ -223,22 +223,75 @@
       </div>
     </section>
 
-    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">08</p>
-      <h2 id="t-siete">Plan de 7 días</h2>
-      <p class="lab-estacion__bajada">Una práctica por día, en tu vida real. Marcá las que vayas haciendo; queda guardado solo en este navegador.</p>
-      <div class="lab-tarjeta" data-lab-plan="asertividad">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Observar tu estilo.</strong> Anotá una situación en la que fuiste pasivo, una en la que fuiste agresivo y una asertiva.</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Una opinión.</strong> Decí lo que pensás en una conversación en la que normalmente callarías.</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Un pedido pequeño.</strong> Pedí algo concreto que necesitás, del primer escalón de tu escalera.</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Un no.</strong> Decí que no a algo menor, sin excusas largas.</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. El disco rayado.</strong> Sostené un pedido o una negativa aunque el otro insista una vez.</span></label></li>
-          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Aceptar un error.</strong> Reconocé algo que hiciste mal sin justificarte de más.</span></label></li>
-          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Subir un escalón.</strong> Animate a la segunda situación de tu escalera.</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cinco momentos, sin fechas: reconocer tu estilo, conocer tus derechos, armar tu guion, ensayar y subir la escalera de a un escalón. Cada momento lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="de-asertividad" data-recorrido-titulo="Recorrido asertivo">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Explorar</p>
+            <h3>Tu estilo</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#estilos">¿pasiva, asertiva o agresiva?</a> y notá durante un tiempo en qué situaciones usás cada estilo.</p>
+              <details><summary>Si se traba</summary><p>Casi todos tenemos los tres. Fijate con quién aparece cada uno.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-asertividad-1">Dónde soy pasivo, dónde agresivo, dónde asertivo…</label>
+            <textarea class="lab-texto" id="rc-de-asertividad-1" rows="3" placeholder="Dónde soy pasivo, dónde agresivo, dónde asertivo…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando reconocés tu estilo más frecuente.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Hacerlo propio</p>
+            <h3>Tus derechos</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Leé <a href="#derechos">los derechos asertivos</a> y elegí el que más te cuesta creer. Escribí de dónde viene esa duda.</p>
+              <details><summary>Si se traba</summary><p>Si un derecho te parece egoísta, preguntate si se lo negarías a alguien que querés.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-asertividad-2">El derecho que me cuesta, de dónde viene…</label>
+            <textarea class="lab-texto" id="rc-de-asertividad-2" rows="3" placeholder="El derecho que me cuesta, de dónde viene…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando sabés qué derecho necesitás reclamar.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Preparar</p>
+            <h3>Tu escalera</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Armá <a href="#escalera">tu escalera asertiva</a>, de lo fácil a lo difícil. Para el primer escalón, armá un <a href="#guion">guion de tres partes</a>.</p>
+              <details><summary>Si se traba</summary><p>Si el primer escalón da miedo, buscá uno más bajo.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-asertividad-3">Mi escalera, mi guion…</label>
+            <textarea class="lab-texto" id="rc-de-asertividad-3" rows="3" placeholder="Mi escalera, mi guion…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando tenés la escalera y un guion.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Experimentar</p>
+            <h3>Ensayar y hacerlo</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé el <a href="#ensayo">ensayo</a>, prestando atención a <a href="#cuerpo">lo que dice el cuerpo</a>. Después hacelo en la vida real. Si el otro insiste, usá <a href="#tecnicas">las técnicas</a>.</p>
+              <details><summary>Si se traba</summary><p>Si sale mal, no volviste a cero: aprendiste algo sobre ese escalón.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-asertividad-4">Lo que dije, cómo fue…</label>
+            <textarea class="lab-texto" id="rc-de-asertividad-4" rows="3" placeholder="Lo que dije, cómo fue…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando subiste al menos un escalón.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 5 · Asimilar</p>
+            <h3>Subir</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Releé tus notas y elegí el siguiente escalón.</p>
+              <details><summary>Si se traba</summary><p>La asertividad no garantiza que te den lo que pedís. Garantiza que lo dijiste.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-asertividad-5">Lo que aprendí, el próximo escalón…</label>
+            <textarea class="lab-texto" id="rc-de-asertividad-5" rows="3" placeholder="Lo que aprendí, el próximo escalón…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> podés seguir subiendo la escalera a tu ritmo.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 5.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
 

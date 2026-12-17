@@ -55,7 +55,7 @@
       <a href="#reciproca">¿Recíproca o autoritaria?</a>
       <a href="#vineta">Viñeta: Martín y su padre</a>
       <a href="#integrar">Integrar lo practicado</a>
-      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#recorrido">Un recorrido propio</a>
       <a href="#mitos">Mitos y verdades</a>
     </nav>
     <section class="lab-estacion revelar" id="mapa" aria-labelledby="t-mapa">
@@ -148,7 +148,7 @@
     <section class="lab-estacion revelar" id="integrar" aria-labelledby="t-integrar">
       <p class="lab-estacion__num">07</p>
       <h2 id="t-integrar">Integrar lo practicado</h2>
-      <p class="lab-estacion__bajada">Antes del plan de 7 días, juntá lo que fuiste descubriendo.</p>
+      <p class="lab-estacion__bajada">Antes del recorrido propio, juntá lo que fuiste descubriendo.</p>
       <form class="lab-tarjeta lab-armador" data-lab-form="integrar-confuciano" data-lab-form-titulo="Lo que integro sobre mis vínculos" novalidate>
         <div class="lab-paso"><label class="lab-paso__titulo" for="cf-integrar-1">Un vínculo que quiero cuidar más</label><textarea class="lab-texto" id="cf-integrar-1" rows="2"></textarea></div>
         <div class="lab-paso"><label class="lab-paso__titulo" for="cf-integrar-2">Un deber que siento como propio, y otro que siento impuesto</label><textarea class="lab-texto" id="cf-integrar-2" rows="2"></textarea></div>
@@ -159,22 +159,75 @@
         <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
       </form>
     </section>
-    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">08</p>
-      <h2 id="t-siete">Plan de 7 días</h2>
-      <p class="lab-estacion__bajada">Una práctica por día. Marcá las que vayas haciendo; queda guardado solo en este navegador.</p>
-      <div class="lab-tarjeta" data-lab-plan="confuciano">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. El mapa.</strong> Completá el mapa de tus vínculos y deberes.</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Un saludo con atención.</strong> Saludá a alguien dándole un minuto completo, sin mirar el teléfono.</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Escuchar sin obedecer.</strong> En una conversación, escuchá una opinión distinta a la tuya sin discutir ni ceder.</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Un ritual de cuidado.</strong> Hacé el gesto pequeño que elegiste.</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Gratitud.</strong> Si tenés a alguien con quien corresponda, escribile o agradecele. Si no, salteá el día.</span></label></li>
-          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Un deber para revisar.</strong> Elegí un deber que cumplís por culpa y pensá qué sería razonable hacer distinto.</span></label></li>
-          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Mirar qué pasó.</strong> Anotá qué gestos te hicieron bien a vos y a los demás, y cuáles no.</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cinco momentos, sin fechas: mapear tus deberes y afectos, distinguir respeto de obediencia, cuidar con un gesto, mirar la reciprocidad e integrar. Cada momento lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="confuciano-de-vinculos" data-recorrido-titulo="Recorrido confuciano de vínculos">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Explorar</p>
+            <h3>Tu mapa</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Completá el <a href="#mapa">mapa de tus vínculos y deberes</a>: con quién sentís obligaciones, cuáles nacen del afecto y cuáles del mandato.</p>
+              <details><summary>Si se traba</summary><p>Si todo parece deber, buscá un vínculo donde el cuidado te salga solo. Ese es tu punto de partida.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-confuciano-de-vinculos-1">Mis vínculos, mis deberes, lo que nace del afecto…</label>
+            <textarea class="lab-texto" id="rc-confuciano-de-vinculos-1" rows="3" placeholder="Mis vínculos, mis deberes, lo que nace del afecto…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando ves qué vínculos te sostienen y cuáles te pesan.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Distinguir</p>
+            <h3>Respeto u obediencia</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé el <a href="#quiz">quiz</a> y pensá una situación propia donde no estés seguro de si respetás u obedecés.</p>
+              <details><summary>Si se traba</summary><p>Si la respuesta es «las dos cosas», está bien. Lo importante es poder verlo.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-confuciano-de-vinculos-2">La situación, ¿respeto u obediencia?…</label>
+            <textarea class="lab-texto" id="rc-confuciano-de-vinculos-2" rows="3" placeholder="La situación, ¿respeto u obediencia?…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando podés distinguirlos en tu vida.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Hacerlo propio</p>
+            <h3>Un ritual de cuidado</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Elegí <a href="#ritual">un ritual pequeño de cuidado</a> para un vínculo que valorás y sostenelo un tiempo. Si querés, escribí la <a href="#gratitud">gratitud hacia tus mayores</a>.</p>
+              <details><summary>Si se traba</summary><p>Si con tus mayores hay heridas, la gratitud puede ser parcial o hacia otras personas que te cuidaron.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-confuciano-de-vinculos-3">El ritual, cómo lo sostuve…</label>
+            <textarea class="lab-texto" id="rc-confuciano-de-vinculos-3" rows="3" placeholder="El ritual, cómo lo sostuve…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando el ritual está en marcha.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Revisar</p>
+            <h3>¿Recíproca o autoritaria?</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Leé <a href="#reciproca">piedad filial</a> y la <a href="#vineta">viñeta</a>. Preguntate dónde un deber te pide algo que te daña y qué límite sería justo.</p>
+              <details><summary>Si se traba</summary><p>Poner un límite no es traicionar. Confucio también hablaba de corregir con respeto a quien se equivoca.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-confuciano-de-vinculos-4">El deber que reviso, el límite justo…</label>
+            <textarea class="lab-texto" id="rc-confuciano-de-vinculos-4" rows="3" placeholder="El deber que reviso, el límite justo…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando sabés qué deber querés revisar.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 5 · Asimilar</p>
+            <h3>Integrar</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#integrar">integrar lo practicado</a>.</p>
+              <details><summary>Si se traba</summary><p>Si el balance es amargo, puede ser buen tema para una sesión.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-confuciano-de-vinculos-5">Lo que me llevo…</label>
+            <textarea class="lab-texto" id="rc-confuciano-de-vinculos-5" rows="3" placeholder="Lo que me llevo…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> podés volver al momento 3 con otro vínculo.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 5.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
     <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">

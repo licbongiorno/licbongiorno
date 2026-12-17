@@ -7,7 +7,7 @@
   "antetitulo": "Laboratorio de paz · Vínculos",
   "h1": "Paz en los vínculos: <em>discutir sin romperse</em>",
   "bajada": "Un vínculo en paz no es uno sin conflictos, sino uno donde se puede discutir y volver a encontrarse. Ejercicios de la investigación de Gottman, la terapia sistémica, el apego y la comunicación no violenta.",
-  "respuesta": "El laboratorio de paz en los vínculos propone ejercicios para la pareja, la familia y la amistad desde varias escuelas: distinguir paz de pacificación; reconocer los cuatro jinetes de John Gottman (crítica, desprecio, actitud defensiva y evasión) y sus antídotos; armar una pausa para cuando el cuerpo se inunda; transformar una crítica en un arranque suave con la comunicación no violenta de Marshall Rosenberg; practicar intentos de reparación; mirar el pedido de apego debajo de la pelea, según Sue Johnson; manejar la ansiedad de apego cuando el otro se demora, pasando del reclamo al pedido; y tomar una posición del yo, según Murray Bowen. Incluye un plan de 7 días. No sirve para vínculos con violencia, donde lo primero es la seguridad.",
+  "respuesta": "El laboratorio de paz en los vínculos propone ejercicios para la pareja, la familia y la amistad desde varias escuelas: distinguir paz de pacificación; reconocer los cuatro jinetes de John Gottman (crítica, desprecio, actitud defensiva y evasión) y sus antídotos; armar una pausa para cuando el cuerpo se inunda; transformar una crítica en un arranque suave con la comunicación no violenta de Marshall Rosenberg; practicar intentos de reparación; mirar el pedido de apego debajo de la pelea, según Sue Johnson; manejar la ansiedad de apego cuando el otro se demora, pasando del reclamo al pedido; y tomar una posición del yo, según Murray Bowen. Incluye un recorrido propio. No sirve para vínculos con violencia, donde lo primero es la seguridad.",
   "scripts": ["lab-base.js", "laboratorio-paz.js", "escenas.js"],
   "wa_tema": "el laboratorio de paz en los vínculos",
   "articulos": ["la-paz-en-los-vinculos", "el-metodo-gottman", "comunicacion-no-violenta"]
@@ -35,7 +35,7 @@
       <a href="#debajo">Debajo de la pelea</a>
       <a href="#demora">Cuando el otro se demora</a>
       <a href="#posicion">Posición del yo</a>
-      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#recorrido">Un recorrido propio</a>
     </nav>
 
     <section class="lab-estacion revelar" id="pacificar" aria-labelledby="t-pacificar">
@@ -181,22 +181,75 @@
       </form>
     </section>
 
-    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete-dias">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">09</p>
-      <h2 id="t-siete-dias">Plan de 7 días</h2>
-      <p class="lab-estacion__bajada">Una práctica por día. Marcá las que vayas haciendo; queda guardado solo en este navegador.</p>
-      <div class="lab-tarjeta" data-lab-plan="paz-vinculos">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Aprecio.</strong> Decile a alguien cercano algo concreto que hizo bien.</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Jinetes.</strong> Notá cuál de los cuatro aparece más en vos, sin castigarte.</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. La pausa.</strong> Acordá con alguien una señal para pedir pausa cuando haga falta.</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Arranque suave.</strong> Llevá una queja con hecho, sentimiento, necesidad y pedido.</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Reparar.</strong> Usá una frase de reparación, o aceptá la de otro.</span></label></li>
-          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Debajo.</strong> Si te angustia una demora o un silencio, hacé los seis pasos antes de escribir, y convertí el reclamo en un pedido.</span></label></li>
-          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Posición.</strong> Sostené un «yo pienso» o un «yo no voy a» sin atacar ni irte.</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cinco momentos, sin fechas: distinguir paz de pacificación, reconocer lo que deteriora, frenar a tiempo, ver lo que hay debajo y tomar una posición propia. Cada momento lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="de-paz-en-los-vinculos" data-recorrido-titulo="Recorrido de paz en los vínculos">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Experimentarlo</p>
+            <h3>¿Paz o pacificación?</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#pacificar">¿paz o pacificación?</a>: ¿hay vínculos donde callás para que no haya conflicto?</p>
+              <details><summary>Si se traba</summary><p>Callar a veces cuida. Se trata de ver cuándo daña.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-paz-en-los-vinculos-1">Dónde pacifico…</label>
+            <textarea class="lab-texto" id="rc-de-paz-en-los-vinculos-1" rows="3" placeholder="Dónde pacifico…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando distinguís las dos.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Observar</p>
+            <h3>Los jinetes</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Leé <a href="#jinetes">los cuatro jinetes y sus antídotos</a> y notá cuáles aparecen de tu lado.</p>
+              <details><summary>Si se traba</summary><p>Si solo los ves en el otro, preguntate qué diría de vos.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-paz-en-los-vinculos-2">Mis jinetes…</label>
+            <textarea class="lab-texto" id="rc-de-paz-en-los-vinculos-2" rows="3" placeholder="Mis jinetes…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando reconocés los tuyos.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Practicar</p>
+            <h3>Pausa y arranque suave</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Practicá <a href="#pausa">la pausa</a> y <a href="#arranque">el arranque suave</a>. Si el otro se demora, leé <a href="#demora">cuando el otro se demora</a>.</p>
+              <details><summary>Si se traba</summary><p>Si en el momento no sale, hacelo en la siguiente conversación.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-paz-en-los-vinculos-3">Cómo fue…</label>
+            <textarea class="lab-texto" id="rc-de-paz-en-los-vinculos-3" rows="3" placeholder="Cómo fue…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando probaste una pausa o un arranque suave.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Hacerlo propio</p>
+            <h3>Lo que hay debajo</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#debajo">lo que hay debajo de la pelea</a> con una pelea que se repite. Probá <a href="#reparar">intentos de reparación</a>.</p>
+              <details><summary>Si se traba</summary><p>Lo de abajo suele ser vulnerable: miedo, soledad, necesidad.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-paz-en-los-vinculos-4">Lo de debajo…</label>
+            <textarea class="lab-texto" id="rc-de-paz-en-los-vinculos-4" rows="3" placeholder="Lo de debajo…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando encontraste algo debajo.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 5 · Asimilar</p>
+            <h3>Una posición del yo</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#posicion">una posición del yo</a>: decí con calma lo que pensás.</p>
+              <details><summary>Si se traba</summary><p>Si hay violencia, la paz no depende de vos: buscá ayuda.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-paz-en-los-vinculos-5">Mi posición…</label>
+            <textarea class="lab-texto" id="rc-de-paz-en-los-vinculos-5" rows="3" placeholder="Mi posición…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> podés volver al momento 3 con otro vínculo.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 5.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
 

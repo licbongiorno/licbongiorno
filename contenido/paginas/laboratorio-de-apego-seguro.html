@@ -7,7 +7,7 @@
   "antetitulo": "Laboratorio de apego · Puerta de entrada",
   "h1": "Hacia un <em>apego seguro</em>",
   "bajada": "El estilo de apego no es una condena: es una forma aprendida de protegerse, y lo aprendido se puede ampliar. Ejercicios de la teoría del apego para entender tu forma de vincularte y moverte, de a poco, hacia la seguridad.",
-  "respuesta": "El laboratorio de apego seguro es la puerta de entrada a cinco laboratorios sobre el apego. Propone ubicarse en las dos dimensiones del apego adulto, ansiedad y evitación (Brennan, Clark y Shaver, 1998); reconocer las funciones de una figura de apego, refugio seguro y base segura, según John Bowlby; distinguir las estrategias de hiperactivación y de desactivación descritas por Mario Mikulincer y Phillip Shaver; escribir los propios modelos operativos internos, lo que espero de mí y de los otros; ordenar la historia propia con coherencia, el rasgo que Mary Main encontró en la seguridad ganada; armar una lista de figuras de seguridad y seguir un plan de 7 días. Desde acá se pasa a los laboratorios del apego ansioso, del apego evitativo, del apego temeroso y desorganizado y de seguridad en la pareja. No es un diagnóstico ni reemplaza la terapia.",
+  "respuesta": "El laboratorio de apego seguro es la puerta de entrada a cinco laboratorios sobre el apego. Propone ubicarse en las dos dimensiones del apego adulto, ansiedad y evitación (Brennan, Clark y Shaver, 1998); reconocer las funciones de una figura de apego, refugio seguro y base segura, según John Bowlby; distinguir las estrategias de hiperactivación y de desactivación descritas por Mario Mikulincer y Phillip Shaver; escribir los propios modelos operativos internos, lo que espero de mí y de los otros; ordenar la historia propia con coherencia, el rasgo que Mary Main encontró en la seguridad ganada; armar una lista de figuras de seguridad y seguir un recorrido propio. Desde acá se pasa a los laboratorios del apego ansioso, del apego evitativo, del apego temeroso y desorganizado y de seguridad en la pareja. No es un diagnóstico ni reemplaza la terapia.",
   "scripts": ["lab-base.js", "laboratorio-apego.js"],
   "wa_tema": "el laboratorio de apego seguro",
   "articulos": ["seguridad-ganada", "como-es-un-apego-seguro", "el-apego"]
@@ -34,7 +34,7 @@
       <a href="#coherencia">Contar tu historia</a>
       <a href="#figuras">Mis figuras de seguridad</a>
       <a href="#caminos">Elegí tu camino</a>
-      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#recorrido">Un recorrido propio</a>
     </nav>
 
     <section class="lab-estacion revelar" id="mapa" aria-labelledby="t-mapa">
@@ -169,22 +169,75 @@
       </div>
     </section>
 
-    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete-dias">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">08</p>
-      <h2 id="t-siete-dias">Plan de 7 días</h2>
-      <p class="lab-estacion__bajada">Una práctica por día. Marcá las que vayas haciendo; queda guardado solo en este navegador.</p>
-      <div class="lab-tarjeta" data-lab-plan="apego-seguro">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Ubicarte.</strong> Hacé el test de estilos de apego o elegí tu lugar en el mapa, sin juzgarte.</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Observar.</strong> Notá una vez en el día si subiste o bajaste el volumen de una necesidad.</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Frases.</strong> Escribí tu frase sobre vos y sobre los otros, y buscá una excepción.</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Recordar.</strong> Hacé los tres minutos con una figura de seguridad.</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Pedir.</strong> Pedí algo pequeño y concreto a alguien de confianza.</span></label></li>
-          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Dar.</strong> Sé refugio o base para alguien: escuchá sin apurar o alentá un proyecto suyo.</span></label></li>
-          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Contar.</strong> Escribí un párrafo de tu historia, con lo bueno y lo que faltó.</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cinco momentos, sin fechas: ubicarte en el mapa, entender tus estrategias, contar tu historia con coherencia, reconocer tus figuras de seguridad y elegir un camino. La seguridad se puede ganar en la adultez. Cada momento lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="de-apego-seguro" data-recorrido-titulo="Recorrido del apego seguro">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Explorar</p>
+            <h3>Tu lugar en el mapa</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#mapa">tu lugar en el mapa</a> y leé <a href="#funciones">refugio seguro y base segura</a>.</p>
+              <details><summary>Si se traba</summary><p>El mapa no es un diagnóstico. Podés estar en lugares distintos según el vínculo.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-apego-seguro-1">Mi lugar en el mapa…</label>
+            <textarea class="lab-texto" id="rc-de-apego-seguro-1" rows="3" placeholder="Mi lugar en el mapa…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando tenés una idea de tu estilo.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Observar</p>
+            <h3>Subir o bajar el volumen</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Durante un tiempo, notá cuándo subís el volumen (insistir, reclamar) o lo bajás (alejarte, callarte), como en <a href="#estrategias">las estrategias</a>. Completá <a href="#modelos">lo que espero de mí y de los otros</a>.</p>
+              <details><summary>Si se traba</summary><p>Las dos estrategias fueron formas inteligentes de adaptarte. No hace falta pelearte con ellas.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-apego-seguro-2">Cuándo subo o bajo el volumen…</label>
+            <textarea class="lab-texto" id="rc-de-apego-seguro-2" rows="3" placeholder="Cuándo subo o bajo el volumen…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando reconocés tu estrategia más frecuente.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Hacerlo propio</p>
+            <h3>Tu historia con coherencia</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#coherencia">contar tu historia con coherencia</a>: tu infancia, con lo bueno y lo difícil, como si se la contaras a alguien de confianza.</p>
+              <details><summary>Si se traba</summary><p>Si aparecen recuerdos dolorosos, frená cuando lo necesites. La coherencia se arma de a poco y suele hacerse mejor acompañado.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-apego-seguro-3">Mi historia…</label>
+            <textarea class="lab-texto" id="rc-de-apego-seguro-3" rows="3" placeholder="Mi historia…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando tu historia se puede contar con algo más de orden.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Reconocer</p>
+            <h3>Tus figuras de seguridad</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Completá <a href="#figuras">mis figuras de seguridad</a>: quiénes fueron y son tu refugio.</p>
+              <details><summary>Si se traba</summary><p>Si no aparece nadie, puede ser un maestro, un abuelo, un amigo, un terapeuta, un lugar.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-apego-seguro-4">Mis figuras…</label>
+            <textarea class="lab-texto" id="rc-de-apego-seguro-4" rows="3" placeholder="Mis figuras…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando tenés al menos una figura.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 5 · Experimentar</p>
+            <h3>Tu camino</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#caminos">elegí tu camino</a> y dá un paso: pedir apoyo, ofrecerlo, quedarte un poco más cerca o un poco más tranquilo.</p>
+              <details><summary>Si se traba</summary><p>Si el paso no sale, achicalo.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-apego-seguro-5">El paso, cómo fue…</label>
+            <textarea class="lab-texto" id="rc-de-apego-seguro-5" rows="3" placeholder="El paso, cómo fue…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> podés profundizar en los laboratorios del <a href="/laboratorio-del-apego-ansioso/">apego ansioso</a>, <a href="/laboratorio-del-apego-evitativo/">evitativo</a> o <a href="/laboratorio-del-apego-temeroso-y-desorganizado/">temeroso</a>.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 5.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
 

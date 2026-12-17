@@ -7,7 +7,7 @@
   "antetitulo": "Laboratorio",
   "h1": "Laboratorio de <em>crianza</em>",
   "bajada": "No hay madres ni padres perfectos, y no hacen falta. Ejercicios para acompañar las emociones de tus hijos, poner límites con cariño y reparar cuando te equivocás.",
-  "respuesta": "El laboratorio de crianza propone ejercicios para madres, padres y cuidadores basados en la psicología del desarrollo: los estilos de crianza de Diana Baumrind (afecto y exigencia), el acompañamiento emocional que John Gottman llamó entrenamiento emocional, la ruptura y la reparación en el vínculo que mostró el experimento de la cara inmóvil de Edward Tronick, el cuidado suficientemente bueno de Winnicott y los límites con cariño. Incluye un plan de 7 días.",
+  "respuesta": "El laboratorio de crianza propone ejercicios para madres, padres y cuidadores basados en la psicología del desarrollo: los estilos de crianza de Diana Baumrind (afecto y exigencia), el acompañamiento emocional que John Gottman llamó entrenamiento emocional, la ruptura y la reparación en el vínculo que mostró el experimento de la cara inmóvil de Edward Tronick, el cuidado suficientemente bueno de Winnicott y los límites con cariño. Incluye un recorrido propio.",
   "scripts": ["lab-base.js", "laboratorio-tematicos.js", "escenas.js"],
   "wa_tema": "el laboratorio de crianza",
   "articulos": ["francoise-dolto", "diversidad-sexual-e-identidad-de-genero", "hijos-y-separacion", "el-apego", "inteligencia-emocional", "maternidad-y-paternidad"]
@@ -32,7 +32,7 @@
       <a href="#reparar">Reparar después de un error</a>
       <a href="#limites">Límites con cariño</a>
       <a href="#mi-historia">Lo que traigo de mi historia</a>
-      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#recorrido">Un recorrido propio</a>
     </nav>
 
     <section class="lab-estacion revelar" id="estilos" aria-labelledby="t-estilos">
@@ -117,22 +117,75 @@
       </form>
     </section>
 
-    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">06</p>
-      <h2 id="t-siete">Plan de 7 días</h2>
-      <p class="lab-estacion__bajada">Una práctica por día. Marcá las que vayas haciendo; queda guardado solo en este navegador.</p>
-      <div class="lab-tarjeta" data-lab-plan="crianza">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Quince minutos.</strong> Jugá con tu hijo quince minutos, sin celular y siguiendo su juego.</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Nombrar.</strong> Ayudalo a ponerle nombre a una emoción.</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Validar.</strong> Antes de corregir, decí «tiene sentido que te sientas así».</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Un límite.</strong> Poné un límite con calma, usando el ejercicio.</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Reparar.</strong> Si te desbordaste, volvé y repará.</span></label></li>
-          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Cuidarte.</strong> Hacé algo por vos: los chicos necesitan adultos descansados.</span></label></li>
-          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Lo bueno.</strong> Decile a tu hijo algo concreto que admirás de él.</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cinco momentos, sin fechas: mirar tu estilo, acompañar emociones, poner límites con cariño, reparar y mirar tu propia historia. No hay padres perfectos: hay padres suficientemente buenos. Cada momento lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="de-crianza" data-recorrido-titulo="Recorrido de crianza">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Explorar</p>
+            <h3>Afecto y exigencia</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Leé <a href="#estilos">afecto y exigencia</a> y ubicá tu estilo con cada hijo.</p>
+              <details><summary>Si se traba</summary><p>Si te ves en un estilo que no te gusta, recordá que se puede cambiar.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-crianza-1">Mi estilo…</label>
+            <textarea class="lab-texto" id="rc-de-crianza-1" rows="3" placeholder="Mi estilo…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando ves tu estilo.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Practicar</p>
+            <h3>Acompañar emociones</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Practicá <a href="#emociones">acompañar las emociones</a> de tu hijo durante un tiempo: nombrar, validar, y después guiar.</p>
+              <details><summary>Si se traba</summary><p>Si su emoción te desborda, cuidate primero vos. No se acompaña desde el desborde.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-crianza-2">La emoción, cómo la acompañé…</label>
+            <textarea class="lab-texto" id="rc-de-crianza-2" rows="3" placeholder="La emoción, cómo la acompañé…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando acompañaste una emoción.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Experimentar</p>
+            <h3>Límites con cariño</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Practicá <a href="#limites">límites con cariño</a> en una situación que se repite.</p>
+              <details><summary>Si se traba</summary><p>Si el límite no se sostiene, revisá si es claro y posible.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-crianza-3">El límite, cómo fue…</label>
+            <textarea class="lab-texto" id="rc-de-crianza-3" rows="3" placeholder="El límite, cómo fue…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando pusiste un límite con cariño.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Reparar</p>
+            <h3>Después de un error</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Después de un error tuyo, hacé <a href="#reparar">reparar</a>.</p>
+              <details><summary>Si se traba</summary><p>Reparar enseña más que no equivocarse.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-crianza-4">Cómo reparé…</label>
+            <textarea class="lab-texto" id="rc-de-crianza-4" rows="3" placeholder="Cómo reparé…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando reparaste.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 5 · Hacerlo propio</p>
+            <h3>Tu historia</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#mi-historia">lo que traigo de mi historia</a>: qué querés repetir y qué no.</p>
+              <details><summary>Si se traba</summary><p>Si aparecen heridas propias, puede ser buen momento para consultar.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-crianza-5">Lo que repito, lo que no…</label>
+            <textarea class="lab-texto" id="rc-de-crianza-5" rows="3" placeholder="Lo que repito, lo que no…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> la crianza es un camino largo. Podés volver al momento 2 cuando cambie la etapa de tus hijos.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 5.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
 

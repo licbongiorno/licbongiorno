@@ -1,7 +1,7 @@
 <!--{
   "ruta": "/laboratorio-de-influencia-social/",
   "titulo": "Laboratorio de influencia social: ceder y plantarse",
-  "descripcion": "Escenas de conformidad, obediencia y sesgo endogrupal, dónde cedés y dónde querés plantarte, un desacuerdo respetuoso y un plan de 7 días.",
+  "descripcion": "Escenas de conformidad, obediencia y sesgo endogrupal, dónde cedés y dónde querés plantarte, un desacuerdo respetuoso y un recorrido propio.",
   "prioridad": 0.6,
   "migas": [
     [
@@ -20,7 +20,7 @@
   "antetitulo": "Laboratorio",
   "h1": "Laboratorio de <em>influencia social</em>",
   "bajada": "Los grupos influyen en lo que decimos, en lo que obedecemos y en a quién sentimos de los nuestros. Asch, Milgram y Tajfel lo estudiaron, y algunas críticas, como las de Stanford, piden leer con cuidado. Ejercicios para reconocer esa influencia, elegir dónde ceder y dónde plantarte.",
-  "respuesta": "El laboratorio de influencia social propone ejercicios con tres líneas de la psicología social clásica: la conformidad de Asch, la obediencia a la autoridad de Milgram y el sesgo endogrupal de Tajfel. Incluye un quiz de escenas cotidianas, un mapa de dónde cedés y dónde te gustaría plantarte, una preparación para un desacuerdo respetuoso, un plan de 7 días y una aclaración sobre las críticas al experimento de Stanford. No es un tratamiento ni una escala.",
+  "respuesta": "El laboratorio de influencia social propone ejercicios con tres líneas de la psicología social clásica: la conformidad de Asch, la obediencia a la autoridad de Milgram y el sesgo endogrupal de Tajfel. Incluye un quiz de escenas cotidianas, un mapa de dónde cedés y dónde te gustaría plantarte, una preparación para un desacuerdo respetuoso, un recorrido propio y una aclaración sobre las críticas al experimento de Stanford. No es un tratamiento ni una escala.",
   "scripts": [
     "lab-base.js",
     "laboratorio-tematicos-7.js",
@@ -43,7 +43,7 @@
       </ul>
     </div>
 
-    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio"><a href="#escenas">Reconocer escenas</a><a href="#ceder">Dónde cedo, dónde me planto</a><a href="#desacuerdo">Un desacuerdo respetuoso</a><a href="#stanford">Sobre Stanford</a><a href="#siete-dias">Plan de 7 días</a><a href="#mitos">Mitos y verdades</a></nav>
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio"><a href="#escenas">Reconocer escenas</a><a href="#ceder">Dónde cedo, dónde me planto</a><a href="#desacuerdo">Un desacuerdo respetuoso</a><a href="#stanford">Sobre Stanford</a><a href="#recorrido">Un recorrido propio</a><a href="#mitos">Mitos y verdades</a></nav>
 
     <section class="lab-estacion revelar" id="escenas" aria-labelledby="t-escenas">
       <p class="lab-estacion__num">01</p>
@@ -99,22 +99,63 @@
       <p class="lab-estacion__bajada">Los otros clásicos también tienen límites. Los de Asch usaron una tarea artificial, y Milgram supuso engaño y tensión que hoy no se aceptarían. Sirven para pensar, no como reglas de la naturaleza humana.</p>
     </section>
 
-    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">05</p>
-      <h2 id="t-siete">Plan de 7 días</h2>
-      <p class="lab-estacion__bajada">Una práctica por día. Marcá las que vayas haciendo; queda guardado solo en este navegador.</p>
-      <div class="lab-tarjeta" data-lab-plan="influencia-social">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Observar.</strong> Anotá una situación de hoy en la que dijiste o hiciste algo en parte porque los demás lo hacían.</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Un sí con convicción.</strong> Elegí un lugar donde ceder te hace bien, por ejemplo un plan o un horario, y cedé a propósito.</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Una pausa.</strong> Antes de aceptar un pedido de alguien con autoridad o con mucho peso, tomate un minuto y preguntá una cosa.</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Un nosotros más amplio.</strong> Hablá cinco minutos con alguien de un grupo al que no pertenecés y buscá algo en común.</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Un aliado.</strong> Pensá a quién le podrías decir «a mí también me parece raro» antes de una reunión.</span></label></li>
-          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Un desacuerdo chico.</strong> Decí con respeto una opinión distinta en una conversación de poco riesgo.</span></label></li>
-          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Balance.</strong> Anotá dónde cediste, dónde te plantaste y qué querés llevar a la semana próxima.</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cuatro momentos, sin fechas: reconocer escenas, ver dónde cedés, preparar un desacuerdo y plantarte. Cada momento lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="de-influencia-social" data-recorrido-titulo="Recorrido de influencia social">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Experimentarlo</p>
+            <h3>Reconocer escenas</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#escenas">reconocer escenas</a> y leé <a href="#stanford">la aclaración sobre Stanford</a>.</p>
+              <details><summary>Si se traba</summary><p>Todos cedemos. No es debilidad.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-influencia-social-1">Las escenas…</label>
+            <textarea class="lab-texto" id="rc-de-influencia-social-1" rows="3" placeholder="Las escenas…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando reconocés escenas de influencia.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Observar</p>
+            <h3>Dónde cedés</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#ceder">dónde cedo y dónde me gustaría plantarme</a> y notá durante un tiempo en qué situaciones cedés.</p>
+              <details><summary>Si se traba</summary><p>Ceder a veces es lo sensato. Se trata de saber cuándo no lo es.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-influencia-social-2">Dónde cedo, dónde quiero plantarme…</label>
+            <textarea class="lab-texto" id="rc-de-influencia-social-2" rows="3" placeholder="Dónde cedo, dónde quiero plantarme…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando sabés dónde querés plantarte.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Preparar</p>
+            <h3>Un desacuerdo</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#desacuerdo">preparar un desacuerdo respetuoso</a>.</p>
+              <details><summary>Si se traba</summary><p>Si el desacuerdo es riesgoso, empezá por algo de bajo costo.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-influencia-social-3">Mi desacuerdo…</label>
+            <textarea class="lab-texto" id="rc-de-influencia-social-3" rows="3" placeholder="Mi desacuerdo…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando lo tenés preparado.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Experimentar</p>
+            <h3>Plantarte</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Decilo. Anotá qué temías y qué pasó.</p>
+              <details><summary>Si se traba</summary><p>Si nadie te acompaña, notá cuánto cuesta ser el primero.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-influencia-social-4">Lo que dije, cómo fue…</label>
+            <textarea class="lab-texto" id="rc-de-influencia-social-4" rows="3" placeholder="Lo que dije, cómo fue…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> podés volver al momento 2 con otra situación.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 4.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
 

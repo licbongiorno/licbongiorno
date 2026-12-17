@@ -78,7 +78,7 @@
     <p class="antetitulo">Laboratorio de apego · Ansioso</p>
     <h1>Del apego ansioso <em>a la seguridad</em></h1>
     <p class="bajada">Cuando la alarma de apego suena fuerte, cada silencio parece un abandono. Herramientas para bajar el volumen, pedir lo que necesitás con palabras y aprender a sostenerte mientras tanto.</p>
-    <div class="respuesta-breve" role="note"><p class="respuesta-breve__titulo">En pocas palabras</p><p>El laboratorio del apego ansioso propone herramientas para pasar de la hiperactivación a la seguridad: reconocer la alarma de apego en el cuerpo; bajar la activación con pasos guiados; separar hechos de interpretaciones, como propone la mentalización; reconocer las conductas de protesta, descritas por John Bowlby y popularizadas por Amir Levine y Rachel Heller, y convertirlas en pedidos directos; practicar tolerar la espera de forma gradual; usar frases ancla; ser el propio refugio con la autocompasión de Kristin Neff y Paul Gilbert; mirar la disponibilidad del otro antes que la intensidad, y seguir un plan de 7 días. No es un diagnóstico ni reemplaza la terapia.</p></div>
+    <div class="respuesta-breve" role="note"><p class="respuesta-breve__titulo">En pocas palabras</p><p>El laboratorio del apego ansioso propone herramientas para pasar de la hiperactivación a la seguridad: reconocer la alarma de apego en el cuerpo; bajar la activación con pasos guiados; separar hechos de interpretaciones, como propone la mentalización; reconocer las conductas de protesta, descritas por John Bowlby y popularizadas por Amir Levine y Rachel Heller, y convertirlas en pedidos directos; practicar tolerar la espera de forma gradual; usar frases ancla; ser el propio refugio con la autocompasión de Kristin Neff y Paul Gilbert; mirar la disponibilidad del otro antes que la intensidad, y seguir un recorrido propio. No es un diagnóstico ni reemplaza la terapia.</p></div>
     
   </div>
 </section><section class="seccion" style="padding-top:0">
@@ -104,7 +104,7 @@
       <a href="#espera">Tolerar la espera</a>
       <a href="#refugio">Ser tu propio refugio</a>
       <a href="#disponible">Disponibilidad, no intensidad</a>
-      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#recorrido">Un recorrido propio</a>
     </nav>
 
     <section class="lab-estacion revelar" id="alarma" aria-labelledby="t-alarma">
@@ -248,22 +248,75 @@
       <p class="lab-paso__ayuda" style="margin-top:.75rem">Las cuatro primeras son señales de disponibilidad; las tres últimas suelen mantener encendida la alarma. Un vínculo no se define por una lista, pero si la balanza se inclina hacia las últimas, quizás la pregunta no sea solo cómo calmarte, sino si este vínculo te da lo que necesitás.</p>
     </section>
 
-    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete-dias">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">09</p>
-      <h2 id="t-siete-dias">Plan de 7 días</h2>
-      <p class="lab-estacion__bajada">Una práctica por día. Marcá las que vayas haciendo; queda guardado solo en este navegador.</p>
-      <div class="lab-tarjeta" data-lab-plan="apego-ansioso">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Señal.</strong> Registrá una vez la alarma: disparador, cuerpo, intensidad e impulso.</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Bajar.</strong> Hacé los seis pasos antes de escribir o reclamar algo.</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Historias.</strong> Separá un hecho de la historia que armaste y buscá tres explicaciones.</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Pedido.</strong> Convertí una protesta en un pedido directo y decilo.</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Escalón.</strong> Practicá un escalón de espera y anotá cómo bajó la ola.</span></label></li>
-          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Refugio propio.</strong> Hacé la pausa de autocompasión en un momento difícil.</span></label></li>
-          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Tu vida.</strong> Dedicá un rato a algo tuyo que no dependa de nadie más.</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cinco momentos, sin fechas: reconocer la alarma, bajar el volumen, separar hechos de historias, pedir directo y tolerar la espera de a escalones. Cada momento lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="del-apego-ansioso" data-recorrido-titulo="Recorrido del apego ansioso">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Experimentarlo</p>
+            <h3>La alarma</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Leé <a href="#alarma">la alarma en el cuerpo</a> y notá durante un tiempo cuándo se enciende.</p>
+              <details><summary>Si se traba</summary><p>La alarma tiene historia. No es un exceso tuyo: es algo que aprendiste.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-del-apego-ansioso-1">Cuándo se enciende…</label>
+            <textarea class="lab-texto" id="rc-del-apego-ansioso-1" rows="3" placeholder="Cuándo se enciende…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando reconocés la alarma.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Practicar</p>
+            <h3>Bajar el volumen</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Practicá <a href="#bajar">bajar el volumen antes de actuar</a> y <a href="#hechos">hechos e historias</a>.</p>
+              <details><summary>Si se traba</summary><p>Si no podés bajar en el momento, esperá y escribí.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-del-apego-ansioso-2">Cómo bajé el volumen…</label>
+            <textarea class="lab-texto" id="rc-del-apego-ansioso-2" rows="3" placeholder="Cómo bajé el volumen…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando bajaste el volumen al menos una vez.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Hacerlo propio</p>
+            <h3>Protesta o pedido</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#protesta">¿protesta o pedido?</a> y después <a href="#pedir">pedir directo</a>.</p>
+              <details><summary>Si se traba</summary><p>Si el otro no responde a un pedido claro, eso es información, no tu culpa.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-del-apego-ansioso-3">Mi pedido…</label>
+            <textarea class="lab-texto" id="rc-del-apego-ansioso-3" rows="3" placeholder="Mi pedido…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando hiciste un pedido directo.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Experimentar</p>
+            <h3>Tolerar la espera</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Practicá <a href="#espera">tolerar la espera, de a escalones</a>.</p>
+              <details><summary>Si se traba</summary><p>Si la espera se vuelve insoportable, acortala.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-del-apego-ansioso-4">Cuánto esperé, qué sentí…</label>
+            <textarea class="lab-texto" id="rc-del-apego-ansioso-4" rows="3" placeholder="Cuánto esperé, qué sentí…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando toleraste un escalón.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 5 · Asimilar</p>
+            <h3>Tu refugio</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#refugio">ser tu propio refugio</a> y leé <a href="#disponible">disponibilidad, no intensidad</a>.</p>
+              <details><summary>Si se traba</summary><p>La seguridad se gana. Puede llevar tiempo.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-del-apego-ansioso-5">Lo que me llevo…</label>
+            <textarea class="lab-texto" id="rc-del-apego-ansioso-5" rows="3" placeholder="Lo que me llevo…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> podés volver al momento 4 con escalones más largos.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 5.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
 

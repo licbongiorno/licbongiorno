@@ -20,7 +20,7 @@
   "antetitulo": "Laboratorio",
   "h1": "Laboratorio de <em>soledad y conexión</em>",
   "bajada": "Estar solo y sentirse solo no son lo mismo. Ejercicios para distinguir la soledad que se elige de la que duele, mirar tu red de vínculos y dar pasos chicos de contacto.",
-  "respuesta": "El laboratorio de soledad y conexión propone ejercicios basados en la investigación de John Cacioppo (Loneliness, 2008, con William Patrick; Hawkley y Cacioppo, 2010): la soledad como señal de que el vínculo con otros está insatisfecho, la diferencia entre estar solo y sentirse solo, los sesgos de la mirada social cuando uno se siente solo y los pequeños gestos de contacto. Incluye un mapa de la propia red y un plan de 7 días.",
+  "respuesta": "El laboratorio de soledad y conexión propone ejercicios basados en la investigación de John Cacioppo (Loneliness, 2008, con William Patrick; Hawkley y Cacioppo, 2010): la soledad como señal de que el vínculo con otros está insatisfecho, la diferencia entre estar solo y sentirse solo, los sesgos de la mirada social cuando uno se siente solo y los pequeños gestos de contacto. Incluye un mapa de la propia red y un recorrido propio.",
   "scripts": [
     "lab-base.js",
     "laboratorio-tematicos-2.js",
@@ -49,7 +49,7 @@
       <a href="#red">Mapa de mi red</a>
       <a href="#sesgos">Los sesgos de la soledad</a>
       <a href="#gestos">Pequeños gestos</a>
-      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#recorrido">Un recorrido propio</a>
       <a href="#mitos">Mitos y verdades</a>
     </nav>
     <section class="lab-estacion revelar" id="tipos" aria-labelledby="t-tipos">
@@ -104,22 +104,63 @@
         <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
       </form>
     </section>
-    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">05</p>
-      <h2 id="t-siete">Plan de 7 días</h2>
-      <p class="lab-estacion__bajada">Una práctica por día. Marcá las que vayas haciendo; queda guardado solo en este navegador.</p>
-      <div class="lab-tarjeta" data-lab-plan="soledad-conexion">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Ponerle nombre.</strong> Anotá cuándo te sentiste solo hoy y qué necesitabas.</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Mi mapa.</strong> Completá el mapa de tu red, aunque sea de a poco.</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Un mensaje.</strong> Escribile a alguien, sin pedir nada, solo para saludar.</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Un lugar.</strong> Salí a un sitio donde haya gente: plaza, café, club, biblioteca.</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Mi lectura.</strong> Si leíste algo en negativo, escribí una explicación alternativa.</span></label></li>
-          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Un plan.</strong> Proponé algo concreto a alguien (un café, una caminata).</span></label></li>
-          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Mirar lo hecho.</strong> Anotá qué fue lo más fácil y cuál será tu próximo gesto.</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cuatro momentos, sin fechas: distinguir la soledad que elegís de la que duele, mapear tu red, ver los sesgos y dar pequeños pasos de contacto. Cada momento lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="de-soledad-y-conexion" data-recorrido-titulo="Recorrido de soledad y conexión">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Experimentarlo</p>
+            <h3>Dos soledades</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Leé <a href="#tipos">soledad elegida y soledad que duele</a> y escribí cuál te habita hoy.</p>
+              <details><summary>Si se traba</summary><p>Si la soledad duele mucho y hace tiempo, no la trabajes solo.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-soledad-y-conexion-1">Mi soledad…</label>
+            <textarea class="lab-texto" id="rc-de-soledad-y-conexion-1" rows="3" placeholder="Mi soledad…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando sabés cuál te habita.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Explorar</p>
+            <h3>Tu red</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#red">el mapa de mi red</a>.</p>
+              <details><summary>Si se traba</summary><p>Si el mapa parece vacío, incluí vínculos pequeños: el del kiosco, un vecino.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-soledad-y-conexion-2">Mi red…</label>
+            <textarea class="lab-texto" id="rc-de-soledad-y-conexion-2" rows="3" placeholder="Mi red…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando ves tu red.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Observar</p>
+            <h3>Los sesgos</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Leé <a href="#sesgos">los sesgos de la soledad</a> y notá cuáles aparecen en vos.</p>
+              <details><summary>Si se traba</summary><p>La soledad hace que veamos rechazo donde no lo hay. No es tu culpa: es cómo funciona.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-soledad-y-conexion-3">Mis sesgos…</label>
+            <textarea class="lab-texto" id="rc-de-soledad-y-conexion-3" rows="3" placeholder="Mis sesgos…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando reconocés un sesgo propio.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Experimentar</p>
+            <h3>Gestos de contacto</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#gestos">pequeños gestos de contacto</a>, de a uno.</p>
+              <details><summary>Si se traba</summary><p>Si un gesto no es correspondido, no es la prueba de que nadie te quiere.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-soledad-y-conexion-4">Los gestos, cómo fueron…</label>
+            <textarea class="lab-texto" id="rc-de-soledad-y-conexion-4" rows="3" placeholder="Los gestos, cómo fueron…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> podés seguir sumando gestos a tu ritmo.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 4.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
     <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">

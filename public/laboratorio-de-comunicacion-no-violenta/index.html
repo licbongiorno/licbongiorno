@@ -110,7 +110,7 @@
       <a href="#armador">Armá tu mensaje</a>
       <a href="#pedir">Pedido o exigencia</a>
       <a href="#escuchar">Escucha empática</a>
-      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#recorrido">Un recorrido propio</a>
     </nav>
 
     <section class="lab-estacion revelar" id="observar" aria-labelledby="t-observar">
@@ -241,22 +241,75 @@
       </div>
     </section>
 
-    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">07</p>
-      <h2 id="t-siete">Plan de 7 días</h2>
-      <p class="lab-estacion__bajada">Una práctica por día, en tu vida real. Marcá las que vayas haciendo; queda guardado solo en este navegador.</p>
-      <div class="lab-tarjeta" data-lab-plan="cnv">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Observar sin juzgar.</strong> Anotá tres juicios que pensaste hoy y transformalos en observaciones.</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Ponerle nombre.</strong> Tres veces en el día, nombrá lo que sentís con una palabra precisa.</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Detrás del enojo.</strong> Cuando algo te moleste, preguntate qué necesidad tuya no está siendo atendida.</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Un pedido concreto.</strong> Hacé un pedido pequeño, claro, posible y en positivo.</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Escuchar sin arreglar.</strong> Escuchá a alguien cinco minutos sin dar consejos ni opinar.</span></label></li>
-          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Adivinar la necesidad.</strong> Ante una queja de otro, preguntá qué siente y qué necesita antes de responder.</span></label></li>
-          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Agradecer en cuatro pasos.</strong> Agradecé algo concreto: qué hizo la otra persona, qué sentiste y qué necesidad tuya cuidó.</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cinco momentos, sin fechas: observar sin juzgar, nombrar lo que sentís, encontrar la necesidad, pedir y escuchar. Cada momento lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="de-comunicacion-no-violenta" data-recorrido-titulo="Recorrido de comunicación no violenta">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Experimentarlo</p>
+            <h3>Observación o juicio</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#observar">¿observación o juicio?</a>. Durante un tiempo, notá cuántos juicios se mezclan en lo que decís.</p>
+              <details><summary>Si se traba</summary><p>Si todo parece juicio, empezá por lo que una cámara podría registrar.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-comunicacion-no-violenta-1">Juicios que noté, cómo los describiría…</label>
+            <textarea class="lab-texto" id="rc-de-comunicacion-no-violenta-1" rows="3" placeholder="Juicios que noté, cómo los describiría…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando podés describir sin juzgar.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Nombrar</p>
+            <h3>Sentimiento o interpretación</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#sentir">¿sentimiento o interpretación?</a>. «Me siento ignorado» es una interpretación; «me siento triste» es un sentimiento.</p>
+              <details><summary>Si se traba</summary><p>Si te cuesta encontrar la palabra, buscá en el cuerpo.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-comunicacion-no-violenta-2">Mis sentimientos…</label>
+            <textarea class="lab-texto" id="rc-de-comunicacion-no-violenta-2" rows="3" placeholder="Mis sentimientos…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando nombrás lo que sentís sin culpar.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Hacerlo propio</p>
+            <h3>Necesidades</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Leé <a href="#necesidades">necesidades</a> y elegí una situación que te molesta. ¿Qué necesidad tuya no se está cubriendo?</p>
+              <details><summary>Si se traba</summary><p>Las necesidades son universales: no dependen de una persona en particular.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-comunicacion-no-violenta-3">La situación, la necesidad…</label>
+            <textarea class="lab-texto" id="rc-de-comunicacion-no-violenta-3" rows="3" placeholder="La situación, la necesidad…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando encontraste la necesidad.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Experimentar</p>
+            <h3>Pedir</h3>
+            <div class="lab-fase__cuerpo">
+              <p><a href="#armador">Armá tu mensaje en cuatro pasos</a> y revisá si es un <a href="#pedir">pedido claro o una exigencia</a>. Decilo.</p>
+              <details><summary>Si se traba</summary><p>Si el otro dice que no, fijate si es un pedido: un pedido acepta el no.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-comunicacion-no-violenta-4">Mi mensaje, cómo fue…</label>
+            <textarea class="lab-texto" id="rc-de-comunicacion-no-violenta-4" rows="3" placeholder="Mi mensaje, cómo fue…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando hiciste el pedido.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 5 · Asimilar</p>
+            <h3>Escuchar</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Practicá la <a href="#escuchar">escucha empática</a>: escuchá qué siente y necesita el otro.</p>
+              <details><summary>Si se traba</summary><p>Si te cuesta escuchar sin defenderte, primero escuchate a vos.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-comunicacion-no-violenta-5">Lo que escuché…</label>
+            <textarea class="lab-texto" id="rc-de-comunicacion-no-violenta-5" rows="3" placeholder="Lo que escuché…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> podés volver al momento 4 con otra situación.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 5.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
 
