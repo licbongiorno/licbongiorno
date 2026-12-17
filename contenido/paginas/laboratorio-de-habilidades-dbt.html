@@ -48,9 +48,9 @@
       <a href="#kit">Kit de crisis</a>
       <a href="#hechos">Verificar los hechos</a>
       <a href="#accion-opuesta">Acción opuesta</a>
-      <a href="#recorrido">Un recorrido propio</a>
+      <a href="#cuidados">Cuidar el cuerpo</a>
       <a href="#pedir">Pedir con claridad</a>
-      <a href="#siete-dias">recorrido propio</a>
+      <a href="#recorrido">Un recorrido propio</a>
     </nav>
 
     <section class="lab-estacion revelar" id="atencion" aria-labelledby="t-atencion">
@@ -185,8 +185,43 @@
       </div>
     </section>
 
-    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
+    <section class="lab-estacion revelar" id="cuidados" aria-labelledby="t-cuidados">
       <p class="lab-estacion__num">08 · Regulación emocional</p>
+      <h2 id="t-cuidados">Cuidar el cuerpo para cuidar las emociones</h2>
+      <p class="lab-estacion__bajada">Un cuerpo cansado, sin comer o enfermo es mucho más vulnerable a las emociones intensas. Linehan lo resume en un grupo de habilidades de cuidado básico. Marcá lo que hiciste hoy:</p>
+      <div class="lab-tarjeta" data-lab-plan="dbt-cuidados" data-lab-plan-unidad="">
+        <ul class="lab-plan">
+          <li><label><input type="checkbox" value="salud"> <span><strong>Atendí mi salud física</strong> (tomé la medicación indicada, fui al médico si hacía falta).</span></label></li>
+          <li><label><input type="checkbox" value="comer"> <span><strong>Comí de forma equilibrada</strong>, sin saltear comidas ni comer de más.</span></label></li>
+          <li><label><input type="checkbox" value="sustancias"> <span><strong>Evité el alcohol y otras sustancias</strong> que alteran el ánimo.</span></label></li>
+          <li><label><input type="checkbox" value="dormir"> <span><strong>Dormí lo suficiente</strong>, ni de menos ni de más.</span></label></li>
+          <li><label><input type="checkbox" value="mover"> <span><strong>Me moví</strong>: caminé, hice ejercicio o me estiré.</span></label></li>
+        </ul>
+        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 5</p>
+        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar un día nuevo</button></div>
+      </div>
+    </section>
+
+    <section class="lab-estacion revelar" id="pedir" aria-labelledby="t-pedir">
+      <p class="lab-estacion__num">09 · Efectividad interpersonal</p>
+      <h2 id="t-pedir">Pedir con claridad</h2>
+      <p class="lab-estacion__bajada">Linehan propone una guía para pedir algo o decir que no: <strong>describir</strong> la situación, <strong>expresar</strong> lo que sentís, <strong>afirmar</strong> lo que querés y <strong>reforzar</strong> (decir qué gana el otro), manteniéndote atento, mostrando seguridad y estando dispuesto a negociar. Completá y el laboratorio arma tu pedido.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-dearman novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="dm-d"><span>1</span>Describí la situación</label><p class="lab-paso__ayuda">Solo hechos.</p><input class="lab-campo" id="dm-d" type="text" placeholder="Esta semana me quedé tres días hasta tarde en la oficina" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="dm-e"><span>2</span>Expresá lo que sentís</label><input class="lab-campo" id="dm-e" type="text" placeholder="estoy agotado y me preocupa enfermarme" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="dm-a"><span>3</span>Afirmá lo que querés</label><p class="lab-paso__ayuda">Pedí o decí que no, con claridad.</p><input class="lab-campo" id="dm-a" type="text" placeholder="necesito irme a horario al menos tres días por semana" autocomplete="off"></div>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="dm-r"><span>4</span>Reforzá</label><p class="lab-paso__ayuda">¿Qué gana el otro si acepta?</p><input class="lab-campo" id="dm-r" type="text" placeholder="voy a rendir mejor y cometer menos errores" autocomplete="off"></div>
+        <div class="lab-resultado">
+          <p class="lab-tarjeta__titulo">Tu pedido</p>
+          <p class="lab-resultado__texto" data-dm-salida aria-live="polite">Completá los pasos y acá aparece tu pedido.</p>
+          <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-copiar="[data-dm-salida]">Copiar</button><button class="boton boton--secundario boton--chico" type="reset">Empezar de nuevo</button></div>
+        </div>
+        <p class="lab-nota"><strong>Mientras lo decís:</strong> sostené tu pedido sin desviarte a otros temas, mostrate seguro aunque no lo estés del todo y estate dispuesto a negociar. <strong>Cuidando el vínculo:</strong> con amabilidad, interés por el otro, validando lo que siente y con un tono tranquilo. <strong>Cuidando tu dignidad:</strong> sé justo, sin disculparte de más, fiel a tus valores y honesto.</p>
+      </form>
+    </section>
+
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
+      <p class="lab-estacion__num">10</p>
       <h2 id="t-recorrido">Un recorrido propio</h2>
       <p class="lab-estacion__bajada">Cinco momentos, sin fechas, uno por cada familia de habilidades. Se practican primero con malestares chicos, para que estén a mano cuando llegue uno grande. Cada momento lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
       <div class="lab-tarjeta" data-lab-recorrido="de-habilidades-dbt" data-recorrido-titulo="Recorrido DBT">
@@ -255,43 +290,6 @@
         </ol>
         <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 5.</p>
         <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
-      </div>
-    </section>
-
-    <section class="lab-estacion revelar" id="pedir" aria-labelledby="t-pedir">
-      <p class="lab-estacion__num">09 · Efectividad interpersonal</p>
-      <h2 id="t-pedir">Pedir con claridad</h2>
-      <p class="lab-estacion__bajada">Linehan propone una guía para pedir algo o decir que no: <strong>describir</strong> la situación, <strong>expresar</strong> lo que sentís, <strong>afirmar</strong> lo que querés y <strong>reforzar</strong> (decir qué gana el otro), manteniéndote atento, mostrando seguridad y estando dispuesto a negociar. Completá y el laboratorio arma tu pedido.</p>
-      <form class="lab-tarjeta lab-armador" data-lab-dearman novalidate>
-        <div class="lab-paso"><label class="lab-paso__titulo" for="dm-d"><span>1</span>Describí la situación</label><p class="lab-paso__ayuda">Solo hechos.</p><input class="lab-campo" id="dm-d" type="text" placeholder="Esta semana me quedé tres días hasta tarde en la oficina" autocomplete="off"></div>
-        <div class="lab-paso"><label class="lab-paso__titulo" for="dm-e"><span>2</span>Expresá lo que sentís</label><input class="lab-campo" id="dm-e" type="text" placeholder="estoy agotado y me preocupa enfermarme" autocomplete="off"></div>
-        <div class="lab-paso"><label class="lab-paso__titulo" for="dm-a"><span>3</span>Afirmá lo que querés</label><p class="lab-paso__ayuda">Pedí o decí que no, con claridad.</p><input class="lab-campo" id="dm-a" type="text" placeholder="necesito irme a horario al menos tres días por semana" autocomplete="off"></div>
-        <div class="lab-paso"><label class="lab-paso__titulo" for="dm-r"><span>4</span>Reforzá</label><p class="lab-paso__ayuda">¿Qué gana el otro si acepta?</p><input class="lab-campo" id="dm-r" type="text" placeholder="voy a rendir mejor y cometer menos errores" autocomplete="off"></div>
-        <div class="lab-resultado">
-          <p class="lab-tarjeta__titulo">Tu pedido</p>
-          <p class="lab-resultado__texto" data-dm-salida aria-live="polite">Completá los pasos y acá aparece tu pedido.</p>
-          <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-copiar="[data-dm-salida]">Copiar</button><button class="boton boton--secundario boton--chico" type="reset">Empezar de nuevo</button></div>
-        </div>
-        <p class="lab-nota"><strong>Mientras lo decís:</strong> sostené tu pedido sin desviarte a otros temas, mostrate seguro aunque no lo estés del todo y estate dispuesto a negociar. <strong>Cuidando el vínculo:</strong> con amabilidad, interés por el otro, validando lo que siente y con un tono tranquilo. <strong>Cuidando tu dignidad:</strong> sé justo, sin disculparte de más, fiel a tus valores y honesto.</p>
-      </form>
-    </section>
-
-    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete">
-      <p class="lab-estacion__num">10</p>
-      <h2 id="t-siete">recorrido propio</h2>
-      <p class="lab-estacion__bajada">Una habilidad por día, en momentos tranquilos. Queda guardado solo en este navegador.</p>
-      <div class="lab-tarjeta" data-lab-plan="dbt">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Observar.</strong> Hacé el ejercicio de observar sin juzgar con un objeto cotidiano.</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. STOP.</strong> Practicá los cuatro pasos en una situación de enojo leve.</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Kit de crisis.</strong> Armá tu kit y guardalo a mano.</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Respiración pausada.</strong> Cinco minutos exhalando más largo de lo que inhalás.</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Verificar los hechos.</strong> Ante una emoción fuerte, escribí qué pasó exactamente y otras explicaciones posibles.</span></label></li>
-          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Acción opuesta.</strong> Elegí una emoción que no encaja con los hechos y hacé lo contrario de lo que pide.</span></label></li>
-          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Pedir con claridad.</strong> Armá un pedido en cuatro pasos y animate a hacerlo.</span></label></li>
-        </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
 

@@ -56,7 +56,15 @@ def seccion(clave, num, datos):
 def aplicar(slug, datos):
     ruta = PAGINAS / f"laboratorio-{slug}.html"
     s = ruta.read_text(encoding="utf-8")
-    m = s.find("data-lab-plan=")
+    # El plan es la sección id="siete-dias"; si no existe, el último data-lab-plan que no sea una lista de casillas
+    # (las listas llevan data-lab-plan-unidad="").
+    sd = s.find('id="siete-dias"')
+    if sd >= 0:
+        m = s.find("data-lab-plan=", sd)
+    else:
+        candidatos = [x.start() for x in re.finditer(r"data-lab-plan=", s)
+                      if 'data-lab-plan-unidad=""' not in s[x.start():s.find(">", x.start())]]
+        m = candidatos[-1] if candidatos else -1
     if m < 0:
         raise SystemExit(f"{slug}: no tiene plan de 7 días")
     ini = s.rfind("<section", 0, m)
