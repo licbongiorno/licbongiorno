@@ -40,6 +40,8 @@ El filósofo Paul Ricoeur lo resumió en una frase: «el símbolo da que pensar�
 
 **[El mundo nórdico](/recursos/mitologia-nordica/).** Un cosmos sostenido por un árbol, Yggdrasil, con dioses que saben que van a morir en el Ragnarök y aun así actúan. Odín entrega un ojo por sabiduría. Es una mitología del coraje frente a lo inevitable.
 
+**[Celtas](/recursos/mitologia-celta/) y [eslavos](/recursos/mitologia-eslava/).** En Irlanda y Gales, calderos que transforman, héroes que hay que enfriar y viajes a un otro mundo donde el tiempo pasa distinto. Entre los eslavos, casi todo sobrevivió en los cuentos: Baba Yagá, la muñeca de Vasilisa y Koschéi, que escondió su muerte en un huevo.
+
 **[Mesopotamia](/recursos/mitologia-mesopotamica/) y [Egipto](/recursos/mitologia-egipcia/).** La *Epopeya de Gilgamesh*, quizás el relato escrito más antiguo, es la historia de un rey que, al perder a su amigo, sale a buscar la inmortalidad y vuelve aceptando su condición mortal. En Egipto, el sol muere cada noche y renace cada mañana, y Osiris, despedazado, es reunido por Isis.
 
 **[India](/recursos/mitologia-india/).** Ciclos inmensos de tiempo, dioses que crean, conservan y destruyen, y epopeyas como el *Ramayana* y el *Mahabharata*, en cuyo centro está la *Bhagavad Gita*: un guerrero paralizado ante una batalla que no quiere dar, y un diálogo sobre la acción y el deber.
