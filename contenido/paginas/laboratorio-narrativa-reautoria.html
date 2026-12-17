@@ -7,7 +7,7 @@
   "antetitulo": "Terapia narrativa · Nivel 2, medio",
   "h1": "Narrativa: <em>reautoría</em>",
   "bajada": "Una historia alternativa no se inventa: se rescata de momentos que la historia dominante deja afuera. Ejercicios basados en los mapas de Michael White.",
-  "respuesta": "El nivel medio del laboratorio narrativo propone ejercicios basados en Maps of Narrative Practice de Michael White (2007): distinguir el paisaje de la acción y el paisaje de la identidad, engrosar un acontecimiento extraordinario hasta convertirlo en historia alternativa, y las conversaciones de re-membranza, que revisan quiénes forman parte del club de la propia vida. Incluye un plan de 7 días. No reemplaza una terapia.",
+  "respuesta": "El nivel medio del laboratorio narrativo propone ejercicios basados en Maps of Narrative Practice de Michael White (2007): distinguir el paisaje de la acción y el paisaje de la identidad, engrosar un acontecimiento extraordinario hasta convertirlo en historia alternativa, y las conversaciones de re-membranza, que revisan quiénes forman parte del club de la propia vida. Incluye un recorrido propio. No reemplaza una terapia.",
   "scripts": ["lab-base.js", "laboratorio-enfoques-2.js", "escenas.js"],
   "wa_tema": "el nivel medio del laboratorio narrativo",
   "articulos": ["terapia-narrativa", "la-resiliencia"]
@@ -31,7 +31,7 @@
       <a href="#engrosar">Engrosar un acontecimiento</a>
       <a href="#historia">Una línea de tiempo alternativa</a>
       <a href="#re-membranza">Re-membranza</a>
-      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#recorrido">Un recorrido propio</a>
     </nav>
 
     <section class="lab-estacion revelar" id="paisajes" aria-labelledby="t-paisajes">
@@ -95,22 +95,75 @@
       </form>
     </section>
 
-    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">05</p>
-      <h2 id="t-siete">Plan de 7 días</h2>
-      <p class="lab-estacion__bajada">Una práctica por día. Marcá las que vayas haciendo; queda guardado solo en este navegador.</p>
-      <div class="lab-tarjeta" data-lab-plan="narrativa-reautoria">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Un acontecimiento.</strong> Anotá un momento en que el problema no ganó.</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Acción.</strong> Describilo con todos sus detalles.</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Identidad.</strong> Escribí qué dice sobre lo que valorás.</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Hacia atrás.</strong> Buscá dos momentos más antiguos de la misma historia.</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Un nombre.</strong> Ponele nombre a la historia alternativa.</span></label></li>
-          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Re-membranza.</strong> Pensá en alguien que habría reconocido esta historia en vos.</span></label></li>
-          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Hacia adelante.</strong> Da un paso pequeño coherente con esa historia.</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cinco momentos, sin fechas: encontrar un acontecimiento extraordinario, engrosarlo en acción e identidad, darle historia, convocar a quienes la reconocerían y dar un paso coherente con ella. Cada uno lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="narrativa-reautoria" data-recorrido-titulo="Recorrido de reautoría">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Experimentarlo</p>
+            <h3>Un acontecimiento extraordinario</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Anotá un momento en que el problema no ganó. Contalo primero en el <a href="#paisajes">paisaje de la acción</a>: qué pasó, en qué orden, dónde, con quién.</p>
+              <details><summary>Si se traba</summary><p>Si no aparece nada, buscá algo muy chico: un día en que el problema llegó más tarde, una vez que lo notaste a tiempo. White decía que lo extraordinario suele estar escondido en lo cotidiano.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-narrativa-reautoria-1">El acontecimiento, paso a paso…</label>
+            <textarea class="lab-texto" id="rc-narrativa-reautoria-1" rows="3" placeholder="El acontecimiento, paso a paso…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando el acontecimiento está contado con detalle.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Engrosar</p>
+            <h3>El paisaje de la identidad</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Ahora preguntate qué dice ese momento sobre vos: qué valorás, qué esperás, qué te importa. Usá las preguntas de <a href="#engrosar">engrosar un acontecimiento</a>.</p>
+              <details><summary>Si se traba</summary><p>Si te salen virtudes generales («soy fuerte»), bajalas a algo más específico: ¿qué valorabas exactamente en ese momento?</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-narrativa-reautoria-2">Lo que dice de lo que valoro, espero, me importa…</label>
+            <textarea class="lab-texto" id="rc-narrativa-reautoria-2" rows="3" placeholder="Lo que dice de lo que valoro, espero, me importa…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando podés nombrar un valor o una intención que sostiene el acontecimiento.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Hacerlo propio</p>
+            <h3>Una historia con pasado</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Buscá hacia atrás dos o tres momentos más antiguos en los que ese mismo valor estuvo presente. Armá una <a href="#historia">línea de tiempo alternativa</a> y ponele nombre a esa historia.</p>
+              <details><summary>Si se traba</summary><p>Si la línea queda con huecos, está bien: las historias subordinadas suelen tener poca documentación. Preguntale a alguien que te conozca desde hace mucho.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-narrativa-reautoria-3">Los momentos de la línea de tiempo… El nombre de la historia…</label>
+            <textarea class="lab-texto" id="rc-narrativa-reautoria-3" rows="3" placeholder="Los momentos de la línea de tiempo… El nombre de la historia…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando la historia tiene nombre y más de un momento.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Convocar</p>
+            <h3>Re-membranza</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Pensá en alguien, vivo o no, que habría reconocido esta historia en vos. Hacé el ejercicio de <a href="#re-membranza">re-membranza</a>: qué aportó esa persona a tu vida y qué aportaste vos a la suya.</p>
+              <details><summary>Si se traba</summary><p>Si no aparece nadie, puede ser un maestro, un personaje, un animal o un lugar. Lo importante es quién te vio así.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-narrativa-reautoria-4">Quién lo reconocería, qué me dio, qué le di…</label>
+            <textarea class="lab-texto" id="rc-narrativa-reautoria-4" rows="3" placeholder="Quién lo reconocería, qué me dio, qué le di…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando la historia tiene un testigo, aunque sea imaginado.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 5 · Experimentar</p>
+            <h3>Un paso hacia adelante</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Elegí un paso pequeño, en los próximos días o semanas, que sea coherente con esa historia. Después de darlo, anotá qué pasó y cómo se lee desde la historia nueva.</p>
+              <details><summary>Si se traba</summary><p>Si el paso no sale, no vuelvas a la historia del problema («ves, no puedo»). Preguntate qué paso más chico sería posible.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-narrativa-reautoria-5">El paso, lo que pasó, cómo se lee desde la historia nueva…</label>
+            <textarea class="lab-texto" id="rc-narrativa-reautoria-5" rows="3" placeholder="El paso, lo que pasó, cómo se lee desde la historia nueva…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> la historia se escribe mientras se vive. Si querés seguir, el <a href="/laboratorio-narrativa-testigos/">laboratorio de testigos</a> trabaja cómo compartirla.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 5.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
 

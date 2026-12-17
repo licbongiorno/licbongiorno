@@ -43,7 +43,7 @@
       <a href="#historias">Dos historias</a>
       <a href="#club">El club de la vida</a>
       <a href="#arbol">El árbol de la vida</a>
-      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#recorrido">Un recorrido propio</a>
     <a href="#mitos">Mitos y verdades</a></nav>
 
     <section class="lab-estacion revelar" id="externalizar" aria-labelledby="t-externalizar">
@@ -129,22 +129,79 @@
       <p class="lab-nota">En la versión completa del árbol de la vida, también se habla de las «tormentas» que atraviesa el árbol, siempre desde un lugar seguro, después de haber reconocido sus fortalezas. Ese trabajo conviene hacerlo acompañado.</p>
     </section>
 
-    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">06</p>
-      <h2 id="t-siete">Plan de 7 días</h2>
-      <p class="lab-estacion__bajada">Una práctica por día. Queda guardado solo en este navegador.</p>
-      <div class="lab-tarjeta" data-lab-plan="narrativa">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Un nombre.</strong> Ponele nombre a un problema que te acompaña.</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Cómo opera.</strong> Observá cuándo aparece y qué te dice.</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Una excepción.</strong> Anotá un momento en que no ganó.</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Otra historia.</strong> Escribí un párrafo de tu historia alternativa.</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Un testigo.</strong> Contale a alguien de confianza una de tus excepciones.</span></label></li>
-          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. El club.</strong> Agradecele a un miembro de honor de tu vida.</span></label></li>
-          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. El árbol.</strong> Completá tu árbol de la vida.</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cinco momentos, sin fechas: separar el problema de tu identidad, ver cómo opera, encontrar las excepciones, escribir otra historia y buscar testigos. Cada uno lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="narrativo" data-recorrido-titulo="Recorrido narrativo">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Experimentarlo</p>
+            <h3>El problema no sos vos</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Elegí un problema que te acompañe y <a href="#externalizar">externalizalo</a>: ponele un nombre propio («la Exigencia», «el Miedo a molestar»), como si fuera un personaje. Escribí una frase sobre él en tercera persona.</p>
+              <p>Notá qué cambia cuando decís «la Exigencia me empuja» en lugar de «soy exigente».</p>
+              <details><summary>Si se traba</summary><p>Si el nombre no te convence, cambialo. A veces el primero sale del lenguaje de otros (diagnósticos, etiquetas). Buscá uno que sea tuyo.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-narrativo-1">El nombre del problema, una frase sobre él…</label>
+            <textarea class="lab-texto" id="rc-narrativo-1" rows="3" placeholder="El nombre del problema, una frase sobre él…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando sentís un poco de distancia entre vos y el problema.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Observar</p>
+            <h3>Cómo opera</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Durante un tiempo, observá al problema como a un personaje: cuándo aparece, qué te dice, qué te pide, con quién se alía, qué te quita. Escribile un pequeño informe.</p>
+              <details><summary>Si se traba</summary><p>Si sentís que está siempre, buscá cuándo está más fuerte y cuándo más débil. Los problemas tienen horarios y aliados.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-narrativo-2">Cuándo aparece, qué me dice, qué me quita, quiénes son sus aliados…</label>
+            <textarea class="lab-texto" id="rc-narrativo-2" rows="3" placeholder="Cuándo aparece, qué me dice, qué me quita, quiénes son sus aliados…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando conocés sus tácticas mejor que antes.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Hacerlo propio</p>
+            <h3>Cuando el problema no ganó</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Buscá <a href="#excepciones">excepciones</a>: momentos en que el problema podría haber ganado y no ganó. Describí uno con detalle: qué hiciste, qué pensaste, quién estaba.</p>
+              <p>Después preguntate qué dice eso de lo que valorás.</p>
+              <details><summary>Si se traba</summary><p>Las excepciones suelen ser pequeñas y fáciles de pasar por alto. No hace falta una victoria: alcanza con un momento en que el problema tuvo menos poder.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-narrativo-3">La excepción, con detalle… Lo que dice de lo que valoro…</label>
+            <textarea class="lab-texto" id="rc-narrativo-3" rows="3" placeholder="La excepción, con detalle… Lo que dice de lo que valoro…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando tenés al menos una excepción contada con detalle y sabés qué valor la sostuvo.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Experimentar</p>
+            <h3>Escribir otra historia</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Con las excepciones, escribí un párrafo de tu <a href="#historias">historia alternativa</a>: la que existe debajo de la historia del problema. Ponele un título.</p>
+              <p>Después, como en <a href="#club">el club de la vida</a>, pensá quién te conoce de esa manera.</p>
+              <details><summary>Si se traba</summary><p>Si la historia alternativa te suena falsa, achicala: una sola frase verdadera vale más que una página optimista.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-narrativo-4">El título de mi otra historia… Un párrafo…</label>
+            <textarea class="lab-texto" id="rc-narrativo-4" rows="3" placeholder="El título de mi otra historia… Un párrafo…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando la historia alternativa tiene título y alguien que podría reconocerla.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 5 · Asimilar</p>
+            <h3>Testigos y raíces</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Las historias se sostienen cuando otros las reconocen. Contale una excepción a alguien de confianza, o agradecele a un miembro de honor de tu vida. Completá tu <a href="#arbol">árbol de la vida</a>.</p>
+              <p>Escribí cómo quedó la relación entre vos y el problema.</p>
+              <details><summary>Si se traba</summary><p>Si no tenés a quién contarle, podés escribirle una carta a alguien que ya no está o que conociste en un libro. También podés seguir con los <a href="/laboratorio-narrativa-testigos/">testigos</a>.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-narrativo-5">A quién se lo conté, cómo quedó mi relación con el problema…</label>
+            <textarea class="lab-texto" id="rc-narrativo-5" rows="3" placeholder="A quién se lo conté, cómo quedó mi relación con el problema…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> la historia preferida se engrosa con el tiempo. Cuando aparezca otra excepción, sumala.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 5.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
 

@@ -112,7 +112,7 @@
       <a href="#secuencias">Secuencias que se repiten</a>
       <a href="#mandatos">Mandatos y lealtades</a>
       <a href="#limites">Límites en la familia</a>
-      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#recorrido">Un recorrido propio</a>
     <a href="#mitos">Mitos y verdades</a></nav>
 
     <section class="lab-estacion revelar" id="genograma" aria-labelledby="t-genograma">
@@ -218,22 +218,79 @@
       </div>
     </section>
 
-    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">06</p>
-      <h2 id="t-siete">Plan de 7 días</h2>
-      <p class="lab-estacion__bajada">Una práctica por día. Queda guardado solo en este navegador.</p>
-      <div class="lab-tarjeta" data-lab-plan="sistemico">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. El genograma.</strong> Armá tu genograma con tres generaciones.</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Preguntar.</strong> Preguntale a un familiar mayor algo de la historia familiar que no sepas.</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Una secuencia.</strong> Dibujá un círculo que se repite y elegí dónde cortarlo.</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Hacer algo distinto.</strong> En esa secuencia, probá una respuesta diferente a la de siempre.</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Mandatos.</strong> Escribí un mandato que querés conservar y uno que querés revisar.</span></label></li>
-          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Un límite.</strong> Poné un límite claro y amable en tu familia.</span></label></li>
-          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Agradecer.</strong> Agradecele a alguien de tu familia algo que te dejó.</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cinco momentos, sin fechas: mirar tu familia como un sistema, encontrar el circuito en el que participás, entender qué lealtades lo sostienen, cambiar tu parte y observar qué se mueve. Cada uno lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="sistemico" data-recorrido-titulo="Recorrido sistémico">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Experimentarlo</p>
+            <h3>Verte dentro de un sistema</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Armá tu <a href="#genograma">genograma</a> de tres generaciones. No te quedes en los nombres: anotá quiénes son cercanos, quiénes están cortados, qué se repite (enfermedades, separaciones, migraciones, oficios).</p>
+              <p>Mirá el dibujo completo y preguntate en qué lugar estás vos.</p>
+              <details><summary>Si se traba</summary><p>Si faltan datos, marcalos con un signo de pregunta. Los huecos del genograma suelen ser tan importantes como los datos: ¿de qué no se habla?</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-sistemico-1">Lo que vi en el genograma, lo que se repite, los huecos…</label>
+            <textarea class="lab-texto" id="rc-sistemico-1" rows="3" placeholder="Lo que vi en el genograma, lo que se repite, los huecos…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando ves algo en el dibujo que no veías al pensarlo persona por persona.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Observar</p>
+            <h3>Preguntar y escuchar</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hablá con un familiar mayor sobre la historia de la familia. Usá <a href="#circulares">preguntas circulares</a>: «¿Quién se preocupaba más cuando…?», «¿Qué hacía mamá cuando papá se enojaba?».</p>
+              <p>Anotá lo nuevo y fijate qué te cuesta preguntar.</p>
+              <details><summary>Si se traba</summary><p>Si no tenés a quién preguntar, o no es seguro hacerlo, trabajá con fotos, cartas o con lo que te contaron de chico. También podés preguntarte qué te habrían respondido.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-sistemico-2">Lo que pregunté, lo que me contaron, lo que no pude preguntar…</label>
+            <textarea class="lab-texto" id="rc-sistemico-2" rows="3" placeholder="Lo que pregunté, lo que me contaron, lo que no pude preguntar…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando apareció un dato o una perspectiva nueva sobre tu historia.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Hacerlo propio</p>
+            <h3>Tu circuito</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Elegí un conflicto actual que se repite y dibujalo como una <a href="#secuencias">secuencia circular</a>: lo que hace el otro, lo que hacés vos, lo que hace el otro después. Sin culpables: en un círculo no hay principio.</p>
+              <p>Después preguntate qué <a href="#mandatos">mandato o lealtad</a> te mantiene en tu lugar del circuito.</p>
+              <details><summary>Si se traba</summary><p>Si solo ves lo que hace el otro, preguntate qué diría esa persona que hacés vos. Es incómodo, pero es la parte del circuito que podés cambiar.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-sistemico-3">El círculo: lo que hace el otro, lo que hago yo… La lealtad que me sostiene ahí…</label>
+            <textarea class="lab-texto" id="rc-sistemico-3" rows="3" placeholder="El círculo: lo que hace el otro, lo que hago yo… La lealtad que me sostiene ahí…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando podés ver tu parte del círculo y qué lealtad la sostiene.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Experimentar</p>
+            <h3>Hacer algo distinto</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Elegí un punto del circuito y probá una respuesta diferente a la de siempre. Puede ser un <a href="#limites">límite</a> claro y amable, un silencio donde siempre hablás, una pregunta donde siempre acusás.</p>
+              <p>Antes, anotá qué esperás que pase. Después, qué pasó de verdad.</p>
+              <details><summary>Si se traba</summary><p>Los sistemas resisten el cambio: es probable que al principio el otro insista más. No significa que no funcione. Si es un vínculo con violencia, no experimentes solo: buscá ayuda.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-sistemico-4">Lo que probé, lo que esperaba, lo que pasó…</label>
+            <textarea class="lab-texto" id="rc-sistemico-4" rows="3" placeholder="Lo que probé, lo que esperaba, lo que pasó…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando probaste algo distinto y pudiste observar la reacción del sistema.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 5 · Asimilar</p>
+            <h3>Qué se movió en el sistema</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Releé tus notas. Preguntate qué cambió en el circuito, aunque sea poco, y qué mandatos querés conservar y cuáles revisar. Si querés, agradecele a alguien de la familia algo que te dejó.</p>
+              <details><summary>Si se traba</summary><p>Si parece que todo sigue igual, mirá si cambió algo en vos: cómo te sentís adentro del circuito, aunque el circuito siga.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-sistemico-5">Lo que cambió, lo que conservo, lo que reviso…</label>
+            <textarea class="lab-texto" id="rc-sistemico-5" rows="3" placeholder="Lo que cambió, lo que conservo, lo que reviso…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> los sistemas cambian despacio y de a muchos. Cuando quieras, podés volver al momento 3 con otro circuito o seguir en los <a href="/laboratorio-sistemica-bowen/">niveles siguientes</a>.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 5.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
 

@@ -7,7 +7,7 @@
   "antetitulo": "Laboratorio Gestalt · Nivel 2, medio",
   "h1": "Gestalt: <em>el contacto</em>",
   "bajada": "Cómo te encontrás con los demás y con el mundo, y las formas, muchas veces automáticas, en que interrumpís ese encuentro para protegerte.",
-  "respuesta": "El nivel medio del laboratorio Gestalt propone ejercicios sobre el contacto: la frontera de contacto y la asimilación frente a la introyección (Perls, 1942; Perls, Hefferline y Goodman, 1951); las interrupciones del contacto (confluencia, introyección, proyección, retroflexión y egotismo, más la deflexión descripta por Erving y Miriam Polster en 1973), cada una con su función sana y un experimento; el ritmo de contacto y retirada; y el pasaje del apoyo del ambiente al autoapoyo. Incluye un plan de 7 días. No reemplaza una terapia.",
+  "respuesta": "El nivel medio del laboratorio Gestalt propone ejercicios sobre el contacto: la frontera de contacto y la asimilación frente a la introyección (Perls, 1942; Perls, Hefferline y Goodman, 1951); las interrupciones del contacto (confluencia, introyección, proyección, retroflexión y egotismo, más la deflexión descripta por Erving y Miriam Polster en 1973), cada una con su función sana y un experimento; el ritmo de contacto y retirada; y el pasaje del apoyo del ambiente al autoapoyo. Incluye un recorrido propio. No reemplaza una terapia.",
   "scripts": ["lab-base.js", "laboratorio-gestalt-contacto.js", "escenas.js"],
   "wa_tema": "el nivel medio del laboratorio Gestalt",
   "articulos": ["patrones-que-se-repiten-en-los-vinculos", "la-culpa"]
@@ -34,7 +34,7 @@
       <a href="#retroflexion">Lo que me hago a mí</a>
       <a href="#ritmo">Contacto y retirada</a>
       <a href="#autoapoyo">El autoapoyo</a>
-      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#recorrido">Un recorrido propio</a>
     </nav>
 
     <section class="lab-estacion revelar" id="masticar" aria-labelledby="t-masticar">
@@ -145,22 +145,80 @@
       </form>
     </section>
 
-    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">08</p>
-      <h2 id="t-siete">Plan de 7 días</h2>
-      <p class="lab-estacion__bajada">Una práctica por día. Marcá las que vayas haciendo; queda guardado solo en este navegador.</p>
-      <div class="lab-tarjeta" data-lab-plan="gestalt-contacto">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Mis «debería».</strong> Anotá cada «tengo que» o «se debe» que aparezca en el día.</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Masticar.</strong> Masticá uno de esos «debería» con el ejercicio de la estación 04.</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Dar vuelta.</strong> Cuando pienses «me juzgan», probá «yo me juzgo» o «yo juzgo».</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. El cuerpo retenido.</strong> Notá dónde apretás y preguntate hacia quién iba esa fuerza.</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Decirlo directo.</strong> Cuando notes que cambiás de tema, volvé y decilo en una frase.</span></label></li>
-          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Primero yo.</strong> En una decisión compartida, decí qué querés antes de escuchar al otro.</span></label></li>
-          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Ritmo.</strong> Practicá retirarte o acercarte, según lo que más te cueste.</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cinco momentos, sin fechas: entender cómo se interrumpe el contacto, descubrir tu forma propia de hacerlo, masticar lo que tragaste y ensayar otro modo. Cada uno lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="gestalt-contacto" data-recorrido-titulo="Recorrido Gestalt: el contacto">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Experimentarlo</p>
+            <h3>Sentir una interrupción</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Probá esto: pensá en alguien que te importa y decile, mentalmente, algo que te gustaría decirle. Mientras lo hacés, observá qué te frena. ¿Te tragás la frase? ¿Le das vueltas? ¿Apretás algo en el cuerpo? ¿Pensás «seguro que él…»?</p>
+              <p>Después leé <a href="#interrupciones">las interrupciones del contacto</a> y buscá cuál se parece a lo que sentiste.</p>
+              <details><summary>Si se traba</summary><p>Si no aparece ningún freno, probá con una frase más difícil: un enojo, un pedido, un agradecimiento que nunca dijiste.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-gestalt-contacto-1">Lo que quería decir, lo que me frenó, cómo lo sentí…</label>
+            <textarea class="lab-texto" id="rc-gestalt-contacto-1" rows="3" placeholder="Lo que quería decir, lo que me frenó, cómo lo sentí…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando reconocés, en el cuerpo y no solo en la cabeza, al menos una forma de interrumpirte.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Observar</p>
+            <h3>Tu forma de interrumpir</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Durante un tiempo, registrá escenas reales en las que el contacto se corta. Anotá sin juzgar:</p>
+              <ul><li>los «tengo que» y «se debe» que aparecen (introyección);</li><li>los «me juzgan» que quizás son «yo juzgo» (proyección);</li><li>la fuerza que te guardás: la mandíbula, el puño, la frase tragada (retroflexión);</li><li>los cambios de tema y las risas que tapan (deflexión).</li></ul>
+              <details><summary>Si se traba</summary><p>Todos usamos todas. Si te cuesta ver la tuya, preguntate cuál te molesta más en otros: suele ser una pista. También podés usar el ejercicio <a href="#reconocer">¿Cuál es?</a>.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-gestalt-contacto-2">Escena, qué interrupción fue, qué quedó sin contacto…</label>
+            <textarea class="lab-texto" id="rc-gestalt-contacto-2" rows="3" placeholder="Escena, qué interrupción fue, qué quedó sin contacto…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando una interrupción se repite lo suficiente como para decir «esta es la mía».</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Hacerlo propio</p>
+            <h3>Masticar lo que tragaste</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Elegí el «debería» o la fuerza retenida que más pesa. Llevala al ejercicio de <a href="#introyecto">masticar un «debería»</a> o al de <a href="#retroflexion">lo que me hago a mí</a>.</p>
+              <p>Preguntate de quién es esa voz, cuándo la aprendiste y qué parte de ella te sigue sirviendo. Masticar no es escupir todo: es elegir qué queda.</p>
+              <details><summary>Si se traba</summary><p>Si te da culpa cuestionar un «debería» que viene de alguien querido, recordá que revisar no es traicionar. Podés agradecer lo que te dio y aun así quedarte solo con una parte.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-gestalt-contacto-3">El «debería», de quién es, qué me quedo y qué devuelvo…</label>
+            <textarea class="lab-texto" id="rc-gestalt-contacto-3" rows="3" placeholder="El «debería», de quién es, qué me quedo y qué devuelvo…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando podés decir con claridad qué parte de ese mandato es tuya y cuál no.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Experimentar</p>
+            <h3>Ensayar el contacto</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Elegí una situación pequeña y real, y probá lo contrario de tu interrupción habitual: si te tragás, decilo en una frase; si deflectás, volvé al tema; si te guardás la fuerza, dirigila hacia afuera con palabras.</p>
+              <p>Antes, anotá qué temés que pase. Después, qué pasó.</p>
+              <details><summary>Si se traba</summary><p>Graduá. Si decirlo a la persona es demasiado, decilo primero en voz alta a solas, después por escrito, después en persona. El <a href="#autoapoyo">autoapoyo</a> viene antes que el riesgo.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-gestalt-contacto-4">Lo que temía / lo que pasó…</label>
+            <textarea class="lab-texto" id="rc-gestalt-contacto-4" rows="3" placeholder="Lo que temía / lo que pasó…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando pudiste sostener un poco más de contacto del habitual y viste qué pasó con eso.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 5 · Asimilar</p>
+            <h3>Tu ritmo de contacto y retirada</h3>
+            <div class="lab-fase__cuerpo">
+              <p>El contacto sano no es estar siempre en contacto: es poder acercarse y retirarse a tiempo. Releé lo que anotaste y fijate en tu <a href="#ritmo">ritmo</a>: ¿te cuesta más acercarte o retirarte?</p>
+              <p>Escribí qué te llevás de este recorrido y qué querés seguir mirando.</p>
+              <details><summary>Si se traba</summary><p>Si te encontrás exigiéndote «hacer contacto bien», notá que eso es otro «debería». Volvé al momento 3 con él.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-gestalt-contacto-5">Mi ritmo, lo que me llevo, lo que sigue abierto…</label>
+            <textarea class="lab-texto" id="rc-gestalt-contacto-5" rows="3" placeholder="Mi ritmo, lo que me llevo, lo que sigue abierto…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> lo que aprendiste de tu forma de interrumpir te va a seguir acompañando. Cuando aparezca otra escena, el ciclo empieza de nuevo.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 5.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
 

@@ -7,7 +7,7 @@
   "antetitulo": "Recorrido psicoanalítico · Nivel 1, básico",
   "h1": "Psicoanálisis: <em>el inconsciente cotidiano</em>",
   "bajada": "El olvido de un nombre, la palabra que se escapa, la pareja que se parece a la anterior. Ejercicios para ver cómo el inconsciente aparece en la vida de todos los días.",
-  "respuesta": "El nivel básico del recorrido psicoanalítico propone ejercicios basados en Sigmund Freud y Anna Freud: los actos fallidos descriptos en Psicopatología de la vida cotidiana (1901), los mecanismos de defensa sistematizados por Anna Freud en El yo y los mecanismos de defensa (1936), y la compulsión a repetir de Recordar, repetir y reelaborar (1914). Incluye un registro de actos fallidos, un quiz de defensas y un plan de 7 días. No reemplaza un análisis.",
+  "respuesta": "El nivel básico del recorrido psicoanalítico propone ejercicios basados en Sigmund Freud y Anna Freud: los actos fallidos descriptos en Psicopatología de la vida cotidiana (1901), los mecanismos de defensa sistematizados por Anna Freud en El yo y los mecanismos de defensa (1936), y la compulsión a repetir de Recordar, repetir y reelaborar (1914). Incluye un registro de actos fallidos, un quiz de defensas y un recorrido propio. No reemplaza un análisis.",
   "scripts": ["lab-base.js", "laboratorio-psicoanalisis-niveles.js", "escenas.js"],
   "wa_tema": "el nivel básico del recorrido psicoanalítico",
   "articulos": ["sigmund-freud", "anna-freud",
@@ -32,7 +32,7 @@
       <a href="#fallidos">Los actos fallidos</a>
       <a href="#defensas">Los mecanismos de defensa</a>
       <a href="#repetir">La compulsión a repetir</a>
-      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#recorrido">Un recorrido propio</a>
     </nav>
 
     <section class="lab-estacion revelar" id="fallidos" aria-labelledby="t-fallidos">
@@ -77,22 +77,80 @@
       </form>
     </section>
 
-    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">04</p>
-      <h2 id="t-siete">Plan de 7 días</h2>
-      <p class="lab-estacion__bajada">Una práctica por día. Marcá las que vayas haciendo; queda guardado solo en este navegador.</p>
-      <div class="lab-tarjeta" data-lab-plan="psicoanalisis-freud">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Un lapsus.</strong> Prestá atención a tus olvidos y equivocaciones del día.</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Registrar.</strong> Anotá un acto fallido y lo que te evoca.</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Una defensa.</strong> Notá cuándo racionalizás algo que te dolió.</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Desplazar.</strong> ¿Te enojaste con alguien por algo que venía de otro lado?</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. El patrón.</strong> Escribí algo que se repite en tu vida.</span></label></li>
-          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Un sueño.</strong> Anotá un sueño apenas te despiertes.</span></label></li>
-          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Asociar.</strong> Escribí diez minutos sin censura, como en la asociación libre.</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cinco momentos, sin fechas. El psicoanálisis no se hace solo: se hace hablando con otro. Este recorrido no reemplaza eso, pero te ayuda a escuchar lo que se te escapa: los tropiezos, las defensas y lo que se repite. Cada momento lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="psicoanalisis-freud" data-recorrido-titulo="Recorrido psicoanalítico">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Experimentarlo</p>
+            <h3>Escribir sin censura</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Probá la regla fundamental: escribí diez minutos todo lo que se te pase por la cabeza, sin corregir, sin ordenar y sin dejar afuera lo que parece tonto, vergonzoso o sin importancia.</p>
+              <p>Después releelo y marcá dónde te frenaste, qué palabra se repitió y qué te sorprendió encontrar.</p>
+              <details><summary>Si se traba</summary><p>Si te quedás en blanco, escribí «no se me ocurre nada» hasta que aparezca otra cosa. El blanco también dice algo: ¿qué estabas evitando pensar?</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-psicoanalisis-freud-1">Lo que escribí, dónde me frené, qué me sorprendió…</label>
+            <textarea class="lab-texto" id="rc-psicoanalisis-freud-1" rows="3" placeholder="Lo que escribí, dónde me frené, qué me sorprendió…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando notás que en lo que escribiste hay más de lo que querías decir.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Observar</p>
+            <h3>Juntar tropiezos</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Durante un tiempo, anotá tus <a href="#fallidos">actos fallidos</a>: olvidos, nombres cambiados, cosas que se te caen o se te pierden. También los sueños, apenas te despiertes, aunque sean fragmentos.</p>
+              <p>No los interpretes todavía. Solo junta material.</p>
+              <details><summary>Si se traba</summary><p>Si no aparece nada, no busques. Los tropiezos llegan cuando no se los espera. Mientras tanto, prestá atención a los chistes que hacés y a lo que te molesta de otros.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-psicoanalisis-freud-2">Tropiezos, sueños, fragmentos…</label>
+            <textarea class="lab-texto" id="rc-psicoanalisis-freud-2" rows="3" placeholder="Tropiezos, sueños, fragmentos…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando tenés algunos tropiezos o sueños anotados y alguno te sigue dando vueltas.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Asociar</p>
+            <h3>¿Qué te evoca?</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Elegí el tropiezo o el sueño que más te intriga. Escribí todo lo que te evoca cada elemento: palabras, recuerdos, personas, otros momentos. Seguí las asociaciones sin buscar una explicación.</p>
+              <p>Fijate si aparece alguna <a href="#defensas">defensa</a>: un «no tiene nada que ver», un chiste, una explicación demasiado prolija.</p>
+              <details><summary>Si se traba</summary><p>Si las asociaciones te llevan a algo doloroso, no estás obligado a seguir. Anotá hasta dónde llegaste. Saber dónde se cierra el camino también es un hallazgo.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-psicoanalisis-freud-3">Lo que me evoca, lo que apareció, dónde me defendí…</label>
+            <textarea class="lab-texto" id="rc-psicoanalisis-freud-3" rows="3" placeholder="Lo que me evoca, lo que apareció, dónde me defendí…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando aparece un vínculo inesperado entre el tropiezo y algo de tu historia.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Hacerlo propio</p>
+            <h3>Lo que se repite</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Freud observó que lo que no se recuerda tiende a <a href="#repetir">repetirse</a>. Revisá tus notas y tu vida: ¿qué escena vuelve con distintos protagonistas? Una forma de elegir pareja, de pelearte con jefes, de quedarte afuera, de abandonar justo antes del final.</p>
+              <p>Escribí la escena como si fuera un guion: quiénes están, qué pasa, cómo termina siempre.</p>
+              <details><summary>Si se traba</summary><p>Si encontrar la repetición te deja con la sensación de «siempre me pasa lo mismo, no tengo arreglo», notá que verla ya es distinto a repetirla a ciegas.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-psicoanalisis-freud-4">La escena que se repite, sus personajes, cómo termina…</label>
+            <textarea class="lab-texto" id="rc-psicoanalisis-freud-4" rows="3" placeholder="La escena que se repite, sus personajes, cómo termina…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando podés escribir el guion de tu repetición y reconocer algo de tu parte en él.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 5 · Elaborar</p>
+            <h3>Llevarlo a la palabra con otro</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Releé todo. El psicoanálisis sostiene que lo que se elabora se elabora hablando con otro que escucha de una manera particular. Preguntate qué de todo esto te gustaría poder decir en voz alta, y a quién.</p>
+              <p>Escribí una frase que resuma lo que encontraste y una pregunta que te quede.</p>
+              <details><summary>Si se traba</summary><p>Si la pregunta parece no tener respuesta, está bien. En psicoanálisis, una buena pregunta vale más que una respuesta apurada.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-psicoanalisis-freud-5">Lo que encontré, la pregunta que me queda…</label>
+            <textarea class="lab-texto" id="rc-psicoanalisis-freud-5" rows="3" placeholder="Lo que encontré, la pregunta que me queda…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> lo que se abrió acá no se cierra solo. Si querés seguir, ese es justamente el trabajo de un análisis o una psicoterapia.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 5.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
 

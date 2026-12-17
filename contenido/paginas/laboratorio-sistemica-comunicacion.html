@@ -7,7 +7,7 @@
   "antetitulo": "Terapia sistémica · Nivel 3, avanzado",
   "h1": "Sistémica: <em>soluciones intentadas y cambio</em>",
   "bajada": "A veces lo que hacemos para resolver un problema es justamente lo que lo mantiene. Ejercicios basados en la escuela de Palo Alto: Watzlawick, Weakland y Fisch.",
-  "respuesta": "El nivel avanzado del laboratorio sistémico propone ejercicios basados en la escuela de Palo Alto (Watzlawick, Weakland y Fisch, Cambio, 1974): cómo las soluciones intentadas mantienen los problemas, la diferencia entre cambio 1 (más de lo mismo) y cambio 2 (cambiar las reglas), la puntuación de las secuencias, el contenido y la relación en la comunicación, y el diseño de un pequeño cambio. Incluye un plan de 7 días. No reemplaza una terapia.",
+  "respuesta": "El nivel avanzado del laboratorio sistémico propone ejercicios basados en la escuela de Palo Alto (Watzlawick, Weakland y Fisch, Cambio, 1974): cómo las soluciones intentadas mantienen los problemas, la diferencia entre cambio 1 (más de lo mismo) y cambio 2 (cambiar las reglas), la puntuación de las secuencias, el contenido y la relación en la comunicación, y el diseño de un pequeño cambio. Incluye un recorrido propio. No reemplaza una terapia.",
   "scripts": ["lab-base.js", "laboratorio-enfoques-2.js", "escenas.js"],
   "wa_tema": "el nivel avanzado del laboratorio sistémico",
   "articulos": ["terapia-sistemica", "patrones-que-se-repiten-en-los-vinculos", "virginia-satir", "paul-watzlawick"]
@@ -32,7 +32,7 @@
       <a href="#puntuacion">¿Quién empezó?</a>
       <a href="#relacion">Contenido y relación</a>
       <a href="#hacer-distinto">Hacer algo distinto</a>
-      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#recorrido">Un recorrido propio</a>
     </nav>
 
     <section class="lab-estacion revelar" id="cambio" aria-labelledby="t-cambio">
@@ -106,22 +106,79 @@
       </form>
     </section>
 
-    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">06</p>
-      <h2 id="t-siete">Plan de 7 días</h2>
-      <p class="lab-estacion__bajada">Una práctica por día. Marcá las que vayas haciendo; queda guardado solo en este navegador.</p>
-      <div class="lab-tarjeta" data-lab-plan="sistemica-cambio">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Describir.</strong> Escribí el problema en conductas concretas.</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Lo que intenté.</strong> Hacé la lista de soluciones intentadas.</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. El círculo.</strong> Escribí la secuencia como un círculo, sin culpables.</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. La relación.</strong> En una discusión, preguntate qué se discute sobre el vínculo.</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Dejar de hacer.</strong> Suspendé una solución intentada por un día.</span></label></li>
-          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Algo distinto.</strong> Probá el paso pequeño en otra dirección.</span></label></li>
-          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Observar.</strong> Anotá qué cambió en el circuito, aunque sea poco.</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cinco momentos, sin fechas: describir el problema, ver qué intentaste, encontrar el círculo, suspender lo que no funciona y probar algo distinto. Cada uno lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="sistemica-comunicacion" data-recorrido-titulo="Recorrido estratégico">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Experimentarlo</p>
+            <h3>El problema en conductas</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Elegí un problema y describilo como lo filmaría una cámara: quién hace qué, cuándo, dónde, con qué frecuencia. Sin «es que él es así» ni «yo soy ansioso».</p>
+              <p>Fijate qué cambia cuando dejás de describir personas y empezás a describir interacciones.</p>
+              <details><summary>Si se traba</summary><p>Si te salen etiquetas («es un egoísta»), preguntate: ¿qué hace exactamente que me lleva a decir eso?</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-sistemica-comunicacion-1">El problema, como lo filmaría una cámara…</label>
+            <textarea class="lab-texto" id="rc-sistemica-comunicacion-1" rows="3" placeholder="El problema, como lo filmaría una cámara…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando el problema está descripto en escenas concretas.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Observar</p>
+            <h3>Lo que intentaste</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé la lista de tus <a href="#soluciones">soluciones intentadas</a>: todo lo que hiciste para resolverlo. Marcá las que repetiste muchas veces.</p>
+              <p>La escuela de Palo Alto descubrió algo incómodo: a veces la solución intentada se convierte en el problema.</p>
+              <details><summary>Si se traba</summary><p>Si todo lo que intentaste te parece razonable, es probable que lo sea. No se trata de que estuviera mal, sino de ver si funciona.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-sistemica-comunicacion-2">Lo que intenté, lo que repetí, lo que no funcionó…</label>
+            <textarea class="lab-texto" id="rc-sistemica-comunicacion-2" rows="3" placeholder="Lo que intenté, lo que repetí, lo que no funcionó…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando ves qué solución repetís aunque no funcione.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Hacerlo propio</p>
+            <h3>El círculo sin culpables</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Escribí la secuencia como un círculo: «cuanto más yo…, más él…, y cuanto más él…, más yo…». Hacé el ejercicio de <a href="#puntuacion">¿quién empezó?</a>.</p>
+              <p>Después preguntate qué se está discutiendo sobre la <a href="#relacion">relación</a>, más allá del contenido.</p>
+              <details><summary>Si se traba</summary><p>Si te cuesta ver tu parte, preguntate qué diría el otro que hacés vos. En un círculo, cada uno cree que solo reacciona.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-sistemica-comunicacion-3">Cuanto más yo…, más el otro… Lo que se discute sobre la relación…</label>
+            <textarea class="lab-texto" id="rc-sistemica-comunicacion-3" rows="3" placeholder="Cuanto más yo…, más el otro… Lo que se discute sobre la relación…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando podés escribir el círculo completo, con tu parte incluida.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Experimentar</p>
+            <h3>Dejar de hacer más de lo mismo</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Suspendé tu solución intentada más repetida. No la reemplaces enseguida: solo dejá de hacerla y observá. Después probá un paso pequeño en otra dirección, como en <a href="#hacer-distinto">hacer algo distinto</a>.</p>
+              <p>Antes, anotá qué esperás. Después, qué pasó.</p>
+              <details><summary>Si se traba</summary><p>Dejar de hacer lo de siempre suele dar ansiedad: «si no le insisto, no va a pasar nada». Anotá esa ansiedad, es parte del circuito. Si hay riesgo para alguien, no suspendas cuidados necesarios.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-sistemica-comunicacion-4">Lo que dejé de hacer, lo que probé, lo que esperaba, lo que pasó…</label>
+            <textarea class="lab-texto" id="rc-sistemica-comunicacion-4" rows="3" placeholder="Lo que dejé de hacer, lo que probé, lo que esperaba, lo que pasó…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando probaste algo distinto y observaste qué cambió en el circuito.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 5 · Asimilar</p>
+            <h3>Qué cambió en el circuito</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Releé tus notas. Anotá qué cambió, aunque sea poco: un cambio pequeño en un sistema puede generar otros. Preguntate si fue un cambio del tipo 1 (más de lo mismo) o del tipo 2 (cambiar las reglas), como en <a href="#cambio">la estación 01</a>.</p>
+              <details><summary>Si se traba</summary><p>Si nada cambió, volvé al momento 2: quizás la solución intentada que suspendiste no era la central.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-sistemica-comunicacion-5">Lo que cambió, qué tipo de cambio fue, lo que sigue…</label>
+            <textarea class="lab-texto" id="rc-sistemica-comunicacion-5" rows="3" placeholder="Lo que cambió, qué tipo de cambio fue, lo que sigue…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> podés recorrerlo con otro problema cuando aparezca. Muchos circuitos se destraban con ayuda externa: si te encontrás girando, consultá.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 5.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
 

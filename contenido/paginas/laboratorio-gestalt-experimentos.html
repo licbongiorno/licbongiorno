@@ -7,7 +7,7 @@
   "antetitulo": "Laboratorio Gestalt · Nivel 3, avanzado",
   "h1": "Gestalt: <em>los experimentos</em>",
   "bajada": "En la Gestalt no se habla sobre lo que te pasa: se lo hace pasar, ahora, para descubrirlo. Experimentos con el lenguaje, el cuerpo, los sueños y los síntomas.",
-  "respuesta": "El nivel avanzado del laboratorio Gestalt propone experimentos inspirados en las reglas y juegos de la terapia Gestalt descriptos por Abraham Levitsky y Fritz Perls (1970): el lenguaje responsable (yo en lugar de eso, afirmaciones en lugar de preguntas, «no quiero» en lugar de «no puedo»), el juego de «me hago responsable», la exageración, la inversión, el trabajo gestáltico con sueños según Perls (1969), donde cada elemento del sueño es una parte de uno, y el diálogo con un síntoma. Incluye un traductor al lenguaje responsable y un plan de 7 días. Son experimentos que suelen hacerse con un terapeuta; no reemplazan una terapia.",
+  "respuesta": "El nivel avanzado del laboratorio Gestalt propone experimentos inspirados en las reglas y juegos de la terapia Gestalt descriptos por Abraham Levitsky y Fritz Perls (1970): el lenguaje responsable (yo en lugar de eso, afirmaciones en lugar de preguntas, «no quiero» en lugar de «no puedo»), el juego de «me hago responsable», la exageración, la inversión, el trabajo gestáltico con sueños según Perls (1969), donde cada elemento del sueño es una parte de uno, y el diálogo con un síntoma. Incluye un traductor al lenguaje responsable y un recorrido propio. Son experimentos que suelen hacerse con un terapeuta; no reemplazan una terapia.",
   "scripts": ["lab-base.js", "laboratorio-gestalt-experimentos.js", "escenas.js"],
   "wa_tema": "el nivel avanzado del laboratorio Gestalt",
   "articulos": ["las-emociones-segun-jung"]
@@ -34,7 +34,7 @@
       <a href="#invertir">Invertir</a>
       <a href="#suenos">Ser el sueño</a>
       <a href="#sintoma">Si el síntoma hablara</a>
-      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#recorrido">Un recorrido propio</a>
     </nav>
 
     <section class="lab-estacion revelar" id="lenguaje" aria-labelledby="t-lenguaje">
@@ -140,22 +140,80 @@
       </form>
     </section>
 
-    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">08</p>
-      <h2 id="t-siete">Plan de 7 días</h2>
-      <p class="lab-estacion__bajada">Un experimento por día. Marcá los que vayas haciendo; queda guardado solo en este navegador.</p>
-      <div class="lab-tarjeta" data-lab-plan="gestalt-experimentos">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Yo.</strong> Durante el día, cambiá cada «uno» o «se» por «yo».</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. No quiero.</strong> Cada vez que digas «no puedo», preguntate si es «no quiero».</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Afirmar.</strong> Convertí tres preguntas en afirmaciones.</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Me hago responsable.</strong> Agregá la frase a cinco cosas que te pasan.</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Exagerar.</strong> Exagerá un gesto propio y dale voz.</span></label></li>
-          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Invertir.</strong> Probá lo opuesto de tu forma habitual en algo pequeño.</span></label></li>
-          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Ser el sueño.</strong> Hablá como un elemento de un sueño reciente.</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cinco momentos, sin fechas: del lenguaje a la acción. Ver cómo hablás de lo que te pasa, elegir un tema propio, diseñar un experimento, hacerlo y asimilar lo que pasó. Cada uno lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="gestalt-experimentos" data-recorrido-titulo="Recorrido Gestalt: los experimentos">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Experimentarlo</p>
+            <h3>Escuchar cómo hablás</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Probá el <a href="#traductor">traductor al lenguaje responsable</a> con tres frases tuyas recientes. Decilas en voz alta en la versión original y en la traducida: «no puedo» y «no quiero», «uno se cansa» y «yo me canso».</p>
+              <p>Fijate cuál te produce algo en el cuerpo.</p>
+              <details><summary>Si se traba</summary><p>Si las traducciones te parecen injustas («¡pero de verdad no puedo!»), puede ser cierto. No se trata de tener razón: se trata de notar qué cambia al decirlo de otra manera.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-gestalt-experimentos-1">Mis frases, cómo las traduje, cuál me movió algo…</label>
+            <textarea class="lab-texto" id="rc-gestalt-experimentos-1" rows="3" placeholder="Mis frases, cómo las traduje, cuál me movió algo…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando una frase traducida te movió algo: incomodidad, alivio, sorpresa.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Observar</p>
+            <h3>Lo que se repite en tu lenguaje</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Durante algunos días, escuchate como si fueras otra persona. Anotá las fórmulas que más usás: «no puedo», «tengo que», «¿no te parece?», «está todo bien».</p>
+              <p>Elegí una y agregale <a href="#responsable">«y me hago responsable»</a> cada vez que aparezca.</p>
+              <details><summary>Si se traba</summary><p>Si te olvidás de observarte, pedile a alguien de confianza que te cuente qué frases repetís. Suele saberlo mejor que vos.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-gestalt-experimentos-2">Las fórmulas que repito y qué dicen de mí…</label>
+            <textarea class="lab-texto" id="rc-gestalt-experimentos-2" rows="3" placeholder="Las fórmulas que repito y qué dicen de mí…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando detectás una fórmula que dice algo de vos más allá de las palabras.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Hacerlo propio</p>
+            <h3>Elegir un tema para experimentar</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Elegí algo propio que te importe: un síntoma, un sueño, un gesto que repetís o una actitud que siempre tenés. Describilo en presente, en primera persona y con detalle sensorial.</p>
+              <p>Preguntate qué experimento le sienta mejor: <a href="#exagerar">exagerar</a>, <a href="#invertir">invertir</a>, <a href="#suenos">ser el sueño</a> o <a href="#sintoma">dejar que el síntoma hable</a>.</p>
+              <details><summary>Si se traba</summary><p>Si no sabés cuál elegir, quedate con el que te dé un poco de vergüenza o de curiosidad. Esa es la energía con la que trabaja la Gestalt.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-gestalt-experimentos-3">Mi tema, descripto en presente… El experimento que elijo…</label>
+            <textarea class="lab-texto" id="rc-gestalt-experimentos-3" rows="3" placeholder="Mi tema, descripto en presente… El experimento que elijo…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando tenés un tema concreto y un experimento elegido.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Experimentar</p>
+            <h3>Hacer el experimento</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Antes de empezar, escribí qué creés que va a pasar. Después hacelo, con el cuerpo y la voz, no solo con la cabeza. Si es un sueño, hablá como cada elemento. Si es un síntoma, dale voz: «soy tu dolor de cabeza y estoy acá para…».</p>
+              <p>Al terminar, anotá qué pasó de verdad.</p>
+              <details><summary>Si se traba</summary><p>Si te da vergüenza, hacelo a solas, en voz baja o por escrito. Si algo se pone muy intenso, frená, mirá alrededor y nombrá lo que ves. Un experimento se puede hacer de a pedacitos.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-gestalt-experimentos-4">Lo que esperaba / lo que pasó / lo que no esperaba…</label>
+            <textarea class="lab-texto" id="rc-gestalt-experimentos-4" rows="3" placeholder="Lo que esperaba / lo que pasó / lo que no esperaba…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando apareció algo que no esperabas: una frase, una emoción, una imagen.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 5 · Asimilar</p>
+            <h3>Qué me dijo el experimento</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Releé tus notas. Preguntate qué te dijo el experimento sobre vos y qué responsabilidad nueva aparece: no como culpa, sino como capacidad de responder.</p>
+              <p>Escribí una frase que empiece con «Me doy cuenta de que…».</p>
+              <details><summary>Si se traba</summary><p>Si sentís que no te dijo nada, probá otro experimento con el mismo tema. Algunos temas se abren de costado.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-gestalt-experimentos-5">Me doy cuenta de que…</label>
+            <textarea class="lab-texto" id="rc-gestalt-experimentos-5" rows="3" placeholder="Me doy cuenta de que…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> los experimentos se pueden repetir con otros temas cuando aparezcan. Si algo te quedó muy resonando, vale la pena llevarlo a una sesión.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 5.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
 
