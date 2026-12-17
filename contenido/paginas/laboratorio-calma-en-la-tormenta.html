@@ -7,7 +7,7 @@
   "antetitulo": "Laboratorio de paz · Acompañar",
   "h1": "Calma en la tormenta: <em>dar paz aunque estés mal</em>",
   "bajada": "No hace falta estar en paz para ofrecer un poco de paz. Ejercicios para regularte, acompañar a alguien en su desborde y cuidarte después, sin romperte en el intento.",
-  "respuesta": "El laboratorio calma en la tormenta propone ejercicios para acompañar a otra persona en crisis aun estando mal: un chequeo de cómo estás antes de acompañar; regularte primero con una exhalación larga y el contacto con el suelo; reconocer qué frases calman y cuáles agitan; preparar un plan basado en los primeros auxilios psicológicos de la OMS (observar, escuchar, conectar); contener sin volverse esponja, con las ideas de Wilfred Bion, Donald Winnicott y la diferencia entre malestar empático y compasión de Tania Singer y Olga Klimecki; y cuidarte después para prevenir la fatiga por compasión. Incluye un plan de 7 días. No reemplaza la ayuda profesional ni la de emergencia.",
+  "respuesta": "El laboratorio calma en la tormenta propone ejercicios para acompañar a otra persona en crisis aun estando mal: un chequeo de cómo estás antes de acompañar; regularte primero con una exhalación larga y el contacto con el suelo; reconocer qué frases calman y cuáles agitan; preparar un plan basado en los primeros auxilios psicológicos de la OMS (observar, escuchar, conectar); contener sin volverse esponja, con las ideas de Wilfred Bion, Donald Winnicott y la diferencia entre malestar empático y compasión de Tania Singer y Olga Klimecki; y cuidarte después para prevenir la fatiga por compasión. Incluye un recorrido propio. No reemplaza la ayuda profesional ni la de emergencia.",
   "scripts": ["lab-base.js", "laboratorio-paz.js", "escenas.js"],
   "wa_tema": "el laboratorio calma en la tormenta",
   "articulos": ["dar-paz-en-medio-de-la-tormenta", "la-corregulacion", "wilfred-bion"]
@@ -33,7 +33,7 @@
       <a href="#plan">Observar, escuchar, conectar</a>
       <a href="#contener">Contener sin ser esponja</a>
       <a href="#despues">Después</a>
-      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#recorrido">Un recorrido propio</a>
     </nav>
 
     <section class="lab-estacion revelar" id="como-estoy" aria-labelledby="t-como-estoy">
@@ -131,22 +131,63 @@
       </div>
     </section>
 
-    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete-dias">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">07</p>
-      <h2 id="t-siete-dias">Plan de 7 días</h2>
-      <p class="lab-estacion__bajada">Una práctica por día. Marcá las que vayas haciendo; queda guardado solo en este navegador.</p>
-      <div class="lab-tarjeta" data-lab-plan="paz-tormenta">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. El minuto.</strong> Practicá «un minuto para tu cuerpo» tres veces, en momentos tranquilos.</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. La voz.</strong> En una conversación cotidiana, hablá un poco más lento y notá el efecto.</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Nombrar.</strong> Cuando alguien te cuente algo difícil, nombrá lo que siente antes de opinar.</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Sin «calmate».</strong> Reemplazá el «calmate» o el «no es para tanto» por «estoy acá».</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Mi plan.</strong> Completá «observar, escuchar, conectar» y agendá los teléfonos de ayuda.</span></label></li>
-          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Mi red.</strong> Escribile a alguien que te sostiene a vos.</span></label></li>
-          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Reparar.</strong> Hacé algo que te devuelva energía, sin culpa.</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cuatro momentos, sin fechas: mirar cómo estás vos, prepararte para acompañar, contener sin absorber y cuidarte después. Cada momento lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="calma-en-la-tormenta" data-recorrido-titulo="Recorrido para acompañar">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Mirarte</p>
+            <h3>¿Cómo estás?</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#como-estoy">¿cómo estoy para acompañar?</a> y <a href="#primero-yo">un minuto para tu cuerpo</a>.</p>
+              <details><summary>Si se traba</summary><p>Si no estás bien, no es egoísmo cuidarte primero.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-calma-en-la-tormenta-1">Cómo estoy…</label>
+            <textarea class="lab-texto" id="rc-calma-en-la-tormenta-1" rows="3" placeholder="Cómo estoy…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando sabés cómo estás.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Prepararte</p>
+            <h3>Qué calma</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#frases">¿esto calma o agita?</a> y leé <a href="#plan">observar, escuchar, conectar</a>.</p>
+              <details><summary>Si se traba</summary><p>Si no sabés qué decir, a veces alcanza con estar.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-calma-en-la-tormenta-2">Lo que calma…</label>
+            <textarea class="lab-texto" id="rc-calma-en-la-tormenta-2" rows="3" placeholder="Lo que calma…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando sabés qué calma.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Hacerlo propio</p>
+            <h3>Contener</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Practicá <a href="#contener">contener sin volverse esponja</a>.</p>
+              <details><summary>Si se traba</summary><p>Si alguien está en riesgo, buscá ayuda profesional.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-calma-en-la-tormenta-3">Cómo fue…</label>
+            <textarea class="lab-texto" id="rc-calma-en-la-tormenta-3" rows="3" placeholder="Cómo fue…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando acompañaste.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Asimilar</p>
+            <h3>Después</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#despues">después de la tormenta: cuidarte</a>.</p>
+              <details><summary>Si se traba</summary><p>Si quedaste muy afectado, hablalo con alguien.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-calma-en-la-tormenta-4">Cómo me cuido…</label>
+            <textarea class="lab-texto" id="rc-calma-en-la-tormenta-4" rows="3" placeholder="Cómo me cuido…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> podés volver al momento 1 antes de cada acompañamiento.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 4.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
 

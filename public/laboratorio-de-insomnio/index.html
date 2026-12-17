@@ -88,7 +88,7 @@
       <ul class="lab-reglas" aria-label="Cómo funciona"><li><strong>Con datos.</strong> Todo empieza por un diario de sueño.</li><li><strong>Constancia.</strong> Los cambios se notan en dos a cuatro semanas, y a veces el sueño empeora un poco al principio.</li><li><strong>Sin registro.</strong> Lo que anotes queda en tu dispositivo.</li></ul>
     </div>
 
-    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio"><a href="#mitos">Ideas que empeoran el insomnio</a><a href="#diario">Mi diario y mi ventana</a><a href="#estimulos">Control de estímulos</a><a href="#restriccion">Restricción del sueño</a><a href="#mente">La mente que no para</a><a href="#relajar">Relajación</a><a href="#siete-dias">Plan de 2 semanas</a></nav>
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio"><a href="#mitos">Ideas que empeoran el insomnio</a><a href="#diario">Mi diario y mi ventana</a><a href="#estimulos">Control de estímulos</a><a href="#restriccion">Restricción del sueño</a><a href="#mente">La mente que no para</a><a href="#relajar">Relajación</a><a href="#recorrido">Un recorrido propio</a></nav>
 
     <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
       <p class="lab-estacion__num">01</p>
@@ -207,22 +207,75 @@
       </div>
     </section>
 
-    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete-dias">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">07</p>
-      <h2 id="t-siete-dias">Plan de 2 semanas</h2>
-      <p class="lab-estacion__bajada">La TCC-I lleva tiempo. Marcá los pasos a medida que los vayas haciendo; queda guardado solo en este navegador.</p>
-      <div class="lab-tarjeta" data-lab-plan="insomnio">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Diario.</strong> Empezá el diario de sueño y completalo cada mañana.</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Hora fija.</strong> Elegí una hora fija para levantarte, todos los días.</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Cama para dormir.</strong> Sacá el celular y las series de la cama.</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Levantarse.</strong> Si no te dormís, levantate y volvé con sueño.</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Preocupación constructiva.</strong> Escribí tus preocupaciones temprano a la noche.</span></label></li>
-          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. La ventana.</strong> Con una semana de diario, calculá tu ventana de sueño.</span></label></li>
-          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Revisar.</strong> Al final de la segunda semana, recalculá y ajustá la ventana.</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cinco momentos, sin fechas, aunque este en particular necesita semanas: la terapia cognitivo-conductual del insomnio funciona con constancia, no de un día para otro. Cada momento lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="de-insomnio" data-recorrido-titulo="Recorrido del insomnio">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Comprender</p>
+            <h3>Ideas que empeoran</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Leé <a href="#mitos">ideas que empeoran el insomnio</a>.</p>
+              <details><summary>Si se traba</summary><p>Si una idea te parece verdad, anotala.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-insomnio-1">Mis ideas…</label>
+            <textarea class="lab-texto" id="rc-de-insomnio-1" rows="3" placeholder="Mis ideas…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando revisaste tus ideas.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Registrar</p>
+            <h3>Tu diario</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Completá <a href="#diario">el diario y la ventana de sueño</a> durante una o dos semanas.</p>
+              <details><summary>Si se traba</summary><p>Anotá aproximado; no mires el reloj de noche.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-insomnio-2">Mi diario…</label>
+            <textarea class="lab-texto" id="rc-de-insomnio-2" rows="3" placeholder="Mi diario…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando tenés al menos una semana.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Practicar</p>
+            <h3>Control de estímulos</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Aplicá <a href="#estimulos">control de estímulos</a>.</p>
+              <details><summary>Si se traba</summary><p>Las primeras noches pueden ser peores. Es normal.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-insomnio-3">Cómo fue…</label>
+            <textarea class="lab-texto" id="rc-de-insomnio-3" rows="3" placeholder="Cómo fue…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando lo sostuviste un tiempo.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Ajustar</p>
+            <h3>Restricción</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Si el diario lo indica, aplicá <a href="#restriccion">restricción del sueño</a>.</p>
+              <details><summary>Si se traba</summary><p>Si tenés epilepsia, bipolaridad o manejás, consultá antes.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-insomnio-4">Mi ventana…</label>
+            <textarea class="lab-texto" id="rc-de-insomnio-4" rows="3" placeholder="Mi ventana…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando el sueño se consolidó un poco.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 5 · Asimilar</p>
+            <h3>La mente que no para</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Usá <a href="#mente">la mente que no para</a> y <a href="#relajar">relajación para la noche</a>.</p>
+              <details><summary>Si se traba</summary><p>Si después de varias semanas no mejora, consultá.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-insomnio-5">Lo que me ayudó…</label>
+            <textarea class="lab-texto" id="rc-de-insomnio-5" rows="3" placeholder="Lo que me ayudó…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> podés ajustar la ventana a medida que mejores.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 5.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
 

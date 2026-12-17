@@ -20,7 +20,7 @@
   "antetitulo": "Laboratorio",
   "h1": "Ataques de <em>pánico</em>",
   "bajada": "El corazón se dispara, falta el aire, parece que algo terrible va a pasar. Entender cómo funciona el pánico es el primer paso para dejar de temerle.",
-  "respuesta": "El laboratorio de ataques de pánico propone ejercicios de la terapia cognitivo-conductual, el tratamiento con más respaldo para el trastorno de pánico: qué es un ataque de pánico, el círculo del pánico según el modelo cognitivo de David Clark (1986), las interpretaciones catastróficas de las sensaciones, la importancia de descartar una causa médica una vez, qué hacer durante un ataque, las conductas de seguridad (Salkovskis), la exposición interoceptiva con reloj y registro, una escalera para la agorafobia y un plan de 7 días. No reemplaza un tratamiento.",
+  "respuesta": "El laboratorio de ataques de pánico propone ejercicios de la terapia cognitivo-conductual, el tratamiento con más respaldo para el trastorno de pánico: qué es un ataque de pánico, el círculo del pánico según el modelo cognitivo de David Clark (1986), las interpretaciones catastróficas de las sensaciones, la importancia de descartar una causa médica una vez, qué hacer durante un ataque, las conductas de seguridad (Salkovskis), la exposición interoceptiva con reloj y registro, una escalera para la agorafobia y un recorrido propio. No reemplaza un tratamiento.",
   "scripts": [
     "lab-base.js",
     "laboratorio-clinicos.js",
@@ -40,7 +40,7 @@
       <ul class="lab-reglas" aria-label="Cómo funciona"><li><strong>Entender baja el miedo.</strong> El pánico se alimenta de malinterpretar el cuerpo.</li><li><strong>A tu ritmo.</strong> La exposición se hace de a poco, nunca a la fuerza.</li><li><strong>Sin registro.</strong> Lo que anotes queda en tu dispositivo.</li></ul>
     </div>
 
-    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio"><a href="#que-es">Qué es</a><a href="#circulo">El círculo del pánico</a><a href="#interpretar">Interpretar el cuerpo</a><a href="#medico">Lo médico, una vez</a><a href="#durante">Durante un ataque</a><a href="#seguridad">Conductas de seguridad</a><a href="#interoceptiva">Exponerse a las sensaciones</a><a href="#agorafobia">Recuperar lugares</a><a href="#siete-dias">Plan de 7 días</a></nav>
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio"><a href="#que-es">Qué es</a><a href="#circulo">El círculo del pánico</a><a href="#interpretar">Interpretar el cuerpo</a><a href="#medico">Lo médico, una vez</a><a href="#durante">Durante un ataque</a><a href="#seguridad">Conductas de seguridad</a><a href="#interoceptiva">Exponerse a las sensaciones</a><a href="#agorafobia">Recuperar lugares</a><a href="#recorrido">Un recorrido propio</a></nav>
 
     <section class="lab-estacion revelar" id="que-es" aria-labelledby="t-que-es">
       <p class="lab-estacion__num">01</p>
@@ -170,22 +170,75 @@
       </form>
     </section>
 
-    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete-dias">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">09</p>
-      <h2 id="t-siete-dias">Plan de 7 días</h2>
-      <p class="lab-estacion__bajada">Una práctica por día. Marcá las que vayas haciendo; queda guardado solo en este navegador.</p>
-      <div class="lab-tarjeta" data-lab-plan="panico">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Entender.</strong> Leé qué pasa en el cuerpo durante un ataque.</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Tu círculo.</strong> Escribí tu círculo del pánico.</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Otra explicación.</strong> Para cada sensación temida, anotá una explicación realista.</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Una conducta menos.</strong> Dejá una conducta de seguridad por un día.</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Interoceptiva.</strong> Probá dos ejercicios y anotá los resultados.</span></label></li>
-          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Repetir.</strong> Repetí el ejercicio que más se parezca al pánico, tres veces.</span></label></li>
-          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Un escalón.</strong> Practicá el primer escalón de tu escalera.</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cinco momentos, sin fechas: entender qué pasa, descartar lo médico una vez, interpretar el cuerpo de otra manera, soltar las conductas de seguridad y recuperar lugares de a poco. Cada momento lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="de-ataques-de-panico" data-recorrido-titulo="Recorrido del pánico">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Comprender</p>
+            <h3>Qué pasa</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Leé <a href="#que-es">qué pasa en el cuerpo</a> y <a href="#circulo">el círculo del pánico</a>. Hacé <a href="#medico">lo médico, una vez</a>.</p>
+              <details><summary>Si se traba</summary><p>Si no te hiciste un control médico, hacelo antes de seguir.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-ataques-de-panico-1">Mi círculo…</label>
+            <textarea class="lab-texto" id="rc-de-ataques-de-panico-1" rows="3" placeholder="Mi círculo…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando entendés tu círculo.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Reinterpretar</p>
+            <h3>Interpretar el cuerpo</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#interpretar">interpretar el cuerpo</a> y tené a mano <a href="#durante">durante un ataque</a>.</p>
+              <details><summary>Si se traba</summary><p>Si en el ataque no te acordás de nada, está bien. Releelo después.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-ataques-de-panico-2">Lo que siento, lo que pienso, otra interpretación…</label>
+            <textarea class="lab-texto" id="rc-de-ataques-de-panico-2" rows="3" placeholder="Lo que siento, lo que pienso, otra interpretación…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando tenés otra interpretación posible.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Observar</p>
+            <h3>Conductas de seguridad</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Revisá tus <a href="#seguridad">conductas de seguridad</a>.</p>
+              <details><summary>Si se traba</summary><p>Soltarlas de golpe puede ser mucho. Hacelo de a una.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-ataques-de-panico-3">Mis conductas…</label>
+            <textarea class="lab-texto" id="rc-de-ataques-de-panico-3" rows="3" placeholder="Mis conductas…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando sabés cuáles usás.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Experimentar</p>
+            <h3>Las sensaciones</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Practicá <a href="#interoceptiva">exponerte a las sensaciones</a>.</p>
+              <details><summary>Si se traba</summary><p>Si tenés problemas cardíacos o respiratorios, consultá antes.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-ataques-de-panico-4">Lo que practiqué, qué pasó…</label>
+            <textarea class="lab-texto" id="rc-de-ataques-de-panico-4" rows="3" placeholder="Lo que practiqué, qué pasó…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando las sensaciones dan menos miedo.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 5 · Recuperar</p>
+            <h3>Lugares</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#agorafobia">recuperar lugares</a>, de a uno.</p>
+              <details><summary>Si se traba</summary><p>Si el pánico es frecuente, la terapia cognitivo-conductual tiene muy buenos resultados.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-ataques-de-panico-5">El lugar, cómo fue…</label>
+            <textarea class="lab-texto" id="rc-de-ataques-de-panico-5" rows="3" placeholder="El lugar, cómo fue…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> podés seguir recuperando lugares.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 5.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
 

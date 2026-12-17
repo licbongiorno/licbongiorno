@@ -7,7 +7,7 @@
   "antetitulo": "Laboratorio",
   "h1": "Laboratorio de <em>procrastinación</em>",
   "bajada": "Dejar para mañana lo que sabés que te conviene hacer hoy. No es pereza ni falta de voluntad: muchas veces es una forma de escapar de una emoción. Ejercicios para entenderlo y empezar.",
-  "respuesta": "El laboratorio de procrastinación propone ejercicios basados en la investigación psicológica: la definición de Piers Steel (2007), como el retraso voluntario de algo que pensamos hacer aun sabiendo que nos va a perjudicar; la idea de Fuschia Sirois y Timothy Pychyl (2013) de que procrastinar es una forma de reparar el ánimo a corto plazo; la emoción detrás de la tarea, el primer paso mínimo, el vínculo con el yo futuro y el perdón a uno mismo. Incluye un plan de 7 días.",
+  "respuesta": "El laboratorio de procrastinación propone ejercicios basados en la investigación psicológica: la definición de Piers Steel (2007), como el retraso voluntario de algo que pensamos hacer aun sabiendo que nos va a perjudicar; la idea de Fuschia Sirois y Timothy Pychyl (2013) de que procrastinar es una forma de reparar el ánimo a corto plazo; la emoción detrás de la tarea, el primer paso mínimo, el vínculo con el yo futuro y el perdón a uno mismo. Incluye un recorrido propio.",
   "scripts": ["lab-base.js", "laboratorio-tematicos.js", "escenas.js"],
   "wa_tema": "el laboratorio de procrastinación",
   "articulos": ["la-culpa"]
@@ -32,7 +32,7 @@
       <a href="#minimo">El primer paso mínimo</a>
       <a href="#futuro">Mi yo futuro</a>
       <a href="#perdon">Perdonarme para seguir</a>
-      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#recorrido">Un recorrido propio</a>
     </nav>
 
     <section class="lab-estacion revelar" id="emocion" aria-labelledby="t-emocion">
@@ -104,22 +104,75 @@
       </div>
     </section>
 
-    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">06</p>
-      <h2 id="t-siete">Plan de 7 días</h2>
-      <p class="lab-estacion__bajada">Una práctica por día. Marcá las que vayas haciendo; queda guardado solo en este navegador.</p>
-      <div class="lab-tarjeta" data-lab-plan="procrastinacion">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Nombrar.</strong> Elegí algo que postergás y nombrá la emoción que te despierta.</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Cinco minutos.</strong> Hacé el primer paso mínimo, con permiso de parar.</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Fricción.</strong> Dejá el celular en otra habitación mientras hacés la tarea.</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. El yo futuro.</strong> Escribile a tu yo de la semana próxima.</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Otro paso.</strong> Sumá otros cinco minutos a la tarea.</span></label></li>
-          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Perdonarme.</strong> Si postergaste algo, perdonate y elegí un paso.</span></label></li>
-          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Celebrar.</strong> Reconocé lo que avanzaste, por poco que sea.</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cinco momentos, sin fechas: encontrar la emoción que evitás, ver qué hay detrás, dar el primer paso mínimo, pensar en tu yo futuro y perdonarte. Cada momento lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="de-procrastinacion" data-recorrido-titulo="Recorrido de procrastinación">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Experimentarlo</p>
+            <h3>La emoción</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#emocion">¿qué emoción evito?</a> con algo que postergás.</p>
+              <details><summary>Si se traba</summary><p>Procrastinar no es pereza: es una forma de regular emociones.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-procrastinacion-1">Lo que postergo, la emoción…</label>
+            <textarea class="lab-texto" id="rc-de-procrastinacion-1" rows="3" placeholder="Lo que postergo, la emoción…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando sabés qué emoción evitás.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Mirar</p>
+            <h3>Lo que hay detrás</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#detras">lo que hay detrás</a>.</p>
+              <details><summary>Si se traba</summary><p>Si aparece miedo al fracaso o perfeccionismo, mirá el <a href="/laboratorio-de-perfeccionismo/">laboratorio de perfeccionismo</a>.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-procrastinacion-2">Lo que hay detrás…</label>
+            <textarea class="lab-texto" id="rc-de-procrastinacion-2" rows="3" placeholder="Lo que hay detrás…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando sabés qué hay detrás.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Experimentar</p>
+            <h3>El primer paso mínimo</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#minimo">el primer paso mínimo</a>.</p>
+              <details><summary>Si se traba</summary><p>Si no sale, achicalo más.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-procrastinacion-3">El paso…</label>
+            <textarea class="lab-texto" id="rc-de-procrastinacion-3" rows="3" placeholder="El paso…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando lo diste.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Hacerlo propio</p>
+            <h3>Tu yo futuro</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#futuro">mi yo futuro</a>.</p>
+              <details><summary>Si se traba</summary><p>Si tu yo futuro parece un extraño, escribile una carta.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-procrastinacion-4">Lo que le diría…</label>
+            <textarea class="lab-texto" id="rc-de-procrastinacion-4" rows="3" placeholder="Lo que le diría…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando conectaste con él.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 5 · Asimilar</p>
+            <h3>Perdonarte</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#perdon">perdonarme para seguir</a>.</p>
+              <details><summary>Si se traba</summary><p>Perdonarse ayuda a no volver a procrastinar.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-procrastinacion-5">Lo que me perdono…</label>
+            <textarea class="lab-texto" id="rc-de-procrastinacion-5" rows="3" placeholder="Lo que me perdono…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> podés volver al momento 3 con otra tarea.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 5.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
 

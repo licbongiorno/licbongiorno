@@ -20,7 +20,7 @@
   "antetitulo": "Laboratorio",
   "h1": "Laboratorio de <em>estrés y agotamiento</em>",
   "bajada": "Entender cómo funciona el estrés, reconocer cuándo se vuelve desgaste y recuperarte de verdad. Con Selye, Lazarus, Maslach y la investigación sobre la recuperación.",
-  "respuesta": "El laboratorio de estrés y agotamiento propone un semáforo de señales, las fases del síndrome general de adaptación de Hans Selye, el modelo de evaluación de Richard Lazarus y Susan Folkman (amenaza, pérdida o desafío, y recursos), un mapa de cargas, las formas de afrontamiento centradas en el problema y en la emoción, el burnout según Christina Maslach (agotamiento, cinismo y baja eficacia) y sus seis áreas de desajuste, micro pausas, las cuatro experiencias de recuperación de Sabine Sonnentag y Charlotte Fritz, una secuencia para bajar la activación, un límite en el trabajo y un plan de 7 días. Es orientativo, no diagnóstico.",
+  "respuesta": "El laboratorio de estrés y agotamiento propone un semáforo de señales, las fases del síndrome general de adaptación de Hans Selye, el modelo de evaluación de Richard Lazarus y Susan Folkman (amenaza, pérdida o desafío, y recursos), un mapa de cargas, las formas de afrontamiento centradas en el problema y en la emoción, el burnout según Christina Maslach (agotamiento, cinismo y baja eficacia) y sus seis áreas de desajuste, micro pausas, las cuatro experiencias de recuperación de Sabine Sonnentag y Charlotte Fritz, una secuencia para bajar la activación, un límite en el trabajo y un recorrido propio. Es orientativo, no diagnóstico.",
   "scripts": [
     "lab-base.js",
     "laboratorio-ampliados.js",
@@ -44,7 +44,7 @@
       </ul>
     </div>
 
-    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio"><a href="#semaforo">Semáforo del estrés</a><a href="#fases">Cuando el estrés dura</a><a href="#evaluacion">No es la situación, es la evaluación</a><a href="#cargas">Mapa de cargas</a><a href="#afrontamiento">Formas de afrontar</a><a href="#burnout">Burnout: el desgaste en el trabajo</a><a href="#seis-areas">Las seis áreas del trabajo</a><a href="#pausas">Micro pausas</a><a href="#recuperacion">Recuperarse de verdad</a><a href="#bajar">Bajar la activación ahora</a><a href="#limite">Un límite en el trabajo</a><a href="#siete-dias">Plan de 7 días</a></nav>
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio"><a href="#semaforo">Semáforo del estrés</a><a href="#fases">Cuando el estrés dura</a><a href="#evaluacion">No es la situación, es la evaluación</a><a href="#cargas">Mapa de cargas</a><a href="#afrontamiento">Formas de afrontar</a><a href="#burnout">Burnout: el desgaste en el trabajo</a><a href="#seis-areas">Las seis áreas del trabajo</a><a href="#pausas">Micro pausas</a><a href="#recuperacion">Recuperarse de verdad</a><a href="#bajar">Bajar la activación ahora</a><a href="#limite">Un límite en el trabajo</a><a href="#recorrido">Un recorrido propio</a></nav>
 
     <section class="lab-estacion revelar" id="semaforo" aria-labelledby="t-semaforo">
       <p class="lab-estacion__num">01</p>
@@ -237,22 +237,75 @@
       </form>
     </section>
 
-    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">12</p>
-      <h2 id="t-siete">Plan de 7 días</h2>
-      <p class="lab-estacion__bajada">Una práctica por día. Queda guardado solo en este navegador.</p>
-      <div class="lab-tarjeta" data-lab-plan="estres">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Semáforo.</strong> Marcá tus señales con honestidad.</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Tres pausas.</strong> Hacé tres micro pausas de dos minutos.</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Mapa de cargas.</strong> Separá lo que depende de vos de lo que no.</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Cortar a horario.</strong> Un día sin trabajar fuera de tu horario.</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Delegar.</strong> Pedí ayuda o delegá una tarea.</span></label></li>
-          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Moverte.</strong> Veinte minutos de caminata o de algo que te guste.</span></label></li>
-          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Algo que te llene.</strong> Una hora para algo que disfrutes, sin culpa.</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cinco momentos, sin fechas: medir tu estrés, mapear las cargas, revisar cómo lo evaluás, afrontar y recuperarte de verdad. Cada momento lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="de-estres" data-recorrido-titulo="Recorrido de estrés">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Medir</p>
+            <h3>El semáforo</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé el <a href="#semaforo">semáforo</a> y leé <a href="#fases">cuando el estrés dura</a>. Tené a mano <a href="#bajar">bajar la activación ahora</a>.</p>
+              <details><summary>Si se traba</summary><p>Si estás en rojo hace tiempo, consultá.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-estres-1">Mi semáforo…</label>
+            <textarea class="lab-texto" id="rc-de-estres-1" rows="3" placeholder="Mi semáforo…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando sabés cómo estás.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Mapear</p>
+            <h3>Tus cargas</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#cargas">el mapa de cargas</a>. Si es el trabajo, mirá <a href="#seis-areas">las seis áreas</a> y <a href="#burnout">burnout</a>.</p>
+              <details><summary>Si se traba</summary><p>Si todo pesa, elegí lo que más pesa.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-estres-2">Mis cargas…</label>
+            <textarea class="lab-texto" id="rc-de-estres-2" rows="3" placeholder="Mis cargas…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando ves tus cargas.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Hacerlo propio</p>
+            <h3>La evaluación</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#evaluacion">no es la situación, es la evaluación</a> y <a href="#afrontamiento">formas de afrontar</a>.</p>
+              <details><summary>Si se traba</summary><p>Algunas situaciones son objetivamente difíciles. No todo es evaluación.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-estres-3">Cómo lo evalúo, cómo lo afronto…</label>
+            <textarea class="lab-texto" id="rc-de-estres-3" rows="3" placeholder="Cómo lo evalúo, cómo lo afronto…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando tenés una forma de afrontar.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Experimentar</p>
+            <h3>Pausas y límites</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Sumá <a href="#pausas">micro pausas</a> y poné <a href="#limite">un límite en el trabajo</a>.</p>
+              <details><summary>Si se traba</summary><p>Empezá por algo chico.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-estres-4">Pausas, límite…</label>
+            <textarea class="lab-texto" id="rc-de-estres-4" rows="3" placeholder="Pausas, límite…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando tenés pausas y un límite.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 5 · Asimilar</p>
+            <h3>Recuperarse</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#recuperacion">recuperarse de verdad</a>.</p>
+              <details><summary>Si se traba</summary><p>Descansar no es perder tiempo.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-estres-5">Cómo me recupero…</label>
+            <textarea class="lab-texto" id="rc-de-estres-5" rows="3" placeholder="Cómo me recupero…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> podés volver al momento 2 cuando cambien las cargas.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 5.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
 

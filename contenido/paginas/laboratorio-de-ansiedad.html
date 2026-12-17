@@ -33,7 +33,7 @@
       <a href="#errores">Errores de pensamiento</a>
       <a href="#tiempo">Tiempo para preocuparse</a>
       <a href="#escalera">Escalera de exposición</a>
-      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#recorrido">Un recorrido propio</a>
     </nav>
 
     <section class="lab-estacion revelar" id="util" aria-labelledby="t-util">
@@ -133,22 +133,75 @@
       </form>
     </section>
 
-    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">07</p>
-      <h2 id="t-siete">Plan de 7 días</h2>
-      <p class="lab-estacion__bajada">Una práctica por día. Queda guardado solo en este navegador.</p>
-      <div class="lab-tarjeta" data-lab-plan="ansiedad">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Anotar.</strong> Cada vez que te preocupes, escribilo en una línea.</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Útil o rumiación.</strong> Revisá la lista: ¿cuáles tienen una acción posible?</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Tu turno.</strong> Probá los quince minutos para preocuparte.</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Descatastrofizar</strong> la preocupación más grande de la semana.</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Registro de pensamientos</strong> de una situación que te angustió.</span></label></li>
-          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Un escalón.</strong> Hacé el primer paso de tu escalera.</span></label></li>
-          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Respirar.</strong> Cinco minutos de respiración lenta en el <a href="/laboratorio-de-presencia/#respirar">laboratorio de presencia</a>.</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cinco momentos, sin fechas: distinguir la preocupación útil, registrar pensamientos, descatastrofizar, darle un horario a la preocupación y exponerte de a escalones. Cada momento lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="de-ansiedad" data-recorrido-titulo="Recorrido de ansiedad">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Distinguir</p>
+            <h3>¿Útil o rumiación?</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#util">¿preocupación útil o rumiación?</a> con lo que te preocupa hoy.</p>
+              <details><summary>Si se traba</summary><p>Si todo parece útil, preguntate si te lleva a alguna acción.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-ansiedad-1">Lo útil, lo que da vueltas…</label>
+            <textarea class="lab-texto" id="rc-de-ansiedad-1" rows="3" placeholder="Lo útil, lo que da vueltas…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando distinguís las dos.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Observar</p>
+            <h3>Registro de pensamientos</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Durante un tiempo, completá el <a href="#registro">registro</a> y buscá <a href="#errores">errores de pensamiento</a>.</p>
+              <details><summary>Si se traba</summary><p>Si no encontrás errores, está bien: a veces el miedo tiene base.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-ansiedad-2">Mis pensamientos, mis errores…</label>
+            <textarea class="lab-texto" id="rc-de-ansiedad-2" rows="3" placeholder="Mis pensamientos, mis errores…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando reconocés tus errores frecuentes.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Hacerlo propio</p>
+            <h3>Descatastrofizar</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#descatastrofizar">descatastrofizar</a> con tu preocupación principal.</p>
+              <details><summary>Si se traba</summary><p>Si la catástrofe es posible, pensá cómo la afrontarías.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-ansiedad-3">Lo peor, lo más probable, cómo lo afrontaría…</label>
+            <textarea class="lab-texto" id="rc-de-ansiedad-3" rows="3" placeholder="Lo peor, lo más probable, cómo lo afrontaría…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando la catástrofe se volvió más manejable.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Practicar</p>
+            <h3>Tiempo para preocuparse</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Usá <a href="#tiempo">tiempo para preocuparse</a> durante un tiempo.</p>
+              <details><summary>Si se traba</summary><p>Si la preocupación no espera, anotala y posponela.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-ansiedad-4">Cómo fue…</label>
+            <textarea class="lab-texto" id="rc-de-ansiedad-4" rows="3" placeholder="Cómo fue…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando pudiste posponer preocupaciones.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 5 · Experimentar</p>
+            <h3>La escalera</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Armá tu <a href="#escalera">escalera de exposición</a> y subí de a un escalón.</p>
+              <details><summary>Si se traba</summary><p>Si un escalón es demasiado, poné uno intermedio.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-ansiedad-5">Mi escalera, el escalón que subí…</label>
+            <textarea class="lab-texto" id="rc-de-ansiedad-5" rows="3" placeholder="Mi escalera, el escalón que subí…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> podés seguir subiendo a tu ritmo.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 5.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
 

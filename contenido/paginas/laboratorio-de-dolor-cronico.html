@@ -7,7 +7,7 @@
   "antetitulo": "Laboratorio",
   "h1": "Laboratorio de <em>enfermedad crónica y dolor</em>",
   "bajada": "Cuando el dolor o la enfermedad no se van, la vida cambia de forma. Ejercicios psicológicos para acompañar el tratamiento médico: entender el dolor, dosificar la energía y no quedar reducido a un diagnóstico.",
-  "respuesta": "El laboratorio de enfermedad crónica y dolor propone ejercicios psicológicos complementarios al tratamiento médico: la teoría de la compuerta de Ronald Melzack y Patrick Wall (1965), que explica cómo la atención y las emociones modulan el dolor; el dolor total de Cicely Saunders; la dosificación de la actividad para salir del ciclo de hacer de más y colapsar; la aceptación del dolor desde la ACT; preguntas para la consulta médica, y la identidad más allá de la enfermedad. Incluye un plan de 7 días.",
+  "respuesta": "El laboratorio de enfermedad crónica y dolor propone ejercicios psicológicos complementarios al tratamiento médico: la teoría de la compuerta de Ronald Melzack y Patrick Wall (1965), que explica cómo la atención y las emociones modulan el dolor; el dolor total de Cicely Saunders; la dosificación de la actividad para salir del ciclo de hacer de más y colapsar; la aceptación del dolor desde la ACT; preguntas para la consulta médica, y la identidad más allá de la enfermedad. Incluye un recorrido propio.",
   "scripts": ["lab-base.js", "laboratorio-tematicos.js", "escenas.js"],
   "wa_tema": "el laboratorio de enfermedad crónica y dolor",
   "articulos": ["la-resiliencia"]
@@ -32,7 +32,7 @@
       <a href="#aceptar">Pelear o hacer lugar</a>
       <a href="#consulta">Preparar la consulta</a>
       <a href="#identidad">Más que un diagnóstico</a>
-      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#recorrido">Un recorrido propio</a>
     </nav>
 
     <section class="lab-estacion revelar" id="compuerta" aria-labelledby="t-compuerta">
@@ -110,22 +110,75 @@
       </form>
     </section>
 
-    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">06</p>
-      <h2 id="t-siete">Plan de 7 días</h2>
-      <p class="lab-estacion__bajada">Una práctica por día, adaptada a lo que puedas. Queda guardado solo en este navegador.</p>
-      <div class="lab-tarjeta" data-lab-plan="dolor-cronico">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. La compuerta.</strong> Anotá qué abre y qué cierra tu compuerta.</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Una pausa antes.</strong> Hacé una pausa antes de que el dolor te obligue.</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Algo que cierra.</strong> Sumá algo de la columna que alivia.</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Hacer lugar.</strong> Durante un rato, dejá de pelear con el dolor y respirá con él.</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Algo que importa.</strong> Hacé una versión adaptada de algo que te gusta.</span></label></li>
-          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Contarlo.</strong> Hablá con alguien de cómo estás, sin minimizar.</span></label></li>
-          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. La consulta.</strong> Prepará las preguntas para tu próxima consulta.</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cinco momentos, sin fechas: entender la compuerta, dosificar la energía, hacer lugar, preparar la consulta y ser más que un diagnóstico. Cada momento lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="de-dolor-cronico" data-recorrido-titulo="Recorrido de dolor crónico">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Comprender</p>
+            <h3>La compuerta</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Leé <a href="#compuerta">la compuerta del dolor</a> y anotá qué la abre y qué la cierra en vos.</p>
+              <details><summary>Si se traba</summary><p>Esto no significa que el dolor sea psicológico: es real y tiene muchas vías.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-dolor-cronico-1">Lo que abre, lo que cierra…</label>
+            <textarea class="lab-texto" id="rc-de-dolor-cronico-1" rows="3" placeholder="Lo que abre, lo que cierra…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando sabés qué abre y qué cierra.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Dosificar</p>
+            <h3>La energía</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#dosificar">dosificar la energía</a> durante un tiempo.</p>
+              <details><summary>Si se traba</summary><p>Si un día te pasás, no te culpes. Ajustá.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-dolor-cronico-2">Mi ritmo…</label>
+            <textarea class="lab-texto" id="rc-de-dolor-cronico-2" rows="3" placeholder="Mi ritmo…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando encontraste un ritmo.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Hacerlo propio</p>
+            <h3>Hacer lugar</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#aceptar">pelear o hacer lugar</a>.</p>
+              <details><summary>Si se traba</summary><p>Hacer lugar no es resignarse ni dejar de buscar tratamiento.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-dolor-cronico-3">Cómo fue…</label>
+            <textarea class="lab-texto" id="rc-de-dolor-cronico-3" rows="3" placeholder="Cómo fue…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando probaste hacer lugar.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Preparar</p>
+            <h3>La consulta</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#consulta">preparar la consulta</a>.</p>
+              <details><summary>Si se traba</summary><p>Llevá tus notas.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-dolor-cronico-4">Lo que voy a preguntar…</label>
+            <textarea class="lab-texto" id="rc-de-dolor-cronico-4" rows="3" placeholder="Lo que voy a preguntar…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando la tenés preparada.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 5 · Asimilar</p>
+            <h3>Más que un diagnóstico</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#identidad">más que un diagnóstico</a>.</p>
+              <details><summary>Si se traba</summary><p>El dolor crónico se acompaña mejor con un equipo.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-dolor-cronico-5">Lo que soy más allá del dolor…</label>
+            <textarea class="lab-texto" id="rc-de-dolor-cronico-5" rows="3" placeholder="Lo que soy más allá del dolor…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> podés volver al momento 2 cuando cambie el dolor.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 5.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
 

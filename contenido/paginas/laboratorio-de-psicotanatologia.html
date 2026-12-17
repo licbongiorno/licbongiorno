@@ -34,7 +34,7 @@
       <a href="#tareas">Las tareas del duelo</a>
       <a href="#vinculos">El vínculo que continúa</a>
       <a href="#desautorizados">Duelos no reconocidos</a>
-      <a href="#siete-dias">Siete días para pensarlo</a>
+      <a href="#recorrido">Un recorrido propio</a>
     </nav>
 
     <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
@@ -155,22 +155,75 @@
       </form>
     </section>
 
-    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">08</p>
-      <h2 id="t-siete">Siete días para pensarlo</h2>
-      <p class="lab-estacion__bajada">Una práctica suave por día. Si alguna toca algo muy reciente, salteala. Queda guardado solo en este navegador.</p>
-      <div class="lab-tarjeta" data-lab-plan="psicotanatologia">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Nombrar.</strong> Escribí qué pérdidas te acompañan hoy.</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Una conversación.</strong> Hablá con alguien de confianza sobre cómo te gustaría que sea tu final.</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Mis deseos.</strong> Completá el borrador de deseos para el final.</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. A tiempo.</strong> Decile a alguien vivo algo que no querrías dejar sin decir.</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Un recuerdo.</strong> Recordá a alguien que murió, con detalle y sin apuro.</span></label></li>
-          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Un ritual.</strong> Hacé un gesto pequeño para honrar ese vínculo.</span></label></li>
-          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Lo que importa.</strong> ¿Qué cambió en tu forma de mirar la vida esta semana?</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cinco momentos, sin fechas y con cuidado: pensar la muerte, propia y de otros, no se hace de una vez. Si hay un duelo reciente o una enfermedad, se recorre mejor acompañado. Cada momento lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="de-psicotanatologia" data-recorrido-titulo="Recorrido de psicotanatología">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Revisar</p>
+            <h3>Mitos</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Leé <a href="#mitos">mitos del duelo</a>.</p>
+              <details><summary>Si se traba</summary><p>Si algún mito te dolió, anotalo.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-psicotanatologia-1">Lo que revisé…</label>
+            <textarea class="lab-texto" id="rc-de-psicotanatologia-1" rows="3" placeholder="Lo que revisé…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando revisaste tus ideas.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Pensar</p>
+            <h3>Tus deseos</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#deseos">mis deseos para el final</a>.</p>
+              <details><summary>Si se traba</summary><p>Si es demasiado, dejalo para otro momento.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-psicotanatologia-2">Mis deseos…</label>
+            <textarea class="lab-texto" id="rc-de-psicotanatologia-2" rows="3" placeholder="Mis deseos…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando escribiste algo.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Comprender</p>
+            <h3>Dolor total y duelo anticipado</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Leé <a href="#anticipado">el duelo anticipado</a> y <a href="#dolor-total">el dolor total</a>.</p>
+              <details><summary>Si se traba</summary><p>Si estás acompañando a alguien, cuidate también vos.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-psicotanatologia-3">Lo que vivo…</label>
+            <textarea class="lab-texto" id="rc-de-psicotanatologia-3" rows="3" placeholder="Lo que vivo…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando entendés lo que vivís.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Hacerlo propio</p>
+            <h3>Las tareas</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Leé <a href="#tareas">las tareas del duelo</a> y <a href="#desautorizados">duelos no reconocidos</a>.</p>
+              <details><summary>Si se traba</summary><p>No hay un orden.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-psicotanatologia-4">La tarea…</label>
+            <textarea class="lab-texto" id="rc-de-psicotanatologia-4" rows="3" placeholder="La tarea…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando sabés qué tarea te toca.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 5 · Asimilar</p>
+            <h3>El vínculo que continúa</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#vinculos">el vínculo que continúa</a>.</p>
+              <details><summary>Si se traba</summary><p>Si el duelo no te deja vivir, consultá.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-psicotanatologia-5">Lo que continúa…</label>
+            <textarea class="lab-texto" id="rc-de-psicotanatologia-5" rows="3" placeholder="Lo que continúa…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> podés volver a cualquier momento.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 5.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
 

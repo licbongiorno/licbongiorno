@@ -20,7 +20,7 @@
   "antetitulo": "Laboratorio",
   "h1": "Laboratorio de <em>burnout</em>",
   "bajada": "Cuando el trabajo te agota, te endurece y te hace sentir que ya nada alcanza, puede ser burnout. Ejercicios para reconocerlo, distinguir lo que podés cambiar y lo que no, y recuperarte.",
-  "respuesta": "El laboratorio de burnout propone ejercicios basados en el modelo de Christina Maslach (Maslach, Schaufeli y Leiter, 2001): agotamiento, cinismo o despersonalización e ineficacia, y en el planteo de Maslach y Leiter (1997) de que las condiciones del trabajo pesan tanto o más que la persona. Ayuda a distinguir lo que depende de vos de lo organizacional, a poner límites y a planear la recuperación. Incluye un plan de 7 días.",
+  "respuesta": "El laboratorio de burnout propone ejercicios basados en el modelo de Christina Maslach (Maslach, Schaufeli y Leiter, 2001): agotamiento, cinismo o despersonalización e ineficacia, y en el planteo de Maslach y Leiter (1997) de que las condiciones del trabajo pesan tanto o más que la persona. Ayuda a distinguir lo que depende de vos de lo organizacional, a poner límites y a planear la recuperación. Incluye un recorrido propio.",
   "scripts": [
     "lab-base.js",
     "laboratorio-tematicos-2.js",
@@ -49,7 +49,7 @@
       <a href="#mapa">Mi mapa de desgaste</a>
       <a href="#depende">¿De quién depende?</a>
       <a href="#limites">Límites y recuperación</a>
-      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#recorrido">Un recorrido propio</a>
       <a href="#mitos">Mitos y verdades</a>
     </nav>
     <section class="lab-estacion revelar" id="dimensiones" aria-labelledby="t-dimensiones">
@@ -104,22 +104,63 @@
         <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
       </form>
     </section>
-    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">05</p>
-      <h2 id="t-siete">Plan de 7 días</h2>
-      <p class="lab-estacion__bajada">Una práctica por día. Marcá las que vayas haciendo; queda guardado solo en este navegador.</p>
-      <div class="lab-tarjeta" data-lab-plan="burnout">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Mirar.</strong> Anotá cuándo te sentiste más agotado hoy y por qué.</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. La pausa.</strong> Hacé un descanso real en la jornada, lejos de la pantalla.</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. El corte.</strong> Elegí una hora a partir de la cual no contestás mensajes del trabajo.</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Dormir.</strong> Cuidá un horario de sueño regular al menos tres noches.</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Plantearlo.</strong> Escribí qué le pedirías a tu organización (carga, claridad, apoyo).</span></label></li>
-          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Algo que alimente.</strong> Hacé algo que no sea productivo: un paseo, una charla, un hobby.</span></label></li>
-          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Evaluar.</strong> Mirá qué cambió y qué necesitás para sostenerlo.</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cuatro momentos, sin fechas: entender las dimensiones, mapear tu desgaste, separar lo que depende de vos y poner límites. Cada momento lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="de-burnout" data-recorrido-titulo="Recorrido de burnout">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Comprender</p>
+            <h3>Las dimensiones</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Leé <a href="#dimensiones">las tres dimensiones</a> y fijate cuál te pesa más.</p>
+              <details><summary>Si se traba</summary><p>El burnout no es debilidad: es una respuesta a condiciones de trabajo.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-burnout-1">La que más pesa…</label>
+            <textarea class="lab-texto" id="rc-de-burnout-1" rows="3" placeholder="La que más pesa…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando sabés cuál pesa más.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Mapear</p>
+            <h3>Tu desgaste</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#mapa">mi mapa de desgaste</a>.</p>
+              <details><summary>Si se traba</summary><p>Si todo está rojo, consultá.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-burnout-2">Mi mapa…</label>
+            <textarea class="lab-texto" id="rc-de-burnout-2" rows="3" placeholder="Mi mapa…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando ves tu mapa.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Hacerlo propio</p>
+            <h3>Lo que depende de vos</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#depende">lo que depende de vos y lo que no</a>.</p>
+              <details><summary>Si se traba</summary><p>Lo que no depende de vos también importa: no te culpes por eso.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-burnout-3">Depende… No depende…</label>
+            <textarea class="lab-texto" id="rc-de-burnout-3" rows="3" placeholder="Depende… No depende…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando separaste las dos cosas.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Experimentar</p>
+            <h3>Límites y recuperación</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Elegí un límite y una forma de recuperación de <a href="#limites">límites y recuperación</a> y sostenelos.</p>
+              <details><summary>Si se traba</summary><p>Si el trabajo no permite ningún límite, eso es importante. Puede requerir otras decisiones.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-burnout-4">El límite, la recuperación…</label>
+            <textarea class="lab-texto" id="rc-de-burnout-4" rows="3" placeholder="El límite, la recuperación…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> podés volver al momento 3 cuando cambie la situación.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 4.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
     <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">

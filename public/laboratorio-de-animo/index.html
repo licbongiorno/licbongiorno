@@ -103,7 +103,7 @@
       <a href="#ideas">Actividades pequeñas</a>
       <a href="#agenda">Una agenda amable</a>
       <a href="#ganas">«Cuando tenga ganas»</a>
-      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#recorrido">Un recorrido propio</a>
     </nav>
 
     <section class="lab-estacion revelar" id="circulo" aria-labelledby="t-circulo">
@@ -203,22 +203,75 @@
       </div>
     </section>
 
-    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">06</p>
-      <h2 id="t-siete">Plan de 7 días</h2>
-      <p class="lab-estacion__bajada">Una semana para empezar a moverse, de a poco.</p>
-      <div class="lab-tarjeta" data-lab-plan="animo">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Observar.</strong> Registrá lo que hacés hoy, con placer y logro.</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. Una cosa chica.</strong> Elegí una actividad pequeña y hacela.</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Moverte.</strong> Diez minutos de caminata, aunque sea alrededor de la manzana.</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Alguien.</strong> Mandale un mensaje o llamá a una persona.</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. La agenda.</strong> Armá tu agenda amable para la semana que viene.</span></label></li>
-          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Algo que te gustaba.</strong> Retomá, aunque sea un rato, algo que antes disfrutabas.</span></label></li>
-          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Mirar el registro.</strong> ¿Qué actividades te ayudaron más?</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cinco momentos, sin fechas: entender el círculo del desánimo, registrar placer y logro, sumar actividades pequeñas, armar una agenda amable y no esperar las ganas. Si el desánimo es muy profundo o pensás en hacerte daño, buscá ayuda ya. Cada momento lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="de-animo" data-recorrido-titulo="Recorrido del ánimo">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Comprender</p>
+            <h3>El círculo</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Leé <a href="#circulo">el círculo del desánimo</a>: menos actividad, menos placer, menos ánimo.</p>
+              <details><summary>Si se traba</summary><p>Si te reconocés mucho, no te culpes. El círculo funciona solo.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-animo-1">Mi círculo…</label>
+            <textarea class="lab-texto" id="rc-de-animo-1" rows="3" placeholder="Mi círculo…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando ves tu círculo.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Observar</p>
+            <h3>Placer y logro</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Durante un tiempo, completá el <a href="#registro">registro de placer y logro</a>.</p>
+              <details><summary>Si se traba</summary><p>Si todo da cero, anotá igual. A veces el registro muestra un dos donde parecía cero.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-animo-2">Mi registro…</label>
+            <textarea class="lab-texto" id="rc-de-animo-2" rows="3" placeholder="Mi registro…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando tenés algunos días registrados.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Hacerlo propio</p>
+            <h3>Actividades pequeñas</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Elegí de las <a href="#ideas">actividades pequeñas</a> las que te dieron algo, aunque sea poco.</p>
+              <details><summary>Si se traba</summary><p>Elegí lo más chico posible.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-animo-3">Mis actividades…</label>
+            <textarea class="lab-texto" id="rc-de-animo-3" rows="3" placeholder="Mis actividades…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando tenés tu lista.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Experimentar</p>
+            <h3>Una agenda amable</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Armá <a href="#agenda">una agenda amable</a> y hacé las actividades aunque no tengas ganas, como en <a href="#ganas">la trampa de «cuando tenga ganas»</a>.</p>
+              <details><summary>Si se traba</summary><p>Si no la cumplís, achicala. Una agenda amable se adapta.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-animo-4">Cómo fue…</label>
+            <textarea class="lab-texto" id="rc-de-animo-4" rows="3" placeholder="Cómo fue…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando la sostuviste un tiempo.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 5 · Asimilar</p>
+            <h3>Qué cambió</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Compará el registro del principio con el de ahora.</p>
+              <details><summary>Si se traba</summary><p>Si nada cambió después de semanas, consultá. Puede ser una depresión que necesita otro tratamiento. Si tenés ideas de hacerte daño: <a href="/ayuda-urgente/">ayuda urgente</a>.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-animo-5">Lo que cambió…</label>
+            <textarea class="lab-texto" id="rc-de-animo-5" rows="3" placeholder="Lo que cambió…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> podés volver al momento 4 con nuevas actividades.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 5.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
 

@@ -101,7 +101,7 @@
       <a href="#surfear">Surfear el impulso</a>
       <a href="#necesidad">La necesidad detrás</a>
       <a href="#entorno">Cambiar el entorno</a>
-      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#recorrido">Un recorrido propio</a>
     </nav>
 
     <section class="lab-estacion revelar" id="senales" aria-labelledby="t-senales">
@@ -193,22 +193,75 @@
       </form>
     </section>
 
-    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">06</p>
-      <h2 id="t-siete">Plan de 7 días</h2>
-      <p class="lab-estacion__bajada">Una práctica por día. Marcá las que vayas haciendo; queda guardado solo en este navegador.</p>
-      <div class="lab-tarjeta" data-lab-plan="conductas-compulsivas">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Registrar.</strong> Anotá cuántas veces y cuánto tiempo, sin cambiar nada.</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. La cadena.</strong> Analizá un episodio eslabón por eslabón.</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Fricción.</strong> Hacé un cambio en el entorno.</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Surfear.</strong> Surfeá un impulso sin actuar.</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. La necesidad.</strong> Cubrí la necesidad de fondo de otra forma.</span></label></li>
-          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Contarlo.</strong> Hablalo con alguien de confianza.</span></label></li>
-          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Mirar la semana.</strong> Compará con el día 1, sin retarte si no salió todo.</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cinco momentos, sin fechas: reconocer las señales, ver la cadena, surfear el impulso, encontrar la necesidad y cambiar el entorno. Cada momento lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="de-conductas-compulsivas" data-recorrido-titulo="Recorrido de conductas compulsivas">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Reconocer</p>
+            <h3>Señales</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Revisá <a href="#senales">señales de alerta</a>.</p>
+              <details><summary>Si se traba</summary><p>Si te reconocés en muchas, no estás solo: es más común de lo que parece.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-conductas-compulsivas-1">La conducta…</label>
+            <textarea class="lab-texto" id="rc-de-conductas-compulsivas-1" rows="3" placeholder="La conducta…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando sabés qué conducta trabajar.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Observar</p>
+            <h3>La cadena</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#cadena">la cadena de la conducta</a> con un episodio reciente.</p>
+              <details><summary>Si se traba</summary><p>Empezá por el final si no encontrás el principio.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-conductas-compulsivas-2">Mi cadena…</label>
+            <textarea class="lab-texto" id="rc-de-conductas-compulsivas-2" rows="3" placeholder="Mi cadena…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando ves la cadena.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Practicar</p>
+            <h3>Surfear</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Practicá <a href="#surfear">surfear el impulso</a>.</p>
+              <details><summary>Si se traba</summary><p>Si caés, no empezás de cero.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-conductas-compulsivas-3">Cómo fue…</label>
+            <textarea class="lab-texto" id="rc-de-conductas-compulsivas-3" rows="3" placeholder="Cómo fue…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando surfeaste al menos uno.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Hacerlo propio</p>
+            <h3>La necesidad</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#necesidad">la necesidad detrás</a>.</p>
+              <details><summary>Si se traba</summary><p>La necesidad es legítima. La conducta es una forma de cubrirla.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-conductas-compulsivas-4">La necesidad…</label>
+            <textarea class="lab-texto" id="rc-de-conductas-compulsivas-4" rows="3" placeholder="La necesidad…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando encontraste la necesidad.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 5 · Experimentar</p>
+            <h3>El entorno</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#entorno">cambiar el entorno</a>.</p>
+              <details><summary>Si se traba</summary><p>Si la conducta no cede, consultá.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-conductas-compulsivas-5">Lo que cambié…</label>
+            <textarea class="lab-texto" id="rc-de-conductas-compulsivas-5" rows="3" placeholder="Lo que cambié…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> podés volver al momento 3 cuando aparezcan impulsos.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 5.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
 

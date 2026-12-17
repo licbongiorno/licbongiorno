@@ -20,7 +20,7 @@
   "antetitulo": "Laboratorio",
   "h1": "Laboratorio de <em>perfeccionismo</em>",
   "bajada": "Querer hacer las cosas bien es una virtud. Cuando el propio valor depende de no fallar nunca, la vara alta pasa la cuenta. Ejercicios para medir ese costo y ensayar estándares más amables.",
-  "respuesta": "El laboratorio de perfeccionismo propone ejercicios basados en el modelo cognitivo-conductual de Roz Shafran, Sarah Egan y Tracey Wade (Overcoming Perfectionism, 2010): el costo de la vara alta, las conductas de chequeo y evitación que mantienen el problema, la elección de estándares suficientemente buenos y los experimentos conductuales para poner a prueba los miedos. Incluye un plan de 7 días.",
+  "respuesta": "El laboratorio de perfeccionismo propone ejercicios basados en el modelo cognitivo-conductual de Roz Shafran, Sarah Egan y Tracey Wade (Overcoming Perfectionism, 2010): el costo de la vara alta, las conductas de chequeo y evitación que mantienen el problema, la elección de estándares suficientemente buenos y los experimentos conductuales para poner a prueba los miedos. Incluye un recorrido propio.",
   "scripts": [
     "lab-base.js",
     "laboratorio-tematicos-2.js",
@@ -49,7 +49,7 @@
       <a href="#costo">El costo de la vara alta</a>
       <a href="#suficiente">Suficientemente bueno</a>
       <a href="#experimento">Experimento conductual</a>
-      <a href="#siete-dias">Plan de 7 días</a>
+      <a href="#recorrido">Un recorrido propio</a>
       <a href="#mitos">Mitos y verdades</a>
     </nav>
     <section class="lab-estacion revelar" id="conductas" aria-labelledby="t-conductas">
@@ -104,22 +104,63 @@
         <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
       </form>
     </section>
-    <section class="lab-estacion revelar" id="siete-dias" aria-labelledby="t-siete">
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
       <p class="lab-estacion__num">05</p>
-      <h2 id="t-siete">Plan de 7 días</h2>
-      <p class="lab-estacion__bajada">Una práctica por día. Marcá las que vayas haciendo; queda guardado solo en este navegador.</p>
-      <div class="lab-tarjeta" data-lab-plan="perfeccionismo">
-        <ol class="lab-plan">
-          <li><label><input type="checkbox" value="1"> <span><strong>Día 1. Observar.</strong> Anotá tres momentos en que te exigiste más de lo necesario.</span></label></li>
-          <li><label><input type="checkbox" value="2"> <span><strong>Día 2. El costo.</strong> Completá «el costo de mi vara alta» en un área.</span></label></li>
-          <li><label><input type="checkbox" value="3"> <span><strong>Día 3. Una sola revisión.</strong> Revisá algo una sola vez y enviá.</span></label></li>
-          <li><label><input type="checkbox" value="4"> <span><strong>Día 4. Imperfecto a propósito.</strong> Hacé algo bien pero no perfecto, como un detalle sin pulir.</span></label></li>
-          <li><label><input type="checkbox" value="5"> <span><strong>Día 5. Evitación.</strong> Empezá algo que venías evitando, solo por diez minutos.</span></label></li>
-          <li><label><input type="checkbox" value="6"> <span><strong>Día 6. Hablarme distinto.</strong> Respondé a tu crítica interna como lo harías con un amigo.</span></label></li>
-          <li><label><input type="checkbox" value="7"> <span><strong>Día 7. Mirar lo logrado.</strong> Anotá tres cosas que hiciste bien esta semana, sin «pero».</span></label></li>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Cuatro momentos, sin fechas: ver tus conductas, mirar el costo, elegir lo suficientemente bueno y hacer un experimento. Cada momento lleva el tiempo que necesite. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="de-perfeccionismo" data-recorrido-titulo="Recorrido de perfeccionismo">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Observar</p>
+            <h3>Chequeo, evitación, autocrítica</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#conductas">chequeo, evitación y autocrítica</a>.</p>
+              <details><summary>Si se traba</summary><p>Si te criticás por ser perfeccionista, notalo.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-perfeccionismo-1">Mis conductas…</label>
+            <textarea class="lab-texto" id="rc-de-perfeccionismo-1" rows="3" placeholder="Mis conductas…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando ves tus conductas.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Mirar</p>
+            <h3>El costo</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#costo">el costo de la vara alta</a>.</p>
+              <details><summary>Si se traba</summary><p>La vara alta también te dio cosas. No hace falta tirarla.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-perfeccionismo-2">Lo que me da, lo que me cuesta…</label>
+            <textarea class="lab-texto" id="rc-de-perfeccionismo-2" rows="3" placeholder="Lo que me da, lo que me cuesta…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando ves el costo.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Hacerlo propio</p>
+            <h3>Suficientemente bueno</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#suficiente">elegir lo suficientemente bueno</a>.</p>
+              <details><summary>Si se traba</summary><p>Empezá por algo de bajo riesgo.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-perfeccionismo-3">Lo que elegí…</label>
+            <textarea class="lab-texto" id="rc-de-perfeccionismo-3" rows="3" placeholder="Lo que elegí…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando elegiste algo.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 4 · Experimentar</p>
+            <h3>Un experimento</h3>
+            <div class="lab-fase__cuerpo">
+              <p>Hacé <a href="#experimento">un experimento conductual</a>.</p>
+              <details><summary>Si se traba</summary><p>Si da mucha ansiedad, achicalo.</p></details>
+            </div>
+            <label class="visualmente-oculto" for="rc-de-perfeccionismo-4">Lo que esperaba, lo que pasó…</label>
+            <textarea class="lab-texto" id="rc-de-perfeccionismo-4" rows="3" placeholder="Lo que esperaba, lo que pasó…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> podés repetirlo con otras áreas.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
         </ol>
-        <p class="lab-plan__progreso" data-lab-plan-progreso aria-live="polite">0 de 7 días</p>
-        <div class="lab-acciones"><button class="boton boton--secundario boton--chico" type="button" data-lab-plan-reiniciar>Empezar de nuevo</button></div>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 4.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
       </div>
     </section>
     <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">

@@ -928,7 +928,7 @@ LABORATORIOS = [
     {"titulo": "Laboratorio de nunchi", "ruta": "/laboratorio-de-nunchi/", "tipo": "Nunchi",
      "descripcion": "Observar señales no verbales, percepción, suposición o proyección, nunchi o complacencia, chequear en vez de adivinar, un plan de 7 días y mitos y verdades."},
     {"titulo": "Laboratorio de pena y enojo", "ruta": "/laboratorio-de-pena-y-enojo/", "tipo": "Pena y enojo",
-     "descripcion": "Mapa corporal de la ira y la pena, expresar, contener o tragarse, escritura expresiva, el enojo dicho con firmeza, respiración, un plan de 7 días y mitos y verdades."},
+     "descripcion": "Mapa corporal de la ira y la pena, expresar, contener o tragarse, escritura expresiva, el enojo dicho con firmeza, respiración, un recorrido propio y mitos y verdades."},
     {"titulo": "Laboratorio de jeong", "ruta": "/laboratorio-de-jeong/", "tipo": "Jeong",
      "descripcion": "El mapa de los lazos que formó el tiempo, goun jeong y miun jeong, rituales que sostienen un vínculo, cariño y ambivalencia, un plan de 7 días y mitos y verdades."},
     {"titulo": "Laboratorio de habla interna", "ruta": "/laboratorio-de-habla-interna/", "tipo": "Habla interna",
