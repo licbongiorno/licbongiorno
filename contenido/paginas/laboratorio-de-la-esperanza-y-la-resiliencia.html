@@ -1,0 +1,179 @@
+<!--{
+  "ruta": "/laboratorio-de-la-esperanza-y-la-resiliencia/",
+  "titulo": "Laboratorio de esperanza y resiliencia: Snyder, Seligman, Masten",
+  "descripcion": "Ejercicios sobre esperanza y resiliencia: el mapa de metas y caminos de Snyder, el optimismo aprendido, los sistemas de protección de Masten y Fredrickson.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Esperanza y resiliencia",
+      "/laboratorio-de-la-esperanza-y-la-resiliencia/"
+    ]
+  ],
+  "antetitulo": "Psicología positiva",
+  "h1": "Laboratorio de la <em>esperanza y la resiliencia</em>",
+  "bajada": "La esperanza no es esperar sentado, y la resiliencia no es aguantar todo. Estos ejercicios toman herramientas de Charles Snyder, Martin Seligman, Ann Masten y Barbara Fredrickson.",
+  "respuesta": "El laboratorio de la esperanza y la resiliencia propone ejercicios inspirados en Charles Snyder, Martin Seligman, Ann Masten y Barbara Fredrickson: armar un mapa de metas, caminos y agencia, revisar cómo explicás lo malo que te pasa, reconocer tus sistemas de protección y cultivar emociones positivas que construyen recursos. Son herramientas de reflexión y no reemplazan una terapia.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de la esperanza y la resiliencia",
+  "articulos": [
+    "corrientes-de-la-psicologia-positiva",
+    "charles-snyder",
+    "ann-masten",
+    "barbara-fredrickson",
+    "martin-seligman",
+    "la-resiliencia"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios se inspiran en la investigación sobre bienestar. No son tests ni diagnósticos, y no buscan que estés bien todo el tiempo: las emociones difíciles también tienen su lugar.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>¿Qué te ayuda a seguir cuando algo se rompe? La psicología positiva estudió esa pregunta desde varios lados: cómo pensamos el futuro (la esperanza), cómo explicamos lo malo (el optimismo), qué nos sostiene alrededor (la resiliencia) y qué hacen las emociones positivas en los momentos difíciles.</p>
+        <p>Ninguna de estas ideas pide negar el dolor. Para el marco general, leé <a href="/recursos/corrientes-de-la-psicologia-positiva/">las corrientes de la psicología positiva</a> y <a href="/recursos/la-resiliencia/">la resiliencia</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con tus palabras.</strong> No hay respuestas correctas.</li>
+        <li><strong>Sin positividad forzada.</strong> Lo que duele también cuenta.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#mapa">Tu mapa de la esperanza</a>
+      <a href="#explicar">Cómo explicás lo malo</a>
+      <a href="#proteccion">Tus sistemas de protección</a>
+      <a href="#ampliar">Ampliar y construir</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="mapa" aria-labelledby="t-mapa">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-mapa">Tu mapa de la esperanza</h2>
+      <p class="lab-estacion__bajada">Para Charles Snyder, la esperanza tiene tres partes: una <strong>meta</strong>, <strong>caminos</strong> para alcanzarla y <strong>agencia</strong>, la convicción de que podés recorrerlos. Lo más importante es tener más de un camino: cuando uno se bloquea, la esperanza depende de encontrar otro.</p>
+      <form class="lab-tarjeta" data-lab-form="mi-mapa-de-esperanza" data-lab-form-titulo="Mi mapa de la esperanza" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="es-meta">Una meta concreta, para los próximos meses</label><textarea class="lab-texto" id="es-meta" rows="2"></textarea></div>
+          <div><label for="es-camino1">Camino 1: cómo podría llegar</label><textarea class="lab-texto" id="es-camino1" rows="2"></textarea></div>
+          <div><label for="es-camino2">Camino 2: otra ruta posible</label><textarea class="lab-texto" id="es-camino2" rows="2"></textarea></div>
+          <div><label for="es-camino3">Camino 3: una ruta más, aunque parezca rara</label><textarea class="lab-texto" id="es-camino3" rows="2"></textarea></div>
+          <div><label for="es-obstaculo">El obstáculo más probable y qué camino usaría si aparece</label><textarea class="lab-texto" id="es-obstaculo" rows="2"></textarea></div>
+          <div><label for="es-agencia">Una frase que me dé fuerza para empezar («ya lo hice antes cuando…»)</label><textarea class="lab-texto" id="es-agencia" rows="2"></textarea></div>
+          <div><label for="es-paso">El primer paso, con día y hora</label><textarea class="lab-texto" id="es-paso" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">A veces lo más esperanzador es soltar una meta imposible y elegir otra. La esperanza no es insistir siempre. Más en <a href="/recursos/charles-snyder/">Charles Snyder</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="explicar" aria-labelledby="t-explicar">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-explicar">Cómo explicás lo malo</h2>
+      <p class="lab-estacion__bajada">Martin Seligman y Christopher Peterson estudiaron el <strong>estilo explicativo</strong>: cómo nos explicamos lo malo que nos pasa. Quien lo vive como <em>permanente</em> («siempre va a ser así»), <em>general</em> («todo me sale mal») y <em>personal</em> («es culpa mía, soy así») tiende a desanimarse más. El método ABCDE propone revisarlo.</p>
+      <form class="lab-tarjeta" data-lab-form="mi-abcde" data-lab-form-titulo="Mi ABCDE" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ab-a">A, adversidad: lo que pasó, en hechos</label><textarea class="lab-texto" id="ab-a" rows="2"></textarea></div>
+          <div><label for="ab-b">B, creencia: lo que me dije en ese momento</label><textarea class="lab-texto" id="ab-b" rows="2"></textarea></div>
+          <div><label for="ab-c">C, consecuencias: cómo me sentí y qué hice</label><textarea class="lab-texto" id="ab-c" rows="2"></textarea></div>
+          <div><label for="ab-d">D, discusión: ¿es permanente, general, todo por mí? ¿Qué evidencia hay en contra? ¿Qué otra explicación es posible?</label><textarea class="lab-texto" id="ab-d" rows="3"></textarea></div>
+          <div><label for="ab-e">E, energía: cómo me siento después de discutirlo</label><textarea class="lab-texto" id="ab-e" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">El optimismo aprendido no es engañarse: es explicar lo que pasó con más precisión. A veces sí fue un error propio, y entonces la pregunta útil es qué se puede aprender. Más en <a href="/recursos/martin-seligman/">Martin Seligman</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="proteccion" aria-labelledby="t-proteccion">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-proteccion">Tus sistemas de protección</h2>
+      <p class="lab-estacion__bajada">Ann Masten llamó a la resiliencia <strong>magia ordinaria</strong>: no es un superpoder, sino el resultado de sistemas comunes de protección. Hacé el inventario de los tuyos.</p>
+      <form class="lab-tarjeta" data-lab-form="mis-sistemas-de-proteccion" data-lab-form-titulo="Mis sistemas de protección" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="pr-vinculos">Vínculos: personas a las que puedo recurrir</label><textarea class="lab-texto" id="pr-vinculos" rows="2"></textarea></div>
+          <div><label for="pr-capacidades">Capacidades: cosas que sé hacer cuando algo se complica (organizarme, pedir ayuda, calmarme)</label><textarea class="lab-texto" id="pr-capacidades" rows="2"></textarea></div>
+          <div><label for="pr-sentido">Sentido: lo que me da razones para seguir (personas, valores, fe, proyectos)</label><textarea class="lab-texto" id="pr-sentido" rows="2"></textarea></div>
+          <div><label for="pr-comunidad">Comunidad e instituciones: grupos, lugares o servicios que me sostienen</label><textarea class="lab-texto" id="pr-comunidad" rows="2"></textarea></div>
+          <div><label for="pr-debil">El sistema más débil hoy y cómo podría fortalecerlo</label><textarea class="lab-texto" id="pr-debil" rows="2"></textarea></div>
+          <div><label for="pr-otro">¿Para quién soy yo parte de su sistema de protección?</label><textarea class="lab-texto" id="pr-otro" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">La resiliencia no es responsabilidad solo de quien sufre: depende de los vínculos y las comunidades que lo rodean. Más en <a href="/recursos/ann-masten/">Ann Masten</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="ampliar" aria-labelledby="t-ampliar">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-ampliar">Ampliar y construir</h2>
+      <p class="lab-estacion__bajada">Barbara Fredrickson propuso que las emociones positivas <strong>amplían</strong> la atención y, con el tiempo, <strong>construyen</strong> recursos para los días difíciles. Elegí una emoción para cultivar esta semana.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Emociones positivas">
+          <label class="opcion"><input type="radio" name="er-emocion" value="alegria" checked><span>Alegría</span></label>
+          <label class="opcion"><input type="radio" name="er-emocion" value="gratitud"><span>Gratitud</span></label>
+          <label class="opcion"><input type="radio" name="er-emocion" value="serenidad"><span>Serenidad</span></label>
+          <label class="opcion"><input type="radio" name="er-emocion" value="interes"><span>Interés</span></label>
+          <label class="opcion"><input type="radio" name="er-emocion" value="esperanza"><span>Esperanza</span></label>
+          <label class="opcion"><input type="radio" name="er-emocion" value="asombro"><span>Asombro</span></label>
+          <label class="opcion"><input type="radio" name="er-emocion" value="amor"><span>Amor</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="alegria"><p>Aparece cuando algo sale mejor de lo esperado. <strong>Amplía:</strong> las ganas de jugar y de compartir.</p><p><strong>Para cultivarla:</strong> hacer algo que te guste sin un fin útil.</p></div>
+        <div class="lab-panel" data-lab-panel="gratitud"><p>Aparece cuando reconocés algo bueno que vino de otro. <strong>Construye:</strong> vínculos.</p><p><strong>Para cultivarla:</strong> agradecer algo concreto a alguien hoy.</p></div>
+        <div class="lab-panel" data-lab-panel="serenidad"><p>Aparece cuando todo está bien por un momento. <strong>Amplía:</strong> la capacidad de disfrutar e integrar lo vivido.</p><p><strong>Para cultivarla:</strong> detenerte y saborear un momento tranquilo.</p></div>
+        <div class="lab-panel" data-lab-panel="interes"><p>Aparece frente a algo nuevo que te atrae. <strong>Construye:</strong> conocimientos y habilidades.</p><p><strong>Para cultivarla:</strong> seguir una curiosidad durante media hora.</p></div>
+        <div class="lab-panel" data-lab-panel="esperanza"><p>Aparece cuando las cosas están mal pero podrían mejorar. <strong>Construye:</strong> resiliencia.</p><p><strong>Para cultivarla:</strong> el mapa de la estación 1.</p></div>
+        <div class="lab-panel" data-lab-panel="asombro"><p>Aparece frente a algo más grande que vos: la naturaleza, el arte, una idea. <strong>Amplía:</strong> la perspectiva y la conexión con otros.</p><p><strong>Para cultivarla:</strong> una caminata mirando algo que solés pasar por alto.</p></div>
+        <div class="lab-panel" data-lab-panel="amor"><p>Para Fredrickson, micromomentos de conexión en los que dos personas comparten una emoción positiva. <strong>Construye:</strong> todos los recursos anteriores.</p><p><strong>Para cultivarla:</strong> un encuentro sin pantallas, con atención plena al otro.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="mi-emocion-positiva" data-lab-form-titulo="Mi emoción para cultivar" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="am-cual">La emoción que elijo y por qué</label><textarea class="lab-texto" id="am-cual" rows="2"></textarea></div>
+          <div><label for="am-plan">Cuándo y cómo voy a darle lugar</label><textarea class="lab-texto" id="am-plan" rows="2"></textarea></div>
+          <div><label for="am-despues">Después de unos días: qué noté</label><textarea class="lab-texto" id="am-despues" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">No se trata de forzarte a sentir bien. La «proporción de positividad» de 3 a 1 que se difundió hace años fue refutada: no hay un número mágico. Más en <a href="/recursos/barbara-fredrickson/">Barbara Fredrickson</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="esperanza-resiliencia-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si estás atravesando una depresión o un momento muy difícil, estos ejercicios pueden ser un complemento, pero no reemplazan un tratamiento. Si pensás en hacerte daño, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre psicología positiva: el <a href="/laboratorio-del-bienestar-psicologico/">laboratorio del bienestar psicológico</a>, el <a href="/laboratorio-de-la-motivacion-y-la-autodeterminacion/">laboratorio de la motivación y la autodeterminación</a>, el <a href="/laboratorio-del-sentido-y-la-psicoterapia-positiva/">laboratorio del sentido y la psicoterapia positiva</a>. También podés recorrer los laboratorios de <a href="/laboratorio-de-psicologia-positiva/">psicología positiva</a> y de <a href="/laboratorio-de-fortalezas-y-virtudes/">fortalezas</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Snyder, C. R. (1994). <em>The Psychology of Hope</em>.</li>
+        <li>Seligman, M. E. P. (1990). <em>Aprenda optimismo</em>.</li>
+        <li>Masten, A. S. (2014). <em>Ordinary Magic</em>.</li>
+        <li>Fredrickson, B. L. (2009). <em>Positividad</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

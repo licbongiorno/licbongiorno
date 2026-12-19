@@ -837,6 +837,39 @@
   { t: "Estos ejercicios sirven para acercarse a la propia psique, no para diagnosticarla.", r: "b", e: "Y si una imagen te angustia, el laboratorio sugiere dejarla y volver a la respiración. Este trabajo, en la terapia junguiana, se acompaña con tiempo." },
   ]);
 
+  LAB.quiz("bienestar-psicologico-mitos", [
+    { t: "Sentirse bien y estar bien psicológicamente son exactamente lo mismo.", r: "a", e: "Mito. Carol Ryff distinguió el bienestar hedónico (sentirse bien) del eudaimónico (desarrollarse)." },
+    { t: "Una persona puede no tener ningún trastorno y, aun así, no estar bien.", r: "b", e: "Verdad. Corey Keyes llamó languidecer a ese estado." },
+    { t: "Según Diener, el bienestar subjetivo tiene tres componentes.", r: "b", e: "Verdad. Satisfacción con la vida, emociones agradables frecuentes y emociones desagradables poco frecuentes." },
+    { t: "En el modelo de Ryff, cuanto más alta cada dimensión, siempre mejor.", r: "a", e: "Mito. Giovanni Fava subraya que el bienestar también puede ser excesivo; la meta es el equilibrio." },
+    { t: "La terapia del bienestar de Fava se estudió para prevenir recaídas en la depresión.", r: "b", e: "Verdad. Se usa después de tratar los síntomas, en combinación con la terapia cognitivo-conductual." }
+  ]);
+
+  LAB.quiz("autodeterminacion-mitos", [
+    { t: "Pagar por una actividad que a alguien le gusta siempre aumenta su motivación.", r: "a", e: "Mito. En los experimentos de Deci, el pago redujo el interés por la actividad cuando el premio se retiraba." },
+    { t: "Las tres necesidades básicas son autonomía, competencia y vinculación.", r: "b", e: "Verdad. Son el centro de la teoría de la autodeterminación." },
+    { t: "Autonomía significa no depender de nadie.", r: "a", e: "Mito. Significa sentir que lo que hacés es tuyo; se puede ser autónomo y muy conectado con otros." },
+    { t: "Hacer algo para no sentir culpa es una forma de motivación controlada.", r: "b", e: "Verdad. Es la regulación introyectada." },
+    { t: "Lograr metas de dinero o fama siempre aumenta el bienestar.", r: "a", e: "Mito. Las metas intrínsecas, como crecer o tener vínculos, se asocian más con el bienestar que las extrínsecas." }
+  ]);
+
+  LAB.quiz("esperanza-resiliencia-mitos", [
+    { t: "Para Snyder, la esperanza es solo un sentimiento.", r: "a", e: "Mito. Es un modo de pensar con metas, caminos y agencia." },
+    { t: "Ann Masten describió la resiliencia como «magia ordinaria».", r: "b", e: "Verdad. Surge de sistemas comunes de protección, no de un don excepcional." },
+    { t: "Para florecer hay que tener exactamente tres emociones positivas por cada negativa.", r: "a", e: "Mito. Esa proporción se basó en un modelo matemático refutado en 2013." },
+    { t: "El optimismo aprendido consiste en negar los propios errores.", r: "a", e: "Mito. Busca explicar lo que pasó con más precisión, sin exagerar su permanencia ni su alcance." },
+    { t: "La resiliencia depende también de la familia, la escuela y la comunidad.", r: "b", e: "Verdad. Masten la piensa como el resultado de muchos sistemas conectados." }
+  ]);
+
+  LAB.quiz("sentido-psicoterapia-positiva-mitos", [
+    { t: "Tener sentido en la vida y buscarlo son lo mismo.", r: "a", e: "Mito. Michael Steger mide la presencia y la búsqueda de sentido por separado." },
+    { t: "Lo que da sentido no siempre hace sentir bien en el momento.", r: "b", e: "Verdad. Criar hijos o cuidar a alguien puede dar mucho sentido y poca alegría inmediata." },
+    { t: "La psicología positiva 2.0 de Paul Wong integra el sufrimiento en el bienestar.", r: "b", e: "Verdad. Propone que el bienestar surge de la tensión entre lo positivo y lo negativo." },
+    { t: "La psicoterapia positiva de Rashid ignora los síntomas y solo trabaja fortalezas.", r: "a", e: "Mito. Trabaja las fortalezas junto con los síntomas, no en su lugar." },
+    { t: "En la psicoterapia positiva, perdonar es obligatorio para sanar.", r: "a", e: "Mito. El perdón se propone como un proceso posible, no como una obligación ni como olvido." },
+    { t: "La psicoterapia positiva de Seligman y Rashid es la misma que la de Peseschkian.", r: "a", e: "Mito. Son dos enfoques distintos que comparten el nombre." }
+  ]);
+
   LAB.quiz("guion-de-vida-mitos", [
     { t: "Para Berne, el guion de vida es un plan decidido en la infancia.", r: "b", e: "Verdad. Lo definió como un plan de vida decidido en la infancia, reforzado por los padres y justificado por los hechos posteriores." },
     { t: "Los mandatos de los Goulding siempre se dicen con palabras.", r: "a", e: "Mito. Casi siempre llegan sin palabras: en gestos, silencios y escenas." },

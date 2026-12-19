@@ -65,6 +65,8 @@ La indefensión aprendida se estudió sobre todo en animales, y trasladarla a la
 
 Por último, el optimismo no es siempre una virtud. Ante un peligro real o una injusticia, un pesimismo realista puede ser lo más sensato. El objetivo de revisar el estilo explicativo es ganar flexibilidad, no negar lo difícil. Algo de eso aparece en la [resiliencia](/recursos/la-resiliencia/).
 
+Para ubicar a Seligman entre los demás autores de la psicología positiva, leé [las corrientes de la psicología positiva](/recursos/corrientes-de-la-psicologia-positiva/), y para practicar el optimismo aprendido, el [laboratorio de la esperanza y la resiliencia](/laboratorio-de-la-esperanza-y-la-resiliencia/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la indefensión aprendida?

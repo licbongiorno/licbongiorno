@@ -69,6 +69,8 @@ Conviene distinguirlo de otras formas de absorción. Las pantallas y los videoju
 
 El flujo se estudió sobre todo con autorreportes y cuestionarios, como la Escala de Estado de Flujo de Jackson y Marsh (1996), y la evidencia es en buena parte correlacional: sabemos que se asocia con bienestar y rendimiento, pero eso no prueba que lo cause. Además, distintos autores lo definen y miden de maneras diferentes. Es una descripción útil, no una receta con efectos garantizados. Para explorarlo en tu vida, el [Laboratorio de psicología positiva](/laboratorio-de-psicologia-positiva/) ofrece ejercicios.
 
+Para ubicar a Csikszentmihalyi entre los demás autores de la psicología positiva, leé [las corrientes de la psicología positiva](/recursos/corrientes-de-la-psicologia-positiva/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es el flujo según Csikszentmihalyi?

@@ -70,6 +70,8 @@ Desde un enfoque integrativo, la resiliencia no se «instala»: se acompaña. El
 - **Con debate:** definiciones y formas de medirla varían, así que los porcentajes no se pueden comparar sin precaución.
 - Hay pérdidas y violencias que no se «superan»: se convive con ellas. Para eso, el [duelo](/recursos/el-duelo-y-sus-tiempos/) también necesita tiempo.
 
+Para profundizar en la investigación, leé sobre [Ann Masten](/recursos/ann-masten/) y la resiliencia como magia ordinaria, y probá el [laboratorio de la esperanza y la resiliencia](/laboratorio-de-la-esperanza-y-la-resiliencia/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la resiliencia en psicología?

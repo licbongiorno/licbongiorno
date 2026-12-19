@@ -67,6 +67,8 @@ Qué tiene investigación: el sentido de la vida se asocia con mejor salud menta
 
 Podés profundizar con [Martin Seligman](/recursos/martin-seligman/), [Viktor Frankl](/recursos/viktor-frankl/) y el [mapa de la psicología positiva](/recursos/mapa-de-la-psicologia-positiva/), o con el [laboratorio de vínculos y sentido](/laboratorio-psicologia-positiva-vinculos-y-sentido/).
 
+Más sobre sus autores en [Paul Wong](/recursos/paul-wong/), [Michael Steger](/recursos/michael-steger/) y [Emily Esfahani Smith](/recursos/emily-esfahani-smith/). Para practicar, probá el [laboratorio del sentido y la psicoterapia positiva](/laboratorio-del-sentido-y-la-psicoterapia-positiva/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la psicología positiva existencial?

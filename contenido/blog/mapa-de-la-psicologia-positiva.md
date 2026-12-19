@@ -76,6 +76,8 @@ Para llevar estos temas a la práctica:
 
 Lecturas: Peterson, C. y Seligman, M. E. P. (2004), *Character Strengths and Virtues*, Oxford University Press. Wong, P. T. P. (2011), «Positive psychology 2.0: towards a balanced interactive model of the good life», *Canadian Psychology*. Carrillo, A. et al. (2019), metaanálisis sobre el ejercicio del mejor yo posible. Curran, T. y Hill, A. P. (2019), «Perfectionism is increasing over time», *Psychological Bulletin*.
 
+Para conocer a los autores de cada corriente —Ryff, Keyes, Deci y Ryan, Fredrickson, Snyder, Masten, Wong, Steger, Rashid, Fava y otros—, leé [las corrientes de la psicología positiva](/recursos/corrientes-de-la-psicologia-positiva/).
+
 ## Preguntas frecuentes
 
 ### ¿La psicología positiva es pensar en positivo?

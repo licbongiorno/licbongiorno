@@ -57,6 +57,8 @@ Para quien lee desde la clínica o desde su propia experiencia, la enseñanza pr
 
 La autocompasión es también un buen antídoto para el [síndrome del impostor](/recursos/sindrome-del-impostor/).
 
+Neff creó el programa de mindfulness y autocompasión junto con [Christopher Germer](/recursos/christopher-germer/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la autocompasión según Kristin Neff?

@@ -1,0 +1,169 @@
+<!--{
+  "ruta": "/laboratorio-de-la-motivacion-y-la-autodeterminacion/",
+  "titulo": "Laboratorio de la motivación y la autodeterminación: Deci y Ryan",
+  "descripcion": "Ejercicios sobre motivación con la teoría de la autodeterminación: autonomía, competencia y vinculación, el continuo de la motivación y tus metas.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Motivación",
+      "/laboratorio-de-la-motivacion-y-la-autodeterminacion/"
+    ]
+  ],
+  "antetitulo": "Psicología positiva",
+  "h1": "Laboratorio de la <em>motivación y la autodeterminación</em>",
+  "bajada": "¿Por qué hacés lo que hacés? Edward Deci y Richard Ryan mostraron que florecemos cuando nos sentimos autónomos, capaces y conectados, y que los premios y las presiones pueden apagar las ganas.",
+  "respuesta": "El laboratorio de la motivación y la autodeterminación propone ejercicios inspirados en Edward Deci y Richard Ryan: revisar cómo están tus necesidades de autonomía, competencia y vinculación, ubicar tus actividades en el continuo de la motivación, apoyar la autonomía de otros y mirar si tus metas son intrínsecas o extrínsecas. Son herramientas de reflexión y no reemplazan una terapia.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de la motivación y la autodeterminación",
+  "articulos": [
+    "corrientes-de-la-psicologia-positiva",
+    "deci-y-ryan-teoria-de-la-autodeterminacion",
+    "la-motivacion"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios se inspiran en la investigación sobre bienestar. No son tests ni diagnósticos, y no buscan que estés bien todo el tiempo: las emociones difíciles también tienen su lugar.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>La teoría de la autodeterminación es una de las más estudiadas sobre la motivación. Su idea central es simple: tenemos tres <strong>necesidades psicológicas básicas</strong>, la autonomía, la competencia y la vinculación. Cuando el entorno las alimenta, las ganas salen de adentro. Cuando las frustra, aparecen la presión, la culpa o la apatía.</p>
+        <p>Más en <a href="/recursos/deci-y-ryan-teoria-de-la-autodeterminacion/">Deci y Ryan</a> y <a href="/recursos/corrientes-de-la-psicologia-positiva/">las corrientes de la psicología positiva</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con tus palabras.</strong> No hay respuestas correctas.</li>
+        <li><strong>Sin positividad forzada.</strong> Lo que duele también cuenta.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#necesidades">Tus tres necesidades</a>
+      <a href="#continuo">El continuo de la motivación</a>
+      <a href="#apoyar">Apoyar la autonomía de otro</a>
+      <a href="#metas">Tus metas: ¿de adentro o de afuera?</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="necesidades" aria-labelledby="t-necesidades">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-necesidades">Tus tres necesidades</h2>
+      <p class="lab-estacion__bajada">Pensá en tres áreas de tu vida: el trabajo o el estudio, tus vínculos cercanos y tu tiempo libre. En cada una, preguntate cómo están tus tres necesidades: <strong>autonomía</strong> (siento que elijo), <strong>competencia</strong> (me siento capaz) y <strong>vinculación</strong> (me siento conectado y que importo).</p>
+      <form class="lab-tarjeta" data-lab-form="mis-tres-necesidades" data-lab-form-titulo="Mis tres necesidades" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="nb-trabajo">Trabajo o estudio: autonomía, competencia y vinculación</label><textarea class="lab-texto" id="nb-trabajo" rows="2"></textarea></div>
+          <div><label for="nb-vinculos">Vínculos cercanos: autonomía, competencia y vinculación</label><textarea class="lab-texto" id="nb-vinculos" rows="2"></textarea></div>
+          <div><label for="nb-libre">Tiempo libre: autonomía, competencia y vinculación</label><textarea class="lab-texto" id="nb-libre" rows="2"></textarea></div>
+          <div><label for="nb-frustrada">La necesidad más frustrada hoy y qué la frustra</label><textarea class="lab-texto" id="nb-frustrada" rows="2"></textarea></div>
+          <div><label for="nb-alimentar">Una forma concreta de alimentarla esta semana</label><textarea class="lab-texto" id="nb-alimentar" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Autonomía no es hacer todo solo ni no depender de nadie: es sentir que lo que hacés es tuyo, aunque lo hagas con otros.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="continuo" aria-labelledby="t-continuo">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-continuo">El continuo de la motivación</h2>
+      <p class="lab-estacion__bajada">La teoría no divide solo entre motivación de adentro y de afuera. Describe un continuo de seis puntos. Pensá en una actividad que hacés por obligación y ubicala.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Continuo de la motivación">
+          <label class="opcion"><input type="radio" name="mo-continuo" value="amotivacion" checked><span>Amotivación</span></label>
+          <label class="opcion"><input type="radio" name="mo-continuo" value="externa"><span>Regulación externa</span></label>
+          <label class="opcion"><input type="radio" name="mo-continuo" value="introyectada"><span>Regulación introyectada</span></label>
+          <label class="opcion"><input type="radio" name="mo-continuo" value="identificada"><span>Regulación identificada</span></label>
+          <label class="opcion"><input type="radio" name="mo-continuo" value="integrada"><span>Regulación integrada</span></label>
+          <label class="opcion"><input type="radio" name="mo-continuo" value="intrinseca"><span>Motivación intrínseca</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="amotivacion"><p>«No sé para qué lo hago.» No hay intención: se hace en automático o no se hace.</p><p><strong>Siguiente paso:</strong> preguntarte si hay algún valor detrás que podrías recuperar, o si conviene dejarlo.</p></div>
+        <div class="lab-panel" data-lab-panel="externa"><p>«Lo hago por el premio o para que no me reten.» Depende de algo de afuera; cuando el premio desaparece, la conducta también.</p><p><strong>Siguiente paso:</strong> buscar qué tiene de valioso para vos, más allá del premio.</p></div>
+        <div class="lab-panel" data-lab-panel="introyectada"><p>«Lo hago porque si no me siento culpable», «para que me aprueben». La presión viene de adentro, pero no es elegida.</p><p><strong>Siguiente paso:</strong> preguntarte qué te importa de verdad de esto, sin el látigo de la culpa.</p></div>
+        <div class="lab-panel" data-lab-panel="identificada"><p>«Lo hago porque entiendo que es importante para mí.» No siempre es agradable, pero tiene sentido.</p><p><strong>Siguiente paso:</strong> conectarlo con otros valores y con quien querés ser.</p></div>
+        <div class="lab-panel" data-lab-panel="integrada"><p>«Lo hago porque es parte de quien soy.» La actividad encaja con tus valores y tu identidad.</p><p><strong>Siguiente paso:</strong> cuidar lo que la sostiene.</p></div>
+        <div class="lab-panel" data-lab-panel="intrinseca"><p>«Lo hago porque me gusta.» La actividad es su propio premio.</p><p><strong>Siguiente paso:</strong> protegerla de las presiones y los premios que podrían convertirla en obligación.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="mi-continuo" data-lab-form-titulo="Una actividad en el continuo" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="co-actividad">La actividad</label><textarea class="lab-texto" id="co-actividad" rows="1"></textarea></div>
+          <div><label for="co-donde">Dónde está hoy en el continuo y por qué</label><textarea class="lab-texto" id="co-donde" rows="2"></textarea></div>
+          <div><label for="co-paso">Qué la acercaría un punto hacia la motivación identificada o integrada</label><textarea class="lab-texto" id="co-paso" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">No todo puede ser intrínseco, y no hace falta. Lo que más ayuda al bienestar es que lo que hacés por obligación tenga un sentido que reconozcas como propio.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="apoyar" aria-labelledby="t-apoyar">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-apoyar">Apoyar la autonomía de otro</h2>
+      <p class="lab-estacion__bajada">Deci y Ryan estudiaron cómo padres, docentes, jefes y terapeutas pueden apoyar la autonomía de otros: explicar el porqué, ofrecer opciones, reconocer lo que el otro siente y evitar el lenguaje de presión («tenés que», «deberías»). Pensá en alguien a quien querés motivar.</p>
+      <form class="lab-tarjeta" data-lab-form="apoyar-la-autonomia" data-lab-form-titulo="Apoyar la autonomía de otro" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ap-quien">La persona y lo que quiero que haga</label><textarea class="lab-texto" id="ap-quien" rows="2"></textarea></div>
+          <div><label for="ap-hoy">Cómo intento motivarla hoy (premios, amenazas, culpa, explicación, ejemplo)</label><textarea class="lab-texto" id="ap-hoy" rows="2"></textarea></div>
+          <div><label for="ap-porque">Cómo le explicaría por qué me importa</label><textarea class="lab-texto" id="ap-porque" rows="2"></textarea></div>
+          <div><label for="ap-opciones">Qué opciones le podría ofrecer</label><textarea class="lab-texto" id="ap-opciones" rows="2"></textarea></div>
+          <div><label for="ap-sentir">Qué siente esa persona frente a esto, y cómo podría reconocerlo</label><textarea class="lab-texto" id="ap-sentir" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Los premios no siempre dañan: los inesperados o los que informan sobre un logro pueden ayudar. Lo que suele apagar las ganas es sentirse controlado.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="metas" aria-labelledby="t-metas">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-metas">Tus metas: ¿de adentro o de afuera?</h2>
+      <p class="lab-estacion__bajada">Los autores de la teoría encontraron que perseguir metas <strong>intrínsecas</strong> (crecer, tener vínculos profundos, aportar a la comunidad, cuidar la salud) se asocia con más bienestar que perseguir metas <strong>extrínsecas</strong> (dinero, fama, imagen), incluso cuando se logran.</p>
+      <form class="lab-tarjeta" data-lab-form="mis-metas" data-lab-form-titulo="Mis metas" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="me-lista">Mis tres metas más importantes para este año</label><textarea class="lab-texto" id="me-lista" rows="2"></textarea></div>
+          <div><label for="me-tipo">¿Son más intrínsecas o extrínsecas? ¿Por qué las persigo?</label><textarea class="lab-texto" id="me-tipo" rows="2"></textarea></div>
+          <div><label for="me-debajo">Si una es extrínseca, ¿qué necesidad hay debajo? (seguridad, reconocimiento, pertenencia)</label><textarea class="lab-texto" id="me-debajo" rows="2"></textarea></div>
+          <div><label for="me-ajuste">Cómo podría reformularla para que se acerque a algo que valoro</label><textarea class="lab-texto" id="me-ajuste" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">El dinero importa, sobre todo cuando falta. El problema aparece cuando una meta extrínseca ocupa el lugar de las necesidades básicas.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="autodeterminacion-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si estás atravesando una depresión o un momento muy difícil, estos ejercicios pueden ser un complemento, pero no reemplazan un tratamiento. Si pensás en hacerte daño, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre psicología positiva: el <a href="/laboratorio-del-bienestar-psicologico/">laboratorio del bienestar psicológico</a>, el <a href="/laboratorio-de-la-esperanza-y-la-resiliencia/">laboratorio de la esperanza y la resiliencia</a>, el <a href="/laboratorio-del-sentido-y-la-psicoterapia-positiva/">laboratorio del sentido y la psicoterapia positiva</a>. También podés recorrer los laboratorios de <a href="/laboratorio-de-psicologia-positiva/">psicología positiva</a> y de <a href="/laboratorio-de-fortalezas-y-virtudes/">fortalezas</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Deci, E. L. (1995). <em>Por qué hacemos lo que hacemos</em>.</li>
+        <li>Ryan, R. M. y Deci, E. L. (2017). <em>Self-Determination Theory</em>. Guilford.</li>
+        <li>Ryan, R. M. y Deci, E. L. (2000). Self-determination theory and the facilitation of intrinsic motivation. <em>American Psychologist</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

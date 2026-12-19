@@ -1,0 +1,186 @@
+<!--{
+  "ruta": "/laboratorio-del-sentido-y-la-psicoterapia-positiva/",
+  "titulo": "Laboratorio del sentido y la psicoterapia positiva",
+  "descripcion": "Ejercicios sobre sentido y psicoterapia positiva: presencia y búsqueda de sentido, los cuatro pilares, el modelo PURE, la presentación positiva y los recuerdos.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Sentido y psicoterapia positiva",
+      "/laboratorio-del-sentido-y-la-psicoterapia-positiva/"
+    ]
+  ],
+  "antetitulo": "Psicología positiva",
+  "h1": "Laboratorio del <em>sentido y la psicoterapia positiva</em>",
+  "bajada": "El sentido no siempre hace sentir bien, pero sostiene. Estos ejercicios toman herramientas de Michael Steger, Emily Esfahani Smith, Paul Wong y Tayyab Rashid.",
+  "respuesta": "El laboratorio del sentido y la psicoterapia positiva propone ejercicios inspirados en Michael Steger, Emily Esfahani Smith, Paul Wong y Tayyab Rashid: distinguir la presencia y la búsqueda de sentido, revisar los cuatro pilares del sentido, aplicar el modelo PURE, escribir una presentación positiva y trabajar un recuerdo abierto. Son herramientas de reflexión y no reemplazan una terapia.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio del sentido y la psicoterapia positiva",
+  "articulos": [
+    "corrientes-de-la-psicologia-positiva",
+    "michael-steger",
+    "emily-esfahani-smith",
+    "paul-wong",
+    "tayyab-rashid",
+    "psicologia-positiva-existencial"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios se inspiran en la investigación sobre bienestar. No son tests ni diagnósticos, y no buscan que estés bien todo el tiempo: las emociones difíciles también tienen su lugar.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>La felicidad y el sentido no son lo mismo. Criar a un hijo, cuidar a alguien enfermo o sostener un compromiso difícil muchas veces no hace sentir bien en el momento, pero da sentido. La segunda ola de la psicología positiva, con autores como Paul Wong, integró esa diferencia y el sufrimiento.</p>
+        <p>Si te interesa la raíz de esta mirada, mirá el <a href="/laboratorio-de-sentido/">laboratorio de sentido inspirado en Frankl</a>. Para el marco general, leé <a href="/recursos/corrientes-de-la-psicologia-positiva/">las corrientes de la psicología positiva</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con tus palabras.</strong> No hay respuestas correctas.</li>
+        <li><strong>Sin positividad forzada.</strong> Lo que duele también cuenta.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#presencia">Presencia y búsqueda</a>
+      <a href="#pilares">Los cuatro pilares</a>
+      <a href="#pure">El modelo PURE</a>
+      <a href="#presentacion">Tu presentación positiva</a>
+      <a href="#recuerdos">Un recuerdo abierto</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="presencia" aria-labelledby="t-presencia">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-presencia">Presencia y búsqueda</h2>
+      <p class="lab-estacion__bajada">Michael Steger mostró que tener sentido y buscarlo son dos cosas distintas que se combinan de cuatro formas. Elegí la que más se parece a tu momento.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Presencia y búsqueda de sentido">
+          <label class="opcion"><input type="radio" name="se-combinacion" value="ambos" checked><span>Tengo sentido y lo sigo buscando</span></label>
+          <label class="opcion"><input type="radio" name="se-combinacion" value="presencia"><span>Tengo sentido y no lo busco</span></label>
+          <label class="opcion"><input type="radio" name="se-combinacion" value="busqueda"><span>Busco sentido y no lo encuentro</span></label>
+          <label class="opcion"><input type="radio" name="se-combinacion" value="ninguno"><span>Ni tengo ni busco</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="ambos"><p>Una exploración rica: la vida te importa y querés profundizarla.</p><p><strong>Pregunta:</strong> ¿qué querés profundizar ahora?</p></div>
+        <div class="lab-panel" data-lab-panel="presencia"><p>Estabilidad: sabés qué te importa. A veces, también, poca apertura a lo nuevo.</p><p><strong>Pregunta:</strong> ¿hay algo que no te estás preguntando?</p></div>
+        <div class="lab-panel" data-lab-panel="busqueda"><p>Inquietud o crisis. Es esperable en algunas etapas, como la juventud o después de una pérdida, y puede ser fértil. Si se acompaña de mucha angustia, conviene hablarlo.</p><p><strong>Pregunta:</strong> ¿qué se terminó o qué cambió?</p></div>
+        <div class="lab-panel" data-lab-panel="ninguno"><p>Desconexión: la pregunta por el sentido no aparece. A veces es cansancio, a veces protección.</p><p><strong>Pregunta:</strong> ¿cuándo fue la última vez que algo te importó mucho?</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="mi-presencia-y-busqueda" data-lab-form-titulo="Presencia y búsqueda" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="pb-cual">La combinación que reconozco</label><textarea class="lab-texto" id="pb-cual" rows="1"></textarea></div>
+          <div><label for="pb-coherencia">Coherencia: ¿mi vida se entiende?</label><textarea class="lab-texto" id="pb-coherencia" rows="2"></textarea></div>
+          <div><label for="pb-proposito">Propósito: ¿tengo metas que valoro?</label><textarea class="lab-texto" id="pb-proposito" rows="2"></textarea></div>
+          <div><label for="pb-significacion">Significación: ¿siento que mi vida importa?</label><textarea class="lab-texto" id="pb-significacion" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Coherencia, propósito y significación son las tres facetas del sentido según Frank Martela y Steger. Más en <a href="/recursos/michael-steger/">Michael Steger</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="pilares" aria-labelledby="t-pilares">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-pilares">Los cuatro pilares</h2>
+      <p class="lab-estacion__bajada">Emily Esfahani Smith organizó la investigación sobre el sentido en cuatro pilares. Revisá cómo está cada uno en tu vida.</p>
+      <form class="lab-tarjeta" data-lab-form="mis-cuatro-pilares" data-lab-form-titulo="Mis cuatro pilares" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="pi-pertenencia">Pertenencia: ¿dónde me valoran por lo que soy, no por lo que hago o tengo?</label><textarea class="lab-texto" id="pi-pertenencia" rows="2"></textarea></div>
+          <div><label for="pi-proposito">Propósito: ¿qué meta me organiza y aporta algo a otros?</label><textarea class="lab-texto" id="pi-proposito" rows="2"></textarea></div>
+          <div><label for="pi-narrativa">Narrativa: ¿hay en mi historia algo malo que dio lugar a algo bueno?</label><textarea class="lab-texto" id="pi-narrativa" rows="2"></textarea></div>
+          <div><label for="pi-trascendencia">Trascendencia: ¿cuándo sentí que el yo se achicaba frente a algo más grande?</label><textarea class="lab-texto" id="pi-trascendencia" rows="2"></textarea></div>
+          <div><label for="pi-cuidar">El pilar que quiero fortalecer y cómo</label><textarea class="lab-texto" id="pi-cuidar" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/emily-esfahani-smith/">Emily Esfahani Smith</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="pure" aria-labelledby="t-pure">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-pure">El modelo PURE</h2>
+      <p class="lab-estacion__bajada">Paul Wong describió el sentido con cuatro componentes: <strong>propósito</strong>, <strong>comprensión</strong>, <strong>acción responsable</strong> y <strong>disfrute</strong>. Sirve sobre todo para situaciones difíciles que no se pueden cambiar del todo. Pensá en una.</p>
+      <form class="lab-tarjeta" data-lab-form="mi-pure" data-lab-form-titulo="Mi PURE" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="pu-situacion">La situación difícil</label><textarea class="lab-texto" id="pu-situacion" rows="2"></textarea></div>
+          <div><label for="pu-proposito">Propósito: ¿para qué o por quién vale la pena atravesarla?</label><textarea class="lab-texto" id="pu-proposito" rows="2"></textarea></div>
+          <div><label for="pu-comprension">Comprensión: ¿qué entiendo hoy de lo que me pasa? ¿Qué me falta entender?</label><textarea class="lab-texto" id="pu-comprension" rows="2"></textarea></div>
+          <div><label for="pu-accion">Acción responsable: ¿qué me corresponde hacer, aunque sea pequeño?</label><textarea class="lab-texto" id="pu-accion" rows="2"></textarea></div>
+          <div><label for="pu-disfrute">Disfrute: ¿qué momentos todavía valen la pena, aun en medio de esto?</label><textarea class="lab-texto" id="pu-disfrute" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Wong insiste en que el sentido no justifica el dolor evitable: si algo se puede cambiar, primero hay que cambiarlo. Más en <a href="/recursos/paul-wong/">Paul Wong</a> y en el <a href="/laboratorio-logoterapia-optimismo-tragico/">laboratorio del optimismo trágico</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="presentacion" aria-labelledby="t-presentacion">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-presentacion">Tu presentación positiva</h2>
+      <p class="lab-estacion__bajada">La psicoterapia positiva de Tayyab Rashid y Martin Seligman empieza con un ejercicio: escribir una historia, con principio, desarrollo y final, sobre un momento en que diste lo mejor de vos. No para negar los problemas, sino para que también entren en la conversación tus recursos.</p>
+      <form class="lab-tarjeta" data-lab-form="mi-presentacion-positiva" data-lab-form-titulo="Mi presentación positiva" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="pp-historia">La historia: qué pasó, qué hice, cómo terminó</label><textarea class="lab-texto" id="pp-historia" rows="4"></textarea></div>
+          <div><label for="pp-fortalezas">¿Qué fortalezas aparecen en esa historia? (valentía, bondad, perseverancia, humor, creatividad…)</label><textarea class="lab-texto" id="pp-fortalezas" rows="2"></textarea></div>
+          <div><label for="pp-hoy">¿Cómo podría usar esas fortalezas en un problema de hoy?</label><textarea class="lab-texto" id="pp-hoy" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Si no sabés cuáles son tus fortalezas, probá el <a href="/test-de-fortalezas/">test de fortalezas</a>. Ryan Niemiec recuerda que cada fortaleza tiene un uso óptimo: ni de menos ni de más.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="recuerdos" aria-labelledby="t-recuerdos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-recuerdos">Un recuerdo abierto</h2>
+      <p class="lab-estacion__bajada">Otro ejercicio de la psicoterapia positiva trabaja con <strong>recuerdos abiertos</strong>: experiencias dolorosas que siguen vivas, que vuelven, que todavía duelen. Escribir sobre ellas con cuidado puede ayudar a darles un lugar. Elegí uno que te pese pero que no te desborde; si es un trauma grave, no lo hagas solo.</p>
+      <form class="lab-tarjeta" data-lab-form="mi-recuerdo-abierto" data-lab-form-titulo="Un recuerdo abierto" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ra-recuerdo">El recuerdo, en pocas líneas</label><textarea class="lab-texto" id="ra-recuerdo" rows="2"></textarea></div>
+          <div><label for="ra-sigue">Por qué sigue abierto: qué quedó sin decir, sin entender o sin reparar</label><textarea class="lab-texto" id="ra-sigue" rows="2"></textarea></div>
+          <div><label for="ra-aprendi">Qué aprendí de esto, si aprendí algo (no hace falta forzarlo)</label><textarea class="lab-texto" id="ra-aprendi" rows="2"></textarea></div>
+          <div><label for="ra-cerrar">Qué podría ayudar a cerrarlo un poco: una conversación, una carta que no se envía, un ritual, un perdón, un límite</label><textarea class="lab-texto" id="ra-cerrar" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">El perdón, en la psicoterapia positiva, no es olvidar ni reconciliarse: es soltar el deseo de venganza para no seguir cargando el daño. Y no es obligatorio. Más en <a href="/recursos/tayyab-rashid/">Tayyab Rashid</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">06</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="sentido-psicoterapia-positiva-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si estás atravesando una depresión o un momento muy difícil, estos ejercicios pueden ser un complemento, pero no reemplazan un tratamiento. Si pensás en hacerte daño, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre psicología positiva: el <a href="/laboratorio-del-bienestar-psicologico/">laboratorio del bienestar psicológico</a>, el <a href="/laboratorio-de-la-motivacion-y-la-autodeterminacion/">laboratorio de la motivación y la autodeterminación</a>, el <a href="/laboratorio-de-la-esperanza-y-la-resiliencia/">laboratorio de la esperanza y la resiliencia</a>. También podés recorrer los laboratorios de <a href="/laboratorio-de-psicologia-positiva/">psicología positiva</a> y de <a href="/laboratorio-de-fortalezas-y-virtudes/">fortalezas</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Steger, M. F. y otros (2006). The Meaning in Life Questionnaire. <em>Journal of Counseling Psychology</em>.</li>
+        <li>Esfahani Smith, E. (2017). <em>El arte de cultivar una vida con sentido</em>.</li>
+        <li>Wong, P. T. P. (ed.) (2012). <em>The Human Quest for Meaning</em>.</li>
+        <li>Rashid, T. y Seligman, M. E. P. (2018). <em>Positive Psychotherapy: Clinician Manual</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

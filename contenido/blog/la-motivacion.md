@@ -79,6 +79,8 @@ Preguntarse «¿por qué no tengo ganas?» suele llevar a una pregunta mejor: «
 - **Con menos respaldo:** la jerarquía rígida de Maslow, ya mencionada.
 - La motivación no es un rasgo fijo: cambia con el contexto, el cansancio y el ánimo. Exigirse no la reemplaza; mirá también la [procrastinación](/recursos/procrastinacion/) y el estado de [flow de Csikszentmihalyi](/recursos/mihaly-csikszentmihalyi/).
 
+Para profundizar, leé sobre [la teoría de la autodeterminación de Deci y Ryan](/recursos/deci-y-ryan-teoria-de-la-autodeterminacion/) y probá el [laboratorio de la motivación y la autodeterminación](/laboratorio-de-la-motivacion-y-la-autodeterminacion/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la motivación?
