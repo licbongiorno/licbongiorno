@@ -83,6 +83,8 @@ Para practicarlo, probá el [Laboratorio de la psique y la imagen](/laboratorio-
 
 Para ubicar a Neumann y la escuela clásica entre los herederos de Jung, leé [las escuelas posjunguianas](/recursos/escuelas-posjunguianas/).
 
+Para llevar estas ideas a ejercicios, probá el [laboratorio de la escuela clásica junguiana](/laboratorio-de-la-escuela-clasica-junguiana/).
+
 ## Para seguir leyendo
 
 - Neumann, E. (1949). *Historia del origen de la conciencia*.

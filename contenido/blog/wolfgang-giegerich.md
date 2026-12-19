@@ -56,6 +56,8 @@ La idea de que el alma es un movimiento del pensamiento, y que la tarea de la ps
 
 Porque sostiene que la conciencia moderna ya no puede vivir en los mitos como las culturas antiguas, y que volver a ellos como si siguieran vigentes puede ser una forma de evitar el presente.
 
+Para llevar estas ideas a ejercicios, probá el [laboratorio de la escuela arquetipal](/laboratorio-de-la-escuela-arquetipal/).
+
 ## Para seguir leyendo
 
 - Giegerich, W. (1998). *The Soul's Logical Life: Towards a Rigorous Notion of Psychology*. Peter Lang.

@@ -77,6 +77,8 @@ Fue su analizada, su colaboradora durante casi treinta años y una de las primer
 
 Para ubicar a von Franz y la escuela clásica entre los herederos de Jung, leé [las escuelas posjunguianas](/recursos/escuelas-posjunguianas/).
 
+Para llevar estas ideas a ejercicios, probá el [laboratorio de la escuela clásica junguiana](/laboratorio-de-la-escuela-clasica-junguiana/).
+
 ## Para seguir leyendo
 
 - von Franz, M.-L. (1970). *La interpretación de los cuentos de hadas*.

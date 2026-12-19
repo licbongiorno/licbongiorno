@@ -55,6 +55,8 @@ La clásica (arquetipos, símbolos, individuación), la evolutiva (desarrollo in
 
 La idea de que la vida política forma parte de la experiencia psíquica, y de que la psicoterapia puede aportar a la comprensión de los problemas públicos.
 
+Para llevar estas ideas a ejercicios, probá el [laboratorio de la escuela evolutiva junguiana](/laboratorio-de-la-escuela-evolutiva-junguiana/).
+
 ## Para seguir leyendo
 
 - Samuels, A. (1985). *Jung y los posjunguianos*.

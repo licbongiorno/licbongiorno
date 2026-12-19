@@ -837,6 +837,31 @@
   { t: "Estos ejercicios sirven para acercarse a la propia psique, no para diagnosticarla.", r: "b", e: "Y si una imagen te angustia, el laboratorio sugiere dejarla y volver a la respiración. Este trabajo, en la terapia junguiana, se acompaña con tiempo." },
   ]);
 
+  LAB.quiz("escuela-clasica-mitos", [
+    { t: "Jolande Jacobi fue una de las primeras en ordenar y explicar de forma sistemática la psicología de Jung.", r: "b", e: "Verdad. Su libro La psicología de C. G. Jung (1940) fue durante décadas la introducción más usada, y Jung lo aprobó." },
+    { t: "Para von Franz, los cuentos de hadas son simples entretenimientos infantiles sin valor psicológico.", r: "a", e: "Mito. Los consideraba la expresión más pura y simple del inconsciente colectivo, más aún que los grandes mitos." },
+    { t: "El «puer aeternus» de von Franz es un diagnóstico clínico de los manuales actuales.", r: "a", e: "Mito. Es una imagen arquetípica para describir una actitud, no una categoría de los manuales diagnósticos." },
+    { t: "Neumann leyó los mitos de la creación y del héroe como etapas del desarrollo de la conciencia.", r: "b", e: "Verdad. Es la tesis de Historia del origen de la conciencia (1949)." },
+    { t: "Hoy se acepta sin discusión que hay pueblos con una conciencia menos desarrollada que otros.", r: "a", e: "Mito. La idea de una escala evolutiva entre culturas, presente en Neumann, hoy se critica con fuerza." },
+    { t: "La escuela clásica pone el acento en los arquetipos, los símbolos y la individuación.", r: "b", e: "Verdad. Así la caracterizó Andrew Samuels en Jung y los posjunguianos (1985)." }
+  ]);
+
+  LAB.quiz("escuela-evolutiva-mitos", [
+    { t: "Michael Fordham fue de los primeros junguianos en trabajar a fondo con niños.", r: "b", e: "Verdad. Propuso que el sí-mismo existe desde el nacimiento y se despliega en la relación con quienes cuidan al bebé." },
+    { t: "Para Fordham, la deintegración es un problema que hay que evitar.", r: "a", e: "Mito. Es un movimiento sano: el sí-mismo se abre al mundo y después reintegra lo vivido." },
+    { t: "La escuela evolutiva dialogó con el psicoanálisis de Klein y Winnicott.", r: "b", e: "Verdad. Esa cercanía la distingue de las otras escuelas y le valió críticas de los junguianos más clásicos." },
+    { t: "Andrew Samuels propuso la división en escuelas clásica, evolutiva y arquetipal.", r: "b", e: "Verdad. Lo hizo en Jung y los posjunguianos (1985), y él mismo aclaró que es un mapa, no un territorio cerrado." },
+    { t: "Para Samuels, la política no tiene nada que hacer en un consultorio.", r: "a", e: "Mito. En La psique política (1993) sostuvo lo contrario: lo social entra a la terapia y la psicología puede aportar a la política." }
+  ]);
+
+  LAB.quiz("escuela-arquetipal-mitos", [
+    { t: "Rafael López-Pedraza escribió su obra en castellano, desde Venezuela.", r: "b", e: "Verdad. Es uno de los pocos autores posjunguianos importantes que escribieron en nuestra lengua." },
+    { t: "Para López-Pedraza, el dios de la psicoterapia es el héroe que vence al monstruo.", r: "a", e: "Mito. Propuso a Hermes: el dios de las fronteras, los pasajes y los rodeos." },
+    { t: "Lo titánico, en López-Pedraza, es una imagen del exceso sin medida humana.", r: "b", e: "Verdad. Tomó a los Titanes de los mitos griegos para describir la desmesura de la cultura contemporánea." },
+    { t: "Wolfgang Giegerich propuso volver a los mitos como refugio frente al mundo moderno.", r: "a", e: "Mito. Criticó justamente esa nostalgia y propuso pensar las imágenes hasta el final." },
+    { t: "Giegerich fue cercano a Hillman antes de tomar su propio camino, más filosófico.", r: "b", e: "Verdad. Empezó en diálogo con la psicología arquetipal y después se apoyó sobre todo en Hegel." }
+  ]);
+
   LAB.quiz("hillman-mitos", [
   { t: "James Hillman se formó como analista en el Instituto C. G. Jung de Zúrich.", r: "b", e: "Recibió su diploma en 1959 y fue director de estudios del Instituto durante una década. Después fundó la psicología arquetipal." },
   { t: "Hillman siguió a Jung en todo y nunca lo discutió.", r: "a", e: "Es un posjunguiano disidente: desconfió del sí-mismo como centro que unifica, criticó el yo heroico y prefirió quedarse con las imágenes antes que traducirlas a conceptos." },

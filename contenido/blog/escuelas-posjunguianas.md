@@ -64,7 +64,7 @@ Si buscás un terapeuta junguiano, este mapa ayuda a entender por qué dos anali
 
 ## Para practicar
 
-Cada escuela tiene ejercicios en el sitio. De la clásica, el [laboratorio de sombra y arquetipos](/laboratorio-de-sombra-y-arquetipos/) y el [laboratorio de sueños](/laboratorio-de-suenos/); de la evolutiva, el [laboratorio del desarrollo y el apego](/laboratorio-del-desarrollo-y-el-apego/); de la arquetipal, el [laboratorio de Hillman](/laboratorio-de-hillman/) y el [laboratorio de mitologías del mundo](/laboratorio-de-mitologias-del-mundo/).
+Cada escuela tiene su propio laboratorio: el [de la escuela clásica](/laboratorio-de-la-escuela-clasica-junguiana/), el [de la escuela evolutiva](/laboratorio-de-la-escuela-evolutiva-junguiana/) y el [de la escuela arquetipal](/laboratorio-de-la-escuela-arquetipal/). Además, hay otros ejercicios relacionados en el sitio. De la clásica, el [laboratorio de sombra y arquetipos](/laboratorio-de-sombra-y-arquetipos/) y el [laboratorio de sueños](/laboratorio-de-suenos/); de la evolutiva, el [laboratorio del desarrollo y el apego](/laboratorio-del-desarrollo-y-el-apego/); de la arquetipal, el [laboratorio de Hillman](/laboratorio-de-hillman/) y el [laboratorio de mitologías del mundo](/laboratorio-de-mitologias-del-mundo/).
 
 ## Preguntas frecuentes
 

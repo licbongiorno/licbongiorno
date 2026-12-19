@@ -56,6 +56,8 @@ La desmesura, lo que no conoce límites humanos. Tomó la imagen de los Titanes 
 
 A la escuela arquetipal, junto con Hillman. Más en [las escuelas posjunguianas](/recursos/escuelas-posjunguianas/).
 
+Para llevar estas ideas a ejercicios, probá el [laboratorio de la escuela arquetipal](/laboratorio-de-la-escuela-arquetipal/).
+
 ## Para seguir leyendo
 
 - López-Pedraza, R. (1977). *Hermes y sus hijos*.

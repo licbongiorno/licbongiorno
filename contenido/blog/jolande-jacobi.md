@@ -55,6 +55,8 @@ El complejo es personal y se forma en la propia historia; el arquetipo es una fo
 
 A la escuela clásica, centrada en los arquetipos, los símbolos y la individuación. Más en [las escuelas posjunguianas](/recursos/escuelas-posjunguianas/).
 
+Para llevar estas ideas a ejercicios, probá el [laboratorio de la escuela clásica junguiana](/laboratorio-de-la-escuela-clasica-junguiana/).
+
 ## Para seguir leyendo
 
 - Jacobi, J. (1940). *La psicología de C. G. Jung*.

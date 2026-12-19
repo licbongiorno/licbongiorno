@@ -76,6 +76,8 @@ Es la corriente que Fordham impulsó en la Society of Analytical Psychology. Une
 
 Para ubicar a Fordham y la escuela evolutiva entre los herederos de Jung, leé [las escuelas posjunguianas](/recursos/escuelas-posjunguianas/).
 
+Para llevar estas ideas a ejercicios, probá el [laboratorio de la escuela evolutiva junguiana](/laboratorio-de-la-escuela-evolutiva-junguiana/).
+
 ## Para seguir leyendo
 
 - Fordham, M. (1944). *The Life of Childhood*.

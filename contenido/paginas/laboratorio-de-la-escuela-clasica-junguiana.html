@@ -1,0 +1,195 @@
+<!--{
+  "ruta": "/laboratorio-de-la-escuela-clasica-junguiana/",
+  "titulo": "Laboratorio de la escuela clásica: von Franz, Jacobi y Neumann",
+  "descripcion": "Ejercicios de la escuela clásica junguiana: complejo, arquetipo y símbolo con Jacobi, un cuento leído como sueño con von Franz y las etapas de Neumann.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Escuela clásica",
+      "/laboratorio-de-la-escuela-clasica-junguiana/"
+    ]
+  ],
+  "antetitulo": "Recorrido junguiano · Escuelas posjunguianas",
+  "h1": "Laboratorio de la <em>escuela clásica</em> junguiana",
+  "bajada": "La escuela que siguió más de cerca a Jung puso en el centro los arquetipos, los símbolos y la individuación. Estos ejercicios toman herramientas de tres de sus voces: Jolande Jacobi, Marie-Louise von Franz y Erich Neumann.",
+  "respuesta": "El laboratorio de la escuela clásica junguiana propone ejercicios inspirados en Jolande Jacobi, Marie-Louise von Franz y Erich Neumann: distinguir en una situación propia el complejo, el arquetipo y el símbolo; leer un cuento de hadas con la estructura de un sueño; reconocer la vida provisoria del eterno adolescente; ubicarse en las etapas de la conciencia que describió Neumann; y llevar un registro de dibujos libres. Son herramientas de reflexión y no reemplazan una terapia.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de la escuela clásica junguiana",
+  "articulos": [
+    "escuelas-posjunguianas",
+    "jolande-jacobi",
+    "marie-louise-von-franz",
+    "erich-neumann",
+    "los-complejos-segun-jung",
+    "el-proceso-de-individuacion"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios están <em>inspirados</em> en la psicología analítica clásica. Son para pensar, no para diagnosticarte ni interpretar tu vida de una vez y para siempre. Si algo de lo que aparece te angustia, dejalo y volvé otro día.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>¿Qué parte de lo que te pasa es solo tuya y qué parte le pasa a cualquier ser humano? La escuela clásica junguiana, la que siguió más de cerca la obra de Jung y tuvo su centro en Zúrich, trabajó sobre esa pregunta con mitos, cuentos, sueños e imágenes. Su meta era acompañar la <a href="/recursos/el-proceso-de-individuacion/">individuación</a>: llegar a ser quien uno es.</p>
+        <p>Para ubicarla entre las demás corrientes, leé <a href="/recursos/escuelas-posjunguianas/">las escuelas posjunguianas</a>. Sobre sus autores: <a href="/recursos/jolande-jacobi/">Jolande Jacobi</a>, <a href="/recursos/marie-louise-von-franz/">Marie-Louise von Franz</a> y <a href="/recursos/erich-neumann/">Erich Neumann</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con tus palabras.</strong> No hay lecturas correctas.</li>
+        <li><strong>Sin apuro.</strong> Los símbolos se aclaran con el tiempo.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#complejo">Complejo, arquetipo y símbolo</a>
+      <a href="#cuento">Leer un cuento como un sueño</a>
+      <a href="#puer">La vida provisoria</a>
+      <a href="#etapas">Las etapas de la conciencia</a>
+      <a href="#dibujos">Una serie de dibujos</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="complejo" aria-labelledby="t-complejo">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-complejo">Complejo, arquetipo y símbolo</h2>
+      <p class="lab-estacion__bajada">Jolande Jacobi distinguió tres niveles que en Jung a veces se mezclan. El <strong>complejo</strong> es personal: un núcleo cargado de emoción que se formó en tu historia. El <strong>arquetipo</strong> es colectivo: una forma típica de la experiencia humana, como la madre, el padre, el extranjero o el viaje. El <strong>símbolo</strong> es la imagen concreta en la que eso se te aparece. Elegí una situación que te despierta una reacción desproporcionada y separá los niveles.</p>
+      <form class="lab-tarjeta" data-lab-form="mi-complejo-arquetipo-simbolo" data-lab-form-titulo="Complejo, arquetipo y símbolo" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="jc-situacion">La situación que me desborda (con quién, cuándo, qué siento)</label><textarea class="lab-texto" id="jc-situacion" rows="2"></textarea></div>
+          <div><label for="jc-complejo">El complejo: ¿qué de mi historia se toca acá? ¿A qué me recuerda?</label><textarea class="lab-texto" id="jc-complejo" rows="2"></textarea></div>
+          <div><label for="jc-arquetipo">El arquetipo: ¿qué figura universal está en juego? (la autoridad, el abandono, la madre, el rival)</label><textarea class="lab-texto" id="jc-arquetipo" rows="2"></textarea></div>
+          <div><label for="jc-simbolo">El símbolo: ¿con qué imagen se me aparece? (un sueño, una escena, un personaje, un objeto)</label><textarea class="lab-texto" id="jc-simbolo" rows="2"></textarea></div>
+          <div><label for="jc-mio">Lo que es solo mío y puedo trabajar</label><textarea class="lab-texto" id="jc-mio" rows="2"></textarea></div>
+          <div><label for="jc-humano">Lo que le pasa a cualquiera y puedo dejar de tomar como un defecto personal</label><textarea class="lab-texto" id="jc-humano" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Separar los niveles sirve para dos cosas: no confundir tu historia con un destino universal, y no cargar como culpa propia algo que es humano. Más en <a href="/recursos/los-complejos-segun-jung/">los complejos según Jung</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="cuento" aria-labelledby="t-cuento">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-cuento">Leer un cuento como un sueño</h2>
+      <p class="lab-estacion__bajada">Marie-Louise von Franz sostuvo que los cuentos de hadas son la expresión más simple de los procesos del inconsciente colectivo, y los leía con la misma estructura que Jung encontraba en los sueños: un lugar y un tiempo, unos personajes, un problema, un desarrollo, un momento de máxima tensión y una solución. Elegí un cuento que te haya marcado —uno de la infancia, uno que te vuelve a la cabeza— y recorrelo así.</p>
+      <form class="lab-tarjeta" data-lab-form="mi-cuento-como-sueno" data-lab-form-titulo="Un cuento leído como sueño" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="vf-cuento">El cuento que elegí</label><textarea class="lab-texto" id="vf-cuento" rows="1"></textarea></div>
+          <div><label for="vf-lugar">Lugar y tiempo: ¿dónde y cuándo empieza? (un reino, un bosque, «había una vez»)</label><textarea class="lab-texto" id="vf-lugar" rows="2"></textarea></div>
+          <div><label for="vf-personajes">Los personajes: ¿quiénes son? ¿Cuántos? ¿Quién falta?</label><textarea class="lab-texto" id="vf-personajes" rows="2"></textarea></div>
+          <div><label for="vf-problema">El problema: ¿qué está mal al comienzo? (un rey enfermo, una madre muerta, un hijo que no encaja)</label><textarea class="lab-texto" id="vf-problema" rows="2"></textarea></div>
+          <div><label for="vf-desarrollo">El desarrollo: ¿qué pruebas aparecen? ¿Quién ayuda?</label><textarea class="lab-texto" id="vf-desarrollo" rows="2"></textarea></div>
+          <div><label for="vf-tension">La máxima tensión: ¿cuál es el momento más oscuro?</label><textarea class="lab-texto" id="vf-tension" rows="2"></textarea></div>
+          <div><label for="vf-solucion">La solución: ¿cómo termina? ¿Qué cambió?</label><textarea class="lab-texto" id="vf-solucion" rows="2"></textarea></div>
+          <div><label for="vf-yo">Si todos los personajes fueran partes de mí, ¿cuál está más activo hoy y cuál pide más lugar?</label><textarea class="lab-texto" id="vf-yo" rows="3"></textarea></div>
+        </div>
+        <p class="lab-nota">Von Franz advertía contra la interpretación apurada: primero hay que conocer bien el cuento, y después dejar que hable. Más figuras en el <a href="/glosario-de-mitologias-del-mundo/">glosario de mitologías del mundo</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="puer" aria-labelledby="t-puer">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-puer">La vida provisoria</h2>
+      <p class="lab-estacion__bajada">En <em>Puer aeternus</em>, von Franz describió al «eterno adolescente»: alguien con mucho talento, encanto y entusiasmo que vive su vida como si fuera provisoria, a la espera de que algún día empiece la verdadera. Cada compromiso le parece una jaula. No es un diagnóstico ni una cuestión de edad o de género: es una actitud que a todos nos visita a veces.</p>
+      <form class="lab-tarjeta" data-lab-form="mi-vida-provisoria" data-lab-form-titulo="La vida provisoria" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="pu-espera">¿Hay algo en mi vida que vivo como «mientras tanto», esperando que empiece lo de verdad?</label><textarea class="lab-texto" id="pu-espera" rows="2"></textarea></div>
+          <div><label for="pu-jaula">¿Qué compromiso siento como una jaula?</label><textarea class="lab-texto" id="pu-jaula" rows="2"></textarea></div>
+          <div><label for="pu-fantasia">¿Cuál es la vida «verdadera» que imagino? ¿Cuánto hace que la imagino?</label><textarea class="lab-texto" id="pu-fantasia" rows="2"></textarea></div>
+          <div><label for="pu-trabajo">Von Franz proponía, para el puer, algo poco glamoroso: un trabajo sostenido en algo concreto. ¿Qué tarea pequeña podría sostener todos los días?</label><textarea class="lab-texto" id="pu-trabajo" rows="2"></textarea></div>
+          <div><label for="pu-senex">El otro polo es el <em>senex</em>, el viejo rígido que no se anima a nada nuevo. ¿Dónde me pasa lo contrario?</label><textarea class="lab-texto" id="pu-senex" rows="2"></textarea></div>
+          <div><label for="pu-equilibrio">Un paso para que lo provisorio se vuelva propio</label><textarea class="lab-texto" id="pu-equilibrio" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Mirarlo con humor ayuda: el entusiasmo del puer es valioso, el problema es cuando nunca aterriza.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="etapas" aria-labelledby="t-etapas">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-etapas">Las etapas de la conciencia</h2>
+      <p class="lab-estacion__bajada">En <em>Historia del origen de la conciencia</em> (1949), Erich Neumann leyó los grandes mitos como una historia de cómo la conciencia se separa de lo inconsciente: del uróboros a la Gran Madre, la separación del cielo y la tierra, la lucha del héroe y la transformación. Él pensaba en la historia de la humanidad, pero las etapas también sirven para mirar un momento de la vida. Elegí la que más se parece a lo que vivís hoy.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Etapas de la conciencia">
+          <label class="opcion"><input type="radio" name="cl-etapa" value="uroboros" checked><span>El uróboros</span></label>
+          <label class="opcion"><input type="radio" name="cl-etapa" value="madre"><span>La Gran Madre</span></label>
+          <label class="opcion"><input type="radio" name="cl-etapa" value="separacion"><span>La separación de los padres del mundo</span></label>
+          <label class="opcion"><input type="radio" name="cl-etapa" value="heroe"><span>El héroe y el dragón</span></label>
+          <label class="opcion"><input type="radio" name="cl-etapa" value="transformacion"><span>La transformación</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="uroboros"><p>La primera etapa: la conciencia todavía no se separa del todo. Es la imagen de la serpiente que se muerde la cola: unidad, seguridad, pero también falta de forma propia. En la vida adulta aparece en momentos de fusión, de no querer elegir, de dejarse llevar.</p><p><strong>Preguntas:</strong> ¿dónde estás todavía fundido con algo (una persona, un grupo, una rutina)? ¿Qué te da y qué te quita?</p></div>
+        <div class="lab-panel" data-lab-panel="madre"><p>La conciencia empieza a existir, pero depende de algo que la sostiene y la domina a la vez: la madre, la naturaleza, el grupo. Neumann la describió con sus dos caras, la que nutre y la que retiene.</p><p><strong>Preguntas:</strong> ¿de qué dependés todavía para sentirte a salvo? ¿Esa dependencia te nutre o te retiene?</p></div>
+        <div class="lab-panel" data-lab-panel="separacion"><p>Como Tāne separando al cielo de la tierra en el mito maorí, la conciencia abre un espacio propio. Es el momento de diferenciarse, de decir «yo pienso distinto». Duele y libera.</p><p><strong>Preguntas:</strong> ¿de qué te estás separando? ¿Qué luz entra en ese espacio nuevo, y qué se llora?</p></div>
+        <div class="lab-panel" data-lab-panel="heroe"><p>La conciencia enfrenta lo que la amenazaba con tragarla. Neumann leyó la lucha con el dragón como el esfuerzo del yo por afirmarse frente a lo inconsciente y a lo colectivo.</p><p><strong>Preguntas:</strong> ¿qué dragón estás enfrentando? ¿Qué tesoro podría estar guardando? Ojo: no todo se resuelve matando al dragón.</p></div>
+        <div class="lab-panel" data-lab-panel="transformacion"><p>Después de la lucha, el yo ya no necesita imponerse: puede volver a relacionarse con lo inconsciente sin perderse. Es la etapa de la integración, de recuperar lo que se había dejado atrás.</p><p><strong>Preguntas:</strong> ¿qué de lo que dejaste atrás para crecer podrías recuperar ahora?</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="mi-etapa-de-la-conciencia" data-lab-form-titulo="Mi etapa de la conciencia" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="ne-etapa">La etapa que reconozco hoy y por qué</label><textarea class="lab-texto" id="ne-etapa" rows="2"></textarea></div>
+          <div><label for="ne-mito">Un mito o una imagen que la representa para mí</label><textarea class="lab-texto" id="ne-mito" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Neumann presentó estas etapas como un camino evolutivo de la humanidad, una idea que hoy se discute mucho: no hay pueblos «menos conscientes» que otros. Tomalas como imágenes para un momento personal, no como una escala de valor. Más figuras en el <a href="/laboratorio-de-mitologias-del-mundo/">laboratorio de mitologías del mundo</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="dibujos" aria-labelledby="t-dibujos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-dibujos">Una serie de dibujos</h2>
+      <p class="lab-estacion__bajada">Jacobi estudió durante años los dibujos y las pinturas de sus pacientes y observó que lo valioso no era una imagen suelta, sino la serie: cómo cambian las formas, los colores y el espacio a lo largo del tiempo. Probalo durante algunas semanas: una vez por semana, hacé en papel un dibujo libre, sin buscar que quede lindo. Después anotá acá lo que ves.</p>
+      <form class="lab-tarjeta" data-lab-form="mi-serie-de-dibujos" data-lab-form-titulo="Mi serie de dibujos" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="di-1">Dibujo 1: qué hice, colores, formas, qué sentí</label><textarea class="lab-texto" id="di-1" rows="2"></textarea></div>
+          <div><label for="di-2">Dibujo 2</label><textarea class="lab-texto" id="di-2" rows="2"></textarea></div>
+          <div><label for="di-3">Dibujo 3</label><textarea class="lab-texto" id="di-3" rows="2"></textarea></div>
+          <div><label for="di-4">Dibujo 4</label><textarea class="lab-texto" id="di-4" rows="2"></textarea></div>
+          <div><label for="di-cambio">¿Qué cambió de un dibujo a otro? (el espacio que ocupa, los colores, lo que aparece en el centro)</label><textarea class="lab-texto" id="di-cambio" rows="2"></textarea></div>
+          <div><label for="di-insiste">¿Qué forma o figura insiste?</label><textarea class="lab-texto" id="di-insiste" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">No hay un código fijo para leer colores o formas: lo que importa es lo que la serie te muestra a vos. Si te interesa trabajar con imágenes, mirá la <a href="/recursos/arteterapia/">arteterapia</a> y el <a href="/laboratorio-de-imaginacion-activa/">laboratorio de imaginación activa</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">06</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="escuela-clasica-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Trabajar con complejos, cuentos e imágenes puede remover recuerdos o emociones fuertes. Si algo te angustia, pará y volvé a algo que te ancle en el presente. En la <a href="/terapia-junguiana/">terapia junguiana</a> este trabajo se acompaña con tiempo.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte del <a href="/laboratorio-recorrido-junguiano/">recorrido junguiano</a>. Las otras escuelas tienen el suyo: el <a href="/laboratorio-de-la-escuela-evolutiva-junguiana/">laboratorio de la escuela evolutiva</a> y el <a href="/laboratorio-de-la-escuela-arquetipal/">laboratorio de la escuela arquetipal</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Jacobi, J. (1957). <em>Complejo, arquetipo y símbolo en la psicología de C. G. Jung</em>.</li>
+        <li>von Franz, M.-L. (1970). <em>La interpretación de los cuentos de hadas</em>.</li>
+        <li>von Franz, M.-L. (1970). <em>Puer aeternus</em>.</li>
+        <li>Neumann, E. (1949). <em>Historia del origen de la conciencia</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}
