@@ -83,6 +83,8 @@ Es un plan de vida inconsciente, decidido en la infancia a partir de los mensaje
 
 Para practicarlo, probá el [Laboratorio de transacciones y estados del yo](/laboratorio-de-transacciones-y-estados-del-yo/).
 
+Después de Berne, el análisis transaccional siguió creciendo en varias escuelas: la de la redecisión, la de catexis, la integrativa y la relacional. Para conocerlas, leé [el análisis transaccional después de Berne](/recursos/analisis-transaccional-despues-de-berne/), y para practicar, el [laboratorio del guion de vida](/laboratorio-del-guion-de-vida/).
+
 ## Para seguir leyendo
 
 - Berne, E. (1961). *Análisis transaccional en psicoterapia*.

@@ -837,6 +837,41 @@
   { t: "Estos ejercicios sirven para acercarse a la propia psique, no para diagnosticarla.", r: "b", e: "Y si una imagen te angustia, el laboratorio sugiere dejarla y volver a la respiración. Este trabajo, en la terapia junguiana, se acompaña con tiempo." },
   ]);
 
+  LAB.quiz("guion-de-vida-mitos", [
+    { t: "Para Berne, el guion de vida es un plan decidido en la infancia.", r: "b", e: "Verdad. Lo definió como un plan de vida decidido en la infancia, reforzado por los padres y justificado por los hechos posteriores." },
+    { t: "Los mandatos de los Goulding siempre se dicen con palabras.", r: "a", e: "Mito. Casi siempre llegan sin palabras: en gestos, silencios y escenas." },
+    { t: "Para los Goulding, frente al mandato el chico toma una decisión, y por eso de adulto puede volver a decidir.", r: "b", e: "Verdad. Es la base de la terapia de redecisión." },
+    { t: "Los impulsores de Kahler son defectos de personalidad.", r: "a", e: "Mito. Son condiciones para sentirse bien; detrás de cada uno hay una cualidad valiosa." },
+    { t: "La economía de las caricias de Steiner describe reglas que racionan el afecto.", r: "b", e: "Verdad. Cinco reglas aprendidas: no dar, no pedir, no aceptar, no rechazar y no darse caricias a uno mismo." },
+    { t: "Un guion de vida no se puede cambiar.", r: "a", e: "Mito. Todo el análisis transaccional se apoya en la idea contraria: lo que se decidió se puede volver a decidir." }
+  ]);
+
+  LAB.quiz("at-relacional-mitos", [
+    { t: "Richard Erskine describió ocho necesidades relacionales que duran toda la vida.", r: "b", e: "Verdad. Seguridad, validación, protección, experiencia compartida, autodefinición, impacto, iniciativa del otro y expresar amor." },
+    { t: "Para Erskine, el guion es sobre todo un capricho del chico.", r: "a", e: "Mito. Lo entiende como una protección que el chico construyó cuando sus necesidades no fueron atendidas." },
+    { t: "El análisis transaccional relacional considera que lo que siente el terapeuta puede ser información sobre el paciente.", r: "b", e: "Verdad. Hargaden y Sills trabajan la contratransferencia como herramienta, siempre con supervisión." },
+    { t: "Berne puso la transferencia en el centro de su método.", r: "a", e: "Mito. Berne prefería lo observable y consciente; la transferencia volvió al centro con la corriente relacional." },
+    { t: "William Cornell sumó el cuerpo y las experiencias preverbales a la teoría del guion.", r: "b", e: "Verdad. Retomó la idea de protocolo de Berne y la trabajó desde su formación en terapia corporal." },
+    { t: "Una relación terapéutica puede reemplazar por completo lo que faltó en la infancia.", r: "a", e: "Mito. Puede reparar mucho, pero no borra la historia; ofrecerla como sustituto total genera dependencia." }
+  ]);
+
+  LAB.quiz("adaptaciones-juegos-mitos", [
+    { t: "Las seis adaptaciones de la personalidad son trastornos.", r: "a", e: "Mito. Joines y Stewart las presentan como estilos con fortalezas que se vuelven rígidos bajo presión." },
+    { t: "El triángulo dramático de Karpman describe tres roles que se intercambian en los conflictos repetitivos.", r: "b", e: "Verdad. Perseguidor, Salvador y Víctima; lo central es el cambio de rol." },
+    { t: "Decirle a alguien que sufre violencia que «se pone en Víctima» es un buen uso del triángulo.", r: "a", e: "Mito. El triángulo describe roles en un juego, no la responsabilidad en una agresión real." },
+    { t: "Un descuento es dejar afuera, sin darse cuenta, información necesaria para resolver un problema.", r: "b", e: "Verdad. Es un concepto de la escuela de catexis de Jacqui Schiff." },
+    { t: "Para Berne, el antídoto de los juegos es la intimidad.", r: "b", e: "Verdad. Pedir de forma directa lo que el juego busca de forma indirecta." }
+  ]);
+
+  LAB.quiz("autonomia-sentido-mitos", [
+    { t: "Berne describió la autonomía con tres capacidades: conciencia, espontaneidad e intimidad.", r: "b", e: "Verdad. Lo planteó al final de Juegos en que participamos (1964)." },
+    { t: "Ser autónomo, para Berne, es no necesitar a nadie.", r: "a", e: "Mito. La intimidad es una de las tres capacidades de la autonomía." },
+    { t: "La physis es la fuerza de crecimiento que Berne tomó de los filósofos griegos.", r: "b", e: "Verdad. Petrūska Clarkson la desarrolló y la puso en el centro de la terapia." },
+    { t: "La autorreparentalización de Muriel James consiste en culpar a los padres.", r: "a", e: "Mito. Consiste en construir un Padre interno nuevo que dé los cuidados que faltaron." },
+    { t: "Clarkson describió cinco tipos de relación terapéutica, incluida una transpersonal.", r: "b", e: "Verdad. Alianza de trabajo, transferencial, reparadora, de persona a persona y transpersonal." },
+    { t: "En análisis transaccional, un buen contrato depende de que otro cambie.", r: "a", e: "Mito. Un buen contrato es concreto, posible y está en manos de quien lo hace." }
+  ]);
+
   LAB.quiz("escuela-clasica-mitos", [
     { t: "Jolande Jacobi fue una de las primeras en ordenar y explicar de forma sistemática la psicología de Jung.", r: "b", e: "Verdad. Su libro La psicología de C. G. Jung (1940) fue durante décadas la introducción más usada, y Jung lo aprobó." },
     { t: "Para von Franz, los cuentos de hadas son simples entretenimientos infantiles sin valor psicológico.", r: "a", e: "Mito. Los consideraba la expresión más pura y simple del inconsciente colectivo, más aún que los grandes mitos." },
