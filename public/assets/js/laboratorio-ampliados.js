@@ -837,6 +837,16 @@
   { t: "Estos ejercicios sirven para acercarse a la propia psique, no para diagnosticarla.", r: "b", e: "Y si una imagen te angustia, el laboratorio sugiere dejarla y volver a la respiración. Este trabajo, en la terapia junguiana, se acompaña con tiempo." },
   ]);
 
+  LAB.quiz("hillman-mitos", [
+  { t: "James Hillman se formó como analista en el Instituto C. G. Jung de Zúrich.", r: "b", e: "Recibió su diploma en 1959 y fue director de estudios del Instituto durante una década. Después fundó la psicología arquetipal." },
+  { t: "Hillman siguió a Jung en todo y nunca lo discutió.", r: "a", e: "Es un posjunguiano disidente: desconfió del sí-mismo como centro que unifica, criticó el yo heroico y prefirió quedarse con las imágenes antes que traducirlas a conceptos." },
+  { t: "Según la teoría de la bellota, todo en la vida ya está escrito.", r: "a", e: "Hillman habló de un llamado, no de un guion. Tomada al pie de la letra, la idea se vuelve fatalismo; conviene usarla como imagen para pensar la vocación." },
+  { t: "Para Hillman, un síntoma puede tener algo que mostrar.", r: "b", e: "Llamó patologizar a la tendencia del alma a expresarse a través de lo enfermo. Pero que un síntoma tenga sentido no significa que no haya que tratarlo." },
+  { t: "La psicología arquetipal fue validada con ensayos clínicos controlados.", r: "a", e: "Es una propuesta filosófica y clínica, una manera de leer la experiencia, y no pretende ser un método con evidencia experimental." },
+  { t: "«Hacer alma» es una expresión que Hillman tomó del poeta John Keats.", r: "b", e: "Keats escribió en una carta de 1819 que el mundo es «el valle donde se hace el alma». Hillman la usó para nombrar la tarea de profundizar la experiencia." },
+  { t: "Para Hillman, el alma está solo dentro de las personas.", r: "a", e: "Retomó la idea del anima mundi, el alma del mundo: las ciudades, los objetos y la naturaleza también expresan algo y también sufren." },
+  ]);
+
   LAB.quiz("razon-autonomia-mitos", [
   { t: "Para Kant, la experiencia surge de dos cosas: lo que llega por los sentidos y las formas que pone la mente.", r: "b", e: "Entre esas formas están el espacio, el tiempo y la causa. Separar lo que pasó de lo que agregamos es un ejercicio de lucidez." },
   { t: "Para Epicteto, la reputación es algo que depende de nosotros.", r: "a", e: "Epicteto separó lo que depende de nosotros, que son los juicios, los deseos y las acciones, de lo que no: el cuerpo, la reputación y lo que hacen los demás." },

@@ -1,0 +1,225 @@
+<!--{
+  "ruta": "/laboratorio-de-hillman/",
+  "titulo": "Laboratorio de Hillman: la bellota, los dioses y hacer alma",
+  "descripcion": "Ejercicios desde James Hillman: la teoría de la bellota, qué dios habla en un síntoma, personificar un estado de ánimo, hacer alma y el alma del mundo.",
+  "prioridad": 0.6,
+  "migas": [["Recursos", "/recursos/"], ["Laboratorios", "/laboratorios/"], ["Hillman", "/laboratorio-de-hillman/"]],
+  "antetitulo": "Recorrido junguiano · Psicología arquetipal",
+  "h1": "Laboratorio de <em>Hillman</em>",
+  "bajada": "Hillman se formó como junguiano en Zúrich y después discutió a Jung desde adentro: menos yo que gobierna, más imágenes y dioses que piden ser escuchados. Estos ejercicios proponen mirar tu vida con sus ojos.",
+  "respuesta": "El laboratorio de Hillman propone ejercicios inspirados en James Hillman, fundador de la psicología arquetipal y posjunguiano: buscar la propia vocación con la teoría de la bellota de El código del alma, preguntarse qué figura mítica habla en un síntoma en lugar de solo querer eliminarlo, personificar un estado de ánimo, hacer alma con lo que duele siguiendo la frase de Keats y mirar el alma del mundo en lugares y objetos. Es una herramienta de reflexión, no un método con evidencia, y no reemplaza una terapia.",
+  "scripts": ["lab-base.js", "laboratorio-ampliados.js"],
+  "wa_tema": "el laboratorio de Hillman",
+  "articulos": ["james-hillman", "los-simbolos-segun-jung", "mitologia-griega-y-romana", "mitologias-del-mundo", "arquetipos-en-la-vida-cotidiana", "los-suenos-segun-jung"]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> La psicología arquetipal es una manera de leer la experiencia, no un método con evidencia ni un diagnóstico. Hillman pedía no apurarse a curar los síntomas, pero eso <em>no</em> significa dejar de tratarlos: una depresión, pensamientos de muerte o una crisis necesitan atención profesional. Si es tu caso, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>¿Y si en lugar de preguntar «qué tengo de malo» preguntaras «qué me está pidiendo esto»? James Hillman (1926-2011) se formó en el Instituto C. G. Jung de Zúrich, fue su director de estudios y después fundó la <strong>psicología arquetipal</strong>. Desconfiaba de una psicología que solo busca adaptar y reparar, y propuso otra tarea: <em>hacer alma</em>, profundizar la experiencia. Para eso miraba las imágenes, los síntomas y los mitos como presencias con algo que decir.</p>
+        <p>Su vida y sus ideas están en <a href="/recursos/james-hillman/">James Hillman: la psicología arquetipal y el código del alma</a>. Para su ejercicio sobre las imágenes de los sueños, está el <a href="/laboratorio-de-la-psique-y-la-imagen/">laboratorio de la psique y la imagen</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con imágenes.</strong> Antes de explicar, mirá.</li>
+        <li><strong>Sin apuro.</strong> El alma tiene otro tiempo.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#bellota">Tu bellota</a>
+      <a href="#dioses">Qué dios habla en el síntoma</a>
+      <a href="#personificar">Darle rostro a un estado de ánimo</a>
+      <a href="#hacer-alma">Hacer alma con lo que duele</a>
+      <a href="#alma-del-mundo">El alma del mundo</a>
+      <a href="#mitos">Mitos y verdades</a>
+      <a href="#recorrido">Un recorrido propio</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="bellota" aria-labelledby="t-bellota">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-bellota">Tu bellota</h2>
+      <p class="lab-estacion__bajada">En <em>El código del alma</em> (1996), Hillman propuso que cada persona trae una imagen propia, como la bellota lleva la forma del roble. Los griegos la llamaban <em>daimon</em>. No es un destino escrito, sino un llamado que muchas veces se reconoce mirando hacia atrás. Hillman cuenta que Ella Fitzgerald, a los dieciséis años, se anotó en un concurso de aficionados en Harlem para bailar; al subir al escenario se paralizó, y en lugar de bailar cantó. Ahí apareció lo suyo.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="mi-bellota" data-lab-form-titulo="Mi bellota" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="hb-fascinacion">De chico, ¿qué te fascinaba tanto que perdías la noción del tiempo?</label><textarea class="lab-texto" id="hb-fascinacion" rows="2"></textarea></div>
+          <div><label for="hb-terquedad">¿En qué eras «terco», raro o distinto, aunque te lo reprocharan?</label><textarea class="lab-texto" id="hb-terquedad" rows="2"></textarea></div>
+          <div><label for="hb-accidente">Un accidente o un desvío que, mirado hoy, te llevó hacia algo tuyo</label><textarea class="lab-texto" id="hb-accidente" rows="2"></textarea></div>
+          <div><label for="hb-testigo">Alguien que vio tu bellota antes que vos (un maestro, una abuela, un amigo)</label><textarea class="lab-texto" id="hb-testigo" rows="2"></textarea></div>
+          <div><label for="hb-sintoma">¿Algún «síntoma» de tu infancia (timidez, rebeldía, ensoñación) que hoy podrías leer como llamado?</label><textarea class="lab-texto" id="hb-sintoma" rows="2"></textarea></div>
+          <div><label for="hb-hoy">¿Qué pide hoy ser vivido, y qué lugar le das?</label><textarea class="lab-texto" id="hb-hoy" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Hillman criticó lo que llamó la «falacia parental»: explicar a una persona solo por lo que le hicieron sus padres. La bellota no niega la historia familiar, pero agrega otra pregunta: ¿qué traías vos? Tomada al pie de la letra, la idea puede volverse fatalismo; usala como una imagen para pensar, no como un destino.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+
+    <section class="lab-estacion revelar" id="dioses" aria-labelledby="t-dioses">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-dioses">Qué dios habla en el síntoma</h2>
+      <p class="lab-estacion__bajada">Jung escribió que los dioses se volvieron enfermedades. Hillman lo tomó en serio: un síntoma puede leerse como la presencia de una figura mítica que pide algo. En lugar de preguntar solo «¿cómo lo elimino?», preguntá «¿quién está acá y qué quiere?». Elegí el estado que más se parece al tuyo.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Estados y figuras">
+          <label class="opcion"><input type="radio" name="hl-dios" value="pan" checked><span>Pánico, sobresalto</span></label>
+          <label class="opcion"><input type="radio" name="hl-dios" value="saturno"><span>Melancolía, pesadez</span></label>
+          <label class="opcion"><input type="radio" name="hl-dios" value="dioniso"><span>Exceso, desborde</span></label>
+          <label class="opcion"><input type="radio" name="hl-dios" value="apolo"><span>Control, perfección</span></label>
+          <label class="opcion"><input type="radio" name="hl-dios" value="ares"><span>Furia</span></label>
+          <label class="opcion"><input type="radio" name="hl-dios" value="afrodita"><span>Enamoramiento que obsesiona</span></label>
+          <label class="opcion"><input type="radio" name="hl-dios" value="hermes"><span>Inquietud, no poder quedarse</span></label>
+          <label class="opcion"><input type="radio" name="hl-dios" value="heracles"><span>Agotamiento de tanto poder</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="pan"><p><strong>Pan</strong>, el dios cabra de los bosques, del que viene la palabra «pánico». Hillman le dedicó un ensayo, <em>Pan y la pesadilla</em>. Pan es naturaleza, cuerpo, instinto que irrumpe cuando la vida se volvió demasiado civilizada.</p><p><strong>Preguntas:</strong> ¿cuánto lugar tiene tu cuerpo, lo animal, lo silvestre en tu vida? ¿De qué te está sacando el sobresalto?</p></div>
+        <div class="lab-panel" data-lab-panel="saturno"><p><strong>Saturno</strong>, el dios viejo, frío y lento, al que los antiguos asociaban con la melancolía. Hillman escribió sobre el <em>senex</em>, el viejo, en tensión con el <em>puer</em>, el joven eterno. Saturno pesa, pero también da profundidad, límite y tiempo.</p><p><strong>Preguntas:</strong> ¿qué te está obligando a ir más despacio? ¿Qué se profundiza cuando no podés apurarte? Si la pesadez no se va, buscá ayuda: Saturno también necesita compañía.</p></div>
+        <div class="lab-panel" data-lab-panel="dioniso"><p><strong>Dioniso</strong>, el dios del vino, del éxtasis y de la disolución de los límites. Cuando se lo destierra, vuelve como exceso: borracheras, atracones, estallidos.</p><p><strong>Preguntas:</strong> ¿dónde falta en tu vida un lugar legítimo para soltarte, bailar, celebrar? ¿Qué parte de vos está pidiendo fiesta en lugar de control?</p></div>
+        <div class="lab-panel" data-lab-panel="apolo"><p><strong>Apolo</strong>, el dios de la forma, la claridad y la distancia. Su lema en Delfos era «nada en exceso». Cuando gobierna solo, todo se vuelve control, perfección y frialdad.</p><p><strong>Preguntas:</strong> ¿a qué figura le tiene miedo tu Apolo? ¿Qué pasaría si dejaras algo un poco desprolijo?</p></div>
+        <div class="lab-panel" data-lab-panel="ares"><p><strong>Ares</strong>, el dios de la guerra, despreciado por los otros dioses. Su furia destruye cuando se desata, pero también defiende un límite que alguien cruzó.</p><p><strong>Preguntas:</strong> ¿qué está defendiendo tu enojo? ¿Qué forma podría tomar esa fuerza sin dañar?</p></div>
+        <div class="lab-panel" data-lab-panel="afrodita"><p><strong>Afrodita</strong> y su hijo <strong>Eros</strong>. Lo que nos arrebata no es solo una persona: es una belleza, una promesa, una imagen que encendió algo en nosotros.</p><p><strong>Preguntas:</strong> ¿qué imagen encendió esa persona en vos? ¿Qué belleza estás buscando, que quizás también podría vivirse de otra forma?</p></div>
+        <div class="lab-panel" data-lab-panel="hermes"><p><strong>Hermes</strong>, el mensajero, dios de los caminos, los ladrones y los comerciantes. No se queda en ningún lugar. Cuando domina, todo es movimiento, conexión y ninguna raíz.</p><p><strong>Preguntas:</strong> ¿qué mensaje estás llevando de un lado a otro sin entregar? ¿Qué pasaría si te quedaras?</p></div>
+        <div class="lab-panel" data-lab-panel="heracles"><p><strong>Heracles</strong>, el héroe que puede con todo. Hillman cuenta, en <em>El sueño y el inframundo</em>, que cuando Heracles baja al Hades saca la espada contra las sombras de los muertos, sin entender que son imágenes. El yo heroico quiere vencer lo que necesita ser mirado.</p><p><strong>Preguntas:</strong> ¿contra qué estás peleando que quizás pide ser escuchado? ¿Qué pasaría si guardaras la espada un rato?</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="mi-dios-en-el-sintoma" data-lab-form-titulo="Qué dios habla en mi síntoma" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="hd-sintoma">El estado o síntoma que elegí, con mis palabras</label><textarea class="lab-texto" id="hd-sintoma" rows="2"></textarea></div>
+          <div><label for="hd-figura">La figura que reconozco en él</label><textarea class="lab-texto" id="hd-figura" rows="2"></textarea></div>
+          <div><label for="hd-pide">¿Qué pide esa figura, más allá de molestarme?</label><textarea class="lab-texto" id="hd-pide" rows="2"></textarea></div>
+          <div><label for="hd-honrar">Una forma de darle lugar sin que se adueñe de todo</label><textarea class="lab-texto" id="hd-honrar" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más figuras en el <a href="/glosario-de-mitologias-del-mundo/">glosario de mitologías del mundo</a> y en <a href="/recursos/mitologia-griega-y-romana/">la mitología griega y romana</a>. Para ver tu panteón completo, está el <a href="/laboratorio-de-mitologias-del-mundo/#panteon">panteón interior</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+
+    <section class="lab-estacion revelar" id="personificar" aria-labelledby="t-personificar">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-personificar">Darle rostro a un estado de ánimo</h2>
+      <p class="lab-estacion__bajada">Hillman llamaba <em>personificar</em> a algo que la psique hace sola: convertir lo que sentimos en figuras, como en los sueños. No es una técnica artificial, es devolverle a un estado de ánimo su forma de persona, para poder hablar con él en lugar de ser él.</p>
+      <form class="lab-tarjeta lab-armador" data-lab-form="mi-personificacion" data-lab-form-titulo="Darle rostro a un estado de ánimo" novalidate>
+        <div class="lab-paso"><label class="lab-paso__titulo" for="hp-estado">El estado de ánimo (la tristeza de los domingos, la ansiedad de la noche, la envidia…)</label><input class="lab-campo" id="hp-estado" type="text" autocomplete="off"></div>
+        <div class="lab-tabla2">
+          <div><label for="hp-aspecto">Si fuera una persona, ¿cómo se vería? Edad, ropa, gestos</label><textarea class="lab-texto" id="hp-aspecto" rows="2"></textarea></div>
+          <div><label for="hp-lugar">¿Dónde vive? ¿Qué lugar habita?</label><textarea class="lab-texto" id="hp-lugar" rows="2"></textarea></div>
+          <div><label for="hp-voz">¿Cómo habla? Escribí una frase suya</label><textarea class="lab-texto" id="hp-voz" rows="2"></textarea></div>
+          <div><label for="hp-quiere">¿Qué quiere de vos?</label><textarea class="lab-texto" id="hp-quiere" rows="2"></textarea></div>
+          <div><label for="hp-miedo">¿De qué tiene miedo?</label><textarea class="lab-texto" id="hp-miedo" rows="2"></textarea></div>
+          <div><label for="hp-respuesta">Lo que le contestarías hoy</label><textarea class="lab-texto" id="hp-respuesta" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Si la figura que aparece es muy amenazante o te angustia, dejá el ejercicio y volvé a algo que te ancle en el presente. Este trabajo se parece a la <a href="/laboratorio-de-imaginacion-activa/">imaginación activa</a> de Jung, que conviene hacer con tiempo y, en lo posible, acompañado.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+
+    <section class="lab-estacion revelar" id="hacer-alma" aria-labelledby="t-hacer-alma">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-hacer-alma">Hacer alma con lo que duele</h2>
+      <p class="lab-estacion__bajada">En una carta de 1819, el poeta John Keats escribió que el mundo no es un valle de lágrimas, sino «el valle donde se hace el alma». Hillman tomó la frase: la vida no sirve solo para crecer, adaptarse o curarse, sino para profundizarse. Lo que duele no siempre se resuelve; a veces se vuelve hondura.</p>
+      <form class="lab-tarjeta" data-lab-form="hacer-alma" data-lab-form-titulo="Hacer alma con lo que duele" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ha-duele">Algo que me duele y no se resuelve rápido</label><textarea class="lab-texto" id="ha-duele" rows="2"></textarea></div>
+          <div><label for="ha-arreglar">¿Cómo intenté «arreglarlo» hasta ahora?</label><textarea class="lab-texto" id="ha-arreglar" rows="2"></textarea></div>
+          <div><label for="ha-hacia-abajo">Si en lugar de subir para salir bajara para mirarlo, ¿qué vería?</label><textarea class="lab-texto" id="ha-hacia-abajo" rows="2"></textarea></div>
+          <div><label for="ha-profundiza">¿Qué se volvió más hondo en mí por esto? (una sensibilidad, una pregunta, un vínculo)</label><textarea class="lab-texto" id="ha-profundiza" rows="2"></textarea></div>
+          <div><label for="ha-imagen">Una imagen para este dolor (un paisaje, un clima, un objeto)</label><textarea class="lab-texto" id="ha-imagen" rows="2"></textarea></div>
+          <div><label for="ha-cuidado">Lo que sí necesita cuidado concreto, más allá del sentido</label><textarea class="lab-texto" id="ha-cuidado" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Hillman hablaba de la diferencia entre el espíritu, que quiere subir, y el alma, que prefiere los valles. Las dos cosas valen. Buscarle sentido a un dolor no impide pedir ayuda para aliviarlo.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+
+    <section class="lab-estacion revelar" id="alma-del-mundo" aria-labelledby="t-alma-del-mundo">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-alma-del-mundo">El alma del mundo</h2>
+      <p class="lab-estacion__bajada">Para Hillman, el alma no está solo adentro de las personas. Retomó la vieja idea del <em>anima mundi</em>, el alma del mundo: las ciudades, las casas, los objetos y los paisajes también tienen algo que expresar, y también sufren. Una psicología que solo mira hacia adentro, decía, deja enfermo al mundo de afuera. Elegí un lugar o un objeto y miralo como si tuviera alma.</p>
+      <form class="lab-tarjeta" data-lab-form="alma-del-mundo" data-lab-form-titulo="El alma del mundo" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="am-que">El lugar u objeto que elegí (mi barrio, la cocina, un árbol, una taza)</label><textarea class="lab-texto" id="am-que" rows="2"></textarea></div>
+          <div><label for="am-mirar">Describilo con detalle, como si lo vieras por primera vez</label><textarea class="lab-texto" id="am-mirar" rows="3"></textarea></div>
+          <div><label for="am-expresa">¿Qué expresa? ¿Qué carácter tiene?</label><textarea class="lab-texto" id="am-expresa" rows="2"></textarea></div>
+          <div><label for="am-sufre">¿Qué le duele o qué le falta?</label><textarea class="lab-texto" id="am-sufre" rows="2"></textarea></div>
+          <div><label for="am-cuidar">Un gesto para cuidarlo</label><textarea class="lab-texto" id="am-cuidar" rows="2"></textarea></div>
+          <div><label for="am-me-da">¿Qué me da a mí cuando lo miro así?</label><textarea class="lab-texto" id="am-me-da" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Esta mirada dialoga con muchas tradiciones para las que el mundo está vivo, como los <em>kami</em> japoneses o la tierra como pariente de los pueblos aborígenes de Australia. Más en <a href="/glosario-de-mitologias-del-mundo/#el-lugar-sagrado">el lugar sagrado</a> y en el <a href="/laboratorio-de-naturaleza-y-psique/">laboratorio de naturaleza y psique</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">06</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre Hillman y la psicología arquetipal.</p>
+      <div class="lab-tarjeta" data-lab-quiz="hillman-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <section class="lab-estacion revelar" id="recorrido" aria-labelledby="t-recorrido">
+      <p class="lab-estacion__num">07</p>
+      <h2 id="t-recorrido">Un recorrido propio</h2>
+      <p class="lab-estacion__bajada">Tres momentos, sin fechas: lo que traés, lo que te habita y lo que te rodea. Lo que escribas queda solo en este navegador.</p>
+      <div class="lab-tarjeta" data-lab-recorrido="hillman" data-recorrido-titulo="Recorrido de Hillman">
+        <ol class="lab-recorrido">
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 1 · Lo que traés</p>
+            <h3>Tu bellota</h3>
+            <div class="lab-fase__cuerpo"><p>Hacé <a href="#bellota">tu bellota</a>.</p></div>
+            <label class="visualmente-oculto" for="rc-hillman-1">Mi bellota…</label>
+            <textarea class="lab-texto" id="rc-hillman-1" rows="3" placeholder="Mi bellota…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando reconocés algo que pide ser vivido.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 2 · Lo que te habita</p>
+            <h3>Tus figuras</h3>
+            <div class="lab-fase__cuerpo"><p>Hacé <a href="#dioses">qué dios habla en el síntoma</a>, <a href="#personificar">darle rostro a un estado de ánimo</a> o <a href="#hacer-alma">hacer alma con lo que duele</a>.</p></div>
+            <label class="visualmente-oculto" for="rc-hillman-2">Mis figuras…</label>
+            <textarea class="lab-texto" id="rc-hillman-2" rows="3" placeholder="Mis figuras…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Cuándo pasar al siguiente:</strong> cuando pudiste hablar con una figura en lugar de pelear con ella.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+          <li class="lab-fase" data-fase>
+            <p class="lab-fase__momento">Momento 3 · Lo que te rodea</p>
+            <h3>El alma del mundo</h3>
+            <div class="lab-fase__cuerpo"><p>Hacé <a href="#alma-del-mundo">el alma del mundo</a>.</p></div>
+            <label class="visualmente-oculto" for="rc-hillman-3">El mundo que miro…</label>
+            <textarea class="lab-texto" id="rc-hillman-3" rows="3" placeholder="El mundo que miro…" data-fase-nota></textarea>
+            <p class="lab-fase__senal"><strong>Y después:</strong> el alma se sigue haciendo.</p>
+            <label class="lab-fase__hecha"><input type="checkbox" data-fase-hecha> Ya lo transité (podés volver cuando quieras)</label>
+          </li>
+        </ol>
+        <p class="lab-recorrido__progreso" data-recorrido-progreso aria-live="polite">Estás en el momento 1 de 3.</p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-recorrido-bajar>Descargar mis notas</button><button class="boton boton--secundario boton--chico" type="button" data-recorrido-reiniciar>Empezar de nuevo</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Mirar un síntoma como imagen puede abrir sentidos nuevos, pero no reemplaza su tratamiento. Si lo que sentís es intenso o se sostiene en el tiempo, hablalo con un profesional. En la <a href="/terapia-junguiana/">terapia junguiana</a> este trabajo se acompaña con tiempo.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte del <a href="/laboratorio-recorrido-junguiano/">recorrido junguiano</a>. Seguí con el <a href="/laboratorio-de-la-psique-y-la-imagen/">laboratorio de la psique y la imagen</a> o con el <a href="/laboratorio-de-mitologias-del-mundo/">laboratorio de mitologías del mundo</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Hillman, J. (1975/1999). <em>Re-imaginar la psicología</em>. Siruela.</li>
+        <li>Hillman, J. (1979/2004). <em>El sueño y el inframundo</em>. Paidós.</li>
+        <li>Hillman, J. (1996/1998). <em>El código del alma</em>. Martínez Roca.</li>
+        <li>Hillman, J. (1972/2007). <em>Pan y la pesadilla</em>. Atalanta.</li>
+        <li>Hillman, J. y Ventura, M. (1992/1999). <em>Cien años de psicoterapia y el mundo está cada vez peor</em>. Kairós.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

@@ -78,7 +78,7 @@ Es la idea, presentada en *El código del alma*, de que cada persona trae una im
 
 Es la expresión que Hillman tomó del poeta John Keats para nombrar la tarea de profundizar la experiencia y darle sentido, más allá de solo adaptarse o curarse.
 
-Para practicarlo, probá el [Laboratorio de la psique y la imagen](/laboratorio-de-la-psique-y-la-imagen/).
+Para practicarlo, está el [laboratorio de Hillman](/laboratorio-de-hillman/), con la teoría de la bellota, los dioses en los síntomas y el alma del mundo, y el [laboratorio de la psique y la imagen](/laboratorio-de-la-psique-y-la-imagen/).
 
 ## Para seguir leyendo
 
