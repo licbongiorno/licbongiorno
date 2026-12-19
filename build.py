@@ -997,7 +997,7 @@ LABORATORIOS = [
     {"titulo": "Laboratorio de mito personal", "ruta": "/laboratorio-mito-personal/", "tipo": "Jung",
      "descripcion": "Tu viaje del héroe, tu línea de vida en capítulos y la figura de mito o cuento que te acompaña."},
     {"titulo": "Laboratorio de mitologías del mundo", "ruta": "/laboratorio-de-mitologias-del-mundo/", "tipo": "Jung",
-     "descripcion": "La pregunta que estás viviendo en mitos de varias culturas, tu conflicto contado como mito, dos opuestos y tu símbolo."},
+     "descripcion": "Tu pregunta en mitos de varias culturas, tu conflicto como mito, tu símbolo, tu panteón interior, lo excluido y tu talón de Aquiles."},
     {"titulo": "Laboratorio de sentido", "ruta": "/laboratorio-de-sentido/", "tipo": "Logoterapia",
      "descripcion": "Las tres vías del sentido de Frankl, preguntas de sentido, la pregunta invertida y una carta desde tu yo futuro."},
     {"titulo": "Laboratorio de escritura expresiva", "ruta": "/laboratorio-de-escritura-expresiva/", "tipo": "Escritura",
