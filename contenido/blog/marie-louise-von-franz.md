@@ -75,6 +75,8 @@ Como si fueran sueños colectivos. Analizaba su estructura, ampliaba cada imagen
 
 Fue su analizada, su colaboradora durante casi treinta años y una de las primeras docentes del Instituto C. G. Jung de Zúrich.
 
+Para ubicar a von Franz y la escuela clásica entre los herederos de Jung, leé [las escuelas posjunguianas](/recursos/escuelas-posjunguianas/).
+
 ## Para seguir leyendo
 
 - von Franz, M.-L. (1970). *La interpretación de los cuentos de hadas*.

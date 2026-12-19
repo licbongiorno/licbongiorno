@@ -79,6 +79,8 @@ Es la identificación del yo con el sí-mismo: el yo se cree el centro y se sien
 
 Leyó las operaciones de los alquimistas como imágenes de procesos psicológicos de transformación, siguiendo la investigación de Jung sobre la alquimia.
 
+Para ubicar a Edinger y la escuela clásica entre los herederos de Jung, leé [las escuelas posjunguianas](/recursos/escuelas-posjunguianas/).
+
 ## Para seguir leyendo
 
 - Edinger, E. F. (1972). *Ego y arquetipo*.

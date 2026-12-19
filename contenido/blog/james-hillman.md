@@ -80,6 +80,8 @@ Es la expresión que Hillman tomó del poeta John Keats para nombrar la tarea de
 
 Para practicarlo, está el [laboratorio de Hillman](/laboratorio-de-hillman/), con la teoría de la bellota, los dioses en los síntomas y el alma del mundo, y el [laboratorio de la psique y la imagen](/laboratorio-de-la-psique-y-la-imagen/).
 
+Para ubicar a Hillman y la escuela arquetipal entre los herederos de Jung, leé [las escuelas posjunguianas](/recursos/escuelas-posjunguianas/).
+
 ## Para seguir leyendo
 
 - Hillman, J. (1964). *Suicidio y alma*.

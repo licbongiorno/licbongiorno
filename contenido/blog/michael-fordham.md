@@ -74,11 +74,13 @@ Son los dos movimientos del self en el desarrollo: abrirse al encuentro con el m
 
 Es la corriente que Fordham impulsó en la Society of Analytical Psychology. Une las ideas de Jung con el estudio del desarrollo infantil y con aportes del psicoanálisis.
 
+Para ubicar a Fordham y la escuela evolutiva entre los herederos de Jung, leé [las escuelas posjunguianas](/recursos/escuelas-posjunguianas/).
+
 ## Para seguir leyendo
 
 - Fordham, M. (1944). *The Life of Childhood*.
 - Fordham, M. (1969). *Children as Individuals*.
 - Fordham, M. (1985). *Explorations into the Self*.
-- Samuels, A. (1985). *Jung y los post-junguianos*.
+- Samuels, A. (1985). *Jung y los posjunguianos*. Más sobre él en [Andrew Samuels](/recursos/andrew-samuels/).
 
 Seguí la serie con [Edward Edinger](/recursos/edward-edinger/), o volvé a [Erich Neumann](/recursos/erich-neumann/).

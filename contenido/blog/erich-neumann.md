@@ -81,6 +81,8 @@ Estudió con él en Zúrich en 1934 y mantuvieron una correspondencia durante d�
 
 Para practicarlo, probá el [Laboratorio de la psique y la imagen](/laboratorio-de-la-psique-y-la-imagen/).
 
+Para ubicar a Neumann y la escuela clásica entre los herederos de Jung, leé [las escuelas posjunguianas](/recursos/escuelas-posjunguianas/).
+
 ## Para seguir leyendo
 
 - Neumann, E. (1949). *Historia del origen de la conciencia*.
