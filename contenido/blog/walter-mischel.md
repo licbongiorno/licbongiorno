@@ -34,6 +34,8 @@ Una persona es muy paciente con sus alumnos y muy impaciente en el tránsito. Mi
 - **La replicación.** Watts, Duncan y Quan (2018), con una muestra más diversa, encontraron que el efecto del test sobre el futuro era mucho menor y se explicaba en buena parte por el contexto familiar.
 - **Estrategias, no destino.** Mischel insistió en que el autocontrol se aprende.
 
+Sobre los impulsos y el autocontrol en las decisiones, leé [George Loewenstein](/recursos/george-loewenstein/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es el test del malvavisco?

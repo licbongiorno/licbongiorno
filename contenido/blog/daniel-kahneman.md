@@ -55,6 +55,8 @@ En la vida cotidiana, esto invita a una actitud más humilde frente a las propia
 
 Sobre los estudios que no resistieron la replicación, leé [la crisis de replicación](/recursos/la-crisis-de-replicacion-en-psicologia/).
 
+Sobre su compañero de trabajo, leé [Amos Tversky](/recursos/amos-tversky/); sobre quien llevó sus ideas a la economía, [Richard Thaler](/recursos/richard-thaler/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la aversión a las pérdidas?

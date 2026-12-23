@@ -1,0 +1,155 @@
+<!--{
+  "ruta": "/laboratorio-de-los-atajos-mentales/",
+  "titulo": "Laboratorio de los atajos mentales: Tversky y Gigerenzer",
+  "descripcion": "Ejercicios de economía conductual: tus heurísticas, el ancla, lo suficientemente bueno y el riesgo en frecuencias.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Atajos mentales",
+      "/laboratorio-de-los-atajos-mentales/"
+    ]
+  ],
+  "antetitulo": "Economía conductual",
+  "h1": "Laboratorio de <em>los atajos mentales</em>",
+  "bajada": "¿Cuándo te sirven tus atajos y cuándo te engañan? Estos ejercicios toman a Amos Tversky, Gerd Gigerenzer y Herbert Simon.",
+  "respuesta": "El laboratorio de los atajos mentales propone ejercicios inspirados en Amos Tversky, Gerd Gigerenzer y Herbert Simon: reconocer tus heurísticas, detectar anclas, elegir lo suficientemente bueno y traducir riesgos a frecuencias.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de los atajos mentales",
+  "articulos": [
+    "autores-de-la-economia-conductual",
+    "amos-tversky",
+    "gerd-gigerenzer",
+    "herbert-simon"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios usan ideas de la economía conductual para mirar cómo decidís. No son consejos financieros ni reemplazan un asesoramiento profesional.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Amos Tversky y Daniel Kahneman mostraron cuándo nuestros atajos fallan. Gerd Gigerenzer, cuándo funcionan. Herbert Simon propuso que no optimizamos: nos conformamos con lo suficiente.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-economia-conductual/">los autores de la economía conductual</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con decisiones reales.</strong> Pensá en elecciones de tu vida cotidiana.</li>
+        <li><strong>Sin culpa.</strong> Todos usamos atajos.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#heuristicas">Tus heurísticas</a>
+      <a href="#ancla">El ancla</a>
+      <a href="#suficiente">Lo suficientemente bueno</a>
+      <a href="#frecuencias">El riesgo en frecuencias</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="heuristicas" aria-labelledby="t-heuristicas">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-heuristicas">Tus heurísticas</h2>
+      <p class="lab-estacion__bajada">Tversky y Kahneman describieron tres grandes atajos.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Heurísticas">
+          <label class="opcion"><input type="radio" name="ec-heur" value="disp" checked><span>Disponibilidad</span></label>
+          <label class="opcion"><input type="radio" name="ec-heur" value="rep"><span>Representatividad</span></label>
+          <label class="opcion"><input type="radio" name="ec-heur" value="ancla"><span>Anclaje</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="disp"><p>Lo que recuerdo fácil parece más frecuente.</p></div>
+        <div class="lab-panel" data-lab-panel="rep"><p>Lo que se parece a un estereotipo parece más probable.</p></div>
+        <div class="lab-panel" data-lab-panel="ancla"><p>El primer número me arrastra.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="heuristicas" data-lab-form-titulo="Heurísticas" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="hu-vez">Una decisión reciente donde usé uno de estos atajos</label><textarea class="lab-texto" id="hu-vez" rows="1"></textarea></div>
+          <div><label for="hu-salio">¿Me sirvió o me engañó?</label><textarea class="lab-texto" id="hu-salio" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/amos-tversky/">Amos Tversky</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="ancla" aria-labelledby="t-ancla">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-ancla">El ancla</h2>
+      <p class="lab-estacion__bajada">El primer número que vemos influye en lo que pensamos que es razonable.</p>
+      <form class="lab-tarjeta" data-lab-form="ancla" data-lab-form-titulo="Ancla" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="an-vez">Una vez que un precio «antes» o un primer número me influyó</label><textarea class="lab-texto" id="an-vez" rows="1"></textarea></div>
+          <div><label for="an-sin">Qué hubiera pensado sin ese número</label><textarea class="lab-texto" id="an-sin" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Antes de negociar, decidí tu número primero.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="suficiente" aria-labelledby="t-suficiente">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-suficiente">Lo suficientemente bueno</h2>
+      <p class="lab-estacion__bajada">Simon propuso satisfacer en lugar de optimizar.</p>
+      <form class="lab-tarjeta" data-lab-form="suficiente" data-lab-form-titulo="Suficiente" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="su-dec">Una decisión que vengo postergando por buscar lo perfecto</label><textarea class="lab-texto" id="su-dec" rows="1"></textarea></div>
+          <div><label for="su-crit">Tres criterios que alcanzarían</label><textarea class="lab-texto" id="su-crit" rows="1"></textarea></div>
+          <div><label for="su-plazo">Un plazo para decidir</label><textarea class="lab-texto" id="su-plazo" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/herbert-simon/">Herbert Simon</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="frecuencias" aria-labelledby="t-frecuencias">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-frecuencias">El riesgo en frecuencias</h2>
+      <p class="lab-estacion__bajada">Gigerenzer propone traducir porcentajes a «tantos de cada tantos».</p>
+      <form class="lab-tarjeta" data-lab-form="frecuencias" data-lab-form-titulo="Frecuencias" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="fq-dato">Un dato de riesgo que leí (salud, inversión)</label><textarea class="lab-texto" id="fq-dato" rows="1"></textarea></div>
+          <div><label for="fq-trad">Cómo sería en «de cada 100 personas...»</label><textarea class="lab-texto" id="fq-trad" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/gerd-gigerenzer/">Gerd Gigerenzer</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="atajos-mentales-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si las deudas, el juego o las compras compulsivas te generan angustia, buscá ayuda profesional. Si estás en riesgo, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre economía conductual: el <a href="/laboratorio-del-dinero-y-la-mente/">laboratorio del dinero y la mente</a>, el <a href="/laboratorio-de-los-empujones-y-la-justicia/">laboratorio de los empujones y la justicia</a>. También está el <a href="/laboratorio-de-decisiones/">laboratorio de decisiones</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Tversky, A. y Kahneman, D. (1974). Judgment under uncertainty.</li>
+        <li>Gigerenzer, G. (2007). <em>Gut Feelings</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

@@ -62,6 +62,8 @@ La psicología pasó por una revisión de sus propios resultados. En 2015, el pr
 
 Este conocimiento sirve para decidir con más conciencia, no para culparse. Si la plata te genera angustia sostenida, deudas que te desbordan o decisiones compulsivas (como el juego, ver [apuestas online](/recursos/apuestas-online/)), consultar con un profesional de la salud mental es una buena opción, sin reemplazar el asesoramiento financiero.
 
+Para los autores de este campo, de Simon a Gigerenzer, leé [los autores de la economía conductual](/recursos/autores-de-la-economia-conductual/).
+
 ## Preguntas frecuentes
 
 ### ¿Somos irracionales con la plata?

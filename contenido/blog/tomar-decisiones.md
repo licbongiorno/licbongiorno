@@ -55,6 +55,8 @@ Si la indecisión te paraliza en la vida cotidiana durante mucho tiempo, o viene
 
 Sobre los dos modos de pensamiento y la teoría prospectiva, leé [Daniel Kahneman](/recursos/daniel-kahneman/).
 
+Sobre quien propuso conformarse con lo suficiente, leé [Herbert Simon](/recursos/herbert-simon/).
+
 ## Para seguir
 
 - [Laboratorio de decisiones](/laboratorio-de-decisiones/)

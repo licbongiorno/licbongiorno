@@ -1,0 +1,146 @@
+<!--{
+  "ruta": "/laboratorio-del-dinero-y-la-mente/",
+  "titulo": "Laboratorio del dinero y la mente: Thaler y la escasez",
+  "descripcion": "Ejercicios de economía conductual: tus cuentas mentales, lo que no soltás, la escasez y planificar en frío.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Dinero y mente",
+      "/laboratorio-del-dinero-y-la-mente/"
+    ]
+  ],
+  "antetitulo": "Economía conductual",
+  "h1": "Laboratorio <em>del dinero y la mente</em>",
+  "bajada": "¿Cómo piensa tu mente el dinero? Estos ejercicios toman a Richard Thaler, la aversión a la pérdida y Mullainathan y Shafir.",
+  "respuesta": "El laboratorio del dinero y la mente propone ejercicios inspirados en Richard Thaler, la aversión a la pérdida y Mullainathan y Shafir: revisar tus cuentas mentales, mirar lo que te cuesta soltar, notar el efecto de la escasez y diseñar decisiones automáticas. No es un consejo financiero.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio del dinero y la mente",
+  "articulos": [
+    "autores-de-la-economia-conductual",
+    "richard-thaler",
+    "la-aversion-a-la-perdida",
+    "mullainathan-y-shafir-la-escasez"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios usan ideas de la economía conductual para mirar cómo decidís. No son consejos financieros ni reemplazan un asesoramiento profesional.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Richard Thaler describió la contabilidad mental. La teoría prospectiva propuso que perder duele más que ganar. Mullainathan y Shafir mostraron que la escasez ocupa la mente.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-economia-conductual/">los autores de la economía conductual</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con decisiones reales.</strong> Pensá en elecciones de tu vida cotidiana.</li>
+        <li><strong>Sin culpa.</strong> Todos usamos atajos.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#cuentas">Tus cuentas mentales</a>
+      <a href="#soltar">Lo que no soltás</a>
+      <a href="#escasez">La escasez en la cabeza</a>
+      <a href="#automatico">Decidir una vez</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="cuentas" aria-labelledby="t-cuentas">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-cuentas">Tus cuentas mentales</h2>
+      <p class="lab-estacion__bajada">Thaler mostró que separamos el dinero en cuentas según su origen o destino.</p>
+      <form class="lab-tarjeta" data-lab-form="cuentas" data-lab-form-titulo="Cuentas" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="cu-cuales">Mis «cuentas» (sueldo, regalos, ahorro, extras)</label><textarea class="lab-texto" id="cu-cuales" rows="1"></textarea></div>
+          <div><label for="cu-trato">Cómo trato distinto a cada una</label><textarea class="lab-texto" id="cu-trato" rows="1"></textarea></div>
+          <div><label for="cu-ojo">Una contradicción que noto</label><textarea class="lab-texto" id="cu-ojo" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/richard-thaler/">Richard Thaler</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="soltar" aria-labelledby="t-soltar">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-soltar">Lo que no soltás</h2>
+      <p class="lab-estacion__bajada">La aversión a la pérdida y el efecto dotación hacen difícil soltar.</p>
+      <form class="lab-tarjeta" data-lab-form="soltar" data-lab-form-titulo="Soltar" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="so-que">Algo que mantengo aunque no me sirve (una suscripción, un objeto, una inversión)</label><textarea class="lab-texto" id="so-que" rows="1"></textarea></div>
+          <div><label for="so-por">Por qué lo mantengo</label><textarea class="lab-texto" id="so-por" rows="1"></textarea></div>
+          <div><label for="so-hoy">¿Lo compraría hoy?</label><textarea class="lab-texto" id="so-hoy" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/la-aversion-a-la-perdida/">la aversión a la pérdida</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="escasez" aria-labelledby="t-escasez">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-escasez">La escasez en la cabeza</h2>
+      <p class="lab-estacion__bajada">Mullainathan y Shafir mostraron que la escasez produce visión de túnel.</p>
+      <form class="lab-tarjeta" data-lab-form="escasez" data-lab-form-titulo="Escasez" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="es-falta">Algo que me falta hoy (dinero, tiempo, descanso)</label><textarea class="lab-texto" id="es-falta" rows="1"></textarea></div>
+          <div><label for="es-tunel">Qué estoy dejando de lado por lo urgente</label><textarea class="lab-texto" id="es-tunel" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">No es falta de voluntad. Más en <a href="/recursos/mullainathan-y-shafir-la-escasez/">la escasez</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="automatico" aria-labelledby="t-automatico">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-automatico">Decidir una vez</h2>
+      <p class="lab-estacion__bajada">Thaler propuso planes de ahorro automáticos para no depender de la voluntad.</p>
+      <form class="lab-tarjeta" data-lab-form="automatico" data-lab-form-titulo="Automático" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="au-que">Una decisión que podría automatizar (un débito, un recordatorio)</label><textarea class="lab-texto" id="au-que" rows="1"></textarea></div>
+          <div><label for="au-cuando">Cuándo la configuro</label><textarea class="lab-texto" id="au-cuando" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Decidir en frío ayuda en caliente.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="dinero-mente-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si las deudas, el juego o las compras compulsivas te generan angustia, buscá ayuda profesional. Si estás en riesgo, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre economía conductual: el <a href="/laboratorio-de-los-atajos-mentales/">laboratorio de los atajos mentales</a>, el <a href="/laboratorio-de-los-empujones-y-la-justicia/">laboratorio de los empujones y la justicia</a>. También está el <a href="/laboratorio-de-decisiones/">laboratorio de decisiones</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Thaler, R. H. (2015). <em>Misbehaving</em>.</li>
+        <li>Mullainathan, S. y Shafir, E. (2013). <em>Scarcity</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

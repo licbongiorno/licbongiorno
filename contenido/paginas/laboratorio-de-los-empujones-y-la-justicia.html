@@ -1,0 +1,152 @@
+<!--{
+  "ruta": "/laboratorio-de-los-empujones-y-la-justicia/",
+  "titulo": "Laboratorio de empujones y justicia: nudges y Fehr",
+  "descripcion": "Ejercicios de economía conductual: los empujones que recibís, tu propio nudge, el ultimátum y tu yo frío y caliente.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Empujones y justicia",
+      "/laboratorio-de-los-empujones-y-la-justicia/"
+    ]
+  ],
+  "antetitulo": "Economía conductual",
+  "h1": "Laboratorio de <em>los empujones y la justicia</em>",
+  "bajada": "¿Quién diseña tus elecciones? Estos ejercicios toman los nudges, a Ernst Fehr y a George Loewenstein.",
+  "respuesta": "El laboratorio de los empujones y la justicia propone ejercicios inspirados en los nudges de Thaler y Sunstein, Ernst Fehr y George Loewenstein: detectar los empujones que recibís, diseñar uno para vos, pensar la justicia en el juego del ultimátum y planificar en frío para tu yo caliente.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de los empujones y la justicia",
+  "articulos": [
+    "autores-de-la-economia-conductual",
+    "los-nudges-y-sus-limites",
+    "ernst-fehr-y-la-justicia",
+    "george-loewenstein"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios usan ideas de la economía conductual para mirar cómo decidís. No son consejos financieros ni reemplazan un asesoramiento profesional.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Thaler y Sunstein propusieron los nudges, cambios en cómo se presentan las opciones. Ernst Fehr mostró que nos importa la justicia. George Loewenstein estudió cómo cambiamos bajo impulsos. El caso de Dan Ariely recuerda que los hallazgos necesitan réplicas.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-economia-conductual/">los autores de la economía conductual</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con decisiones reales.</strong> Pensá en elecciones de tu vida cotidiana.</li>
+        <li><strong>Sin culpa.</strong> Todos usamos atajos.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#recibidos">Los empujones que recibís</a>
+      <a href="#propio">Tu propio nudge</a>
+      <a href="#ultimatum">El ultimátum</a>
+      <a href="#frio">Tu yo frío y tu yo caliente</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="recibidos" aria-labelledby="t-recibidos">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-recibidos">Los empujones que recibís</h2>
+      <p class="lab-estacion__bajada">Las apps, los supermercados y las empresas también diseñan tus elecciones.</p>
+      <form class="lab-tarjeta" data-lab-form="recibidos" data-lab-form-titulo="Recibidos" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="rc-ej">Un empujón que noté (una opción por defecto, un «quedan 2 unidades»)</label><textarea class="lab-texto" id="rc-ej" rows="1"></textarea></div>
+          <div><label for="rc-quien">A quién beneficia</label><textarea class="lab-texto" id="rc-quien" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/los-nudges-y-sus-limites/">los nudges</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="propio" aria-labelledby="t-propio">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-propio">Tu propio nudge</h2>
+      <p class="lab-estacion__bajada">Podés diseñar tu ambiente para facilitar lo que querés hacer.</p>
+      <form class="lab-tarjeta" data-lab-form="propio" data-lab-form-titulo="Propio" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="pr-quiero">Algo que quiero hacer más (o menos)</label><textarea class="lab-texto" id="pr-quiero" rows="1"></textarea></div>
+          <div><label for="pr-amb">Un cambio en el ambiente que lo facilite</label><textarea class="lab-texto" id="pr-amb" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Por ejemplo, dejar las zapatillas en la puerta.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="ultimatum" aria-labelledby="t-ultimatum">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-ultimatum">El ultimátum</h2>
+      <p class="lab-estacion__bajada">Te ofrecen 20 de 100 pesos; si rechazás, nadie cobra.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Juego del ultimátum">
+          <label class="opcion"><input type="radio" name="ec-ult" value="acepto" checked><span>Acepto</span></label>
+          <label class="opcion"><input type="radio" name="ec-ult" value="rechazo"><span>Rechazo</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="acepto"><p>Algo es mejor que nada.</p></div>
+        <div class="lab-panel" data-lab-panel="rechazo"><p>No acepto algo injusto.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="ultimatum" data-lab-form-titulo="Ultimátum" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="ul-yo">Qué haría y por qué</label><textarea class="lab-texto" id="ul-yo" rows="1"></textarea></div>
+          <div><label for="ul-vida">Una situación real donde rechacé algo injusto aunque perdiera</label><textarea class="lab-texto" id="ul-vida" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/ernst-fehr-y-la-justicia/">Ernst Fehr</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="frio" aria-labelledby="t-frio">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-frio">Tu yo frío y tu yo caliente</h2>
+      <p class="lab-estacion__bajada">Loewenstein mostró que en frío subestimamos los impulsos.</p>
+      <form class="lab-tarjeta" data-lab-form="frio" data-lab-form-titulo="Frío" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="fr-sit">Una situación donde mi yo caliente rompe lo que planeó el frío</label><textarea class="lab-texto" id="fr-sit" rows="1"></textarea></div>
+          <div><label for="fr-plan">Un plan hecho en frío para ese momento</label><textarea class="lab-texto" id="fr-plan" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/george-loewenstein/">George Loewenstein</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="empujones-justicia-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si las deudas, el juego o las compras compulsivas te generan angustia, buscá ayuda profesional. Si estás en riesgo, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre economía conductual: el <a href="/laboratorio-de-los-atajos-mentales/">laboratorio de los atajos mentales</a>, el <a href="/laboratorio-del-dinero-y-la-mente/">laboratorio del dinero y la mente</a>. También está el <a href="/laboratorio-de-decisiones/">laboratorio de decisiones</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Thaler, R. H. y Sunstein, C. R. (2008). <em>Nudge</em>.</li>
+        <li>Fehr, E. y Gächter, S. (2002). Altruistic punishment in humans.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

@@ -837,6 +837,27 @@
   { t: "Estos ejercicios sirven para acercarse a la propia psique, no para diagnosticarla.", r: "b", e: "Y si una imagen te angustia, el laboratorio sugiere dejarla y volver a la respiración. Este trabajo, en la terapia junguiana, se acompaña con tiempo." },
   ]);
 
+  LAB.quiz("atajos-mentales-mitos", [
+  {"t": "Una heurística es un atajo mental para decidir rápido.", "r": "b", "e": "Según Tversky y Kahneman."},
+  {"t": "Los atajos mentales siempre llevan a errores.", "r": "a", "e": "Gigerenzer mostró que muchas veces funcionan."},
+  {"t": "El primer número que vemos puede influir en lo que consideramos razonable.", "r": "b", "e": "El anclaje."},
+  {"t": "Simon propuso que buscamos siempre la opción óptima.", "r": "a", "e": "Propuso que nos conformamos con lo suficiente."},
+  {"t": "Expresar un riesgo como «10 de cada 1000» suele entenderse mejor que un porcentaje.", "r": "b", "e": "Las frecuencias naturales."}
+  ]);
+  LAB.quiz("dinero-mente-mitos", [
+  {"t": "Para la mente, todo el dinero vale lo mismo sin importar de dónde viene.", "r": "a", "e": "Thaler describió la contabilidad mental."},
+  {"t": "Valorar más algo por tenerlo se llama efecto dotación.", "r": "b", "e": "Como en el experimento de las tazas."},
+  {"t": "La aversión a la pérdida es una ley que se cumple siempre.", "r": "a", "e": "Su alcance se discute."},
+  {"t": "La escasez puede ocupar la mente y producir visión de túnel.", "r": "b", "e": "Según Mullainathan y Shafir."},
+  {"t": "Automatizar decisiones, como el ahorro, puede ayudar.", "r": "b", "e": "Un plan de Thaler y Benartzi."}
+  ]);
+  LAB.quiz("empujones-justicia-mitos", [
+  {"t": "Un nudge orienta decisiones sin prohibir opciones.", "r": "b", "e": "Según Thaler y Sunstein."},
+  {"t": "Todos los nudges tienen efectos grandes y probados.", "r": "a", "e": "Algunos tienen efectos chicos y se discuten."},
+  {"t": "En el juego del ultimátum, muchas personas rechazan ofertas injustas.", "r": "b", "e": "Aunque pierdan dinero."},
+  {"t": "Cuando estamos tranquilos, predecimos bien cómo vamos a actuar con hambre o enojo.", "r": "a", "e": "La brecha frío-caliente de Loewenstein."},
+  {"t": "Un estudio sobre firmar al principio de un formulario fue retractado en 2021.", "r": "b", "e": "Por datos fabricados."}
+  ]);
   LAB.quiz("zona-optima-mitos", [
   {"t": "Según Yerkes-Dodson, el rendimiento mejora con la activación hasta un punto.", "r": "b", "e": "Después empeora: la U invertida."},
   {"t": "Todos los deportistas rinden mejor totalmente relajados.", "r": "a", "e": "Cada uno tiene su zona, según Hanin."},
