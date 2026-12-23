@@ -56,6 +56,8 @@ Cerrar el manicomio sin construir servicios deja a las personas y a sus familias
 
 Sobre otro psiquiatra comunitario muy influyente en Italia, leé [Vladimir Hudolin](/recursos/vladimir-hudolin/).
 
+Sobre cómo siguió esta historia en América Latina, leé [la salud mental comunitaria](/recursos/salud-mental-comunitaria/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué dice la ley 180 de Italia?

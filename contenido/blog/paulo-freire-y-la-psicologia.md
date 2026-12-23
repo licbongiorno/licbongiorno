@@ -75,6 +75,8 @@ Sobre el teatro que nació de su pedagogía, leé [Augusto Boal](/recursos/augus
 
 Sobre otro pedagogo que unió educación y democracia, leé [John Dewey](/recursos/john-dewey/).
 
+Sobre la investigación acción participativa, leé [Orlando Fals Borda](/recursos/orlando-fals-borda/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la educación bancaria?

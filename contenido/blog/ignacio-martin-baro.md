@@ -69,6 +69,8 @@ Si viviste violencia política, institucional o comunitaria y eso sigue afectand
 
 Sobre una psicología de la liberación en Filipinas, leé [Virgilio Enriquez](/recursos/virgilio-enriquez/).
 
+Sobre quien unió bienestar y justicia en la psicología comunitaria, leé [Isaac Prilleltensky](/recursos/isaac-prilleltensky/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la psicología de la liberación?

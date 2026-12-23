@@ -59,6 +59,8 @@ La terapia comunitaria comparte rasgos con otros programas que llevan la atenci�
 
 Si atravesás un sufrimiento intenso, una rueda comunitaria puede acompañarte, pero no reemplaza la consulta profesional. Si sentís desesperanza o pensamientos de hacerte daño, mirá [ayuda urgente](/ayuda-urgente/) o llamá al Centro de Asistencia al Suicida, 135 (CABA y GBA) o 0800-345-1435 (todo el país).
 
+Para otros autores de este campo, leé [los autores de la psicología comunitaria](/recursos/autores-de-la-psicologia-comunitaria/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la terapia comunitaria integrativa?

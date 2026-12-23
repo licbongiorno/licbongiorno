@@ -837,6 +837,27 @@
   { t: "Estos ejercicios sirven para acercarse a la propia psique, no para diagnosticarla.", r: "b", e: "Y si una imagen te angustia, el laboratorio sugiere dejarla y volver a la respiración. Este trabajo, en la terapia junguiana, se acompaña con tiempo." },
   ]);
 
+  LAB.quiz("sentido-comunidad-mitos", [
+  {"t": "Para Sarason, el sentido de comunidad debía ser un valor central.", "r": "b", "e": "En 1974."},
+  {"t": "McMillan y Chavis describieron cuatro elementos del sentido de comunidad.", "r": "b", "e": "Pertenencia, influencia, necesidades y conexión."},
+  {"t": "El capital social solo importa en la política.", "r": "a", "e": "Putnam lo asoció también con la salud y la educación."},
+  {"t": "Una pertenencia fuerte nunca excluye a nadie.", "r": "a", "e": "Puede cerrar el grupo."},
+  {"t": "Kelly propuso pensar las comunidades como ecosistemas.", "r": "b", "e": "La perspectiva ecológica."}
+  ]);
+  LAB.quiz("investigacion-accion-mitos", [
+  {"t": "En la investigación acción participativa, la comunidad participa en todo el proceso.", "r": "b", "e": "Según Fals Borda."},
+  {"t": "Fals Borda tomó la palabra «sentipensante» de pescadores colombianos.", "r": "b", "e": "Pensar con el corazón y sentir con la cabeza."},
+  {"t": "El conocimiento popular no tiene valor científico.", "r": "a", "e": "La IAP lo reconoce como saber."},
+  {"t": "Silvia Lane impulsó una psicología social crítica en Brasil.", "r": "b", "e": "Y fundó la ABRAPSO."},
+  {"t": "Investigar con la comunidad significa que el académico no aporta nada.", "r": "a", "e": "Aporta, pero sin imponer."}
+  ]);
+  LAB.quiz("prevencion-poder-mitos", [
+  {"t": "Albee sostenía que nunca habrá suficientes terapeutas.", "r": "b", "e": "Por eso defendía la prevención."},
+  {"t": "Empoderar es lo mismo que dar ayuda.", "r": "a", "e": "Es aumentar el control sobre la propia vida."},
+  {"t": "Prilleltensky une el bienestar con la justicia.", "r": "b", "e": "Bienestar personal, relacional y colectivo."},
+  {"t": "La salud mental comunitaria prohíbe toda internación.", "r": "a", "e": "Propone internaciones breves cuando son necesarias."},
+  {"t": "Cerrar manicomios sin abrir servicios comunitarios puede dejar a las personas solas.", "r": "b", "e": "Por eso hacen falta recursos."}
+  ]);
   LAB.quiz("aprendizaje-significativo-mitos", [
   {"t": "Para Ausubel, lo más importante es lo que el alumno ya sabe.", "r": "b", "e": "Su frase más citada."},
   {"t": "Memorizar y comprender son lo mismo.", "r": "a", "e": "El aprendizaje memorístico queda aislado y se olvida."},

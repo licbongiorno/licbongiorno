@@ -1,0 +1,161 @@
+<!--{
+  "ruta": "/laboratorio-del-sentido-de-comunidad/",
+  "titulo": "Laboratorio del sentido de comunidad: Sarason y Putnam",
+  "descripcion": "Ejercicios de psicología comunitaria: tus cuatro elementos de comunidad, tu mapa de redes, capital vínculo y puente, y el ecosistema de tu barrio.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Sentido de comunidad",
+      "/laboratorio-del-sentido-de-comunidad/"
+    ]
+  ],
+  "antetitulo": "Psicología comunitaria",
+  "h1": "Laboratorio <em>del sentido de comunidad</em>",
+  "bajada": "¿A qué pertenecés? Estos ejercicios toman a Seymour Sarason, McMillan y Chavis, Robert Putnam y James Kelly.",
+  "respuesta": "El laboratorio del sentido de comunidad propone ejercicios inspirados en Seymour Sarason, McMillan y Chavis, Robert Putnam y James Kelly: revisar los cuatro elementos del sentido de comunidad, dibujar tu mapa de redes, distinguir capital vínculo y puente, y mirar el ecosistema de tu barrio.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio del sentido de comunidad",
+  "articulos": [
+    "autores-de-la-psicologia-comunitaria",
+    "seymour-sarason",
+    "mcmillan-y-chavis-el-sentido-de-comunidad",
+    "robert-putnam-y-el-capital-social"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios se inspiran en la psicología comunitaria para mirar tus redes, tu barrio y los grupos de los que formás parte. Podés hacerlos solo o en grupo.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Seymour Sarason dijo que lo que más falta es sentido de comunidad. McMillan y Chavis lo describieron con cuatro elementos. Robert Putnam estudió el capital social. James Kelly propuso mirar las comunidades como ecosistemas.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-comunitaria/">los autores de la psicología comunitaria</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con tu contexto.</strong> Pensá en un barrio, un grupo o una institución concreta.</li>
+        <li><strong>A tu ritmo.</strong> Podés saltear lo que no quieras hacer.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#elementos">Tus cuatro elementos</a>
+      <a href="#redes">Tu mapa de redes</a>
+      <a href="#capital">Vínculo y puente</a>
+      <a href="#ecosistema">El ecosistema del barrio</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="elementos" aria-labelledby="t-elementos">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-elementos">Tus cuatro elementos</h2>
+      <p class="lab-estacion__bajada">McMillan y Chavis describieron cuatro elementos. Pensá en un grupo.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Elementos del sentido de comunidad">
+          <label class="opcion"><input type="radio" name="co-elementos" value="pertenencia" checked><span>Pertenencia</span></label>
+          <label class="opcion"><input type="radio" name="co-elementos" value="influencia"><span>Influencia</span></label>
+          <label class="opcion"><input type="radio" name="co-elementos" value="necesidades"><span>Necesidades</span></label>
+          <label class="opcion"><input type="radio" name="co-elementos" value="conexion"><span>Conexión</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="pertenencia"><p>Me siento parte.</p></div>
+        <div class="lab-panel" data-lab-panel="influencia"><p>Puedo incidir.</p></div>
+        <div class="lab-panel" data-lab-panel="necesidades"><p>El grupo me ayuda.</p></div>
+        <div class="lab-panel" data-lab-panel="conexion"><p>Compartimos una historia.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="elementos" data-lab-form-titulo="Elementos" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="el-grupo">Un grupo del que formo parte</label><textarea class="lab-texto" id="el-grupo" rows="1"></textarea></div>
+          <div><label for="el-fuerte">El elemento más fuerte</label><textarea class="lab-texto" id="el-fuerte" rows="1"></textarea></div>
+          <div><label for="el-debil">El más débil, y qué podría hacer</label><textarea class="lab-texto" id="el-debil" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/mcmillan-y-chavis-el-sentido-de-comunidad/">McMillan y Chavis</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="redes" aria-labelledby="t-redes">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-redes">Tu mapa de redes</h2>
+      <p class="lab-estacion__bajada">Sarason alertó sobre el aislamiento.</p>
+      <form class="lab-tarjeta" data-lab-form="redes" data-lab-form-titulo="Redes" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="re-cerca">Personas a quienes podría pedir ayuda urgente</label><textarea class="lab-texto" id="re-cerca" rows="1"></textarea></div>
+          <div><label for="re-medio">Personas con quienes comparto algo regularmente</label><textarea class="lab-texto" id="re-medio" rows="1"></textarea></div>
+          <div><label for="re-grupos">Grupos o instituciones a los que pertenezco</label><textarea class="lab-texto" id="re-grupos" rows="1"></textarea></div>
+          <div><label for="re-falta">Qué me falta</label><textarea class="lab-texto" id="re-falta" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/seymour-sarason/">Seymour Sarason</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="capital" aria-labelledby="t-capital">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-capital">Vínculo y puente</h2>
+      <p class="lab-estacion__bajada">Putnam distinguió el capital que une a los parecidos y el que conecta a los distintos.</p>
+      <form class="lab-tarjeta" data-lab-form="capital" data-lab-form-titulo="Capital" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ca-vinculo">Un grupo de gente parecida a mí</label><textarea class="lab-texto" id="ca-vinculo" rows="1"></textarea></div>
+          <div><label for="ca-puente">Un espacio donde me cruzo con gente distinta</label><textarea class="lab-texto" id="ca-puente" rows="1"></textarea></div>
+          <div><label for="ca-nuevo">Un puente que podría construir</label><textarea class="lab-texto" id="ca-nuevo" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/robert-putnam-y-el-capital-social/">Robert Putnam</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="ecosistema" aria-labelledby="t-ecosistema">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-ecosistema">El ecosistema del barrio</h2>
+      <p class="lab-estacion__bajada">Kelly propuso mirar los recursos y cómo circulan.</p>
+      <form class="lab-tarjeta" data-lab-form="ecosistema" data-lab-form-titulo="Ecosistema" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ec-recursos">Recursos de mi barrio (plazas, clubes, centros, personas clave)</label><textarea class="lab-texto" id="ec-recursos" rows="2"></textarea></div>
+          <div><label for="ec-falta">Qué falta o se perdió</label><textarea class="lab-texto" id="ec-falta" rows="1"></textarea></div>
+          <div><label for="ec-conecta">Qué conectaría con qué</label><textarea class="lab-texto" id="ec-conecta" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/james-kelly-y-la-ecologia-comunitaria/">James Kelly</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="sentido-comunidad-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si estás aislado y eso te hace sufrir, buscar un grupo o un profesional puede ayudar. Si estás en riesgo, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre psicología comunitaria: el <a href="/laboratorio-de-la-investigacion-accion/">laboratorio de la investigación acción</a>, el <a href="/laboratorio-de-la-prevencion-y-el-poder/">laboratorio de la prevención y el poder</a>. También está el <a href="/laboratorio-de-influencia-social/">laboratorio de influencia social</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Sarason, S. B. (1974). <em>The Psychological Sense of Community</em>.</li>
+        <li>Putnam, R. D. (2000). <em>Bowling Alone</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

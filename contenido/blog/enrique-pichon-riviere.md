@@ -49,6 +49,8 @@ Sobre quien introdujo a Lacan en la Argentina, leé [Oscar Masotta](/recursos/os
 
 Para el contexto de la APA y sus contemporáneos, leé [la historia del psicoanálisis argentino](/recursos/historia-del-psicoanalisis-argentino/).
 
+Para otros autores de la psicología comunitaria, leé [los autores de la psicología comunitaria](/recursos/autores-de-la-psicologia-comunitaria/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es un grupo operativo?

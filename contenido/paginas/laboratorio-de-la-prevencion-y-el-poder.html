@@ -1,0 +1,154 @@
+<!--{
+  "ruta": "/laboratorio-de-la-prevencion-y-el-poder/",
+  "titulo": "Laboratorio de prevención y poder: Albee y Rappaport",
+  "descripcion": "Ejercicios de psicología comunitaria: la ecuación de Albee, ayuda o empoderamiento, los tres niveles del bienestar y la salud mental en tu comunidad.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Prevención y poder",
+      "/laboratorio-de-la-prevencion-y-el-poder/"
+    ]
+  ],
+  "antetitulo": "Psicología comunitaria",
+  "h1": "Laboratorio de <em>la prevención y el poder</em>",
+  "bajada": "¿Ayudar o fortalecer? Estos ejercicios toman a George Albee, Julian Rappaport, Isaac Prilleltensky y la salud mental comunitaria.",
+  "respuesta": "El laboratorio de la prevención y el poder propone ejercicios inspirados en George Albee, Julian Rappaport, Isaac Prilleltensky y la salud mental comunitaria: aplicar la ecuación de la prevención, distinguir ayuda de empoderamiento, revisar los tres niveles del bienestar y mirar los recursos de salud mental cercanos.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de la prevención y el poder",
+  "articulos": [
+    "autores-de-la-psicologia-comunitaria",
+    "george-albee-y-la-prevencion",
+    "julian-rappaport-y-el-empoderamiento",
+    "isaac-prilleltensky"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios se inspiran en la psicología comunitaria para mirar tus redes, tu barrio y los grupos de los que formás parte. Podés hacerlos solo o en grupo.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>George Albee dijo que nunca habrá suficientes terapeutas y que hace falta prevenir. Julian Rappaport propuso el empoderamiento. Isaac Prilleltensky unió bienestar y justicia. La salud mental comunitaria llevó la atención al barrio.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-comunitaria/">los autores de la psicología comunitaria</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con tu contexto.</strong> Pensá en un barrio, un grupo o una institución concreta.</li>
+        <li><strong>A tu ritmo.</strong> Podés saltear lo que no quieras hacer.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#ecuacion">La ecuación de Albee</a>
+      <a href="#empoderar">Ayuda o empoderamiento</a>
+      <a href="#niveles">Tres niveles del bienestar</a>
+      <a href="#salud">Salud mental cerca</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="ecuacion" aria-labelledby="t-ecuacion">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-ecuacion">La ecuación de Albee</h2>
+      <p class="lab-estacion__bajada">Factores de riesgo arriba, factores de protección abajo.</p>
+      <form class="lab-tarjeta" data-lab-form="ecuacion" data-lab-form-titulo="Ecuación" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="eq-riesgo">Factores de riesgo en mi comunidad (estrés, violencia, pobreza)</label><textarea class="lab-texto" id="eq-riesgo" rows="1"></textarea></div>
+          <div><label for="eq-protec">Factores de protección (redes, espacios, habilidades)</label><textarea class="lab-texto" id="eq-protec" rows="1"></textarea></div>
+          <div><label for="eq-sumar">Un factor de protección que se podría sumar</label><textarea class="lab-texto" id="eq-sumar" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/george-albee-y-la-prevencion/">George Albee</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="empoderar" aria-labelledby="t-empoderar">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-empoderar">Ayuda o empoderamiento</h2>
+      <p class="lab-estacion__bajada">Rappaport propuso pasar de ayudar a fortalecer.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Ayuda o empoderamiento">
+          <label class="opcion"><input type="radio" name="co-empodera" value="ayuda" checked><span>Ayuda</span></label>
+          <label class="opcion"><input type="radio" name="co-empodera" value="empodera"><span>Empoderamiento</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="ayuda"><p>Dar algo a quien lo necesita.</p></div>
+        <div class="lab-panel" data-lab-panel="empodera"><p>Aumentar el control sobre la propia vida.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="empoderar" data-lab-form-titulo="Empoderar" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="em-ayuda">Una ayuda que conozco</label><textarea class="lab-texto" id="em-ayuda" rows="1"></textarea></div>
+          <div><label for="em-version">Cómo sería una versión que empodere</label><textarea class="lab-texto" id="em-version" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/julian-rappaport-y-el-empoderamiento/">Julian Rappaport</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="niveles" aria-labelledby="t-niveles">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-niveles">Tres niveles del bienestar</h2>
+      <p class="lab-estacion__bajada">Prilleltensky distinguió el bienestar personal, relacional y colectivo.</p>
+      <form class="lab-tarjeta" data-lab-form="niveles" data-lab-form-titulo="Niveles" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="nv-personal">Qué necesito yo</label><textarea class="lab-texto" id="nv-personal" rows="1"></textarea></div>
+          <div><label for="nv-relacional">Qué necesitan mis vínculos</label><textarea class="lab-texto" id="nv-relacional" rows="1"></textarea></div>
+          <div><label for="nv-colectivo">Qué necesita mi comunidad (y qué es injusto)</label><textarea class="lab-texto" id="nv-colectivo" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/isaac-prilleltensky/">Isaac Prilleltensky</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="salud" aria-labelledby="t-salud">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-salud">Salud mental cerca</h2>
+      <p class="lab-estacion__bajada">La salud mental comunitaria propone atención en el barrio.</p>
+      <form class="lab-tarjeta" data-lab-form="salud" data-lab-form-titulo="Salud" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="sm-donde">Dónde se puede pedir ayuda en salud mental cerca de mí</label><textarea class="lab-texto" id="sm-donde" rows="1"></textarea></div>
+          <div><label for="sm-falta">Qué falta</label><textarea class="lab-texto" id="sm-falta" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/salud-mental-comunitaria/">la salud mental comunitaria</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="prevencion-poder-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si estás aislado y eso te hace sufrir, buscar un grupo o un profesional puede ayudar. Si estás en riesgo, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre psicología comunitaria: el <a href="/laboratorio-del-sentido-de-comunidad/">laboratorio del sentido de comunidad</a>, el <a href="/laboratorio-de-la-investigacion-accion/">laboratorio de la investigación acción</a>. También está el <a href="/laboratorio-de-influencia-social/">laboratorio de influencia social</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Albee, G. W. (1982). Preventing psychopathology and promoting human potential.</li>
+        <li>Nelson, G. y Prilleltensky, I. (2010). <em>Community Psychology</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

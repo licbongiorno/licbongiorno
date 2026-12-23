@@ -77,6 +77,8 @@ Organizarse con otros puede hacer mucho bien, pero no reemplaza la atención cua
 
 Sobre la teoría de las representaciones sociales, muy usada en América Latina, leé [Serge Moscovici](/recursos/serge-moscovici/).
 
+Para otros autores de la psicología comunitaria, de Swampscott a Fals Borda, leé [los autores de la psicología comunitaria](/recursos/autores-de-la-psicologia-comunitaria/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la psicología comunitaria?

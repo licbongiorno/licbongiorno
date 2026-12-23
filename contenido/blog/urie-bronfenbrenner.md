@@ -35,6 +35,8 @@ Un padre pierde el trabajo. El chico nunca pisó esa fábrica, pero el clima en 
 
 - **Un modelo amplio,** útil para pensar, aunque difícil de poner a prueba en todos sus niveles a la vez.
 
+Sobre la mirada ecológica en la psicología comunitaria, leé [James Kelly](/recursos/james-kelly-y-la-ecologia-comunitaria/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es el modelo ecológico?
