@@ -72,6 +72,8 @@ Lo que se ofrece es un espacio para ordenar lo que pasa, a un ritmo posible, y l
 
 Este texto no diagnostica. Si tomás medicación, no la modifiques sin hablar con quien te la indicó. Y si hace tiempo que te sentís así, vale la pena consultar aunque creas que «ya se te va a pasar».
 
+Sobre una mirada psicoanalítica de los distintos caminos hacia la depresión, leé [Hugo Bleichmar](/recursos/hugo-bleichmar/).
+
 ## Preguntas frecuentes
 
 ### ¿Cuál es la diferencia entre estar triste y estar deprimido?

@@ -1,0 +1,168 @@
+<!--{
+  "ruta": "/laboratorio-de-las-necesidades-del-self/",
+  "titulo": "Laboratorio de las necesidades del self: Kohut y Wolf",
+  "descripcion": "Ejercicios de psicología del self: quién te refleja, a quién admirás, con quién te sentís igual, con quién podés discutir y qué te hiere.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Necesidades del self",
+      "/laboratorio-de-las-necesidades-del-self/"
+    ]
+  ],
+  "antetitulo": "Psicología del self",
+  "h1": "Laboratorio de las <em>necesidades del self</em>",
+  "bajada": "Para Kohut, no dejamos nunca de necesitar a otros: que nos reflejen, a quién admirar, sentirnos parecidos. Estos ejercicios toman a Heinz Kohut y Ernest Wolf.",
+  "respuesta": "El laboratorio de las necesidades del self propone ejercicios inspirados en Heinz Kohut y Ernest Wolf: reconocer quién te refleja, a quién admirás y con quién te sentís parecido, pensar en alguien con quien podés discutir sin perder el vínculo y entender qué te hiere y cómo reaccionás. Son herramientas de reflexión y no reemplazan una terapia.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de las necesidades del self",
+  "articulos": [
+    "la-psicologia-del-self",
+    "heinz-kohut",
+    "ernest-wolf",
+    "narcisismo"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios toman ideas de la psicología del self para pensar qué necesitás de los otros y cómo te vinculás. No son una terapia ni la reemplazan. Si algo te angustia mucho, pará y buscá a un profesional.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Kohut propuso que el self se forma y se sostiene gracias a otros que cumplen funciones necesarias: reflejarnos con entusiasmo, ofrecernos a alguien a quien admirar, hacernos sentir parecidos. Los llamó selfobjetos. No los dejamos de necesitar al crecer: cambia la forma. Ernest Wolf sumó otros dos: alguien con quien oponernos sin perder el vínculo y la experiencia de poder influir en el otro.</p>
+        <p>Para el marco general, leé <a href="/recursos/la-psicologia-del-self/">la psicología del self después de Kohut</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Necesitar no es debilidad.</strong> Para Kohut, necesitamos a otros toda la vida.</li>
+        <li><strong>Sin culpables.</strong> Buscamos entender, no juzgar.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#mapa">Tu mapa de selfobjetos</a>
+      <a href="#brillo">El brillo en los ojos</a>
+      <a href="#herida">Lo que te hiere</a>
+      <a href="#ambiciones">Ambiciones e ideales</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="mapa" aria-labelledby="t-mapa">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-mapa">Tu mapa de selfobjetos</h2>
+      <p class="lab-estacion__bajada">Pensá en las personas, grupos o experiencias que cumplen hoy cada función para vos. Puede ser una persona, un grupo, un maestro, una obra.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Necesidades del self">
+          <label class="opcion"><input type="radio" name="ns-necesidad" value="espejo" checked><span>Espejamiento</span></label>
+          <label class="opcion"><input type="radio" name="ns-necesidad" value="idealizacion"><span>Idealización</span></label>
+          <label class="opcion"><input type="radio" name="ns-necesidad" value="gemelaridad"><span>Gemelaridad</span></label>
+          <label class="opcion"><input type="radio" name="ns-necesidad" value="adversario"><span>Adversario</span></label>
+          <label class="opcion"><input type="radio" name="ns-necesidad" value="eficacia"><span>Eficacia</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="espejo"><p>Que alguien te mire con alegría y refleje lo que sos y lo que hacés.</p></div>
+        <div class="lab-panel" data-lab-panel="idealizacion"><p>Tener a alguien a quien admirar, cuya calma o fuerza te sostiene.</p></div>
+        <div class="lab-panel" data-lab-panel="gemelaridad"><p>Sentirte parecido a otros, parte de un nosotros.</p></div>
+        <div class="lab-panel" data-lab-panel="adversario"><p>Poder discutir y oponerte sin perder el vínculo.</p></div>
+        <div class="lab-panel" data-lab-panel="eficacia"><p>Sentir que podés provocar una respuesta en el otro.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="mi-mapa-de-selfobjetos" data-lab-form-titulo="Mi mapa de selfobjetos" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="ms-espejo">Quién me refleja con alegría</label><textarea class="lab-texto" id="ms-espejo" rows="1"></textarea></div>
+          <div><label for="ms-idealizo">A quién admiro y me calma</label><textarea class="lab-texto" id="ms-idealizo" rows="1"></textarea></div>
+          <div><label for="ms-igual">Con quién me siento parecido</label><textarea class="lab-texto" id="ms-igual" rows="1"></textarea></div>
+          <div><label for="ms-discuto">Con quién puedo discutir sin perder el vínculo</label><textarea class="lab-texto" id="ms-discuto" rows="1"></textarea></div>
+          <div><label for="ms-falta">¿Qué función está menos cubierta hoy?</label><textarea class="lab-texto" id="ms-falta" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/ernest-wolf/">Ernest Wolf</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="brillo" aria-labelledby="t-brillo">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-brillo">El brillo en los ojos</h2>
+      <p class="lab-estacion__bajada">Kohut hablaba del brillo en los ojos de la madre que mira a su hijo. Pensá en un momento de tu infancia, o de tu vida, en que alguien te miró así.</p>
+      <form class="lab-tarjeta" data-lab-form="el-brillo" data-lab-form-titulo="El brillo en los ojos" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="br-quien">Alguien que me miró con alegría por lo que yo era o hacía</label><textarea class="lab-texto" id="br-quien" rows="2"></textarea></div>
+          <div><label for="br-que">¿Qué hacía yo en ese momento?</label><textarea class="lab-texto" id="br-que" rows="2"></textarea></div>
+          <div><label for="br-falto">¿Hubo cosas mías que nadie miró así?</label><textarea class="lab-texto" id="br-falto" rows="2"></textarea></div>
+          <div><label for="br-hoy">¿A quién podría mirar yo así hoy?</label><textarea class="lab-texto" id="br-hoy" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/heinz-kohut/">Heinz Kohut</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="herida" aria-labelledby="t-herida">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-herida">Lo que te hiere</h2>
+      <p class="lab-estacion__bajada">Cuando una necesidad del self no es respondida, aparece una herida narcisista: vergüenza, vacío, a veces ira. Kohut habló de ira narcisista: una reacción desmedida ante una ofensa que toca algo frágil.</p>
+      <form class="lab-tarjeta" data-lab-form="lo-que-me-hiere" data-lab-form-titulo="Lo que me hiere" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="lh-situacion">Una situación reciente que me dolió más de lo que parecía razonable</label><textarea class="lab-texto" id="lh-situacion" rows="2"></textarea></div>
+          <div><label for="lh-necesitaba">¿Qué necesitaba en ese momento? (ser visto, ser valorado, no quedar solo)</label><textarea class="lab-texto" id="lh-necesitaba" rows="2"></textarea></div>
+          <div><label for="lh-reaccion">¿Cómo reaccioné? (me retiré, me enojé, me avergoncé)</label><textarea class="lab-texto" id="lh-reaccion" rows="2"></textarea></div>
+          <div><label for="lh-cuidar">¿Qué me ayudaría a cuidar esa parte frágil?</label><textarea class="lab-texto" id="lh-cuidar" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/narcisismo/">el narcisismo</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="ambiciones" aria-labelledby="t-ambiciones">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-ambiciones">Ambiciones e ideales</h2>
+      <p class="lab-estacion__bajada">Kohut describió el self con dos polos: las ambiciones, que nacen del espejamiento, y los ideales, que nacen de la idealización. Entre ambos están los talentos.</p>
+      <form class="lab-tarjeta" data-lab-form="mis-ambiciones-e-ideales" data-lab-form-titulo="Ambiciones e ideales" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ai-ambicion">Mis ambiciones: lo que quiero lograr o mostrar</label><textarea class="lab-texto" id="ai-ambicion" rows="2"></textarea></div>
+          <div><label for="ai-ideales">Mis ideales: lo que valoro y me guía</label><textarea class="lab-texto" id="ai-ideales" rows="2"></textarea></div>
+          <div><label for="ai-talentos">Mis talentos: lo que me ayuda a ir de unas a otros</label><textarea class="lab-texto" id="ai-talentos" rows="2"></textarea></div>
+          <div><label for="ai-tension">¿Hay tensión entre mis ambiciones y mis ideales?</label><textarea class="lab-texto" id="ai-tension" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Una vida con sentido, para Kohut, une ambiciones, talentos e ideales.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="necesidades-self-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Pensar en lo que nos faltó puede despertar tristeza o enojo. Eso no significa culpar a nadie: es entender qué necesitás hoy. Si aparece mucha angustia o ideas de hacerte daño, buscá ayuda. Si estás en peligro, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre la psicología del self: el <a href="/laboratorio-de-la-empatia-y-la-respuesta-optima/">laboratorio de la empatía y la respuesta óptima</a>, el <a href="/laboratorio-de-la-intersubjetividad/">laboratorio de la intersubjetividad</a>, el <a href="/laboratorio-de-la-motivacion-y-el-vinculo-temprano/">laboratorio de la motivación y el vínculo temprano</a>. Para el verdadero y el falso self de Winnicott, mirá el <a href="/laboratorio-psicoanalisis-klein-winnicott/">laboratorio de Klein y Winnicott</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Kohut, H. (1977). <em>La restauración del sí-mismo</em>.</li>
+        <li>Kohut, H. (1984). <em>¿Cómo cura el análisis?</em></li>
+        <li>Wolf, E. (1988). <em>Treating the Self</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

@@ -75,6 +75,8 @@ En el consultorio, la empatía es a la vez herramienta y tema. Como herramienta,
 - **Una crítica real:** el psicólogo Paul Bloom, en *Against Empathy* (2016), argumenta que decidir según la empatía puede sesgar: sentimos más por una persona concreta que por muchas anónimas. No hace falta compartir todo su argumento para tomar la advertencia.
 - Más empatía no es siempre mejor. Para cuidar sin desgastarse, mirá también [cuidar a un familiar](/recursos/cuidar-a-un-familiar/) y los [límites sanos en los vínculos](/recursos/limites-sanos-en-los-vinculos/).
 
+Sobre la empatía como método clínico, leé [la psicología del self](/recursos/la-psicologia-del-self/) y [Michael Franz Basch](/recursos/michael-franz-basch/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la empatía?

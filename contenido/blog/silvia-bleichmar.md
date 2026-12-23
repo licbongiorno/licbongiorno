@@ -55,6 +55,8 @@ En la consulta, esta mirada me ayuda a escuchar el contexto sin perder a la pers
 
 Sobre otra autora que pensó la constitución del psiquismo desde Francia, leé [Piera Aulagnier](/recursos/piera-aulagnier/).
 
+Sobre el enfoque modular-transformacional, leé [Hugo Bleichmar](/recursos/hugo-bleichmar/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es el malestar sobrante?

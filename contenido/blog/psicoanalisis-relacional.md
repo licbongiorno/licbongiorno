@@ -70,6 +70,8 @@ Que el vínculo sea central no significa que todo esté permitido en una terapia
 
 Sobre el uso de la contratransferencia, leé [Paula Heimann](/recursos/paula-heimann/).
 
+Sobre la teoría intersubjetiva, leé [Robert Stolorow y George Atwood](/recursos/robert-stolorow-y-george-atwood/) y [Donna Orange](/recursos/donna-orange/).
+
 ## Para seguir
 
 Ver también [Winnicott](/recursos/donald-winnicott/), [Kohut](/recursos/heinz-kohut/), [yo-tú y yo-ello](/recursos/yo-tu-y-yo-ello/) y el [laboratorio de psicoanálisis de Klein y Winnicott](/laboratorio-psicoanalisis-klein-winnicott/). Los términos están en el [glosario de la psicología occidental](/glosario-de-la-psicologia-occidental/).

@@ -62,6 +62,8 @@ La empatía como forma de conocimiento atraviesa buena parte de la psicoterapia 
 
 La psicología del self es una teoría clínica: se apoya en observaciones de sesiones más que en estudios controlados. Sus críticos le objetan que subestima el papel de la agresión y del conflicto, y que la empatía sola no alcanza para todo. Tampoco hay que usar «narcisista» como un insulto: Kohut buscaba justamente lo contrario. Y la idea de que el análisis «cura» por empatía es una hipótesis, no un resultado probado. Su aporte más duradero es la pregunta que dejó abierta: qué necesita una persona para sentirse real y sostenida.
 
+Para sus continuadores y la teoría intersubjetiva, leé [la psicología del self después de Kohut](/recursos/la-psicologia-del-self/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la psicología del self?

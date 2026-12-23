@@ -63,6 +63,8 @@ Otto Kernberg también estudió la patología narcisista: ver [Otto Kernberg](/r
 
 Sobre la imagen ideal que los padres depositan en un hijo, leé [Serge Leclaire](/recursos/serge-leclaire/).
 
+Para la mirada de la psicología del self sobre el narcisismo, leé [la psicología del self después de Kohut](/recursos/la-psicologia-del-self/).
+
 ## Para seguir
 
 Este artículo es informativo y no reemplaza una evaluación profesional.

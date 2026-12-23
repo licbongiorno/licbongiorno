@@ -77,6 +77,8 @@ El apego es un marco de lectura, no un diagnóstico. En terapia sirve para pensa
 
 La teoría del apego es una de las más estudiadas de la psicología del desarrollo, pero tiene límites. La «situación extraña» se diseñó para bebés de una cultura y una época; los patrones de reacción varían entre culturas, y hay críticas a tomar un único modelo de cuidado como medida. El temperamento del bebé también influye, no solo el cuidador. Las categorías (seguro, ansioso, evitativo, desorganizado) simplifican algo que en adultos se mide mejor como dimensiones, y los autoinformes no siempre coinciden con las entrevistas. La estabilidad del estilo de apego entre la infancia y la adultez existe, pero es moderada: muchas cosas ocurren en el medio. Y las etiquetas de internet («soy evitativo») pueden ser una invitación a reflexionar o una excusa para dejar de hacerlo. Ver [apego ansioso y evitativo](/recursos/apego-ansioso-y-evitativo/).
 
+Sobre la investigación microanalítica madre-bebé, leé [Beatrice Beebe y Frank Lachmann](/recursos/beatrice-beebe-y-frank-lachmann/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es el apego en psicología?

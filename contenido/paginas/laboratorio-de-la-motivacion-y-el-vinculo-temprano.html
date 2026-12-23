@@ -1,0 +1,170 @@
+<!--{
+  "ruta": "/laboratorio-de-la-motivacion-y-el-vinculo-temprano/",
+  "titulo": "Laboratorio de la motivación y el vínculo temprano",
+  "descripcion": "Ejercicios de psicología del self: tus sistemas motivacionales, regulación y reparación en tus vínculos, la escisión vertical y el deseo frustrado.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Motivación y vínculo temprano",
+      "/laboratorio-de-la-motivacion-y-el-vinculo-temprano/"
+    ]
+  ],
+  "antetitulo": "Psicología del self",
+  "h1": "Laboratorio de la <em>motivación y el vínculo temprano</em>",
+  "bajada": "¿Qué nos mueve y cómo aprendimos a vincularnos? Estos ejercicios toman a Lichtenberg, Beebe, Lachmann, Goldberg y Hugo Bleichmar.",
+  "respuesta": "El laboratorio de la motivación y el vínculo temprano propone ejercicios inspirados en Joseph Lichtenberg, Beatrice Beebe, Frank Lachmann, Arnold Goldberg y Hugo Bleichmar: identificar qué sistema motivacional está en juego en un malestar, revisar la regulación, la ruptura y los momentos intensos de un vínculo, mirar una conducta que hacés como si fueras otro y pensar el deseo que hay detrás de un desánimo. Son herramientas de reflexión y no reemplazan una terapia.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de la motivación y el vínculo temprano",
+  "articulos": [
+    "la-psicologia-del-self",
+    "joseph-lichtenberg",
+    "beatrice-beebe-y-frank-lachmann",
+    "arnold-goldberg",
+    "hugo-bleichmar"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios toman ideas de la psicología del self para pensar qué necesitás de los otros y cómo te vinculás. No son una terapia ni la reemplazan. Si algo te angustia mucho, pará y buscá a un profesional.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Lichtenberg propuso que no nos mueve una sola pulsión, sino varios sistemas motivacionales. Beebe y Lachmann filmaron a madres y bebés y encontraron que los vínculos se tejen en ajustes de fracciones de segundo. Goldberg estudió las partes de nosotros que actúan como si fueran otro, y Hugo Bleichmar, los distintos caminos que llevan a la depresión. Para el apego, mirá el <a href="/laboratorio-del-desarrollo-y-el-apego/">laboratorio del desarrollo y el apego</a>.</p>
+        <p>Para el marco general, leé <a href="/recursos/la-psicologia-del-self/">la psicología del self después de Kohut</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Necesitar no es debilidad.</strong> Para Kohut, necesitamos a otros toda la vida.</li>
+        <li><strong>Sin culpables.</strong> Buscamos entender, no juzgar.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#sistemas">¿Qué me mueve ahora?</a>
+      <a href="#tres">Regulación, ruptura y momentos intensos</a>
+      <a href="#vertical">Como si fuera otro</a>
+      <a href="#deseo">El deseo detrás del desánimo</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="sistemas" aria-labelledby="t-sistemas">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-sistemas">¿Qué me mueve ahora?</h2>
+      <p class="lab-estacion__bajada">Lichtenberg describió varios sistemas motivacionales. Pensá en un malestar reciente y preguntate qué sistema estaba en primer plano.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Sistemas motivacionales">
+          <label class="opcion"><input type="radio" name="mv-sistema" value="regulacion" checked><span>Regulación fisiológica</span></label>
+          <label class="opcion"><input type="radio" name="mv-sistema" value="apego"><span>Apego y afiliación</span></label>
+          <label class="opcion"><input type="radio" name="mv-sistema" value="exploracion"><span>Exploración y afirmación</span></label>
+          <label class="opcion"><input type="radio" name="mv-sistema" value="aversivo"><span>Respuestas aversivas</span></label>
+          <label class="opcion"><input type="radio" name="mv-sistema" value="sensual"><span>Sensualidad y sexualidad</span></label>
+          <label class="opcion"><input type="radio" name="mv-sistema" value="cuidado"><span>Cuidado de otros</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="regulacion"><p>Comer, dormir, moverse, temperatura.</p></div>
+        <div class="lab-panel" data-lab-panel="apego"><p>Estar cerca de otros, pertenecer.</p></div>
+        <div class="lab-panel" data-lab-panel="exploracion"><p>Curiosidad, aprender, hacer, lograr.</p></div>
+        <div class="lab-panel" data-lab-panel="aversivo"><p>Enojo para defenderse, retirada para protegerse.</p></div>
+        <div class="lab-panel" data-lab-panel="sensual"><p>Placer del cuerpo, deseo.</p></div>
+        <div class="lab-panel" data-lab-panel="cuidado"><p>Proteger, criar, ayudar.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="mis-sistemas-motivacionales" data-lab-form-titulo="¿Qué me mueve?" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="sm-malestar">Un malestar reciente</label><textarea class="lab-texto" id="sm-malestar" rows="1"></textarea></div>
+          <div><label for="sm-cual">¿Qué sistema estaba en juego?</label><textarea class="lab-texto" id="sm-cual" rows="2"></textarea></div>
+          <div><label for="sm-necesitaba">¿Qué necesitaba ese sistema?</label><textarea class="lab-texto" id="sm-necesitaba" rows="2"></textarea></div>
+          <div><label for="sm-confundi">¿Lo confundí con otro? (comer por soledad, enojarme por cansancio)</label><textarea class="lab-texto" id="sm-confundi" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/joseph-lichtenberg/">Joseph Lichtenberg</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="tres" aria-labelledby="t-tres">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-tres">Regulación, ruptura y momentos intensos</h2>
+      <p class="lab-estacion__bajada">Beebe y Lachmann propusieron tres principios que organizan los vínculos: la regulación de todos los días, la ruptura y reparación, y los momentos de afecto intenso.</p>
+      <form class="lab-tarjeta" data-lab-form="mis-tres-principios" data-lab-form-titulo="Tres principios en un vínculo" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="tp-vinculo">Un vínculo importante</label><textarea class="lab-texto" id="tp-vinculo" rows="1"></textarea></div>
+          <div><label for="tp-regulacion">Cómo nos ajustamos día a día (saludos, miradas, tonos)</label><textarea class="lab-texto" id="tp-regulacion" rows="2"></textarea></div>
+          <div><label for="tp-ruptura">Cómo arreglamos los desencuentros</label><textarea class="lab-texto" id="tp-ruptura" rows="2"></textarea></div>
+          <div><label for="tp-intenso">Un momento intenso que marcó ese vínculo</label><textarea class="lab-texto" id="tp-intenso" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/beatrice-beebe-y-frank-lachmann/">Beebe y Lachmann</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="vertical" aria-labelledby="t-vertical">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-vertical">Como si fuera otro</h2>
+      <p class="lab-estacion__bajada">Goldberg estudió la escisión vertical: conductas que sabemos que hacemos, pero vivimos como ajenas («no era yo»). Elegí una de intensidad baja o media.</p>
+      <form class="lab-tarjeta" data-lab-form="como-si-fuera-otro" data-lab-form-titulo="Como si fuera otro" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="cf-conducta">Algo que hago y desapruebo (atracones, gastos, mensajes que no debería mandar)</label><textarea class="lab-texto" id="cf-conducta" rows="2"></textarea></div>
+          <div><label for="cf-antes">¿Qué pasa antes? ¿Cómo me siento?</label><textarea class="lab-texto" id="cf-antes" rows="2"></textarea></div>
+          <div><label for="cf-busca">¿Qué busca esa parte? (calma, vitalidad, sentirme vivo, alivio)</label><textarea class="lab-texto" id="cf-busca" rows="2"></textarea></div>
+          <div><label for="cf-dialogo">¿Qué le diría la parte que desaprueba, si la escuchara en lugar de condenarla?</label><textarea class="lab-texto" id="cf-dialogo" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Si esa conducta te pone en riesgo, buscá ayuda profesional. Más en <a href="/recursos/arnold-goldberg/">Arnold Goldberg</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="deseo" aria-labelledby="t-deseo">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-deseo">El deseo detrás del desánimo</h2>
+      <p class="lab-estacion__bajada">Hugo Bleichmar propuso que la depresión aparece cuando un deseo central se vive como irrealizable. Pensá en un momento de desánimo, sin forzarte si estás muy mal.</p>
+      <form class="lab-tarjeta" data-lab-form="el-deseo-detras" data-lab-form-titulo="El deseo detrás del desánimo" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="dd-momento">Un momento de desánimo</label><textarea class="lab-texto" id="dd-momento" rows="1"></textarea></div>
+          <div><label for="dd-deseo">¿Qué deseo estaba en juego? (ser reconocido, estar con alguien, sentirme seguro, lograr algo)</label><textarea class="lab-texto" id="dd-deseo" rows="2"></textarea></div>
+          <div><label for="dd-imposible">¿Por qué lo sentí imposible?</label><textarea class="lab-texto" id="dd-imposible" rows="2"></textarea></div>
+          <div><label for="dd-otro">¿Hay otro camino, aunque sea parcial, para ese deseo?</label><textarea class="lab-texto" id="dd-otro" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Si el desánimo dura semanas, mirá <a href="/recursos/depresion-senales-y-tratamiento/">la depresión: señales y tratamiento</a>. Más en <a href="/recursos/hugo-bleichmar/">Hugo Bleichmar</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="motivacion-vinculo-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Pensar en lo que nos faltó puede despertar tristeza o enojo. Eso no significa culpar a nadie: es entender qué necesitás hoy. Si aparece mucha angustia o ideas de hacerte daño, buscá ayuda. Si estás en peligro, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre la psicología del self: el <a href="/laboratorio-de-las-necesidades-del-self/">laboratorio de las necesidades del self</a>, el <a href="/laboratorio-de-la-empatia-y-la-respuesta-optima/">laboratorio de la empatía y la respuesta óptima</a>, el <a href="/laboratorio-de-la-intersubjetividad/">laboratorio de la intersubjetividad</a>. Para el verdadero y el falso self de Winnicott, mirá el <a href="/laboratorio-psicoanalisis-klein-winnicott/">laboratorio de Klein y Winnicott</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Lichtenberg, J. (1989). <em>Psychoanalysis and Motivation</em>.</li>
+        <li>Beebe, B. y Lachmann, F. (2002). <em>Infant Research and Adult Treatment</em>.</li>
+        <li>Bleichmar, H. (1997). <em>Avances en psicoterapia psicoanalítica</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

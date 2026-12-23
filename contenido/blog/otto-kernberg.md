@@ -53,6 +53,8 @@ Lo que quedó en pie es el interés por tratar con herramientas psicoanalíticas
 
 Lo que se discute es otra cosa. Las categorías diagnósticas actuales no coinciden con la noción de «organización», que es psicoanalítica y estructural, de modo que conviene no confundir ambos planos. Además, las teorías de Kernberg y las de Kohut sobre el narcisismo son distintas y, en muchos puntos, opuestas. Leer a Kernberg hoy implica saber en qué marco habla, no tomar sus conceptos como si fueran etiquetas de manual.
 
+Sobre la otra gran teoría del narcisismo, leé [la psicología del self después de Kohut](/recursos/la-psicologia-del-self/).
+
 ## Preguntas frecuentes
 
 ### ¿Quién es Otto Kernberg?

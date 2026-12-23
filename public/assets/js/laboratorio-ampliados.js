@@ -837,6 +837,34 @@
   { t: "Estos ejercicios sirven para acercarse a la propia psique, no para diagnosticarla.", r: "b", e: "Y si una imagen te angustia, el laboratorio sugiere dejarla y volver a la respiración. Este trabajo, en la terapia junguiana, se acompaña con tiempo." },
   ]);
 
+  LAB.quiz("necesidades-self-mitos", [
+  {"t": "Para Kohut, al crecer dejamos de necesitar a otros.", "r": "a", "e": "Necesitamos selfobjetos toda la vida; cambia la forma."},
+  {"t": "El espejamiento es que alguien refleje con alegría lo que somos.", "r": "b", "e": "Es una de las tres necesidades básicas del self."},
+  {"t": "Ernest Wolf sumó el selfobjeto adversario.", "r": "b", "e": "Alguien con quien oponernos sin perder el vínculo."},
+  {"t": "La ira narcisista es una reacción ante una herida al self.", "r": "b", "e": "Kohut la describió como respuesta a una ofensa que toca algo frágil."},
+  {"t": "La gemelaridad es tener a alguien a quien admirar.", "r": "a", "e": "Eso es la idealización; la gemelaridad es sentirse parecido."}
+  ]);
+  LAB.quiz("empatia-respuesta-optima-mitos", [
+  {"t": "Kohut definió la empatía como introspección vicaria.", "r": "b", "e": "Conocer la experiencia de otro desde adentro."},
+  {"t": "Empatizar con alguien es aprobar lo que hizo.", "r": "a", "e": "Es comprender, no justificar."},
+  {"t": "Bacal propuso la respuesta óptima en lugar de la frustración óptima.", "r": "b", "e": "Lo que ayuda es la respuesta que esa persona necesita."},
+  {"t": "Para Tolpin, en cada problema hay solo repetición del pasado.", "r": "a", "e": "También hay un borde que avanza: intentos de crecer."},
+  {"t": "Las fallas empáticas pueden repararse.", "r": "b", "e": "Reconocerlas y repararlas fortalece el vínculo."}
+  ]);
+  LAB.quiz("intersubjetividad-mitos", [
+  {"t": "Para Stolorow y Atwood, la experiencia se forma entre dos subjetividades.", "r": "b", "e": "Es la base de la teoría intersubjetiva."},
+  {"t": "Los principios organizadores son reglas conscientes que elegimos.", "r": "a", "e": "Son convicciones inconscientes formadas en la historia."},
+  {"t": "La acomodación patológica es adaptarse a otros a costa de uno mismo.", "r": "b", "e": "Bernard Brandchaft la describió."},
+  {"t": "Donna Orange propone escuchar siempre con sospecha.", "r": "a", "e": "Propone una hermenéutica de la confianza."},
+  {"t": "Faces in a Cloud leyó las teorías de grandes psicólogos a la luz de sus vidas.", "r": "b", "e": "Freud, Jung, Reich y Rank."}
+  ]);
+  LAB.quiz("motivacion-vinculo-mitos", [
+  {"t": "Lichtenberg propuso un único motor: la pulsión sexual.", "r": "a", "e": "Propuso varios sistemas motivacionales."},
+  {"t": "Beebe filmó interacciones madre-bebé y las analizó cuadro a cuadro.", "r": "b", "e": "Microanálisis de la interacción cara a cara."},
+  {"t": "La ruptura y reparación debilita los vínculos.", "r": "a", "e": "Bien reparada, fortalece la confianza."},
+  {"t": "En la escisión vertical la persona sabe lo que hace, pero lo vive como ajeno.", "r": "b", "e": "Arnold Goldberg la estudió."},
+  {"t": "Para Hugo Bleichmar, todas las depresiones tienen el mismo origen.", "r": "a", "e": "Distingue distintos caminos hacia la depresión."}
+  ]);
   LAB.quiz("fantasia-inconsciente-mitos", [
   {"t": "Susan Isaacs definió la fantasía inconsciente como expresión mental de las pulsiones.", "r": "b", "e": "En su trabajo presentado en las Controversias."},
   {"t": "La fantasía inconsciente es lo mismo que un ensueño consciente.", "r": "a", "e": "Es una actividad inconsciente que acompaña toda la vida psíquica."},

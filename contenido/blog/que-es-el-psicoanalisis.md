@@ -58,6 +58,8 @@ Para la corriente lacaniana y sus autores, leé [el psicoanálisis lacaniano des
 
 Para la tradición británica, leé [la escuela inglesa de psicoanálisis](/recursos/escuela-inglesa-de-psicoanalisis/).
 
+Para la psicología del self, leé [la psicología del self después de Kohut](/recursos/la-psicologia-del-self/).
+
 ## Preguntas frecuentes
 
 ### ¿Hace falta usar el diván para hacer psicoanálisis?
