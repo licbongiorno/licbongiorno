@@ -837,6 +837,34 @@
   { t: "Estos ejercicios sirven para acercarse a la propia psique, no para diagnosticarla.", r: "b", e: "Y si una imagen te angustia, el laboratorio sugiere dejarla y volver a la respiración. Este trabajo, en la terapia junguiana, se acompaña con tiempo." },
   ]);
 
+  LAB.quiz("campo-analitico-mitos", [
+  {"t": "Para Racker, lo que siente el analista puede ser información sobre el paciente.", "r": "b", "e": "Es la contratransferencia como instrumento."},
+  {"t": "En la identificación complementaria, el analista siente lo mismo que el paciente.", "r": "a", "e": "Eso es la concordante; la complementaria es con sus figuras internas."},
+  {"t": "Los Baranger pensaron la sesión como un campo creado por los dos.", "r": "b", "e": "El campo bipersonal (1961-1962)."},
+  {"t": "Un baluarte es un secreto que oculta solo el paciente.", "r": "a", "e": "Es una zona que ambos evitan sin saberlo."},
+  {"t": "Liberman describió estilos comunicativos como el narrativo y el lírico.", "r": "b", "e": "Seis estilos en total."}
+  ]);
+  LAB.quiz("culpa-migracion-mitos", [
+  {"t": "Grinberg distinguió la culpa persecutoria de la depresiva.", "r": "b", "e": "En Culpa y depresión (1963)."},
+  {"t": "La culpa persecutoria lleva a reparar el daño.", "r": "a", "e": "La que mueve a reparar es la depresiva."},
+  {"t": "La contraidentificación proyectiva es actuar lo que el otro proyecta en uno.", "r": "b", "e": "Grinberg la describió en 1956."},
+  {"t": "Para los Grinberg, migrar implica un único duelo.", "r": "a", "e": "Implica muchos duelos a la vez."},
+  {"t": "León Grinberg se exilió en Barcelona en 1976.", "r": "b", "e": "Durante la dictadura argentina."}
+  ]);
+  LAB.quiz("lo-vincular-mitos", [
+  {"t": "Puget y Berenstein estudiaron la pareja como un vínculo con estructura propia.", "r": "b", "e": "Psicoanálisis de la pareja matrimonial (1988)."},
+  {"t": "Lo ajeno del otro es lo que podemos controlar de él.", "r": "a", "e": "Es lo que no podemos representar ni controlar."},
+  {"t": "García Badaracco reunió a muchas familias en grandes grupos.", "r": "b", "e": "El psicoanálisis multifamiliar."},
+  {"t": "La virtualidad sana es exclusiva de las personas sin problemas graves.", "r": "a", "e": "Todas las personas la tienen, según García Badaracco."},
+  {"t": "Knobel describió el síndrome de la adolescencia normal.", "r": "b", "e": "Con Arminda Aberastury, en 1970."}
+  ]);
+  LAB.quiz("jugar-subjetividad-mitos", [
+  {"t": "Para Rodulfo, jugar es un pasatiempo sin importancia psíquica.", "r": "a", "e": "Es el trabajo de constitución subjetiva."},
+  {"t": "Janin critica el diagnóstico apresurado en niños.", "r": "b", "e": "Propone escuchar al niño en su contexto."},
+  {"t": "El TDAH no existe.", "r": "a", "e": "Es una condición del neurodesarrollo reconocida; el debate es sobre el sobrediagnóstico."},
+  {"t": "Para Hornstein, la autoestima depende también de los vínculos y de la época.", "r": "b", "e": "No es un rasgo fijo."},
+  {"t": "Maldavsky creó un método de análisis del discurso.", "r": "b", "e": "El algoritmo David Liberman."}
+  ]);
   LAB.quiz("reconocimiento-mutuo-mitos", [
   {"t": "Para Benjamin, necesitamos ser reconocidos por alguien a quien también reconocemos.", "r": "b", "e": "Es el reconocimiento mutuo."},
   {"t": "En la lógica del hacedor y el padecido hay lugar para los dos.", "r": "a", "e": "Solo hay lugar para uno: uno hace y el otro padece."},

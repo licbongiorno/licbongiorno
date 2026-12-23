@@ -58,6 +58,8 @@ Entre las críticas posibles se cuenta la de quienes sostienen que mezclar clín
 
 Esta es una historia de ideas y de instituciones, no una guía de tratamiento. Una psicoterapia que tenga en cuenta tu contexto no necesita que tu terapeuta comparta tu postura política, y tenés derecho a pedir un espacio donde no se te dirija hacia ninguna. Si estás atravesando un momento difícil, consultá con un profesional. Ante riesgo para vos o para otros, llamá al 911 o al Centro de Asistencia al Suicida: 135 (CABA y GBA) o 0800-345-1435 (todo el país).
 
+Sobre otro integrante de Plataforma, leé [Emilio Rodrigué](/recursos/emilio-rodrigue/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué fueron Plataforma y Documento?

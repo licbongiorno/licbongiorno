@@ -34,6 +34,8 @@ Una madre insiste en que su hija adolescente «es tímida» y «no sirve para ha
 
 - **Una obra difícil,** con conceptos propios. Su influencia es grande en la clínica de la psicosis y la adolescencia.
 
+Sobre su influencia en la Argentina, leé [Luis Hornstein](/recursos/luis-hornstein/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la violencia primaria?

@@ -51,6 +51,8 @@ En segundo lugar, queda su insistencia en que el trabajo psicológico no se agot
 
 En la consulta, su pensamiento me recuerda algo simple: antes de interpretar, conviene preguntarse qué sostiene la situación misma. Si te interesa cómo lo que se repite en un vínculo puede ser un fondo que nadie nombra, podés seguir con [los patrones que se repiten en los vínculos](/recursos/patrones-que-se-repiten-en-los-vinculos/).
 
+Para los demás autores de su generación, leé [la historia del psicoanálisis argentino](/recursos/historia-del-psicoanalisis-argentino/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es el encuadre en psicoterapia?

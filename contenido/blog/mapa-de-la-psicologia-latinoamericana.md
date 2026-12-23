@@ -96,6 +96,8 @@ Si hoy estás sufriendo, leer una tradición no reemplaza una consulta. Una psic
 
 Para las tradiciones de otras regiones, mirá el [mapa de la psicología india](/recursos/mapa-de-la-psicologia-india/), el [mapa de la psicología china](/recursos/mapa-de-la-psicologia-china/) y el [mapa de la psicología rusa](/recursos/mapa-de-la-psicologia-rusa/).
 
+Para el psicoanálisis en la Argentina, leé [la historia del psicoanálisis argentino](/recursos/historia-del-psicoanalisis-argentino/).
+
 ## Preguntas frecuentes
 
 ### ¿Existe una sola psicología latinoamericana?

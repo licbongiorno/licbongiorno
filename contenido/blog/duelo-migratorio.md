@@ -66,6 +66,8 @@ No todas las migraciones son iguales. Achotegui distinguió el duelo migratorio 
 
 El concepto de duelo migratorio es una construcción clínica útil; las investigaciones sobre salud mental de personas migrantes muestran resultados variados según el país, las condiciones de llegada, el apoyo social y la discriminación que enfrentan. Lo que sí se repite es que las condiciones del nuevo lugar (trabajo, vivienda, trato) pesan tanto como la historia personal, y que el aislamiento es un factor de riesgo. Si la tristeza se vuelve persistente, aparecen insomnio, desesperanza o pensamientos de no querer vivir, no es «solo duelo»: conviene consultar, y ante una urgencia, ver [Ayuda urgente](/ayuda-urgente/).
 
+Sobre el psicoanálisis de la migración y el exilio, leé [León Grinberg](/recursos/leon-grinberg/).
+
 ## Preguntas frecuentes
 
 ### ¿Es normal sentirse triste después de emigrar aunque haya sido mi decisión?

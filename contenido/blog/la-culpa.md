@@ -71,6 +71,8 @@ Con un enfoque integrativo, se empieza por separar lo que es **responsabilidad r
 
 Sobre por qué a veces mejorar da culpa, leé [Joan Riviere](/recursos/joan-riviere/).
 
+Sobre la culpa persecutoria y la depresiva, leé [León Grinberg](/recursos/leon-grinberg/).
+
 ## Preguntas frecuentes
 
 ### ¿Es normal sentir culpa por todo?

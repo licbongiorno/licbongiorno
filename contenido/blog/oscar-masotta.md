@@ -33,6 +33,8 @@ Si estudiaste psicología en una universidad pública argentina y te enseñaron 
 
 - **Una obra breve,** por su muerte temprana. Su influencia es más institucional y formativa que teórica.
 
+Para el psicoanálisis argentino anterior a Lacan, leé [la historia del psicoanálisis argentino](/recursos/historia-del-psicoanalisis-argentino/).
+
 ## Preguntas frecuentes
 
 ### ¿Quién introdujo a Lacan en la Argentina?

@@ -32,6 +32,8 @@ Hablás con un amigo que cuenta algo terrible con total tranquilidad, y sentís 
 
 - **Un riesgo.** Si todo lo que siente el analista se atribuye al paciente, se pierde de vista lo propio. Heimann pedía distinguir.
 
+Sobre quien estudió la contratransferencia en paralelo en Buenos Aires, leé [Heinrich Racker](/recursos/heinrich-racker/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la contratransferencia?

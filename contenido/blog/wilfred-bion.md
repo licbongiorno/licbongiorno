@@ -70,6 +70,8 @@ Para los demás poskleinianos, leé [la escuela inglesa de psicoanálisis](/recu
 
 Sobre un autor que desarrolló la ensoñación, leé [Thomas Ogden](/recursos/thomas-ogden/).
 
+Sobre su difusión en castellano, leé [León Grinberg](/recursos/leon-grinberg/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la función alfa según Bion?

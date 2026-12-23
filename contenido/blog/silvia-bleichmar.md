@@ -57,6 +57,8 @@ Sobre otra autora que pensó la constitución del psiquismo desde Francia, leé 
 
 Sobre el enfoque modular-transformacional, leé [Hugo Bleichmar](/recursos/hugo-bleichmar/).
 
+Sobre la clínica con niños en la Argentina, leé [Ricardo Rodulfo](/recursos/ricardo-rodulfo/) y [Beatriz Janin](/recursos/beatriz-janin/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es el malestar sobrante?

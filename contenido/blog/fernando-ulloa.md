@@ -53,6 +53,8 @@ También queda su apuesta por la ternura como algo serio. No es una consigna dec
 
 En la consulta, su obra me recuerda que preguntar por el contexto no es una evasión. Si un vínculo o un ambiente te lastima, hay recursos concretos: el [Laboratorio de violencia en el vínculo](/laboratorio-de-violencia-en-el-vinculo/) puede ser un primer paso, y la página de [ayuda urgente](/ayuda-urgente/) reúne teléfonos si estás en riesgo.
 
+Para el recorrido completo, leé [la historia del psicoanálisis argentino](/recursos/historia-del-psicoanalisis-argentino/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la cultura de la mortificación?

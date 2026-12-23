@@ -61,6 +61,8 @@ La idea de que el contexto forma parte de lo que alguien trae es hoy un lugar co
 
 *Maternidad y sexo* refleja el psicoanálisis de mediados del siglo XX. Algunas de sus hipótesis, como el origen psíquico de ciertas dificultades de fertilidad, no son hoy la explicación general: ante una esterilidad se estudian primero las causas médicas. Su valor está en la mirada, no en cada conclusión. Tampoco hay investigación que compare su enfoque con otros en resultados, y su compromiso político, que hizo a su obra más amplia, también generó discusiones dentro del psicoanálisis.
 
+Para el contexto de la APA y sus contemporáneos, leé [la historia del psicoanálisis argentino](/recursos/historia-del-psicoanalisis-argentino/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué escribió Marie Langer en Maternidad y sexo?

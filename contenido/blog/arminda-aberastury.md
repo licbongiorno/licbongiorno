@@ -62,6 +62,8 @@ Hay que leer a Aberastury en su contexto. El «síndrome de la adolescencia norm
 
 Sobre la tradición kleiniana británica, leé [la escuela inglesa de psicoanálisis](/recursos/escuela-inglesa-de-psicoanalisis/).
 
+Sobre su trabajo con la adolescencia, leé [Mauricio Knobel](/recursos/mauricio-knobel/).
+
 ## Preguntas frecuentes
 
 ### ¿Cuáles son los tres duelos de la adolescencia?

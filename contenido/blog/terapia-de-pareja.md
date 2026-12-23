@@ -51,6 +51,8 @@ Las primeras sesiones suelen servir para entender el motivo de consulta y la his
 
 Si en tu relación hay miedo, control, amenazas o golpes, la terapia de pareja no es el lugar para empezar: buscá primero ayuda específica. Y si sentís que la situación te desborda o aparecen pensamientos de hacerte daño, mirá [ayuda urgente](/ayuda-urgente/) o llamá al Centro de Asistencia al Suicida, 135 (CABA y GBA) o 0800-345-1435 (todo el país).
 
+Sobre el psicoanálisis de la pareja, leé [Puget y Berenstein](/recursos/janine-puget-e-isidoro-berenstein/).
+
 ## Preguntas frecuentes
 
 ### ¿Hace falta que vayan los dos?

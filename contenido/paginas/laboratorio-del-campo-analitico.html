@@ -1,0 +1,178 @@
+<!--{
+  "ruta": "/laboratorio-del-campo-analitico/",
+  "titulo": "Laboratorio del campo analítico: Racker, Baranger y Liberman",
+  "descripcion": "Ejercicios del psicoanálisis argentino: lo que otro te hace sentir, el campo que arman dos, los baluartes de un vínculo y tu estilo para hablar.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Campo analítico",
+      "/laboratorio-del-campo-analitico/"
+    ]
+  ],
+  "antetitulo": "Psicoanálisis argentino",
+  "h1": "Laboratorio del <em>campo analítico</em>",
+  "bajada": "Lo que pasa entre dos personas es más que la suma de las dos. Estos ejercicios toman a Heinrich Racker, Willy y Madeleine Baranger y David Liberman.",
+  "respuesta": "El laboratorio del campo analítico propone ejercicios inspirados en Heinrich Racker, Willy y Madeleine Baranger y David Liberman: registrar lo que alguien te hace sentir y si te identificás con él o con sus figuras internas, mirar el campo que arman dos personas, detectar el baluarte de un vínculo y reconocer tu estilo al hablar. Son herramientas de reflexión y no reemplazan una terapia.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio del campo analítico",
+  "articulos": [
+    "historia-del-psicoanalisis-argentino",
+    "heinrich-racker",
+    "willy-y-madeleine-baranger",
+    "david-liberman"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios toman ideas del psicoanálisis argentino para pensar tus vínculos, tu historia y tu forma de hablar. No son una terapia ni la reemplazan.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>En Buenos Aires, en los años cincuenta y sesenta, un grupo de psicoanalistas pensó la sesión de una forma nueva. Heinrich Racker estudió lo que el analista siente frente al paciente; Willy y Madeleine Baranger propusieron que la sesión es un campo que crean los dos; David Liberman miró los estilos con que hablamos. Sus ideas sirven también para pensar cualquier vínculo cercano.</p>
+        <p>Para el marco general, leé <a href="/recursos/historia-del-psicoanalisis-argentino/">la historia del psicoanálisis argentino</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con calma.</strong> Elegí temas que puedas mirar sin desbordarte.</li>
+        <li><strong>Con curiosidad.</strong> Mirá antes de juzgar.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#contra">Lo que el otro te hace sentir</a>
+      <a href="#campo">El campo que arman dos</a>
+      <a href="#baluarte">El baluarte</a>
+      <a href="#estilo">Tu estilo al hablar</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="contra" aria-labelledby="t-contra">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-contra">Lo que el otro te hace sentir</h2>
+      <p class="lab-estacion__bajada">Racker distinguió dos formas de identificarse con alguien que te habla. Pensá en una conversación reciente que te dejó una sensación fuerte.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Tipos de identificación">
+          <label class="opcion"><input type="radio" name="ca-ident" value="concordante" checked><span>Concordante</span></label>
+          <label class="opcion"><input type="radio" name="ca-ident" value="complementaria"><span>Complementaria</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="concordante"><p>Siento lo mismo que el otro: su tristeza, su miedo, su enojo.</p></div>
+        <div class="lab-panel" data-lab-panel="complementaria"><p>Siento lo que sentirían sus figuras internas: el padre exigente, la madre que se cansa.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="lo-que-me-hace-sentir" data-lab-form-titulo="Lo que el otro me hace sentir" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="lh-quien">Con quién hablaba y de qué</label><textarea class="lab-texto" id="lh-quien" rows="1"></textarea></div>
+          <div><label for="lh-senti">Qué sentí mientras hablaba</label><textarea class="lab-texto" id="lh-senti" rows="2"></textarea></div>
+          <div><label for="lh-tipo">¿Era lo que sentía él (concordante) o lo que sentirían otros con él (complementaria)?</label><textarea class="lab-texto" id="lh-tipo" rows="2"></textarea></div>
+          <div><label for="lh-mio">¿Qué parte de eso es mía, de mi historia?</label><textarea class="lab-texto" id="lh-mio" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/heinrich-racker/">Heinrich Racker</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="campo" aria-labelledby="t-campo">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-campo">El campo que arman dos</h2>
+      <p class="lab-estacion__bajada">Los Baranger pensaron que, entre dos personas, se arma un campo con una fantasía compartida: una escena que ninguno eligió, pero que los dos sostienen.</p>
+      <form class="lab-tarjeta" data-lab-form="el-campo-de-un-vinculo" data-lab-form-titulo="El campo de un vínculo" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="cv-vinculo">Un vínculo importante</label><textarea class="lab-texto" id="cv-vinculo" rows="1"></textarea></div>
+          <div><label for="cv-escena">Si ese vínculo fuera una escena o una película, ¿cuál sería? (el rescatador y la víctima, dos soldados, padre e hijo…)</label><textarea class="lab-texto" id="cv-escena" rows="2"></textarea></div>
+          <div><label for="cv-yo">¿Qué papel me toca?</label><textarea class="lab-texto" id="cv-yo" rows="1"></textarea></div>
+          <div><label for="cv-otro">¿Y al otro?</label><textarea class="lab-texto" id="cv-otro" rows="1"></textarea></div>
+          <div><label for="cv-fuera">¿Qué pasaría si uno de los dos saliera del guion?</label><textarea class="lab-texto" id="cv-fuera" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/willy-y-madeleine-baranger/">Willy y Madeleine Baranger</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="baluarte" aria-labelledby="t-baluarte">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-baluarte">El baluarte</h2>
+      <p class="lab-estacion__bajada">Un baluarte es una zona que los dos evitan sin decirlo. No es un secreto de uno: es un acuerdo silencioso de ambos.</p>
+      <form class="lab-tarjeta" data-lab-form="el-baluarte" data-lab-form-titulo="El baluarte" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="bl-vinculo">El vínculo</label><textarea class="lab-texto" id="bl-vinculo" rows="1"></textarea></div>
+          <div><label for="bl-tema">Un tema que nunca aparece entre nosotros</label><textarea class="lab-texto" id="bl-tema" rows="2"></textarea></div>
+          <div><label for="bl-protege">¿Qué protege ese silencio?</label><textarea class="lab-texto" id="bl-protege" rows="2"></textarea></div>
+          <div><label for="bl-costo">¿Qué cuesta mantenerlo?</label><textarea class="lab-texto" id="bl-costo" rows="2"></textarea></div>
+          <div><label for="bl-paso">Un primer paso pequeño para nombrarlo, si es seguro</label><textarea class="lab-texto" id="bl-paso" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Si en ese vínculo hay violencia o miedo, priorizá tu seguridad antes que abrir el tema.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="estilo" aria-labelledby="t-estilo">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-estilo">Tu estilo al hablar</h2>
+      <p class="lab-estacion__bajada">Liberman describió estilos comunicativos. Nadie tiene uno solo, pero suele haber uno que predomina, sobre todo cuando algo nos preocupa.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Estilos comunicativos">
+          <label class="opcion"><input type="radio" name="ca-estilo" value="narrativo" checked><span>Narrativo</span></label>
+          <label class="opcion"><input type="radio" name="ca-estilo" value="lirico"><span>Lírico</span></label>
+          <label class="opcion"><input type="radio" name="ca-estilo" value="epico"><span>Épico</span></label>
+          <label class="opcion"><input type="radio" name="ca-estilo" value="reflexivo"><span>Reflexivo</span></label>
+          <label class="opcion"><input type="radio" name="ca-estilo" value="dramatico"><span>Dramático</span></label>
+          <label class="opcion"><input type="radio" name="ca-estilo" value="suspenso"><span>De suspenso</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="narrativo"><p>Cuento hechos en orden, con detalle.</p></div>
+        <div class="lab-panel" data-lab-panel="lirico"><p>Hablo desde lo que siento, con imágenes y emoción.</p></div>
+        <div class="lab-panel" data-lab-panel="epico"><p>Hablo de lo que voy a hacer, de acciones y metas.</p></div>
+        <div class="lab-panel" data-lab-panel="reflexivo"><p>Analizo, explico, busco causas.</p></div>
+        <div class="lab-panel" data-lab-panel="dramatico"><p>Busco impactar, provocar una reacción en el otro.</p></div>
+        <div class="lab-panel" data-lab-panel="suspenso"><p>Anticipo peligros, dejo cosas abiertas, hago esperar.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="mi-estilo-al-hablar" data-lab-form-titulo="Mi estilo al hablar" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="me-predomina">El estilo que más uso cuando cuento un problema</label><textarea class="lab-texto" id="me-predomina" rows="1"></textarea></div>
+          <div><label for="me-evita">¿Qué me permite ese estilo? ¿Qué me evita?</label><textarea class="lab-texto" id="me-evita" rows="2"></textarea></div>
+          <div><label for="me-otro">Contá el mismo problema en otro estilo. ¿Qué cambia?</label><textarea class="lab-texto" id="me-otro" rows="4"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/david-liberman/">David Liberman</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="campo-analitico-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Pensar la culpa, las pérdidas o la familia puede remover emociones intensas. Si algo te desborda, consultá a un profesional. Si estás en peligro o hay violencia, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre el psicoanálisis argentino: el <a href="/laboratorio-de-la-culpa-y-la-migracion/">laboratorio de la culpa y la migración</a>, el <a href="/laboratorio-de-lo-vincular/">laboratorio de lo vincular</a>, el <a href="/laboratorio-del-jugar-y-la-subjetividad/">laboratorio del jugar y la subjetividad</a>. Para la tarea y los roles en el grupo, de Pichon-Rivière, mirá el <a href="/laboratorio-grupo-operativo/">laboratorio del grupo operativo</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Racker, H. (1960). <em>Estudios sobre técnica psicoanalítica</em>.</li>
+        <li>Baranger, M. y Baranger, W. (1961-1962). La situación analítica como campo dinámico.</li>
+        <li>Liberman, D. (1962). <em>La comunicación en terapéutica psicoanalítica</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

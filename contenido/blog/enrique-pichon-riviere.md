@@ -47,6 +47,8 @@ En la consulta, su mirada me ayuda a no perder de vista que cada persona trae ta
 
 Sobre quien introdujo a Lacan en la Argentina, leé [Oscar Masotta](/recursos/oscar-masotta/).
 
+Para el contexto de la APA y sus contemporáneos, leé [la historia del psicoanálisis argentino](/recursos/historia-del-psicoanalisis-argentino/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es un grupo operativo?
