@@ -1,0 +1,157 @@
+<!--{
+  "ruta": "/laboratorio-de-la-atencion-en-juego/",
+  "titulo": "Laboratorio de la atención en juego: Nideffer y Gallwey",
+  "descripcion": "Ejercicios de psicología del deporte: tus estilos atencionales, callar la voz crítica, una rutina previa y una visualización.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Atención en juego",
+      "/laboratorio-de-la-atencion-en-juego/"
+    ]
+  ],
+  "antetitulo": "Psicología del deporte",
+  "h1": "Laboratorio de <em>la atención en juego</em>",
+  "bajada": "¿Dónde ponés la mente cuando jugás? Estos ejercicios toman a Robert Nideffer, Timothy Gallwey y Terry Orlick.",
+  "respuesta": "El laboratorio de la atención en juego propone ejercicios inspirados en Robert Nideffer, Timothy Gallwey y Terry Orlick: reconocer tus estilos atencionales, callar la voz crítica, armar una rutina previa y practicar una visualización. Sirve para el deporte y para otras situaciones de presión.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de la atención en juego",
+  "articulos": [
+    "autores-de-la-psicologia-del-deporte",
+    "robert-nideffer-y-la-atencion",
+    "timothy-gallwey-el-juego-interior",
+    "terry-orlick"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios se inspiran en la psicología del deporte. Sirven para quien compite, para quien hace deporte por placer y también para otras situaciones de presión, como exámenes o presentaciones.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Robert Nideffer describió cuatro estilos de atención. Timothy Gallwey propuso callar la voz que critica. Terry Orlick encontró que los mejores atletas tenían rutinas y visualizaciones.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-del-deporte/">los autores de la psicología del deporte</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con una situación concreta.</strong> Un partido, una carrera, un examen.</li>
+        <li><strong>A tu ritmo.</strong> Podés saltear lo que no quieras hacer.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#estilos">Tus estilos atencionales</a>
+      <a href="#voz">Callar la voz crítica</a>
+      <a href="#rutina">Una rutina previa</a>
+      <a href="#visualizar">Una visualización</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="estilos" aria-labelledby="t-estilos">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-estilos">Tus estilos atencionales</h2>
+      <p class="lab-estacion__bajada">Nideffer propuso cuatro estilos. En distintos momentos hace falta uno u otro.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Estilos atencionales">
+          <label class="opcion"><input type="radio" name="dp-atencion" value="ae" checked><span>Amplia externa</span></label>
+          <label class="opcion"><input type="radio" name="dp-atencion" value="ai"><span>Amplia interna</span></label>
+          <label class="opcion"><input type="radio" name="dp-atencion" value="ei"><span>Estrecha interna</span></label>
+          <label class="opcion"><input type="radio" name="dp-atencion" value="ee"><span>Estrecha externa</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="ae"><p>Leer el juego.</p></div>
+        <div class="lab-panel" data-lab-panel="ai"><p>Planificar.</p></div>
+        <div class="lab-panel" data-lab-panel="ei"><p>Ensayar, sentir.</p></div>
+        <div class="lab-panel" data-lab-panel="ee"><p>Ejecutar: la pelota, el blanco.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="estilos" data-lab-form-titulo="Estilos" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="st-fuerte">El que me sale mejor</label><textarea class="lab-texto" id="st-fuerte" rows="1"></textarea></div>
+          <div><label for="st-cuesta">El que me cuesta</label><textarea class="lab-texto" id="st-cuesta" rows="1"></textarea></div>
+          <div><label for="st-cuando">Cuándo me quedo trabado en uno</label><textarea class="lab-texto" id="st-cuando" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/robert-nideffer-y-la-atencion/">Robert Nideffer</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="voz" aria-labelledby="t-voz">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-voz">Callar la voz crítica</h2>
+      <p class="lab-estacion__bajada">Gallwey distinguió la voz que critica del cuerpo que sabe.</p>
+      <form class="lab-tarjeta" data-lab-form="voz" data-lab-form-titulo="Voz" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="vz-dice">Lo que me dice mi Yo 1 cuando fallo</label><textarea class="lab-texto" id="vz-dice" rows="1"></textarea></div>
+          <div><label for="vz-foco">Algo concreto en lo que podría poner la atención en su lugar (una sensación, un sonido)</label><textarea class="lab-texto" id="vz-foco" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/timothy-gallwey-el-juego-interior/">Timothy Gallwey</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="rutina" aria-labelledby="t-rutina">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-rutina">Una rutina previa</h2>
+      <p class="lab-estacion__bajada">Muchos deportistas usan una rutina antes de ejecutar.</p>
+      <form class="lab-tarjeta" data-lab-form="rutina" data-lab-form-titulo="Rutina" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ru-pasos">Tres pasos breves antes de un saque, un tiro o una presentación</label><textarea class="lab-texto" id="ru-pasos" rows="2"></textarea></div>
+          <div><label for="ru-palabra">Una palabra clave para enfocarme</label><textarea class="lab-texto" id="ru-palabra" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">La rutina ayuda a volver al presente.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="visualizar" aria-labelledby="t-visualizar">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-visualizar">Una visualización</h2>
+      <p class="lab-estacion__bajada">Orlick encontró que los mejores atletas ensayaban mentalmente.</p>
+      <form class="lab-tarjeta" data-lab-form="visualizar" data-lab-form-titulo="Visualizar" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="vi-escena">Imaginá la situación con todos los sentidos: qué ves, oís y sentís</label><textarea class="lab-texto" id="vi-escena" rows="2"></textarea></div>
+          <div><label for="vi-obstaculo">Imaginá también un obstáculo y cómo lo resolvés</label><textarea class="lab-texto" id="vi-obstaculo" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/terry-orlick/">Terry Orlick</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="atencion-juego-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si la presión, una lesión o la relación con la comida y el cuerpo te hacen sufrir, consultá con un profesional. Si estás en riesgo, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre psicología del deporte: el <a href="/laboratorio-de-la-zona-optima/">laboratorio de la zona óptima</a>, el <a href="/laboratorio-del-equipo-y-la-motivacion/">laboratorio del equipo y la motivación</a>. También está el <a href="/laboratorio-de-aprendizaje-y-habito/">laboratorio de aprendizaje y hábito</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Gallwey, W. T. (1974). <em>The Inner Game of Tennis</em>.</li>
+        <li>Orlick, T. (2016). <em>In Pursuit of Excellence</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

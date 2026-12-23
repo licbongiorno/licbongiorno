@@ -48,6 +48,8 @@ Una madre quiere que su hijo lea. Si le paga por libro, puede lograr que lea en 
 - **No todo premio daña.** Los premios inesperados o que informan sobre la competencia no siempre bajan la motivación intrínseca; el efecto depende de cómo se viven.
 - **Autonomía no es individualismo.** Los autores insisten en esto, aunque en algunas culturas el término se malinterpreta.
 
+Sobre la motivación en el deporte, leé [Joan Duda](/recursos/joan-duda-y-el-clima-motivacional/).
+
 ## Preguntas frecuentes
 
 ### ¿Cuáles son las tres necesidades psicológicas básicas?

@@ -67,6 +67,8 @@ Las técnicas tienen efectos reales pero moderados, y gran parte de los estudios
 
 Si sentís que la presión del deporte te está desbordando, si dejaste de disfrutar o tenés pensamientos de hacerte daño, hablalo con un profesional y con alguien de confianza. Ante riesgo para vos o para otros, llamá al 911 o al Centro de Asistencia al Suicida: 135 (CABA y GBA) o 0800-345-1435 (todo el país). Más en [prevención del suicidio](/recursos/prevencion-del-suicidio/).
 
+Para los autores de este campo, de Triplett a Beilock, leé [los autores de la psicología del deporte](/recursos/autores-de-la-psicologia-del-deporte/).
+
 ## Para seguir
 
 Para ubicar estas ideas en la psicología de las fortalezas, mirá el [mapa de la psicología positiva](/recursos/mapa-de-la-psicologia-positiva/). Y si querés explorar tu relación con los nervios, pasá por el [laboratorio de ansiedad](/laboratorio-de-ansiedad/) o el [laboratorio de burnout](/laboratorio-de-burnout/). Los términos técnicos están en el [glosario de psicoterapia](/glosario-clinico/).

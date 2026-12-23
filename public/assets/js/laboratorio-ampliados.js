@@ -837,6 +837,27 @@
   { t: "Estos ejercicios sirven para acercarse a la propia psique, no para diagnosticarla.", r: "b", e: "Y si una imagen te angustia, el laboratorio sugiere dejarla y volver a la respiración. Este trabajo, en la terapia junguiana, se acompaña con tiempo." },
   ]);
 
+  LAB.quiz("zona-optima-mitos", [
+  {"t": "Según Yerkes-Dodson, el rendimiento mejora con la activación hasta un punto.", "r": "b", "e": "Después empeora: la U invertida."},
+  {"t": "Todos los deportistas rinden mejor totalmente relajados.", "r": "a", "e": "Cada uno tiene su zona, según Hanin."},
+  {"t": "Pensar en movimientos automatizados puede hacer fallar a un experto.", "r": "b", "e": "La parálisis por análisis."},
+  {"t": "Escribir las preocupaciones antes de un examen siempre empeora el rendimiento.", "r": "a", "e": "Beilock encontró que puede ayudar."},
+  {"t": "El estudio original de Yerkes y Dodson se hizo con ratones.", "r": "b", "e": "En 1908."}
+  ]);
+  LAB.quiz("atencion-juego-mitos", [
+  {"t": "Nideffer describió la atención en dos ejes: amplitud y dirección.", "r": "b", "e": "Cuatro estilos atencionales."},
+  {"t": "Criticarse con dureza durante el juego mejora el rendimiento.", "r": "a", "e": "Gallwey propuso callar al Yo 1."},
+  {"t": "Las rutinas previas ayudan a volver al presente.", "r": "b", "e": "Las usan muchos deportistas."},
+  {"t": "La visualización reemplaza al entrenamiento físico.", "r": "a", "e": "Lo complementa."},
+  {"t": "Orlick estudió a atletas olímpicos para conocer sus estrategias mentales.", "r": "b", "e": "La rueda de la excelencia."}
+  ]);
+  LAB.quiz("equipo-motivacion-mitos", [
+  {"t": "Un clima centrado en mejorar se asocia con más disfrute y menos abandono.", "r": "b", "e": "Según Duda."},
+  {"t": "La cohesión social y la de tarea son lo mismo.", "r": "a", "e": "Carron las distinguió."},
+  {"t": "Triplett encontró que los ciclistas eran más rápidos compitiendo contra otros.", "r": "b", "e": "En 1898."},
+  {"t": "El ejercicio reemplaza siempre cualquier tratamiento para la depresión.", "r": "a", "e": "Ayuda, pero no siempre alcanza solo."},
+  {"t": "Para la salud mental, la regularidad importa más que la intensidad.", "r": "b", "e": "Algo es mejor que nada."}
+  ]);
   LAB.quiz("aceleradores-frenos-mitos", [
   {"t": "El deseo depende de un acelerador y de un freno.", "r": "b", "e": "El modelo de control dual."},
   {"t": "Si no aparece el deseo antes de empezar, hay un problema.", "r": "a", "e": "El deseo responsivo es normal."},

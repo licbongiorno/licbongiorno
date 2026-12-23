@@ -1,0 +1,155 @@
+<!--{
+  "ruta": "/laboratorio-del-equipo-y-la-motivacion/",
+  "titulo": "Laboratorio del equipo y la motivación: Duda y Carron",
+  "descripcion": "Ejercicios de psicología del deporte: tarea o ego, el clima de tu equipo, cohesión social y de tarea, y empezar a moverte.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Equipo y motivación",
+      "/laboratorio-del-equipo-y-la-motivacion/"
+    ]
+  ],
+  "antetitulo": "Psicología del deporte",
+  "h1": "Laboratorio <em>del equipo y la motivación</em>",
+  "bajada": "¿Qué te mueve a jugar y cómo está tu equipo? Estos ejercicios toman a Joan Duda, Albert Carron, Norman Triplett y la evidencia sobre ejercicio.",
+  "respuesta": "El laboratorio del equipo y la motivación propone ejercicios inspirados en Joan Duda, Albert Carron, Norman Triplett y la evidencia sobre ejercicio y salud mental: distinguir orientación a la tarea y al ego, mirar el clima del equipo, revisar la cohesión y planificar cómo empezar a moverte.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio del equipo y la motivación",
+  "articulos": [
+    "autores-de-la-psicologia-del-deporte",
+    "joan-duda-y-el-clima-motivacional",
+    "albert-carron-y-la-cohesion",
+    "el-ejercicio-y-la-salud-mental"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios se inspiran en la psicología del deporte. Sirven para quien compite, para quien hace deporte por placer y también para otras situaciones de presión, como exámenes o presentaciones.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Joan Duda mostró que el clima que crea un entrenador cambia la motivación. Albert Carron distinguió la cohesión social de la de tarea. Norman Triplett notó que competir con otros cambia el rendimiento. Y la evidencia dice que moverse ayuda a la salud mental.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-del-deporte/">los autores de la psicología del deporte</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con una situación concreta.</strong> Un partido, una carrera, un examen.</li>
+        <li><strong>A tu ritmo.</strong> Podés saltear lo que no quieras hacer.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#orientacion">Tarea o ego</a>
+      <a href="#clima">El clima de tu equipo</a>
+      <a href="#cohesion">Cohesión social y de tarea</a>
+      <a href="#moverse">Empezar a moverte</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="orientacion" aria-labelledby="t-orientacion">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-orientacion">Tarea o ego</h2>
+      <p class="lab-estacion__bajada">Duda estudió dos maneras de sentirse competente.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Orientación de logro">
+          <label class="opcion"><input type="radio" name="dp-orient" value="tarea" checked><span>Tarea</span></label>
+          <label class="opcion"><input type="radio" name="dp-orient" value="ego"><span>Ego</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="tarea"><p>Me siento bien cuando mejoro.</p></div>
+        <div class="lab-panel" data-lab-panel="ego"><p>Me siento bien cuando le gano a otro.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="orientacion" data-lab-form-titulo="Orientación" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="or-mia">Cuál predomina en mí</label><textarea class="lab-texto" id="or-mia" rows="1"></textarea></div>
+          <div><label for="or-efecto">Cómo me afecta cuando pierdo</label><textarea class="lab-texto" id="or-efecto" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/joan-duda-y-el-clima-motivacional/">Joan Duda</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="clima" aria-labelledby="t-clima">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-clima">El clima de tu equipo</h2>
+      <p class="lab-estacion__bajada">Lo que se celebra en un grupo crea su clima.</p>
+      <form class="lab-tarjeta" data-lab-form="clima" data-lab-form-titulo="Clima" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="cl-celebra">Qué se celebra en mi equipo o grupo</label><textarea class="lab-texto" id="cl-celebra" rows="1"></textarea></div>
+          <div><label for="cl-castiga">Qué se castiga o se ignora</label><textarea class="lab-texto" id="cl-castiga" rows="1"></textarea></div>
+          <div><label for="cl-cambio">Un cambio que propondría</label><textarea class="lab-texto" id="cl-cambio" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Si sos madre, padre o entrenador: ¿qué preguntás después del partido?</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="cohesion" aria-labelledby="t-cohesion">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-cohesion">Cohesión social y de tarea</h2>
+      <p class="lab-estacion__bajada">Carron distinguió estar unidos como grupo y estar unidos para un objetivo.</p>
+      <form class="lab-tarjeta" data-lab-form="cohesion" data-lab-form-titulo="Cohesión" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="co-social">Cómo es la unión afectiva del grupo</label><textarea class="lab-texto" id="co-social" rows="1"></textarea></div>
+          <div><label for="co-tarea">Cómo es la unión para lograr objetivos</label><textarea class="lab-texto" id="co-tarea" rows="1"></textarea></div>
+          <div><label for="co-falta">Qué falta</label><textarea class="lab-texto" id="co-falta" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/albert-carron-y-la-cohesion/">Albert Carron</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="moverse" aria-labelledby="t-moverse">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-moverse">Empezar a moverte</h2>
+      <p class="lab-estacion__bajada">La evidencia dice que la regularidad importa más que la intensidad.</p>
+      <form class="lab-tarjeta" data-lab-form="moverse" data-lab-form-titulo="Moverse" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="mv-que">Una actividad que me gusta o me gustaría probar</label><textarea class="lab-texto" id="mv-que" rows="1"></textarea></div>
+          <div><label for="mv-cuando">Cuándo y con quién</label><textarea class="lab-texto" id="mv-cuando" rows="1"></textarea></div>
+          <div><label for="mv-minimo">La versión mínima para los días difíciles (diez minutos)</label><textarea class="lab-texto" id="mv-minimo" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/el-ejercicio-y-la-salud-mental/">el ejercicio y la salud mental</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="equipo-motivacion-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si la presión, una lesión o la relación con la comida y el cuerpo te hacen sufrir, consultá con un profesional. Si estás en riesgo, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre psicología del deporte: el <a href="/laboratorio-de-la-zona-optima/">laboratorio de la zona óptima</a>, el <a href="/laboratorio-de-la-atencion-en-juego/">laboratorio de la atención en juego</a>. También está el <a href="/laboratorio-de-aprendizaje-y-habito/">laboratorio de aprendizaje y hábito</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Duda, J. L. y Nicholls, J. G. (1992). Dimensions of achievement motivation.</li>
+        <li>Carron, A. V. y colegas (2002). Cohesion and performance in sport.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

@@ -63,6 +63,8 @@ La autoeficacia tiene mucha investigación, con numerosos metaanálisis que la v
 
 Sobre otros modelos del cambio de conductas de salud, leé [las etapas del cambio](/recursos/prochaska-y-diclemente-las-etapas-del-cambio/) y [la entrevista motivacional](/recursos/miller-y-rollnick-la-entrevista-motivacional/).
 
+Sobre la autoeficacia en el deporte, leé [los autores de la psicología del deporte](/recursos/autores-de-la-psicologia-del-deporte/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la autoeficacia según Bandura?

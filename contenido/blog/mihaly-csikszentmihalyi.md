@@ -71,6 +71,8 @@ El flujo se estudió sobre todo con autorreportes y cuestionarios, como la Escal
 
 Para ubicar a Csikszentmihalyi entre los demás autores de la psicología positiva, leé [las corrientes de la psicología positiva](/recursos/corrientes-de-la-psicologia-positiva/).
 
+Sobre el flujo en el deporte y otros autores, leé [los autores de la psicología del deporte](/recursos/autores-de-la-psicologia-del-deporte/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es el flujo según Csikszentmihalyi?

@@ -1,0 +1,156 @@
+<!--{
+  "ruta": "/laboratorio-de-la-zona-optima/",
+  "titulo": "Laboratorio de la zona óptima: Hanin y Beilock",
+  "descripcion": "Ejercicios de psicología del deporte: tu mejor y peor actuación, tu zona de emociones, nervios como energía y escribir antes de competir.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Zona óptima",
+      "/laboratorio-de-la-zona-optima/"
+    ]
+  ],
+  "antetitulo": "Psicología del deporte",
+  "h1": "Laboratorio de <em>la zona óptima</em>",
+  "bajada": "¿Cuánta activación te sirve? Estos ejercicios toman la ley de Yerkes-Dodson, a Yuri Hanin y a Sian Beilock.",
+  "respuesta": "El laboratorio de la zona óptima propone ejercicios inspirados en la ley de Yerkes-Dodson, Yuri Hanin y Sian Beilock: comparar tu mejor y tu peor actuación, identificar tu zona de emociones, reinterpretar los nervios y escribir las preocupaciones antes de competir.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de la zona óptima",
+  "articulos": [
+    "autores-de-la-psicologia-del-deporte",
+    "la-ley-de-yerkes-dodson",
+    "yuri-hanin-y-la-zona-optima",
+    "sian-beilock-y-la-presion"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios se inspiran en la psicología del deporte. Sirven para quien compite, para quien hace deporte por placer y también para otras situaciones de presión, como exámenes o presentaciones.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>La ley de Yerkes-Dodson propone que el rendimiento mejora con la activación hasta un punto. Yuri Hanin mostró que cada persona tiene su zona. Sian Beilock estudió por qué fallamos bajo presión.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-del-deporte/">los autores de la psicología del deporte</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con una situación concreta.</strong> Un partido, una carrera, un examen.</li>
+        <li><strong>A tu ritmo.</strong> Podés saltear lo que no quieras hacer.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#actuaciones">Tu mejor y tu peor actuación</a>
+      <a href="#zona">Tu zona</a>
+      <a href="#energia">Nervios como energía</a>
+      <a href="#escribir">Escribir antes</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="actuaciones" aria-labelledby="t-actuaciones">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-actuaciones">Tu mejor y tu peor actuación</h2>
+      <p class="lab-estacion__bajada">Hanin propuso identificar la zona recordando actuaciones.</p>
+      <form class="lab-tarjeta" data-lab-form="actuaciones" data-lab-form-titulo="Actuaciones" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ac-mejor">Mi mejor actuación: qué sentía antes</label><textarea class="lab-texto" id="ac-mejor" rows="1"></textarea></div>
+          <div><label for="ac-peor">Mi peor actuación: qué sentía antes</label><textarea class="lab-texto" id="ac-peor" rows="1"></textarea></div>
+          <div><label for="ac-dif">Qué diferencia noto</label><textarea class="lab-texto" id="ac-dif" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/yuri-hanin-y-la-zona-optima/">Yuri Hanin</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="zona" aria-labelledby="t-zona">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-zona">Tu zona</h2>
+      <p class="lab-estacion__bajada">Para Yerkes-Dodson hay un punto justo; para Hanin, cada uno tiene el suyo.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Zona de activación">
+          <label class="opcion"><input type="radio" name="dp-zona" value="baja" checked><span>Activación baja</span></label>
+          <label class="opcion"><input type="radio" name="dp-zona" value="media"><span>Activación media</span></label>
+          <label class="opcion"><input type="radio" name="dp-zona" value="alta"><span>Activación alta</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="baja"><p>Tranquilo, casi relajado.</p></div>
+        <div class="lab-panel" data-lab-panel="media"><p>Alerta, con energía.</p></div>
+        <div class="lab-panel" data-lab-panel="alta"><p>Muy encendido, nervioso.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="zona" data-lab-form-titulo="Zona" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="zn-mia">Dónde rindo mejor</label><textarea class="lab-texto" id="zn-mia" rows="1"></textarea></div>
+          <div><label for="zn-subir">Qué hago para subir si estoy bajo</label><textarea class="lab-texto" id="zn-subir" rows="1"></textarea></div>
+          <div><label for="zn-bajar">Qué hago para bajar si estoy pasado</label><textarea class="lab-texto" id="zn-bajar" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/la-ley-de-yerkes-dodson/">la ley de Yerkes-Dodson</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="energia" aria-labelledby="t-energia">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-energia">Nervios como energía</h2>
+      <p class="lab-estacion__bajada">Interpretar la activación como energía y no como amenaza puede ayudar.</p>
+      <form class="lab-tarjeta" data-lab-form="energia" data-lab-form-titulo="Energía" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="en-siento">Lo que siento en el cuerpo antes de competir</label><textarea class="lab-texto" id="en-siento" rows="1"></textarea></div>
+          <div><label for="en-digo">Cómo lo nombro hoy («estoy muerto de miedo»)</label><textarea class="lab-texto" id="en-digo" rows="1"></textarea></div>
+          <div><label for="en-nuevo">Cómo podría nombrarlo («mi cuerpo se prepara»)</label><textarea class="lab-texto" id="en-nuevo" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">No se trata de negar los nervios, sino de usarlos.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="escribir" aria-labelledby="t-escribir">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-escribir">Escribir antes</h2>
+      <p class="lab-estacion__bajada">Beilock encontró que escribir las preocupaciones antes de un examen ayudaba.</p>
+      <form class="lab-tarjeta" data-lab-form="escribir" data-lab-form-titulo="Escribir" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="es-preoc">Mis preocupaciones antes de la próxima competencia o examen</label><textarea class="lab-texto" id="es-preoc" rows="3"></textarea></div>
+        </div>
+        <p class="lab-nota">Diez minutos alcanzan. Más en <a href="/recursos/sian-beilock-y-la-presion/">Sian Beilock</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="zona-optima-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si la presión, una lesión o la relación con la comida y el cuerpo te hacen sufrir, consultá con un profesional. Si estás en riesgo, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre psicología del deporte: el <a href="/laboratorio-de-la-atencion-en-juego/">laboratorio de la atención en juego</a>, el <a href="/laboratorio-del-equipo-y-la-motivacion/">laboratorio del equipo y la motivación</a>. También está el <a href="/laboratorio-de-aprendizaje-y-habito/">laboratorio de aprendizaje y hábito</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Hanin, Y. L. (2000). <em>Emotions in Sport</em>.</li>
+        <li>Beilock, S. (2010). <em>Choke</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}
