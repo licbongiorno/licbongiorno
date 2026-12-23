@@ -76,6 +76,8 @@ Si quieren llevarlo a la práctica compartida, el [laboratorio de ubuntu](/labor
 
 Estas palabras no son técnicas terapéuticas ni reemplazan una consulta. Si atravesás un malestar intenso, consultá con un profesional. Si sentís desesperanza o pensamientos de hacerte daño, mirá [ayuda urgente](/ayuda-urgente/) o llamá al Centro de Asistencia al Suicida: 135 (CABA y GBA) o 0800-345-1435 (todo el país).
 
+Para la clínica africana moderna, leé [la psiquiatría africana moderna](/recursos/la-psiquiatria-africana-moderna/).
+
 ## Preguntas frecuentes
 
 ### ¿Botho y ubuntu son lo mismo?

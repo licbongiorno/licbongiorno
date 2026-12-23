@@ -837,6 +837,34 @@
   { t: "Estos ejercicios sirven para acercarse a la propia psique, no para diagnosticarla.", r: "b", e: "Y si una imagen te angustia, el laboratorio sugiere dejarla y volver a la respiración. Este trabajo, en la terapia junguiana, se acompaña con tiempo." },
   ]);
 
+  LAB.quiz("aldea-mitos", [
+  {"t": "Thomas Lambo creó en Aro una aldea donde los pacientes vivían con sus familias.", "r": "b", "e": "Desde 1954, en Nigeria."},
+  {"t": "En Fann, Henri Collomb prohibía la presencia de las familias.", "r": "a", "e": "Al contrario: abrió el hospital a las familias."},
+  {"t": "El pënc de Fann se inspiraba en la asamblea de la aldea senegalesa.", "r": "b", "e": "Reunía a pacientes, familias y equipo."},
+  {"t": "En Uganda, la terapia grupal la conducían solo psiquiatras.", "r": "a", "e": "La conducían facilitadores locales con formación breve."},
+  {"t": "La terapia interpersonal trabaja sobre el duelo, los conflictos, los cambios de rol y el aislamiento.", "r": "b", "e": "Son sus cuatro áreas."}
+  ]);
+  LAB.quiz("pensar-demasiado-mitos", [
+  {"t": "Kufungisisa significa pensar demasiado en shona.", "r": "b", "e": "Es una palabra de Zimbabue."},
+  {"t": "El DSM-5 no menciona la kufungisisa.", "r": "a", "e": "La incluye entre los conceptos culturales de malestar."},
+  {"t": "El brain fag se describió en estudiantes nigerianos.", "r": "b", "e": "Raymond Prince, 1960."},
+  {"t": "Pensar más en un problema siempre ayuda a resolverlo.", "r": "a", "e": "Dar vueltas sin avanzar suele aumentar el malestar."},
+  {"t": "El Friendship Bench usa la resolución de problemas.", "r": "b", "e": "Con trabajadoras comunitarias de salud."}
+  ]);
+  LAB.quiz("desarrollo-contexto-mitos", [
+  {"t": "Nsamenang propuso una teoría del desarrollo desde Camerún.", "r": "b", "e": "Human Development in Cultural Context, 1992."},
+  {"t": "Para Nsamenang, solo los padres crían a los hijos.", "r": "a", "e": "Destacó a los hermanos y la familia extensa."},
+  {"t": "La psicología del desarrollo clásica se basó casi solo en niños occidentales.", "r": "b", "e": "Fue una de sus críticas."},
+  {"t": "Nwoye propuso definir la psicología africana desde las propias cosmovisiones.", "r": "b", "e": "En un artículo de 2015."},
+  {"t": "Las responsabilidades tempranas siempre son buenas para los chicos.", "r": "a", "e": "Pueden enseñar, pero también pueden volverse una carga excesiva."}
+  ]);
+  LAB.quiz("mirada-identidad-mitos", [
+  {"t": "Manganyi escribió Being-Black-in-the-World.", "r": "b", "e": "En 1973, bajo el apartheid."},
+  {"t": "Para Manganyi, el racismo no afecta la experiencia del cuerpo.", "r": "a", "e": "Estudió justamente cómo se inscribe en el cuerpo."},
+  {"t": "Black Hamlet narra el trabajo de Wulf Sachs con un sanador.", "r": "b", "e": "John Chavafambira, en Johannesburgo."},
+  {"t": "Wulf Sachs nació en Sudáfrica.", "r": "a", "e": "Nació en Lituania y se instaló en Sudáfrica en 1922."},
+  {"t": "Manganyi escribió biografías de artistas y escritores.", "r": "b", "e": "Como forma de comprender la vida psíquica."}
+  ]);
   LAB.quiz("penas-mitos", [
   {"t": "Al-Kindi propuso ver los bienes materiales como prestados.", "r": "b", "e": "En Sobre el modo de alejar las penas."},
   {"t": "Para al-Kindi, toda tristeza se cura pensando bien.", "r": "a", "e": "Sus consejos sirven para pérdidas materiales; el duelo y la depresión necesitan otro acompañamiento."},

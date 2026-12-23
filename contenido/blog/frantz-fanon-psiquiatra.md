@@ -63,6 +63,8 @@ Leer a Fanon como si diera instrucciones sobre cómo tratar a una persona concre
 
 Sobre la psicología del colonialismo en India, leé [Ashis Nandy](/recursos/ashis-nandy/).
 
+Sobre otros psiquiatras de África, leé [la psiquiatría africana moderna](/recursos/la-psiquiatria-africana-moderna/).
+
 ## Para seguir
 
 Este texto es parte de la serie de psicología africana: [mapa de la psicología africana](/recursos/mapa-de-la-psicologia-africana/) y [glosario de psicología africana](/glosario-de-psicologia-africana/). Para otra experiencia clínica del continente, mirá [la aldea terapéutica de Aro](/recursos/la-aldea-terapeutica-de-aro/) y el [Friendship Bench](/recursos/friendship-bench/).

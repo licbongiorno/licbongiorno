@@ -1,0 +1,161 @@
+<!--{
+  "ruta": "/laboratorio-de-la-aldea-terapeutica/",
+  "titulo": "Laboratorio de la aldea terapéutica: Lambo, Collomb y Uganda",
+  "descripcion": "Ejercicios de psiquiatría africana: quién te acompañaría en una crisis, la ronda de conversación, tu red de cuidado y las áreas de la terapia interpersonal.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Aldea terapéutica",
+      "/laboratorio-de-la-aldea-terapeutica/"
+    ]
+  ],
+  "antetitulo": "Psiquiatría africana",
+  "h1": "Laboratorio de la <em>aldea terapéutica</em>",
+  "bajada": "¿Y si el cuidado no estuviera solo en el consultorio, sino en la comunidad? Estos ejercicios toman a Thomas Lambo, Henri Collomb y la terapia grupal de Uganda.",
+  "respuesta": "El laboratorio de la aldea terapéutica propone ejercicios inspirados en Thomas Lambo, Henri Collomb y la terapia interpersonal grupal de Uganda: pensar quién te acompañaría en una crisis, imaginar una ronda de conversación sobre lo que te pasa, mapear los lugares de cuidado de tu comunidad y ubicar tu malestar en las cuatro áreas de la terapia interpersonal. Son herramientas de reflexión y no reemplazan una consulta.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de la aldea terapéutica",
+  "articulos": [
+    "la-psiquiatria-africana-moderna",
+    "thomas-adeoye-lambo",
+    "henri-collomb-y-la-escuela-de-fann",
+    "terapia-interpersonal-grupal-en-uganda"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios toman experiencias de la psiquiatría y la psicología africanas para pensar tu propia vida. No describen a «los africanos»: África es un continente muy diverso. No reemplazan una consulta.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>En Aro, Thomas Lambo alojó a sus pacientes en una aldea, con un familiar que los acompañaba. En Fann, Henri Collomb reunía en ronda a pacientes, familias y equipo, como en la asamblea de la aldea. En Uganda, grupos de vecinos trataron su depresión con un facilitador local. Las tres experiencias ponen el cuidado en la comunidad.</p>
+        <p>Para el marco general, leé <a href="/recursos/la-psiquiatria-africana-moderna/">la psiquiatría africana moderna</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin estereotipos.</strong> Ninguna cultura es un molde.</li>
+        <li><strong>A tu ritmo.</strong> Elegí la estación que te llame.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#acompanante">Quién te acompañaría</a>
+      <a href="#ronda">La ronda de conversación</a>
+      <a href="#red">Tu red de cuidado</a>
+      <a href="#areas">Las cuatro áreas</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="acompanante" aria-labelledby="t-acompanante">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-acompanante">Quién te acompañaría</h2>
+      <p class="lab-estacion__bajada">En Aro, cada paciente vivía con un familiar que lo acompañaba. Pensá en quién estaría a tu lado si atravesaras una crisis.</p>
+      <form class="lab-tarjeta" data-lab-form="quien-me-acompanaria" data-lab-form-titulo="Quién me acompañaría" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="qa-quien">Una o dos personas que me acompañarían</label><textarea class="lab-texto" id="qa-quien" rows="1"></textarea></div>
+          <div><label for="qa-que">Qué podrían hacer por mí</label><textarea class="lab-texto" id="qa-que" rows="2"></textarea></div>
+          <div><label for="qa-saben">¿Saben que cuento con ellas?</label><textarea class="lab-texto" id="qa-saben" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/thomas-adeoye-lambo/">Thomas Lambo</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="ronda" aria-labelledby="t-ronda">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-ronda">La ronda de conversación</h2>
+      <p class="lab-estacion__bajada">En Fann, el pënc reunía a pacientes, familias y equipo para hablar. Imaginá una ronda sobre algo que te preocupa.</p>
+      <form class="lab-tarjeta" data-lab-form="la-ronda" data-lab-form-titulo="La ronda" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="lr-tema">Lo que llevaría a la ronda</label><textarea class="lab-texto" id="lr-tema" rows="1"></textarea></div>
+          <div><label for="lr-quienes">Quiénes estarían sentados</label><textarea class="lab-texto" id="lr-quienes" rows="2"></textarea></div>
+          <div><label for="lr-diria">Lo que cada uno diría</label><textarea class="lab-texto" id="lr-diria" rows="3"></textarea></div>
+          <div><label for="lr-escuchar">Lo que me costaría escuchar</label><textarea class="lab-texto" id="lr-escuchar" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/henri-collomb-y-la-escuela-de-fann/">Henri Collomb</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="red" aria-labelledby="t-red">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-red">Tu red de cuidado</h2>
+      <p class="lab-estacion__bajada">La salud mental global propone compartir el cuidado con quienes ya están en la comunidad. Mapeá los lugares donde podrías encontrar apoyo.</p>
+      <form class="lab-tarjeta" data-lab-form="mi-red-de-cuidado" data-lab-form-titulo="Mi red de cuidado" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="rc-cercanos">Personas cercanas</label><textarea class="lab-texto" id="rc-cercanos" rows="2"></textarea></div>
+          <div><label for="rc-comunidad">Lugares de la comunidad (un centro de salud, una parroquia, un club, un grupo)</label><textarea class="lab-texto" id="rc-comunidad" rows="2"></textarea></div>
+          <div><label for="rc-profesional">Dónde buscaría ayuda profesional</label><textarea class="lab-texto" id="rc-profesional" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/salud-mental-global-y-la-brecha-de-tratamiento/">la salud mental global</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="areas" aria-labelledby="t-areas">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-areas">Las cuatro áreas</h2>
+      <p class="lab-estacion__bajada">La terapia interpersonal, usada en Uganda, trabaja sobre cuatro áreas de la vida vincular. Mirá cuál pesa más hoy en vos.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Áreas de la terapia interpersonal">
+          <label class="opcion"><input type="radio" name="at-areas" value="duelo" checked><span>Duelo</span></label>
+          <label class="opcion"><input type="radio" name="at-areas" value="conflicto"><span>Conflicto</span></label>
+          <label class="opcion"><input type="radio" name="at-areas" value="cambio"><span>Cambio de rol</span></label>
+          <label class="opcion"><input type="radio" name="at-areas" value="aislamiento"><span>Aislamiento</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="duelo"><p>La pérdida de alguien o de algo importante.</p></div>
+        <div class="lab-panel" data-lab-panel="conflicto"><p>Una pelea o un desacuerdo que no se resuelve.</p></div>
+        <div class="lab-panel" data-lab-panel="cambio"><p>Una mudanza, un trabajo nuevo, ser madre o padre, jubilarse.</p></div>
+        <div class="lab-panel" data-lab-panel="aislamiento"><p>Pocos vínculos o vínculos que no sostienen.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="mi-area" data-lab-form-titulo="Mi área" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="ma-cual">El área que más pesa</label><textarea class="lab-texto" id="ma-cual" rows="1"></textarea></div>
+          <div><label for="ma-como">Cómo se relaciona con lo que siento</label><textarea class="lab-texto" id="ma-como" rows="2"></textarea></div>
+          <div><label for="ma-paso">Un paso pequeño en esa área</label><textarea class="lab-texto" id="ma-paso" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/terapia-interpersonal-grupal-en-uganda/">la terapia grupal en Uganda</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="aldea-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si los pensamientos no te dejan dormir durante semanas, si la tristeza no se va o si vivís discriminación o violencia, buscá apoyo profesional. Si estás en peligro, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre la psiquiatría africana moderna: el <a href="/laboratorio-de-pensar-demasiado/">laboratorio de pensar demasiado</a>, el <a href="/laboratorio-del-desarrollo-en-contexto/">laboratorio del desarrollo en contexto</a>, el <a href="/laboratorio-de-la-mirada-y-la-identidad/">laboratorio de la mirada y la identidad</a>. Para la persona en relación y la memoria de los antepasados, mirá los laboratorios de <a href="/laboratorio-de-ubuntu/">ubuntu</a> y de <a href="/laboratorio-de-sankofa/">sankofa</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Leighton, A. H., Lambo, T. A. y colaboradores (1963). <em>Psychiatric Disorder among the Yoruba</em>.</li>
+        <li>Bolton, P. y colaboradores (2003). Group interpersonal psychotherapy for depression in rural Uganda. <em>JAMA</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

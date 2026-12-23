@@ -83,6 +83,8 @@ Si te interesa seguir, el [laboratorio de emociones](/laboratorio-de-emociones/)
 
 Los síntomas físicos persistentes necesitan siempre una evaluación médica antes de atribuirlos a lo emocional. Y si el malestar viene con desesperanza o pensamientos de hacerte daño, mirá [ayuda urgente](/ayuda-urgente/) o llamá al Centro de Asistencia al Suicida, 135 (CABA y GBA) o 0800-345-1435 (todo el país).
 
+Sobre un cuadro parecido en África occidental, leé [el brain fag](/recursos/raymond-prince-y-el-brain-fag/).
+
 ## Preguntas frecuentes
 
 ### ¿La neurastenia sigue existiendo como diagnóstico?

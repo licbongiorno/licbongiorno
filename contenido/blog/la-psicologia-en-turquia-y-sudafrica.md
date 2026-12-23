@@ -67,6 +67,8 @@ Tienen respaldo documental la historia del experimento de Robbers Cave y su revi
 
 Hablar de apartheid, tortura y violencia política puede despertar recuerdos o angustia. Si te pasa, parar y pedir apoyo es una decisión válida. No hace falta leer todo de una vez. Si alguna de estas historias toca algo propio, consultá con un profesional. Ante riesgo para vos o para otros, llamá al 911 o al Centro de Asistencia al Suicida: 135 (CABA y GBA) o 0800-345-1435 (todo el país).
 
+Sobre dos figuras de la psicología sudafricana, leé [Wulf Sachs](/recursos/wulf-sachs/) y [Chabani Manganyi](/recursos/chabani-manganyi/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué mostró el experimento de Robbers Cave?

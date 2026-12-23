@@ -76,6 +76,8 @@ Sobre una mirada psicoanalítica de los distintos caminos hacia la depresión, l
 
 Sobre un tratado medieval de la melancolía, leé [Ishaq ibn Imran](/recursos/ishaq-ibn-imran/).
 
+Sobre una terapia grupal para la depresión probada en aldeas de Uganda, leé [la terapia interpersonal grupal](/recursos/terapia-interpersonal-grupal-en-uganda/).
+
 ## Preguntas frecuentes
 
 ### ¿Cuál es la diferencia entre estar triste y estar deprimido?

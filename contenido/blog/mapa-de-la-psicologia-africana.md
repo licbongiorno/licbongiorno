@@ -85,6 +85,8 @@ El **Friendship Bench** tiene un ensayo clínico aleatorizado y publicado. La **
 
 Ninguna tradición, propia o ajena, reemplaza una evaluación profesional cuando el sufrimiento es intenso. Si estás con un sanador o un guía espiritual, nada impide sumar una consulta de salud mental. Si sentís desesperanza o pensamientos de hacerte daño, mirá [ayuda urgente](/ayuda-urgente/) o llamá al Centro de Asistencia al Suicida, 135 (CABA y GBA) o 0800-345-1435 (todo el país).
 
+Para los autores y las experiencias clínicas, leé [la psiquiatría africana moderna](/recursos/la-psiquiatria-africana-moderna/).
+
 ## Preguntas frecuentes
 
 ### ¿Existe una «psicología africana»?

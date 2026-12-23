@@ -65,6 +65,8 @@ Para otras situaciones de cuidado entre pares, ver [cómo acompañar a alguien c
 
 Este texto describe un programa y su evidencia, y no reemplaza un tratamiento. Si tenés síntomas de depresión o ansiedad que te limitan, consultá con un profesional. Ante riesgo para vos o para otros, llamá al 911 o al Centro de Asistencia al Suicida: 135 (CABA y GBA) o 0800-345-1435 (todo el país). Ver también [prevención del suicidio](/recursos/prevencion-del-suicidio/).
 
+Sobre la idea de «pensar demasiado» en la que se apoya, leé [la kufungisisa](/recursos/kufungisisa-pensar-demasiado/), y sobre el campo más amplio, [la salud mental global](/recursos/salud-mental-global-y-la-brecha-de-tratamiento/).
+
 ## Para seguir
 
 Este texto es parte de la serie de psicología africana: [mapa de la psicología africana](/recursos/mapa-de-la-psicologia-africana/) y [glosario de psicología africana](/glosario-de-psicologia-africana/). Para una experiencia anterior de integración entre salud mental y comunidad en Nigeria, mirá [la aldea terapéutica de Aro](/recursos/la-aldea-terapeutica-de-aro/).

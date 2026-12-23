@@ -91,6 +91,8 @@ El **síndrome de dhat** tiene décadas de estudios clínicos en la India y en p
 
 Si te reconocés en algo de esto, con angustia por la sexualidad, culpa o síntomas corporales que no se explican, vale la pena consultar, primero con un médico para descartar causas físicas y después con un profesional de salud mental. Si sentís desesperanza o pensamientos de hacerte daño, mirá [ayuda urgente](/ayuda-urgente/) o llamá al Centro de Asistencia al Suicida, 135 (CABA y GBA) o 0800-345-1435 (todo el país).
 
+Sobre conceptos culturales de malestar en África, leé [la kufungisisa](/recursos/kufungisisa-pensar-demasiado/).
+
 ## Preguntas frecuentes
 
 ### ¿El síndrome de dhat es una enfermedad física?
