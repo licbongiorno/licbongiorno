@@ -63,6 +63,8 @@ La idea de la «madre suficientemente buena» es una teoría clínica de Winnico
 
 Sobre cómo se reproduce la división del cuidado, leé [Nancy Chodorow](/recursos/nancy-chodorow/).
 
+Sobre la idea de que los humanos evolucionamos criando con ayuda, leé [Sarah Blaffer Hrdy](/recursos/sarah-blaffer-hrdy/).
+
 ## Preguntas frecuentes
 
 ### ¿Es normal no disfrutar todo el tiempo de la maternidad o la paternidad?

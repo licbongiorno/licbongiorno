@@ -77,6 +77,8 @@ En el consultorio, la empatía es a la vez herramienta y tema. Como herramienta,
 
 Sobre la empatía como método clínico, leé [la psicología del self](/recursos/la-psicologia-del-self/) y [Michael Franz Basch](/recursos/michael-franz-basch/).
 
+Sobre las raíces de la empatía en otros primates, leé [Frans de Waal](/recursos/frans-de-waal/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la empatía?

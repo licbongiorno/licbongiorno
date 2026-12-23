@@ -1,0 +1,161 @@
+<!--{
+  "ruta": "/laboratorio-del-cerebro-social/",
+  "titulo": "Laboratorio del cerebro social: Dunbar, Trivers y de Waal",
+  "descripcion": "Ejercicios evolucionistas: tus círculos de Dunbar, el chisme, la reciprocidad y la reconciliación después de un conflicto.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Cerebro social",
+      "/laboratorio-del-cerebro-social/"
+    ]
+  ],
+  "antetitulo": "Psicología evolucionista",
+  "h1": "Laboratorio <em>del cerebro social</em>",
+  "bajada": "¿Cuántas personas te importan de verdad? Estos ejercicios toman a Robin Dunbar, Robert Trivers, William Hamilton y Frans de Waal.",
+  "respuesta": "El laboratorio del cerebro social propone ejercicios inspirados en Robin Dunbar, Robert Trivers, William Hamilton y Frans de Waal: dibujar tus círculos de vínculos, mirar el chisme con otros ojos, revisar la reciprocidad en tus relaciones y planear una reconciliación. Son herramientas de reflexión y no reemplazan una consulta.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio del cerebro social",
+  "articulos": [
+    "corrientes-de-la-psicologia-evolucionista",
+    "robin-dunbar",
+    "robert-trivers",
+    "frans-de-waal"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios usan hipótesis de la psicología evolucionista para mirar emociones y hábitos. Muchas de esas hipótesis se discuten. Explicar el origen de algo no lo justifica ni lo vuelve inevitable. No reemplazan una consulta.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Robin Dunbar propuso que nuestro cerebro creció para manejar vínculos, organizados en círculos. Robert Trivers explicó la reciprocidad; William Hamilton, la ayuda a los parientes. Frans de Waal mostró la reconciliación y la empatía en primates.</p>
+        <p>Para el marco general, leé <a href="/recursos/corrientes-de-la-psicologia-evolucionista/">las corrientes de la psicología evolucionista</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con curiosidad.</strong> Preguntate para qué sirve lo que sentís.</li>
+        <li><strong>Con crítica.</strong> No toda explicación evolutiva es cierta.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#circulos">Tus círculos</a>
+      <a href="#chisme">El chisme</a>
+      <a href="#reciprocidad">La reciprocidad</a>
+      <a href="#reconciliar">Reconciliarse</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="circulos" aria-labelledby="t-circulos">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-circulos">Tus círculos</h2>
+      <p class="lab-estacion__bajada">Dunbar propuso círculos de unas 5, 15, 50 y 150 personas. Los números exactos se discuten; la idea de los círculos ayuda a pensar.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Círculos de Dunbar">
+          <label class="opcion"><input type="radio" name="cs-circulos" value="cinco" checked><span>5</span></label>
+          <label class="opcion"><input type="radio" name="cs-circulos" value="quince"><span>15</span></label>
+          <label class="opcion"><input type="radio" name="cs-circulos" value="cincuenta"><span>50</span></label>
+          <label class="opcion"><input type="radio" name="cs-circulos" value="ciento"><span>150</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="cinco"><p>Personas a las que llamarías ante algo grave.</p></div>
+        <div class="lab-panel" data-lab-panel="quince"><p>Amigos cercanos.</p></div>
+        <div class="lab-panel" data-lab-panel="cincuenta"><p>Amigos.</p></div>
+        <div class="lab-panel" data-lab-panel="ciento"><p>Conocidos significativos.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="mis-circulos" data-lab-form-titulo="Mis círculos" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="mc-cinco">Mi círculo íntimo</label><textarea class="lab-texto" id="mc-cinco" rows="2"></textarea></div>
+          <div><label for="mc-cambio">Alguien que pasó de un círculo a otro</label><textarea class="lab-texto" id="mc-cambio" rows="1"></textarea></div>
+          <div><label for="mc-cuidar">Alguien a quien quiero acercar</label><textarea class="lab-texto" id="mc-cuidar" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/robin-dunbar/">Robin Dunbar</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="chisme" aria-labelledby="t-chisme">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-chisme">El chisme</h2>
+      <p class="lab-estacion__bajada">Dunbar propuso que conversar sobre otros mantiene los vínculos. También puede lastimar.</p>
+      <form class="lab-tarjeta" data-lab-form="chisme" data-lab-form-titulo="Chisme" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ch-une">Una conversación sobre otros que nos unió</label><textarea class="lab-texto" id="ch-une" rows="1"></textarea></div>
+          <div><label for="ch-dania">Una que lastimó a alguien</label><textarea class="lab-texto" id="ch-dania" rows="1"></textarea></div>
+          <div><label for="ch-limite">Dónde pongo mi límite</label><textarea class="lab-texto" id="ch-limite" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Hablar de otros no es lo mismo que hablar contra otros.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="reciprocidad" aria-labelledby="t-reciprocidad">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-reciprocidad">La reciprocidad</h2>
+      <p class="lab-estacion__bajada">Trivers explicó la cooperación entre no parientes; Hamilton, la ayuda a la familia.</p>
+      <form class="lab-tarjeta" data-lab-form="reciprocidad" data-lab-form-titulo="Reciprocidad" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="re-doy">Un vínculo en el que doy más de lo que recibo</label><textarea class="lab-texto" id="re-doy" rows="1"></textarea></div>
+          <div><label for="re-recibo">Uno en el que recibo más</label><textarea class="lab-texto" id="re-recibo" rows="1"></textarea></div>
+          <div><label for="re-familia">¿Ayudo distinto a mi familia que a mis amigos?</label><textarea class="lab-texto" id="re-familia" rows="1"></textarea></div>
+          <div><label for="re-equilibrar">Algo que podría equilibrar</label><textarea class="lab-texto" id="re-equilibrar" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/robert-trivers/">Robert Trivers</a> y <a href="/recursos/william-hamilton-y-la-seleccion-de-parentesco/">William Hamilton</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="reconciliar" aria-labelledby="t-reconciliar">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-reconciliar">Reconciliarse</h2>
+      <p class="lab-estacion__bajada">De Waal mostró que los primates buscan reparar el vínculo después de una pelea.</p>
+      <form class="lab-tarjeta" data-lab-form="reconciliar" data-lab-form-titulo="Reconciliar" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="rc-conflicto">Un conflicto reciente</label><textarea class="lab-texto" id="rc-conflicto" rows="1"></textarea></div>
+          <div><label for="rc-gesto">Un gesto de reconciliación posible</label><textarea class="lab-texto" id="rc-gesto" rows="1"></textarea></div>
+          <div><label for="rc-cuando">Cuándo podría hacerlo</label><textarea class="lab-texto" id="rc-cuando" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Reconciliarse no es tolerar el maltrato. Más en <a href="/recursos/frans-de-waal/">Frans de Waal</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="cerebro-social-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Que una emoción tenga una función no significa que haya que aguantarla: si la ansiedad, la tristeza o los celos son intensos o constantes, consultá. Si estás en riesgo, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre psicología evolucionista: el <a href="/laboratorio-de-las-emociones-como-alarmas/">laboratorio de las emociones como alarmas</a>, el <a href="/laboratorio-del-desajuste-evolutivo/">laboratorio del desajuste evolutivo</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Dunbar, R. I. M. (1998). The social brain hypothesis.</li>
+        <li>Trivers, R. L. (1971). The evolution of reciprocal altruism.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

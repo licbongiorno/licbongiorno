@@ -837,6 +837,27 @@
   { t: "Estos ejercicios sirven para acercarse a la propia psique, no para diagnosticarla.", r: "b", e: "Y si una imagen te angustia, el laboratorio sugiere dejarla y volver a la respiración. Este trabajo, en la terapia junguiana, se acompaña con tiempo." },
   ]);
 
+  LAB.quiz("emociones-alarmas-mitos", [
+  {"t": "Darwin escribió sobre la expresión de las emociones en humanos y animales.", "r": "b", "e": "En 1872."},
+  {"t": "Según Nesse, la ansiedad se dispara de más porque una falsa alarma cuesta menos que no reaccionar.", "r": "b", "e": "Es el principio del detector de humo."},
+  {"t": "Si una emoción tiene una función evolutiva, hay que aguantarla aunque sea intensa.", "r": "a", "e": "La ansiedad o la tristeza intensas merecen tratamiento."},
+  {"t": "Que los celos tengan raíces evolutivas justifica controlar a la pareja.", "r": "a", "e": "Explicar no es justificar."},
+  {"t": "Todas las expresiones emocionales son idénticas en todas las culturas.", "r": "a", "e": "La cultura modula cómo y cuándo se muestran."}
+  ]);
+  LAB.quiz("cerebro-social-mitos", [
+  {"t": "Dunbar propuso que podemos mantener unas 150 relaciones estables.", "r": "b", "e": "Aunque el número exacto se discute."},
+  {"t": "Para Dunbar, el chisme puede cumplir la función del acicalamiento.", "r": "b", "e": "Mantiene los vínculos."},
+  {"t": "Trivers explicó la cooperación entre no parientes con el altruismo recíproco.", "r": "b", "e": "En 1971."},
+  {"t": "La regla de Hamilton explica el altruismo hacia desconocidos.", "r": "a", "e": "Explica la ayuda a los parientes."},
+  {"t": "De Waal mostró que los primates buscan reconciliarse después de un conflicto.", "r": "b", "e": "En chimpancés y otros primates."}
+  ]);
+  LAB.quiz("desajuste-mitos", [
+  {"t": "El desajuste evolutivo describe tendencias útiles en el pasado que hoy causan problemas.", "r": "b", "e": "Como el gusto por el azúcar."},
+  {"t": "El ambiente ancestral fue un paraíso sin problemas.", "r": "a", "e": "Había hambre, violencia y enfermedades."},
+  {"t": "Hrdy propuso que los humanos evolucionamos como criadores cooperativos.", "r": "b", "e": "Con ayuda de abuelas, hermanos y otros."},
+  {"t": "Gould y Lewontin sostuvieron que todo rasgo es una adaptación.", "r": "a", "e": "Advirtieron que algunos son subproductos."},
+  {"t": "La falacia naturalista confunde lo natural con lo bueno.", "r": "b", "e": "Es una de las críticas frecuentes."}
+  ]);
   LAB.quiz("rasgos-mitos", [
   {"t": "Los Cinco Grandes son apertura, responsabilidad, extraversión, amabilidad y neuroticismo.", "r": "b", "e": "Según McCrae y Costa."},
   {"t": "La personalidad no cambia nada en la adultez.", "r": "a", "e": "Es bastante estable, pero cambia de forma moderada."},

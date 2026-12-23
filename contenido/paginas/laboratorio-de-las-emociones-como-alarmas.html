@@ -1,0 +1,164 @@
+<!--{
+  "ruta": "/laboratorio-de-las-emociones-como-alarmas/",
+  "titulo": "Laboratorio de emociones como alarmas: Darwin y Nesse",
+  "descripcion": "Ejercicios evolucionistas: para qué sirve cada emoción, el detector de humo, la tristeza que desiste y los celos sin control.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Emociones como alarmas",
+      "/laboratorio-de-las-emociones-como-alarmas/"
+    ]
+  ],
+  "antetitulo": "Psicología evolucionista",
+  "h1": "Laboratorio de <em>las emociones como alarmas</em>",
+  "bajada": "¿Para qué sirve lo que sentís? Estos ejercicios toman a Charles Darwin, Randolph Nesse y David Buss.",
+  "respuesta": "El laboratorio de las emociones como alarmas propone ejercicios inspirados en Charles Darwin, Randolph Nesse y David Buss: preguntarte para qué sirve una emoción, revisar tu detector de humo, pensar la tristeza como señal para cambiar de meta y mirar los celos sin convertirlos en control. Son herramientas de reflexión y no reemplazan una consulta.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de las emociones como alarmas",
+  "articulos": [
+    "corrientes-de-la-psicologia-evolucionista",
+    "charles-darwin-y-la-psicologia",
+    "randolph-nesse-y-la-medicina-evolucionista",
+    "david-buss"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios usan hipótesis de la psicología evolucionista para mirar emociones y hábitos. Muchas de esas hipótesis se discuten. Explicar el origen de algo no lo justifica ni lo vuelve inevitable. No reemplazan una consulta.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Charles Darwin propuso que las emociones tienen un origen evolutivo. Randolph Nesse sostuvo que las emociones negativas son alarmas útiles que a veces suenan de más, como un detector de humo. David Buss estudió el origen de los celos.</p>
+        <p>Para el marco general, leé <a href="/recursos/corrientes-de-la-psicologia-evolucionista/">las corrientes de la psicología evolucionista</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con curiosidad.</strong> Preguntate para qué sirve lo que sentís.</li>
+        <li><strong>Con crítica.</strong> No toda explicación evolutiva es cierta.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#funcion">Para qué sirve</a>
+      <a href="#humo">Tu detector de humo</a>
+      <a href="#desistir">La tristeza que desiste</a>
+      <a href="#celos">Los celos sin control</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="funcion" aria-labelledby="t-funcion">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-funcion">Para qué sirve</h2>
+      <p class="lab-estacion__bajada">Elegí una emoción que sentiste hace poco y preguntate qué intentaba hacer por vos.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Emociones y funciones">
+          <label class="opcion"><input type="radio" name="ea-emociones" value="miedo" checked><span>Miedo</span></label>
+          <label class="opcion"><input type="radio" name="ea-emociones" value="enojo"><span>Enojo</span></label>
+          <label class="opcion"><input type="radio" name="ea-emociones" value="tristeza"><span>Tristeza</span></label>
+          <label class="opcion"><input type="radio" name="ea-emociones" value="asco"><span>Asco</span></label>
+          <label class="opcion"><input type="radio" name="ea-emociones" value="culpa"><span>Culpa</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="miedo"><p>Protege del peligro.</p></div>
+        <div class="lab-panel" data-lab-panel="enojo"><p>Defiende límites y recursos.</p></div>
+        <div class="lab-panel" data-lab-panel="tristeza"><p>Ayuda a desistir y a pedir apoyo.</p></div>
+        <div class="lab-panel" data-lab-panel="asco"><p>Protege de contaminaciones.</p></div>
+        <div class="lab-panel" data-lab-panel="culpa"><p>Repara vínculos.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="para-que-sirve" data-lab-form-titulo="Para qué sirve" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="ps-emocion">La emoción</label><textarea class="lab-texto" id="ps-emocion" rows="1"></textarea></div>
+          <div><label for="ps-situacion">La situación</label><textarea class="lab-texto" id="ps-situacion" rows="1"></textarea></div>
+          <div><label for="ps-funcion">Qué intentaba proteger o lograr</label><textarea class="lab-texto" id="ps-funcion" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/charles-darwin-y-la-psicologia/">Charles Darwin</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="humo" aria-labelledby="t-humo">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-humo">Tu detector de humo</h2>
+      <p class="lab-estacion__bajada">Nesse propuso que la ansiedad se dispara de más porque una falsa alarma cuesta menos que no reaccionar.</p>
+      <form class="lab-tarjeta" data-lab-form="detector-humo" data-lab-form-titulo="Detector de humo" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="dh-alarma">Una alarma que suena seguido</label><textarea class="lab-texto" id="dh-alarma" rows="1"></textarea></div>
+          <div><label for="dh-real">¿Cuántas veces hubo un incendio real?</label><textarea class="lab-texto" id="dh-real" rows="1"></textarea></div>
+          <div><label for="dh-costo">Qué me cuesta que suene tanto</label><textarea class="lab-texto" id="dh-costo" rows="1"></textarea></div>
+          <div><label for="dh-ajustar">Algo que podría ayudarme a ajustarla</label><textarea class="lab-texto" id="dh-ajustar" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Si la ansiedad es intensa, consultá. Más en <a href="/recursos/randolph-nesse-y-la-medicina-evolucionista/">Randolph Nesse</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="desistir" aria-labelledby="t-desistir">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-desistir">La tristeza que desiste</h2>
+      <p class="lab-estacion__bajada">Nesse propuso que la tristeza puede ayudar a abandonar metas que no se pueden alcanzar.</p>
+      <form class="lab-tarjeta" data-lab-form="desistir" data-lab-form-titulo="Desistir" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="de-meta">Una meta que me frustra hace tiempo</label><textarea class="lab-texto" id="de-meta" rows="1"></textarea></div>
+          <div><label for="de-alcanzable">¿Es alcanzable?</label><textarea class="lab-texto" id="de-alcanzable" rows="1"></textarea></div>
+          <div><label for="de-ajustar">Cómo podría ajustarla o cambiarla</label><textarea class="lab-texto" id="de-ajustar" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Si la tristeza dura semanas, consultá. Más en <a href="/recursos/depresion-senales-y-tratamiento/">la depresión</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="celos" aria-labelledby="t-celos">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-celos">Los celos sin control</h2>
+      <p class="lab-estacion__bajada">Buss propuso que los celos tienen raíces evolutivas. Eso no justifica el control ni la violencia.</p>
+      <form class="lab-tarjeta" data-lab-form="celos" data-lab-form-titulo="Celos" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ce-cuando">Cuándo siento celos</label><textarea class="lab-texto" id="ce-cuando" rows="1"></textarea></div>
+          <div><label for="ce-miedo">Qué temo perder</label><textarea class="lab-texto" id="ce-miedo" rows="1"></textarea></div>
+          <div><label for="ce-hacer">Qué hago con ellos</label><textarea class="lab-texto" id="ce-hacer" rows="1"></textarea></div>
+          <div><label for="ce-cuidar">Una forma de hablarlo sin controlar al otro</label><textarea class="lab-texto" id="ce-cuidar" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Si los celos llevan a controlar o vigilar, mirá <a href="/recursos/los-celos/">los celos</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="emociones-alarmas-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Que una emoción tenga una función no significa que haya que aguantarla: si la ansiedad, la tristeza o los celos son intensos o constantes, consultá. Si estás en riesgo, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre psicología evolucionista: el <a href="/laboratorio-del-cerebro-social/">laboratorio del cerebro social</a>, el <a href="/laboratorio-del-desajuste-evolutivo/">laboratorio del desajuste evolutivo</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Darwin, C. (1872). <em>The Expression of the Emotions in Man and Animals</em>.</li>
+        <li>Nesse, R. M. (2019). <em>Good Reasons for Bad Feelings</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

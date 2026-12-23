@@ -64,6 +64,8 @@ Otros límites:
 - La lista de siete sistemas es una propuesta; otros investigadores proponen más o menos categorías, o las agrupan de otra manera.
 - Casi toda la evidencia directa viene de estimulación y lesiones en animales, y trasladarla a personas exige cautela.
 
+Para otros autores que estudiaron la mente desde la evolución, leé [las corrientes de la psicología evolucionista](/recursos/corrientes-de-la-psicologia-evolucionista/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la neurociencia afectiva?

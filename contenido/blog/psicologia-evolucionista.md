@@ -60,6 +60,8 @@ La psicología evolucionista fue y sigue siendo muy cuestionada, y vale la pena 
 
 La evolución es una fuente valiosa de hipótesis, y en algunos temas, como el apego, el miedo o la cooperación, produjo buena ciencia. Pero ninguna explicación evolutiva reemplaza a la historia personal, a la cultura ni a la [psicoterapia](/recursos/la-entrevista-psicologica/). Conviene leerla como una pregunta más, no como un veredicto sobre lo que somos.
 
+Para los autores de esta corriente, de Darwin a Nesse, y sus críticas, leé [las corrientes de la psicología evolucionista](/recursos/corrientes-de-la-psicologia-evolucionista/).
+
 ## Para seguir
 
 Para ver el apego en la historia de las ideas, mirá el [glosario de la psicología occidental](/glosario-de-la-psicologia-occidental/). Si te interesa cómo la cultura moldea lo que se piensa y siente, leé [Oriente y Occidente: psicología cultural](/recursos/oriente-y-occidente-psicologia-cultural/). Para explorar tus vínculos, probá el [laboratorio del desarrollo y el apego](/laboratorio-del-desarrollo-y-el-apego/).

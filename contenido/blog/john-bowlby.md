@@ -69,6 +69,8 @@ Sobre un antecedente húngaro de la teoría del apego, leé [Imre Hermann](/recu
 
 Sobre los experimentos con monos que apoyaron su teoría, leé [Harry Harlow](/recursos/harry-harlow/); sobre su revisión crítica, [Michael Rutter](/recursos/michael-rutter/).
 
+Sobre otras ideas evolucionistas aplicadas a la crianza, leé [Sarah Blaffer Hrdy](/recursos/sarah-blaffer-hrdy/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la teoría del apego de Bowlby?

@@ -65,6 +65,8 @@ En 1999, Andrew Whiten y colaboradores revisaron datos de siete poblaciones de c
 
 La etología explica por qué un bebé busca contacto y no solo comida, por qué las rutinas y los rituales tranquilizan, y cómo se vive la compañía de un perro o un gato. Esa compañía parece aliviar la soledad, aunque la evidencia sobre sus beneficios generales es mixta (ver [vínculo con los animales](/recursos/vinculo-con-los-animales/) y [terapias asistidas con animales](/recursos/terapias-asistidas-con-animales/)).
 
+Sobre Frans de Waal en profundidad, leé [su artículo](/recursos/frans-de-waal/); sobre la psicología evolucionista humana, [las corrientes de la psicología evolucionista](/recursos/corrientes-de-la-psicologia-evolucionista/).
+
 ## Preguntas frecuentes
 
 ### ¿Sirve estudiar animales para entender a las personas?

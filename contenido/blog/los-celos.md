@@ -75,6 +75,8 @@ También hay que separar los celos de otras cosas. Cuando hay una [infidelidad](
 
 Un cuidado importante: si los celos de tu pareja se traducen en revisarte, prohibirte, aislarte o amenazarte, no es un problema de comunicación sino una situación de [violencia en la pareja](/recursos/violencia-en-la-pareja/). En ese caso, pedí ayuda en [Ayuda urgente](/ayuda-urgente/).
 
+Sobre la mirada evolucionista de los celos y sus críticas, leé [David Buss](/recursos/david-buss/).
+
 ## Preguntas frecuentes
 
 ### ¿Es normal sentir celos?

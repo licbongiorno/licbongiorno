@@ -56,6 +56,8 @@ Antes de consultar, o mientras tanto, podés llevar un registro breve de tus pre
 
 Si la preocupación te acompaña casi todos los días, te quita el sueño o te limita en el trabajo o en tus vínculos, consultá con un profesional. A veces la ansiedad convive con una depresión o tiene causas médicas que conviene descartar. Si la angustia te desborda o aparecen pensamientos de hacerte daño, mirá [ayuda urgente](/ayuda-urgente/) o llamá al Centro de Asistencia al Suicida, 135 (CABA y GBA) o 0800-345-1435 (todo el país).
 
+Sobre por qué la ansiedad se dispara de más, leé [Randolph Nesse](/recursos/randolph-nesse-y-la-medicina-evolucionista/).
+
 ## Preguntas frecuentes
 
 ### ¿Preocuparse mucho es lo mismo que tener ansiedad generalizada?

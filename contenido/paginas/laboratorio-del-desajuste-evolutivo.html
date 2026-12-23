@@ -1,0 +1,164 @@
+<!--{
+  "ruta": "/laboratorio-del-desajuste-evolutivo/",
+  "titulo": "Laboratorio del desajuste evolutivo: Hrdy y la vida actual",
+  "descripcion": "Ejercicios evolucionistas: tus desajustes cotidianos, la red de crianza, la atención a lo nuevo y una explicación evolutiva puesta a prueba.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Desajuste evolutivo",
+      "/laboratorio-del-desajuste-evolutivo/"
+    ]
+  ],
+  "antetitulo": "Psicología evolucionista",
+  "h1": "Laboratorio <em>del desajuste evolutivo</em>",
+  "bajada": "¿Qué de tu vida actual choca con lo que tu cuerpo y tu mente esperan? Estos ejercicios toman la idea del desajuste, a Sarah Hrdy y las críticas a la psicología evolucionista.",
+  "respuesta": "El laboratorio del desajuste evolutivo propone ejercicios inspirados en la idea de desajuste, en Sarah Blaffer Hrdy y en las críticas a la psicología evolucionista: revisar hábitos como el sueño, la comida y el movimiento, pensar tu red de cuidado, mirar tu atención a lo nuevo y poner a prueba una explicación evolutiva. Son herramientas de reflexión y no reemplazan una consulta.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio del desajuste evolutivo",
+  "articulos": [
+    "corrientes-de-la-psicologia-evolucionista",
+    "desajuste-evolutivo",
+    "sarah-blaffer-hrdy",
+    "criticas-a-la-psicologia-evolucionista"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios usan hipótesis de la psicología evolucionista para mirar emociones y hábitos. Muchas de esas hipótesis se discuten. Explicar el origen de algo no lo justifica ni lo vuelve inevitable. No reemplazan una consulta.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>El desajuste evolutivo es la distancia entre el ambiente en que evolucionamos y el actual. Sarah Blaffer Hrdy propuso que los humanos criamos siempre con ayuda. Y las críticas a la psicología evolucionista advierten que no toda explicación de este tipo es cierta.</p>
+        <p>Para el marco general, leé <a href="/recursos/corrientes-de-la-psicologia-evolucionista/">las corrientes de la psicología evolucionista</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con curiosidad.</strong> Preguntate para qué sirve lo que sentís.</li>
+        <li><strong>Con crítica.</strong> No toda explicación evolutiva es cierta.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#desajustes">Tus desajustes</a>
+      <a href="#red">Tu red de cuidado</a>
+      <a href="#novedad">La atención a lo nuevo</a>
+      <a href="#prueba">Poner a prueba una explicación</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="desajustes" aria-labelledby="t-desajustes">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-desajustes">Tus desajustes</h2>
+      <p class="lab-estacion__bajada">Elegí uno o dos aspectos de tu vida donde notes un choque entre tus tendencias y tu ambiente.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Desajustes frecuentes">
+          <label class="opcion"><input type="radio" name="dv-desajustes" value="sueno" checked><span>Sueño</span></label>
+          <label class="opcion"><input type="radio" name="dv-desajustes" value="comida"><span>Comida</span></label>
+          <label class="opcion"><input type="radio" name="dv-desajustes" value="movimiento"><span>Movimiento</span></label>
+          <label class="opcion"><input type="radio" name="dv-desajustes" value="vinculos"><span>Vínculos</span></label>
+          <label class="opcion"><input type="radio" name="dv-desajustes" value="noticias"><span>Noticias</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="sueno"><p>Luz artificial y pantallas de noche.</p></div>
+        <div class="lab-panel" data-lab-panel="comida"><p>Abundancia de azúcar y ultraprocesados.</p></div>
+        <div class="lab-panel" data-lab-panel="movimiento"><p>Muchas horas sentado.</p></div>
+        <div class="lab-panel" data-lab-panel="vinculos"><p>Mucha gente alrededor, poca cercanía.</p></div>
+        <div class="lab-panel" data-lab-panel="noticias"><p>Alarmas constantes por peligros lejanos.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="mis-desajustes" data-lab-form-titulo="Mis desajustes" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="md-cual">El desajuste que más noto</label><textarea class="lab-texto" id="md-cual" rows="1"></textarea></div>
+          <div><label for="md-efecto">Cómo me afecta</label><textarea class="lab-texto" id="md-efecto" rows="2"></textarea></div>
+          <div><label for="md-cambio">Un cambio pequeño en el ambiente (no solo en mi voluntad)</label><textarea class="lab-texto" id="md-cambio" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/desajuste-evolutivo/">el desajuste evolutivo</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="red" aria-labelledby="t-red">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-red">Tu red de cuidado</h2>
+      <p class="lab-estacion__bajada">Hrdy propuso que ninguna madre humana crió sola. Tampoco cuidamos solos a nuestros mayores.</p>
+      <form class="lab-tarjeta" data-lab-form="red-cuidado" data-lab-form-titulo="Red de cuidado" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="rc-cuido">A quién cuido</label><textarea class="lab-texto" id="rc-cuido" rows="1"></textarea></div>
+          <div><label for="rc-ayuda">Quién me ayuda</label><textarea class="lab-texto" id="rc-ayuda" rows="1"></textarea></div>
+          <div><label for="rc-falta">Qué ayuda me falta</label><textarea class="lab-texto" id="rc-falta" rows="1"></textarea></div>
+          <div><label for="rc-pedir">A quién podría pedírsela</label><textarea class="lab-texto" id="rc-pedir" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/sarah-blaffer-hrdy/">Sarah Blaffer Hrdy</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="novedad" aria-labelledby="t-novedad">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-novedad">La atención a lo nuevo</h2>
+      <p class="lab-estacion__bajada">Prestar atención a lo nuevo y a lo social fue útil. Hoy, las aplicaciones lo aprovechan sin pausa.</p>
+      <form class="lab-tarjeta" data-lab-form="atencion-nuevo" data-lab-form-titulo="Atención a lo nuevo" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="an-revisar">Cuántas veces reviso el celular por hora (estimado)</label><textarea class="lab-texto" id="an-revisar" rows="1"></textarea></div>
+          <div><label for="an-busco">Qué busco cuando lo reviso</label><textarea class="lab-texto" id="an-busco" rows="1"></textarea></div>
+          <div><label for="an-pausa">Un cambio en el ambiente que me daría pausas</label><textarea class="lab-texto" id="an-pausa" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Cambiar el ambiente suele funcionar mejor que pelear contra uno mismo.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="prueba" aria-labelledby="t-prueba">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-prueba">Poner a prueba una explicación</h2>
+      <p class="lab-estacion__bajada">Las críticas advierten contra las historias evolutivas fáciles. Elegí una que hayas escuchado.</p>
+      <form class="lab-tarjeta" data-lab-form="poner-a-prueba" data-lab-form-titulo="Poner a prueba" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="pp-historia">Una explicación evolutiva que escuché («los hombres son así porque…»)</label><textarea class="lab-texto" id="pp-historia" rows="1"></textarea></div>
+          <div><label for="pp-evidencia">¿Qué evidencia tiene?</label><textarea class="lab-texto" id="pp-evidencia" rows="1"></textarea></div>
+          <div><label for="pp-cultura">¿Cambia entre culturas o épocas?</label><textarea class="lab-texto" id="pp-cultura" rows="1"></textarea></div>
+          <div><label for="pp-justifica">¿Se usa para justificar algo?</label><textarea class="lab-texto" id="pp-justifica" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/criticas-a-la-psicologia-evolucionista/">las críticas a la psicología evolucionista</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="desajuste-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Que una emoción tenga una función no significa que haya que aguantarla: si la ansiedad, la tristeza o los celos son intensos o constantes, consultá. Si estás en riesgo, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre psicología evolucionista: el <a href="/laboratorio-de-las-emociones-como-alarmas/">laboratorio de las emociones como alarmas</a>, el <a href="/laboratorio-del-cerebro-social/">laboratorio del cerebro social</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Hrdy, S. B. (2009). <em>Mothers and Others</em>.</li>
+        <li>Gould, S. J. y Lewontin, R. C. (1979). The spandrels of San Marco.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}
