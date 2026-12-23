@@ -51,6 +51,8 @@ Leer la historia de Al-Ghazali como un modelo («dejá todo y encontrá tu camin
 
 Si te sentís mal, consultá con un profesional. Ante riesgo para vos o para otros, llamá al 911 o al Centro de Asistencia al Suicida: 135 (CABA y GBA) o 0800-345-1435 (todo el país).
 
+Sobre la ética del carácter que retomó, leé [Miskawayh](/recursos/miskawayh/), y sobre la psicología islámica actual, [Malik Badri](/recursos/malik-badri/).
+
 ## Para seguir
 
 - [Mapa de la psicología sufí](/recursos/mapa-de-la-psicologia-sufi/)

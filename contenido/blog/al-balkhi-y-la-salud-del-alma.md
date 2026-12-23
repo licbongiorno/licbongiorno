@@ -80,6 +80,8 @@ No tiene respaldo tratar el texto como un manual de tratamiento con eficacia com
 
 Si tenés pensamientos que vuelven sin parar, te angustian y te llevan a hacer cosas para calmarte, eso tiene tratamiento, y vale la pena consultar en lugar de pelear a solas contra ellos. Si sentís desesperanza o pensamientos de hacerte daño, mirá [ayuda urgente](/ayuda-urgente/) o llamá al Centro de Asistencia al Suicida, 135 (CABA y GBA) o 0800-345-1435 (todo el país).
 
+Sobre su maestro, leé [al-Kindi](/recursos/al-kindi/).
+
 ## Preguntas frecuentes
 
 ### ¿Al-Balkhi fue el primer terapeuta cognitivo?

@@ -58,6 +58,8 @@ La distinción entre lo que se puede y lo que no se puede cambiar aparece, con o
 
 Hay que leer a Epicteto con cuidado. Su frase sobre las opiniones no dice que lo que nos pasa sea «solo cosa de la cabeza». No sirve para pedirle a alguien que sufre abuso, pérdida o enfermedad que simplemente piense distinto. Tampoco hay investigación que pruebe el estoicismo antiguo como terapia: lo que se estudió son las técnicas cognitivas modernas, que sí tienen respaldo en depresión y ansiedad. Y el ideal de apatheia, de no dejarse mover por las pasiones, fue discutido desde siempre; la psicología actual no pide suprimir las emociones sino entenderlas. Epicteto es una buena brújula, no un tratamiento.
 
+Sobre una consolación árabe de inspiración parecida, leé [al-Kindi](/recursos/al-kindi/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué significa «no nos perturban las cosas, sino las opiniones»?

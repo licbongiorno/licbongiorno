@@ -44,6 +44,8 @@ Acá hay que ser honestos. Los niveles del nafs y el papel del qalb son una prop
 
 Tomar conceptos de una tradición religiosa y usarlos fuera de contexto, o convertir el «yo tiránico» en un reproche hacia otros o hacia uno mismo, puede hacer daño. También hay que evitar el [bypass espiritual](/recursos/bypass-espiritual/): usar ideas espirituales para esquivar lo emocional pendiente. Si sentís un malestar intenso, consultá con un profesional. Ante riesgo para vos o para otros, llamá al 911 o al Centro de Asistencia al Suicida: 135 (CABA y GBA) o 0800-345-1435 (todo el país).
 
+Sobre la psicología islámica clásica y actual, leé [la psicología islámica, de los clásicos a hoy](/recursos/psicologia-islamica-de-los-clasicos-a-hoy/).
+
 ## Para seguir
 
 Podés ubicar esta mirada en [el mapa de las psicologías espirituales](/recursos/mapa-de-las-psicologias-espirituales/) y seguir con [el laboratorio de espiritualidad y psique](/laboratorio-de-espiritualidad-y-psique/). Para el contexto filosófico y médico en el que surgió, con al-Razi, Avicena y al-Ghazali, mirá el [mapa de la psicología islámica medieval](/recursos/mapa-de-la-psicologia-islamica-medieval/).

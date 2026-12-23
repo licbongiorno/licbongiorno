@@ -837,6 +837,34 @@
   { t: "Estos ejercicios sirven para acercarse a la propia psique, no para diagnosticarla.", r: "b", e: "Y si una imagen te angustia, el laboratorio sugiere dejarla y volver a la respiración. Este trabajo, en la terapia junguiana, se acompaña con tiempo." },
   ]);
 
+  LAB.quiz("penas-mitos", [
+  {"t": "Al-Kindi propuso ver los bienes materiales como prestados.", "r": "b", "e": "En Sobre el modo de alejar las penas."},
+  {"t": "Para al-Kindi, toda tristeza se cura pensando bien.", "r": "a", "e": "Sus consejos sirven para pérdidas materiales; el duelo y la depresión necesitan otro acompañamiento."},
+  {"t": "Ishaq ibn Imran escribió un tratado sobre la melancolía.", "r": "b", "e": "Traducido al latín por Constantino el Africano."},
+  {"t": "La melancolía antigua es lo mismo que la depresión actual.", "r": "a", "e": "Era una categoría más amplia, explicada por la teoría de los humores."},
+  {"t": "Ibn Qayyim aconsejaba no seguir ni discutir los pensamientos intrusivos.", "r": "b", "e": "El waswas."}
+  ]);
+  LAB.quiz("caracter-mitos", [
+  {"t": "Para Miskawayh, el carácter no puede cambiarse.", "r": "a", "e": "Sostuvo que se forma con el hábito y la educación."},
+  {"t": "Miskawayh pensaba la virtud como un punto medio entre dos excesos.", "r": "b", "e": "Siguiendo a Aristóteles."},
+  {"t": "Ibn Hazm advirtió que vemos mejor los defectos ajenos que los propios.", "r": "b", "e": "En Los caracteres y la conducta."},
+  {"t": "Ibn Qayyim llamó enfermedades del corazón a la envidia y el rencor.", "r": "b", "e": "Junto con el orgullo y la duda."},
+  {"t": "Sentir envidia es siempre un defecto grave.", "r": "a", "e": "Es una emoción humana; importa qué hacemos con ella."}
+  ]);
+  LAB.quiz("collar-mitos", [
+  {"t": "El collar de la paloma es un tratado sobre el amor.", "r": "b", "e": "Escrito por Ibn Hazm hacia 1022."},
+  {"t": "Ibn Hazm escribió en Bagdad.", "r": "a", "e": "Escribió en al-Ándalus; nació en Córdoba."},
+  {"t": "Ibn Hazm describió señales del amor como la mirada y la búsqueda de cercanía.", "r": "b", "e": "Con mucho detalle."},
+  {"t": "Para Ibn Hazm, el amor solo empieza por una mirada.", "r": "a", "e": "También por el trato, por una descripción o incluso en sueños."},
+  {"t": "El libro habla también de la separación y el olvido.", "r": "b", "e": "Les dedica varios capítulos."}
+  ]);
+  LAB.quiz("solitario-grupo-mitos", [
+  {"t": "El filósofo autodidacto cuenta la historia de un niño que crece solo en una isla.", "r": "b", "e": "Escrito por Ibn Tufayl."},
+  {"t": "La novela de Ibn Tufayl muestra que crecer sin otros no causa daño.", "r": "a", "e": "Es una ficción filosófica; los niños reales aislados sufren graves daños."},
+  {"t": "Ibn al-Haytham mostró que la percepción incluye juicios.", "r": "b", "e": "En su Libro de la óptica."},
+  {"t": "Para Ibn Khaldun, la cohesión de grupo crece con el lujo.", "r": "a", "e": "El lujo y la comodidad la debilitan."},
+  {"t": "Al-Farabi pensó que la imaginación trabaja libre en los sueños.", "r": "b", "e": "Traduce en imágenes lo que sentimos."}
+  ]);
   LAB.quiz("yo-entre-otros-mitos", [
   {"t": "Markus y Kitayama distinguieron el yo independiente del interdependiente.", "r": "b", "e": "En «Cultura y el yo» (1991)."},
   {"t": "Todos los japoneses tienen un yo interdependiente.", "r": "a", "e": "Son tendencias promedio con mucha variación."},

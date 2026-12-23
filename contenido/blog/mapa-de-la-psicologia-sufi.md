@@ -87,6 +87,8 @@ La psicología sufí puede acompañar a quien ya practica esa fe, y no necesita 
 
 Si te interesa la tradición, por el artículo sobre [la psicología sufí](/recursos/psicologia-sufi/). Si te interesa la historia, por el [mapa de la psicología islámica medieval](/recursos/mapa-de-la-psicologia-islamica-medieval/). Si ya conocés el eneagrama, por el último apartado de este mapa.
 
+Sobre la psicología islámica clásica y actual, leé [la psicología islámica, de los clásicos a hoy](/recursos/psicologia-islamica-de-los-clasicos-a-hoy/).
+
 ## Para seguir
 
 - [Psicología sufí](/recursos/psicologia-sufi/)

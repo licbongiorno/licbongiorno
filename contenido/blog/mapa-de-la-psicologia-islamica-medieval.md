@@ -80,6 +80,8 @@ Cuando leas una afirmación sobre esta historia, probá cuatro preguntas:
 
 Leer estos textos puede ser muy valioso, también como parte de una identidad religiosa o cultural. Pero un tratado medieval no reemplaza una consulta cuando el malestar se vuelve intenso. Si sentís desesperanza o pensamientos de hacerte daño, mirá [ayuda urgente](/ayuda-urgente/) o llamá al Centro de Asistencia al Suicida, 135 (CABA y GBA) o 0800-345-1435 (todo el país).
 
+Para más autores y la psicología islámica actual, leé [la psicología islámica, de los clásicos a hoy](/recursos/psicologia-islamica-de-los-clasicos-a-hoy/).
+
 ## Preguntas frecuentes
 
 ### ¿Existió una «psicología islámica» en la Edad Media?

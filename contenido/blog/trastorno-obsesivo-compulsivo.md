@@ -49,6 +49,8 @@ Cuando alguien convive con TOC, es común que la familia se adapte: responde las
 
 Si los rituales te ocupan mucho tiempo, te generan sufrimiento o te limitan el trabajo y los vínculos, consultá con un profesional de salud mental con formación en terapias cognitivo-conductuales. Si la angustia te desborda o aparecen pensamientos de hacerte daño, mirá [ayuda urgente](/ayuda-urgente/) o llamá al Centro de Asistencia al Suicida, 135 (CABA y GBA) o 0800-345-1435 (todo el país).
 
+Sobre los pensamientos intrusivos en la tradición islámica, leé [Ibn Qayyim al-Jawziyya](/recursos/ibn-qayyim-al-jawziyya/).
+
 ## Preguntas frecuentes
 
 ### ¿El TOC se cura?

@@ -73,6 +73,8 @@ Hay que tomar con cautela, en cambio, la anécdota del pariente de Qabus, que es
 
 El desamor puede doler mucho y alterar el sueño, el apetito y las ganas de vivir, y no hace falta llamarlo enfermedad para tomarlo en serio. Si una pérdida amorosa te deja sin salida, consultar puede ayudar. Si sentís desesperanza o pensamientos de hacerte daño, mirá [ayuda urgente](/ayuda-urgente/) o llamá al Centro de Asistencia al Suicida, 135 (CABA y GBA) o 0800-345-1435 (todo el país).
 
+Sobre la teoría de la imaginación que heredó, leé [al-Farabi](/recursos/al-farabi/).
+
 ## Preguntas frecuentes
 
 ### ¿Avicena e Ibn Sina son la misma persona?

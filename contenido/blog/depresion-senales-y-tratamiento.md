@@ -74,6 +74,8 @@ Este texto no diagnostica. Si tomás medicación, no la modifiques sin hablar co
 
 Sobre una mirada psicoanalítica de los distintos caminos hacia la depresión, leé [Hugo Bleichmar](/recursos/hugo-bleichmar/).
 
+Sobre un tratado medieval de la melancolía, leé [Ishaq ibn Imran](/recursos/ishaq-ibn-imran/).
+
 ## Preguntas frecuentes
 
 ### ¿Cuál es la diferencia entre estar triste y estar deprimido?

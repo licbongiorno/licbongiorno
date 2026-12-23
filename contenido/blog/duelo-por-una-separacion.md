@@ -82,6 +82,8 @@ También hay un trabajo de reconstrucción: quién soy ahora, qué quiero, qué 
 
 Hablar mal de la otra persona, buscar que se te dé la razón o hacerle responsable de todo puede ser parte del proceso, pero no tiene por qué ser el final. Si hay hijos, cuidarlos del conflicto es una prioridad que se puede trabajar.
 
+Sobre la separación en un clásico andalusí, leé [Ibn Hazm](/recursos/ibn-hazm/).
+
 ## Preguntas frecuentes
 
 ### ¿Es normal sentir que estoy en duelo si nadie murió?

@@ -1,0 +1,162 @@
+<!--{
+  "ruta": "/laboratorio-del-caracter/",
+  "titulo": "Laboratorio del carácter: Miskawayh, Ibn Hazm e Ibn Qayyim",
+  "descripcion": "Ejercicios de psicología islámica: el punto medio de una virtud, un hábito nuevo, los defectos que te muestran otros y las enfermedades del corazón.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "El carácter",
+      "/laboratorio-del-caracter/"
+    ]
+  ],
+  "antetitulo": "Psicología islámica",
+  "h1": "Laboratorio del <em>carácter</em>",
+  "bajada": "¿Se puede cambiar el carácter? Estos ejercicios toman a Miskawayh, Ibn Hazm e Ibn Qayyim al-Jawziyya.",
+  "respuesta": "El laboratorio del carácter propone ejercicios inspirados en Miskawayh, Ibn Hazm e Ibn Qayyim al-Jawziyya: buscar el punto medio entre dos excesos, practicar un hábito contrario a un rasgo que te molesta, aprender de lo que otros ven en vos y reconocer emociones como la envidia o el rencor. Son herramientas de reflexión y no reemplazan una consulta.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio del carácter",
+  "articulos": [
+    "psicologia-islamica-de-los-clasicos-a-hoy",
+    "miskawayh",
+    "ibn-hazm",
+    "ibn-qayyim-al-jawziyya"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios toman ideas de filósofos, médicos y teólogos del mundo islámico para pensar tu propia vida. Podés hacerlos tengas o no una fe religiosa. No son una guía religiosa y no reemplazan una consulta.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Miskawayh sostuvo que el carácter se forma con el hábito y que cada virtud es un punto medio entre dos excesos. Ibn Hazm advirtió que vemos mejor los defectos ajenos que los propios. Ibn Qayyim describió las «enfermedades del corazón», como la envidia y el rencor. Más en <a href="/recursos/miskawayh/">Miskawayh</a>.</p>
+        <p>Para el marco general, leé <a href="/recursos/psicologia-islamica-de-los-clasicos-a-hoy/">la psicología islámica, de los clásicos a hoy</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con respeto.</strong> Son textos de una tradición viva.</li>
+        <li><strong>A tu ritmo.</strong> Elegí la estación que te llame.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#medio">El punto medio</a>
+      <a href="#habito">Un hábito contrario</a>
+      <a href="#espejo">Lo que otros ven</a>
+      <a href="#corazon">Las enfermedades del corazón</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="medio" aria-labelledby="t-medio">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-medio">El punto medio</h2>
+      <p class="lab-estacion__bajada">Para Miskawayh, cada virtud está entre dos excesos. Elegí una y mirá hacia qué lado tendés.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Virtudes y excesos">
+          <label class="opcion"><input type="radio" name="ca-medio" value="valentia" checked><span>Valentía</span></label>
+          <label class="opcion"><input type="radio" name="ca-medio" value="generosidad"><span>Generosidad</span></label>
+          <label class="opcion"><input type="radio" name="ca-medio" value="calma"><span>Calma</span></label>
+          <label class="opcion"><input type="radio" name="ca-medio" value="humildad"><span>Humildad</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="valentia"><p>Entre la temeridad y la cobardía.</p></div>
+        <div class="lab-panel" data-lab-panel="generosidad"><p>Entre el derroche y la avaricia.</p></div>
+        <div class="lab-panel" data-lab-panel="calma"><p>Entre la ira descontrolada y la indiferencia.</p></div>
+        <div class="lab-panel" data-lab-panel="humildad"><p>Entre el orgullo y el desprecio de uno mismo.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="mi-punto-medio" data-lab-form-titulo="Mi punto medio" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="pm-cual">La virtud que elijo</label><textarea class="lab-texto" id="pm-cual" rows="1"></textarea></div>
+          <div><label for="pm-lado">¿Hacia qué exceso tiendo?</label><textarea class="lab-texto" id="pm-lado" rows="1"></textarea></div>
+          <div><label for="pm-ejemplo">Una situación reciente en la que me pasó</label><textarea class="lab-texto" id="pm-ejemplo" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/miskawayh/">Miskawayh</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="habito" aria-labelledby="t-habito">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-habito">Un hábito contrario</h2>
+      <p class="lab-estacion__bajada">Miskawayh proponía curar un vicio con su contrario, practicado de a poco. Elegí un rasgo tuyo que te molesta y un gesto pequeño que vaya en la otra dirección.</p>
+      <form class="lab-tarjeta" data-lab-form="un-habito-contrario" data-lab-form-titulo="Un hábito contrario" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="hc-rasgo">Un rasgo mío que me molesta</label><textarea class="lab-texto" id="hc-rasgo" rows="1"></textarea></div>
+          <div><label for="hc-gesto">Un gesto pequeño y concreto en la dirección contraria</label><textarea class="lab-texto" id="hc-gesto" rows="1"></textarea></div>
+          <div><label for="hc-cuando">¿Cuándo lo voy a practicar esta semana?</label><textarea class="lab-texto" id="hc-cuando" rows="1"></textarea></div>
+          <div><label for="hc-como">Al final de la semana: ¿cómo me fue?</label><textarea class="lab-texto" id="hc-como" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Los cambios de carácter son lentos: lo que cuenta es la repetición.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="espejo" aria-labelledby="t-espejo">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-espejo">Lo que otros ven</h2>
+      <p class="lab-estacion__bajada">Ibn Hazm decía que vemos mejor los defectos ajenos que los propios, y que incluso las críticas de quienes no nos quieren pueden enseñarnos algo.</p>
+      <form class="lab-tarjeta" data-lab-form="lo-que-otros-ven" data-lab-form-titulo="Lo que otros ven" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ov-critica">Una crítica que me hicieron y me dolió</label><textarea class="lab-texto" id="ov-critica" rows="2"></textarea></div>
+          <div><label for="ov-verdad">¿Tiene algo de verdad?</label><textarea class="lab-texto" id="ov-verdad" rows="2"></textarea></div>
+          <div><label for="ov-ajeno">Un defecto que critico en otros y que quizá también tengo</label><textarea class="lab-texto" id="ov-ajeno" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/ibn-hazm/">Ibn Hazm</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="corazon" aria-labelledby="t-corazon">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-corazon">Las enfermedades del corazón</h2>
+      <p class="lab-estacion__bajada">Ibn Qayyim describió la envidia, el rencor y el orgullo como enfermedades del corazón. Reconocerlas sin juzgarte es el primer paso.</p>
+      <form class="lab-tarjeta" data-lab-form="las-enfermedades-del-corazon" data-lab-form-titulo="Las enfermedades del corazón" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ec-cual">Una emoción que me pesa (envidia, rencor, orgullo, otra)</label><textarea class="lab-texto" id="ec-cual" rows="1"></textarea></div>
+          <div><label for="ec-hacia">¿Hacia quién o hacia qué?</label><textarea class="lab-texto" id="ec-hacia" rows="1"></textarea></div>
+          <div><label for="ec-necesidad">¿Qué necesidad o herida hay detrás?</label><textarea class="lab-texto" id="ec-necesidad" rows="2"></textarea></div>
+          <div><label for="ec-alivio">¿Qué podría aliviarla?</label><textarea class="lab-texto" id="ec-alivio" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Sentir envidia o rencor es humano; lo importante es qué hacés con eso. Más en <a href="/recursos/ibn-qayyim-al-jawziyya/">Ibn Qayyim</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="caracter-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si la tristeza dura semanas, te quita el sueño o el deseo de vivir, o si los pensamientos repetitivos te ocupan mucho tiempo, consultá a un profesional. Si estás en peligro, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre la psicología islámica: el <a href="/laboratorio-de-las-penas/">laboratorio de las penas</a>, el <a href="/laboratorio-del-collar-de-la-paloma/">laboratorio del collar de la paloma</a>, el <a href="/laboratorio-del-solitario-y-el-grupo/">laboratorio del solitario y el grupo</a>. Para la revisión del día, el nafs, la paciencia y la gratitud, mirá el <a href="/laboratorio-sufi/">laboratorio sufí</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Miskawayh (1968). <em>The Refinement of Character</em>.</li>
+        <li>Ibn Hazm. <em>Los caracteres y la conducta</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

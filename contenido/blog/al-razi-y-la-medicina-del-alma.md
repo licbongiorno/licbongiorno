@@ -73,6 +73,8 @@ Lo que no tiene respaldo es presentar sus consejos como un tratamiento probado. 
 
 Si un duelo o el miedo a la muerte te ocupan la mente al punto de no poder vivir tu vida, eso merece una consulta, más allá de cualquier lectura. Si sentís desesperanza o pensamientos de hacerte daño, mirá [ayuda urgente](/ayuda-urgente/) o llamá al Centro de Asistencia al Suicida, 135 (CABA y GBA) o 0800-345-1435 (todo el país).
 
+Sobre otros autores de esta tradición, leé [la psicología islámica, de los clásicos a hoy](/recursos/psicologia-islamica-de-los-clasicos-a-hoy/).
+
 ## Preguntas frecuentes
 
 ### ¿Al-Razi y Rhazes son la misma persona?

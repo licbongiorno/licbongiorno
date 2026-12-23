@@ -80,6 +80,8 @@ Si vos o alguien cercano está atravesando un malestar intenso, buscá a un prof
 
 Sobre las psicologías indígenas de Asia, leé [Japón moderno y las psicologías indígenas de Asia](/recursos/psicologias-indigenas-de-asia/).
 
+Sobre la integración de la fe musulmana en la clínica, leé [la psicología islámica contemporánea](/recursos/la-psicologia-islamica-contemporanea/).
+
 ## Para seguir
 
 Este artículo se apoya en otros de la web sobre cómo se dice el sufrimiento en cada cultura: [Han y hwa-byung](/recursos/han-y-hwa-byung/), [mapa de la psicología latinoamericana](/recursos/mapa-de-la-psicologia-latinoamericana/) y el [glosario de psicoterapia](/glosario-clinico/).
