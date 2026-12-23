@@ -68,6 +68,8 @@ Con un enfoque integrativo, se distingue qué tipo de soledad es: elegida o impu
 - La soledad no es un diagnóstico. Puede acompañar a una depresión, pero no siempre.
 - Algunas personas necesitan más tiempo a solas que otras: no hay una cantidad «correcta» de vínculos.
 
+Sobre la soledad pensada desde el psicoanálisis lacaniano, leé [Jorge Alemán](/recursos/jorge-aleman/).
+
 ## Preguntas frecuentes
 
 ### ¿Es malo estar solo?

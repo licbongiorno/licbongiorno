@@ -48,6 +48,8 @@ Mi trabajo se apoya en la psicología analítica de Jung y en una base psicoanal
 
 Para ubicar a Lacan entre las demás escuelas, mirá [qué es el psicoanálisis hoy](/recursos/que-es-el-psicoanalisis/).
 
+Para las escuelas y los autores que continuaron su enseñanza, leé [el psicoanálisis lacaniano después de Lacan](/recursos/el-psicoanalisis-lacaniano/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué significa que el inconsciente está estructurado como un lenguaje?

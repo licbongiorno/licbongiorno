@@ -62,6 +62,8 @@ Pensá en un chico al que en la escuela le dicen «este no puede». La frase par
 
 Hoy hay equipos de salud mental infantil, de integración escolar y de acompañamiento a familias que trabajan con una idea parecida: no mirar solo el déficit sino también el contexto, los apoyos y las expectativas. Esto convive con herramientas de evaluación y de intervención que Mannoni no tenía, y con un reconocimiento más amplio de los derechos de las personas con discapacidad. No hay contradicción: se trata de sumar. Para ver más de la lectura psicoanalítica con niños, mirá [Arminda Aberastury](/recursos/arminda-aberastury/) y [el psicoanálisis](/recursos/que-es-el-psicoanalisis/).
 
+Para otros autores lacanianos, leé [el psicoanálisis lacaniano después de Lacan](/recursos/el-psicoanalisis-lacaniano/).
+
 ## Preguntas frecuentes
 
 ### ¿Quién fue Maud Mannoni?

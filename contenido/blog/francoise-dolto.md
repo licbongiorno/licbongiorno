@@ -66,6 +66,8 @@ Dolto fue muy influyente, pero no hay estudios que evalúen sus propuestas como 
 
 Dolto no estuvo sola en el psicoanálisis de niños. En la Argentina, [Arminda Aberastury](/recursos/arminda-aberastury/) fue una figura central de esa misma preocupación por tomar en serio el mundo infantil. Y en Francia, el trabajo de [Maud Mannoni](/recursos/maud-mannoni/) llevó algunas de estas preguntas a instituciones para niños con graves dificultades.
 
+Para otros autores lacanianos, leé [el psicoanálisis lacaniano después de Lacan](/recursos/el-psicoanalisis-lacaniano/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué son las Casas Verdes?

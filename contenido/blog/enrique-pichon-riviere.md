@@ -45,6 +45,8 @@ La psicología social de Pichon-Rivière formó a generaciones de profesionales 
 
 En la consulta, su mirada me ayuda a no perder de vista que cada persona trae también a su familia, sus grupos y su historia. Podés seguir con [los patrones que se repiten en los vínculos](/recursos/patrones-que-se-repiten-en-los-vinculos/).
 
+Sobre quien introdujo a Lacan en la Argentina, leé [Oscar Masotta](/recursos/oscar-masotta/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es un grupo operativo?

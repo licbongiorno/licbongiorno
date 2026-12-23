@@ -50,6 +50,8 @@ En mi trabajo, el psicoanálisis es la base: escuchar lo que se repite, lo que n
 
 Para un panorama del psicoanálisis después de Freud, con sus escuelas y lo que dice la evidencia, mirá [qué es el psicoanálisis hoy](/recursos/que-es-el-psicoanalisis/). Una de sus correspondencias más curiosas fue con el psicoanalista indio [Girindrasekhar Bose](/recursos/girindrasekhar-bose/).
 
+Sobre la relectura de Lacan y sus continuadores, leé [el psicoanálisis lacaniano después de Lacan](/recursos/el-psicoanalisis-lacaniano/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es el psicoanálisis?

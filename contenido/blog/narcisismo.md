@@ -61,6 +61,8 @@ Si en un vínculo hay violencia, amenazas o riesgo para tu integridad, o si sent
 
 Otto Kernberg también estudió la patología narcisista: ver [Otto Kernberg](/recursos/otto-kernberg/).
 
+Sobre la imagen ideal que los padres depositan en un hijo, leé [Serge Leclaire](/recursos/serge-leclaire/).
+
 ## Para seguir
 
 Este artículo es informativo y no reemplaza una evaluación profesional.

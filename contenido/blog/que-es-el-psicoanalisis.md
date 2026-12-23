@@ -54,6 +54,8 @@ Se suelen distinguir por el encuadre. El psicoanálisis clásico implica una alt
 
 Que una terapia sea psicoanalítica no la hace mejor ni peor por sí misma. Importa la formación del profesional y que puedas hablar con él. Si estás en un momento muy difícil, mirá [ayuda urgente](/ayuda-urgente/) o llamá al Centro de Asistencia al Suicida, 135 (CABA y GBA) o 0800-345-1435 (todo el país).
 
+Para la corriente lacaniana y sus autores, leé [el psicoanálisis lacaniano después de Lacan](/recursos/el-psicoanalisis-lacaniano/).
+
 ## Preguntas frecuentes
 
 ### ¿Hace falta usar el diván para hacer psicoanálisis?

@@ -66,6 +66,8 @@ Hegel fue un filósofo y no un psicólogo: sus ideas son un marco de pensamiento
 
 Tampoco conviene exagerar el alcance de la «síntesis». No todo conflicto se resuelve en algo superior, y a veces dos posturas siguen siendo opuestas y hay que aprender a vivir con la tensión. Eso lo sabe la clínica mejor que cualquier esquema.
 
+Sobre un filósofo que lee a Hegel con Lacan, leé [Slavoj Žižek](/recursos/slavoj-zizek/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la dialéctica de Hegel?

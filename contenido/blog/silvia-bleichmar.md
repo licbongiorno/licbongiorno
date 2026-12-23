@@ -53,6 +53,8 @@ Al mismo tiempo, su planteo no promete que lo social lo explique todo. El malest
 
 En la consulta, esta mirada me ayuda a escuchar el contexto sin perder a la persona. Si te interesa ver cómo se enlaza lo personal con lo que se repite alrededor, podés seguir con [los patrones que se repiten en los vínculos](/recursos/patrones-que-se-repiten-en-los-vinculos/). Y si estás atravesando una situación de crisis o de riesgo, la página de [ayuda urgente](/ayuda-urgente/) reúne teléfonos y recursos.
 
+Sobre otra autora que pensó la constitución del psiquismo desde Francia, leé [Piera Aulagnier](/recursos/piera-aulagnier/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es el malestar sobrante?

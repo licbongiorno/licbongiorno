@@ -837,6 +837,34 @@
   { t: "Estos ejercicios sirven para acercarse a la propia psique, no para diagnosticarla.", r: "b", e: "Y si una imagen te angustia, el laboratorio sugiere dejarla y volver a la respiración. Este trabajo, en la terapia junguiana, se acompaña con tiempo." },
   ]);
 
+  LAB.quiz("significante-mitos", [
+  {"t": "Para Lacan, el inconsciente está estructurado como un lenguaje.", "r": "b", "e": "Es una de sus tesis centrales."},
+  {"t": "En el estadio del espejo, el yo se forma a partir de una imagen.", "r": "b", "e": "Por eso el yo tiene algo de ilusión."},
+  {"t": "Lo real, en Lacan, es lo mismo que la realidad cotidiana.", "r": "a", "e": "Lo real es lo que no se puede decir ni representar."},
+  {"t": "Oscar Masotta introdujo a Lacan en la Argentina.", "r": "b", "e": "Con una conferencia en 1964 y un libro en 1970."},
+  {"t": "Un significante vale solo por su significado de diccionario.", "r": "a", "e": "Vale por su lugar en una cadena y en una historia."}
+  ]);
+  LAB.quiz("deseo-goce-mitos", [
+  {"t": "Para Lacan, el deseo puede satisfacerse del todo.", "r": "a", "e": "El deseo nace de una falta y nunca se colma."},
+  {"t": "Detrás de toda demanda hay también un pedido de amor.", "r": "b", "e": "Es la distinción entre necesidad, demanda y deseo."},
+  {"t": "El goce es lo mismo que el placer.", "r": "a", "e": "El goce va más allá del placer y puede doler."},
+  {"t": "Para Lacan, la angustia es un afecto que no engaña.", "r": "b", "e": "Colette Soler retoma esta idea."},
+  {"t": "El objeto a es lo que deseamos alcanzar.", "r": "a", "e": "Es la causa del deseo, no su meta."}
+  ]);
+  LAB.quiz("herencia-nombre-del-padre-mitos", [
+  {"t": "El Nombre del Padre requiere un padre presente.", "r": "a", "e": "Es una función simbólica que puede venir de muchos lugares."},
+  {"t": "Leclaire propuso matar al niño maravilloso, la imagen ideal depositada en un hijo.", "r": "b", "e": "En Matan a un niño (1975)."},
+  {"t": "Para Recalcati, heredar es repetir lo recibido sin cambios.", "r": "a", "e": "Es reconquistarlo y hacerlo propio."},
+  {"t": "Aulagnier llamó violencia primaria a una interpretación necesaria para el bebé.", "r": "b", "e": "Se vuelve dañina si nunca deja pensar distinto."},
+  {"t": "Piera Aulagnier fundó el Cuarto Grupo tras separarse de Lacan.", "r": "b", "e": "En 1969."}
+  ]);
+  LAB.quiz("sujeto-lazo-social-mitos", [
+  {"t": "Lacan propuso cuatro discursos para pensar el lazo social.", "r": "b", "e": "El del amo, la universidad, la histérica y el analista."},
+  {"t": "Los cuatro discursos son tipos fijos de personas.", "r": "a", "e": "Todos pasamos por ellos según el vínculo."},
+  {"t": "Para Verhaeghe, la identidad se forma sin influencia de la sociedad.", "r": "a", "e": "Se arma con lo que la sociedad nos devuelve."},
+  {"t": "Žižek es psicoanalista clínico.", "r": "a", "e": "Es filósofo y usa a Lacan para pensar la cultura."},
+  {"t": "Jorge Alemán habla de una soledad común.", "r": "b", "e": "La singularidad de cada uno es lo que compartimos."}
+  ]);
   LAB.quiz("estados-conciencia-mitos", [
   {"t": "Charles Tart propuso estudiar científicamente los estados de conciencia.", "r": "b", "e": "Editó Estados alterados de conciencia (1969)."},
   {"t": "Para Tart, la vigilia cotidiana es un estado plenamente despierto.", "r": "a", "e": "La llamó trance de consenso: llena de automatismos aprendidos."},

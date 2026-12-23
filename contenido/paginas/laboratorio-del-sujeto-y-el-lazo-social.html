@@ -1,0 +1,164 @@
+<!--{
+  "ruta": "/laboratorio-del-sujeto-y-el-lazo-social/",
+  "titulo": "Laboratorio del sujeto y el lazo social: Lacan hoy",
+  "descripcion": "Ejercicios lacanianos sobre la sociedad: los cuatro discursos, la identidad en el mercado, la soledad común y la ideología en lo cotidiano.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Sujeto y lazo social",
+      "/laboratorio-del-sujeto-y-el-lazo-social/"
+    ]
+  ],
+  "antetitulo": "Psicoanálisis lacaniano",
+  "h1": "Laboratorio del <em>sujeto y el lazo social</em>",
+  "bajada": "Para Lacan, el inconsciente es también social: hablamos dentro de discursos. Estos ejercicios toman a Lacan, Verhaeghe, Alemán, Žižek y Safouan.",
+  "respuesta": "El laboratorio del sujeto y el lazo social propone ejercicios inspirados en Jacques Lacan, Paul Verhaeghe, Jorge Alemán, Slavoj Žižek y Moustapha Safouan: reconocer desde qué discurso hablás en distintos vínculos, pensar cómo la sociedad de mercado moldea tu identidad, mirar tu soledad como algo compartido y detectar el «sé muy bien, pero aun así» en tu vida cotidiana. Son herramientas de reflexión y no reemplazan un análisis.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio del sujeto y el lazo social",
+  "articulos": [
+    "el-psicoanalisis-lacaniano",
+    "paul-verhaeghe",
+    "jorge-aleman",
+    "slavoj-zizek",
+    "moustapha-safouan"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios toman conceptos lacanianos para pensar tu propia historia. No son un análisis ni lo reemplazan: en psicoanálisis, lo decisivo pasa al hablar con alguien que escucha. Si algo te angustia mucho, pará y buscá a un profesional.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Lacan sostuvo que «el inconsciente es la política»: no hay sujeto fuera del lazo con otros. Propuso cuatro discursos —del amo, de la universidad, de la histérica y del analista— para pensar cómo nos relacionamos. Sus lectores llevaron esas ideas a la sociedad actual: la identidad en el mercado, la soledad, la ideología. Estos ejercicios te invitan a mirar tu lugar en esos lazos.</p>
+        <p>Para el marco general, leé <a href="/recursos/el-psicoanalisis-lacaniano/">el psicoanálisis lacaniano después de Lacan</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin respuestas correctas.</strong> Lo que importa es lo que aparece al escribir.</li>
+        <li><strong>Escuchá tus palabras.</strong> A veces dicen más de lo que querías decir.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#discursos">Los cuatro discursos</a>
+      <a href="#mercado">¿Y yo qué?</a>
+      <a href="#soledad">Una soledad común</a>
+      <a href="#ideologia">Sé muy bien, pero aun así</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="discursos" aria-labelledby="t-discursos">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-discursos">Los cuatro discursos</h2>
+      <p class="lab-estacion__bajada">Lacan describió cuatro maneras de hacer lazo. No son tipos de personas: todos pasamos por ellas según el vínculo. Mirá desde dónde hablás en distintos lugares de tu vida.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Los cuatro discursos">
+          <label class="opcion"><input type="radio" name="sl-discurso" value="amo" checked><span>Discurso del amo</span></label>
+          <label class="opcion"><input type="radio" name="sl-discurso" value="universidad"><span>Discurso de la universidad</span></label>
+          <label class="opcion"><input type="radio" name="sl-discurso" value="histerica"><span>Discurso de la histérica</span></label>
+          <label class="opcion"><input type="radio" name="sl-discurso" value="analista"><span>Discurso del analista</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="amo"><p>Mandar, ordenar, que las cosas funcionen. «Hacelo.»</p></div>
+        <div class="lab-panel" data-lab-panel="universidad"><p>El saber que se presenta como neutral y explica todo. «Está comprobado que…»</p></div>
+        <div class="lab-panel" data-lab-panel="histerica"><p>Preguntar, cuestionar al que sabe, mostrar la falta. «¿Y vos qué sabés de mí?»</p></div>
+        <div class="lab-panel" data-lab-panel="analista"><p>Dejar que el otro hable y produzca su propio saber.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="mis-discursos" data-lab-form-titulo="Mis discursos" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="di-trabajo">En el trabajo o el estudio, suelo hablar desde…</label><textarea class="lab-texto" id="di-trabajo" rows="2"></textarea></div>
+          <div><label for="di-familia">En mi familia, suelo hablar desde…</label><textarea class="lab-texto" id="di-familia" rows="2"></textarea></div>
+          <div><label for="di-pareja">Con mi pareja o amistades, suelo hablar desde…</label><textarea class="lab-texto" id="di-pareja" rows="2"></textarea></div>
+          <div><label for="di-cambiar">¿Qué pasaría si en uno de esos lugares cambiara de discurso?</label><textarea class="lab-texto" id="di-cambiar" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/moustapha-safouan/">Moustapha Safouan</a> y <a href="/recursos/bruce-fink/">Bruce Fink</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mercado" aria-labelledby="t-mercado">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-mercado">¿Y yo qué?</h2>
+      <p class="lab-estacion__bajada">Verhaeghe sostiene que la identidad se arma con lo que la sociedad nos devuelve. En una sociedad que mide todo por el rendimiento, nos devuelve una identidad ansiosa y solitaria.</p>
+      <form class="lab-tarjeta" data-lab-form="mi-identidad-y-el-mercado" data-lab-form-titulo="¿Y yo qué?" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="me-medida">¿Con qué números o indicadores me mido? (sueldo, seguidores, notas, kilos)</label><textarea class="lab-texto" id="me-medida" rows="2"></textarea></div>
+          <div><label for="me-siento">¿Cómo me siento cuando no llego?</label><textarea class="lab-texto" id="me-siento" rows="2"></textarea></div>
+          <div><label for="me-otro">¿Qué partes de mí no entran en ninguna medición?</label><textarea class="lab-texto" id="me-otro" rows="2"></textarea></div>
+          <div><label for="me-cuidar">¿Cómo podría darles más lugar?</label><textarea class="lab-texto" id="me-cuidar" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/paul-verhaeghe/">Paul Verhaeghe</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="soledad" aria-labelledby="t-soledad">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-soledad">Una soledad común</h2>
+      <p class="lab-estacion__bajada">Para Jorge Alemán, cada sujeto está irremediablemente solo frente a su manera de habitar el lenguaje. Esa soledad es, a la vez, lo que todos compartimos.</p>
+      <form class="lab-tarjeta" data-lab-form="mi-soledad-comun" data-lab-form-titulo="Una soledad común" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="so-solo">Algo que vivo de una manera que nadie más puede vivir por mí</label><textarea class="lab-texto" id="so-solo" rows="2"></textarea></div>
+          <div><label for="so-otros">¿Conozco a otros que viven algo parecido, a su manera?</label><textarea class="lab-texto" id="so-otros" rows="2"></textarea></div>
+          <div><label for="so-lazo">¿Qué lazo podría construirse desde ahí, sin borrar las diferencias?</label><textarea class="lab-texto" id="so-lazo" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/jorge-aleman/">Jorge Alemán</a> y en <a href="/recursos/la-soledad/">la soledad</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="ideologia" aria-labelledby="t-ideologia">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-ideologia">Sé muy bien, pero aun así</h2>
+      <p class="lab-estacion__bajada">Žižek mostró que la ideología no está en lo que creemos, sino en lo que hacemos aunque no lo creamos. La fórmula es «sé muy bien que…, pero aun así…».</p>
+      <form class="lab-tarjeta" data-lab-form="mi-se-muy-bien" data-lab-form-titulo="Sé muy bien, pero aun así" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="zz-frase">Completá: «Sé muy bien que… pero aun así…» (con algo de tu vida)</label><textarea class="lab-texto" id="zz-frase" rows="2"></textarea></div>
+          <div><label for="zz-sostiene">¿Qué me sostiene hacerlo igual?</label><textarea class="lab-texto" id="zz-sostiene" rows="2"></textarea></div>
+          <div><label for="zz-pasaria">¿Qué pasaría si dejara de hacerlo?</label><textarea class="lab-texto" id="zz-pasaria" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/slavoj-zizek/">Slavoj Žižek</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="sujeto-lazo-social-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Pensar en la propia historia puede remover recuerdos dolorosos. Si aparece mucha angustia, ideas de hacerte daño o te sentís desbordado, buscá ayuda. Si estás en peligro, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre el psicoanálisis lacaniano: el <a href="/laboratorio-del-significante/">laboratorio del significante</a>, el <a href="/laboratorio-del-deseo-y-el-goce/">laboratorio del deseo y el goce</a>, el <a href="/laboratorio-de-la-herencia-y-el-nombre-del-padre/">laboratorio de la herencia y el Nombre del Padre</a>. Para los actos fallidos, la asociación libre y las defensas, mirá los laboratorios de <a href="/laboratorio-psicoanalisis-freud/">Freud</a> y de <a href="/laboratorio-de-psicoanalisis-en-practica/">psicoanálisis en práctica</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Verhaeghe, P. (2012). <em>What About Me?</em></li>
+        <li>Alemán, J. (2012). <em>Soledad: Común</em>.</li>
+        <li>Žižek, S. (1989). <em>El sublime objeto de la ideología</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

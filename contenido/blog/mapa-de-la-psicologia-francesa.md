@@ -67,6 +67,8 @@ En Francia el psicoanálisis tuvo un peso en la universidad, la clínica públic
 - **Que una escuela sea influyente no la valida.** El respaldo empírico del psicoanálisis es un debate abierto, y se discute con datos, no con adhesiones.
 - **Muchas figuras fueron críticas con su propia institución.** Y hubo mujeres decisivas, como Dolto o Mannoni, que los manuales suelen dejar en segundo plano.
 
+Para la escuela lacaniana después de Lacan, leé [el psicoanálisis lacaniano después de Lacan](/recursos/el-psicoanalisis-lacaniano/).
+
 ## Preguntas frecuentes
 
 ### ¿Hay una «psicología francesa»?

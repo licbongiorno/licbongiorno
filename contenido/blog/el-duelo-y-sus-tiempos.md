@@ -77,6 +77,8 @@ No se prometen plazos ni resultados.
 
 Si en tu duelo hay ideas de hacerte daño, llamá al 911 o al Centro de Asistencia al Suicida: 135 (CABA y GBA) o 0800-345-1435 (todo el país).
 
+Sobre el dolor de amar desde el psicoanálisis, leé [Juan-David Nasio](/recursos/juan-david-nasio/).
+
 ## Preguntas frecuentes
 
 ### ¿Cuánto dura un duelo?

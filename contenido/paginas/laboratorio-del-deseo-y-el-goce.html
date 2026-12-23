@@ -1,0 +1,164 @@
+<!--{
+  "ruta": "/laboratorio-del-deseo-y-el-goce/",
+  "titulo": "Laboratorio del deseo y el goce: Lacan y sus lectores",
+  "descripcion": "Ejercicios lacanianos: necesidad, demanda y deseo, qué quiere el Otro de mí, el goce que se repite y el objeto que causa el deseo.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Deseo y goce",
+      "/laboratorio-del-deseo-y-el-goce/"
+    ]
+  ],
+  "antetitulo": "Psicoanálisis lacaniano",
+  "h1": "Laboratorio del <em>deseo y el goce</em>",
+  "bajada": "El deseo nace de una falta y nunca se colma del todo. El goce es una satisfacción que puede doler. Estos ejercicios toman a Lacan, Soler, Nasio, Braunstein y Miller.",
+  "respuesta": "El laboratorio del deseo y el goce propone ejercicios inspirados en Jacques Lacan y en autores como Colette Soler, Juan-David Nasio, Néstor Braunstein y Jacques-Alain Miller: distinguir necesidad, demanda y deseo, preguntarte qué crees que el Otro quiere de vos, reconocer una satisfacción que se repite aunque te haga mal y pensar qué causa tu deseo. Son herramientas de reflexión y no reemplazan un análisis.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio del deseo y el goce",
+  "articulos": [
+    "el-psicoanalisis-lacaniano",
+    "colette-soler",
+    "juan-david-nasio",
+    "nestor-braunstein",
+    "jacques-alain-miller"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios toman conceptos lacanianos para pensar tu propia historia. No son un análisis ni lo reemplazan: en psicoanálisis, lo decisivo pasa al hablar con alguien que escucha. Si algo te angustia mucho, pará y buscá a un profesional.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Lacan distinguió tres cosas que solemos confundir: la necesidad (algo del cuerpo que se satisface), la demanda (lo que le pedimos al otro, que siempre es también un pedido de amor) y el deseo (lo que queda entre ambas, que nunca se colma). Y habló del goce: una satisfacción paradójica que puede repetirse aunque haga daño. Estos ejercicios no buscan que entiendas la teoría, sino que te escuches.</p>
+        <p>Para el marco general, leé <a href="/recursos/el-psicoanalisis-lacaniano/">el psicoanálisis lacaniano después de Lacan</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin respuestas correctas.</strong> Lo que importa es lo que aparece al escribir.</li>
+        <li><strong>Escuchá tus palabras.</strong> A veces dicen más de lo que querías decir.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#tres">Necesidad, demanda y deseo</a>
+      <a href="#otro">¿Qué quiere el Otro de mí?</a>
+      <a href="#goce">Un goce que se repite</a>
+      <a href="#objeto">Lo que causa tu deseo</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="tres" aria-labelledby="t-tres">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-tres">Necesidad, demanda y deseo</h2>
+      <p class="lab-estacion__bajada">Pensá en algo que le pediste a alguien hace poco. ¿Qué necesitabas, qué pediste y qué deseabas en el fondo?</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Necesidad, demanda y deseo">
+          <label class="opcion"><input type="radio" name="dg-nivel" value="necesidad" checked><span>Necesidad</span></label>
+          <label class="opcion"><input type="radio" name="dg-nivel" value="demanda"><span>Demanda</span></label>
+          <label class="opcion"><input type="radio" name="dg-nivel" value="deseo"><span>Deseo</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="necesidad"><p>Algo del cuerpo que se satisface: hambre, sueño, frío.</p></div>
+        <div class="lab-panel" data-lab-panel="demanda"><p>Lo que le pido al otro. Detrás de todo pedido hay un pedido de amor.</p></div>
+        <div class="lab-panel" data-lab-panel="deseo"><p>Lo que queda cuando la demanda se satisface y sigue faltando algo.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="mi-pedido" data-lab-form-titulo="Un pedido" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="pd-pedi">Lo que pedí</label><textarea class="lab-texto" id="pd-pedi" rows="1"></textarea></div>
+          <div><label for="pd-necesitaba">Lo que necesitaba</label><textarea class="lab-texto" id="pd-necesitaba" rows="2"></textarea></div>
+          <div><label for="pd-amor">¿Había también un pedido de amor o de reconocimiento?</label><textarea class="lab-texto" id="pd-amor" rows="2"></textarea></div>
+          <div><label for="pd-falta">Cuando me lo dieron (o no), ¿qué siguió faltando?</label><textarea class="lab-texto" id="pd-falta" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/juan-david-nasio/">Juan-David Nasio</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="otro" aria-labelledby="t-otro">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-otro">¿Qué quiere el Otro de mí?</h2>
+      <p class="lab-estacion__bajada">Lacan decía que el deseo es el deseo del Otro: deseamos en relación con lo que creemos que los otros desean de nosotros. La pregunta «¿qué me quiere?» nos acompaña desde chicos.</p>
+      <form class="lab-tarjeta" data-lab-form="que-quiere-el-otro" data-lab-form-titulo="¿Qué quiere el Otro de mí?" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="qo-padres">¿Qué creía que mis padres querían de mí?</label><textarea class="lab-texto" id="qo-padres" rows="2"></textarea></div>
+          <div><label for="qo-hoy">¿Qué creo que quieren de mí hoy (pareja, jefe, amigos)?</label><textarea class="lab-texto" id="qo-hoy" rows="2"></textarea></div>
+          <div><label for="qo-mio">¿Qué de lo que quiero es mío y qué es respuesta a ese supuesto?</label><textarea class="lab-texto" id="qo-mio" rows="2"></textarea></div>
+          <div><label for="qo-angustia">¿Cuándo me angustia no saber qué quiere el otro?</label><textarea class="lab-texto" id="qo-angustia" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Para Lacan, la angustia aparece cerca de esa pregunta. Más en <a href="/recursos/colette-soler/">Colette Soler</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="goce" aria-labelledby="t-goce">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-goce">Un goce que se repite</h2>
+      <p class="lab-estacion__bajada">El goce es una satisfacción que va más allá del placer y puede doler: volver al mismo tipo de pareja, a la misma pelea, al mismo exceso. Elegí algo de intensidad media.</p>
+      <form class="lab-tarjeta" data-lab-form="mi-goce" data-lab-form-titulo="Algo que se repite" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="go-repite">Algo que hago una y otra vez aunque me haga mal</label><textarea class="lab-texto" id="go-repite" rows="2"></textarea></div>
+          <div><label for="go-satisface">¿Hay alguna satisfacción oscura en eso? ¿Cuál?</label><textarea class="lab-texto" id="go-satisface" rows="2"></textarea></div>
+          <div><label for="go-pierdo">Si lo dejara, ¿qué perdería?</label><textarea class="lab-texto" id="go-pierdo" rows="2"></textarea></div>
+          <div><label for="go-decir">¿Lo pude poner en palabras con alguien?</label><textarea class="lab-texto" id="go-decir" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Hablarlo con alguien suele ser el primer paso para que algo cambie. Más en <a href="/recursos/nestor-braunstein/">Néstor Braunstein</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="objeto" aria-labelledby="t-objeto">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-objeto">Lo que causa tu deseo</h2>
+      <p class="lab-estacion__bajada">Lacan llamó objeto <em>a</em> a la causa del deseo: no lo que deseamos, sino algo —una mirada, una voz, un detalle— que lo pone en marcha y nunca se alcanza del todo.</p>
+      <form class="lab-tarjeta" data-lab-form="causa-de-mi-deseo" data-lab-form-titulo="Lo que causa mi deseo" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ca-atrae">Algo que me atrae en las personas, una y otra vez (un gesto, una voz, una mirada)</label><textarea class="lab-texto" id="ca-atrae" rows="2"></textarea></div>
+          <div><label for="ca-donde">¿De dónde podría venir?</label><textarea class="lab-texto" id="ca-donde" rows="2"></textarea></div>
+          <div><label for="ca-alcanzo">Cuando lo alcancé, ¿qué pasó con el deseo?</label><textarea class="lab-texto" id="ca-alcanzo" rows="2"></textarea></div>
+          <div><label for="ca-mover">¿Qué me mueve hoy a levantarme cada mañana?</label><textarea class="lab-texto" id="ca-mover" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/jacques-alain-miller/">Jacques-Alain Miller</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="deseo-goce-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Pensar en la propia historia puede remover recuerdos dolorosos. Si aparece mucha angustia, ideas de hacerte daño o te sentís desbordado, buscá ayuda. Si estás en peligro, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre el psicoanálisis lacaniano: el <a href="/laboratorio-del-significante/">laboratorio del significante</a>, el <a href="/laboratorio-de-la-herencia-y-el-nombre-del-padre/">laboratorio de la herencia y el Nombre del Padre</a>, el <a href="/laboratorio-del-sujeto-y-el-lazo-social/">laboratorio del sujeto y el lazo social</a>. Para los actos fallidos, la asociación libre y las defensas, mirá los laboratorios de <a href="/laboratorio-psicoanalisis-freud/">Freud</a> y de <a href="/laboratorio-de-psicoanalisis-en-practica/">psicoanálisis en práctica</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Braunstein, N. (1990). <em>Goce</em>.</li>
+        <li>Nasio, J.-D. (1988). <em>Enseñanza de 7 conceptos cruciales del psicoanálisis</em>.</li>
+        <li>Soler, C. (2011). <em>Los afectos lacanianos</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}
