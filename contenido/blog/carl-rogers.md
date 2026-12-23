@@ -81,6 +81,8 @@ La congruencia del terapeuta, la aceptación positiva incondicional y la compren
 
 *El proceso de convertirse en persona* (1961), una recopilación de trabajos sobre la terapia y el crecimiento personal.
 
+Su hija continuó su obra con las artes expresivas: mirá [Natalie Rogers](/recursos/natalie-rogers/). Para ubicar a Rogers entre los demás autores, leé [las escuelas de la psicología humanista y existencial](/recursos/escuelas-de-la-psicologia-humanista-y-existencial/).
+
 ## Para seguir leyendo
 
 - Rogers, C. R. (1951). *Psicoterapia centrada en el cliente*.

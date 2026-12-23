@@ -75,6 +75,8 @@ Fueron amigos durante toda la vida, aunque Binswanger se alejó de la teoría fr
 
 Es el nombre que Binswanger le dio a una paciente cuyo caso publicó en 1944. Es uno de los textos clásicos de la psiquiatría existencial.
 
+La otra gran figura del daseinsanálisis es [Medard Boss](/recursos/medard-boss/). Para practicar, probá el [laboratorio de fenomenología y daseinsanálisis](/laboratorio-de-fenomenologia-y-daseinsanalisis/).
+
 ## Para seguir leyendo
 
 - Binswanger, L. (1942). *Formas fundamentales y conocimiento del existir humano*.

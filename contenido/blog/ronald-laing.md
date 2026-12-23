@@ -74,6 +74,8 @@ Se lo asocia con la antipsiquiatría, pero él rechazaba ese rótulo. Criticaba 
 
 Una comunidad que Laing creó en Londres en 1965, donde personas en crisis convivían con terapeutas, fuera del régimen hospitalario.
 
+Su trabajo fue la raíz de la escuela existencial británica, con [Emmy van Deurzen](/recursos/emmy-van-deurzen/) y [Ernesto Spinelli](/recursos/ernesto-spinelli/).
+
 ## Para seguir leyendo
 
 - Laing, R. D. (1960). *El yo dividido*.

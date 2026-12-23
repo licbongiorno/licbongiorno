@@ -81,6 +81,8 @@ Son momentos intensos de plenitud, asombro o unidad, que pueden aparecer ante la
 
 Para practicarlo, probá el [Laboratorio de psicología transpersonal](/laboratorio-de-psicologia-transpersonal/).
 
+Maslow fundó la psicología humanista junto con [Charlotte Bühler](/recursos/charlotte-buhler/), [James Bugental](/recursos/james-bugental/) y otros; el mapa completo está en [las escuelas de la psicología humanista y existencial](/recursos/escuelas-de-la-psicologia-humanista-y-existencial/).
+
 ## Para seguir leyendo
 
 - Maslow, A. H. (1943). «A Theory of Human Motivation». *Psychological Review*.

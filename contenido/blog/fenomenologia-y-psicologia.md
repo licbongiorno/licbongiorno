@@ -93,6 +93,8 @@ No. Es una corriente filosófica y un método de descripción. Influyó en varia
 - [Hermenéutica y sentido](/recursos/hermeneutica-y-el-sentido/)
 - [Glosario de la psicología occidental](/glosario-de-la-psicologia-occidental/)
 
+Para la fenomenología aplicada a la terapia, mirá [Karl Jaspers](/recursos/karl-jaspers/), [Medard Boss](/recursos/medard-boss/) y [Ernesto Spinelli](/recursos/ernesto-spinelli/).
+
 ## Para seguir leyendo
 
 - Husserl, E. (1913). *Ideas relativas a una fenomenología pura y una filosofía fenomenológica*.

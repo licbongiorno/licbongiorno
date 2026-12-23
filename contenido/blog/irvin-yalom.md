@@ -85,6 +85,8 @@ Para practicarlo, probá el [Laboratorio de grupos](/laboratorio-de-grupos/).
 
 Para practicarlo, probá el [Laboratorio de la angustia](/laboratorio-de-la-angustia/).
 
+Para ubicar a Yalom entre las escuelas existenciales, leé [las escuelas de la psicología humanista y existencial](/recursos/escuelas-de-la-psicologia-humanista-y-existencial/).
+
 ## Para seguir leyendo
 
 - Yalom, I. D. (1970). *Teoría y práctica de la psicoterapia de grupo*.

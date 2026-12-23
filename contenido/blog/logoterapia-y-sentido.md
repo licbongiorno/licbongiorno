@@ -88,6 +88,8 @@ Los valores de creación (lo que damos), los valores de experiencia (lo que reci
 
 Es el término de Frankl para la sensación de falta de sentido: aburrimiento, apatía y la impresión de que nada vale la pena.
 
+Para la evolución de la logoterapia después de Frankl, leé [Elisabeth Lukas](/recursos/elisabeth-lukas/) y [Alfried Längle](/recursos/alfried-langle/).
+
 ## Para seguir leyendo
 
 - Frankl, V. E. (1946). *El hombre en busca de sentido*.

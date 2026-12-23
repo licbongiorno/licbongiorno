@@ -1183,6 +1183,110 @@
       "x": 1950,
       "escuela": "cc",
       "resumen": "Mindfulness y autocompasión."
+    },
+    {
+      "slug": "charlotte-buhler",
+      "corto": "Charlotte Bühler",
+      "anios": "1893-1974",
+      "x": 1893,
+      "escuela": "hum",
+      "resumen": "Curso de la vida orientado a metas; cofundadora de la psicología humanista."
+    },
+    {
+      "slug": "gordon-allport",
+      "corto": "Gordon Allport",
+      "anios": "1897-1967",
+      "x": 1897,
+      "escuela": "hum",
+      "resumen": "Personalidad única, rasgos, autonomía funcional y criterios de madurez."
+    },
+    {
+      "slug": "sidney-jourard",
+      "corto": "Sidney Jourard",
+      "anios": "1926-1974",
+      "x": 1926,
+      "escuela": "hum",
+      "resumen": "Autorrevelación y el yo transparente."
+    },
+    {
+      "slug": "clark-moustakas",
+      "corto": "Clark Moustakas",
+      "anios": "1923-2012",
+      "x": 1923,
+      "escuela": "hum",
+      "resumen": "Soledad existencial e investigación heurística."
+    },
+    {
+      "slug": "james-bugental",
+      "corto": "James Bugental",
+      "anios": "1915-2008",
+      "x": 1915,
+      "escuela": "hum",
+      "resumen": "Presencia y sistema yo-mundo en la terapia existencial-humanista."
+    },
+    {
+      "slug": "natalie-rogers",
+      "corto": "Natalie Rogers",
+      "anios": "1928-2015",
+      "x": 1928,
+      "escuela": "hum",
+      "resumen": "Artes expresivas centradas en la persona y la conexión creativa."
+    },
+    {
+      "slug": "karl-jaspers",
+      "corto": "Karl Jaspers",
+      "anios": "1883-1969",
+      "x": 1883,
+      "escuela": "hum",
+      "resumen": "Psicopatología fenomenológica, comprender y explicar, situaciones límite."
+    },
+    {
+      "slug": "medard-boss",
+      "corto": "Medard Boss",
+      "anios": "1903-1990",
+      "x": 1903,
+      "escuela": "hum",
+      "resumen": "Daseinsanálisis con Heidegger y lectura fenomenológica de los sueños."
+    },
+    {
+      "slug": "elisabeth-lukas",
+      "corto": "Elisabeth Lukas",
+      "anios": "1942",
+      "x": 1942,
+      "escuela": "hum",
+      "resumen": "Logoterapia cotidiana y modulación de actitudes."
+    },
+    {
+      "slug": "alfried-langle",
+      "corto": "Alfried Längle",
+      "anios": "1951",
+      "x": 1951,
+      "escuela": "hum",
+      "resumen": "Análisis existencial y las cuatro motivaciones fundamentales."
+    },
+    {
+      "slug": "emmy-van-deurzen",
+      "corto": "Emmy van Deurzen",
+      "anios": "1951",
+      "x": 1951,
+      "escuela": "hum",
+      "resumen": "Escuela existencial británica y las cuatro dimensiones de la existencia."
+    },
+    {
+      "slug": "ernesto-spinelli",
+      "corto": "Ernesto Spinelli",
+      "anios": "desde 1989",
+      "x": 1955,
+      "escuela": "hum",
+      "resumen": "Fenomenología en terapia, no saber y relacionalidad."
+    },
+    {
+      "slug": "kirk-schneider",
+      "corto": "Kirk Schneider",
+      "anios": "1956",
+      "x": 1956,
+      "escuela": "hum",
+      "resumen": "Terapia existencial-integrativa, constricción y expansión, asombro."
     }
   ],
   "relaciones": [
@@ -2157,6 +2261,90 @@
       "a": "sonja-lyubomirsky",
       "tipo": "influencia",
       "nota": "bienestar subjetivo"
+    },
+    {
+      "de": "carl-rogers",
+      "a": "natalie-rogers",
+      "tipo": "formacion",
+      "nota": "Su hija llevó su enfoque a las artes expresivas."
+    },
+    {
+      "de": "rollo-may",
+      "a": "james-bugental",
+      "tipo": "dialogo",
+      "nota": "Fundaron juntos la terapia existencial-humanista."
+    },
+    {
+      "de": "rollo-may",
+      "a": "kirk-schneider",
+      "tipo": "formacion",
+      "nota": "Schneider se formó con May y escribió con él."
+    },
+    {
+      "de": "james-bugental",
+      "a": "kirk-schneider",
+      "tipo": "formacion",
+      "nota": "Schneider continuó su línea."
+    },
+    {
+      "de": "viktor-frankl",
+      "a": "elisabeth-lukas",
+      "tipo": "formacion",
+      "nota": "Alumna directa de Frankl."
+    },
+    {
+      "de": "viktor-frankl",
+      "a": "alfried-langle",
+      "tipo": "ruptura",
+      "nota": "Colaborador que luego desarrolló el análisis existencial propio."
+    },
+    {
+      "de": "martin-heidegger",
+      "a": "medard-boss",
+      "tipo": "colaboracion",
+      "nota": "Seminarios de Zollikon (1959-1969)."
+    },
+    {
+      "de": "ludwig-binswanger",
+      "a": "medard-boss",
+      "tipo": "dialogo",
+      "nota": "Las dos figuras del daseinsanálisis."
+    },
+    {
+      "de": "ludwig-binswanger",
+      "a": "emmy-van-deurzen",
+      "tipo": "influencia",
+      "nota": "Sus tres mundos inspiraron las cuatro dimensiones."
+    },
+    {
+      "de": "ronald-laing",
+      "a": "emmy-van-deurzen",
+      "tipo": "influencia",
+      "nota": "Raíz de la escuela existencial británica."
+    },
+    {
+      "de": "emmy-van-deurzen",
+      "a": "ernesto-spinelli",
+      "tipo": "colaboracion",
+      "nota": "Figuras de la escuela británica."
+    },
+    {
+      "de": "karl-jaspers",
+      "a": "ludwig-binswanger",
+      "tipo": "influencia",
+      "nota": "La fenomenología en psiquiatría."
+    },
+    {
+      "de": "gordon-allport",
+      "a": "abraham-maslow",
+      "tipo": "influencia",
+      "nota": "Precursor de la psicología humanista."
+    },
+    {
+      "de": "charlotte-buhler",
+      "a": "abraham-maslow",
+      "tipo": "colaboracion",
+      "nota": "Cofundadores de la psicología humanista."
     }
   ]
 }

@@ -837,7 +837,42 @@
   { t: "Estos ejercicios sirven para acercarse a la propia psique, no para diagnosticarla.", r: "b", e: "Y si una imagen te angustia, el laboratorio sugiere dejarla y volver a la respiración. Este trabajo, en la terapia junguiana, se acompaña con tiempo." },
   ]);
 
-  LAB.quiz("bienestar-psicologico-mitos", [
+  LAB.quiz("analisis-existencial-mitos", [
+  {"t": "El análisis existencial de Längle se centra solo en el sentido de la vida.", "r": "a", "e": "El sentido es la cuarta motivación; antes vienen poder ser, gustar de la vida y ser uno mismo."},
+  {"t": "Längle trabajó junto a Frankl y después desarrolló un enfoque propio.", "r": "b", "e": "Fundó la GLE en 1983 y a comienzos de los noventa se separó de Frankl."},
+  {"t": "Aceptar algo, para Längle, es aprobarlo.", "r": "a", "e": "Aceptar es dejar que algo esté, sin pelearse todo el tiempo con eso; no implica aprobarlo."},
+  {"t": "Según Längle, cuando falla la segunda motivación suele aparecer la depresión.", "r": "b", "e": "La pérdida de la relación con el valor de la vida se asocia al desgano y la depresión."},
+  {"t": "La modulación de actitudes de Lukas es pensar en positivo.", "r": "a", "e": "Es elegir una actitud sostenible frente a lo que no se puede cambiar, sin negar el dolor."},
+  {"t": "Elisabeth Lukas fue alumna de Viktor Frankl.", "r": "b", "e": "Estudió en Viena con Frankl y difundió la logoterapia en decenas de libros."},
+  {"t": "El análisis existencial busca que actuemos con consentimiento interior.", "r": "b", "e": "Hacer lo que uno puede sostener desde adentro es la meta del análisis existencial personal."}
+]);
+
+LAB.quiz("fenomenologia-existencial-mitos", [
+  {"t": "La fenomenología propone explicar la experiencia antes de describirla.", "r": "a", "e": "Es al revés: primero describir con cuidado, después, si hace falta, explicar."},
+  {"t": "Medard Boss organizó seminarios en los que Heidegger enseñó a médicos.", "r": "b", "e": "Los seminarios de Zollikon se hicieron entre 1959 y 1969."},
+  {"t": "Para Boss, cada elemento de un sueño es un símbolo que hay que traducir.", "r": "a", "e": "Boss describía el mundo del sueño y la forma de estar en él, sin traducir símbolos."},
+  {"t": "Emmy van Deurzen propone cuatro dimensiones: física, social, personal y espiritual.", "r": "b", "e": "Amplió los tres mundos de Binswanger con una dimensión espiritual."},
+  {"t": "La terapia existencial británica tiene muchos ensayos clínicos controlados.", "r": "a", "e": "Privilegia la reflexión filosófica y tiene poca investigación de ese tipo."}
+]);
+
+LAB.quiz("presencia-encuentro-mitos", [
+  {"t": "Para Bugental, hablar sobre un problema es lo mismo que estar presente en él.", "r": "a", "e": "Bugental distinguía hablar sobre algo de estar en algo, y buscaba lo segundo."},
+  {"t": "James Bugental fue el primer presidente de la Asociación de Psicología Humanista.", "r": "b", "e": "Lo fue en 1962."},
+  {"t": "Jourard recomendaba contar todo a todo el mundo.", "r": "a", "e": "Hablaba de una autorrevelación adecuada: a la persona correcta, en el momento correcto."},
+  {"t": "La autorrevelación tiende a ser recíproca.", "r": "b", "e": "Jourard mostró que cuando alguien se abre, el otro tiende a abrirse."},
+  {"t": "Moustakas consideraba toda soledad como algo dañino.", "r": "a", "e": "Distinguió la soledad existencial, valiosa, de la ansiedad de la soledad."},
+  {"t": "Schneider propone que la salud está en moverse entre constricción y expansión.", "r": "b", "e": "El problema es quedarse fijado en uno de los dos polos."}
+]);
+
+LAB.quiz("curso-vida-madurez-mitos", [
+  {"t": "Charlotte Bühler estudió la vida humana como un recorrido orientado a metas.", "r": "b", "e": "Lo hizo a partir de cientos de biografías, en Viena."},
+  {"t": "Para Allport, un motivo siempre conserva la razón que le dio origen.", "r": "a", "e": "La autonomía funcional dice lo contrario: un motivo puede independizarse de su origen."},
+  {"t": "Karl Jaspers fue psiquiatra antes que filósofo.", "r": "b", "e": "Escribió la Psicopatología general en 1913, trabajando en Heidelberg."},
+  {"t": "Las situaciones límite se resuelven con la técnica adecuada.", "r": "a", "e": "Según Jaspers, frente a ellas fracasan las soluciones técnicas y hay que tomar posición."},
+  {"t": "En las artes expresivas de Natalie Rogers, el terapeuta interpreta el dibujo.", "r": "a", "e": "El sentido lo encuentra la persona; el terapeuta no interpreta las obras."}
+]);
+
+LAB.quiz("bienestar-psicologico-mitos", [
     { t: "Sentirse bien y estar bien psicológicamente son exactamente lo mismo.", r: "a", e: "Mito. Carol Ryff distinguió el bienestar hedónico (sentirse bien) del eudaimónico (desarrollarse)." },
     { t: "Una persona puede no tener ningún trastorno y, aun así, no estar bien.", r: "b", e: "Verdad. Corey Keyes llamó languidecer a ese estado." },
     { t: "Según Diener, el bienestar subjetivo tiene tres componentes.", r: "b", e: "Verdad. Satisfacción con la vida, emociones agradables frecuentes y emociones desagradables poco frecuentes." },

@@ -77,6 +77,8 @@ Es la dimensión espiritual de la persona, entendida no en sentido religioso, si
 
 Es la posibilidad de decir sí a la vida a pesar del dolor, la culpa y la muerte, transformándolos en logro, en cambio y en motivo para actuar.
 
+Sus continuadores más conocidos son [Elisabeth Lukas](/recursos/elisabeth-lukas/) y [Alfried Längle](/recursos/alfried-langle/), que desarrolló el análisis existencial. Para practicar, probá el [laboratorio del análisis existencial](/laboratorio-del-analisis-existencial/).
+
 ## Para seguir leyendo
 
 - Frankl, V. E. (1946). *El hombre en busca de sentido*.

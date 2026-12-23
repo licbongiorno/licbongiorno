@@ -78,6 +78,8 @@ Es una fuerza vital que puede volverse creativa o destructiva, como el enojo o e
 
 Fue su principal introductor en Estados Unidos, sobre todo a partir del libro *Existence* (1958), que coeditó.
 
+Su línea siguió con [James Bugental](/recursos/james-bugental/) y [Kirk Schneider](/recursos/kirk-schneider/). Mirá también [las escuelas de la psicología humanista y existencial](/recursos/escuelas-de-la-psicologia-humanista-y-existencial/) y el [laboratorio de la presencia y el encuentro](/laboratorio-de-la-presencia-y-el-encuentro/).
+
 ## Para seguir leyendo
 
 - May, R. (1950). *The Meaning of Anxiety*.

@@ -86,6 +86,8 @@ Cuando se vuelve aislamiento, se acompaña de tristeza persistente o aparecen pe
 Si la soledad viene acompañada de pensamientos de hacerte daño, no esperes: llamá al 911 o al Centro de Asistencia al Suicida, 135 (CABA y GBA) o 0800-345-1435 (todo el país). Más teléfonos en [Ayuda urgente](/ayuda-urgente/).
 :::fin
 
+Sobre la soledad existencial, leé [Clark Moustakas](/recursos/clark-moustakas/).
+
 ## Para seguir leyendo
 
 - Winnicott, D. W. (1958). «La capacidad para estar solo», incluido en *Los procesos de maduración y el ambiente facilitador* (1965).

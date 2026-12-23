@@ -81,6 +81,8 @@ Empatía, consideración positiva incondicional y congruencia (autenticidad) del
 
 Sí. Además de practicarse como enfoque propio, muchas de sus ideas, como la importancia de la empatía y la alianza terapéutica, se integraron en casi todas las psicoterapias.
 
+Para ver el resto de los autores y las escuelas existenciales, leé [las escuelas de la psicología humanista y existencial](/recursos/escuelas-de-la-psicologia-humanista-y-existencial/).
+
 ## Para seguir leyendo
 
 - Rogers, C. R. (1961). *El proceso de convertirse en persona*.
