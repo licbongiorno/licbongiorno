@@ -1,0 +1,170 @@
+<!--{
+  "ruta": "/laboratorio-de-los-rasgos/",
+  "titulo": "Laboratorio de los rasgos: Cinco Grandes, HEXACO y Gray",
+  "descripcion": "Ejercicios de personalidad: los Cinco Grandes en tu vida, la honestidad-humildad, freno y acelerador, y cómo cambian los rasgos.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Rasgos",
+      "/laboratorio-de-los-rasgos/"
+    ]
+  ],
+  "antetitulo": "Personalidad y diferencias individuales",
+  "h1": "Laboratorio de <em>los rasgos</em>",
+  "bajada": "¿Cómo te describirías en cinco palabras? Estos ejercicios toman los Cinco Grandes de McCrae y Costa, el HEXACO de Ashton y Lee y los sistemas de Jeffrey Gray.",
+  "respuesta": "El laboratorio de los rasgos propone ejercicios inspirados en los Cinco Grandes de McCrae y Costa, el modelo HEXACO de Ashton y Lee y la teoría de Jeffrey Gray: describirte en las cinco dimensiones, pensar la honestidad-humildad, reconocer tu freno y tu acelerador, y ver cómo cambiaron tus rasgos. No es un test ni da puntajes.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de los rasgos",
+  "articulos": [
+    "psicologia-de-la-personalidad-y-las-diferencias-individuales",
+    "mccrae-y-costa-los-cinco-grandes",
+    "ashton-y-lee-el-modelo-hexaco",
+    "jeffrey-gray"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios no son tests ni dan puntajes: son preguntas para pensar tu forma de ser a partir de modelos de la psicología de la personalidad. Una evaluación real requiere instrumentos validados y un profesional.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>McCrae y Costa ordenaron la personalidad en cinco grandes dimensiones. Ashton y Lee sumaron la honestidad-humildad. Jeffrey Gray propuso un sistema sensible al castigo y otro a la recompensa.</p>
+        <p>Para el marco general, leé <a href="/recursos/psicologia-de-la-personalidad-y-las-diferencias-individuales/">la psicología de la personalidad y las diferencias individuales</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin puntajes.</strong> Se trata de mirarte, no de clasificarte.</li>
+        <li><strong>Con matices.</strong> Los rasgos varían según la situación.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#cinco">Los Cinco Grandes en tu vida</a>
+      <a href="#honestidad">Honestidad y humildad</a>
+      <a href="#freno">Tu freno y tu acelerador</a>
+      <a href="#cambio">Cómo cambiaron tus rasgos</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="cinco" aria-labelledby="t-cinco">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-cinco">Los Cinco Grandes en tu vida</h2>
+      <p class="lab-estacion__bajada">Para cada dimensión, pensá en un ejemplo concreto de tu vida, no en un número.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Cinco dimensiones">
+          <label class="opcion"><input type="radio" name="ra-cinco" value="apertura" checked><span>Apertura</span></label>
+          <label class="opcion"><input type="radio" name="ra-cinco" value="responsabilidad"><span>Responsabilidad</span></label>
+          <label class="opcion"><input type="radio" name="ra-cinco" value="extraversion"><span>Extraversión</span></label>
+          <label class="opcion"><input type="radio" name="ra-cinco" value="amabilidad"><span>Amabilidad</span></label>
+          <label class="opcion"><input type="radio" name="ra-cinco" value="neuroticismo"><span>Neuroticismo</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="apertura"><p>Curiosidad, imaginación, gusto por lo nuevo.</p></div>
+        <div class="lab-panel" data-lab-panel="responsabilidad"><p>Orden, constancia, cumplimiento.</p></div>
+        <div class="lab-panel" data-lab-panel="extraversion"><p>Sociabilidad, energía con otros.</p></div>
+        <div class="lab-panel" data-lab-panel="amabilidad"><p>Cooperación, confianza, consideración.</p></div>
+        <div class="lab-panel" data-lab-panel="neuroticismo"><p>Tendencia a la preocupación y las emociones negativas.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="mis-cinco" data-lab-form-titulo="Mis cinco" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="mc-alta">Una dimensión en la que me reconozco alto, con un ejemplo</label><textarea class="lab-texto" id="mc-alta" rows="2"></textarea></div>
+          <div><label for="mc-baja">Una en la que me reconozco bajo, con un ejemplo</label><textarea class="lab-texto" id="mc-baja" rows="2"></textarea></div>
+          <div><label for="mc-otros">¿Cómo me describirían los que me conocen?</label><textarea class="lab-texto" id="mc-otros" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/mccrae-y-costa-los-cinco-grandes/">McCrae y Costa</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="honestidad" aria-labelledby="t-honestidad">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-honestidad">Honestidad y humildad</h2>
+      <p class="lab-estacion__bajada">Ashton y Lee propusieron un sexto factor. Pensalo sin juzgarte.</p>
+      <form class="lab-tarjeta" data-lab-form="honestidad" data-lab-form-titulo="Honestidad y humildad" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ho-tentacion">Una situación en la que me tentó sacar ventaja</label><textarea class="lab-texto" id="ho-tentacion" rows="2"></textarea></div>
+          <div><label for="ho-hice">Qué hice</label><textarea class="lab-texto" id="ho-hice" rows="1"></textarea></div>
+          <div><label for="ho-valoro">Qué valoro de la honestidad en otros</label><textarea class="lab-texto" id="ho-valoro" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/ashton-y-lee-el-modelo-hexaco/">Ashton y Lee</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="freno" aria-labelledby="t-freno">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-freno">Tu freno y tu acelerador</h2>
+      <p class="lab-estacion__bajada">Gray propuso dos sistemas. Todos tenemos los dos, en distinta medida.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Dos sistemas">
+          <label class="opcion"><input type="radio" name="ra-freno" value="freno" checked><span>Freno (BIS)</span></label>
+          <label class="opcion"><input type="radio" name="ra-freno" value="acelerador"><span>Acelerador (BAS)</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="freno"><p>Me detengo ante el riesgo, la novedad, la posibilidad de error.</p></div>
+        <div class="lab-panel" data-lab-panel="acelerador"><p>Me lanzo ante la recompensa, lo atractivo, lo nuevo.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="freno-acelerador" data-lab-form-titulo="Freno y acelerador" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="fa-freno">Una situación en que me frenó el miedo</label><textarea class="lab-texto" id="fa-freno" rows="1"></textarea></div>
+          <div><label for="fa-acelero">Una en que me aceleró el deseo</label><textarea class="lab-texto" id="fa-acelero" rows="1"></textarea></div>
+          <div><label for="fa-balance">¿Cuál de los dos me gustaría equilibrar?</label><textarea class="lab-texto" id="fa-balance" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/jeffrey-gray/">Jeffrey Gray</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="cambio" aria-labelledby="t-cambio">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-cambio">Cómo cambiaron tus rasgos</h2>
+      <p class="lab-estacion__bajada">Los rasgos son bastante estables, pero cambian de forma moderada con los años.</p>
+      <form class="lab-tarjeta" data-lab-form="cambio-rasgos" data-lab-form-titulo="Cambio de rasgos" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="cr-antes">Cómo era hace diez años</label><textarea class="lab-texto" id="cr-antes" rows="2"></textarea></div>
+          <div><label for="cr-ahora">Cómo soy ahora</label><textarea class="lab-texto" id="cr-ahora" rows="2"></textarea></div>
+          <div><label for="cr-que">Qué influyó en el cambio</label><textarea class="lab-texto" id="cr-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">La personalidad no es una cárcel.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="rasgos-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Ningún rasgo es bueno o malo en sí mismo, y ninguno es un destino. Si algo de tu forma de ser te hace sufrir mucho, consultá. Si estás en riesgo, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre personalidad y diferencias individuales: el <a href="/laboratorio-de-situaciones-y-relatos/">laboratorio de situaciones y relatos</a>, el <a href="/laboratorio-de-la-inteligencia-y-la-herencia/">laboratorio de la inteligencia y la herencia</a>. Para otra mirada sobre la inteligencia, mirá el <a href="/laboratorio-de-inteligencias-multiples/">laboratorio de inteligencias múltiples</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>McCrae, R. R. y Costa, P. T. (2003). <em>Personality in Adulthood</em>.</li>
+        <li>Ashton, M. C. y Lee, K. (2007). The HEXACO model.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

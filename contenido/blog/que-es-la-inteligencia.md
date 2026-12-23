@@ -70,6 +70,8 @@ Qué tiene investigación: los puntajes de CI predicen razonablemente el rendimi
 
 Para explorar otras facetas podés pasar por el [laboratorio de inteligencias múltiples](/laboratorio-de-inteligencias-multiples/) y por [técnicas psicométricas](/recursos/tecnicas-psicometricas/).
 
+Sobre la historia de su medición, leé [Alfred Binet](/recursos/alfred-binet/), [Charles Spearman](/recursos/charles-spearman/) y [el efecto Flynn](/recursos/james-flynn/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la inteligencia según la psicología?

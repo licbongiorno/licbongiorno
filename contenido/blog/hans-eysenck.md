@@ -34,6 +34,8 @@ Hans J. Eysenck nació en Berlín en 1916. Se fue de Alemania en los años trein
 
 Eysenck muestra que una figura puede impulsar avances importantes —la exigencia de evidencia, la terapia de conducta— y a la vez defender ideas dañinas o publicar estudios que no resisten el examen.
 
+Sobre su discípulo y crítico, leé [Jeffrey Gray](/recursos/jeffrey-gray/); sobre el modelo que se impuso después, [los Cinco Grandes](/recursos/mccrae-y-costa-los-cinco-grandes/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué dijo Eysenck sobre la psicoterapia?

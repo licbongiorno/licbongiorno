@@ -76,6 +76,8 @@ Qué tiene investigación: los cinco grandes rasgos tienen buen respaldo estadí
 
 Si querés pensar tus patrones desde la mirada junguiana, podés pasar por el [laboratorio de complejos y tipos](/laboratorio-de-complejos-y-tipos/).
 
+Para los autores que estudiaron los rasgos, de Galton a los Cinco Grandes, leé [la psicología de la personalidad y las diferencias individuales](/recursos/psicologia-de-la-personalidad-y-las-diferencias-individuales/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la personalidad?

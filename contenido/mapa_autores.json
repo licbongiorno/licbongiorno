@@ -3591,6 +3591,94 @@
       "x": 2013,
       "escuela": "pa",
       "resumen": "El coraje de no gustar."
+    },
+    {
+      "slug": "francis-galton",
+      "corto": "Galton",
+      "anios": "1822–1911",
+      "x": 1822,
+      "escuela": "cc",
+      "resumen": "Correlación y herencia."
+    },
+    {
+      "slug": "alfred-binet",
+      "corto": "Binet",
+      "anios": "1857–1911",
+      "x": 1857,
+      "escuela": "des",
+      "resumen": "La primera escala de inteligencia."
+    },
+    {
+      "slug": "charles-spearman",
+      "corto": "Spearman",
+      "anios": "1863–1945",
+      "x": 1863,
+      "escuela": "cc",
+      "resumen": "El factor g."
+    },
+    {
+      "slug": "raymond-cattell",
+      "corto": "Cattell",
+      "anios": "1905–1998",
+      "x": 1905,
+      "escuela": "cc",
+      "resumen": "16PF; fluida y cristalizada."
+    },
+    {
+      "slug": "mccrae-y-costa-los-cinco-grandes",
+      "corto": "McCrae y Costa",
+      "anios": "desde 1985",
+      "x": 1985,
+      "escuela": "cc",
+      "resumen": "Los Cinco Grandes."
+    },
+    {
+      "slug": "ashton-y-lee-el-modelo-hexaco",
+      "corto": "Ashton y Lee",
+      "anios": "desde 2004",
+      "x": 2004,
+      "escuela": "cc",
+      "resumen": "El modelo HEXACO."
+    },
+    {
+      "slug": "jeffrey-gray",
+      "corto": "Gray",
+      "anios": "1934–2004",
+      "x": 1934,
+      "escuela": "cc",
+      "resumen": "Inhibición y activación."
+    },
+    {
+      "slug": "walter-mischel",
+      "corto": "Mischel",
+      "anios": "1930–2018",
+      "x": 1930,
+      "escuela": "cc",
+      "resumen": "Persona y situación."
+    },
+    {
+      "slug": "dan-mcadams",
+      "corto": "McAdams",
+      "anios": "desde 1995",
+      "x": 1995,
+      "escuela": "hum",
+      "resumen": "La identidad narrativa."
+    },
+    {
+      "slug": "robert-plomin",
+      "corto": "Plomin",
+      "anios": "desde 2018",
+      "x": 2018,
+      "escuela": "cc",
+      "resumen": "Genética de la conducta."
+    },
+    {
+      "slug": "james-flynn",
+      "corto": "Flynn",
+      "anios": "1934–2020",
+      "x": 1934,
+      "escuela": "cc",
+      "resumen": "El efecto Flynn."
     }
   ],
   "relaciones": [
@@ -5999,6 +6087,48 @@
       "a": "kishimi-y-koga-el-coraje-de-no-gustar",
       "tipo": "influencia",
       "nota": "Una nueva difusión."
+    },
+    {
+      "de": "francis-galton",
+      "a": "charles-spearman",
+      "tipo": "influencia",
+      "nota": "La medición de las diferencias."
+    },
+    {
+      "de": "charles-spearman",
+      "a": "raymond-cattell",
+      "tipo": "formacion",
+      "nota": "El análisis factorial."
+    },
+    {
+      "de": "hans-eysenck",
+      "a": "jeffrey-gray",
+      "tipo": "formacion",
+      "nota": "De discípulo a crítico."
+    },
+    {
+      "de": "gordon-allport",
+      "a": "walter-mischel",
+      "tipo": "ruptura",
+      "nota": "Rasgos y situación."
+    },
+    {
+      "de": "erik-erikson",
+      "a": "dan-mcadams",
+      "tipo": "influencia",
+      "nota": "La generatividad."
+    },
+    {
+      "de": "mccrae-y-costa-los-cinco-grandes",
+      "a": "ashton-y-lee-el-modelo-hexaco",
+      "tipo": "dialogo",
+      "nota": "Cinco o seis factores."
+    },
+    {
+      "de": "alfred-binet",
+      "a": "james-flynn",
+      "tipo": "dialogo",
+      "nota": "La inteligencia no es fija."
     }
   ]
 }

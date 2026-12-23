@@ -66,6 +66,8 @@ Sobre la moratoria en Japón, leé [Keigo Okonogi](/recursos/keigo-okonogi/), y 
 
 Sobre los estados de identidad que se inspiraron en su obra, leé [James Marcia](/recursos/james-marcia/).
 
+Sobre la generatividad en los relatos de vida, leé [Dan McAdams](/recursos/dan-mcadams/).
+
 ## Preguntas frecuentes
 
 ### ¿Cuáles son las etapas de Erikson?

@@ -1,0 +1,156 @@
+<!--{
+  "ruta": "/laboratorio-de-la-inteligencia-y-la-herencia/",
+  "titulo": "Laboratorio de inteligencia y herencia: Binet, Flynn y Plomin",
+  "descripcion": "Ejercicios sobre inteligencia: lo que te dijeron de chico, fluida y cristalizada, el efecto Flynn y lo que heredás y lo que no.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Inteligencia y herencia",
+      "/laboratorio-de-la-inteligencia-y-la-herencia/"
+    ]
+  ],
+  "antetitulo": "Personalidad y diferencias individuales",
+  "h1": "Laboratorio de <em>la inteligencia y la herencia</em>",
+  "bajada": "¿Te dijeron alguna vez que no eras bueno para algo? Estos ejercicios toman a Alfred Binet, Raymond Cattell, James Flynn y Robert Plomin.",
+  "respuesta": "El laboratorio de la inteligencia y la herencia propone ejercicios inspirados en Alfred Binet, Raymond Cattell, James Flynn y Robert Plomin: revisar las etiquetas que recibiste de chico, distinguir tu inteligencia fluida de la cristalizada, pensar el efecto Flynn en tu familia y separar lo heredado de lo vivido. No es un test ni mide inteligencia.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de la inteligencia y la herencia",
+  "articulos": [
+    "psicologia-de-la-personalidad-y-las-diferencias-individuales",
+    "alfred-binet",
+    "james-flynn",
+    "robert-plomin"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios no son tests ni dan puntajes: son preguntas para pensar tu forma de ser a partir de modelos de la psicología de la personalidad. Una evaluación real requiere instrumentos validados y un profesional.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Alfred Binet creó el primer test de inteligencia y advirtió que no medía algo fijo. Raymond Cattell distinguió la inteligencia fluida de la cristalizada. James Flynn mostró que los puntajes subieron durante el siglo XX por cambios en el ambiente. Robert Plomin estudió el peso de la herencia.</p>
+        <p>Para el marco general, leé <a href="/recursos/psicologia-de-la-personalidad-y-las-diferencias-individuales/">la psicología de la personalidad y las diferencias individuales</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin puntajes.</strong> Se trata de mirarte, no de clasificarte.</li>
+        <li><strong>Con matices.</strong> Los rasgos varían según la situación.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#etiquetas">Las etiquetas de la infancia</a>
+      <a href="#fluida">Fluida y cristalizada</a>
+      <a href="#flynn">El efecto Flynn en tu familia</a>
+      <a href="#herencia">Lo heredado y lo vivido</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="etiquetas" aria-labelledby="t-etiquetas">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-etiquetas">Las etiquetas de la infancia</h2>
+      <p class="lab-estacion__bajada">Binet criticaba el «pesimismo brutal» de quienes creían que la inteligencia es fija.</p>
+      <form class="lab-tarjeta" data-lab-form="etiquetas" data-lab-form-titulo="Etiquetas" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="et-dijeron">Algo que me dijeron de chico sobre mi capacidad</label><textarea class="lab-texto" id="et-dijeron" rows="1"></textarea></div>
+          <div><label for="et-crei">Cuánto lo creí</label><textarea class="lab-texto" id="et-crei" rows="1"></textarea></div>
+          <div><label for="et-hoy">Qué evidencia tengo hoy a favor y en contra</label><textarea class="lab-texto" id="et-hoy" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/alfred-binet/">Alfred Binet</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="fluida" aria-labelledby="t-fluida">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-fluida">Fluida y cristalizada</h2>
+      <p class="lab-estacion__bajada">Cattell y Horn distinguieron dos formas de inteligencia. Con los años, la cristalizada suele crecer.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Dos formas">
+          <label class="opcion"><input type="radio" name="ih-fc" value="fluida" checked><span>Fluida</span></label>
+          <label class="opcion"><input type="radio" name="ih-fc" value="cristalizada"><span>Cristalizada</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="fluida"><p>Resolver problemas nuevos, razonar sin conocimientos previos.</p></div>
+        <div class="lab-panel" data-lab-panel="cristalizada"><p>Conocimientos, vocabulario, experiencia acumulada.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="fluida-cristalizada" data-lab-form-titulo="Fluida y cristalizada" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="fc-fluida">Algo nuevo que resolví hace poco</label><textarea class="lab-texto" id="fc-fluida" rows="1"></textarea></div>
+          <div><label for="fc-crist">Algo que sé gracias a la experiencia</label><textarea class="lab-texto" id="fc-crist" rows="1"></textarea></div>
+          <div><label for="fc-aprender">Algo que me gustaría aprender</label><textarea class="lab-texto" id="fc-aprender" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/raymond-cattell/">Raymond Cattell</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="flynn" aria-labelledby="t-flynn">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-flynn">El efecto Flynn en tu familia</h2>
+      <p class="lab-estacion__bajada">Flynn mostró que cada generación piensa de forma más abstracta, por cambios en el ambiente.</p>
+      <form class="lab-tarjeta" data-lab-form="flynn-familia" data-lab-form-titulo="Flynn en la familia" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ff-abuelos">Cómo pensaban o resolvían problemas mis abuelos</label><textarea class="lab-texto" id="ff-abuelos" rows="2"></textarea></div>
+          <div><label for="ff-yo">Qué hago yo distinto</label><textarea class="lab-texto" id="ff-yo" rows="2"></textarea></div>
+          <div><label for="ff-valor">Qué sabían ellos que yo no sé</label><textarea class="lab-texto" id="ff-valor" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/james-flynn/">James Flynn</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="herencia" aria-labelledby="t-herencia">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-herencia">Lo heredado y lo vivido</h2>
+      <p class="lab-estacion__bajada">Plomin mostró que la herencia pesa, pero también lo que cada uno vive por su cuenta.</p>
+      <form class="lab-tarjeta" data-lab-form="heredado-vivido" data-lab-form-titulo="Heredado y vivido" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="hv-parecido">Algo en lo que me parezco a mi familia</label><textarea class="lab-texto" id="hv-parecido" rows="1"></textarea></div>
+          <div><label for="hv-distinto">Algo en lo que soy distinto a mis hermanos</label><textarea class="lab-texto" id="hv-distinto" rows="1"></textarea></div>
+          <div><label for="hv-experiencia">Una experiencia propia que me marcó</label><textarea class="lab-texto" id="hv-experiencia" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">La heredabilidad no es destino. Más en <a href="/recursos/robert-plomin/">Robert Plomin</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="inteligencia-herencia-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Ningún rasgo es bueno o malo en sí mismo, y ninguno es un destino. Si algo de tu forma de ser te hace sufrir mucho, consultá. Si estás en riesgo, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre personalidad y diferencias individuales: el <a href="/laboratorio-de-los-rasgos/">laboratorio de los rasgos</a>, el <a href="/laboratorio-de-situaciones-y-relatos/">laboratorio de situaciones y relatos</a>. Para otra mirada sobre la inteligencia, mirá el <a href="/laboratorio-de-inteligencias-multiples/">laboratorio de inteligencias múltiples</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Flynn, J. R. (2007). <em>What Is Intelligence?</em></li>
+        <li>Plomin, R. (2018). <em>Blueprint</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

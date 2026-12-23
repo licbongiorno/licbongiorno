@@ -76,6 +76,8 @@ En clínica, aparece como un recordatorio: antes de decirle a alguien que «no s
 - **Lo que no es:** no son «estilos de aprendizaje» (otra idea muy difundida y poco respaldada). Gardner mismo ha tomado distancia de esa lectura.
 - Las propuestas de Sternberg, por su parte, tienen más apoyo empírico en el aspecto práctico, aunque también reciben críticas.
 
+Sobre la idea contraria de un factor general, leé [Charles Spearman](/recursos/charles-spearman/).
+
 ## Preguntas frecuentes
 
 ### ¿Cuáles son las inteligencias múltiples de Gardner?

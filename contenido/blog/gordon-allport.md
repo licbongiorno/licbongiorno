@@ -38,6 +38,8 @@ Un hombre empezó a tocar la guitarra para impresionar a una chica. Cuarenta añ
 
 Sobre la reducción del prejuicio en el aula, leé [Elliot Aronson](/recursos/elliot-aronson/).
 
+Sobre quien cuestionó el poder de los rasgos, leé [Walter Mischel](/recursos/walter-mischel/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la autonomía funcional de los motivos?

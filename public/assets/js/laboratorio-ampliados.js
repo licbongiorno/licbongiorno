@@ -837,6 +837,27 @@
   { t: "Estos ejercicios sirven para acercarse a la propia psique, no para diagnosticarla.", r: "b", e: "Y si una imagen te angustia, el laboratorio sugiere dejarla y volver a la respiración. Este trabajo, en la terapia junguiana, se acompaña con tiempo." },
   ]);
 
+  LAB.quiz("rasgos-mitos", [
+  {"t": "Los Cinco Grandes son apertura, responsabilidad, extraversión, amabilidad y neuroticismo.", "r": "b", "e": "Según McCrae y Costa."},
+  {"t": "La personalidad no cambia nada en la adultez.", "r": "a", "e": "Es bastante estable, pero cambia de forma moderada."},
+  {"t": "El modelo HEXACO suma el factor honestidad-humildad.", "r": "b", "e": "Propuesto por Ashton y Lee."},
+  {"t": "Para Gray, el sistema de inhibición es sensible a la recompensa.", "r": "a", "e": "Es sensible al castigo y la novedad; el de activación, a la recompensa."},
+  {"t": "Un test rápido de internet mide con precisión tu personalidad.", "r": "a", "e": "Las versiones breves tienen poca precisión."}
+  ]);
+  LAB.quiz("situaciones-relatos-mitos", [
+  {"t": "Mischel mostró que los rasgos predicen poco la conducta en situaciones concretas.", "r": "b", "e": "En Personality and Assessment (1968)."},
+  {"t": "El test del malvavisco predice con fuerza el éxito futuro.", "r": "a", "e": "Una replicación de 2018 encontró efectos mucho menores."},
+  {"t": "Los perfiles «si… entonces» describen patrones estables según la situación.", "r": "b", "e": "Propuestos con Yuichi Shoda."},
+  {"t": "McAdams propuso tres niveles: rasgos, adaptaciones y relato.", "r": "b", "e": "La identidad narrativa es el tercero."},
+  {"t": "Toda historia de vida debería tener un final redentor.", "r": "a", "e": "Forzar un lado bueno puede doler."}
+  ]);
+  LAB.quiz("inteligencia-herencia-mitos", [
+  {"t": "Binet creía que la inteligencia es una cantidad fija.", "r": "a", "e": "Sostenía que puede desarrollarse."},
+  {"t": "Los puntajes de cociente intelectual subieron durante el siglo XX.", "r": "b", "e": "Es el efecto Flynn."},
+  {"t": "La inteligencia cristalizada suele crecer con la edad.", "r": "b", "e": "Por la experiencia acumulada."},
+  {"t": "Heredabilidad alta significa que el ambiente no importa.", "r": "a", "e": "Describe poblaciones y cambia según el ambiente."},
+  {"t": "Galton acuñó la palabra eugenesia.", "r": "b", "e": "En 1883; hoy sus ideas se rechazan."}
+  ]);
   LAB.quiz("estilo-vida-mitos", [
   {"t": "Para Adler, el primer recuerdo dice algo de cómo vemos la vida hoy.", "r": "b", "e": "No importa si es exacto."},
   {"t": "Los grandes estudios confirman que el orden de nacimiento define la personalidad.", "r": "a", "e": "No encontraron efectos importantes."},
