@@ -53,6 +53,8 @@ Por último, Balint es menos conocido que otros analistas de su generación, en 
 
 Para el resto del grupo independiente, leé [la escuela inglesa de psicoanálisis](/recursos/escuela-inglesa-de-psicoanalisis/).
 
+Sobre otros autores de la escuela de Budapest, leé [la psicología de Europa central y del este](/recursos/psicologia-de-europa-central-y-del-este/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la falta básica?

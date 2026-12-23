@@ -69,6 +69,8 @@ Los aprendizajes de este trabajo hoy parecen naturales: que los padres puedan ac
 
 Los bebés que Spitz observó vivían, además, en condiciones precarias: poca estimulación y poco personal. Es difícil separar en ese contexto el peso de cada factor. Eso no quita valor a su señal de alarma, pero obliga a no atribuir todo a una sola causa. En la práctica actual, esta idea se usa para atender el vínculo, no para culpar a nadie.
 
+Sobre estudios parecidos en Praga, leé [Langmeier y Matějček](/recursos/langmeier-y-matejcek/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es el hospitalismo?

@@ -1,0 +1,160 @@
+<!--{
+  "ruta": "/laboratorio-del-trabajo-y-el-curso-de-la-vida/",
+  "titulo": "Laboratorio del trabajo y el curso de la vida: Jahoda y Bühler",
+  "descripcion": "Ejercicios de psicología de Europa central: las funciones ocultas de tu trabajo, tu semana sin estructura, tus metas en cada etapa y el balance de tu vida.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Trabajo y curso de la vida",
+      "/laboratorio-del-trabajo-y-el-curso-de-la-vida/"
+    ]
+  ],
+  "antetitulo": "Europa central y del este",
+  "h1": "Laboratorio del <em>trabajo y el curso de la vida</em>",
+  "bajada": "¿Qué te da el trabajo además de dinero? ¿Qué metas organizan tu vida? Estos ejercicios toman a Marie Jahoda y a Charlotte Bühler.",
+  "respuesta": "El laboratorio del trabajo y el curso de la vida propone ejercicios inspirados en Marie Jahoda y Charlotte Bühler: revisar las funciones ocultas de tu trabajo, imaginar una semana sin esa estructura, mapear tus metas en cada etapa de la vida y hacer un balance provisorio. Son herramientas de reflexión y no reemplazan una consulta.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio del trabajo y el curso de la vida",
+  "articulos": [
+    "psicologia-de-europa-central-y-del-este",
+    "marie-jahoda-y-marienthal",
+    "charlotte-y-karl-buhler"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios toman ideas de psicólogos y pedagogos de Budapest, Viena, Varsovia, Praga, Cracovia y Zagreb para pensar tu propia historia. Algunos tocan la infancia o la familia, y pueden remover recuerdos. No reemplazan una consulta.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Marie Jahoda estudió el desempleo en Marienthal y propuso que el trabajo cumple funciones ocultas: estructura el tiempo, da contacto social, propósito, estatus y actividad. Charlotte Bühler estudió las metas que organizan el curso de la vida.</p>
+        <p>Para el marco general, leé <a href="/recursos/psicologia-de-europa-central-y-del-este/">la psicología de Europa central y del este</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>A tu ritmo.</strong> Elegí la estación que te llame.</li>
+        <li><strong>Con cuidado.</strong> Podés saltear lo que te remueva demasiado.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#funciones">Las funciones ocultas</a>
+      <a href="#semana">Una semana sin estructura</a>
+      <a href="#metas">Tus metas en cada etapa</a>
+      <a href="#balance">Un balance provisorio</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="funciones" aria-labelledby="t-funciones">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-funciones">Las funciones ocultas</h2>
+      <p class="lab-estacion__bajada">Para Jahoda, el trabajo da mucho más que un salario. Mirá qué te da el tuyo, o qué te daba tu última actividad.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Funciones latentes del trabajo">
+          <label class="opcion"><input type="radio" name="tc-funciones" value="tiempo" checked><span>Estructura del tiempo</span></label>
+          <label class="opcion"><input type="radio" name="tc-funciones" value="contacto"><span>Contacto social</span></label>
+          <label class="opcion"><input type="radio" name="tc-funciones" value="proposito"><span>Propósito compartido</span></label>
+          <label class="opcion"><input type="radio" name="tc-funciones" value="estatus"><span>Estatus e identidad</span></label>
+          <label class="opcion"><input type="radio" name="tc-funciones" value="actividad"><span>Actividad</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="tiempo"><p>Horarios, días distintos, un ritmo.</p></div>
+        <div class="lab-panel" data-lab-panel="contacto"><p>Personas fuera de la familia.</p></div>
+        <div class="lab-panel" data-lab-panel="proposito"><p>Ser parte de algo más grande.</p></div>
+        <div class="lab-panel" data-lab-panel="estatus"><p>Saber quién soy y qué lugar ocupo.</p></div>
+        <div class="lab-panel" data-lab-panel="actividad"><p>Hacer, moverse, usar mis capacidades.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="mis-funciones" data-lab-form-titulo="Mis funciones" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="mf-mas">La función que más me da</label><textarea class="lab-texto" id="mf-mas" rows="1"></textarea></div>
+          <div><label for="mf-menos">La que menos</label><textarea class="lab-texto" id="mf-menos" rows="1"></textarea></div>
+          <div><label for="mf-otro">Otro lugar donde podría encontrarla</label><textarea class="lab-texto" id="mf-otro" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/marie-jahoda-y-marienthal/">Marie Jahoda</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="semana" aria-labelledby="t-semana">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-semana">Una semana sin estructura</h2>
+      <p class="lab-estacion__bajada">En Marienthal, el tiempo se deshizo. Imaginá una semana sin trabajo, estudio ni obligaciones.</p>
+      <form class="lab-tarjeta" data-lab-form="semana-sin-estructura" data-lab-form-titulo="Una semana sin estructura" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ss-extrano">Lo que extrañaría</label><textarea class="lab-texto" id="ss-extrano" rows="2"></textarea></div>
+          <div><label for="ss-haria">Lo que haría para no perderme</label><textarea class="lab-texto" id="ss-haria" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Si atravesás desempleo, jubilación o licencia, armar una rutina propia ayuda.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="metas" aria-labelledby="t-metas">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-metas">Tus metas en cada etapa</h2>
+      <p class="lab-estacion__bajada">Charlotte Bühler estudió cómo cambian las metas a lo largo de la vida.</p>
+      <form class="lab-tarjeta" data-lab-form="mis-metas" data-lab-form-titulo="Mis metas" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="mm-joven">Lo que buscaba de joven</label><textarea class="lab-texto" id="mm-joven" rows="2"></textarea></div>
+          <div><label for="mm-ahora">Lo que busco ahora</label><textarea class="lab-texto" id="mm-ahora" rows="2"></textarea></div>
+          <div><label for="mm-cambio">Qué cambió y por qué</label><textarea class="lab-texto" id="mm-cambio" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/charlotte-y-karl-buhler/">Charlotte y Karl Bühler</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="balance" aria-labelledby="t-balance">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-balance">Un balance provisorio</h2>
+      <p class="lab-estacion__bajada">Para Bühler, en ciertas etapas revisamos lo vivido. Hacé un balance provisorio, sin cerrar nada.</p>
+      <form class="lab-tarjeta" data-lab-form="un-balance" data-lab-form-titulo="Un balance" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ub-logre">Lo que logré</label><textarea class="lab-texto" id="ub-logre" rows="2"></textarea></div>
+          <div><label for="ub-falta">Lo que todavía quiero</label><textarea class="lab-texto" id="ub-falta" rows="2"></textarea></div>
+          <div><label for="ub-suelto">Lo que puedo soltar</label><textarea class="lab-texto" id="ub-suelto" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Un balance no es un juicio: es una pausa para orientarse.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="trabajo-curso-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si al recordar tu infancia aparecen recuerdos de maltrato o abandono que te desbordan, o si el alcohol es un problema en tu casa, buscá apoyo profesional. Si estás en peligro, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre la psicología de Europa central y del este: el <a href="/laboratorio-del-aferramiento-y-la-privacion/">laboratorio del aferramiento y la privación</a>, el <a href="/laboratorio-del-respeto-al-nino/">laboratorio del respeto al niño</a>, el <a href="/laboratorio-del-destino-familiar/">laboratorio del destino familiar</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Jahoda, M., Lazarsfeld, P. F. y Zeisel, H. (1933). <em>Los parados de Marienthal</em>.</li>
+        <li>Jahoda, M. (1982). <em>Empleo y desempleo</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

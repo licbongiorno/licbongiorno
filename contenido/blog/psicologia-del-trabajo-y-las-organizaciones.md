@@ -67,6 +67,8 @@ Si el trabajo te deja sin energía de manera sostenida, aparece insomnio, ansied
 
 Sobre el liderazgo en la cultura india, leé [Jai B. P. Sinha](/recursos/jai-b-p-sinha/).
 
+Sobre los efectos psicológicos del desempleo, leé [Marie Jahoda y Marienthal](/recursos/marie-jahoda-y-marienthal/).
+
 ## Preguntas frecuentes
 
 ### ¿Todo malestar laboral es burnout?

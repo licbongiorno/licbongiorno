@@ -66,6 +66,8 @@ De Ferenczi nos queda la actitud: tomar en serio la experiencia del paciente, se
 
 Sobre su redescubrimiento por los relacionales, leé [Lewis Aron](/recursos/lewis-aron/) y [los autores del psicoanálisis relacional](/recursos/autores-del-psicoanalisis-relacional/).
 
+Sobre sus discípulos de la escuela de Budapest, leé [Imre Hermann](/recursos/imre-hermann/) y [Géza Róheim](/recursos/geza-roheim/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la confusión de lenguas según Ferenczi?

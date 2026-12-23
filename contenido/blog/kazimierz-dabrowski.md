@@ -76,6 +76,8 @@ La teoría de Dąbrowski tiene un valor descriptivo y clínico, pero conviene co
 
 En síntesis, Dąbrowski ofrece una hipótesis para pensar ciertas crisis, no una receta ni una garantía. Sirve como mapa si ayuda a mirar con más curiosidad y menos juicio; deja de servir si se convierte en una exigencia más para quien ya está cansado.
 
+Sobre otros autores de la región, leé [la psicología de Europa central y del este](/recursos/psicologia-de-europa-central-y-del-este/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la desintegración positiva?

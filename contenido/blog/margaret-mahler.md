@@ -61,6 +61,8 @@ Las ideas de Mahler fueron muy usadas para pensar problemas de la vida adulta li
 
 Una advertencia: la lectura de Mahler no debería usarse para culpar a las madres. Describe un proceso que se da en la relación y que depende de muchos factores, entre ellos el entorno, los apoyos y el temperamento del niño. Y, como dijimos, la «fase de fusión» fue cuestionada, de modo que sus subfases se leen mejor como un mapa orientador que como una norma de desarrollo.
 
+Sobre otros autores de Budapest y Viena, leé [la psicología de Europa central y del este](/recursos/psicologia-de-europa-central-y-del-este/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la separación-individuación?

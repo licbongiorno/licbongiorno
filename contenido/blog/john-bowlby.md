@@ -65,6 +65,8 @@ El apego tiene mucha investigación, pero no es destino. Los estilos pueden camb
 
 Sobre su colaborador en el estudio del duelo, leé [Colin Murray Parkes](/recursos/colin-murray-parkes/).
 
+Sobre un antecedente húngaro de la teoría del apego, leé [Imre Hermann](/recursos/imre-hermann/), y sobre la privación infantil en Praga, [Langmeier y Matějček](/recursos/langmeier-y-matejcek/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la teoría del apego de Bowlby?

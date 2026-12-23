@@ -65,6 +65,8 @@ Frankl contó su experiencia, no hizo un estudio: de su testimonio no se puede d
 
 Sobre el sentido en el duelo, leé [Robert Neimeyer](/recursos/robert-neimeyer/).
 
+Sobre otros autores de Viena y Europa central, leé [la psicología de Europa central y del este](/recursos/psicologia-de-europa-central-y-del-este/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué le pasó a Viktor Frankl en los campos de concentración?

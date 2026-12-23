@@ -64,6 +64,8 @@ Hay varias respuestas posibles y no se excluyen. Puede haber transmisión por la
 
 Si en tu familia hay una historia de persecución, guerra o exilio y sentís que te atraviesa, es una experiencia legítima y se puede trabajar con un profesional, sin que haga falta una teoría que la confirme. Evitá las propuestas que prometan «cortar la herencia del trauma» en pocas sesiones. Si el malestar es intenso, consultá. Ante riesgo para vos o para otros, llamá al 911 o al Centro de Asistencia al Suicida: 135 (CABA y GBA) o 0800-345-1435 (todo el país).
 
+Sobre un estudio de los sobrevivientes de Auschwitz, leé [Antoni Kępiński](/recursos/antoni-kepinski/).
+
 ## Para seguir
 
 Este texto es parte de la serie sobre psicología judía: mirá el [mapa de la psicología judía](/recursos/mapa-de-la-psicologia-judia/) y el [glosario de psicología judía](/glosario-de-psicologia-judia/). Para la mirada de un sobreviviente sobre el sentido, [Viktor Frankl](/recursos/viktor-frankl/). Para otros contextos donde la violencia colectiva marca la salud mental, [Ignacio Martín-Baró](/recursos/ignacio-martin-baro/).

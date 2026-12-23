@@ -837,6 +837,34 @@
   { t: "Estos ejercicios sirven para acercarse a la propia psique, no para diagnosticarla.", r: "b", e: "Y si una imagen te angustia, el laboratorio sugiere dejarla y volver a la respiración. Este trabajo, en la terapia junguiana, se acompaña con tiempo." },
   ]);
 
+  LAB.quiz("aferramiento-mitos", [
+  {"t": "Imre Hermann describió un instinto de aferrarse.", "r": "b", "e": "Observando bebés y primates."},
+  {"t": "Bowlby nunca citó a Hermann.", "r": "a", "e": "Lo citó como antecedente de la teoría del apego."},
+  {"t": "Langmeier y Matějček describieron la privación psíquica en la infancia.", "r": "b", "e": "En 1963, en Praga."},
+  {"t": "Si un chico tiene todo lo material, no puede sufrir privación psíquica.", "r": "a", "e": "Puede faltar vínculo, estimulación o sentido aunque no falte nada material."},
+  {"t": "Una de las cinco necesidades es un futuro abierto.", "r": "b", "e": "Junto con estimulación, sentido, vínculo e identidad."}
+  ]);
+  LAB.quiz("respeto-nino-mitos", [
+  {"t": "Korczak escribió El derecho del niño al respeto.", "r": "b", "e": "En 1929."},
+  {"t": "El orfanato de Korczak tenía un tribunal de los propios chicos.", "r": "b", "e": "Y un parlamento y un periódico."},
+  {"t": "Para Korczak, los chicos son personas recién cuando crecen.", "r": "a", "e": "Para él, son personas plenas hoy."},
+  {"t": "Korczak abandonó a los chicos en 1942 para salvarse.", "r": "a", "e": "Se negó a abandonarlos y fue con ellos a Treblinka."},
+  {"t": "Se lo considera un inspirador de la Convención sobre los Derechos del Niño.", "r": "b", "e": "Aprobada en 1989."}
+  ]);
+  LAB.quiz("trabajo-curso-mitos", [
+  {"t": "El estudio de Marienthal encontró que el desempleo produce sobre todo rebelión.", "r": "a", "e": "Encontró sobre todo apatía y resignación."},
+  {"t": "Jahoda propuso que el trabajo estructura el tiempo.", "r": "b", "e": "Es una de sus funciones latentes."},
+  {"t": "Las funciones latentes del trabajo incluyen el contacto social.", "r": "b", "e": "Y el propósito, el estatus y la actividad."},
+  {"t": "Charlotte Bühler estudió las metas a lo largo de la vida.", "r": "b", "e": "En El curso de la vida humana como problema psicológico (1933)."},
+  {"t": "Karl Bühler propuso el modelo del órganon del lenguaje.", "r": "b", "e": "Expresión, apelación y representación."}
+  ]);
+  LAB.quiz("destino-familiar-mitos", [
+  {"t": "El test de Szondi tiene buen respaldo empírico.", "r": "a", "e": "No mostró validez en los estudios."},
+  {"t": "Szondi propuso un inconsciente familiar.", "r": "b", "e": "Entre el personal de Freud y el colectivo de Jung."},
+  {"t": "Kępiński estudió a sobrevivientes de Auschwitz.", "r": "b", "e": "Con su equipo de Cracovia."},
+  {"t": "En los clubes de Hudolin participa solo la persona que bebe.", "r": "a", "e": "Participa toda la familia."},
+  {"t": "Hudolin creó el primer club en Zagreb en 1964.", "r": "b", "e": "El método se difundió luego en Italia."}
+  ]);
   LAB.quiz("aldea-mitos", [
   {"t": "Thomas Lambo creó en Aro una aldea donde los pacientes vivían con sus familias.", "r": "b", "e": "Desde 1954, en Nigeria."},
   {"t": "En Fann, Henri Collomb prohibía la presencia de las familias.", "r": "a", "e": "Al contrario: abrió el hospital a las familias."},

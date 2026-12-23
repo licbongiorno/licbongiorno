@@ -54,6 +54,8 @@ La reforma psiquiátrica brasileña también bebió de Basaglia, que visitó el 
 
 Cerrar el manicomio sin construir servicios deja a las personas y a sus familias solas, y eso es lo que más cuestionan los críticos de cualquier reforma. La evidencia sobre modelos comunitarios es favorable en varios aspectos, pero sus resultados dependen de que haya equipos, viviendas, apoyo y financiamiento. Basaglia lo sabía: sin alternativas reales, la desinstitucionalización pierde sentido.
 
+Sobre otro psiquiatra comunitario muy influyente en Italia, leé [Vladimir Hudolin](/recursos/vladimir-hudolin/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué dice la ley 180 de Italia?
