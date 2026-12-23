@@ -70,6 +70,8 @@ Sobre la psicoanalista que lo analizó en Ginebra, leé [Sabina Spielrein](/recu
 
 Para otros autores del desarrollo, de Montessori a Baltes, leé [la psicología del desarrollo a lo largo de la vida](/recursos/psicologia-del-desarrollo-a-lo-largo-de-la-vida/).
 
+Sobre un discípulo que llevó sus ideas a la educación especial, leé [Reuven Feuerstein](/recursos/reuven-feuerstein/).
+
 ## Preguntas frecuentes
 
 ### ¿Cuáles son las etapas del desarrollo de Piaget?

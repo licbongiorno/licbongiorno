@@ -837,6 +837,27 @@
   { t: "Estos ejercicios sirven para acercarse a la propia psique, no para diagnosticarla.", r: "b", e: "Y si una imagen te angustia, el laboratorio sugiere dejarla y volver a la respiración. Este trabajo, en la terapia junguiana, se acompaña con tiempo." },
   ]);
 
+  LAB.quiz("aprendizaje-significativo-mitos", [
+  {"t": "Para Ausubel, lo más importante es lo que el alumno ya sabe.", "r": "b", "e": "Su frase más citada."},
+  {"t": "Memorizar y comprender son lo mismo.", "r": "a", "e": "El aprendizaje memorístico queda aislado y se olvida."},
+  {"t": "En la taxonomía revisada de Bloom, crear está en la cima.", "r": "b", "e": "Revisión de 2001."},
+  {"t": "Cuanta más información se da a la vez, mejor se aprende.", "r": "a", "e": "La memoria de trabajo es limitada."},
+  {"t": "Dewey creía que cualquier actividad educa por sí sola.", "r": "a", "e": "Insistía en la reflexión."}
+  ]);
+  LAB.quiz("practica-dificultad-mitos", [
+  {"t": "Releer el apunte varias veces es la mejor forma de estudiar.", "r": "a", "e": "Tomarse preguntas y espaciar funciona mejor."},
+  {"t": "Algunas dificultades al estudiar mejoran el aprendizaje duradero.", "r": "b", "e": "Las dificultades deseables de Bjork."},
+  {"t": "Según Ericsson, alcanza con acumular 10.000 horas de cualquier práctica.", "r": "a", "e": "Él rechazó esa simplificación."},
+  {"t": "Mezclar tipos de ejercicios puede ayudar más que practicar uno por uno.", "r": "b", "e": "La práctica intercalada."},
+  {"t": "Aprender latín entrena automáticamente toda la mente.", "r": "a", "e": "Thorndike mostró que la transferencia es limitada."}
+  ]);
+  LAB.quiz("expectativas-aula-mitos", [
+  {"t": "Las expectativas de un docente pueden influir en sus alumnos.", "r": "b", "e": "Aunque menos de lo que se popularizó."},
+  {"t": "El estudio de Pigmalión nunca fue criticado.", "r": "a", "e": "Recibió muchas críticas metodológicas."},
+  {"t": "Feuerstein sostenía que la inteligencia puede modificarse con mediación.", "r": "b", "e": "La modificabilidad cognitiva."},
+  {"t": "Decir «sos muy inteligente» es la retroalimentación más útil.", "r": "a", "e": "Ayuda más hablar del proceso."},
+  {"t": "Hattie destacó la retroalimentación entre lo que más influye.", "r": "b", "e": "En Visible Learning."}
+  ]);
   LAB.quiz("demandas-recursos-mitos", [
   {"t": "Según Karasek, lo más dañino es mucha demanda con poco control.", "r": "b", "e": "Los trabajos de alta tensión."},
   {"t": "El burnout es una enfermedad mental oficial.", "r": "a", "e": "La OMS lo considera un fenómeno laboral."},

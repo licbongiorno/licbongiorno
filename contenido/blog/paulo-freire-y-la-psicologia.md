@@ -73,6 +73,8 @@ Si te reconocés en esa voz interior que te descalifica con palabras ajenas, eso
 
 Sobre el teatro que nació de su pedagogía, leé [Augusto Boal](/recursos/augusto-boal/).
 
+Sobre otro pedagogo que unió educación y democracia, leé [John Dewey](/recursos/john-dewey/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la educación bancaria?

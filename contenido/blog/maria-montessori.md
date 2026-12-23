@@ -35,6 +35,8 @@ En casa, poner los platos de los chicos en un estante bajo para que puedan alcan
 - **Evidencia limitada.** Estudios como el de Lillard y Else-Quest (2006) y uno posterior con sorteo de vacantes (2017) encontraron efectos favorables, pero con muestras chicas.
 - **Una marca sin control.** Muchas escuelas usan el nombre sin seguir el método.
 
+Para otros autores de la educación, leé [los autores de la psicología educativa](/recursos/autores-de-la-psicologia-educativa/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es el ambiente preparado?

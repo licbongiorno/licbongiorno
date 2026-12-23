@@ -70,6 +70,8 @@ Una dificultad escolar también puede tener otras causas: problemas de visión o
 
 Si un chico o un adulto tiene dificultades persistentes para leer, escribir, calcular o sostener la atención, si hay angustia ante la escuela o un cambio brusco en su rendimiento, conviene consultar a un psicólogo o psicopedagogo. No hace falta esperar a que «repita el año».
 
+Para los autores de este campo, de Dewey a Hattie, leé [los autores de la psicología educativa](/recursos/autores-de-la-psicologia-educativa/).
+
 ## Preguntas frecuentes
 
 ### ¿Los estilos de aprendizaje existen?

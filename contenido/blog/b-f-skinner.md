@@ -68,6 +68,8 @@ El enfoque de Skinner dejó fuera lo que sucede dentro de la persona como explic
 
 Las aplicaciones también se discuten. Los programas conductuales intensivos para el autismo, por ejemplo, tienen defensores y críticos, y parte de la comunidad autista cuestiona sus objetivos. Lo que queda es una herramienta poderosa para entender cómo el ambiente moldea la conducta, que conviene usar con respeto por la persona.
 
+Sobre su antecesor, que formuló la ley del efecto, leé [Edward Thorndike](/recursos/edward-thorndike/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es el condicionamiento operante?

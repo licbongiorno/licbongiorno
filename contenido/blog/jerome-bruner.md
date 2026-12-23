@@ -35,6 +35,8 @@ Una persona que perdió su trabajo cuenta su historia de dos maneras: «todo me 
 
 Para otros autores de la psicología cultural, leé [las corrientes de la psicología cultural](/recursos/corrientes-de-la-psicologia-cultural/).
 
+Sobre el antecesor del aprendizaje activo, leé [John Dewey](/recursos/john-dewey/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es el andamiaje?

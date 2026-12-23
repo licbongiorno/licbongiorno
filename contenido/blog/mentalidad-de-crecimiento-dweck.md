@@ -66,6 +66,8 @@ Si trabajás con motivación y hábitos, podés mirar [la motivación](/recursos
 
 Está respaldado que las creencias sobre la capacidad se asocian, de manera modesta, con cómo se encara el fracaso. Está discutido que cambiar esa creencia con una intervención breve mejore de manera importante el rendimiento. No hay apoyo para la idea de que «todo es cuestión de actitud». Y conviene sospechar de cualquier programa que prometa resultados grandes a partir de un taller breve.
 
+Sobre la práctica que hace expertos, leé [Anders Ericsson](/recursos/anders-ericsson-y-la-practica-deliberada/); sobre las expectativas, [el efecto Pigmalión](/recursos/rosenthal-y-jacobson-el-efecto-pigmalion/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la mentalidad de crecimiento?

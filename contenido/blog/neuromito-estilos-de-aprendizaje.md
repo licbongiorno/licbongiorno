@@ -44,6 +44,8 @@ Porque etiquetar a un alumno («es visual») puede limitarlo: si se cree que no 
 
 Para seguir explorando, el [atlas del cerebro y la mente](/atlas/cerebro-y-mente/), la [neuropsicología](/recursos/neuropsicologia/) y el juego [Mito o verdad del cerebro](/juego-mito-o-verdad-del-cerebro/). En la serie: [el 10 % del cerebro](/recursos/neuromito-usamos-el-10-por-ciento-del-cerebro/), [los hemisferios](/recursos/neuromito-cerebro-izquierdo-y-cerebro-derecho/), [el cerebro reptiliano](/recursos/neuromito-el-cerebro-reptiliano/), [la dopamina](/recursos/neuromito-la-dopamina-es-el-placer/) y [la madurez a los 25](/recursos/neuromito-el-cerebro-madura-a-los-25/).
 
+Sobre técnicas que sí tienen respaldo, leé [Robert Bjork](/recursos/robert-bjork-y-las-dificultades-deseables/) y [John Sweller](/recursos/john-sweller-y-la-carga-cognitiva/).
+
 ## Preguntas frecuentes
 
 ### ¿Existen los estilos de aprendizaje visual, auditivo y kinestésico?

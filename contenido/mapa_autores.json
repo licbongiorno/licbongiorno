@@ -4383,6 +4383,86 @@
       "x": 2001,
       "escuela": "soc",
       "resumen": "Demandas y recursos."
+    },
+    {
+      "slug": "john-dewey",
+      "corto": "Dewey",
+      "anios": "1859–1952",
+      "x": 1859,
+      "escuela": "fil",
+      "resumen": "Aprender haciendo."
+    },
+    {
+      "slug": "edward-thorndike",
+      "corto": "Thorndike",
+      "anios": "1874–1949",
+      "x": 1874,
+      "escuela": "cc",
+      "resumen": "La ley del efecto."
+    },
+    {
+      "slug": "benjamin-bloom",
+      "corto": "Bloom",
+      "anios": "1913–1999",
+      "x": 1913,
+      "escuela": "des",
+      "resumen": "La taxonomía de objetivos."
+    },
+    {
+      "slug": "david-ausubel-y-el-aprendizaje-significativo",
+      "corto": "Ausubel",
+      "anios": "1918–2008",
+      "x": 1918,
+      "escuela": "cc",
+      "resumen": "El aprendizaje significativo."
+    },
+    {
+      "slug": "reuven-feuerstein",
+      "corto": "Feuerstein",
+      "anios": "1921–2014",
+      "x": 1921,
+      "escuela": "des",
+      "resumen": "La modificabilidad cognitiva."
+    },
+    {
+      "slug": "rosenthal-y-jacobson-el-efecto-pigmalion",
+      "corto": "Rosenthal",
+      "anios": "1933",
+      "x": 1933,
+      "escuela": "soc",
+      "resumen": "El efecto Pigmalión."
+    },
+    {
+      "slug": "john-sweller-y-la-carga-cognitiva",
+      "corto": "Sweller",
+      "anios": "1946",
+      "x": 1946,
+      "escuela": "cc",
+      "resumen": "La carga cognitiva."
+    },
+    {
+      "slug": "anders-ericsson-y-la-practica-deliberada",
+      "corto": "Ericsson",
+      "anios": "1947–2020",
+      "x": 1947,
+      "escuela": "cc",
+      "resumen": "La práctica deliberada."
+    },
+    {
+      "slug": "john-hattie",
+      "corto": "Hattie",
+      "anios": "1950",
+      "x": 1950,
+      "escuela": "des",
+      "resumen": "El aprendizaje visible."
+    },
+    {
+      "slug": "robert-bjork-y-las-dificultades-deseables",
+      "corto": "Bjork",
+      "anios": "desde 1994",
+      "x": 1994,
+      "escuela": "cc",
+      "resumen": "Las dificultades deseables."
     }
   ],
   "relaciones": [
@@ -7271,6 +7351,60 @@
       "a": "heinz-leymann-y-el-mobbing",
       "tipo": "dialogo",
       "nota": "El sufrimiento en el trabajo."
+    },
+    {
+      "de": "john-dewey",
+      "a": "jerome-bruner",
+      "tipo": "influencia",
+      "nota": "El aprendizaje activo."
+    },
+    {
+      "de": "edward-thorndike",
+      "a": "b-f-skinner",
+      "tipo": "influencia",
+      "nota": "De la ley del efecto al condicionamiento operante."
+    },
+    {
+      "de": "jean-piaget",
+      "a": "david-ausubel-y-el-aprendizaje-significativo",
+      "tipo": "dialogo",
+      "nota": "Los esquemas previos."
+    },
+    {
+      "de": "jean-piaget",
+      "a": "reuven-feuerstein",
+      "tipo": "formacion",
+      "nota": "Feuerstein estudió en Ginebra."
+    },
+    {
+      "de": "lev-vygotsky",
+      "a": "reuven-feuerstein",
+      "tipo": "dialogo",
+      "nota": "La mediación."
+    },
+    {
+      "de": "benjamin-bloom",
+      "a": "john-hattie",
+      "tipo": "influencia",
+      "nota": "Evidencia sobre qué funciona."
+    },
+    {
+      "de": "john-sweller-y-la-carga-cognitiva",
+      "a": "robert-bjork-y-las-dificultades-deseables",
+      "tipo": "dialogo",
+      "nota": "Cuánta dificultad ayuda."
+    },
+    {
+      "de": "anders-ericsson-y-la-practica-deliberada",
+      "a": "robert-bjork-y-las-dificultades-deseables",
+      "tipo": "dialogo",
+      "nota": "Práctica y memoria."
+    },
+    {
+      "de": "rosenthal-y-jacobson-el-efecto-pigmalion",
+      "a": "reuven-feuerstein",
+      "tipo": "dialogo",
+      "nota": "Creer que se puede."
     }
   ]
 }

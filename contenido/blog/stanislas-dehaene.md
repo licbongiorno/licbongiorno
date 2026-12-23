@@ -48,6 +48,8 @@ Durante mucho tiempo, estudiar la conciencia se consideró poco científico. A f
 
 Dehaene trabajó sobre todo en ciencia básica y educación, pero tiene consecuencias clínicas. Entender cómo el cerebro aprende a leer y a calcular ayuda a pensar la dislexia y la discalculia, y a diseñar intervenciones educativas. Sus investigaciones sobre percepción sin conciencia dialogan con la idea de que gran parte de lo que influye en nosotros no es consciente, aunque su sentido es distinto del inconsciente de la psicoterapia: un procesamiento automático, no un contenido reprimido. También interesan sus trabajos sobre cómo reconocer indicios de conciencia en personas con alteraciones graves, un campo en desarrollo y delicado.
 
+Para otros autores de la psicología educativa, leé [los autores de la psicología educativa](/recursos/autores-de-la-psicologia-educativa/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es el espacio de trabajo neuronal global?

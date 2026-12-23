@@ -1,0 +1,147 @@
+<!--{
+  "ruta": "/laboratorio-de-la-practica-y-la-dificultad/",
+  "titulo": "Laboratorio de práctica y dificultad: Bjork y Ericsson",
+  "descripcion": "Ejercicios de psicología educativa: la ilusión de saber, espaciar e intercalar, práctica deliberada y transferencia.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Práctica y dificultad",
+      "/laboratorio-de-la-practica-y-la-dificultad/"
+    ]
+  ],
+  "antetitulo": "Psicología educativa",
+  "h1": "Laboratorio de <em>la práctica y la dificultad</em>",
+  "bajada": "¿Por qué lo que cuesta se recuerda mejor? Estos ejercicios toman a Robert Bjork, Anders Ericsson y Edward Thorndike.",
+  "respuesta": "El laboratorio de la práctica y la dificultad propone ejercicios inspirados en Robert Bjork, Anders Ericsson y Edward Thorndike: detectar la ilusión de saber, planificar repasos espaciados e intercalados, diseñar práctica deliberada y pensar la transferencia. Sirve para estudiar o entrenar una habilidad.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de la práctica y la dificultad",
+  "articulos": [
+    "autores-de-la-psicologia-educativa",
+    "robert-bjork-y-las-dificultades-deseables",
+    "anders-ericsson-y-la-practica-deliberada",
+    "edward-thorndike"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios usan ideas de la psicología educativa para estudiar, enseñar o acompañar mejor. Sirven para estudiantes, docentes y familias. No reemplazan una evaluación profesional.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Robert Bjork mostró que algunas dificultades al estudiar ayudan a recordar. Anders Ericsson estudió la práctica que hace expertos. Edward Thorndike advirtió que lo aprendido no se transfiere solo.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-educativa/">los autores de la psicología educativa</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con algo concreto.</strong> Elegí un tema que estés estudiando o enseñando.</li>
+        <li><strong>A tu ritmo.</strong> Podés saltear lo que no quieras hacer.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#ilusion">La ilusión de saber</a>
+      <a href="#espaciar">Espaciar e intercalar</a>
+      <a href="#deliberada">Práctica deliberada</a>
+      <a href="#transfer">Llevarlo a otro lado</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="ilusion" aria-labelledby="t-ilusion">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-ilusion">La ilusión de saber</h2>
+      <p class="lab-estacion__bajada">Bjork advirtió que lo familiar parece sabido.</p>
+      <form class="lab-tarjeta" data-lab-form="ilusion" data-lab-form-titulo="Ilusión" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="il-tema">Un tema que siento que sé</label><textarea class="lab-texto" id="il-tema" rows="1"></textarea></div>
+          <div><label for="il-explica">Explicalo sin mirar</label><textarea class="lab-texto" id="il-explica" rows="2"></textarea></div>
+          <div><label for="il-falto">Qué me faltó</label><textarea class="lab-texto" id="il-falto" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Lo que no pudiste explicar es lo que hay que repasar. Más en <a href="/recursos/robert-bjork-y-las-dificultades-deseables/">Robert Bjork</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="espaciar" aria-labelledby="t-espaciar">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-espaciar">Espaciar e intercalar</h2>
+      <p class="lab-estacion__bajada">Repasar con intervalos y mezclar temas cuesta más, pero se recuerda mejor.</p>
+      <form class="lab-tarjeta" data-lab-form="espaciar" data-lab-form-titulo="Espaciar" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="es-dias">Mis próximos repasos (por ejemplo: mañana, en 3 días, en una semana)</label><textarea class="lab-texto" id="es-dias" rows="1"></textarea></div>
+          <div><label for="es-mezcla">Qué temas o tipos de ejercicios puedo mezclar</label><textarea class="lab-texto" id="es-mezcla" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más técnicas en el <a href="/laboratorio-de-aprender-a-aprender/">laboratorio de aprender a aprender</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="deliberada" aria-labelledby="t-deliberada">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-deliberada">Práctica deliberada</h2>
+      <p class="lab-estacion__bajada">Ericsson describió la práctica enfocada, incómoda y con retroalimentación.</p>
+      <form class="lab-tarjeta" data-lab-form="deliberada" data-lab-form-titulo="Deliberada" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="de-hab">Una habilidad que quiero mejorar</label><textarea class="lab-texto" id="de-hab" rows="1"></textarea></div>
+          <div><label for="de-punto">El punto exacto que me sale peor</label><textarea class="lab-texto" id="de-punto" rows="1"></textarea></div>
+          <div><label for="de-feed">Cómo voy a saber si mejoro (grabarme, un maestro, un registro)</label><textarea class="lab-texto" id="de-feed" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/anders-ericsson-y-la-practica-deliberada/">Anders Ericsson</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="transfer" aria-labelledby="t-transfer">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-transfer">Llevarlo a otro lado</h2>
+      <p class="lab-estacion__bajada">Thorndike mostró que la transferencia no es automática.</p>
+      <form class="lab-tarjeta" data-lab-form="transfer" data-lab-form-titulo="Transferencia" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="tf-aprendi">Algo que aprendí en un contexto</label><textarea class="lab-texto" id="tf-aprendi" rows="1"></textarea></div>
+          <div><label for="tf-otro">Otro contexto donde podría usarlo</label><textarea class="lab-texto" id="tf-otro" rows="1"></textarea></div>
+          <div><label for="tf-como">Qué tendría que cambiar para que sirva ahí</label><textarea class="lab-texto" id="tf-como" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/edward-thorndike/">Edward Thorndike</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="practica-dificultad-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si las dificultades para aprender persisten a pesar del esfuerzo, conviene consultar con un profesional (psicopedagogía, psicología o neuropsicología). Si estás en riesgo, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre psicología educativa: el <a href="/laboratorio-del-aprendizaje-significativo/">laboratorio del aprendizaje significativo</a>, el <a href="/laboratorio-de-las-expectativas-en-el-aula/">laboratorio de las expectativas en el aula</a>. También está el <a href="/laboratorio-de-aprender-a-aprender/">laboratorio de aprender a aprender</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Brown, P. C., Roediger, H. L. y McDaniel, M. A. (2014). <em>Make It Stick</em>.</li>
+        <li>Ericsson, A. y Pool, R. (2016). <em>Peak</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

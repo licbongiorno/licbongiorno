@@ -74,6 +74,8 @@ Sobre una idea afín a la zona de desarrollo próximo, leé [Jerome Bruner](/rec
 
 Sobre quien difundió su obra en inglés y desarrolló la psicología cultural, leé [Michael Cole](/recursos/michael-cole/).
 
+Sobre otra idea de mediación en el aprendizaje, leé [Reuven Feuerstein](/recursos/reuven-feuerstein/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la zona de desarrollo próximo?
