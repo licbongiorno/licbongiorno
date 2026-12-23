@@ -89,6 +89,8 @@ Si vos o alguien cercano nota cambios bruscos en la memoria, el lenguaje o la or
 
 Sobre otros integrantes de la escuela de Vygotsky, leé [la psicología rusa después de Vygotsky](/recursos/la-psicologia-rusa-despues-de-vygotsky/).
 
+Sobre su discípulo que estudió el cerebro ejecutivo, leé [Elkhonon Goldberg](/recursos/elkhonon-goldberg/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué son los tres bloques funcionales de Luria?

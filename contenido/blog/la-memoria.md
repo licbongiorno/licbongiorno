@@ -80,6 +80,8 @@ En terapia, la memoria importa de otro modo. Freud notó que lo que cuenta un pa
 
 Sobre cómo la memoria puede modificarse, leé [Elizabeth Loftus](/recursos/elizabeth-loftus/).
 
+Sobre la distinción entre memoria episódica y semántica, leé [Endel Tulving](/recursos/endel-tulving/).
+
 ## Preguntas frecuentes
 
 ### ¿Cuáles son los tipos de memoria?

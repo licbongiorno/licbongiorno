@@ -837,6 +837,27 @@
   { t: "Estos ejercicios sirven para acercarse a la propia psique, no para diagnosticarla.", r: "b", e: "Y si una imagen te angustia, el laboratorio sugiere dejarla y volver a la respiración. Este trabajo, en la terapia junguiana, se acompaña con tiempo." },
   ]);
 
+  LAB.quiz("cerebro-recuerda-mitos", [
+  {"t": "Tulving distinguió la memoria episódica de la semántica.", "r": "b", "e": "En 1972."},
+  {"t": "Lashley encontró el lugar exacto donde se guarda cada recuerdo.", "r": "a", "e": "No lo encontró; propuso que estaba distribuido."},
+  {"t": "Un lugar u olor puede traer recuerdos porque coincide con las pistas del aprendizaje.", "r": "b", "e": "Es la especificidad de la codificación."},
+  {"t": "Usamos solo el 10 % del cerebro.", "r": "a", "e": "Es un neuromito."},
+  {"t": "Recordar el pasado e imaginar el futuro usan capacidades parecidas.", "r": "b", "e": "El viaje mental en el tiempo."}
+  ]);
+  LAB.quiz("mapa-cuerpo-mitos", [
+  {"t": "En el homúnculo de Penfield, las manos y la boca ocupan mucho espacio.", "r": "b", "e": "Por su gran sensibilidad y control."},
+  {"t": "La caja de espejos de Ramachandran se usa para el dolor del miembro fantasma.", "r": "b", "e": "Con resultados variables."},
+  {"t": "Según LeDoux, la amígdala es el centro del sentimiento consciente de miedo.", "r": "a", "e": "Él mismo corrigió esa idea."},
+  {"t": "La heminegligencia es un problema de la vista.", "r": "a", "e": "Es un problema de la atención."},
+  {"t": "La prosopagnosia del desarrollo afecta a alrededor del 2 % de las personas.", "r": "b", "e": "Muchas no lo saben."}
+  ]);
+  LAB.quiz("funciones-ejecutivas-mitos", [
+  {"t": "Las funciones ejecutivas incluyen planificar, iniciar y frenar impulsos.", "r": "b", "e": "Según Goldberg y otros."},
+  {"t": "Los juegos de entrenamiento cerebral mejoran mucho la vida diaria.", "r": "a", "e": "Tienen poca evidencia de transferencia."},
+  {"t": "Barbara Wilson mostró la utilidad de las ayudas externas, como alarmas.", "r": "b", "e": "Por ejemplo, NeuroPage."},
+  {"t": "Para Lezak, alcanza con el puntaje de un test.", "r": "a", "e": "Insistía en mirar a la persona entera."},
+  {"t": "El cansancio y el estrés empeoran las funciones ejecutivas.", "r": "b", "e": "Les pasa a todos."}
+  ]);
   LAB.quiz("atencion-restaurada-mitos", [
   {"t": "Los Kaplan propusieron que la naturaleza ayuda a recuperar la atención cansada.", "r": "b", "e": "La teoría de la restauración de la atención."},
   {"t": "En el estudio de Ulrich, los pacientes con vista a árboles se recuperaron un poco mejor.", "r": "b", "e": "Science, 1984."},

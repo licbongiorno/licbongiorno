@@ -49,6 +49,8 @@ Una lectura menos habitual se detiene en la vida de Leborgne: más de veinte añ
 
 Si una persona pierde de golpe la capacidad de hablar o de entender, tiene la boca torcida o debilidad de un lado del cuerpo, es una urgencia médica, posiblemente un accidente cerebrovascular: llamá al 107 (SAME) o al 911 sin esperar. La recuperación del lenguaje después de una afasia se trabaja con fonoaudiología y [neuropsicología](/recursos/neuropsicologia/).
 
+Sobre el otro gran autor de las afasias, leé [Carl Wernicke](/recursos/carl-wernicke/).
+
 ## Preguntas frecuentes
 
 ### ¿Quién era el paciente Tan?

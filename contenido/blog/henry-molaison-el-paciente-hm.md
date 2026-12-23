@@ -59,6 +59,8 @@ Un matiz importante: H. M. no demuestra que «la memoria esté en el hipocampo»
 
 Los problemas de memoria tienen muchas causas posibles, de los cuales la mayoría no se parece a esta amnesia. Si notás olvidos que te preocupan en vos o en alguien cercano, una consulta médica y [neuropsicológica](/recursos/neuropsicologia/) es el camino.
 
+Para otros autores y casos de la neuropsicología, leé [los autores de la neuropsicología](/recursos/autores-de-la-neuropsicologia/).
+
 ## Preguntas frecuentes
 
 ### ¿Quién era H. M.?

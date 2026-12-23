@@ -46,6 +46,8 @@ En la década de 1950, la función del hipocampo no estaba clara: se lo asociaba
 
 La neuropsicología clínica actual, la evaluación de memoria, atención y funciones ejecutivas, y la planificación de cirugías de epilepsia, debe mucho a este enfoque. Sus aportes permiten distinguir qué funciones están afectadas y cuáles están conservadas, y eso orienta la rehabilitación y el acompañamiento. Un ejemplo: saber que una persona con amnesia puede seguir aprendiendo habilidades, o que ciertos recuerdos emocionales persisten, abre caminos de trabajo concretos (ver [neuropsicología](/recursos/neuropsicologia/)).
 
+Sobre el neurocirujano con quien trabajó, leé [Wilder Penfield](/recursos/wilder-penfield/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué descubrió Brenda Milner con H. M.?

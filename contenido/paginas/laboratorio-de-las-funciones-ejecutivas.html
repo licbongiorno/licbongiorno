@@ -1,0 +1,160 @@
+<!--{
+  "ruta": "/laboratorio-de-las-funciones-ejecutivas/",
+  "titulo": "Laboratorio de funciones ejecutivas: Goldberg y Wilson",
+  "descripcion": "Ejercicios de neuropsicología: el director de orquesta, una tarea desarmada, tus ayudas externas y la persona detrás del puntaje.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Funciones ejecutivas",
+      "/laboratorio-de-las-funciones-ejecutivas/"
+    ]
+  ],
+  "antetitulo": "Neuropsicología",
+  "h1": "Laboratorio de <em>las funciones ejecutivas</em>",
+  "bajada": "¿Cómo organizás tu día? Estos ejercicios toman a Elkhonon Goldberg, Barbara Wilson y Muriel Lezak.",
+  "respuesta": "El laboratorio de las funciones ejecutivas propone ejercicios inspirados en Elkhonon Goldberg, Barbara Wilson y Muriel Lezak: mirar tu director de orquesta, desarmar una tarea que postergás, diseñar ayudas externas y pensar qué dice y qué no dice un puntaje. No son tests ni sirven para diagnosticar.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de las funciones ejecutivas",
+  "articulos": [
+    "autores-de-la-neuropsicologia",
+    "elkhonon-goldberg",
+    "barbara-wilson-y-la-rehabilitacion-neuropsicologica",
+    "muriel-lezak"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios usan ideas de la neuropsicología para mirar tu memoria, tu cuerpo y tu organización cotidiana. No son tests ni sirven para diagnosticar nada: olvidarse cosas o distraerse es normal.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Elkhonon Goldberg comparó los lóbulos frontales con el director de una orquesta. Barbara Wilson mostró que las ayudas externas cambian la vida diaria. Muriel Lezak insistió en mirar a la persona además del puntaje.</p>
+        <p>Si te preocupa la atención, mirá también <a href="/recursos/tdah-en-adultos/">el TDAH en adultos</a>. Para el marco general, leé <a href="/recursos/autores-de-la-neuropsicologia/">los autores de la neuropsicología</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con curiosidad.</strong> Observá cómo funciona tu mente.</li>
+        <li><strong>Sin diagnósticos.</strong> Esto no es una evaluación.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#director">Tu director de orquesta</a>
+      <a href="#tarea">Una tarea desarmada</a>
+      <a href="#ayudas">Tus ayudas externas</a>
+      <a href="#puntaje">La persona detrás del puntaje</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="director" aria-labelledby="t-director">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-director">Tu director de orquesta</h2>
+      <p class="lab-estacion__bajada">Goldberg describió las funciones ejecutivas. Pensá cuál te cuesta más.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Funciones ejecutivas">
+          <label class="opcion"><input type="radio" name="ne-ejecutivas" value="planificar" checked><span>Planificar</span></label>
+          <label class="opcion"><input type="radio" name="ne-ejecutivas" value="iniciar"><span>Iniciar</span></label>
+          <label class="opcion"><input type="radio" name="ne-ejecutivas" value="inhibir"><span>Frenar</span></label>
+          <label class="opcion"><input type="radio" name="ne-ejecutivas" value="flexibilidad"><span>Cambiar</span></label>
+          <label class="opcion"><input type="radio" name="ne-ejecutivas" value="memoria"><span>Mantener</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="planificar"><p>Ordenar pasos.</p></div>
+        <div class="lab-panel" data-lab-panel="iniciar"><p>Empezar.</p></div>
+        <div class="lab-panel" data-lab-panel="inhibir"><p>No hacer lo impulsivo.</p></div>
+        <div class="lab-panel" data-lab-panel="flexibilidad"><p>Pasar de una tarea a otra.</p></div>
+        <div class="lab-panel" data-lab-panel="memoria"><p>Tener en mente lo que hago.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="director" data-lab-form-titulo="Director" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="dr-cuesta">Cuál me cuesta más</label><textarea class="lab-texto" id="dr-cuesta" rows="1"></textarea></div>
+          <div><label for="dr-cuando">Cuándo me cuesta (cansancio, estrés, poco sueño)</label><textarea class="lab-texto" id="dr-cuando" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Todas empeoran con el cansancio y el estrés. Más en <a href="/recursos/elkhonon-goldberg/">Elkhonon Goldberg</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="tarea" aria-labelledby="t-tarea">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-tarea">Una tarea desarmada</h2>
+      <p class="lab-estacion__bajada">Planificar es dividir. Elegí algo que postergás.</p>
+      <form class="lab-tarjeta" data-lab-form="tarea" data-lab-form-titulo="Tarea" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ta-cual">La tarea</label><textarea class="lab-texto" id="ta-cual" rows="1"></textarea></div>
+          <div><label for="ta-pasos">Cinco pasos chicos</label><textarea class="lab-texto" id="ta-pasos" rows="2"></textarea></div>
+          <div><label for="ta-primero">El primero, para hoy</label><textarea class="lab-texto" id="ta-primero" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Cuanto más chico el primer paso, más fácil empezar.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="ayudas" aria-labelledby="t-ayudas">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-ayudas">Tus ayudas externas</h2>
+      <p class="lab-estacion__bajada">Wilson mostró que las ayudas externas funcionan mejor que ejercitar la memoria en abstracto.</p>
+      <form class="lab-tarjeta" data-lab-form="ayudas" data-lab-form-titulo="Ayudas" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ay-olvido">Algo que suelo olvidar</label><textarea class="lab-texto" id="ay-olvido" rows="1"></textarea></div>
+          <div><label for="ay-ayuda">Una ayuda externa (alarma, nota, lugar fijo)</label><textarea class="lab-texto" id="ay-ayuda" rows="1"></textarea></div>
+          <div><label for="ay-donde">Dónde la pongo para verla</label><textarea class="lab-texto" id="ay-donde" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/barbara-wilson-y-la-rehabilitacion-neuropsicologica/">Barbara Wilson</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="puntaje" aria-labelledby="t-puntaje">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-puntaje">La persona detrás del puntaje</h2>
+      <p class="lab-estacion__bajada">Lezak insistió en que un número no alcanza para entender a alguien.</p>
+      <form class="lab-tarjeta" data-lab-form="puntaje" data-lab-form-titulo="Puntaje" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="pu-nota">Una nota o resultado que me definió (en la escuela, un test)</label><textarea class="lab-texto" id="pu-nota" rows="1"></textarea></div>
+          <div><label for="pu-faltaba">Qué no decía de mí</label><textarea class="lab-texto" id="pu-faltaba" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/muriel-lezak/">Muriel Lezak</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="funciones-ejecutivas-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si notás cambios bruscos en la memoria, el habla, la visión o la fuerza de un lado del cuerpo, consultá de inmediato: pueden ser signos de un accidente cerebrovascular. Si los olvidos aumentan y afectan tu vida diaria, consultá a un profesional. Si estás en riesgo, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre neuropsicología: el <a href="/laboratorio-del-cerebro-que-recuerda/">laboratorio del cerebro que recuerda</a>, el <a href="/laboratorio-del-mapa-del-cuerpo/">laboratorio del mapa del cuerpo</a>. También están los <a href="/juegos-del-cerebro/">juegos del cerebro</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Goldberg, E. (2001). <em>The Executive Brain</em>.</li>
+        <li>Wilson, B. A. (2009). <em>Memory Rehabilitation</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

@@ -64,6 +64,8 @@ Conviene consultar si, tras una lesión o enfermedad, aparecen tristeza o irrita
 
 Si tenés pensamientos de hacerte daño, pedí ayuda ahora: llamá al 911, al Centro de Asistencia al Suicida (135 en CABA y GBA, o 0800-345-1435 en todo el país) o a la Línea de Salud Mental 0800-999-0091. Más teléfonos en [ayuda urgente](/ayuda-urgente/).
 
+Sobre la rehabilitación tras lesiones cerebrales, leé [Barbara Wilson](/recursos/barbara-wilson-y-la-rehabilitacion-neuropsicologica/).
+
 ## Preguntas frecuentes
 
 ### ¿Hay que «aceptar» la discapacidad para rehabilitarse?

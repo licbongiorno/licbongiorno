@@ -49,6 +49,8 @@ Durante buena parte del siglo XX, la neurología se concentró en localizar lesi
 
 Sacks no desarrolló una técnica. Lo que dejó es una actitud: preguntar por la experiencia de la persona antes de reducirla a un diagnóstico, buscar qué conserva, qué compensa y qué le da sentido a su vida. Eso conecta con el trabajo con personas con daño cerebral, demencias o enfermedades crónicas, donde la identidad y la historia de vida importan tanto como la función afectada (ver [neuropsicología](/recursos/neuropsicologia/)). Sus casos de amnesia dialogan con [Clive Wearing](/recursos/clive-wearing-la-memoria-de-siete-segundos/) y con [Henry Molaison](/recursos/henry-molaison-el-paciente-hm/), y con la pregunta sobre [el yo y el sí-mismo](/recursos/el-yo-y-el-si-mismo/).
 
+Sobre su prosopagnosia, leé [la prosopagnosia](/recursos/la-prosopagnosia/); sobre otro divulgador de casos neurológicos, [Ramachandran](/recursos/vilayanur-ramachandran/).
+
 ## Preguntas frecuentes
 
 ### ¿Cuál es el libro más conocido de Oliver Sacks?

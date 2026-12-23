@@ -49,6 +49,8 @@ Porque el mito justifica cosas. Si la agresión o el miedo viniera de un «repti
 
 Podés explorar las estructuras mencionadas en el [atlas del cerebro y la mente](/atlas/cerebro-y-mente/), y probar tus ideas con el juego [Mito o verdad del cerebro](/juego-mito-o-verdad-del-cerebro/). La serie sigue con [el 10 % del cerebro](/recursos/neuromito-usamos-el-10-por-ciento-del-cerebro/), [los hemisferios](/recursos/neuromito-cerebro-izquierdo-y-cerebro-derecho/), [la dopamina](/recursos/neuromito-la-dopamina-es-el-placer/), [los estilos de aprendizaje](/recursos/neuromito-estilos-de-aprendizaje/) y [la madurez a los 25](/recursos/neuromito-el-cerebro-madura-a-los-25/). Para el marco general, mirá [neuropsicología](/recursos/neuropsicologia/).
 
+Sobre cómo un neurocientífico corrigió la idea de la amígdala como «centro del miedo», leé [Joseph LeDoux](/recursos/joseph-ledoux/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es el cerebro reptiliano?

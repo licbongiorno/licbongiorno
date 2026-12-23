@@ -1,0 +1,158 @@
+<!--{
+  "ruta": "/laboratorio-del-cerebro-que-recuerda/",
+  "titulo": "Laboratorio del cerebro que recuerda: Tulving y Lashley",
+  "descripcion": "Ejercicios de neuropsicología: recuerdos y saberes, el lugar que trae recuerdos, un recuerdo repartido y viajar en el tiempo.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Cerebro que recuerda",
+      "/laboratorio-del-cerebro-que-recuerda/"
+    ]
+  ],
+  "antetitulo": "Neuropsicología",
+  "h1": "Laboratorio <em>del cerebro que recuerda</em>",
+  "bajada": "¿Cómo funciona tu memoria? Estos ejercicios toman a Endel Tulving, Karl Lashley y Wilder Penfield.",
+  "respuesta": "El laboratorio del cerebro que recuerda propone ejercicios inspirados en Endel Tulving, Karl Lashley y Wilder Penfield: distinguir recuerdos vividos de saberes, notar cómo un lugar trae recuerdos, ver un recuerdo repartido en sentidos y practicar el viaje mental en el tiempo. No son tests de memoria.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio del cerebro que recuerda",
+  "articulos": [
+    "autores-de-la-neuropsicologia",
+    "endel-tulving",
+    "karl-lashley",
+    "wilder-penfield"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios usan ideas de la neuropsicología para mirar tu memoria, tu cuerpo y tu organización cotidiana. No son tests ni sirven para diagnosticar nada: olvidarse cosas o distraerse es normal.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Endel Tulving distinguió la memoria de lo vivido de la memoria de lo sabido. Karl Lashley buscó dónde se guarda un recuerdo y encontró que estaba repartido. Wilder Penfield estimuló el cerebro de pacientes despiertos que, a veces, revivían escenas.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-neuropsicologia/">los autores de la neuropsicología</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con curiosidad.</strong> Observá cómo funciona tu mente.</li>
+        <li><strong>Sin diagnósticos.</strong> Esto no es una evaluación.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#tipos">Recuerdos y saberes</a>
+      <a href="#lugar">El lugar que trae recuerdos</a>
+      <a href="#repartido">Un recuerdo repartido</a>
+      <a href="#viaje">Viajar en el tiempo</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="tipos" aria-labelledby="t-tipos">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-tipos">Recuerdos y saberes</h2>
+      <p class="lab-estacion__bajada">Tulving distinguió la memoria episódica de la semántica.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Tipos de memoria">
+          <label class="opcion"><input type="radio" name="ne-memorias" value="episodica" checked><span>Episódica</span></label>
+          <label class="opcion"><input type="radio" name="ne-memorias" value="semantica"><span>Semántica</span></label>
+          <label class="opcion"><input type="radio" name="ne-memorias" value="procedimental"><span>Procedimental</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="episodica"><p>Lo que viví: mi último cumpleaños.</p></div>
+        <div class="lab-panel" data-lab-panel="semantica"><p>Lo que sé: la capital de Francia.</p></div>
+        <div class="lab-panel" data-lab-panel="procedimental"><p>Lo que sé hacer: andar en bicicleta.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="tipos" data-lab-form-titulo="Tipos" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="tp-episodica">Un recuerdo vivido de la semana pasada</label><textarea class="lab-texto" id="tp-episodica" rows="1"></textarea></div>
+          <div><label for="tp-semantica">Algo que sé pero no recuerdo cuándo aprendí</label><textarea class="lab-texto" id="tp-semantica" rows="1"></textarea></div>
+          <div><label for="tp-procedimental">Algo que sé hacer sin pensar</label><textarea class="lab-texto" id="tp-procedimental" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/endel-tulving/">Endel Tulving</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="lugar" aria-labelledby="t-lugar">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-lugar">El lugar que trae recuerdos</h2>
+      <p class="lab-estacion__bajada">Tulving propuso que recordamos mejor cuando las pistas coinciden con las del aprendizaje.</p>
+      <form class="lab-tarjeta" data-lab-form="lugar" data-lab-form-titulo="Lugar" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="lg-lugar">Un lugar, olor o canción que me trajo recuerdos de golpe</label><textarea class="lab-texto" id="lg-lugar" rows="1"></textarea></div>
+          <div><label for="lg-recuerdo">Qué recordé</label><textarea class="lab-texto" id="lg-recuerdo" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Es la especificidad de la codificación.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="repartido" aria-labelledby="t-repartido">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-repartido">Un recuerdo repartido</h2>
+      <p class="lab-estacion__bajada">Lashley encontró que los recuerdos no están en un solo lugar.</p>
+      <form class="lab-tarjeta" data-lab-form="repartido" data-lab-form-titulo="Repartido" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="rp-recuerdo">Un recuerdo importante</label><textarea class="lab-texto" id="rp-recuerdo" rows="1"></textarea></div>
+          <div><label for="rp-ver">Qué veo</label><textarea class="lab-texto" id="rp-ver" rows="1"></textarea></div>
+          <div><label for="rp-oir">Qué oigo</label><textarea class="lab-texto" id="rp-oir" rows="1"></textarea></div>
+          <div><label for="rp-sentir">Qué siento en el cuerpo</label><textarea class="lab-texto" id="rp-sentir" rows="1"></textarea></div>
+          <div><label for="rp-emocion">Qué emoción tiene</label><textarea class="lab-texto" id="rp-emocion" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Cada parte puede estar en una red distinta. Más en <a href="/recursos/karl-lashley/">Karl Lashley</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="viaje" aria-labelledby="t-viaje">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-viaje">Viajar en el tiempo</h2>
+      <p class="lab-estacion__bajada">Tulving habló del viaje mental en el tiempo: recordar el pasado e imaginar el futuro usan capacidades parecidas.</p>
+      <form class="lab-tarjeta" data-lab-form="viaje" data-lab-form-titulo="Viaje" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="vj-pasado">Una escena de hace diez años, con detalles</label><textarea class="lab-texto" id="vj-pasado" rows="2"></textarea></div>
+          <div><label for="vj-futuro">Una escena dentro de diez años, con detalles</label><textarea class="lab-texto" id="vj-futuro" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/wilder-penfield/">Wilder Penfield</a> y <a href="/recursos/la-memoria/">la memoria</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="cerebro-recuerda-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si notás cambios bruscos en la memoria, el habla, la visión o la fuerza de un lado del cuerpo, consultá de inmediato: pueden ser signos de un accidente cerebrovascular. Si los olvidos aumentan y afectan tu vida diaria, consultá a un profesional. Si estás en riesgo, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre neuropsicología: el <a href="/laboratorio-del-mapa-del-cuerpo/">laboratorio del mapa del cuerpo</a>, el <a href="/laboratorio-de-las-funciones-ejecutivas/">laboratorio de las funciones ejecutivas</a>. También están los <a href="/juegos-del-cerebro/">juegos del cerebro</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Tulving, E. (1983). <em>Elements of Episodic Memory</em>.</li>
+        <li>Lashley, K. S. (1950). In search of the engram.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

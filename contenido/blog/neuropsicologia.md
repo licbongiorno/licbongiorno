@@ -61,6 +61,8 @@ La neuropsicología ayuda a detectar el deterioro temprano, a diferenciar cuadro
 
 Conviene consultar si, tras un golpe en la cabeza, un ACV o una enfermedad, hay cambios en la atención, la memoria, el lenguaje o la conducta; si una persona mayor empieza a perder el hilo de lo cotidiano (se pierde en lugares conocidos, repite preguntas, no maneja el dinero como antes); si un niño tiene dificultades persistentes de aprendizaje o atención (ver también [TDAH en adultos](/recursos/tdah-en-adultos/)). Primero se consulta con un médico clínico o neurólogo. Si hay un cambio brusco, debilidad en un lado del cuerpo, dificultad súbita para hablar o dolor de cabeza intenso, llamá al 107 o al 911 sin demora.
 
+Para los autores de este campo, de Wernicke a la rehabilitación, leé [los autores de la neuropsicología](/recursos/autores-de-la-neuropsicologia/).
+
 ## Para seguir
 
 Ubicá la neuropsicología en el [mapa de la psicología](/recursos/mapa-de-la-psicologia/) y consultá el [glosario clínico](/glosario-clinico/). Otras áreas aplicadas: [psicología de la salud](/recursos/psicologia-de-la-salud/) y [psicología forense y jurídica](/recursos/psicologia-forense-y-juridica/).

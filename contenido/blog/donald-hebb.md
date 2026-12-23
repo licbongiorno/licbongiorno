@@ -50,6 +50,8 @@ Hebb no creó ninguna terapia. Su legado es una imagen de fondo: aprender, olvid
 
 También pide cautela. «Reprogramar el cerebro» es una expresión de marketing, no un resultado de investigación. La plasticidad existe, pero no es una promesa de cambio rápido, y la regla de Hebb es un principio general, no un método para tratar a una persona.
 
+Sobre su maestro, que buscó el engrama, leé [Karl Lashley](/recursos/karl-lashley/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué dice la regla de Hebb?
