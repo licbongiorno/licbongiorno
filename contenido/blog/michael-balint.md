@@ -51,6 +51,8 @@ Sus ideas sobre la regresión, además, exigen un equilibrio difícil. Dejar que
 
 Por último, Balint es menos conocido que otros analistas de su generación, en parte porque no fundó una escuela con nombre propio. Su influencia está más repartida: en la medicina centrada en la persona, en la comunicación entre médico y paciente y en el psicoanálisis que pone el vínculo en el centro.
 
+Para el resto del grupo independiente, leé [la escuela inglesa de psicoanálisis](/recursos/escuela-inglesa-de-psicoanalisis/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la falta básica?

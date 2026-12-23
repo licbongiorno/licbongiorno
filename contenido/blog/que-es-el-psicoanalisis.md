@@ -56,6 +56,8 @@ Que una terapia sea psicoanalítica no la hace mejor ni peor por sí misma. Impo
 
 Para la corriente lacaniana y sus autores, leé [el psicoanálisis lacaniano después de Lacan](/recursos/el-psicoanalisis-lacaniano/).
 
+Para la tradición británica, leé [la escuela inglesa de psicoanálisis](/recursos/escuela-inglesa-de-psicoanalisis/).
+
 ## Preguntas frecuentes
 
 ### ¿Hace falta usar el diván para hacer psicoanálisis?

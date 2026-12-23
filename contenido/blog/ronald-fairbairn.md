@@ -47,6 +47,8 @@ Lo que se discute es otra cosa. Para algunos, su rechazo del ello deja afuera la
 
 En la consulta, su mirada ayuda a una pregunta sencilla y útil: ¿qué tipo de relación está buscando esta persona, aun cuando lo que hace parezca alejarla de los demás?
 
+Sobre un paciente suyo que escribió sobre su análisis, leé [Harry Guntrip](/recursos/harry-guntrip/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué significa que la libido busca objetos?

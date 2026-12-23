@@ -837,6 +837,34 @@
   { t: "Estos ejercicios sirven para acercarse a la propia psique, no para diagnosticarla.", r: "b", e: "Y si una imagen te angustia, el laboratorio sugiere dejarla y volver a la respiración. Este trabajo, en la terapia junguiana, se acompaña con tiempo." },
   ]);
 
+  LAB.quiz("fantasia-inconsciente-mitos", [
+  {"t": "Susan Isaacs definió la fantasía inconsciente como expresión mental de las pulsiones.", "r": "b", "e": "En su trabajo presentado en las Controversias."},
+  {"t": "La fantasía inconsciente es lo mismo que un ensueño consciente.", "r": "a", "e": "Es una actividad inconsciente que acompaña toda la vida psíquica."},
+  {"t": "En la ecuación simbólica, el símbolo se vive como si fuera la cosa.", "r": "b", "e": "Hanna Segal la distinguió del símbolo verdadero."},
+  {"t": "Joan Riviere describió la feminidad como máscara.", "r": "b", "e": "En 1929."},
+  {"t": "La reacción terapéutica negativa es mejorar rápido en terapia.", "r": "a", "e": "Es empeorar cuando el tratamiento avanza."}
+  ]);
+  LAB.quiz("transferencia-refugios-mitos", [
+  {"t": "Para Heimann, lo que siente el analista es solo un estorbo.", "r": "a", "e": "Propuso usarlo como herramienta para comprender."},
+  {"t": "Betty Joseph pensó la transferencia como una situación total.", "r": "b", "e": "Incluye todo lo que el paciente hace en la sesión."},
+  {"t": "Los refugios psíquicos dan alivio pero pueden aislar.", "r": "b", "e": "Así los describió John Steiner."},
+  {"t": "El narcisismo destructivo protege de verdad a la persona.", "r": "a", "e": "Se presenta como protector, pero ataca la ayuda que necesita."},
+  {"t": "Rosenfeld trabajó con pacientes psicóticos.", "r": "b", "e": "Fue uno de los pioneros."}
+  ]);
+  LAB.quiz("piel-psiquica-mitos", [
+  {"t": "Esther Bick creó la observación de bebés en la Tavistock.", "r": "b", "e": "En 1948."},
+  {"t": "En la observación de bebés, el observador interviene y aconseja.", "r": "a", "e": "Observa sin intervenir."},
+  {"t": "La segunda piel sustituye una contención que faltó.", "r": "b", "e": "Por ejemplo, la hiperactividad o la tensión muscular."},
+  {"t": "Meltzer llamó conflicto estético al impacto de la belleza y su misterio.", "r": "b", "e": "Lo ubicó en el origen de la vida psíquica."},
+  {"t": "Hoy se sabe que el autismo lo causa la crianza.", "r": "a", "e": "Es una condición del neurodesarrollo."}
+  ]);
+  LAB.quiz("independientes-mitos", [
+  {"t": "El grupo independiente siguió a Melanie Klein.", "r": "a", "e": "No se alineó ni con Klein ni con Anna Freud."},
+  {"t": "Marion Milner publicó como Joanna Field.", "r": "b", "e": "Una vida propia (1934)."},
+  {"t": "Para Khan, solo un gran golpe puede ser traumático.", "r": "a", "e": "Habló del trauma acumulativo: pequeñas fallas repetidas."},
+  {"t": "Bollas llamó lo sabido no pensado a experiencias que nunca pudimos pensar.", "r": "b", "e": "Forman parte de nuestro modo de ser."},
+  {"t": "Guntrip se analizó con Fairbairn y con Winnicott.", "r": "b", "e": "Y escribió sobre ambas experiencias."}
+  ]);
   LAB.quiz("significante-mitos", [
   {"t": "Para Lacan, el inconsciente está estructurado como un lenguaje.", "r": "b", "e": "Es una de sus tesis centrales."},
   {"t": "En el estadio del espejo, el yo se forma a partir de una imagen.", "r": "b", "e": "Por eso el yo tiene algo de ilusión."},

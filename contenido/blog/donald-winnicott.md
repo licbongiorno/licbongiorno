@@ -48,6 +48,8 @@ En la consulta, su idea del sostén me orienta: un espacio confiable, con un enc
 
 Para ubicar a Winnicott entre las demás escuelas, mirá [qué es el psicoanálisis hoy](/recursos/que-es-el-psicoanalisis/).
 
+Para el grupo independiente al que perteneció, leé [la escuela inglesa de psicoanálisis](/recursos/escuela-inglesa-de-psicoanalisis/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la madre suficientemente buena?

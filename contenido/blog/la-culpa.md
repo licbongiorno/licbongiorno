@@ -69,6 +69,8 @@ Con un enfoque integrativo, se empieza por separar lo que es **responsabilidad r
 - Cuando la culpa es intensa, repetitiva y se centra en pensamientos que no se pueden frenar, puede tratarse de un cuadro de [trastorno obsesivo-compulsivo](/recursos/trastorno-obsesivo-compulsivo/) o de una depresión, y conviene consultar.
 - Si hay culpa por una pérdida, lo que ayuda muchas veces es el trabajo del [duelo](/recursos/el-duelo-y-sus-tiempos/).
 
+Sobre por qué a veces mejorar da culpa, leé [Joan Riviere](/recursos/joan-riviere/).
+
 ## Preguntas frecuentes
 
 ### ¿Es normal sentir culpa por todo?

@@ -52,6 +52,8 @@ Para explorar la emoción con calma, podés usar el [laboratorio de emociones](/
 
 La envidia puntual es parte de la vida. Si te ocupa mucho espacio mental, te lleva a aislarte, a boicotear vínculos o se acompaña de una autoestima muy golpeada, vale la pena consultar. Y si aparecen ideas de hacerte daño, mirá [ayuda urgente](/ayuda-urgente/) o llamá al Centro de Asistencia al Suicida, 135 (CABA y GBA) o 0800-345-1435 (todo el país).
 
+Sobre la teoría kleiniana explicada con claridad, leé [Hanna Segal](/recursos/hanna-segal/).
+
 ## Preguntas frecuentes
 
 ### ¿Sentir envidia me hace una mala persona?

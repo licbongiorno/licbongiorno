@@ -60,6 +60,8 @@ El vocabulario de las defensas se usa en psicoterapia de orientación dinámica,
 
 Los mecanismos de defensa son una teoría clínica: su lista y su definición varían según los autores, y no hay acuerdo sobre cuántos existen. Algunas escalas de evaluación de defensas tienen buena investigación, pero el concepto completo no se puede reducir a una medida. Tampoco hay que leer las defensas como defectos: cumplen una función de protección. Y no toda conducta de un chico se explica por una defensa; a veces hay causas del entorno, del desarrollo o médicas.
 
+Sobre las Controversias con el grupo kleiniano, leé [la escuela inglesa de psicoanálisis](/recursos/escuela-inglesa-de-psicoanalisis/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué dijo Anna Freud sobre los mecanismos de defensa?

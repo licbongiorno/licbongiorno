@@ -48,6 +48,8 @@ En la consulta, la idea de las posiciones me resulta muy útil: ayuda a entender
 
 Para ubicar a Klein entre las demás escuelas, mirá [qué es el psicoanálisis hoy](/recursos/que-es-el-psicoanalisis/). Su idea de la envidia la desarrollo en [la envidia](/recursos/la-envidia/).
 
+Para sus colaboradores y continuadores, leé [la escuela inglesa de psicoanálisis](/recursos/escuela-inglesa-de-psicoanalisis/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la posición depresiva según Melanie Klein?

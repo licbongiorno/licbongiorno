@@ -1,0 +1,156 @@
+<!--{
+  "ruta": "/laboratorio-de-los-independientes/",
+  "titulo": "Laboratorio de los independientes: Milner, Bollas y Britton",
+  "descripcion": "Ejercicios del grupo independiente: una vida propia según Milner, lo sabido no pensado, tus objetos transformacionales y el tercer espacio de Britton.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Los independientes",
+      "/laboratorio-de-los-independientes/"
+    ]
+  ],
+  "antetitulo": "Escuela inglesa de psicoanálisis",
+  "h1": "Laboratorio de <em>los independientes</em>",
+  "bajada": "Ni kleinianos ni annafreudianos: los independientes pensaron el self, la creatividad y la experiencia. Estos ejercicios toman a Milner, Bollas, Khan, Guntrip y Britton.",
+  "respuesta": "El laboratorio de los independientes propone ejercicios inspirados en Marion Milner, Christopher Bollas, Masud Khan, Harry Guntrip y Ronald Britton: investigar qué te hace feliz como hizo Milner, rastrear lo sabido no pensado de tu infancia, reconocer tus objetos transformacionales y tu idioma personal, y observar un vínculo desde el tercer espacio. Son herramientas de reflexión y no reemplazan una terapia.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de los independientes",
+  "articulos": [
+    "escuela-inglesa-de-psicoanalisis",
+    "marion-milner",
+    "christopher-bollas",
+    "ronald-britton",
+    "masud-khan",
+    "harry-guntrip"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios toman conceptos de la escuela inglesa para pensar tu propia experiencia. No son un análisis ni lo reemplazan. Si algo te angustia mucho, pará y buscá a un profesional.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>El grupo independiente reunió a analistas que no se alinearon con Klein ni con Anna Freud. Les interesaba la experiencia: cómo vivimos, creamos y nos relacionamos. Marion Milner investigó qué la hacía feliz; Christopher Bollas, lo que sabemos sin haberlo pensado; Masud Khan, las pequeñas fallas que se acumulan; Harry Guntrip, el miedo a la cercanía. Ronald Britton, aunque kleiniano, aportó la idea del tercer espacio. Para Winnicott, mirá el <a href="/laboratorio-psicoanalisis-klein-winnicott/">laboratorio de Klein y Winnicott</a>.</p>
+        <p>Para el marco general, leé <a href="/recursos/escuela-inglesa-de-psicoanalisis/">la escuela inglesa de psicoanálisis</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin respuestas correctas.</strong> Lo que importa es lo que aparece.</li>
+        <li><strong>Con amabilidad.</strong> Mirá tus defensas como intentos de protegerte, no como fallas.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#propia">Una vida propia</a>
+      <a href="#sabido">Lo sabido no pensado</a>
+      <a href="#transformacional">Objetos transformacionales e idioma personal</a>
+      <a href="#tercero">El tercer espacio</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="propia" aria-labelledby="t-propia">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-propia">Una vida propia</h2>
+      <p class="lab-estacion__bajada">Marion Milner anotó durante años qué la hacía feliz y descubrió que no era lo que creía. Probá durante una semana: cada noche, anotá el mejor momento del día.</p>
+      <form class="lab-tarjeta" data-lab-form="mi-vida-propia" data-lab-form-titulo="Una vida propia" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="vp-creo">Lo que creo que me hace feliz</label><textarea class="lab-texto" id="vp-creo" rows="2"></textarea></div>
+          <div><label for="vp-momentos">Los mejores momentos de esta semana, uno por día</label><textarea class="lab-texto" id="vp-momentos" rows="4"></textarea></div>
+          <div><label for="vp-sorpresa">¿Qué me sorprende al leerlos juntos?</label><textarea class="lab-texto" id="vp-sorpresa" rows="2"></textarea></div>
+          <div><label for="vp-atencion">¿Cómo era mi atención en esos momentos? (amplia, relajada, concentrada)</label><textarea class="lab-texto" id="vp-atencion" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/marion-milner/">Marion Milner</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="sabido" aria-labelledby="t-sabido">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-sabido">Lo sabido no pensado</h2>
+      <p class="lab-estacion__bajada">Bollas habló de experiencias tempranas que forman parte de nuestro modo de ser sin haber sido pensadas: un clima de la casa, una manera de ser tocados. Khan agregó que pequeñas fallas repetidas también dejan marca.</p>
+      <form class="lab-tarjeta" data-lab-form="lo-sabido-no-pensado" data-lab-form-titulo="Lo sabido no pensado" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="sn-clima">El clima de la casa de mi infancia, en tres palabras</label><textarea class="lab-texto" id="sn-clima" rows="1"></textarea></div>
+          <div><label for="sn-cuerpo">¿Cómo se sentía en el cuerpo estar ahí?</label><textarea class="lab-texto" id="sn-cuerpo" rows="2"></textarea></div>
+          <div><label for="sn-hoy">¿Dónde reconozco ese clima en mi vida actual? (lugares que busco, lugares que evito)</label><textarea class="lab-texto" id="sn-hoy" rows="2"></textarea></div>
+          <div><label for="sn-pequenas">¿Hubo pequeñas faltas repetidas que no parecían graves?</label><textarea class="lab-texto" id="sn-pequenas" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Si esto remueve mucho, hablalo con alguien. Más en <a href="/recursos/christopher-bollas/">Christopher Bollas</a> y <a href="/recursos/masud-khan/">Masud Khan</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="transformacional" aria-labelledby="t-transformacional">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-transformacional">Objetos transformacionales e idioma personal</h2>
+      <p class="lab-estacion__bajada">Bollas dice que buscamos objetos —personas, lugares, actividades— que prometen transformarnos, como la madre transformaba la experiencia del bebé. Y que cada uno tiene un idioma personal: una forma única de usar el mundo.</p>
+      <form class="lab-tarjeta" data-lab-form="mis-objetos-transformacionales" data-lab-form-titulo="Mis objetos transformacionales" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ot-cambiaron">Tres cosas que me transformaron (un libro, una persona, un viaje, un oficio)</label><textarea class="lab-texto" id="ot-cambiaron" rows="3"></textarea></div>
+          <div><label for="ot-busco">¿Qué busco hoy que prometa transformarme?</label><textarea class="lab-texto" id="ot-busco" rows="2"></textarea></div>
+          <div><label for="ot-idioma">Si mi forma de ser fuera un idioma, ¿cómo lo describiría?</label><textarea class="lab-texto" id="ot-idioma" rows="2"></textarea></div>
+          <div><label for="ot-cercania">Guntrip habló del miedo a la cercanía: ¿me retiro cuando algo me transforma demasiado?</label><textarea class="lab-texto" id="ot-cercania" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/harry-guntrip/">Harry Guntrip</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="tercero" aria-labelledby="t-tercero">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-tercero">El tercer espacio</h2>
+      <p class="lab-estacion__bajada">Britton llamó espacio triangular a la capacidad de observar una relación en la que uno participa. Pensá en un vínculo cercano y miralo como si fueras un tercero.</p>
+      <form class="lab-tarjeta" data-lab-form="mi-tercer-espacio" data-lab-form-titulo="El tercer espacio" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="te-vinculo">Un vínculo cercano</label><textarea class="lab-texto" id="te-vinculo" rows="1"></textarea></div>
+          <div><label for="te-yo">Lo que yo hago en ese vínculo</label><textarea class="lab-texto" id="te-yo" rows="2"></textarea></div>
+          <div><label for="te-otro">Lo que hace el otro</label><textarea class="lab-texto" id="te-otro" rows="2"></textarea></div>
+          <div><label for="te-entre">Lo que pasa entre los dos, visto desde afuera</label><textarea class="lab-texto" id="te-entre" rows="2"></textarea></div>
+          <div><label for="te-afuera">¿Tolero que el otro tenga vínculos de los que yo quedo afuera?</label><textarea class="lab-texto" id="te-afuera" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Para seguir trabajando esta capacidad, mirá el <a href="/laboratorio-de-mentalizacion/">laboratorio de mentalización</a>. Más en <a href="/recursos/ronald-britton/">Ronald Britton</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="independientes-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Explorar fantasías, defensas o recuerdos tempranos puede remover emociones intensas. Si aparece mucha angustia, ideas de hacerte daño o te sentís desbordado, buscá ayuda. Si estás en peligro, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre la escuela inglesa: el <a href="/laboratorio-de-la-fantasia-inconsciente/">laboratorio de la fantasía inconsciente</a>, el <a href="/laboratorio-de-la-transferencia-y-los-refugios-psiquicos/">laboratorio de la transferencia y los refugios psíquicos</a>, el <a href="/laboratorio-de-la-piel-psiquica-y-la-observacion/">laboratorio de la piel psíquica y la observación</a>. Para el todo bueno o todo malo, la reparación, el verdadero self y la capacidad de estar solo, mirá el <a href="/laboratorio-psicoanalisis-klein-winnicott/">laboratorio de Klein y Winnicott</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Field, J. [Milner, M.] (1934). <em>A Life of One's Own</em>.</li>
+        <li>Bollas, C. (1987). <em>La sombra del objeto</em>.</li>
+        <li>Britton, R. (1989). The missing link.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

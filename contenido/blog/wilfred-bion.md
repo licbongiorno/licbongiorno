@@ -66,6 +66,8 @@ La idea de que una mente puede ayudar a otra a pensar lo que no puede pensar sol
 - **«Contener» no significa callar o aguantar.** A veces el término se usa de forma laxa. Para Bion, el continente transforma lo que recibe: no es un tacho donde se guarda.
 - **Los supuestos básicos son una lectura.** Sirven como hipótesis para entender un grupo, pero no todo conflicto de equipo es un supuesto básico.
 
+Para los demás poskleinianos, leé [la escuela inglesa de psicoanálisis](/recursos/escuela-inglesa-de-psicoanalisis/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la función alfa según Bion?

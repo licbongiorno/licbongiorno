@@ -69,6 +69,8 @@ Puede ser una buena puerta cuando hablar es difícil: en la infancia, ante duelo
 
 Si tenés pensamientos de hacerte daño, pedí ayuda ahora: llamá al 911 o al Centro de Asistencia al Suicida (135 en CABA y GBA, o 0800-345-1435 en todo el país). Más teléfonos en [ayuda urgente](/ayuda-urgente/).
 
+Sobre la creatividad y los bloqueos al pintar, leé [Marion Milner](/recursos/marion-milner/).
+
 ## Preguntas frecuentes
 
 ### ¿Hace falta saber dibujar para hacer arteterapia?

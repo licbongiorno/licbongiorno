@@ -68,6 +68,8 @@ Las críticas también existen. Desde el psicoanálisis más clásico se dice qu
 
 Que el vínculo sea central no significa que todo esté permitido en una terapia. Un terapeuta responsable mantiene límites claros: no hay vínculos sexuales ni económicos ajenos al tratamiento, ni se usa al paciente para sus propias necesidades. Si algo en tu terapia te hace sentir incómodo o confundido, podés plantearlo con tu profesional o consultar con otro. Podés mirar [cómo elegir psicólogo](/recursos/como-elegir-psicologo/).
 
+Sobre el uso de la contratransferencia, leé [Paula Heimann](/recursos/paula-heimann/).
+
 ## Para seguir
 
 Ver también [Winnicott](/recursos/donald-winnicott/), [Kohut](/recursos/heinz-kohut/), [yo-tú y yo-ello](/recursos/yo-tu-y-yo-ello/) y el [laboratorio de psicoanálisis de Klein y Winnicott](/laboratorio-psicoanalisis-klein-winnicott/). Los términos están en el [glosario de la psicología occidental](/glosario-de-la-psicologia-occidental/).

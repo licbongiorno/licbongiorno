@@ -60,6 +60,8 @@ La hora de juego sigue siendo una herramienta de evaluación en muchos consultor
 
 Hay que leer a Aberastury en su contexto. El «síndrome de la adolescencia normal» fue criticado por normalizar rasgos que a veces son signos de sufrimiento, y por describir una adolescencia occidental, urbana y de clase media. La investigación posterior muestra mucha variedad: no todos los adolescentes atraviesan una crisis intensa, y distinguir lo esperable de lo preocupante requiere mirar cada caso. La teoría kleiniana de base es una construcción clínica sin ensayos controlados propios; la terapia de juego, en general, sí cuenta con estudios favorables. Los duelos de Aberastury sirven como mapa, no como regla.
 
+Sobre la tradición kleiniana británica, leé [la escuela inglesa de psicoanálisis](/recursos/escuela-inglesa-de-psicoanalisis/).
+
 ## Preguntas frecuentes
 
 ### ¿Cuáles son los tres duelos de la adolescencia?
