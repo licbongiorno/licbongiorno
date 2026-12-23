@@ -66,6 +66,8 @@ Conviene consultar si, a partir de un diagnóstico o de una enfermedad, aparece 
 
 Si tenés pensamientos de hacerte daño, pedí ayuda ahora: llamá al 911, al Centro de Asistencia al Suicida (135 en CABA y GBA, o 0800-345-1435 en todo el país) o a la Línea de Salud Mental 0800-999-0091. Más teléfonos en [ayuda urgente](/ayuda-urgente/).
 
+Para los autores de este campo, de Cannon a la entrevista motivacional, leé [los autores de la psicología de la salud](/recursos/autores-de-la-psicologia-de-la-salud/).
+
 ## Para seguir
 
 Ubicá este campo en el [mapa de la psicología](/recursos/mapa-de-la-psicologia/) y buscá los términos en el [glosario clínico](/glosario-clinico/). Para mirar áreas vecinas: [psicología perinatal](/recursos/psicologia-perinatal/) y [neuropsicología](/recursos/neuropsicologia/).

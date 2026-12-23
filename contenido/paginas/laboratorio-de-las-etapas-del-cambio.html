@@ -1,0 +1,165 @@
+<!--{
+  "ruta": "/laboratorio-de-las-etapas-del-cambio/",
+  "titulo": "Laboratorio de las etapas del cambio: Prochaska y Miller",
+  "descripcion": "Ejercicios de psicología de la salud: tu etapa del cambio, la balanza de la ambivalencia, tus propias razones y las recaídas.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Etapas del cambio",
+      "/laboratorio-de-las-etapas-del-cambio/"
+    ]
+  ],
+  "antetitulo": "Psicología de la salud",
+  "h1": "Laboratorio de <em>las etapas del cambio</em>",
+  "bajada": "¿Querés cambiar un hábito y no podés? Estos ejercicios toman a Prochaska y DiClemente y a Miller y Rollnick.",
+  "respuesta": "El laboratorio de las etapas del cambio propone ejercicios inspirados en James Prochaska y Carlo DiClemente y en William Miller y Stephen Rollnick: ubicar tu etapa del cambio, armar la balanza de la ambivalencia, escribir tus propias razones y pensar las recaídas sin culpa. Son herramientas de reflexión y no reemplazan una consulta.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de las etapas del cambio",
+  "articulos": [
+    "autores-de-la-psicologia-de-la-salud",
+    "prochaska-y-diclemente-las-etapas-del-cambio",
+    "miller-y-rollnick-la-entrevista-motivacional",
+    "activacion-conductual"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios se inspiran en la psicología de la salud. No reemplazan una consulta médica ni psicológica, ni sirven para decidir sobre un tratamiento. No dejes ni cambies una medicación sin hablarlo con tu médico.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Prochaska y DiClemente describieron etapas del cambio, de no pensar en cambiar a sostener el cambio. Miller y Rollnick crearon la entrevista motivacional, que ayuda a resolver la ambivalencia sin confrontar.</p>
+        <p>Si el hábito es un consumo que te pone en riesgo, como alcohol u otras drogas, buscá ayuda profesional.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-de-la-salud/">los autores de la psicología de la salud</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin culpa.</strong> Enfermarse no es un fracaso.</li>
+        <li><strong>A tu ritmo.</strong> Podés saltear lo que no quieras hacer.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#etapa">Tu etapa</a>
+      <a href="#balanza">La balanza</a>
+      <a href="#razones">Tus propias razones</a>
+      <a href="#recaida">Las recaídas</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="etapa" aria-labelledby="t-etapa">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-etapa">Tu etapa</h2>
+      <p class="lab-estacion__bajada">Elegí un hábito que te gustaría cambiar y ubicá tu etapa.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Etapas del cambio">
+          <label class="opcion"><input type="radio" name="sa-etapas" value="pre" checked><span>Precontemplación</span></label>
+          <label class="opcion"><input type="radio" name="sa-etapas" value="con"><span>Contemplación</span></label>
+          <label class="opcion"><input type="radio" name="sa-etapas" value="prep"><span>Preparación</span></label>
+          <label class="opcion"><input type="radio" name="sa-etapas" value="acc"><span>Acción</span></label>
+          <label class="opcion"><input type="radio" name="sa-etapas" value="man"><span>Mantenimiento</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="pre"><p>No pienso cambiar.</p></div>
+        <div class="lab-panel" data-lab-panel="con"><p>Lo pienso, con dudas.</p></div>
+        <div class="lab-panel" data-lab-panel="prep"><p>Planeo hacerlo pronto.</p></div>
+        <div class="lab-panel" data-lab-panel="acc"><p>Estoy cambiando.</p></div>
+        <div class="lab-panel" data-lab-panel="man"><p>Sostengo el cambio.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="etapa" data-lab-form-titulo="Etapa" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="et-habito">El hábito</label><textarea class="lab-texto" id="et-habito" rows="1"></textarea></div>
+          <div><label for="et-etapa">En qué etapa estoy y por qué</label><textarea class="lab-texto" id="et-etapa" rows="1"></textarea></div>
+          <div><label for="et-paso">Qué paso corresponde a esta etapa</label><textarea class="lab-texto" id="et-paso" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/prochaska-y-diclemente-las-etapas-del-cambio/">Prochaska y DiClemente</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="balanza" aria-labelledby="t-balanza">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-balanza">La balanza</h2>
+      <p class="lab-estacion__bajada">La ambivalencia es normal: querer y no querer cambiar a la vez.</p>
+      <form class="lab-tarjeta" data-lab-form="balanza" data-lab-form-titulo="Balanza" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ba-gusta">Lo que me gusta del hábito</label><textarea class="lab-texto" id="ba-gusta" rows="1"></textarea></div>
+          <div><label for="ba-cuesta">Lo que me cuesta del hábito</label><textarea class="lab-texto" id="ba-cuesta" rows="1"></textarea></div>
+          <div><label for="ba-cambio-bueno">Lo bueno de cambiar</label><textarea class="lab-texto" id="ba-cambio-bueno" rows="1"></textarea></div>
+          <div><label for="ba-cambio-malo">Lo difícil de cambiar</label><textarea class="lab-texto" id="ba-cambio-malo" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Reconocer lo que te da el hábito no es justificarlo: es entenderlo.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="razones" aria-labelledby="t-razones">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-razones">Tus propias razones</h2>
+      <p class="lab-estacion__bajada">Miller y Rollnick buscan que la persona exprese sus propias razones, no las de otros.</p>
+      <form class="lab-tarjeta" data-lab-form="razones" data-lab-form-titulo="Razones" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ra-importa">Del 0 al 10, ¿cuánto me importa cambiar? ¿Por qué no un número menor?</label><textarea class="lab-texto" id="ra-importa" rows="1"></textarea></div>
+          <div><label for="ra-confianza">Del 0 al 10, ¿cuánta confianza tengo en lograrlo?</label><textarea class="lab-texto" id="ra-confianza" rows="1"></textarea></div>
+          <div><label for="ra-mia">Mi razón más importante, con mis palabras</label><textarea class="lab-texto" id="ra-mia" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/miller-y-rollnick-la-entrevista-motivacional/">Miller y Rollnick</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="recaida" aria-labelledby="t-recaida">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-recaida">Las recaídas</h2>
+      <p class="lab-estacion__bajada">En el modelo de las etapas, recaer es parte del proceso.</p>
+      <form class="lab-tarjeta" data-lab-form="recaida" data-lab-form-titulo="Recaída" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="re-vez">Una vez que volví atrás</label><textarea class="lab-texto" id="re-vez" rows="1"></textarea></div>
+          <div><label for="re-paso">Qué pasó antes</label><textarea class="lab-texto" id="re-paso" rows="1"></textarea></div>
+          <div><label for="re-aprendi">Qué aprendí</label><textarea class="lab-texto" id="re-aprendi" rows="1"></textarea></div>
+          <div><label for="re-plan">Qué haría si vuelve a pasar</label><textarea class="lab-texto" id="re-plan" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Una recaída no borra lo que avanzaste.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="etapas-cambio-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Que la mente influya en la salud no significa que te enfermes por pensar mal ni que sea tu culpa. Si tenés síntomas nuevos o intensos, consultá. Si estás en riesgo, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre psicología de la salud: el <a href="/laboratorio-de-la-coherencia-y-la-salud/">laboratorio de la coherencia y la salud</a>, el <a href="/laboratorio-del-cuerpo-que-escucha/">laboratorio del cuerpo que escucha</a>. También están el <a href="/laboratorio-de-estres/">laboratorio de estrés</a> y el <a href="/laboratorio-de-dolor-cronico/">de dolor crónico</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Prochaska, J. O. y DiClemente, C. C. (1983). Stages and processes of self-change of smoking.</li>
+        <li>Miller, W. R. y Rollnick, S. (2013). <em>Motivational Interviewing</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

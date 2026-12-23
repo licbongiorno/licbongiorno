@@ -59,6 +59,8 @@ Alguien que se reconoce «tipo A» no debería asustarse: lo que importa es qué
 
 Dolor opresivo en el pecho, falta de aire, sudoración fría, mareo o dolor que se irradia al brazo o a la mandíbula: llamá al 911 sin esperar. Para el seguimiento, el cardiólogo es el referente, y muchos centros de rehabilitación cardíaca incluyen psicólogo. Si después de un evento cardíaco hay tristeza persistente, insomnio, miedo que impide moverse o desinterés, conviene decírselo al médico y consultar a un profesional de la salud mental. Si aparecen pensamientos de hacerte daño, mirá [ayuda urgente](/ayuda-urgente/). El marco general, en [psicología de la salud](/recursos/psicologia-de-la-salud/).
 
+Sobre la historia de la personalidad tipo A, leé [Friedman y Rosenman](/recursos/friedman-y-rosenman-la-personalidad-tipo-a/).
+
 ## Preguntas frecuentes
 
 ### ¿La personalidad tipo A causa infartos?

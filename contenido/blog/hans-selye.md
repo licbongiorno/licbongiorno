@@ -63,6 +63,8 @@ Aunque se haya discutido y corregido, la idea de que una exigencia sostenida pas
 
 Si querés seguir por ahí, podés leer sobre [el burnout](/recursos/burnout/), sobre [las estrategias de afrontamiento](/recursos/estrategias-de-afrontamiento/), sobre [la resiliencia](/recursos/la-resiliencia/) y sobre [el insomnio](/recursos/insomnio/). Si lo que sentís te desborda hace tiempo, consultar a un profesional es una decisión razonable, no una señal de debilidad.
 
+Sobre quien describió antes la respuesta de lucha o huida, leé [Walter Cannon](/recursos/walter-cannon/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es el síndrome general de adaptación?

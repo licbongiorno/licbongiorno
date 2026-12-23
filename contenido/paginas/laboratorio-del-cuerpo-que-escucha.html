@@ -1,0 +1,157 @@
+<!--{
+  "ruta": "/laboratorio-del-cuerpo-que-escucha/",
+  "titulo": "Laboratorio del cuerpo que escucha: Cannon y Melzack",
+  "descripcion": "Ejercicios de psicología de la salud: tu alarma de lucha o huida, la compuerta del dolor, expectativas y nocebo, y tus vínculos.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Cuerpo que escucha",
+      "/laboratorio-del-cuerpo-que-escucha/"
+    ]
+  ],
+  "antetitulo": "Psicología de la salud",
+  "h1": "Laboratorio <em>del cuerpo que escucha</em>",
+  "bajada": "¿Cómo responde tu cuerpo a lo que pensás y sentís? Estos ejercicios toman a Walter Cannon, Melzack y Wall, el efecto placebo y Sheldon Cohen.",
+  "respuesta": "El laboratorio del cuerpo que escucha propone ejercicios inspirados en Walter Cannon, Ronald Melzack y Patrick Wall, los estudios sobre el placebo y Sheldon Cohen: reconocer tu respuesta de lucha o huida, notar qué abre o cierra tu compuerta del dolor, revisar expectativas y nocebo, y mirar tus vínculos. Son herramientas de reflexión y no reemplazan una consulta.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio del cuerpo que escucha",
+  "articulos": [
+    "autores-de-la-psicologia-de-la-salud",
+    "walter-cannon",
+    "melzack-y-wall-la-teoria-de-la-compuerta",
+    "el-efecto-placebo"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios se inspiran en la psicología de la salud. No reemplazan una consulta médica ni psicológica, ni sirven para decidir sobre un tratamiento. No dejes ni cambies una medicación sin hablarlo con tu médico.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Walter Cannon describió la respuesta de lucha o huida. Melzack y Wall mostraron que la atención y las emociones influyen en el dolor. El efecto placebo muestra el peso de las expectativas. Y Sheldon Cohen encontró que el estrés y la falta de vínculos aumentan el riesgo de enfermar.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-de-la-salud/">los autores de la psicología de la salud</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin culpa.</strong> Enfermarse no es un fracaso.</li>
+        <li><strong>A tu ritmo.</strong> Podés saltear lo que no quieras hacer.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#alarma">Tu alarma</a>
+      <a href="#compuerta">Tu compuerta del dolor</a>
+      <a href="#expectativas">Expectativas y nocebo</a>
+      <a href="#vinculos">Tus vínculos</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="alarma" aria-labelledby="t-alarma">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-alarma">Tu alarma</h2>
+      <p class="lab-estacion__bajada">Cannon describió cómo el cuerpo se prepara para pelear o escapar.</p>
+      <form class="lab-tarjeta" data-lab-form="alarma" data-lab-form-titulo="Alarma" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="al-cuando">Una situación reciente en que se activó</label><textarea class="lab-texto" id="al-cuando" rows="1"></textarea></div>
+          <div><label for="al-cuerpo">Qué sentí en el cuerpo</label><textarea class="lab-texto" id="al-cuerpo" rows="1"></textarea></div>
+          <div><label for="al-peligro">¿Había un peligro real o era un mail, una reunión, una discusión?</label><textarea class="lab-texto" id="al-peligro" rows="1"></textarea></div>
+          <div><label for="al-calma">Qué me ayuda a bajar</label><textarea class="lab-texto" id="al-calma" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/walter-cannon/">Walter Cannon</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="compuerta" aria-labelledby="t-compuerta">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-compuerta">Tu compuerta del dolor</h2>
+      <p class="lab-estacion__bajada">Melzack y Wall propusieron que la mente abre o cierra la compuerta. Pensalo con un dolor propio, leve o crónico.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Qué abre y qué cierra">
+          <label class="opcion"><input type="radio" name="sa-compuerta" value="abre" checked><span>Abre</span></label>
+          <label class="opcion"><input type="radio" name="sa-compuerta" value="cierra"><span>Cierra</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="abre"><p>Atención fija en el dolor, miedo, tristeza, aislamiento.</p></div>
+        <div class="lab-panel" data-lab-panel="cierra"><p>Distracción, movimiento suave, compañía, calor, tacto.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="compuerta" data-lab-form-titulo="Compuerta" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="cp-abre">Qué abre mi compuerta</label><textarea class="lab-texto" id="cp-abre" rows="1"></textarea></div>
+          <div><label for="cp-cierra">Qué la cierra</label><textarea class="lab-texto" id="cp-cierra" rows="1"></textarea></div>
+          <div><label for="cp-probar">Algo que puedo probar esta semana</label><textarea class="lab-texto" id="cp-probar" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">El dolor es real. Si es nuevo o intenso, consultá. Más en <a href="/recursos/melzack-y-wall-la-teoria-de-la-compuerta/">Melzack y Wall</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="expectativas" aria-labelledby="t-expectativas">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-expectativas">Expectativas y nocebo</h2>
+      <p class="lab-estacion__bajada">El placebo y el nocebo muestran que lo que esperamos cambia lo que sentimos.</p>
+      <form class="lab-tarjeta" data-lab-form="expectativas" data-lab-form-titulo="Expectativas" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ex-alivio">Algo que me alivia apenas lo hago, antes de que pueda funcionar</label><textarea class="lab-texto" id="ex-alivio" rows="1"></textarea></div>
+          <div><label for="ex-nocebo">Un malestar que apareció después de leer o escuchar algo</label><textarea class="lab-texto" id="ex-nocebo" rows="1"></textarea></div>
+          <div><label for="ex-uso">Cómo podría usar esto a mi favor, sin dejar tratamientos</label><textarea class="lab-texto" id="ex-uso" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/el-efecto-placebo/">el efecto placebo</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="vinculos" aria-labelledby="t-vinculos">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-vinculos">Tus vínculos</h2>
+      <p class="lab-estacion__bajada">Cohen encontró que tener vínculos variados se asoció con menos resfríos.</p>
+      <form class="lab-tarjeta" data-lab-form="vinculos" data-lab-form-titulo="Vínculos" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="vi-tipos">Qué tipos de vínculos tengo (familia, amigos, trabajo, barrio, grupos)</label><textarea class="lab-texto" id="vi-tipos" rows="2"></textarea></div>
+          <div><label for="vi-falta">Cuál me falta o descuidé</label><textarea class="lab-texto" id="vi-falta" rows="1"></textarea></div>
+          <div><label for="vi-paso">Un contacto que podría retomar</label><textarea class="lab-texto" id="vi-paso" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/sheldon-cohen-estres-y-resfrios/">Sheldon Cohen</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="cuerpo-escucha-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Que la mente influya en la salud no significa que te enfermes por pensar mal ni que sea tu culpa. Si tenés síntomas nuevos o intensos, consultá. Si estás en riesgo, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre psicología de la salud: el <a href="/laboratorio-de-la-coherencia-y-la-salud/">laboratorio de la coherencia y la salud</a>, el <a href="/laboratorio-de-las-etapas-del-cambio/">laboratorio de las etapas del cambio</a>. También están el <a href="/laboratorio-de-estres/">laboratorio de estrés</a> y el <a href="/laboratorio-de-dolor-cronico/">de dolor crónico</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Melzack, R. y Wall, P. D. (1965). Pain mechanisms: a new theory.</li>
+        <li>Cohen, S., Tyrrell, D. A. y Smith, A. P. (1991). Psychological stress and susceptibility to the common cold.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

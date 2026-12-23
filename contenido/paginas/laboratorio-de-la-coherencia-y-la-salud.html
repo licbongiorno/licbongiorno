@@ -1,0 +1,162 @@
+<!--{
+  "ruta": "/laboratorio-de-la-coherencia-y-la-salud/",
+  "titulo": "Laboratorio de la coherencia y la salud: Antonovsky y Engel",
+  "descripcion": "Ejercicios de psicología de la salud: tu sentido de coherencia, las tres miradas, tu teoría sobre la enfermedad y la actitud de desafío.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Coherencia y salud",
+      "/laboratorio-de-la-coherencia-y-la-salud/"
+    ]
+  ],
+  "antetitulo": "Psicología de la salud",
+  "h1": "Laboratorio de <em>la coherencia y la salud</em>",
+  "bajada": "¿Qué te mantiene sano? Estos ejercicios toman a Aaron Antonovsky, George Engel, Howard Leventhal y Suzanne Kobasa.",
+  "respuesta": "El laboratorio de la coherencia y la salud propone ejercicios inspirados en Aaron Antonovsky, George Engel, Howard Leventhal y Suzanne Kobasa: revisar tu sentido de coherencia, mirar un problema de salud desde lo biológico, lo psicológico y lo social, explicitar tu teoría sobre una enfermedad y ensayar la actitud de desafío. Son herramientas de reflexión y no reemplazan una consulta.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de la coherencia y la salud",
+  "articulos": [
+    "autores-de-la-psicologia-de-la-salud",
+    "aaron-antonovsky-y-la-salutogenesis",
+    "george-engel-y-el-modelo-biopsicosocial",
+    "howard-leventhal-y-el-modelo-de-sentido-comun"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios se inspiran en la psicología de la salud. No reemplazan una consulta médica ni psicológica, ni sirven para decidir sobre un tratamiento. No dejes ni cambies una medicación sin hablarlo con tu médico.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Aaron Antonovsky se preguntó qué nos mantiene sanos y propuso el sentido de coherencia. George Engel pidió mirar lo biológico, lo psicológico y lo social. Howard Leventhal mostró que todos tenemos teorías sobre nuestra enfermedad. Suzanne Kobasa describió actitudes que protegen del estrés.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-de-la-salud/">los autores de la psicología de la salud</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin culpa.</strong> Enfermarse no es un fracaso.</li>
+        <li><strong>A tu ritmo.</strong> Podés saltear lo que no quieras hacer.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#coherencia">Tu sentido de coherencia</a>
+      <a href="#miradas">Las tres miradas</a>
+      <a href="#teoria">Tu teoría sobre la enfermedad</a>
+      <a href="#desafio">La actitud de desafío</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="coherencia" aria-labelledby="t-coherencia">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-coherencia">Tu sentido de coherencia</h2>
+      <p class="lab-estacion__bajada">Antonovsky propuso tres componentes. Pensá en una situación difícil actual.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Componentes">
+          <label class="opcion"><input type="radio" name="sa-coherencia" value="comprender" checked><span>Comprensibilidad</span></label>
+          <label class="opcion"><input type="radio" name="sa-coherencia" value="manejar"><span>Manejabilidad</span></label>
+          <label class="opcion"><input type="radio" name="sa-coherencia" value="sentido"><span>Significatividad</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="comprender"><p>Entiendo lo que me pasa.</p></div>
+        <div class="lab-panel" data-lab-panel="manejar"><p>Tengo recursos para enfrentarlo.</p></div>
+        <div class="lab-panel" data-lab-panel="sentido"><p>Vale la pena el esfuerzo.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="coherencia" data-lab-form-titulo="Coherencia" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="ch-situacion">La situación</label><textarea class="lab-texto" id="ch-situacion" rows="1"></textarea></div>
+          <div><label for="ch-entiendo">Qué entiendo y qué no</label><textarea class="lab-texto" id="ch-entiendo" rows="1"></textarea></div>
+          <div><label for="ch-recursos">Qué recursos tengo (personas, saberes, dinero, tiempo)</label><textarea class="lab-texto" id="ch-recursos" rows="1"></textarea></div>
+          <div><label for="ch-sentido">Por qué vale la pena</label><textarea class="lab-texto" id="ch-sentido" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/aaron-antonovsky-y-la-salutogenesis/">Aaron Antonovsky</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="miradas" aria-labelledby="t-miradas">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-miradas">Las tres miradas</h2>
+      <p class="lab-estacion__bajada">Engel propuso mirar la salud desde lo biológico, lo psicológico y lo social.</p>
+      <form class="lab-tarjeta" data-lab-form="tres-miradas" data-lab-form-titulo="Tres miradas" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="tm-problema">Un problema de salud mío o de alguien cercano</label><textarea class="lab-texto" id="tm-problema" rows="1"></textarea></div>
+          <div><label for="tm-bio">Lo biológico</label><textarea class="lab-texto" id="tm-bio" rows="1"></textarea></div>
+          <div><label for="tm-psico">Lo psicológico</label><textarea class="lab-texto" id="tm-psico" rows="1"></textarea></div>
+          <div><label for="tm-social">Lo social</label><textarea class="lab-texto" id="tm-social" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/george-engel-y-el-modelo-biopsicosocial/">George Engel</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="teoria" aria-labelledby="t-teoria">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-teoria">Tu teoría sobre la enfermedad</h2>
+      <p class="lab-estacion__bajada">Leventhal propuso que actuamos según lo que creemos de nuestra enfermedad.</p>
+      <form class="lab-tarjeta" data-lab-form="teoria-enfermedad" data-lab-form-titulo="Teoría sobre la enfermedad" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="te-que">Qué creo que tengo</label><textarea class="lab-texto" id="te-que" rows="1"></textarea></div>
+          <div><label for="te-causa">Por qué creo que apareció</label><textarea class="lab-texto" id="te-causa" rows="1"></textarea></div>
+          <div><label for="te-duracion">Cuánto creo que va a durar</label><textarea class="lab-texto" id="te-duracion" rows="1"></textarea></div>
+          <div><label for="te-control">Cuánto creo que puedo controlarla</label><textarea class="lab-texto" id="te-control" rows="1"></textarea></div>
+          <div><label for="te-preguntar">Algo que podría preguntarle a mi médico</label><textarea class="lab-texto" id="te-preguntar" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/howard-leventhal-y-el-modelo-de-sentido-comun/">Howard Leventhal</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="desafio" aria-labelledby="t-desafio">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-desafio">La actitud de desafío</h2>
+      <p class="lab-estacion__bajada">Kobasa describió compromiso, control y desafío. No se trata de forzar el optimismo.</p>
+      <form class="lab-tarjeta" data-lab-form="desafio" data-lab-form-titulo="Desafío" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="de-cambio">Un cambio que me cuesta</label><textarea class="lab-texto" id="de-cambio" rows="1"></textarea></div>
+          <div><label for="de-control">Qué parte puedo influir</label><textarea class="lab-texto" id="de-control" rows="1"></textarea></div>
+          <div><label for="de-aprender">Qué podría aprender de esto</label><textarea class="lab-texto" id="de-aprender" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Si no encontrás nada, está bien: hay situaciones que solo duelen. Más en <a href="/recursos/suzanne-kobasa-y-la-personalidad-resistente/">Suzanne Kobasa</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="coherencia-salud-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Que la mente influya en la salud no significa que te enfermes por pensar mal ni que sea tu culpa. Si tenés síntomas nuevos o intensos, consultá. Si estás en riesgo, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre psicología de la salud: el <a href="/laboratorio-de-las-etapas-del-cambio/">laboratorio de las etapas del cambio</a>, el <a href="/laboratorio-del-cuerpo-que-escucha/">laboratorio del cuerpo que escucha</a>. También están el <a href="/laboratorio-de-estres/">laboratorio de estrés</a> y el <a href="/laboratorio-de-dolor-cronico/">de dolor crónico</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Antonovsky, A. (1987). <em>Unraveling the Mystery of Health</em>.</li>
+        <li>Engel, G. L. (1977). The need for a new medical model.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

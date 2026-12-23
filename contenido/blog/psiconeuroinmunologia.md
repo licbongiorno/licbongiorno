@@ -64,6 +64,8 @@ Se enferma justo al terminar una época de mucha exigencia, duerme mal y siente 
 
 Ante fiebre, infecciones repetidas, cicatrización lenta o cualquier síntoma físico persistente, consultá al médico: la PNI no es una forma de diagnosticar ni de tratar enfermedades. Un psicólogo ayuda cuando el estrés, la tristeza o la ansiedad se instalan y afectan el sueño, el trabajo o la salud. Si aparecen ideas de hacerte daño, mirá [ayuda urgente](/ayuda-urgente/).
 
+Sobre quien fundó este campo, leé [Robert Ader](/recursos/robert-ader/); sobre el estrés y los resfríos, [Sheldon Cohen](/recursos/sheldon-cohen-estres-y-resfrios/).
+
 ## Preguntas frecuentes
 
 ### ¿El estrés baja las defensas?

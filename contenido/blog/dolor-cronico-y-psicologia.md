@@ -47,6 +47,8 @@ Lo honesto, entonces, es esto: la psicología no hace desaparecer el dolor de ma
 
 Nada de esto reemplaza la evaluación ni el tratamiento médico. Un dolor nuevo, intenso o distinto del habitual siempre merece una consulta médica, y las decisiones sobre medicación las toma el médico. La psicología trabaja junto con eso. Si el dolor viene con desesperanza o pensamientos de hacerte daño, mirá [ayuda urgente](/ayuda-urgente/) o llamá al Centro de Asistencia al Suicida, 135 (CABA y GBA) o 0800-345-1435 (todo el país).
 
+Sobre la teoría que cambió la forma de entender el dolor, leé [Melzack y Wall](/recursos/melzack-y-wall-la-teoria-de-la-compuerta/).
+
 ## Preguntas frecuentes
 
 ### ¿Si no hay lesión, el dolor es psicológico?

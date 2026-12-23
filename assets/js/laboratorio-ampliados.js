@@ -837,6 +837,27 @@
   { t: "Estos ejercicios sirven para acercarse a la propia psique, no para diagnosticarla.", r: "b", e: "Y si una imagen te angustia, el laboratorio sugiere dejarla y volver a la respiración. Este trabajo, en la terapia junguiana, se acompaña con tiempo." },
   ]);
 
+  LAB.quiz("coherencia-salud-mitos", [
+  {"t": "Antonovsky se preguntó qué nos mantiene sanos, no solo qué nos enferma.", "r": "b", "e": "Es la salutogénesis."},
+  {"t": "El modelo biopsicosocial dice que todas las enfermedades son psicológicas.", "r": "a", "e": "Integra lo biológico, lo psicológico y lo social."},
+  {"t": "Las ideas que tenemos sobre una enfermedad pueden influir en cómo nos cuidamos.", "r": "b", "e": "Según Leventhal."},
+  {"t": "Si alguien se enferma, es porque no pensó de forma positiva.", "r": "a", "e": "Enfermarse no es una falla personal."},
+  {"t": "La personalidad resistente incluye compromiso, control y desafío.", "r": "b", "e": "Según Kobasa."}
+  ]);
+  LAB.quiz("etapas-cambio-mitos", [
+  {"t": "Para Prochaska y DiClemente, la recaída forma parte del proceso de cambio.", "r": "b", "e": "No es un fracaso."},
+  {"t": "Confrontar con fuerza a alguien suele ayudarlo a cambiar.", "r": "a", "e": "Miller notó que suele generar resistencia."},
+  {"t": "Sentir ambivalencia ante un cambio es normal.", "r": "b", "e": "Querer y no querer a la vez."},
+  {"t": "La entrevista motivacional busca que la persona exprese sus propias razones.", "r": "b", "e": "Es el discurso de cambio."},
+  {"t": "El modelo de las etapas no recibió críticas.", "r": "a", "e": "Robert West, entre otros, lo criticó."}
+  ]);
+  LAB.quiz("cuerpo-escucha-mitos", [
+  {"t": "Cannon describió la respuesta de lucha o huida.", "r": "b", "e": "En 1915."},
+  {"t": "Según la teoría de la compuerta, la atención y las emociones influyen en el dolor.", "r": "b", "e": "Melzack y Wall, 1965."},
+  {"t": "Si un placebo te alivia, tu dolor era imaginario.", "r": "a", "e": "El dolor y su alivio son reales."},
+  {"t": "El nocebo es cuando las expectativas negativas causan síntomas.", "r": "b", "e": "Por ejemplo, al leer efectos adversos."},
+  {"t": "En los estudios de Cohen, el estrés no influyó en los resfríos.", "r": "a", "e": "Más estrés, más riesgo de resfriarse."}
+  ]);
   LAB.quiz("memoria-maleable-mitos", [
   {"t": "La memoria funciona como una grabación fiel.", "r": "a", "e": "Se reconstruye cada vez que recordamos."},
   {"t": "La forma de hacer una pregunta puede cambiar lo que recuerda un testigo.", "r": "b", "e": "Loftus y Palmer, 1974."},

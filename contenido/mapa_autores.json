@@ -3879,6 +3879,94 @@
       "x": 1990,
       "escuela": "cc",
       "resumen": "Riesgo, necesidad y responsividad."
+    },
+    {
+      "slug": "walter-cannon",
+      "corto": "Cannon",
+      "anios": "1871–1945",
+      "x": 1871,
+      "escuela": "cc",
+      "resumen": "Lucha o huida."
+    },
+    {
+      "slug": "george-engel-y-el-modelo-biopsicosocial",
+      "corto": "Engel",
+      "anios": "1913–1999",
+      "x": 1913,
+      "escuela": "hum",
+      "resumen": "El modelo biopsicosocial."
+    },
+    {
+      "slug": "aaron-antonovsky-y-la-salutogenesis",
+      "corto": "Antonovsky",
+      "anios": "1923–1994",
+      "x": 1923,
+      "escuela": "soc",
+      "resumen": "La salutogénesis."
+    },
+    {
+      "slug": "melzack-y-wall-la-teoria-de-la-compuerta",
+      "corto": "Melzack y Wall",
+      "anios": "desde 1965",
+      "x": 1965,
+      "escuela": "cc",
+      "resumen": "La compuerta del dolor."
+    },
+    {
+      "slug": "friedman-y-rosenman-la-personalidad-tipo-a",
+      "corto": "Friedman y Rosenman",
+      "anios": "desde 1959",
+      "x": 1959,
+      "escuela": "cc",
+      "resumen": "La personalidad tipo A."
+    },
+    {
+      "slug": "robert-ader",
+      "corto": "Ader",
+      "anios": "1932–2011",
+      "x": 1932,
+      "escuela": "cc",
+      "resumen": "La psiconeuroinmunología."
+    },
+    {
+      "slug": "sheldon-cohen-estres-y-resfrios",
+      "corto": "S. Cohen",
+      "anios": "desde 1983",
+      "x": 1983,
+      "escuela": "cc",
+      "resumen": "Estrés y resfríos."
+    },
+    {
+      "slug": "suzanne-kobasa-y-la-personalidad-resistente",
+      "corto": "Kobasa",
+      "anios": "desde 1979",
+      "x": 1979,
+      "escuela": "hum",
+      "resumen": "La personalidad resistente."
+    },
+    {
+      "slug": "howard-leventhal-y-el-modelo-de-sentido-comun",
+      "corto": "Leventhal",
+      "anios": "desde 1980",
+      "x": 1980,
+      "escuela": "cc",
+      "resumen": "El modelo de sentido común."
+    },
+    {
+      "slug": "prochaska-y-diclemente-las-etapas-del-cambio",
+      "corto": "Prochaska y DiClemente",
+      "anios": "desde 1983",
+      "x": 1983,
+      "escuela": "cc",
+      "resumen": "Las etapas del cambio."
+    },
+    {
+      "slug": "miller-y-rollnick-la-entrevista-motivacional",
+      "corto": "Miller y Rollnick",
+      "anios": "desde 1983",
+      "x": 1983,
+      "escuela": "hum",
+      "resumen": "La entrevista motivacional."
     }
   ],
   "relaciones": [
@@ -6449,6 +6537,48 @@
       "a": "andrews-y-bonta-el-modelo-de-riesgo",
       "tipo": "dialogo",
       "nota": "La evaluación del riesgo."
+    },
+    {
+      "de": "william-james",
+      "a": "walter-cannon",
+      "tipo": "ruptura",
+      "nota": "Teorías de la emoción."
+    },
+    {
+      "de": "ivan-pavlov",
+      "a": "robert-ader",
+      "tipo": "influencia",
+      "nota": "El condicionamiento llega al sistema inmune."
+    },
+    {
+      "de": "viktor-frankl",
+      "a": "aaron-antonovsky-y-la-salutogenesis",
+      "tipo": "dialogo",
+      "nota": "Sentido y salud."
+    },
+    {
+      "de": "prochaska-y-diclemente-las-etapas-del-cambio",
+      "a": "miller-y-rollnick-la-entrevista-motivacional",
+      "tipo": "colaboracion",
+      "nota": "El cambio de conductas."
+    },
+    {
+      "de": "carl-rogers",
+      "a": "miller-y-rollnick-la-entrevista-motivacional",
+      "tipo": "influencia",
+      "nota": "La escucha centrada en la persona."
+    },
+    {
+      "de": "friedman-y-rosenman-la-personalidad-tipo-a",
+      "a": "suzanne-kobasa-y-la-personalidad-resistente",
+      "tipo": "dialogo",
+      "nota": "Personalidad y salud."
+    },
+    {
+      "de": "robert-ader",
+      "a": "sheldon-cohen-estres-y-resfrios",
+      "tipo": "dialogo",
+      "nota": "Estrés e inmunidad."
     }
   ]
 }

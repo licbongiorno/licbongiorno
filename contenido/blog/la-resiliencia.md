@@ -74,6 +74,8 @@ Para profundizar en la investigación, leé sobre [Ann Masten](/recursos/ann-mas
 
 Sobre los estudios clásicos, leé [Emmy Werner](/recursos/emmy-werner/) y [Michael Rutter](/recursos/michael-rutter/).
 
+Sobre ideas cercanas, leé [Antonovsky y la salutogénesis](/recursos/aaron-antonovsky-y-la-salutogenesis/) y [la personalidad resistente](/recursos/suzanne-kobasa-y-la-personalidad-resistente/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la resiliencia en psicología?

@@ -61,6 +61,8 @@ La autoeficacia atraviesa la terapia cognitivo-conductual y la activación condu
 
 La autoeficacia tiene mucha investigación, con numerosos metaanálisis que la vinculan con el desempeño y con la salud, pero conviene distinguirla de la autoestima y del optimismo general: es específica de cada tarea. El muñeco Bobo, en cambio, se suele citar de más. Mostró que los chicos imitan conductas agresivas en un entorno de laboratorio, con un muñeco hecho para recibir golpes, y no demuestra por sí solo que los medios o los videojuegos causen violencia en la vida real; ese debate sigue abierto. Por último, creer que uno puede no alcanza: si la tarea es objetivamente imposible o el contexto es injusto, la autoeficacia no reemplaza los recursos ni las oportunidades.
 
+Sobre otros modelos del cambio de conductas de salud, leé [las etapas del cambio](/recursos/prochaska-y-diclemente-las-etapas-del-cambio/) y [la entrevista motivacional](/recursos/miller-y-rollnick-la-entrevista-motivacional/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la autoeficacia según Bandura?

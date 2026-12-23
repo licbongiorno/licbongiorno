@@ -64,6 +64,8 @@ Que la valoración importa tiene apoyo amplio en investigación y en la clínica
 
 Si el estrés te acompaña hace mucho, te desborda o aparece junto con insomnio, desesperanza o pensamientos de hacerte daño, no hace falta que lo resuelvas solo. Mirá [ayuda urgente](/ayuda-urgente/) o escribinos.
 
+Para otros autores del estrés y la salud, leé [los autores de la psicología de la salud](/recursos/autores-de-la-psicologia-de-la-salud/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la evaluación primaria y la secundaria?
