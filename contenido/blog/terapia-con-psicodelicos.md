@@ -50,6 +50,8 @@ Señales de alarma: que te prometan una cura, que te pidan dejar tu tratamiento,
 
 Si pasaste por una experiencia que te dejó desorganizado, con miedo o sin poder dormir, mirá [crisis espiritual](/recursos/crisis-espiritual/) y consultá con un profesional de salud mental. Si hay riesgo inmediato, [ayuda urgente](/ayuda-urgente/), el 911 o el Centro de Asistencia al Suicida: 135 (CABA y GBA) o 0800-345-1435 (todo el país).
 
+Sobre los primeros experimentos de Harvard, leé [Ram Dass](/recursos/ram-dass/).
+
 ## Para seguir
 
 Este tema se cruza con otros recorridos en [el mapa de las psicologías espirituales](/recursos/mapa-de-las-psicologias-espirituales/), junto con las constelaciones, la respiración holotrópica y la contemplación cristiana. Para explorar con ejercicios, está el [laboratorio de espiritualidad y psique](/laboratorio-de-espiritualidad-y-psique/).

@@ -66,6 +66,8 @@ Sus ideas dejaron huella en la psicología transpersonal y en el interés renova
 - **La respiración holotrópica no es para todos.** Hay contraindicaciones habituales, como problemas cardiovasculares graves, epilepsia, embarazo o antecedentes de psicosis. Hay que consultar antes con un profesional de la salud.
 - **Un mapa no es el territorio.** Quienes trabajan con estas ideas suelen usarlas como lenguaje para acompañar, no como diagnóstico.
 
+Sobre su compañera de trabajo, leé [Christina Grof](/recursos/christina-grof/). Para el resto del campo, [las corrientes de la psicología transpersonal](/recursos/corrientes-de-la-psicologia-transpersonal/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la psicología transpersonal?

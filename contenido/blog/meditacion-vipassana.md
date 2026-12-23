@@ -72,6 +72,8 @@ Algunos cuidados: elegir retiros con equipos que pregunten por salud mental, con
 
 Para practicar en pequeñas dosis, el [laboratorio de meditación](/laboratorio-de-meditacion/), el [laboratorio de mindfulness](/laboratorio-de-mindfulness/) y el [de respiraciones](/laboratorio-de-respiraciones/). Para pensar la impermanencia y la interdependencia, el [laboratorio de interser](/laboratorio-de-interser/). Más en [psicología budista](/recursos/psicologia-budista/) y en [Mind and Life y la neurociencia de la meditación](/recursos/mind-and-life-y-la-neurociencia-de-la-meditacion/).
 
+Sobre dos psicólogos que la llevaron a la vida cotidiana, leé [Jack Kornfield](/recursos/jack-kornfield/) y [Tara Brach](/recursos/tara-brach/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué significa vipassana?

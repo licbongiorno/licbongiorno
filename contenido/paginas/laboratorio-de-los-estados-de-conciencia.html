@@ -1,0 +1,169 @@
+<!--{
+  "ruta": "/laboratorio-de-los-estados-de-conciencia/",
+  "titulo": "Laboratorio de los estados de conciencia: Tart y Maslow",
+  "descripcion": "Ejercicios sobre los estados de conciencia: tu mapa de un día, el trance de consenso, las experiencias meseta y cómo cambia lo que sabés según tu estado.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Estados de conciencia",
+      "/laboratorio-de-los-estados-de-conciencia/"
+    ]
+  ],
+  "antetitulo": "Psicología transpersonal",
+  "h1": "Laboratorio de los <em>estados de conciencia</em>",
+  "bajada": "No siempre estamos en el mismo estado: dormimos, soñamos, nos absorbemos, andamos en automático. Estos ejercicios toman a Charles Tart, Abraham Maslow y Anthony Sutich.",
+  "respuesta": "El laboratorio de los estados de conciencia propone ejercicios inspirados en Charles Tart, Abraham Maslow y Anthony Sutich: hacer un mapa de los estados de conciencia de un día, reconocer el trance de consenso y sus automatismos, notar experiencias meseta de calma y presencia, y mirar cómo cambia lo que sabés según el estado en que estás. Son herramientas de reflexión y no reemplazan una terapia.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de los estados de conciencia",
+  "articulos": [
+    "corrientes-de-la-psicologia-transpersonal",
+    "charles-tart",
+    "anthony-sutich",
+    "abraham-maslow"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios no proponen ninguna creencia ni práctica religiosa: invitan a mirar tu experiencia con curiosidad. Si atravesás una crisis, si tenés experiencias que te asustan o te cuesta distinguir lo que pasa de lo que imaginás, buscá un profesional antes de seguir.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>La psicología transpersonal empezó con una pregunta: ¿qué pasa con las experiencias que van más allá del yo cotidiano? Charles Tart propuso estudiar los estados de conciencia como sistemas distintos, y señaló que el más común —la vigilia de todos los días— está lleno de automatismos. Maslow, además de las experiencias cumbre, habló de las experiencias meseta: una calma serena y sostenida. Estos ejercicios no buscan estados extraordinarios, sino notar los que ya tenés.</p>
+        <p>Para el marco general, leé <a href="/recursos/corrientes-de-la-psicologia-transpersonal/">las corrientes de la psicología transpersonal</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin creencias obligatorias.</strong> Tomá lo que te sirva.</li>
+        <li><strong>Los pies en la tierra.</strong> Lo espiritual se prueba en la vida cotidiana.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#mapa">El mapa de tu día</a>
+      <a href="#trance">El trance de consenso</a>
+      <a href="#meseta">Las experiencias meseta</a>
+      <a href="#saber">Lo que sabés según tu estado</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="mapa" aria-labelledby="t-mapa">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-mapa">El mapa de tu día</h2>
+      <p class="lab-estacion__bajada">Tart describió la conciencia como una serie de estados, cada uno con su lógica. Pensá en el día de ayer y ubicá cuánto tiempo pasaste en cada uno.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Estados de conciencia cotidianos">
+          <label class="opcion"><input type="radio" name="ec-estado" value="vigilia" checked><span>Vigilia activa</span></label>
+          <label class="opcion"><input type="radio" name="ec-estado" value="automatico"><span>Piloto automático</span></label>
+          <label class="opcion"><input type="radio" name="ec-estado" value="absorcion"><span>Absorción o flow</span></label>
+          <label class="opcion"><input type="radio" name="ec-estado" value="ensonacion"><span>Ensoñación</span></label>
+          <label class="opcion"><input type="radio" name="ec-estado" value="somnolencia"><span>Entre el sueño y la vigilia</span></label>
+          <label class="opcion"><input type="radio" name="ec-estado" value="presencia"><span>Presencia serena</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="vigilia"><p>Atento, resolviendo, hablando.</p></div>
+        <div class="lab-panel" data-lab-panel="automatico"><p>Haciendo cosas sin estar presente: manejar, scrollear, comer mirando una pantalla.</p></div>
+        <div class="lab-panel" data-lab-panel="absorcion"><p>Tan metido en algo que el tiempo desaparece.</p></div>
+        <div class="lab-panel" data-lab-panel="ensonacion"><p>La mente vaga por recuerdos, planes o fantasías.</p></div>
+        <div class="lab-panel" data-lab-panel="somnolencia"><p>Al dormirte o al despertar, imágenes sueltas.</p></div>
+        <div class="lab-panel" data-lab-panel="presencia"><p>Calma atenta, sin urgencia.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="mi-mapa-de-estados" data-lab-form-titulo="Mi mapa de estados" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="me-mas">El estado en que más tiempo pasé</label><textarea class="lab-texto" id="me-mas" rows="1"></textarea></div>
+          <div><label for="me-menos">El que menos visité</label><textarea class="lab-texto" id="me-menos" rows="1"></textarea></div>
+          <div><label for="me-transiciones">¿Qué me hace pasar de uno a otro? (una pantalla, una persona, cansancio, una tarea)</label><textarea class="lab-texto" id="me-transiciones" rows="2"></textarea></div>
+          <div><label for="me-quisiera">¿En qué estado me gustaría pasar más tiempo?</label><textarea class="lab-texto" id="me-quisiera" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/charles-tart/">Charles Tart</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="trance" aria-labelledby="t-trance">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-trance">El trance de consenso</h2>
+      <p class="lab-estacion__bajada">Para Tart, la cultura nos enseña a percibir y reaccionar de forma automática, como en un trance. Despertar empieza por notar esos automatismos.</p>
+      <form class="lab-tarjeta" data-lab-form="mi-trance-de-consenso" data-lab-form-titulo="Mi trance de consenso" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="tc-automatismos">Tres reacciones automáticas mías (frases, gestos, juicios que salen solos)</label><textarea class="lab-texto" id="tc-automatismos" rows="3"></textarea></div>
+          <div><label for="tc-aprendi">¿De dónde las aprendí? (familia, escuela, redes, cultura)</label><textarea class="lab-texto" id="tc-aprendi" rows="2"></textarea></div>
+          <div><label for="tc-observar">Durante un día, observé una de ellas cada vez que apareció. Noté…</label><textarea class="lab-texto" id="tc-observar" rows="2"></textarea></div>
+          <div><label for="tc-elegir">¿Qué elegiría hacer en su lugar?</label><textarea class="lab-texto" id="tc-elegir" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">La autoobservación de Tart se inspira en Gurdjieff: notar sin juzgar, muchas veces.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="meseta" aria-labelledby="t-meseta">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-meseta">Las experiencias meseta</h2>
+      <p class="lab-estacion__bajada">Maslow describió, además de las experiencias cumbre, las experiencias meseta: una serenidad tranquila, un ver lo cotidiano con frescura. Son más modestas y más frecuentes.</p>
+      <form class="lab-tarjeta" data-lab-form="mis-experiencias-meseta" data-lab-form-titulo="Mis experiencias meseta" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="em-cuando">Un momento reciente de calma clara y sostenida (no extraordinaria)</label><textarea class="lab-texto" id="em-cuando" rows="2"></textarea></div>
+          <div><label for="em-como">¿Cómo era? ¿Qué percibía distinto?</label><textarea class="lab-texto" id="em-como" rows="2"></textarea></div>
+          <div><label for="em-condiciones">¿Qué condiciones lo hicieron posible?</label><textarea class="lab-texto" id="em-condiciones" rows="2"></textarea></div>
+          <div><label for="em-cultivar">¿Cómo podría darle más lugar?</label><textarea class="lab-texto" id="em-cultivar" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Para las experiencias cumbre, mirá el <a href="/laboratorio-de-psicologia-transpersonal/">laboratorio de psicología transpersonal</a>. Más en <a href="/recursos/abraham-maslow/">Abraham Maslow</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="saber" aria-labelledby="t-saber">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-saber">Lo que sabés según tu estado</h2>
+      <p class="lab-estacion__bajada">Tart propuso que algunas cosas solo se ven desde ciertos estados. No hace falta ir lejos: lo que entendés a las tres de la mañana no es lo mismo que a la tarde.</p>
+      <form class="lab-tarjeta" data-lab-form="mi-saber-segun-el-estado" data-lab-form-titulo="Lo que sé según mi estado" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ss-tema">Un tema importante para mí</label><textarea class="lab-texto" id="ss-tema" rows="1"></textarea></div>
+          <div><label for="ss-cansado">Cómo lo veo cuando estoy cansado o angustiado</label><textarea class="lab-texto" id="ss-cansado" rows="2"></textarea></div>
+          <div><label for="ss-calmo">Cómo lo veo cuando estoy en calma</label><textarea class="lab-texto" id="ss-calmo" rows="2"></textarea></div>
+          <div><label for="ss-cual">¿Desde qué estado conviene tomar decisiones sobre esto?</label><textarea class="lab-texto" id="ss-cual" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Una regla práctica: no tomar decisiones importantes en estados extremos.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="estados-conciencia-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Las prácticas intensas de meditación o respiración no son para todas las personas ni para todos los momentos. Si aparecen alucinaciones, ideas que no podés frenar, falta de sueño o pérdida de contacto con la realidad, consultá de inmediato. Si estás en peligro, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre la psicología transpersonal: el <a href="/laboratorio-del-ego-y-el-despertar/">laboratorio del ego y el despertar</a>, el <a href="/laboratorio-de-la-practica-con-corazon/">laboratorio de la práctica con corazón</a>, el <a href="/laboratorio-del-discernimiento-espiritual/">laboratorio del discernimiento espiritual</a>. Para la desidentificación, la psicosíntesis y el bypass espiritual, mirá los laboratorios de <a href="/laboratorio-de-psicologia-transpersonal/">psicología transpersonal</a>, <a href="/laboratorio-de-psicosintesis/">psicosíntesis</a> y <a href="/laboratorio-de-espiritualidad-y-psique/">espiritualidad y psique</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Tart, C. T. (1987). <em>Waking Up</em>.</li>
+        <li>Maslow, A. (1971). <em>La personalidad creadora</em>.</li>
+        <li>Sutich, A. J. (1969). Some considerations regarding transpersonal psychology.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

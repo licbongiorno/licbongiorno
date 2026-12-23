@@ -52,6 +52,8 @@ Un criterio práctico es mirar lo que queda después: si la persona puede volver
 
 Cuando la vivencia llega con varias noches sin dormir, voces que otros no oyen, ideas de misión o de grandeza que desorganizan la vida, o con riesgo para sí o para otros, conviene consultar de inmediato. Ver [crisis espiritual](/recursos/crisis-espiritual/) y [ayuda urgente](/ayuda-urgente/).
 
+Sobre cómo distinguir una experiencia mística de un cuadro psiquiátrico, leé [David Lukoff](/recursos/david-lukoff/).
+
 ## Para seguir
 
 Seguí con [el mapa de las psicologías espirituales](/recursos/mapa-de-las-psicologias-espirituales/) y el [laboratorio de espiritualidad y psique](/laboratorio-de-espiritualidad-y-psique/).

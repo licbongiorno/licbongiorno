@@ -62,6 +62,8 @@ Esta es la distinción clave del campo.
 
 Una crisis espiritual no debe confundirse con normalidad automática ni con patología automática. En la clínica conviene descartar episodios maníacos, psicóticos o disociativos, y causas médicas o por sustancias. Señales de consulta urgente: no dormir varias noches, oír voces que otros no oyen, ideas de misión o de grandeza que desorganizan la vida, no poder cuidarse o riesgo para sí o para otros. Ver [crisis espiritual](/recursos/crisis-espiritual/) y [ayuda urgente](/ayuda-urgente/).
 
+Para los autores de la psicología transpersonal, leé [las corrientes de la psicología transpersonal](/recursos/corrientes-de-la-psicologia-transpersonal/).
+
 ## Para seguir
 
 Para llevar estos temas a la práctica:

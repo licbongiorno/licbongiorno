@@ -48,6 +48,8 @@ El concepto nació de la observación clínica y personal de Welwood. Es una pro
 
 Ante un duelo reciente, una crisis o una emoción que desborda, la meditación puede no ser lo indicado en ese momento. Lo explico en [cuándo meditar no es recomendable](/recursos/cuando-meditar-no-es-recomendable/). Y si el dolor se vuelve insostenible o aparecen ideas de hacerte daño, pedí ayuda: llamá al 911 o al Centro de Asistencia al Suicida, 135 (CABA y GBA) o 0800-345-1435 (todo el país).
 
+Sobre quien nombró este fenómeno, leé [John Welwood](/recursos/john-welwood/).
+
 ## Para seguir
 
 Una espiritualidad que no esquiva lo humano suele apoyarse en la idea de trascender sin dejar de sentir; sobre esa dimensión, mirá [las fortalezas de la trascendencia](/recursos/fortalezas-trascendencia/). También podés recorrer [el mapa de las psicologías espirituales](/recursos/mapa-de-las-psicologias-espirituales/) y [el laboratorio de espiritualidad y psique](/laboratorio-de-espiritualidad-y-psique/).

@@ -837,6 +837,34 @@
   { t: "Estos ejercicios sirven para acercarse a la propia psique, no para diagnosticarla.", r: "b", e: "Y si una imagen te angustia, el laboratorio sugiere dejarla y volver a la respiración. Este trabajo, en la terapia junguiana, se acompaña con tiempo." },
   ]);
 
+  LAB.quiz("estados-conciencia-mitos", [
+  {"t": "Charles Tart propuso estudiar científicamente los estados de conciencia.", "r": "b", "e": "Editó Estados alterados de conciencia (1969)."},
+  {"t": "Para Tart, la vigilia cotidiana es un estado plenamente despierto.", "r": "a", "e": "La llamó trance de consenso: llena de automatismos aprendidos."},
+  {"t": "Maslow habló de experiencias meseta, más serenas y sostenidas que las cumbre.", "r": "b", "e": "Las describió hacia el final de su vida."},
+  {"t": "Sutich y Maslow fundaron el Journal of Transpersonal Psychology en 1969.", "r": "b", "e": "Sutich fue su primer editor."},
+  {"t": "La parapsicología que estudió Tart tiene respaldo científico sólido.", "r": "a", "e": "No lo tiene."}
+  ]);
+  LAB.quiz("ego-despertar-mitos", [
+  {"t": "Engler dijo que hay que ser alguien antes de ser nadie.", "r": "b", "e": "La práctica del no-yo supone un yo suficientemente integrado."},
+  {"t": "Según Engler, la meditación reemplaza la psicoterapia.", "r": "a", "e": "Para él se complementan."},
+  {"t": "Mark Epstein une el budismo con el psicoanálisis.", "r": "b", "e": "En Pensamientos sin pensador (1995)."},
+  {"t": "Washburn imaginó el desarrollo como una escalera lineal.", "r": "a", "e": "Esa es la imagen de Wilber; Washburn propuso una espiral."},
+  {"t": "Almaas propone tapar rápido los vacíos con logros.", "r": "a", "e": "Propone quedarse con el vacío para encontrar lo que faltaba."}
+  ]);
+  LAB.quiz("practica-corazon-mitos", [
+  {"t": "RAIN significa reconocer, permitir, investigar y nutrir.", "r": "b", "e": "Tara Brach difundió esta práctica."},
+  {"t": "Para Kornfield, una experiencia espiritual intensa resuelve los problemas personales.", "r": "a", "e": "Insistía en integrarla en la vida cotidiana."},
+  {"t": "Walsh propuso siete prácticas comunes a las grandes tradiciones.", "r": "b", "e": "En Espiritualidad esencial (1999)."},
+  {"t": "Ram Dass había sido profesor de psicología en Harvard.", "r": "b", "e": "Con el nombre de Richard Alpert."},
+  {"t": "Aceptar una emoción con RAIN es resignarse a ella.", "r": "a", "e": "Para Brach, aceptar es la base para actuar con claridad."}
+  ]);
+  LAB.quiz("discernimiento-espiritual-mitos", [
+  {"t": "Toda práctica espiritual hace bien.", "r": "a", "e": "Vaughan propuso criterios para distinguir lo que libera de lo que somete."},
+  {"t": "El DSM-IV incluyó en 1994 la categoría problema religioso o espiritual.", "r": "b", "e": "Lukoff, Lu y Turner la impulsaron."},
+  {"t": "Una experiencia mística siempre es una psicosis.", "r": "a", "e": "No necesariamente, pero una evaluación profesional es clave si hay pérdida de contacto con la realidad."},
+  {"t": "Welwood nombró el bypass espiritual.", "r": "b", "e": "En 1984."},
+  {"t": "Ferrer sostiene que todas las tradiciones llevan a la misma cumbre.", "r": "a", "e": "Criticó esa idea y propuso muchas cumbres posibles."}
+  ]);
   LAB.quiz("coraza-segmentos-mitos", [
   {"t": "Reich describió la coraza muscular como anillos de tensión de los ojos a la pelvis.", "r": "b", "e": "Navarro la organizó en siete segmentos."},
   {"t": "Navarro proponía empezar el trabajo por el segmento pélvico.", "r": "a", "e": "Proponía empezar por los ojos e ir bajando."},

@@ -41,6 +41,8 @@ Hay que separar tres planos. Lo que pertenece al ámbito filosófico y espiritua
 
 La meditación no es para todos ni en todo momento. Sentarse a mirar la propia mente puede remover recuerdos o emociones intensas, sobre todo en períodos de mucho dolor, y hay situaciones en que no es lo más recomendable. Está desarrollado en [cuándo meditar no es recomendable](/recursos/cuando-meditar-no-es-recomendable/). Si estás atravesando una crisis, consultá con un profesional. Ante riesgo para vos o para otros, llamá al 911 o al Centro de Asistencia al Suicida: 135 (CABA y GBA) o 0800-345-1435 (todo el país).
 
+Sobre el diálogo entre budismo y psicoterapia, leé [Jack Engler](/recursos/jack-engler/) y [Mark Epstein](/recursos/mark-epstein/).
+
 ## Para seguir
 
 Podés ubicar esta tradición dentro del conjunto en [el mapa de las psicologías espirituales](/recursos/mapa-de-las-psicologias-espirituales/), explorar [el laboratorio de espiritualidad y psique](/laboratorio-de-espiritualidad-y-psique/) y practicar en [el laboratorio de las tradiciones orientales](/laboratorio-de-las-tradiciones-orientales/).

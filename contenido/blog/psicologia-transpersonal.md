@@ -73,6 +73,8 @@ Qué tiene investigación: las experiencias místicas y de unidad se estudian co
 
 Para ubicar estas ideas junto a otras podés leer [psicología de la religión](/recursos/psicologia-de-la-religion/) y [bypass espiritual](/recursos/bypass-espiritual/), y practicar con cuidado en el [laboratorio de psicología transpersonal](/laboratorio-de-psicologia-transpersonal/).
 
+Para un recorrido por sus autores y corrientes, leé [las corrientes de la psicología transpersonal](/recursos/corrientes-de-la-psicologia-transpersonal/).
+
 ## Preguntas frecuentes
 
 ### ¿La psicología transpersonal es religiosa?

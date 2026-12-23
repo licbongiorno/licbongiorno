@@ -71,6 +71,8 @@ Para la psicosíntesis en sí, la evidencia empírica es limitada: es sobre todo
 
 En la consulta, el ejercicio de la desidentificación sirve como un primer paso: darle nombre y lugar a una parte, preguntarle qué teme y qué cuida. Se puede combinar con la [imaginación activa](/recursos/imaginacion-activa/), que también dialoga con figuras internas, y con la mirada sobre [el yo y el sí-mismo](/recursos/el-yo-y-el-si-mismo/). Y si encontrás que una de esas voces es una [crítica interna](/recursos/la-critica-interna/) muy dura, conviene empezar por reconocer que busca protegerte, aunque lo haga mal.
 
+Para el resto del campo transpersonal, leé [las corrientes de la psicología transpersonal](/recursos/corrientes-de-la-psicologia-transpersonal/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es una subpersonalidad?

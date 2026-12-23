@@ -67,6 +67,8 @@ La mirada de Maslow ayuda a formular un caso con generosidad: ¿qué necesita es
 
 Sobre el origen del término autorrealización, leé [Kurt Goldstein](/recursos/kurt-goldstein/).
 
+Sobre su socio en la fundación de la psicología transpersonal, leé [Anthony Sutich](/recursos/anthony-sutich/).
+
 ## Preguntas frecuentes
 
 ### ¿Maslow dibujó la pirámide de necesidades?

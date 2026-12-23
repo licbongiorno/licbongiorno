@@ -64,6 +64,8 @@ Lo de Wilber es una propuesta teórica de gran alcance, y gran parte no se puede
 
 Su obra también tuvo críticas dentro del propio campo transpersonal, por su pretensión de síntesis total y por el modo en que algunos seguidores la tomaron como doctrina. Una forma sana de usarla es como una caja de herramientas para pensar, que sugiere preguntas, y no como una descripción verificada de cómo funciona la mente.
 
+Sobre dos críticas a su modelo, leé [Michael Washburn](/recursos/michael-washburn/) y [Jorge Ferrer](/recursos/jorge-ferrer/). Para el resto del campo, [las corrientes de la psicología transpersonal](/recursos/corrientes-de-la-psicologia-transpersonal/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la psicología transpersonal según Wilber?

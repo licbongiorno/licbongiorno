@@ -66,6 +66,8 @@ Si algo de esto aparece, no hace falta decidir primero qué nombre ponerle. Lo u
 
 Prácticas intensas como la meditación no son para todos ni en todo momento. Ver [cuándo meditar no es recomendable](/recursos/cuando-meditar-no-es-recomendable/).
 
+Sobre dos autores clave de este tema, leé [Christina Grof](/recursos/christina-grof/) y [David Lukoff](/recursos/david-lukoff/).
+
 ## Para seguir
 
 Volvé al [mapa de las psicologías espirituales](/recursos/mapa-de-las-psicologias-espirituales/) y explorá el [laboratorio de espiritualidad y psique](/laboratorio-de-espiritualidad-y-psique/).
