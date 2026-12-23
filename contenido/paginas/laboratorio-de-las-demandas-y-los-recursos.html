@@ -1,0 +1,160 @@
+<!--{
+  "ruta": "/laboratorio-de-las-demandas-y-los-recursos/",
+  "titulo": "Laboratorio de demandas y recursos: Karasek y Maslach",
+  "descripcion": "Ejercicios de psicología del trabajo: tu demanda y tu control, el balance esfuerzo-recompensa, tus señales de desgaste y tus recursos.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Demandas y recursos",
+      "/laboratorio-de-las-demandas-y-los-recursos/"
+    ]
+  ],
+  "antetitulo": "Psicología del trabajo",
+  "h1": "Laboratorio de <em>las demandas y los recursos</em>",
+  "bajada": "¿Qué te desgasta y qué te sostiene en el trabajo? Estos ejercicios toman a Robert Karasek, Johannes Siegrist, Christina Maslach, Arnold Bakker y Evangelia Demerouti.",
+  "respuesta": "El laboratorio de las demandas y los recursos propone ejercicios inspirados en Karasek, Siegrist, Maslach, Bakker y Demerouti: mirar tu demanda y tu control, hacer el balance entre esfuerzo y recompensa, notar señales de desgaste y listar tus recursos. No es una evaluación ni reemplaza una consulta.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de las demandas y los recursos",
+  "articulos": [
+    "autores-de-la-psicologia-del-trabajo",
+    "robert-karasek-demanda-y-control",
+    "christina-maslach",
+    "bakker-y-demerouti-demandas-y-recursos"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios se inspiran en la psicología del trabajo para mirar tu situación laboral. No son una evaluación ni reemplazan una consulta.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Robert Karasek mostró que daña tener mucha demanda y poco control. Johannes Siegrist, dar mucho y recibir poco. Christina Maslach describió el burnout. Bakker y Demerouti explicaron cómo los recursos protegen.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-del-trabajo/">los autores de la psicología del trabajo</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin culpa.</strong> Muchas veces el problema está en cómo está organizado el trabajo.</li>
+        <li><strong>A tu ritmo.</strong> Podés saltear lo que no quieras hacer.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#control">Tu demanda y tu control</a>
+      <a href="#balance">Esfuerzo y recompensa</a>
+      <a href="#senales">Tus señales de desgaste</a>
+      <a href="#recursos">Tus recursos</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="control" aria-labelledby="t-control">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-control">Tu demanda y tu control</h2>
+      <p class="lab-estacion__bajada">Karasek propuso cuatro tipos de trabajo. ¿Dónde está el tuyo?</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Tipos de trabajo">
+          <label class="opcion"><input type="radio" name="tr-karasek" value="tension" checked><span>Alta tensión</span></label>
+          <label class="opcion"><input type="radio" name="tr-karasek" value="activo"><span>Activo</span></label>
+          <label class="opcion"><input type="radio" name="tr-karasek" value="baja"><span>Baja tensión</span></label>
+          <label class="opcion"><input type="radio" name="tr-karasek" value="pasivo"><span>Pasivo</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="tension"><p>Mucha demanda, poco control.</p></div>
+        <div class="lab-panel" data-lab-panel="activo"><p>Mucha demanda, mucho control.</p></div>
+        <div class="lab-panel" data-lab-panel="baja"><p>Poca demanda, mucho control.</p></div>
+        <div class="lab-panel" data-lab-panel="pasivo"><p>Poca demanda, poco control.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="control" data-lab-form-titulo="Control" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="co-demanda">Qué me exige mi trabajo</label><textarea class="lab-texto" id="co-demanda" rows="1"></textarea></div>
+          <div><label for="co-decido">Qué puedo decidir yo</label><textarea class="lab-texto" id="co-decido" rows="1"></textarea></div>
+          <div><label for="co-mas">Un aspecto donde podría pedir más control</label><textarea class="lab-texto" id="co-mas" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/robert-karasek-demanda-y-control/">Robert Karasek</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="balance" aria-labelledby="t-balance">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-balance">Esfuerzo y recompensa</h2>
+      <p class="lab-estacion__bajada">Siegrist mostró que enferma la falta de reciprocidad.</p>
+      <form class="lab-tarjeta" data-lab-form="balance" data-lab-form-titulo="Balance" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ba-doy">Lo que doy (horas, compromiso, responsabilidad)</label><textarea class="lab-texto" id="ba-doy" rows="2"></textarea></div>
+          <div><label for="ba-recibo">Lo que recibo (sueldo, reconocimiento, estabilidad, crecimiento)</label><textarea class="lab-texto" id="ba-recibo" rows="2"></textarea></div>
+          <div><label for="ba-sobre">¿Me cuesta desconectarme o decir que no?</label><textarea class="lab-texto" id="ba-sobre" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/johannes-siegrist-esfuerzo-y-recompensa/">Johannes Siegrist</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="senales" aria-labelledby="t-senales">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-senales">Tus señales de desgaste</h2>
+      <p class="lab-estacion__bajada">Maslach describió tres dimensiones del burnout.</p>
+      <form class="lab-tarjeta" data-lab-form="senales" data-lab-form-titulo="Señales" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="se-agot">Agotamiento: ¿llego sin energía?</label><textarea class="lab-texto" id="se-agot" rows="1"></textarea></div>
+          <div><label for="se-cinis">Distancia: ¿me volví cínico o indiferente?</label><textarea class="lab-texto" id="se-cinis" rows="1"></textarea></div>
+          <div><label for="se-efic">Eficacia: ¿siento que lo que hago no sirve?</label><textarea class="lab-texto" id="se-efic" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Si las tres aparecen hace tiempo, consultá. Más en <a href="/recursos/christina-maslach/">Christina Maslach</a> y <a href="/recursos/burnout/">el burnout</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="recursos" aria-labelledby="t-recursos">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-recursos">Tus recursos</h2>
+      <p class="lab-estacion__bajada">Bakker y Demerouti mostraron que los recursos protegen del desgaste.</p>
+      <form class="lab-tarjeta" data-lab-form="recursos" data-lab-form-titulo="Recursos" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="re-tengo">Recursos que tengo (un compañero, autonomía, tareas que me gustan)</label><textarea class="lab-texto" id="re-tengo" rows="2"></textarea></div>
+          <div><label for="re-pedir">Un recurso que podría pedir o construir</label><textarea class="lab-texto" id="re-pedir" rows="1"></textarea></div>
+          <div><label for="re-crafting">Un pequeño cambio en cómo hago mi trabajo</label><textarea class="lab-texto" id="re-crafting" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/bakker-y-demerouti-demandas-y-recursos/">Bakker y Demerouti</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="demandas-recursos-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si el trabajo te está enfermando, si sufrís acoso o si el agotamiento no se va con el descanso, buscá ayuda profesional y asesoramiento. Si estás en riesgo, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre psicología del trabajo: el <a href="/laboratorio-del-sentido-del-trabajo/">laboratorio del sentido del trabajo</a>, el <a href="/laboratorio-del-equipo-y-la-cultura/">laboratorio del equipo y la cultura</a>. También está el <a href="/laboratorio-de-burnout/">laboratorio de burnout</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Karasek, R. y Theorell, T. (1990). <em>Healthy Work</em>.</li>
+        <li>Maslach, C. y Leiter, M. P. (1997). <em>The Truth About Burnout</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

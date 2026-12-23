@@ -33,6 +33,8 @@ Alguien que se jubila o pierde el trabajo siente que los días se le vuelven igu
 
 - **Un estudio de su época,** pero sus conclusiones sobre el desempleo se confirmaron en muchas investigaciones posteriores.
 
+Para otros autores de este campo, leé [los autores de la psicología del trabajo](/recursos/autores-de-la-psicologia-del-trabajo/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué mostró el estudio de Marienthal?

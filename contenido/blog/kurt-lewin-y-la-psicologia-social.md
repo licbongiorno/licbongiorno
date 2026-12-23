@@ -59,6 +59,8 @@ Sobre cómo la terapia Gestalt tomó su teoría de campo, leé [Malcolm Parlett]
 
 Para otros autores de la psicología social, leé [las corrientes de la psicología social](/recursos/corrientes-de-la-psicologia-social/).
 
+Sobre la cultura de las organizaciones, leé [Edgar Schein](/recursos/edgar-schein-y-la-cultura-organizacional/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué significa B = f(P, E)?

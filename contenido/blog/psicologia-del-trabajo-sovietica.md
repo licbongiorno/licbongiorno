@@ -79,6 +79,8 @@ La historia de la psicotécnica soviética y de su desmantelamiento está bien d
 
 Si tu trabajo te está desgastando, te cuesta dormir, te sentís sin energía o con una irritación que no se va, no lo atribuyas solo a falta de voluntad: muchas veces el diseño del trabajo tiene un peso enorme. Mirá la página de [estrés y agotamiento](/estres-y-agotamiento/) y, si los síntomas persisten, consultá. Y si aparecen desesperanza o pensamientos de hacerte daño, mirá [ayuda urgente](/ayuda-urgente/) o llamá al Centro de Asistencia al Suicida, 135 (CABA y GBA) o 0800-345-1435 (todo el país).
 
+Para la psicología del trabajo occidental, leé [los autores de la psicología del trabajo](/recursos/autores-de-la-psicologia-del-trabajo/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué era la psicotécnica soviética?

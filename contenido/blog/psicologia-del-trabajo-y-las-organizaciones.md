@@ -69,6 +69,8 @@ Sobre el liderazgo en la cultura india, leé [Jai B. P. Sinha](/recursos/jai-b-p
 
 Sobre los efectos psicológicos del desempleo, leé [Marie Jahoda y Marienthal](/recursos/marie-jahoda-y-marienthal/).
 
+Para los autores de este campo, de Taylor a la seguridad psicológica, leé [los autores de la psicología del trabajo](/recursos/autores-de-la-psicologia-del-trabajo/).
+
 ## Preguntas frecuentes
 
 ### ¿Todo malestar laboral es burnout?

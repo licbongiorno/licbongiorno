@@ -80,6 +80,8 @@ Desde un enfoque integrativo, se combinan varias líneas. En lo práctico, se or
 
 Ninguna técnica personal, por buena que sea, compensa un trabajo con condiciones que enferman. La terapia puede ayudar a decidir qué cambiar, qué pedir y cuándo irse, pero no reemplaza cambios en la organización.
 
+Sobre quien definió y midió el burnout, leé [Christina Maslach](/recursos/christina-maslach/); sobre el modelo de demandas y recursos, [Bakker y Demerouti](/recursos/bakker-y-demerouti-demandas-y-recursos/).
+
 ## Preguntas frecuentes
 
 ### ¿El burnout es una enfermedad?

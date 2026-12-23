@@ -81,6 +81,8 @@ Preguntarse «¿por qué no tengo ganas?» suele llevar a una pregunta mejor: «
 
 Para profundizar, leé sobre [la teoría de la autodeterminación de Deci y Ryan](/recursos/deci-y-ryan-teoria-de-la-autodeterminacion/) y probá el [laboratorio de la motivación y la autodeterminación](/laboratorio-de-la-motivacion-y-la-autodeterminacion/).
 
+Sobre la motivación en el trabajo, leé [Frederick Herzberg](/recursos/frederick-herzberg-y-los-dos-factores/) y [Douglas McGregor](/recursos/douglas-mcgregor-teoria-x-y-teoria-y/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la motivación?

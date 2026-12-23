@@ -4287,6 +4287,102 @@
       "x": 1944,
       "escuela": "cc",
       "resumen": "Los marcadores somáticos: emoción y decisión."
+    },
+    {
+      "slug": "frederick-taylor-y-la-administracion-cientifica",
+      "corto": "Taylor",
+      "anios": "1856–1915",
+      "x": 1856,
+      "escuela": "soc",
+      "resumen": "La administración científica."
+    },
+    {
+      "slug": "elton-mayo-y-los-estudios-hawthorne",
+      "corto": "Mayo",
+      "anios": "1880–1949",
+      "x": 1880,
+      "escuela": "soc",
+      "resumen": "Los estudios de Hawthorne."
+    },
+    {
+      "slug": "douglas-mcgregor-teoria-x-y-teoria-y",
+      "corto": "McGregor",
+      "anios": "1906–1964",
+      "x": 1906,
+      "escuela": "hum",
+      "resumen": "Teoría X y teoría Y."
+    },
+    {
+      "slug": "frederick-herzberg-y-los-dos-factores",
+      "corto": "Herzberg",
+      "anios": "1923–2000",
+      "x": 1923,
+      "escuela": "hum",
+      "resumen": "Higiene y motivadores."
+    },
+    {
+      "slug": "edgar-schein-y-la-cultura-organizacional",
+      "corto": "Schein",
+      "anios": "1928–2023",
+      "x": 1928,
+      "escuela": "soc",
+      "resumen": "La cultura organizacional."
+    },
+    {
+      "slug": "heinz-leymann-y-el-mobbing",
+      "corto": "Leymann",
+      "anios": "1932–1999",
+      "x": 1932,
+      "escuela": "soc",
+      "resumen": "El mobbing."
+    },
+    {
+      "slug": "johannes-siegrist-esfuerzo-y-recompensa",
+      "corto": "Siegrist",
+      "anios": "1943",
+      "x": 1943,
+      "escuela": "soc",
+      "resumen": "Esfuerzo y recompensa."
+    },
+    {
+      "slug": "christina-maslach",
+      "corto": "Maslach",
+      "anios": "1946",
+      "x": 1946,
+      "escuela": "soc",
+      "resumen": "La medición del burnout."
+    },
+    {
+      "slug": "christophe-dejours",
+      "corto": "Dejours",
+      "anios": "1949",
+      "x": 1949,
+      "escuela": "pa",
+      "resumen": "La psicodinámica del trabajo."
+    },
+    {
+      "slug": "robert-karasek-demanda-y-control",
+      "corto": "Karasek",
+      "anios": "desde 1979",
+      "x": 1979,
+      "escuela": "soc",
+      "resumen": "Demanda y control."
+    },
+    {
+      "slug": "amy-edmondson-y-la-seguridad-psicologica",
+      "corto": "Edmondson",
+      "anios": "desde 1999",
+      "x": 1999,
+      "escuela": "soc",
+      "resumen": "La seguridad psicológica."
+    },
+    {
+      "slug": "bakker-y-demerouti-demandas-y-recursos",
+      "corto": "Bakker y Demerouti",
+      "anios": "desde 2001",
+      "x": 2001,
+      "escuela": "soc",
+      "resumen": "Demandas y recursos."
     }
   ],
   "relaciones": [
@@ -7121,6 +7217,66 @@
       "a": "hans-selye",
       "tipo": "influencia",
       "nota": "De la homeostasis al estrés."
+    },
+    {
+      "de": "frederick-taylor-y-la-administracion-cientifica",
+      "a": "elton-mayo-y-los-estudios-hawthorne",
+      "tipo": "ruptura",
+      "nota": "De la eficiencia a lo social."
+    },
+    {
+      "de": "abraham-maslow",
+      "a": "douglas-mcgregor-teoria-x-y-teoria-y",
+      "tipo": "influencia",
+      "nota": "Las necesidades humanas."
+    },
+    {
+      "de": "abraham-maslow",
+      "a": "frederick-herzberg-y-los-dos-factores",
+      "tipo": "dialogo",
+      "nota": "La motivación."
+    },
+    {
+      "de": "robert-karasek-demanda-y-control",
+      "a": "johannes-siegrist-esfuerzo-y-recompensa",
+      "tipo": "dialogo",
+      "nota": "Dos modelos del estrés laboral."
+    },
+    {
+      "de": "christina-maslach",
+      "a": "bakker-y-demerouti-demandas-y-recursos",
+      "tipo": "influencia",
+      "nota": "Del burnout al engagement."
+    },
+    {
+      "de": "robert-karasek-demanda-y-control",
+      "a": "bakker-y-demerouti-demandas-y-recursos",
+      "tipo": "influencia",
+      "nota": "Demandas y recursos."
+    },
+    {
+      "de": "marie-jahoda-y-marienthal",
+      "a": "christophe-dejours",
+      "tipo": "dialogo",
+      "nota": "Lo que el trabajo da y quita."
+    },
+    {
+      "de": "edgar-schein-y-la-cultura-organizacional",
+      "a": "amy-edmondson-y-la-seguridad-psicologica",
+      "tipo": "influencia",
+      "nota": "Equipos y aprendizaje."
+    },
+    {
+      "de": "christophe-dejours",
+      "a": "heinz-leymann-y-el-mobbing",
+      "tipo": "dialogo",
+      "nota": "El sufrimiento en el trabajo."
+    },
+    {
+      "de": "peter-lewinsohn",
+      "a": "edgar-schein-y-la-cultura-organizacional",
+      "tipo": "influencia",
+      "nota": "El cambio organizacional."
     }
   ]
 }

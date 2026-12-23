@@ -1,0 +1,160 @@
+<!--{
+  "ruta": "/laboratorio-del-sentido-del-trabajo/",
+  "titulo": "Laboratorio del sentido del trabajo: Herzberg y Dejours",
+  "descripcion": "Ejercicios de psicología del trabajo: higiene y motivadores, trabajo prescrito y real, reconocimiento y qué te da el trabajo.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Sentido del trabajo",
+      "/laboratorio-del-sentido-del-trabajo/"
+    ]
+  ],
+  "antetitulo": "Psicología del trabajo",
+  "h1": "Laboratorio <em>del sentido del trabajo</em>",
+  "bajada": "¿Qué te da el trabajo, además de un sueldo? Estos ejercicios toman a Frederick Herzberg, Christophe Dejours, Marie Jahoda y Heinz Leymann.",
+  "respuesta": "El laboratorio del sentido del trabajo propone ejercicios inspirados en Frederick Herzberg, Christophe Dejours, Marie Jahoda y Heinz Leymann: distinguir higiene de motivadores, mirar la distancia entre el trabajo prescrito y el real, pensar el reconocimiento y lo que el trabajo te da. No reemplaza una consulta.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio del sentido del trabajo",
+  "articulos": [
+    "autores-de-la-psicologia-del-trabajo",
+    "frederick-herzberg-y-los-dos-factores",
+    "christophe-dejours",
+    "marie-jahoda-y-marienthal"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios se inspiran en la psicología del trabajo para mirar tu situación laboral. No son una evaluación ni reemplazan una consulta.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Frederick Herzberg distinguió lo que evita el malestar de lo que motiva. Christophe Dejours mostró que trabajar es enfrentar lo imprevisto, y que el reconocimiento transforma el sufrimiento. Marie Jahoda estudió lo que se pierde con el desempleo.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-del-trabajo/">los autores de la psicología del trabajo</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin culpa.</strong> Muchas veces el problema está en cómo está organizado el trabajo.</li>
+        <li><strong>A tu ritmo.</strong> Podés saltear lo que no quieras hacer.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#factores">Higiene y motivadores</a>
+      <a href="#real">Trabajo prescrito y real</a>
+      <a href="#reconocimiento">El reconocimiento</a>
+      <a href="#jahoda">Lo que te da el trabajo</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="factores" aria-labelledby="t-factores">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-factores">Higiene y motivadores</h2>
+      <p class="lab-estacion__bajada">Herzberg propuso que evitar el malestar no es lo mismo que motivar.</p>
+      <form class="lab-tarjeta" data-lab-form="factores" data-lab-form-titulo="Factores" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="fa-higiene">Lo que me molestaría si faltara (sueldo, condiciones)</label><textarea class="lab-texto" id="fa-higiene" rows="1"></textarea></div>
+          <div><label for="fa-motiva">Lo que me entusiasma de verdad</label><textarea class="lab-texto" id="fa-motiva" rows="1"></textarea></div>
+          <div><label for="fa-falta">Qué me falta más</label><textarea class="lab-texto" id="fa-falta" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/frederick-herzberg-y-los-dos-factores/">Frederick Herzberg</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="real" aria-labelledby="t-real">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-real">Trabajo prescrito y real</h2>
+      <p class="lab-estacion__bajada">Dejours distingue lo que te piden de lo que realmente hacés.</p>
+      <form class="lab-tarjeta" data-lab-form="real" data-lab-form-titulo="Real" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="re-pide">Lo que dice mi tarea o manual</label><textarea class="lab-texto" id="re-pide" rows="1"></textarea></div>
+          <div><label for="re-hago">Lo que de verdad tengo que hacer para que salga bien</label><textarea class="lab-texto" id="re-hago" rows="2"></textarea></div>
+          <div><label for="re-sabe">¿Alguien sabe de ese trabajo invisible?</label><textarea class="lab-texto" id="re-sabe" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/christophe-dejours/">Christophe Dejours</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="reconocimiento" aria-labelledby="t-reconocimiento">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-reconocimiento">El reconocimiento</h2>
+      <p class="lab-estacion__bajada">Para Dejours, el reconocimiento de pares y jefes transforma el sufrimiento en placer.</p>
+      <form class="lab-tarjeta" data-lab-form="reconocimiento" data-lab-form-titulo="Reconocimiento" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="rc-recibi">Una vez que me reconocieron el trabajo bien hecho</label><textarea class="lab-texto" id="rc-recibi" rows="1"></textarea></div>
+          <div><label for="rc-dar">Alguien a quien podría reconocer esta semana</label><textarea class="lab-texto" id="rc-dar" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Si en cambio sufrís hostigamiento repetido, mirá <a href="/recursos/heinz-leymann-y-el-mobbing/">el mobbing</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="jahoda" aria-labelledby="t-jahoda">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-jahoda">Lo que te da el trabajo</h2>
+      <p class="lab-estacion__bajada">Jahoda describió beneficios del trabajo más allá del sueldo.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Beneficios latentes">
+          <label class="opcion"><input type="radio" name="tr-jahoda" value="tiempo" checked><span>Estructura del tiempo</span></label>
+          <label class="opcion"><input type="radio" name="tr-jahoda" value="contacto"><span>Contacto social</span></label>
+          <label class="opcion"><input type="radio" name="tr-jahoda" value="meta"><span>Metas compartidas</span></label>
+          <label class="opcion"><input type="radio" name="tr-jahoda" value="estatus"><span>Identidad</span></label>
+          <label class="opcion"><input type="radio" name="tr-jahoda" value="actividad"><span>Actividad</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="tiempo"><p>Días con forma.</p></div>
+        <div class="lab-panel" data-lab-panel="contacto"><p>Gente fuera de la familia.</p></div>
+        <div class="lab-panel" data-lab-panel="meta"><p>Algo más grande.</p></div>
+        <div class="lab-panel" data-lab-panel="estatus"><p>Un lugar en la sociedad.</p></div>
+        <div class="lab-panel" data-lab-panel="actividad"><p>Hacer algo.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="jahoda" data-lab-form-titulo="Jahoda" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="ja-da">Cuáles me da mi trabajo</label><textarea class="lab-texto" id="ja-da" rows="1"></textarea></div>
+          <div><label for="ja-otro">Dónde más los encuentro (o podría)</label><textarea class="lab-texto" id="ja-otro" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/marie-jahoda-y-marienthal/">Marie Jahoda</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="sentido-trabajo-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si el trabajo te está enfermando, si sufrís acoso o si el agotamiento no se va con el descanso, buscá ayuda profesional y asesoramiento. Si estás en riesgo, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre psicología del trabajo: el <a href="/laboratorio-de-las-demandas-y-los-recursos/">laboratorio de las demandas y los recursos</a>, el <a href="/laboratorio-del-equipo-y-la-cultura/">laboratorio del equipo y la cultura</a>. También está el <a href="/laboratorio-de-burnout/">laboratorio de burnout</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Herzberg, F. (1968). One more time: how do you motivate employees?</li>
+        <li>Dejours, C. (1980). <em>Travail: usure mentale</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

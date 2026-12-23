@@ -94,6 +94,8 @@ Y se mira también lo que cada uno le pone: por qué cuesta tanto decir que no, 
 
 Si el estrés viene con desesperanza, ideas de no querer seguir o de hacerte daño, no esperes: llamá al 911 o al Centro de Asistencia al Suicida, 135 (CABA y GBA) o 0800-345-1435 (todo el país). Más teléfonos en [ayuda urgente](/ayuda-urgente/).
 
+Sobre los dos grandes modelos del estrés laboral, leé [Robert Karasek](/recursos/robert-karasek-demanda-y-control/) y [Johannes Siegrist](/recursos/johannes-siegrist-esfuerzo-y-recompensa/).
+
 ## Preguntas frecuentes
 
 ### ¿Cuál es la diferencia entre estrés laboral y burnout?

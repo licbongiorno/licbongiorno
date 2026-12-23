@@ -837,6 +837,27 @@
   { t: "Estos ejercicios sirven para acercarse a la propia psique, no para diagnosticarla.", r: "b", e: "Y si una imagen te angustia, el laboratorio sugiere dejarla y volver a la respiración. Este trabajo, en la terapia junguiana, se acompaña con tiempo." },
   ]);
 
+  LAB.quiz("demandas-recursos-mitos", [
+  {"t": "Según Karasek, lo más dañino es mucha demanda con poco control.", "r": "b", "e": "Los trabajos de alta tensión."},
+  {"t": "El burnout es una enfermedad mental oficial.", "r": "a", "e": "La OMS lo considera un fenómeno laboral."},
+  {"t": "Siegrist mostró que enferma dar mucho y recibir poco.", "r": "b", "e": "El desequilibrio esfuerzo-recompensa."},
+  {"t": "El burnout depende solo de la personalidad de quien lo sufre.", "r": "a", "e": "Depende sobre todo de las condiciones de trabajo."},
+  {"t": "Los recursos laborales, como el apoyo, protegen del desgaste.", "r": "b", "e": "Según Bakker y Demerouti."}
+  ]);
+  LAB.quiz("sentido-trabajo-mitos", [
+  {"t": "Para Herzberg, un buen sueldo alcanza para motivar.", "r": "a", "e": "Evita el malestar, pero no motiva por sí solo."},
+  {"t": "Dejours distingue el trabajo prescrito del real.", "r": "b", "e": "Lo que se pide y lo que hay que hacer."},
+  {"t": "El reconocimiento puede transformar el sufrimiento en placer en el trabajo.", "r": "b", "e": "Según Dejours."},
+  {"t": "Jahoda mostró que el trabajo da más que dinero: estructura, contacto, identidad.", "r": "b", "e": "Los beneficios latentes."},
+  {"t": "El mobbing es cualquier discusión puntual con un compañero.", "r": "a", "e": "Son conductas hostiles repetidas y prolongadas."}
+  ]);
+  LAB.quiz("equipo-cultura-mitos", [
+  {"t": "La seguridad psicológica significa que nadie te exige nada.", "r": "a", "e": "Significa poder hablar sin miedo."},
+  {"t": "En el estudio de Edmondson, los mejores equipos reportaban más errores.", "r": "b", "e": "Porque se animaban a decirlo."},
+  {"t": "Para Schein, la cultura real está en los valores escritos en la pared.", "r": "a", "e": "Está sobre todo en los supuestos básicos."},
+  {"t": "Según McGregor, lo que un jefe cree de su gente puede cumplirse.", "r": "b", "e": "Una profecía autocumplida."},
+  {"t": "Los resultados de Hawthorne están libres de discusión.", "r": "a", "e": "Fueron reanalizados y discutidos."}
+  ]);
   LAB.quiz("cerebro-recuerda-mitos", [
   {"t": "Tulving distinguió la memoria episódica de la semántica.", "r": "b", "e": "En 1972."},
   {"t": "Lashley encontró el lugar exacto donde se guarda cada recuerdo.", "r": "a", "e": "No lo encontró; propuso que estaba distribuido."},

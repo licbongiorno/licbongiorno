@@ -59,6 +59,8 @@ Conviene pedir ayuda profesional si hay cambios marcados en el ánimo, el sueño
 
 Una situación de acoso no es una prueba de carácter. Nadie tiene que soportarla para demostrar nada. Pedir ayuda a tiempo no es exagerar.
 
+Sobre quien describió el acoso en el trabajo, leé [Heinz Leymann](/recursos/heinz-leymann-y-el-mobbing/).
+
 ## Para seguir
 
 Lecturas: Olweus, D. (1993), *Bullying at School: What We Know and What We Can Do*. Leymann, H. (1990), «Mobbing and psychological terror at workplaces», *Violence and Victims*. Ley 26.892, de promoción de la convivencia y abordaje de la conflictividad social en las instituciones educativas (sancionada el 11 de septiembre de 2013).
