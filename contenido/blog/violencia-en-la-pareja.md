@@ -65,6 +65,8 @@ La terapia de pareja no es el abordaje indicado cuando hay violencia, porque exi
 
 En Argentina, la **Línea 144** atiende de forma gratuita y confidencial las 24 horas, todos los días, en todo el país, a personas en situación de violencia por motivos de género. Si hay peligro inmediato, llamá al **911**. Pensá que, al buscar información en un dispositivo compartido, tu pareja podría ver el historial. Y si sentís que no podés más o aparecen pensamientos de hacerte daño, mirá [ayuda urgente](/ayuda-urgente/) o llamá al Centro de Asistencia al Suicida, 135 (CABA y GBA) o 0800-345-1435 (todo el país).
 
+Sobre el ciclo de la violencia, leé [Lenore Walker](/recursos/lenore-walker/); sobre la recuperación, [Judith Herman](/recursos/judith-herman/).
+
 ## Preguntas frecuentes
 
 ### ¿La Línea 144 es gratuita?

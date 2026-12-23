@@ -1,0 +1,167 @@
+<!--{
+  "ruta": "/laboratorio-de-seguridad-y-reconexion/",
+  "titulo": "Laboratorio de seguridad y reconexión: Herman y Walker",
+  "descripcion": "Ejercicios de psicología feminista: tu mapa de seguridad, reconocer el ciclo de la violencia, las tres etapas de Herman y los vínculos que sostienen.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Seguridad y reconexión",
+      "/laboratorio-de-seguridad-y-reconexion/"
+    ]
+  ],
+  "antetitulo": "Psicología feminista y de género",
+  "h1": "Laboratorio de <em>seguridad y reconexión</em>",
+  "bajada": "Para quien vivió o acompaña situaciones de violencia. Estos ejercicios toman a Judith Herman y Lenore Walker, con cuidado.",
+  "respuesta": "El laboratorio de seguridad y reconexión propone ejercicios inspirados en Judith Herman y Lenore Walker: armar un mapa de seguridad, reconocer las fases del ciclo de la violencia, ubicarse en las tres etapas de recuperación y nombrar los vínculos que sostienen. No reemplaza la ayuda profesional ni los servicios de emergencia.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de seguridad y reconexión",
+  "articulos": [
+    "psicologia-feminista-y-de-genero",
+    "judith-herman",
+    "lenore-walker",
+    "violencia-en-la-pareja"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios toman ideas de la psicología feminista y de género para pensar tus vínculos, tus roles y tu voz. Sirven para cualquier persona, de cualquier género. No reemplazan una consulta.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Judith Herman propuso que la recuperación del trauma empieza por la seguridad, sigue con el recuerdo y el duelo, y termina en la reconexión. Lenore Walker describió el ciclo de la violencia en la pareja. Estos ejercicios no buscan que revivas nada: empiezan por la seguridad.</p>
+        <p>Para el marco general, leé <a href="/recursos/psicologia-feminista-y-de-genero/">la psicología feminista y de género</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>A tu ritmo.</strong> Podés saltear lo que no quieras tocar hoy.</li>
+        <li><strong>Sin culpa.</strong> Se trata de mirar, no de juzgarte.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#mapa">Tu mapa de seguridad</a>
+      <a href="#ciclo">Reconocer el ciclo</a>
+      <a href="#etapas">Las tres etapas</a>
+      <a href="#vinculos">Los vínculos que sostienen</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="mapa" aria-labelledby="t-mapa">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-mapa">Tu mapa de seguridad</h2>
+      <p class="lab-estacion__bajada">Herman pone la seguridad primero. Anotá recursos concretos.</p>
+      <form class="lab-tarjeta" data-lab-form="mapa-seguridad" data-lab-form-titulo="Mapa de seguridad" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ms-personas">Personas a las que puedo llamar</label><textarea class="lab-texto" id="ms-personas" rows="2"></textarea></div>
+          <div><label for="ms-lugares">Lugares seguros</label><textarea class="lab-texto" id="ms-lugares" rows="1"></textarea></div>
+          <div><label for="ms-numeros">Números de emergencia y líneas de ayuda de mi lugar</label><textarea class="lab-texto" id="ms-numeros" rows="2"></textarea></div>
+          <div><label for="ms-calma">Lo que me ayuda a calmarme</label><textarea class="lab-texto" id="ms-calma" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Si alguien revisa tu dispositivo, quizás prefieras no guardar esto aquí.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="ciclo" aria-labelledby="t-ciclo">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-ciclo">Reconocer el ciclo</h2>
+      <p class="lab-estacion__bajada">Walker describió tres fases. Conocerlas ayuda a ver un patrón, en tu vida o en la de alguien cercano.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="El ciclo de la violencia">
+          <label class="opcion"><input type="radio" name="sr-ciclo" value="tension" checked><span>Acumulación de tensión</span></label>
+          <label class="opcion"><input type="radio" name="sr-ciclo" value="explosion"><span>Explosión</span></label>
+          <label class="opcion"><input type="radio" name="sr-ciclo" value="arrepentimiento"><span>Arrepentimiento</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="tension"><p>Reproches, silencios, miedo a decir algo mal.</p></div>
+        <div class="lab-panel" data-lab-panel="explosion"><p>Gritos, golpes, amenazas, humillaciones.</p></div>
+        <div class="lab-panel" data-lab-panel="arrepentimiento"><p>Disculpas, regalos, promesas de cambio.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="reconocer-ciclo" data-lab-form-titulo="Reconocer el ciclo" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="rc-veo">¿Reconozco alguna fase en una relación (mía o de alguien cercano)?</label><textarea class="lab-texto" id="rc-veo" rows="2"></textarea></div>
+          <div><label for="rc-paso">Un paso para pedir o dar apoyo</label><textarea class="lab-texto" id="rc-paso" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">No todas las relaciones violentas siguen el ciclo. Si hay peligro, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="etapas" aria-labelledby="t-etapas">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-etapas">Las tres etapas</h2>
+      <p class="lab-estacion__bajada">Herman describió tres etapas que no siempre son lineales. ¿Dónde estás hoy?</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Tres etapas">
+          <label class="opcion"><input type="radio" name="sr-etapas" value="seguridad" checked><span>Seguridad</span></label>
+          <label class="opcion"><input type="radio" name="sr-etapas" value="recuerdo"><span>Recuerdo y duelo</span></label>
+          <label class="opcion"><input type="radio" name="sr-etapas" value="reconexion"><span>Reconexión</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="seguridad"><p>Estabilizar el cuerpo, la vivienda, el sueño, los apoyos.</p></div>
+        <div class="lab-panel" data-lab-panel="recuerdo"><p>Contar la historia, con acompañamiento, y hacer el duelo.</p></div>
+        <div class="lab-panel" data-lab-panel="reconexion"><p>Volver a la vida, a los vínculos y a los proyectos.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="mis-etapas" data-lab-form-titulo="Mi etapa" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="me-donde">Dónde me ubico hoy</label><textarea class="lab-texto" id="me-donde" rows="1"></textarea></div>
+          <div><label for="me-necesito">Qué necesito para esa etapa</label><textarea class="lab-texto" id="me-necesito" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">La etapa del recuerdo conviene hacerla acompañada por un profesional.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="vinculos" aria-labelledby="t-vinculos">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-vinculos">Los vínculos que sostienen</h2>
+      <p class="lab-estacion__bajada">La reconexión pasa por vínculos seguros. Nombrá los tuyos.</p>
+      <form class="lab-tarjeta" data-lab-form="vinculos-sostienen" data-lab-form-titulo="Vínculos que sostienen" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="vs-quienes">Personas o grupos que me sostienen</label><textarea class="lab-texto" id="vs-quienes" rows="2"></textarea></div>
+          <div><label for="vs-cuidar">Cómo puedo cuidar esos vínculos</label><textarea class="lab-texto" id="vs-cuidar" rows="2"></textarea></div>
+          <div><label for="vs-nuevo">Un espacio nuevo que podría explorar</label><textarea class="lab-texto" id="vs-nuevo" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/judith-herman/">Judith Herman</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="seguridad-reconexion-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si vivís violencia, control o amenazas, tu seguridad va primero: no hace falta que completes ningún ejercicio. Buscá apoyo y mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>. Si alguien revisa tu dispositivo, recordá que lo que escribas queda guardado en él.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre psicología feminista y de género: el <a href="/laboratorio-de-la-voz-propia/">laboratorio de la voz propia</a>, el <a href="/laboratorio-de-los-roles-de-genero/">laboratorio de los roles de género</a>, el <a href="/laboratorio-del-cuidado-y-la-carga/">laboratorio del cuidado y la carga</a>. Para cuidarte en lo cotidiano, mirá el <a href="/laboratorio-del-cuidado-de-si/">laboratorio del cuidado de sí</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Herman, J. L. (1992). <em>Trauma and Recovery</em>.</li>
+        <li>Walker, L. E. (1979). <em>The Battered Woman</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

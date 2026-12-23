@@ -55,6 +55,8 @@ Ejemplo ilustrativo: alguien se descubre pensando «a mi edad ya no corresponde�
 
 Sus obras, fechas y la repercusión de *El segundo sexo* están muy documentadas. Es un trabajo filosófico y de ensayo, no un estudio empírico. Sus tesis se discutieron mucho: se le criticó, desde dentro del feminismo, cierta distancia con la maternidad y el cuerpo, un punto de vista de clase y la dificultad de pensar la diferencia sexual. Su obra tampoco es una terapia. Lo que ofrece es una manera de ver cómo lo que sentimos como propio puede venir de un entorno, algo valioso para pensar y que cada persona evalúa por sí misma.
 
+Para la psicología que retomó sus preguntas, leé [la psicología feminista y de género](/recursos/psicologia-feminista-y-de-genero/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué quiso decir con «no se nace mujer»?

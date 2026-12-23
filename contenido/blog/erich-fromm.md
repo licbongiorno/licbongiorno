@@ -63,6 +63,8 @@ Las ideas de Fromm son teoría social y psicológica, no hallazgos medidos: su t
 
 Sobre la tradición del Instituto William Alanson White, leé [Edgar Levenson](/recursos/edgar-levenson/).
 
+Sobre quien retomó su idea del amor como práctica, leé [bell hooks](/recursos/bell-hooks/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué dice Erich Fromm en El arte de amar?

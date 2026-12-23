@@ -60,6 +60,8 @@ Quedó una idea poderosa: que el razonamiento moral cambia con el desarrollo y s
 
 No conviene usar los estadios para etiquetar personas («esa gente está en el estadio 2»). Son una descripción de maneras de razonar que cambian según el tema y el momento. La utilidad es otra: darte una pregunta para hacerte frente a una decisión difícil, «¿en qué estoy apoyando mi razón: en el castigo, en el qué dirán, en una norma, en un principio, en el cuidado de alguien?».
 
+Sobre la crítica de su discípula, que propuso la ética del cuidado, leé [Carol Gilligan](/recursos/carol-gilligan/).
+
 ## Preguntas frecuentes
 
 ### ¿Cuáles son los niveles de Kohlberg?

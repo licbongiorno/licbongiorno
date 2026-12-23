@@ -92,6 +92,8 @@ Desde la mirada psicoanalítica interesa cómo lo que no pudo ser pensado en su 
 
 Si tenés recuerdos que te desbordan, usás sustancias para soportarlos, seguís en una situación de violencia o aparecen pensamientos de hacerte daño, pedí ayuda ya. Mirá [ayuda urgente](/ayuda-urgente/) o llamá al Centro de Asistencia al Suicida, 135 (CABA y GBA) o 0800-345-1435 (todo el país).
 
+Sobre quien propuso el concepto, leé [Judith Herman](/recursos/judith-herman/).
+
 ## Preguntas frecuentes
 
 ### ¿Cuál es la diferencia entre trauma y trauma complejo?

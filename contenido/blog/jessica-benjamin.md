@@ -33,6 +33,8 @@ Después de una discusión, alguien dice: «Entiendo que te dolió lo que dije, 
 
 - **Una obra teórica densa,** con fuerte base filosófica.
 
+Para otras autoras feministas de la psicología, leé [la psicología feminista y de género](/recursos/psicologia-feminista-y-de-genero/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es el reconocimiento mutuo?

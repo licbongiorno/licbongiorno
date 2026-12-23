@@ -59,6 +59,8 @@ Sobre el enfoque modular-transformacional, leé [Hugo Bleichmar](/recursos/hugo-
 
 Sobre la clínica con niños en la Argentina, leé [Ricardo Rodulfo](/recursos/ricardo-rodulfo/) y [Beatriz Janin](/recursos/beatriz-janin/).
 
+Para otras psicoanalistas argentinas que pensaron el género, leé [Mabel Burin](/recursos/mabel-burin/) y [la psicología feminista y de género](/recursos/psicologia-feminista-y-de-genero/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es el malestar sobrante?

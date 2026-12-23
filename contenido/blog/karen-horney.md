@@ -66,6 +66,8 @@ Los «debería» de Horney reaparecen en muchas terapias contemporáneas. Albert
 - **Las tres tendencias no son tres tipos de personas.** Casi todos nos movemos de las tres maneras según el vínculo y el momento.
 - **Una teoría de la cultura necesita seguir mirándose.** Lo que ella describió para la clase media urbana de Estados Unidos de los años treinta y cuarenta no se aplica sin más a otros contextos.
 
+Para otras autoras que pensaron la psicología desde el género, leé [la psicología feminista y de género](/recursos/psicologia-feminista-y-de-genero/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la tiranía de los debería?

@@ -66,6 +66,8 @@ Conviene consultar si hay angustia intensa, aislamiento, violencia o pensamiento
 
 Esta nota es general. Cada persona tiene su propio recorrido y su propio ritmo, y nadie más que ella puede decir quién es.
 
+Para la historia de la psicología feminista y de género, leé [la psicología feminista y de género](/recursos/psicologia-feminista-y-de-genero/).
+
 ## Para seguir
 
 Lecturas: Ley 26.618 de matrimonio igualitario (2010). Ley 26.743 de identidad de género (sancionada el 9 de mayo de 2012). Organización Mundial de la Salud, Clasificación Internacional de Enfermedades, 11.ª revisión (CIE-11, aprobada en 2019).

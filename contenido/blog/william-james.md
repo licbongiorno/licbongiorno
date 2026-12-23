@@ -62,6 +62,8 @@ La **atención** fue un tema suyo: escribió que entrenar la atención voluntari
 
 James era un escritor brillante pero no un investigador sistemático: *Principios* es más ensayo que experimentación. Muchas de sus afirmaciones fueron revisadas. Su respeto por la experiencia religiosa es una postura filosófica, no una prueba de que las creencias sean verdaderas. Y su consejo sobre el hábito es sensato, pero las investigaciones modernas sobre cuánto tarda en formarse un hábito muestran una variación grande entre personas y conductas.
 
+Sobre su alumna, a quien Harvard le negó el doctorado, leé [Mary Whiton Calkins](/recursos/mary-whiton-calkins/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la corriente de la conciencia?

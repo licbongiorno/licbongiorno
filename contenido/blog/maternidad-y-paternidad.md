@@ -61,6 +61,8 @@ Cuando la pérdida tiene que ver con el embarazo o con un bebé que no vive, es 
 
 La idea de la «madre suficientemente buena» es una teoría clínica de Winnicott, útil como orientación, no un criterio medible. En cambio, hay buena investigación sobre la depresión posparto y sobre el valor de detectarla a tiempo con instrumentos como la escala de Edimburgo. No existe un único modo correcto de criar: lo que se sabe es que el cuidado sensible, previsible y razonablemente constante favorece el desarrollo, y que los adultos cansados, solos y sin apoyo lo tienen más difícil. Por eso pedir ayuda concreta (descanso, comida, alguien que sostenga) es tan terapéutico como cualquier conversación.
 
+Sobre cómo se reproduce la división del cuidado, leé [Nancy Chodorow](/recursos/nancy-chodorow/).
+
 ## Preguntas frecuentes
 
 ### ¿Es normal no disfrutar todo el tiempo de la maternidad o la paternidad?

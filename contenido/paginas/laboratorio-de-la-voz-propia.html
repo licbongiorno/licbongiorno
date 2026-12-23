@@ -1,0 +1,159 @@
+<!--{
+  "ruta": "/laboratorio-de-la-voz-propia/",
+  "titulo": "Laboratorio de la voz propia: Gilligan, Baker Miller y Calkins",
+  "descripcion": "Ejercicios de psicología feminista: lo que callás, la ética del cuidado y la de la justicia, las cinco cosas buenas de un vínculo y tu voz.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "La voz propia",
+      "/laboratorio-de-la-voz-propia/"
+    ]
+  ],
+  "antetitulo": "Psicología feminista y de género",
+  "h1": "Laboratorio de <em>la voz propia</em>",
+  "bajada": "¿Qué callás para no incomodar? Estos ejercicios toman a Carol Gilligan, Jean Baker Miller y Mary Whiton Calkins.",
+  "respuesta": "El laboratorio de la voz propia propone ejercicios inspirados en Carol Gilligan, Jean Baker Miller y Mary Whiton Calkins: notar lo que callás para no incomodar, mirar un dilema desde la ética del cuidado y la de la justicia, evaluar un vínculo con las cinco cosas buenas y recordar cuándo sostuviste tu posición. Son herramientas de reflexión y no reemplazan una consulta.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de la voz propia",
+  "articulos": [
+    "psicologia-feminista-y-de-genero",
+    "carol-gilligan",
+    "jean-baker-miller",
+    "mary-whiton-calkins"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios toman ideas de la psicología feminista y de género para pensar tus vínculos, tus roles y tu voz. Sirven para cualquier persona, de cualquier género. No reemplazan una consulta.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Carol Gilligan estudió cómo muchas chicas empiezan a callar lo que piensan y propuso la ética del cuidado. Jean Baker Miller sostuvo que crecemos en relación. Mary Whiton Calkins sostuvo su posición cuando Harvard le negó el título.</p>
+        <p>Para el marco general, leé <a href="/recursos/psicologia-feminista-y-de-genero/">la psicología feminista y de género</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>A tu ritmo.</strong> Podés saltear lo que no quieras tocar hoy.</li>
+        <li><strong>Sin culpa.</strong> Se trata de mirar, no de juzgarte.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#callar">Lo que callás</a>
+      <a href="#voces">Dos voces morales</a>
+      <a href="#cinco">Las cinco cosas buenas</a>
+      <a href="#sostener">Cuando sostuviste tu posición</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="callar" aria-labelledby="t-callar">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-callar">Lo que callás</h2>
+      <p class="lab-estacion__bajada">Gilligan observó que muchas personas aprenden a callar lo que piensan para mantener la armonía.</p>
+      <form class="lab-tarjeta" data-lab-form="lo-que-callo" data-lab-form-titulo="Lo que callo" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="lq-que">Algo que pienso y no digo</label><textarea class="lab-texto" id="lq-que" rows="1"></textarea></div>
+          <div><label for="lq-donde">Dónde o con quién lo callo</label><textarea class="lab-texto" id="lq-donde" rows="1"></textarea></div>
+          <div><label for="lq-miedo">Qué temo que pase si lo digo</label><textarea class="lab-texto" id="lq-miedo" rows="2"></textarea></div>
+          <div><label for="lq-forma">Una forma cuidadosa de decirlo</label><textarea class="lab-texto" id="lq-forma" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/carol-gilligan/">Carol Gilligan</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="voces" aria-labelledby="t-voces">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-voces">Dos voces morales</h2>
+      <p class="lab-estacion__bajada">Gilligan propuso que la ética del cuidado y la de la justicia conviven en todas las personas. Pensá un dilema desde las dos.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Dos voces">
+          <label class="opcion"><input type="radio" name="vp-voces" value="justicia" checked><span>Justicia</span></label>
+          <label class="opcion"><input type="radio" name="vp-voces" value="cuidado"><span>Cuidado</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="justicia"><p>¿Qué es lo justo? ¿Qué reglas o derechos están en juego?</p></div>
+        <div class="lab-panel" data-lab-panel="cuidado"><p>¿Quién necesita qué? ¿Cómo cuidamos los vínculos?</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="dos-voces" data-lab-form-titulo="Dos voces" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="dv-dilema">Un dilema que tengo</label><textarea class="lab-texto" id="dv-dilema" rows="1"></textarea></div>
+          <div><label for="dv-justicia">Desde la justicia</label><textarea class="lab-texto" id="dv-justicia" rows="2"></textarea></div>
+          <div><label for="dv-cuidado">Desde el cuidado</label><textarea class="lab-texto" id="dv-cuidado" rows="2"></textarea></div>
+          <div><label for="dv-integrar">¿Qué surge al escuchar las dos?</label><textarea class="lab-texto" id="dv-integrar" rows="2"></textarea></div>
+        </div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="cinco" aria-labelledby="t-cinco">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-cinco">Las cinco cosas buenas</h2>
+      <p class="lab-estacion__bajada">Baker Miller propuso que un vínculo que hace crecer da energía, claridad, sensación de valor, capacidad de actuar y deseo de más conexión.</p>
+      <form class="lab-tarjeta" data-lab-form="las-cinco-cosas" data-lab-form-titulo="Las cinco cosas buenas" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="cc-vinculo">Un vínculo importante</label><textarea class="lab-texto" id="cc-vinculo" rows="1"></textarea></div>
+          <div><label for="cc-energia">¿Me da energía o me la quita?</label><textarea class="lab-texto" id="cc-energia" rows="1"></textarea></div>
+          <div><label for="cc-claridad">¿Salgo con más claridad?</label><textarea class="lab-texto" id="cc-claridad" rows="1"></textarea></div>
+          <div><label for="cc-valor">¿Me siento valioso?</label><textarea class="lab-texto" id="cc-valor" rows="1"></textarea></div>
+          <div><label for="cc-actuar">¿Me dan ganas de hacer cosas?</label><textarea class="lab-texto" id="cc-actuar" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/jean-baker-miller/">Jean Baker Miller</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="sostener" aria-labelledby="t-sostener">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-sostener">Cuando sostuviste tu posición</h2>
+      <p class="lab-estacion__bajada">Calkins rechazó un título alternativo porque consideraba que merecía el de Harvard. Recordá una vez que sostuviste lo tuyo.</p>
+      <form class="lab-tarjeta" data-lab-form="sostener" data-lab-form-titulo="Sostener" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="so-cuando">Una vez que sostuve mi posición</label><textarea class="lab-texto" id="so-cuando" rows="2"></textarea></div>
+          <div><label for="so-costo">Qué me costó</label><textarea class="lab-texto" id="so-costo" rows="1"></textarea></div>
+          <div><label for="so-gane">Qué gané</label><textarea class="lab-texto" id="so-gane" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/mary-whiton-calkins/">Mary Whiton Calkins</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="voz-propia-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si vivís violencia, control o amenazas, tu seguridad va primero: no hace falta que completes ningún ejercicio. Buscá apoyo y mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>. Si alguien revisa tu dispositivo, recordá que lo que escribas queda guardado en él.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre psicología feminista y de género: el <a href="/laboratorio-de-los-roles-de-genero/">laboratorio de los roles de género</a>, el <a href="/laboratorio-del-cuidado-y-la-carga/">laboratorio del cuidado y la carga</a>, el <a href="/laboratorio-de-seguridad-y-reconexion/">laboratorio de seguridad y reconexión</a>. Para cuidarte en lo cotidiano, mirá el <a href="/laboratorio-del-cuidado-de-si/">laboratorio del cuidado de sí</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Gilligan, C. (1982). <em>In a Different Voice</em>.</li>
+        <li>Baker Miller, J. (1976). <em>Toward a New Psychology of Women</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

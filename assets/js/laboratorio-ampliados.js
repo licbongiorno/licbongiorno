@@ -837,6 +837,34 @@
   { t: "Estos ejercicios sirven para acercarse a la propia psique, no para diagnosticarla.", r: "b", e: "Y si una imagen te angustia, el laboratorio sugiere dejarla y volver a la respiración. Este trabajo, en la terapia junguiana, se acompaña con tiempo." },
   ]);
 
+  LAB.quiz("voz-propia-mitos", [
+  {"t": "Gilligan propuso la ética del cuidado frente a la ética de la justicia de Kohlberg.", "r": "b", "e": "En In a Different Voice (1982)."},
+  {"t": "Los metaanálisis mostraron enormes diferencias de género en el razonamiento moral.", "r": "a", "e": "Las diferencias encontradas fueron pequeñas."},
+  {"t": "Para Baker Miller, madurar es necesitar cada vez menos de los demás.", "r": "a", "e": "Propuso que crecemos en relación."},
+  {"t": "Harvard le otorgó el doctorado a Mary Calkins en 1895.", "r": "a", "e": "Se lo negó por ser mujer."},
+  {"t": "Calkins fue la primera mujer presidenta de la Asociación Estadounidense de Psicología.", "r": "b", "e": "En 1905."}
+  ]);
+  LAB.quiz("roles-genero-mitos", [
+  {"t": "Bem propuso medir masculinidad y feminidad como dimensiones separadas.", "r": "b", "e": "Con su Inventario de Roles Sexuales (1974)."},
+  {"t": "Hyde encontró que en la mayoría de los rasgos las diferencias de género son grandes.", "r": "a", "e": "La mayoría eran pequeñas o casi nulas."},
+  {"t": "Hollingworth mostró que la menstruación reduce el rendimiento mental.", "r": "a", "e": "No encontró ninguna caída."},
+  {"t": "Chodorow propuso la crianza compartida para cambiar la división del cuidado.", "r": "b", "e": "Si varones y mujeres cuidan por igual."},
+  {"t": "Los esquemas de género se aprenden.", "r": "b", "e": "Según Bem, organizamos el mundo según el género porque lo aprendemos."}
+  ]);
+  LAB.quiz("cuidado-carga-mitos", [
+  {"t": "Para bell hooks, el amor y el abuso pueden coexistir.", "r": "a", "e": "Sostuvo que no pueden coexistir."},
+  {"t": "bell hooks definió el amor como una práctica.", "r": "b", "e": "Cuidado, compromiso, conocimiento, responsabilidad, respeto y confianza."},
+  {"t": "Burin estudió el techo de cristal.", "r": "b", "e": "Las barreras invisibles en la carrera de las mujeres."},
+  {"t": "Para Burin, el malestar de las mujeres es solo un problema individual.", "r": "a", "e": "Lo vinculó también con las condiciones de vida."},
+  {"t": "La carga mental del cuidado incluye pensar, anticipar y recordar.", "r": "b", "e": "No solo las tareas visibles."}
+  ]);
+  LAB.quiz("seguridad-reconexion-mitos", [
+  {"t": "Para Herman, la recuperación empieza por contar todo lo que pasó.", "r": "a", "e": "Empieza por la seguridad."},
+  {"t": "El trauma complejo resulta de un daño prolongado y repetido.", "r": "b", "e": "Según Herman."},
+  {"t": "Walker describió un ciclo de tensión, explosión y arrepentimiento.", "r": "b", "e": "En The Battered Woman (1979)."},
+  {"t": "Todas las relaciones violentas siguen exactamente el ciclo de Walker.", "r": "a", "e": "Hay violencia y control sin ese patrón."},
+  {"t": "Si alguien se queda en una relación violenta es porque quiere.", "r": "a", "e": "Influyen el miedo, la dependencia, las amenazas y más."}
+  ]);
   LAB.quiz("atribuciones-mitos", [
   {"t": "Heider fundó la teoría de la atribución.", "r": "b", "e": "En The Psychology of Interpersonal Relations (1958)."},
   {"t": "Solemos explicar la conducta ajena por la situación más que por la persona.", "r": "a", "e": "Tendemos a lo contrario: es el error fundamental de atribución."},

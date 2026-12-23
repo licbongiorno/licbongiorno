@@ -67,6 +67,8 @@ Por último, el optimismo no es siempre una virtud. Ante un peligro real o una i
 
 Para ubicar a Seligman entre los demás autores de la psicología positiva, leé [las corrientes de la psicología positiva](/recursos/corrientes-de-la-psicologia-positiva/), y para practicar el optimismo aprendido, el [laboratorio de la esperanza y la resiliencia](/laboratorio-de-la-esperanza-y-la-resiliencia/).
 
+Sobre el uso de la indefensión aprendida para entender la violencia en la pareja, leé [Lenore Walker](/recursos/lenore-walker/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la indefensión aprendida?

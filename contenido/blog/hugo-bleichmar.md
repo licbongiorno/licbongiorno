@@ -33,6 +33,8 @@ Alguien se deprime después de que no lo ascienden. Bleichmar preguntaría: ¿qu
 
 - **Un modelo complejo,** muy influyente en España y América Latina.
 
+Sobre su colega y compañera de trabajo, leé [Emilce Dio Bleichmar](/recursos/emilce-dio-bleichmar/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es el enfoque modular-transformacional?
