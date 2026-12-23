@@ -69,6 +69,8 @@ Fue su discípulo y analizado, y después uno de los encargados de cuidar su obr
 
 No necesariamente. Nacieron con médicos de familia, pero hoy participan también enfermeros, psicólogos, trabajadores sociales y otros profesionales de la salud y de la ayuda.
 
+Su taller de psicoterapia focal en la Tavistock fue la cuna del trabajo de [David Malan](/recursos/david-malan/). Más en [las psicoterapias breves psicodinámicas](/recursos/psicoterapias-breves-psicodinamicas/).
+
 ## Para seguir leyendo
 
 - Sobre su maestro: [Sándor Ferenczi](/recursos/sandor-ferenczi/).

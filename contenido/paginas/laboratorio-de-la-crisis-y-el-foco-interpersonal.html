@@ -1,0 +1,182 @@
+<!--{
+  "ruta": "/laboratorio-de-la-crisis-y-el-foco-interpersonal/",
+  "titulo": "Laboratorio de la crisis y el foco interpersonal",
+  "descripcion": "Ejercicios para atravesar una crisis: el hecho precipitante según Bellak, las fases del estrés de Horowitz y las cuatro áreas de la terapia interpersonal.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Crisis y foco interpersonal",
+      "/laboratorio-de-la-crisis-y-el-foco-interpersonal/"
+    ]
+  ],
+  "antetitulo": "Psicoterapias breves",
+  "h1": "Laboratorio de la <em>crisis y el foco interpersonal</em>",
+  "bajada": "Algo pasó y la vida se desordenó. Estos ejercicios usan las ideas de Leopold Bellak, Mardi Horowitz y la terapia interpersonal de Klerman y Weissman para ubicar la crisis, entender su ritmo y elegir un foco.",
+  "respuesta": "El laboratorio de la crisis y el foco interpersonal propone ejercicios inspirados en Leopold Bellak, Mardi Horowitz y la terapia interpersonal de Gerald Klerman y Myrna Weissman: identificar el hecho que precipitó una crisis, ubicar en qué fase de la respuesta al estrés estás, elegir un área interpersonal como foco y repasar los recursos. Son herramientas de reflexión y no reemplazan una terapia ni la atención en una emergencia.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de la crisis y el foco interpersonal",
+  "articulos": [
+    "psicoterapias-breves-psicodinamicas",
+    "leopold-bellak",
+    "mardi-horowitz",
+    "gerald-klerman-y-myrna-weissman",
+    "hernan-kesselman"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estas herramientas vienen de la clínica, donde se usan con un terapeuta. Acá las adaptamos para pensar por tu cuenta. Sirven para mirar tus patrones, no para hacerte una terapia a vos mismo.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Las psicoterapias breves nacieron en buena parte en los hospitales y las guardias, frente a personas en crisis. Leopold Bellak pensó qué hacer en cinco o seis sesiones. Mardi Horowitz describió el ritmo con que la mente procesa un golpe. Gerald Klerman y Myrna Weissman crearon la terapia interpersonal, que elige un foco en las relaciones.</p>
+        <p>Para el marco general, leé <a href="/recursos/psicoterapias-breves-psicodinamicas/">las psicoterapias breves psicodinámicas</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con tus palabras.</strong> No hay respuestas correctas.</li>
+        <li><strong>Un foco por vez.</strong> Elegí una situación concreta, no toda tu vida.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#precipitante">¿Por qué ahora?</a>
+      <a href="#fases">Las fases del estrés</a>
+      <a href="#interpersonal">Un foco interpersonal</a>
+      <a href="#recursos">Tus recursos</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="precipitante" aria-labelledby="t-precipitante">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-precipitante">¿Por qué ahora?</h2>
+      <p class="lab-estacion__bajada">Bellak empezaba por una pregunta: ¿qué pasó justo antes de que todo se desordenara? El <strong>hecho precipitante</strong> a veces es grande y evidente, y a veces es pequeño pero toca algo viejo.</p>
+      <form class="lab-tarjeta" data-lab-form="mi-hecho-precipitante" data-lab-form-titulo="¿Por qué ahora?" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="hp-hecho">¿Qué pasó? ¿Cuándo empecé a sentirme así?</label><textarea class="lab-texto" id="hp-hecho" rows="2"></textarea></div>
+          <div><label for="hp-significa">¿Qué significa ese hecho para mí?</label><textarea class="lab-texto" id="hp-significa" rows="2"></textarea></div>
+          <div><label for="hp-toca">¿Toca algo de mi historia? ¿Me recuerda otra situación?</label><textarea class="lab-texto" id="hp-toca" rows="2"></textarea></div>
+          <div><label for="hp-afecta">¿Qué áreas de mi vida se vieron afectadas? (sueño, trabajo, vínculos, cuerpo)</label><textarea class="lab-texto" id="hp-afecta" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/leopold-bellak/">Leopold Bellak</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="fases" aria-labelledby="t-fases">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-fases">Las fases del estrés</h2>
+      <p class="lab-estacion__bajada">Mardi Horowitz describió cómo la mente procesa un golpe, alternando entre evitar y revivir. No es un camino fijo: hay idas y vueltas. Ubicá dónde estás hoy.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Fases de la respuesta al estrés">
+          <label class="opcion"><input type="radio" name="cr-fase" value="protesta" checked><span>Protesta</span></label>
+          <label class="opcion"><input type="radio" name="cr-fase" value="negacion"><span>Negación</span></label>
+          <label class="opcion"><input type="radio" name="cr-fase" value="intrusion"><span>Intrusión</span></label>
+          <label class="opcion"><input type="radio" name="cr-fase" value="elaboracion"><span>Elaboración</span></label>
+          <label class="opcion"><input type="radio" name="cr-fase" value="finalizacion"><span>Finalización</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="protesta"><p>El impacto inicial: llanto, grito, shock, «no puede ser».</p></div>
+        <div class="lab-panel" data-lab-panel="negacion"><p>No querer pensar, seguir como si nada, sentirse anestesiado.</p></div>
+        <div class="lab-panel" data-lab-panel="intrusion"><p>Recuerdos, imágenes o sueños que vuelven sin que los llames; sobresaltos.</p></div>
+        <div class="lab-panel" data-lab-panel="elaboracion"><p>Empezar a pensar lo que pasó, ponerle palabras, darle un lugar.</p></div>
+        <div class="lab-panel" data-lab-panel="finalizacion"><p>Lo que pasó queda integrado en tu historia; podés recordarlo sin que te desborde.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="mis-fases-del-estres" data-lab-form-titulo="Mis fases del estrés" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="fs-hoy">¿En qué fase me siento hoy?</label><textarea class="lab-texto" id="fs-hoy" rows="1"></textarea></div>
+          <div><label for="fs-evito">¿Qué hago para no pensar?</label><textarea class="lab-texto" id="fs-evito" rows="2"></textarea></div>
+          <div><label for="fs-vuelve">¿Qué vuelve aunque no quiera?</label><textarea class="lab-texto" id="fs-vuelve" rows="2"></textarea></div>
+          <div><label for="fs-dosis">¿Cómo podría acercarme de a poco a lo que pasó, en dosis tolerables?</label><textarea class="lab-texto" id="fs-dosis" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Si los recuerdos intrusivos duran meses o te impiden vivir, consultá: puede tratarse de <a href="/recursos/estres-postraumatico/">estrés postraumático</a>, que tiene tratamiento. Más en <a href="/recursos/mardi-horowitz/">Mardi Horowitz</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="interpersonal" aria-labelledby="t-interpersonal">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-interpersonal">Un foco interpersonal</h2>
+      <p class="lab-estacion__bajada">La terapia interpersonal de Klerman y Weissman elige un foco entre cuatro áreas. Mirá cuál se parece más a lo que te pasa.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Áreas de la terapia interpersonal">
+          <label class="opcion"><input type="radio" name="cr-area" value="duelo" checked><span>Duelo</span></label>
+          <label class="opcion"><input type="radio" name="cr-area" value="disputa"><span>Disputa de rol</span></label>
+          <label class="opcion"><input type="radio" name="cr-area" value="transicion"><span>Transición de rol</span></label>
+          <label class="opcion"><input type="radio" name="cr-area" value="deficit"><span>Aislamiento</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="duelo"><p>La muerte de alguien querido.</p><p><strong>El trabajo:</strong> recordar a la persona con lo bueno y lo difícil, sentir la pérdida y, de a poco, volver a vincularse.</p></div>
+        <div class="lab-panel" data-lab-panel="disputa"><p>Un conflicto con alguien importante en el que esperan cosas distintas uno del otro.</p><p><strong>El trabajo:</strong> ver en qué etapa está (negociación, estancamiento o ruptura) y qué se puede cambiar.</p></div>
+        <div class="lab-panel" data-lab-panel="transicion"><p>Un cambio de etapa: mudanza, jubilación, maternidad o paternidad, separación, enfermedad.</p><p><strong>El trabajo:</strong> despedir el rol anterior, reconocer lo que el nuevo trae y armar apoyos.</p></div>
+        <div class="lab-panel" data-lab-panel="deficit"><p>Dificultad para formar o sostener vínculos, soledad.</p><p><strong>El trabajo:</strong> revisar relaciones pasadas, practicar nuevas formas de acercarse.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="mi-foco-interpersonal" data-lab-form-titulo="Mi foco interpersonal" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="fi-area">El área que más se parece a mi situación</label><textarea class="lab-texto" id="fi-area" rows="1"></textarea></div>
+          <div><label for="fi-cuando">¿Cuándo empezó y qué cambió en mis relaciones?</label><textarea class="lab-texto" id="fi-cuando" rows="2"></textarea></div>
+          <div><label for="fi-quien">¿Quiénes están involucrados?</label><textarea class="lab-texto" id="fi-quien" rows="2"></textarea></div>
+          <div><label for="fi-quiero">¿Qué me gustaría que fuera distinto en esas relaciones?</label><textarea class="lab-texto" id="fi-quiero" rows="2"></textarea></div>
+          <div><label for="fi-paso">Un paso concreto para esta semana</label><textarea class="lab-texto" id="fi-paso" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/gerald-klerman-y-myrna-weissman/">Klerman y Weissman</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="recursos" aria-labelledby="t-recursos">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-recursos">Tus recursos</h2>
+      <p class="lab-estacion__bajada">Bellak y Fiorini evaluaban los recursos de la persona tanto como su problema. En una crisis, saber con qué contás es parte de salir.</p>
+      <form class="lab-tarjeta" data-lab-form="mis-recursos-en-crisis" data-lab-form-titulo="Mis recursos en la crisis" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="rc-personas">Personas a las que puedo llamar</label><textarea class="lab-texto" id="rc-personas" rows="2"></textarea></div>
+          <div><label for="rc-antes">Otras crisis que atravesé y qué me ayudó entonces</label><textarea class="lab-texto" id="rc-antes" rows="2"></textarea></div>
+          <div><label for="rc-cuerpo">Lo que calma mi cuerpo (dormir, caminar, comer, respirar)</label><textarea class="lab-texto" id="rc-cuerpo" rows="2"></textarea></div>
+          <div><label for="rc-hoy">Una cosa pequeña que puedo hacer hoy</label><textarea class="lab-texto" id="rc-hoy" rows="1"></textarea></div>
+          <div><label for="rc-ayuda">¿Necesito ayuda profesional? ¿Dónde la puedo pedir?</label><textarea class="lab-texto" id="rc-ayuda" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Si estás en peligro o pensás en hacerte daño, no esperes: mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>. Para las crisis de etapa, mirá también el <a href="/laboratorio-de-crisis-vitales/">laboratorio de crisis vitales</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="crisis-foco-interpersonal-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Mirar los propios conflictos puede remover mucho. Si algo te desborda, frená. Si estás en una crisis, sentís que no podés más o pensás en hacerte daño, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a> o buscá un profesional.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre psicoterapias breves: el <a href="/laboratorio-de-los-triangulos-del-conflicto/">laboratorio de los triángulos del conflicto</a>, el <a href="/laboratorio-del-tiempo-limitado/">laboratorio del tiempo limitado</a>, el <a href="/laboratorio-de-los-patrones-relacionales/">laboratorio de los patrones relacionales</a>. Para la obra de Héctor Fiorini, mirá los laboratorios <a href="/laboratorio-fiorini-el-foco/">del foco</a>, <a href="/laboratorio-fiorini-intervenciones/">de las intervenciones</a> y <a href="/laboratorio-fiorini-psiquismo-creador/">del psiquismo creador</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Bellak, L. y Small, L. (1965). <em>Emergency Psychotherapy and Brief Psychotherapy</em>.</li>
+        <li>Horowitz, M. J. (1976). <em>Stress Response Syndromes</em>.</li>
+        <li>Weissman, M. M., Markowitz, J. C. y Klerman, G. L. (2000). <em>Comprehensive Guide to Interpersonal Psychotherapy</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

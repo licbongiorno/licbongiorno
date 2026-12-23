@@ -77,6 +77,8 @@ Porque Rank, con *El trauma del nacimiento*, le dio a la separación de la madre
 
 Rogers conoció sus ideas a través de Jessie Taft y lo invitó a dar un taller en Rochester en 1936. Reconoció después la influencia de Rank en su enfoque.
 
+Su idea de fijar un final al tratamiento fue un antecedente de las terapias breves: mirá [las psicoterapias breves psicodinámicas](/recursos/psicoterapias-breves-psicodinamicas/).
+
 ## Para seguir leyendo
 
 - Rank, O. (1909). *El mito del nacimiento del héroe*.

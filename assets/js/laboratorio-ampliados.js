@@ -837,7 +837,41 @@
   { t: "Estos ejercicios sirven para acercarse a la propia psique, no para diagnosticarla.", r: "b", e: "Y si una imagen te angustia, el laboratorio sugiere dejarla y volver a la respiración. Este trabajo, en la terapia junguiana, se acompaña con tiempo." },
   ]);
 
-  LAB.quiz("analisis-existencial-mitos", [
+  LAB.quiz("triangulos-conflicto-mitos", [
+  {"t": "Una defensa es siempre algo malo que hay que eliminar.", "r": "a", "e": "Las defensas protegieron alguna vez; el trabajo es reconocerlas y que se vuelvan menos necesarias."},
+  {"t": "El triángulo del conflicto de Malan une sentimiento, ansiedad y defensa.", "r": "b", "e": "Un sentimiento temido despierta ansiedad, que se maneja con una defensa."},
+  {"t": "Según Malan, un mismo patrón puede repetirse con los otros de hoy, las figuras del pasado y el terapeuta.", "r": "b", "e": "Es el triángulo de las personas."},
+  {"t": "La ISTDP de Davanloo es una terapia que evita las emociones intensas.", "r": "a", "e": "Busca justamente llegar rápido a los sentimientos evitados."},
+  {"t": "McCullough propuso acercarse a los sentimientos temidos de forma gradual, como en una exposición.", "r": "b", "e": "Por eso habló de fobia al afecto."}
+]);
+
+LAB.quiz("tiempo-limitado-mitos", [
+  {"t": "La psicoterapia de James Mann dura doce sesiones fijas.", "r": "b", "e": "El número y la fecha de finalización se conocen desde el comienzo."},
+  {"t": "Para Mann, el final de la terapia es un trámite sin importancia.", "r": "a", "e": "El final despierta las separaciones de la vida y es parte central del trabajo."},
+  {"t": "La experiencia emocional correctiva fue propuesta por Franz Alexander y Thomas French.", "r": "b", "e": "La presentaron en Psychoanalytic Therapy (1946)."},
+  {"t": "La propuesta de Alexander fue aceptada sin discusión por los psicoanalistas.", "r": "a", "e": "Despertó una fuerte polémica: muchos la vieron como manipulación de la transferencia."},
+  {"t": "Sifneos distinguía la motivación para aliviar el síntoma de la motivación para cambiar.", "r": "b", "e": "Solo la segunda predecía buenos resultados en su terapia."},
+  {"t": "Peter Sifneos acuñó, con John Nemiah, el término alexitimia.", "r": "b", "e": "Describe la dificultad para reconocer y nombrar las propias emociones."}
+]);
+
+LAB.quiz("patrones-relacionales-mitos", [
+  {"t": "El CCRT de Luborsky identifica un deseo, la respuesta del otro y la respuesta propia.", "r": "b", "e": "Es el tema relacional conflictivo central."},
+  {"t": "El veredicto del pájaro dodo dice que una sola terapia es claramente superior a todas.", "r": "a", "e": "Dice lo contrario: las distintas terapias tienen resultados parecidos."},
+  {"t": "Para Strupp y Binder, el terapeuta nunca queda atrapado en el patrón del paciente.", "r": "a", "e": "Lo esperable es quedar atrapado; lo importante es darse cuenta y salir."},
+  {"t": "Los roles recíprocos de Ryle pueden repetirse también con uno mismo.", "r": "b", "e": "Alguien criticado de chico puede volverse muy crítico consigo mismo."},
+  {"t": "En la terapia cognitivo-analítica el terapeuta escribe una carta de reformulación.", "r": "b", "e": "Cuenta la historia del paciente y sus patrones con respeto."},
+  {"t": "Un dilema, para Ryle, es creer que solo hay dos opciones y que las dos son malas.", "r": "b", "e": "El trabajo es encontrar una tercera posibilidad."}
+]);
+
+LAB.quiz("crisis-foco-interpersonal-mitos", [
+  {"t": "La psicoterapia de emergencia de Bellak dura unas cinco o seis sesiones.", "r": "b", "e": "Se centra en el hecho que precipitó la crisis y en los recursos de la persona."},
+  {"t": "Las fases de Horowitz se dan siempre en el mismo orden y sin retrocesos.", "r": "a", "e": "Hay idas y vueltas; la mente alterna entre evitar y revivir."},
+  {"t": "La terapia interpersonal trabaja con cuatro áreas: duelo, disputas, transiciones y aislamiento.", "r": "b", "e": "Elige una como foco durante doce a dieciséis semanas."},
+  {"t": "La terapia interpersonal es un tipo de psicoanálisis.", "r": "a", "e": "Comparte el foco y el tiempo limitado, pero no trabaja con la transferencia ni el inconsciente."},
+  {"t": "En una crisis grave, la seguridad de la persona es lo primero.", "r": "b", "e": "Ningún ejercicio reemplaza la atención inmediata."}
+]);
+
+LAB.quiz("analisis-existencial-mitos", [
   {"t": "El análisis existencial de Längle se centra solo en el sentido de la vida.", "r": "a", "e": "El sentido es la cuarta motivación; antes vienen poder ser, gustar de la vida y ser uno mismo."},
   {"t": "Längle trabajó junto a Frankl y después desarrolló un enfoque propio.", "r": "b", "e": "Fundó la GLE en 1983 y a comienzos de los noventa se separó de Frankl."},
   {"t": "Aceptar algo, para Längle, es aprobarlo.", "r": "a", "e": "Aceptar es dejar que algo esté, sin pelearse todo el tiempo con eso; no implica aprobarlo."},

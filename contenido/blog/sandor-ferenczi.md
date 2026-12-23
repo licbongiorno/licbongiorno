@@ -78,6 +78,8 @@ Por diferencias en la técnica y en la teoría del trauma. Ferenczi buscaba un t
 
 Entre sus analizados y seguidores estuvieron Melanie Klein y Michael Balint, figuras centrales del psicoanálisis británico.
 
+Su técnica activa fue un antecedente de las terapias breves: mirá [las psicoterapias breves psicodinámicas](/recursos/psicoterapias-breves-psicodinamicas/).
+
 ## Para seguir leyendo
 
 - Ferenczi, S. (1933). «Confusión de lenguas entre los adultos y el niño». En *Obras completas*, tomo IV.

@@ -85,6 +85,8 @@ Es el eje de trabajo que ordena el tratamiento. Para Fiorini, se arma a partir d
 
 Una forma de pensamiento propia de la creación, que Fiorini propuso junto a los procesos primario y secundario de Freud: sostiene las contradicciones y les da una forma nueva.
 
+Para ubicar a Fiorini entre los demás autores de la terapia breve —Alexander, Malan, Mann, Luborsky y, en la Argentina, [Eduardo Braier](/recursos/eduardo-braier/) y [Hernán Kesselman](/recursos/hernan-kesselman/)—, leé [las psicoterapias breves psicodinámicas](/recursos/psicoterapias-breves-psicodinamicas/).
+
 ## Para seguir leyendo
 
 - Fiorini, H. J. (1973). *Teoría y técnica de psicoterapias*. Nueva Visión.

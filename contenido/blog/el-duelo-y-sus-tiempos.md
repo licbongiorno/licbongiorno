@@ -102,6 +102,8 @@ Cuando el dolor no cede, te impide hacer lo básico, te aísla o aparecen ideas 
 - [Laboratorio de psicotanatología](/laboratorio-de-psicotanatologia/)
 - [Laboratorio de pena y enojo](/laboratorio-de-pena-y-enojo/)
 
+Sobre cómo la mente alterna entre evitar y revivir una pérdida, leé [Mardi Horowitz](/recursos/mardi-horowitz/).
+
 ## Para seguir leyendo
 
 - Kübler-Ross, E. (1969). *On death and dying*. Nueva York: Macmillan.

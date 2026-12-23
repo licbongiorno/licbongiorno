@@ -82,6 +82,8 @@ No. Un tratamiento centrado en el trauma primero construye seguridad y recursos,
 - [La ventana de tolerancia](/recursos/la-ventana-de-tolerancia/)
 - [Laboratorio de trauma](/laboratorio-de-trauma/)
 
+Sobre las fases de la respuesta al estrés, leé [Mardi Horowitz](/recursos/mardi-horowitz/).
+
 ## Para seguir leyendo
 
 - Organización Mundial de la Salud (2013). *Guidelines for the management of conditions specifically related to stress*. OMS.

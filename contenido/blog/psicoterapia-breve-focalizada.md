@@ -79,6 +79,8 @@ No necesariamente. Trabaja sobre un foco con intensidad, y puede producir cambio
 
 Se puede acordar un nuevo foco o pasar a un encuadre más largo. La terapia breve no cierra puertas.
 
+Si te interesa la historia de estos tratamientos y sus autores, leé [las psicoterapias breves psicodinámicas](/recursos/psicoterapias-breves-psicodinamicas/).
+
 ## Para seguir leyendo
 
 - Fiorini, H. J. (1973). *Teoría y técnica de psicoterapias*. Nueva Visión.

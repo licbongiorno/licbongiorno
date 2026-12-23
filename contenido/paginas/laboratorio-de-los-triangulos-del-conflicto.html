@@ -1,0 +1,196 @@
+<!--{
+  "ruta": "/laboratorio-de-los-triangulos-del-conflicto/",
+  "titulo": "Laboratorio de los triángulos del conflicto: Malan y Davanloo",
+  "descripcion": "Ejercicios con el triángulo del conflicto y el de las personas de Malan, las defensas según Davanloo y la fobia al afecto de McCullough.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Triángulos del conflicto",
+      "/laboratorio-de-los-triangulos-del-conflicto/"
+    ]
+  ],
+  "antetitulo": "Psicoterapias breves",
+  "h1": "Laboratorio de los <em>triángulos del conflicto</em>",
+  "bajada": "Defensa, ansiedad, sentimiento. Los otros de hoy, los del pasado, el terapeuta. Estos ejercicios usan los triángulos de David Malan y las ideas de Davanloo y McCullough para mirar qué sentimiento estás evitando.",
+  "respuesta": "El laboratorio de los triángulos del conflicto propone ejercicios inspirados en David Malan, Habib Davanloo y Leigh McCullough: ubicar una situación en el triángulo del conflicto (defensa, ansiedad y sentimiento oculto), seguir el patrón en el triángulo de las personas, reconocer las propias defensas y acercarse de a poco a un sentimiento evitado. Son herramientas de reflexión y no reemplazan una terapia.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de los triángulos del conflicto",
+  "articulos": [
+    "psicoterapias-breves-psicodinamicas",
+    "david-malan",
+    "habib-davanloo",
+    "leigh-mccullough",
+    "michael-balint"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estas herramientas vienen de la clínica, donde se usan con un terapeuta. Acá las adaptamos para pensar por tu cuenta. Sirven para mirar tus patrones, no para hacerte una terapia a vos mismo.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>En la Clínica Tavistock de Londres, David Malan resumió en dos dibujos simples lo que la psicoterapia dinámica venía observando. El primero dice que un <strong>sentimiento</strong> que nos asusta despierta <strong>ansiedad</strong>, y que la ansiedad se maneja con una <strong>defensa</strong>. El segundo dice que ese mismo patrón se repite con <strong>los otros de hoy</strong>, con <strong>las figuras del pasado</strong> y con <strong>quien nos ayuda</strong>.</p>
+        <p>Para el marco general, leé <a href="/recursos/psicoterapias-breves-psicodinamicas/">las psicoterapias breves psicodinámicas</a> y <a href="/recursos/david-malan/">David Malan</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con tus palabras.</strong> No hay respuestas correctas.</li>
+        <li><strong>Un foco por vez.</strong> Elegí una situación concreta, no toda tu vida.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#conflicto">El triángulo del conflicto</a>
+      <a href="#personas">El triángulo de las personas</a>
+      <a href="#defensas">Tus defensas favoritas</a>
+      <a href="#fobia">La fobia al afecto</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="conflicto" aria-labelledby="t-conflicto">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-conflicto">El triángulo del conflicto</h2>
+      <p class="lab-estacion__bajada">Elegí una situación reciente en la que reaccionaste de una manera que después te dejó insatisfecho. Recorré los tres vértices empezando por lo más visible, la defensa.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Vértices del triángulo del conflicto">
+          <label class="opcion"><input type="radio" name="tc-vertice" value="sentimiento" checked><span>Sentimiento</span></label>
+          <label class="opcion"><input type="radio" name="tc-vertice" value="ansiedad"><span>Ansiedad</span></label>
+          <label class="opcion"><input type="radio" name="tc-vertice" value="defensa"><span>Defensa</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="sentimiento"><p>Lo que de verdad sentís o deseás y no te animás a sentir del todo: enojo, tristeza, deseo de cercanía, orgullo, ternura.</p><p><strong>Pregunta:</strong> ¿qué sentiría si no tuviera miedo de sentirlo?</p></div>
+        <div class="lab-panel" data-lab-panel="ansiedad"><p>La alarma que se enciende cuando el sentimiento se acerca: tensión, nudo en el estómago, culpa, vergüenza, miedo.</p><p><strong>Pregunta:</strong> ¿qué temo que pase si lo siento o lo digo?</p></div>
+        <div class="lab-panel" data-lab-panel="defensa"><p>Lo que hacés para no sentirlo: reírte, cambiar de tema, explicar, ocuparte de otro, enojarte por otra cosa, callarte.</p><p><strong>Pregunta:</strong> ¿qué hago en lugar de sentir?</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="mi-triangulo-del-conflicto" data-lab-form-titulo="Mi triángulo del conflicto" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="tc-situacion">La situación</label><textarea class="lab-texto" id="tc-situacion" rows="2"></textarea></div>
+          <div><label for="tc-defensa">Defensa: ¿qué hice?</label><textarea class="lab-texto" id="tc-defensa" rows="2"></textarea></div>
+          <div><label for="tc-ansiedad">Ansiedad: ¿qué sentí en el cuerpo? ¿Qué temía?</label><textarea class="lab-texto" id="tc-ansiedad" rows="2"></textarea></div>
+          <div><label for="tc-sentimiento">Sentimiento: ¿qué estaba evitando sentir?</label><textarea class="lab-texto" id="tc-sentimiento" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Malan observó que conviene ir de afuera hacia adentro: primero notar la defensa, después la ansiedad y recién después el sentimiento.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="personas" aria-labelledby="t-personas">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-personas">El triángulo de las personas</h2>
+      <p class="lab-estacion__bajada">El mismo patrón suele repetirse en tres lugares. Malan encontró que cuando una persona puede ver la conexión entre los tres, el cambio es más profundo.</p>
+      <form class="lab-tarjeta" data-lab-form="mi-triangulo-de-las-personas" data-lab-form-titulo="Mi triángulo de las personas" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="tp-hoy">Otros de hoy: ¿con quién me pasa esto ahora?</label><textarea class="lab-texto" id="tp-hoy" rows="2"></textarea></div>
+          <div><label for="tp-pasado">Figuras del pasado: ¿con quién me pasaba de chico o de joven?</label><textarea class="lab-texto" id="tp-pasado" rows="2"></textarea></div>
+          <div><label for="tp-ayuda">Quien me ayuda: ¿me pasa con un terapeuta, un docente, un médico, alguien que me cuida?</label><textarea class="lab-texto" id="tp-ayuda" rows="2"></textarea></div>
+          <div><label for="tp-comun">¿Qué tienen en común las tres escenas?</label><textarea class="lab-texto" id="tp-comun" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">No se trata de culpar al pasado, sino de reconocer una forma aprendida que hoy ya no hace falta.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="defensas" aria-labelledby="t-defensas">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-defensas">Tus defensas favoritas</h2>
+      <p class="lab-estacion__bajada">Habib Davanloo prestaba mucha atención a las defensas en el momento en que aparecen. No las veía como un error, sino como formas de protegerse que se volvieron automáticas. Reconocé las tuyas.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Defensas frecuentes">
+          <label class="opcion"><input type="radio" name="tc-defensa" value="intelectual" checked><span>Explicar y razonar</span></label>
+          <label class="opcion"><input type="radio" name="tc-defensa" value="vaguedad"><span>Vaguedad</span></label>
+          <label class="opcion"><input type="radio" name="tc-defensa" value="desvio"><span>Cambiar de tema</span></label>
+          <label class="opcion"><input type="radio" name="tc-defensa" value="risa"><span>Reírse o minimizar</span></label>
+          <label class="opcion"><input type="radio" name="tc-defensa" value="otro"><span>Ocuparse del otro</span></label>
+          <label class="opcion"><input type="radio" name="tc-defensa" value="contra"><span>Volverse contra uno mismo</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="intelectual"><p>Hablar de lo que pasó como si fuera de otro, analizarlo, dar vueltas en la cabeza.</p></div>
+        <div class="lab-panel" data-lab-panel="vaguedad"><p>«No sé», «más o menos», «es complicado», respuestas que no comprometen.</p></div>
+        <div class="lab-panel" data-lab-panel="desvio"><p>Pasar a otra cosa justo cuando algo se pone intenso.</p></div>
+        <div class="lab-panel" data-lab-panel="risa"><p>«Bueno, no es para tanto», una sonrisa al contar algo doloroso.</p></div>
+        <div class="lab-panel" data-lab-panel="otro"><p>«Pobre, él también tiene lo suyo». Entender al otro para no sentir lo propio.</p></div>
+        <div class="lab-panel" data-lab-panel="contra"><p>Culparse, criticarse, deprimirse en lugar de enojarse con quien lastimó.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="mis-defensas" data-lab-form-titulo="Mis defensas" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="de-cuales">Las defensas que más uso</label><textarea class="lab-texto" id="de-cuales" rows="2"></textarea></div>
+          <div><label for="de-cuando">¿Ante qué sentimiento aparecen?</label><textarea class="lab-texto" id="de-cuando" rows="2"></textarea></div>
+          <div><label for="de-protegen">¿De qué me protegieron alguna vez?</label><textarea class="lab-texto" id="de-protegen" rows="2"></textarea></div>
+          <div><label for="de-cuestan">¿Qué me cuestan hoy?</label><textarea class="lab-texto" id="de-cuestan" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Las defensas no se arrancan: se reconocen y, de a poco, se vuelven menos necesarias. Más en <a href="/recursos/habib-davanloo/">Habib Davanloo</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="fobia" aria-labelledby="t-fobia">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-fobia">La fobia al afecto</h2>
+      <p class="lab-estacion__bajada">Leigh McCullough propuso tratar el miedo a sentir como cualquier fobia: acercándose de a poco. Elegí un sentimiento que te cuesta y hacé una exposición pequeña, imaginando una escena.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Afectos que se evitan">
+          <label class="opcion"><input type="radio" name="tc-afecto" value="enojo" checked><span>Enojo</span></label>
+          <label class="opcion"><input type="radio" name="tc-afecto" value="tristeza"><span>Tristeza</span></label>
+          <label class="opcion"><input type="radio" name="tc-afecto" value="ternura"><span>Ternura y cercanía</span></label>
+          <label class="opcion"><input type="radio" name="tc-afecto" value="orgullo"><span>Orgullo y autoestima</span></label>
+          <label class="opcion"><input type="radio" name="tc-afecto" value="deseo"><span>Deseo y entusiasmo</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="enojo"><p>Sirve para poner límites y defender lo propio.</p><p><strong>Suele estar bloqueado por:</strong> culpa, miedo a dañar o a perder el vínculo.</p></div>
+        <div class="lab-panel" data-lab-panel="tristeza"><p>Sirve para hacer el duelo y pedir consuelo.</p><p><strong>Suele estar bloqueada por:</strong> vergüenza de mostrarse débil, miedo a no poder parar.</p></div>
+        <div class="lab-panel" data-lab-panel="ternura"><p>Sirve para acercarse y dejarse querer.</p><p><strong>Suele estar bloqueada por:</strong> miedo a ser rechazado o a depender.</p></div>
+        <div class="lab-panel" data-lab-panel="orgullo"><p>Sirve para reconocer lo propio y disfrutarlo.</p><p><strong>Suele estar bloqueado por:</strong> miedo a parecer soberbio o a la envidia de otros.</p></div>
+        <div class="lab-panel" data-lab-panel="deseo"><p>Sirve para buscar lo que querés.</p><p><strong>Suele estar bloqueado por:</strong> miedo a la desilusión o a la culpa.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="mi-exposicion-al-afecto" data-lab-form-titulo="Exposición al afecto" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="fa-sentimiento">El sentimiento que me cuesta</label><textarea class="lab-texto" id="fa-sentimiento" rows="1"></textarea></div>
+          <div><label for="fa-escena">Una escena en la que podría sentirlo</label><textarea class="lab-texto" id="fa-escena" rows="2"></textarea></div>
+          <div><label for="fa-cuerpo">Imaginando la escena, ¿dónde lo siento en el cuerpo? ¿Cómo es?</label><textarea class="lab-texto" id="fa-cuerpo" rows="2"></textarea></div>
+          <div><label for="fa-alarma">¿Qué alarma aparece (culpa, vergüenza, miedo)? ¿Qué le diría a esa alarma?</label><textarea class="lab-texto" id="fa-alarma" rows="2"></textarea></div>
+          <div><label for="fa-impulso">Si lo dejara estar, ¿qué impulso trae? (no hace falta actuarlo)</label><textarea class="lab-texto" id="fa-impulso" rows="2"></textarea></div>
+          <div><label for="fa-despues">¿Cómo me siento después?</label><textarea class="lab-texto" id="fa-despues" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Si la ansiedad sube mucho, pará, respirá y volvé a algo neutro. La idea es acercarse de a poco, no forzarse. Más en <a href="/recursos/leigh-mccullough/">Leigh McCullough</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="triangulos-conflicto-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Mirar los propios conflictos puede remover mucho. Si algo te desborda, frená. Si estás en una crisis, sentís que no podés más o pensás en hacerte daño, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a> o buscá un profesional.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre psicoterapias breves: el <a href="/laboratorio-del-tiempo-limitado/">laboratorio del tiempo limitado</a>, el <a href="/laboratorio-de-los-patrones-relacionales/">laboratorio de los patrones relacionales</a>, el <a href="/laboratorio-de-la-crisis-y-el-foco-interpersonal/">laboratorio de la crisis y el foco interpersonal</a>. Para la obra de Héctor Fiorini, mirá los laboratorios <a href="/laboratorio-fiorini-el-foco/">del foco</a>, <a href="/laboratorio-fiorini-intervenciones/">de las intervenciones</a> y <a href="/laboratorio-fiorini-psiquismo-creador/">del psiquismo creador</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Malan, D. H. (1979). <em>Individual Psychotherapy and the Science of Psychodynamics</em>.</li>
+        <li>Davanloo, H. (1990). <em>Unlocking the Unconscious</em>.</li>
+        <li>McCullough, L. y otros (2003). <em>Treating Affect Phobia</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

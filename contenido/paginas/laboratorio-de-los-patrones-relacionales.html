@@ -1,0 +1,197 @@
+<!--{
+  "ruta": "/laboratorio-de-los-patrones-relacionales/",
+  "titulo": "Laboratorio de los patrones relacionales: Luborsky, Strupp y Ryle",
+  "descripcion": "Ejercicios para ver qué se repite en tus vínculos: el tema relacional de Luborsky, el patrón cíclico de Strupp y Binder y los roles recíprocos de Ryle.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Patrones relacionales",
+      "/laboratorio-de-los-patrones-relacionales/"
+    ]
+  ],
+  "antetitulo": "Psicoterapias breves",
+  "h1": "Laboratorio de los <em>patrones relacionales</em>",
+  "bajada": "Lo que deseo, lo que espero del otro, lo que hago y cómo me trato. Estos ejercicios usan los modelos de Lester Luborsky, Hans Strupp y Jeffrey Binder y Anthony Ryle para ver qué se repite en tus vínculos.",
+  "respuesta": "El laboratorio de los patrones relacionales propone ejercicios inspirados en Lester Luborsky, Hans Strupp, Jeffrey Binder y Anthony Ryle: identificar el tema relacional conflictivo central en tres relatos, dibujar el patrón cíclico desadaptativo, reconocer roles recíprocos y trampas, dilemas u obstáculos, y escribir una carta de reformulación. Son herramientas de reflexión y no reemplazan una terapia.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de los patrones relacionales",
+  "articulos": [
+    "psicoterapias-breves-psicodinamicas",
+    "lester-luborsky",
+    "hans-strupp-y-jeffrey-binder",
+    "anthony-ryle"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estas herramientas vienen de la clínica, donde se usan con un terapeuta. Acá las adaptamos para pensar por tu cuenta. Sirven para mirar tus patrones, no para hacerte una terapia a vos mismo.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Freud llamó transferencia a la repetición de viejos vínculos en los nuevos. A partir de los años setenta, varios investigadores buscaron formas claras de describir esa repetición para usarla en terapias breves. Lester Luborsky la midió en los relatos; Hans Strupp y Jeffrey Binder la dibujaron como un círculo; Anthony Ryle la pensó como pares de roles.</p>
+        <p>Para el marco general, leé <a href="/recursos/psicoterapias-breves-psicodinamicas/">las psicoterapias breves psicodinámicas</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con tus palabras.</strong> No hay respuestas correctas.</li>
+        <li><strong>Un foco por vez.</strong> Elegí una situación concreta, no toda tu vida.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#ccrt">Tu tema relacional</a>
+      <a href="#ciclo">El patrón cíclico</a>
+      <a href="#roles">Roles recíprocos</a>
+      <a href="#atascos">Trampas, dilemas y obstáculos</a>
+      <a href="#carta">Una carta de reformulación</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="ccrt" aria-labelledby="t-ccrt">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-ccrt">Tu tema relacional</h2>
+      <p class="lab-estacion__bajada">Luborsky encontró que en los relatos de una persona se repiten tres componentes: lo que deseaba, cómo respondió el otro y cómo reaccionó ella. Contá brevemente tres escenas recientes con personas distintas.</p>
+      <form class="lab-tarjeta" data-lab-form="mi-tema-relacional" data-lab-form-titulo="Mi tema relacional" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="cc-e1">Escena 1: qué quería / cómo respondió el otro / cómo reaccioné</label><textarea class="lab-texto" id="cc-e1" rows="3"></textarea></div>
+          <div><label for="cc-e2">Escena 2: qué quería / cómo respondió el otro / cómo reaccioné</label><textarea class="lab-texto" id="cc-e2" rows="3"></textarea></div>
+          <div><label for="cc-e3">Escena 3: qué quería / cómo respondió el otro / cómo reaccioné</label><textarea class="lab-texto" id="cc-e3" rows="3"></textarea></div>
+          <div><label for="cc-deseo">El deseo que se repite</label><textarea class="lab-texto" id="cc-deseo" rows="1"></textarea></div>
+          <div><label for="cc-otro">La respuesta del otro que se repite (o que espero)</label><textarea class="lab-texto" id="cc-otro" rows="1"></textarea></div>
+          <div><label for="cc-yo">Mi respuesta que se repite</label><textarea class="lab-texto" id="cc-yo" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Ver un tema no significa que siempre pase lo mismo, sino que hay una tendencia. Más en <a href="/recursos/lester-luborsky/">Lester Luborsky</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="ciclo" aria-labelledby="t-ciclo">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-ciclo">El patrón cíclico</h2>
+      <p class="lab-estacion__bajada">Strupp y Binder describieron un círculo de cuatro pasos que se confirma solo. Completalo con un patrón tuyo y buscá dónde podrías cortarlo.</p>
+      <form class="lab-tarjeta" data-lab-form="mi-patron-ciclico" data-lab-form-titulo="Mi patrón cíclico" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="pc-espero">1. Lo que espero de los otros («me van a rechazar», «me van a usar»)</label><textarea class="lab-texto" id="pc-espero" rows="2"></textarea></div>
+          <div><label for="pc-hago">2. Lo que hago por esa expectativa</label><textarea class="lab-texto" id="pc-hago" rows="2"></textarea></div>
+          <div><label for="pc-ellos">3. Lo que los otros terminan haciendo</label><textarea class="lab-texto" id="pc-ellos" rows="2"></textarea></div>
+          <div><label for="pc-trato">4. Cómo me trato después («ves, no valgo», «tengo que exigirme más»)</label><textarea class="lab-texto" id="pc-trato" rows="2"></textarea></div>
+          <div><label for="pc-corte">¿En qué paso podría hacer algo distinto?</label><textarea class="lab-texto" id="pc-corte" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Los estudios de Vanderbilt mostraron que hasta el terapeuta puede quedar atrapado en el patrón. Lo importante es darse cuenta. Más en <a href="/recursos/hans-strupp-y-jeffrey-binder/">Strupp y Binder</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="roles" aria-labelledby="t-roles">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-roles">Roles recíprocos</h2>
+      <p class="lab-estacion__bajada">Para Ryle aprendemos pares de roles en la infancia y después los repetimos: con otros, de un lado o del otro, y también con nosotros mismos.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Roles recíprocos frecuentes">
+          <label class="opcion"><input type="radio" name="pr-rol" value="critico" checked><span>Criticador / criticado</span></label>
+          <label class="opcion"><input type="radio" name="pr-rol" value="cuidador"><span>Cuidador ideal / cuidado</span></label>
+          <label class="opcion"><input type="radio" name="pr-rol" value="control"><span>Controlador / controlado</span></label>
+          <label class="opcion"><input type="radio" name="pr-rol" value="abandono"><span>Abandonador / abandonado</span></label>
+          <label class="opcion"><input type="radio" name="pr-rol" value="ignorar"><span>Indiferente / ignorado</span></label>
+          <label class="opcion"><input type="radio" name="pr-rol" value="admiracion"><span>Admirador / admirado</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="critico"><p>Alguien que juzga y alguien que se siente nunca suficiente.</p></div>
+        <div class="lab-panel" data-lab-panel="cuidador"><p>Alguien que da todo y alguien que recibe sin pedir.</p></div>
+        <div class="lab-panel" data-lab-panel="control"><p>Alguien que manda y alguien que obedece o se rebela.</p></div>
+        <div class="lab-panel" data-lab-panel="abandono"><p>Alguien que se va y alguien que queda solo.</p></div>
+        <div class="lab-panel" data-lab-panel="ignorar"><p>Alguien que no ve y alguien que se vuelve invisible.</p></div>
+        <div class="lab-panel" data-lab-panel="admiracion"><p>Alguien que idealiza y alguien que tiene que estar a la altura.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="mis-roles-reciprocos" data-lab-form-titulo="Mis roles recíprocos" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="rr-par">El par de roles que más reconozco en mi vida</label><textarea class="lab-texto" id="rr-par" rows="1"></textarea></div>
+          <div><label for="rr-origen">¿Dónde lo aprendí?</label><textarea class="lab-texto" id="rr-origen" rows="2"></textarea></div>
+          <div><label for="rr-lado">¿De qué lado suelo estar con otros? ¿Y con los demás del otro lado?</label><textarea class="lab-texto" id="rr-lado" rows="2"></textarea></div>
+          <div><label for="rr-yo">¿Cómo lo repito conmigo mismo?</label><textarea class="lab-texto" id="rr-yo" rows="2"></textarea></div>
+          <div><label for="rr-nuevo">Un rol nuevo que me gustaría practicar (por ejemplo, cuidarme con firmeza y respeto)</label><textarea class="lab-texto" id="rr-nuevo" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/anthony-ryle/">Anthony Ryle</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="atascos" aria-labelledby="t-atascos">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-atascos">Trampas, dilemas y obstáculos</h2>
+      <p class="lab-estacion__bajada">Ryle describió tres formas de quedarse atascado. Elegí la que más reconocés y describila con un ejemplo propio.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Formas de atascarse">
+          <label class="opcion"><input type="radio" name="pr-atasco" value="trampa" checked><span>Trampa</span></label>
+          <label class="opcion"><input type="radio" name="pr-atasco" value="dilema"><span>Dilema</span></label>
+          <label class="opcion"><input type="radio" name="pr-atasco" value="obstaculo"><span>Obstáculo</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="trampa"><p>Lo que hago para salir del problema termina confirmándolo.</p><p><strong>Ejemplo:</strong> me siento inseguro, evito a la gente para no quedar mal, me aíslo y me siento más inseguro.</p></div>
+        <div class="lab-panel" data-lab-panel="dilema"><p>Creo que solo hay dos opciones, y las dos son malas.</p><p><strong>Ejemplo:</strong> «o me someto o me peleo», «o soy perfecto o soy un desastre».</p></div>
+        <div class="lab-panel" data-lab-panel="obstaculo"><p>Saboteo un cambio bueno porque siento que no lo merezco o que alguien se va a ofender.</p><p><strong>Ejemplo:</strong> justo cuando las cosas mejoran, hago algo que las arruina.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="mis-atascos" data-lab-form-titulo="Mis atascos" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="at-cual">El que más reconozco y un ejemplo</label><textarea class="lab-texto" id="at-cual" rows="3"></textarea></div>
+          <div><label for="at-salida">¿Cuál sería una salida? (en un dilema, una tercera opción)</label><textarea class="lab-texto" id="at-salida" rows="2"></textarea></div>
+        </div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="carta" aria-labelledby="t-carta">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-carta">Una carta de reformulación</h2>
+      <p class="lab-estacion__bajada">En la terapia cognitivo-analítica, el terapeuta escribe una carta que cuenta la historia del paciente, nombra su dolor y describe sus patrones con respeto. Escribite una a vos mismo, como lo haría alguien que te conoce y te quiere.</p>
+      <form class="lab-tarjeta" data-lab-form="mi-carta-de-reformulacion" data-lab-form-titulo="Carta de reformulación" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="cr-historia">Querido/a…: lo que viviste y cómo te marcó</label><textarea class="lab-texto" id="cr-historia" rows="4"></textarea></div>
+          <div><label for="cr-aprendiste">Lo que aprendiste a hacer para sobrevivir, y por qué tenía sentido</label><textarea class="lab-texto" id="cr-aprendiste" rows="3"></textarea></div>
+          <div><label for="cr-patron">El patrón que hoy te hace sufrir</label><textarea class="lab-texto" id="cr-patron" rows="3"></textarea></div>
+          <div><label for="cr-cambio">Lo que podrías empezar a cambiar</label><textarea class="lab-texto" id="cr-cambio" rows="3"></textarea></div>
+        </div>
+        <p class="lab-nota">Una carta así no busca culpables. Busca entender cómo llegaste hasta acá y qué podés hacer ahora.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">06</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="patrones-relacionales-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Mirar los propios conflictos puede remover mucho. Si algo te desborda, frená. Si estás en una crisis, sentís que no podés más o pensás en hacerte daño, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a> o buscá un profesional.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre psicoterapias breves: el <a href="/laboratorio-de-los-triangulos-del-conflicto/">laboratorio de los triángulos del conflicto</a>, el <a href="/laboratorio-del-tiempo-limitado/">laboratorio del tiempo limitado</a>, el <a href="/laboratorio-de-la-crisis-y-el-foco-interpersonal/">laboratorio de la crisis y el foco interpersonal</a>. Para la obra de Héctor Fiorini, mirá los laboratorios <a href="/laboratorio-fiorini-el-foco/">del foco</a>, <a href="/laboratorio-fiorini-intervenciones/">de las intervenciones</a> y <a href="/laboratorio-fiorini-psiquismo-creador/">del psiquismo creador</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Luborsky, L. y Crits-Christoph, P. (1990). <em>Understanding Transference: The CCRT Method</em>.</li>
+        <li>Strupp, H. H. y Binder, J. L. (1984). <em>Psychotherapy in a New Key</em>.</li>
+        <li>Ryle, A. y Kerr, I. B. (2002). <em>Introducing Cognitive Analytic Therapy</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}
