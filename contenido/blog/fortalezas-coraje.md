@@ -81,6 +81,8 @@ El [test de fortalezas](/test-de-fortalezas/) del sitio es un autorreporte de el
 
 En el [laboratorio de fortalezas de la psicología positiva](/laboratorio-psicologia-positiva-fortalezas/) hay ejercicios para identificar tus fortalezas y usarlas de otra manera, y en el [laboratorio de fortalezas y virtudes](/laboratorio-de-fortalezas-y-virtudes/) se recorren las seis virtudes. La serie empieza con la [sabiduría y el conocimiento](/recursos/fortalezas-sabiduria-y-conocimiento/) y sigue con la [humanidad](/recursos/fortalezas-humanidad/), la [justicia](/recursos/fortalezas-justicia/), la [templanza](/recursos/fortalezas-templanza/) y la [trascendencia](/recursos/fortalezas-trascendencia/).
 
+Sobre el coraje en la psicología adleriana, leé [El coraje de no gustar](/recursos/kishimi-y-koga-el-coraje-de-no-gustar/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué fortalezas forman parte del coraje?

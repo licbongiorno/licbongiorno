@@ -1,0 +1,159 @@
+<!--{
+  "ruta": "/laboratorio-del-coraje-y-la-comunidad/",
+  "titulo": "Laboratorio del coraje y la comunidad: Adler, Kishimi y Koga",
+  "descripcion": "Ejercicios adlerianos: separar tus tareas de las ajenas, las tres tareas de la vida, contribuir a otros y actuar como si.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Coraje y comunidad",
+      "/laboratorio-del-coraje-y-la-comunidad/"
+    ]
+  ],
+  "antetitulo": "Psicología adleriana",
+  "h1": "Laboratorio <em>del coraje y la comunidad</em>",
+  "bajada": "¿Vivís para gustarle a los demás? Estos ejercicios toman a Alfred Adler y a Ichiro Kishimi y Fumitake Koga.",
+  "respuesta": "El laboratorio del coraje y la comunidad propone ejercicios inspirados en Alfred Adler y en El coraje de no gustar, de Ichiro Kishimi y Fumitake Koga: separar tus tareas de las ajenas, revisar cómo estás en el trabajo, la amistad y el amor, planear una contribución a otros y actuar «como si». Son herramientas de reflexión y no reemplazan una consulta.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio del coraje y la comunidad",
+  "articulos": [
+    "psicologia-adleriana-despues-de-adler",
+    "kishimi-y-koga-el-coraje-de-no-gustar",
+    "sentimiento-de-comunidad",
+    "alfred-adler"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios toman ideas de Alfred Adler y sus continuadores para pensar tu estilo de vida, tu forma de alentar y tu lugar con los otros. Muchas de estas ideas se usan en la práctica y se han estudiado poco. No reemplazan una consulta.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Alfred Adler consideraba el sentimiento de comunidad la medida de la salud psíquica, y planteó tres tareas de la vida: trabajo, amistad y amor. Ichiro Kishimi y Fumitake Koga popularizaron sus ideas en <em>El coraje de no gustar</em>, con la separación de tareas.</p>
+        <p>Para el marco general, leé <a href="/recursos/psicologia-adleriana-despues-de-adler/">la psicología adleriana después de Adler</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin buscar culpables.</strong> Adler miraba las metas, no los culpables.</li>
+        <li><strong>Con coraje.</strong> Probar algo nuevo ya es avanzar.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#tareas">Separar las tareas</a>
+      <a href="#vida">Las tres tareas de la vida</a>
+      <a href="#contribuir">Contribuir</a>
+      <a href="#comosi">Actuar como si</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="tareas" aria-labelledby="t-tareas">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-tareas">Separar las tareas</h2>
+      <p class="lab-estacion__bajada">Kishimi y Koga proponen preguntarse: ¿de quién es esta tarea? Lo que el otro piense de mí es su tarea.</p>
+      <form class="lab-tarjeta" data-lab-form="separar-tareas" data-lab-form-titulo="Separar tareas" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="st-situacion">Una situación en la que busco aprobación</label><textarea class="lab-texto" id="st-situacion" rows="1"></textarea></div>
+          <div><label for="st-mia">Mi tarea en esa situación</label><textarea class="lab-texto" id="st-mia" rows="1"></textarea></div>
+          <div><label for="st-otro">La tarea del otro</label><textarea class="lab-texto" id="st-otro" rows="1"></textarea></div>
+          <div><label for="st-soltar">Qué podría soltar</label><textarea class="lab-texto" id="st-soltar" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/kishimi-y-koga-el-coraje-de-no-gustar/">Kishimi y Koga</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="vida" aria-labelledby="t-vida">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-vida">Las tres tareas de la vida</h2>
+      <p class="lab-estacion__bajada">Adler pensaba que muchos problemas aparecen cuando evitamos alguna de estas tareas.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Tres tareas">
+          <label class="opcion"><input type="radio" name="cc-tareas" value="trabajo" checked><span>Trabajo</span></label>
+          <label class="opcion"><input type="radio" name="cc-tareas" value="amistad"><span>Amistad y comunidad</span></label>
+          <label class="opcion"><input type="radio" name="cc-tareas" value="amor"><span>Amor</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="trabajo"><p>Contribuir con lo que hacés.</p></div>
+        <div class="lab-panel" data-lab-panel="amistad"><p>Vincularte con otros.</p></div>
+        <div class="lab-panel" data-lab-panel="amor"><p>La intimidad y la pareja.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="tres-tareas" data-lab-form-titulo="Tres tareas" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="tt-trabajo">Cómo estoy en el trabajo</label><textarea class="lab-texto" id="tt-trabajo" rows="1"></textarea></div>
+          <div><label for="tt-amistad">Cómo estoy en la amistad</label><textarea class="lab-texto" id="tt-amistad" rows="1"></textarea></div>
+          <div><label for="tt-amor">Cómo estoy en el amor</label><textarea class="lab-texto" id="tt-amor" rows="1"></textarea></div>
+          <div><label for="tt-evito">¿Cuál evito?</label><textarea class="lab-texto" id="tt-evito" rows="1"></textarea></div>
+        </div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="contribuir" aria-labelledby="t-contribuir">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-contribuir">Contribuir</h2>
+      <p class="lab-estacion__bajada">Para Adler, la salud se mide por el interés en los otros. Planeá una contribución concreta.</p>
+      <form class="lab-tarjeta" data-lab-form="contribuir" data-lab-form-titulo="Contribuir" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ct-quien">A quién</label><textarea class="lab-texto" id="ct-quien" rows="1"></textarea></div>
+          <div><label for="ct-que">Qué puedo hacer esta semana</label><textarea class="lab-texto" id="ct-que" rows="1"></textarea></div>
+          <div><label for="ct-sentir">Cómo me imagino que me voy a sentir</label><textarea class="lab-texto" id="ct-sentir" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/sentimiento-de-comunidad/">el sentimiento de comunidad</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="comosi" aria-labelledby="t-comosi">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-comosi">Actuar como si</h2>
+      <p class="lab-estacion__bajada">Adler proponía a veces actuar «como si» uno ya fuera la persona que quiere ser, durante un tiempo breve.</p>
+      <form class="lab-tarjeta" data-lab-form="como-si" data-lab-form-titulo="Como si" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="cs-quiero">Cómo me gustaría ser</label><textarea class="lab-texto" id="cs-quiero" rows="1"></textarea></div>
+          <div><label for="cs-accion">Una acción concreta que haría esa persona</label><textarea class="lab-texto" id="cs-accion" rows="1"></textarea></div>
+          <div><label for="cs-probar">Cuándo la voy a probar</label><textarea class="lab-texto" id="cs-probar" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">No es fingir: es ensayar.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="coraje-comunidad-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Revisar la infancia puede remover recuerdos difíciles. Si un recuerdo te desborda, pará y volvé al presente. Si estás en riesgo, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre psicología adleriana: el <a href="/laboratorio-del-estilo-de-vida/">laboratorio del estilo de vida</a>, el <a href="/laboratorio-del-aliento/">laboratorio del aliento</a>. Para la crianza, mirá también el <a href="/laboratorio-de-crianza/">laboratorio de crianza</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Adler, A. (1933). <em>El sentido de la vida</em>.</li>
+        <li>Kishimi, I. y Koga, F. (2013). <em>El coraje de no gustar</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

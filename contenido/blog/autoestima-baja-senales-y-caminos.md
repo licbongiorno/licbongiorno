@@ -83,6 +83,8 @@ No se prometen resultados ni plazos. Es un cambio que suele ser gradual y que no
 
 La autoestima baja no es un defecto de carácter ni una culpa. Si se asocia con violencia en tus vínculos, la prioridad es tu seguridad. Ante riesgo para vos o para otros, llamá al 911 o al Centro de Asistencia al Suicida: 135 (CABA y GBA) o 0800-345-1435 (todo el país).
 
+Sobre una mirada clásica del sentimiento de inferioridad, leé [la inferioridad y la compensación según Adler](/recursos/inferioridad-y-compensacion/).
+
 ## Preguntas frecuentes
 
 ### ¿La autoestima baja es una enfermedad?

@@ -67,6 +67,8 @@ Sobre el sentido en el duelo, leé [Robert Neimeyer](/recursos/robert-neimeyer/)
 
 Sobre otros autores de Viena y Europa central, leé [la psicología de Europa central y del este](/recursos/psicologia-de-europa-central-y-del-este/).
 
+Sobre la escuela en la que Frankl se formó de joven, leé [la psicología adleriana después de Adler](/recursos/psicologia-adleriana-despues-de-adler/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué le pasó a Viktor Frankl en los campos de concentración?

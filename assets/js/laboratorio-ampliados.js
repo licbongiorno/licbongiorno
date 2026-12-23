@@ -837,6 +837,27 @@
   { t: "Estos ejercicios sirven para acercarse a la propia psique, no para diagnosticarla.", r: "b", e: "Y si una imagen te angustia, el laboratorio sugiere dejarla y volver a la respiración. Este trabajo, en la terapia junguiana, se acompaña con tiempo." },
   ]);
 
+  LAB.quiz("estilo-vida-mitos", [
+  {"t": "Para Adler, el primer recuerdo dice algo de cómo vemos la vida hoy.", "r": "b", "e": "No importa si es exacto."},
+  {"t": "Los grandes estudios confirman que el orden de nacimiento define la personalidad.", "r": "a", "e": "No encontraron efectos importantes."},
+  {"t": "El sentimiento de inferioridad es universal según Adler.", "r": "b", "e": "Todos empezamos la vida pequeños y dependientes."},
+  {"t": "Los recuerdos tempranos son una prueba diagnóstica validada.", "r": "a", "e": "Son una herramienta para conversar."},
+  {"t": "Los Ansbacher ordenaron la obra de Adler en un libro de 1956.", "r": "b", "e": "The Individual Psychology of Alfred Adler."}
+  ]);
+  LAB.quiz("aliento-mitos", [
+  {"t": "Dreikurs propuso cuatro metas del mal comportamiento.", "r": "b", "e": "Atención, poder, venganza y mostrar insuficiencia."},
+  {"t": "El aliento y el elogio son lo mismo.", "r": "a", "e": "El aliento valora el esfuerzo; el elogio, el resultado."},
+  {"t": "Las consecuencias lógicas deben estar relacionadas con la conducta.", "r": "b", "e": "Y acordarse con respeto."},
+  {"t": "La disciplina positiva propone ser permisivo.", "r": "a", "e": "Propone firmeza y amabilidad a la vez."},
+  {"t": "Dreikurs fundó en Chicago el instituto que hoy es la Universidad Adler.", "r": "b", "e": "Tras emigrar en 1937."}
+  ]);
+  LAB.quiz("coraje-comunidad-mitos", [
+  {"t": "Para Adler, el sentimiento de comunidad es la medida de la salud psíquica.", "r": "b", "e": "El interés genuino por los otros."},
+  {"t": "Las tres tareas de la vida son trabajo, amistad y amor.", "r": "b", "e": "Según Adler."},
+  {"t": "La separación de tareas significa no ocuparse de nadie.", "r": "a", "e": "Significa distinguir lo propio de lo ajeno."},
+  {"t": "El sentimiento de comunidad implica sacrificarse siempre por los demás.", "r": "a", "e": "No es olvidarse de uno."},
+  {"t": "El coraje de no gustar es un libro de Kishimi y Koga.", "r": "b", "e": "Publicado en Japón en 2013."}
+  ]);
   LAB.quiz("ecosistema-mitos", [
   {"t": "Bronfenbrenner propuso que el desarrollo ocurre en sistemas encajados.", "r": "b", "e": "Del microsistema al macrosistema."},
   {"t": "El exosistema son los entornos en los que la persona participa directamente.", "r": "a", "e": "Son entornos que la afectan sin que participe, como el trabajo de los padres."},

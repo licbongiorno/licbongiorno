@@ -66,6 +66,8 @@ Otras ideas, como el estilo de vida o la superioridad como máscara de la inferi
 
 En la consulta, su gesto distintivo es pasar de la pregunta por la causa a la pregunta por la dirección: hacia dónde va esta persona, qué lugar quiere ocupar entre los otros. Es una pregunta amable que ayuda a ver patrones sin juzgar. Para ver cómo se lleva a la vida de los vínculos, probá el [Laboratorio de relaciones y poder personal](/laboratorio-de-relaciones-y-poder-personal/).
 
+Sobre sus continuadores, de Dreikurs a *El coraje de no gustar*, leé [la psicología adleriana después de Adler](/recursos/psicologia-adleriana-despues-de-adler/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la psicología individual de Adler?

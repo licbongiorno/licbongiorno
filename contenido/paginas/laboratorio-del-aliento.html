@@ -1,0 +1,161 @@
+<!--{
+  "ruta": "/laboratorio-del-aliento/",
+  "titulo": "Laboratorio del aliento: Dreikurs, Dinkmeyer y Nelsen",
+  "descripcion": "Ejercicios adlerianos de crianza: las cuatro metas, la pista de tu emoción, alentar en lugar de elogiar y consecuencias en lugar de castigos.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Aliento",
+      "/laboratorio-del-aliento/"
+    ]
+  ],
+  "antetitulo": "Psicología adleriana",
+  "h1": "Laboratorio <em>del aliento</em>",
+  "bajada": "¿Qué busca un chico cuando se porta mal? Estos ejercicios toman a Rudolf Dreikurs, Don Dinkmeyer y Jane Nelsen.",
+  "respuesta": "El laboratorio del aliento propone ejercicios inspirados en Rudolf Dreikurs, Don Dinkmeyer y Jane Nelsen: reconocer las cuatro metas del mal comportamiento, usar tu emoción como pista, practicar el aliento en lugar del elogio y pensar consecuencias en lugar de castigos. Sirve también para docentes y para vínculos entre adultos. No reemplaza una consulta.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio del aliento",
+  "articulos": [
+    "psicologia-adleriana-despues-de-adler",
+    "rudolf-dreikurs",
+    "don-dinkmeyer",
+    "jane-nelsen-y-la-disciplina-positiva"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios toman ideas de Alfred Adler y sus continuadores para pensar tu estilo de vida, tu forma de alentar y tu lugar con los otros. Muchas de estas ideas se usan en la práctica y se han estudiado poco. No reemplazan una consulta.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Rudolf Dreikurs propuso que la mala conducta busca una de cuatro metas y que el aliento es más útil que el elogio o el castigo. Don Dinkmeyer y Jane Nelsen llevaron esas ideas a programas para padres y docentes.</p>
+        <p>Para el marco general, leé <a href="/recursos/psicologia-adleriana-despues-de-adler/">la psicología adleriana después de Adler</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin buscar culpables.</strong> Adler miraba las metas, no los culpables.</li>
+        <li><strong>Con coraje.</strong> Probar algo nuevo ya es avanzar.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#metas">Las cuatro metas</a>
+      <a href="#aliento">Alentar en lugar de elogiar</a>
+      <a href="#consecuencias">Consecuencias en lugar de castigos</a>
+      <a href="#reunion">Una reunión familiar</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="metas" aria-labelledby="t-metas">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-metas">Las cuatro metas</h2>
+      <p class="lab-estacion__bajada">Pensá en una conducta de un chico (o de un adulto) que se repite. Dreikurs sugería usar tu propia emoción como pista.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Metas y emociones">
+          <label class="opcion"><input type="radio" name="al-metas" value="atencion" checked><span>Atención</span></label>
+          <label class="opcion"><input type="radio" name="al-metas" value="poder"><span>Poder</span></label>
+          <label class="opcion"><input type="radio" name="al-metas" value="venganza"><span>Venganza</span></label>
+          <label class="opcion"><input type="radio" name="al-metas" value="insuficiencia"><span>Mostrar insuficiencia</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="atencion"><p>Me siento irritado o molesto.</p></div>
+        <div class="lab-panel" data-lab-panel="poder"><p>Me siento desafiado o enojado.</p></div>
+        <div class="lab-panel" data-lab-panel="venganza"><p>Me siento dolido.</p></div>
+        <div class="lab-panel" data-lab-panel="insuficiencia"><p>Me siento impotente, sin saber qué hacer.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="las-metas" data-lab-form-titulo="Las metas" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="lm-conducta">La conducta</label><textarea class="lab-texto" id="lm-conducta" rows="1"></textarea></div>
+          <div><label for="lm-siento">Lo que siento cuando pasa</label><textarea class="lab-texto" id="lm-siento" rows="1"></textarea></div>
+          <div><label for="lm-meta">Qué meta podría estar buscando</label><textarea class="lab-texto" id="lm-meta" rows="1"></textarea></div>
+          <div><label for="lm-pertenecer">¿Cómo podría ayudarlo a sentirse parte de otra forma?</label><textarea class="lab-texto" id="lm-pertenecer" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/rudolf-dreikurs/">Rudolf Dreikurs</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="aliento" aria-labelledby="t-aliento">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-aliento">Alentar en lugar de elogiar</h2>
+      <p class="lab-estacion__bajada">El elogio valora el resultado («¡qué inteligente!»); el aliento, el esfuerzo y el proceso («trabajaste mucho en esto»).</p>
+      <form class="lab-tarjeta" data-lab-form="aliento-elogio" data-lab-form-titulo="Aliento y elogio" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ae-elogio">Un elogio que suelo dar</label><textarea class="lab-texto" id="ae-elogio" rows="1"></textarea></div>
+          <div><label for="ae-aliento">Cómo lo diría como aliento</label><textarea class="lab-texto" id="ae-aliento" rows="1"></textarea></div>
+          <div><label for="ae-mi">Una frase de aliento que me habría gustado escuchar de chico</label><textarea class="lab-texto" id="ae-mi" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/don-dinkmeyer/">Don Dinkmeyer</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="consecuencias" aria-labelledby="t-consecuencias">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-consecuencias">Consecuencias en lugar de castigos</h2>
+      <p class="lab-estacion__bajada">Las consecuencias naturales ocurren solas; las lógicas están relacionadas con la conducta y se acuerdan con respeto.</p>
+      <form class="lab-tarjeta" data-lab-form="consecuencias" data-lab-form-titulo="Consecuencias" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="cs-conducta">Una conducta que suelo castigar</label><textarea class="lab-texto" id="cs-conducta" rows="1"></textarea></div>
+          <div><label for="cs-natural">Una consecuencia natural posible</label><textarea class="lab-texto" id="cs-natural" rows="1"></textarea></div>
+          <div><label for="cs-logica">Una consecuencia lógica, relacionada y respetuosa</label><textarea class="lab-texto" id="cs-logica" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Nunca se deja a un chico en riesgo para que «aprenda».</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="reunion" aria-labelledby="t-reunion">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-reunion">Una reunión familiar</h2>
+      <p class="lab-estacion__bajada">Nelsen propone reuniones semanales para agradecer y resolver problemas juntos.</p>
+      <form class="lab-tarjeta" data-lab-form="reunion-familiar" data-lab-form-titulo="Reunión familiar" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="rf-agradecer">Algo que cada uno podría agradecer</label><textarea class="lab-texto" id="rf-agradecer" rows="2"></textarea></div>
+          <div><label for="rf-problema">Un problema para resolver entre todos</label><textarea class="lab-texto" id="rf-problema" rows="1"></textarea></div>
+          <div><label for="rf-cuando">Cuándo podríamos hacerla</label><textarea class="lab-texto" id="rf-cuando" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/jane-nelsen-y-la-disciplina-positiva/">Jane Nelsen</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="aliento-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Revisar la infancia puede remover recuerdos difíciles. Si un recuerdo te desborda, pará y volvé al presente. Si estás en riesgo, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre psicología adleriana: el <a href="/laboratorio-del-estilo-de-vida/">laboratorio del estilo de vida</a>, el <a href="/laboratorio-del-coraje-y-la-comunidad/">laboratorio del coraje y la comunidad</a>. Para la crianza, mirá también el <a href="/laboratorio-de-crianza/">laboratorio de crianza</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Dreikurs, R. y Soltz, V. (1964). <em>Children: The Challenge</em>.</li>
+        <li>Nelsen, J. (1981). <em>Positive Discipline</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

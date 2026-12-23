@@ -85,6 +85,8 @@ El ritmo lo marcás vos. No se trata de volverse duro ni de dejar de cuidar a lo
 
 Si en tu vínculo hay miedo, amenazas, control o violencia, no es un tema de límites personales sino de seguridad. Mirá [ayuda urgente](/ayuda-urgente/) o llamá a la línea 144 (atención por violencia de género, gratuita, todo el país). Si sentís desesperanza o pensamientos de hacerte daño, llamá al Centro de Asistencia al Suicida, 135 (CABA y GBA) o 0800-345-1435.
 
+Sobre la separación de tareas, una idea adleriana útil para poner límites, leé [El coraje de no gustar](/recursos/kishimi-y-koga-el-coraje-de-no-gustar/).
+
 ## Preguntas frecuentes
 
 ### ¿Poner límites es ser egoísta?

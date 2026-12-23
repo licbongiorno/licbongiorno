@@ -1,0 +1,151 @@
+<!--{
+  "ruta": "/laboratorio-del-estilo-de-vida/",
+  "titulo": "Laboratorio del estilo de vida: Adler y Mosak",
+  "descripcion": "Ejercicios adlerianos: tu primer recuerdo, tu lugar entre los hermanos, tus convicciones básicas y lo que compensás.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Estilo de vida",
+      "/laboratorio-del-estilo-de-vida/"
+    ]
+  ],
+  "antetitulo": "Psicología adleriana",
+  "h1": "Laboratorio <em>del estilo de vida</em>",
+  "bajada": "¿Con qué convicciones te movés en la vida? Estos ejercicios toman a Alfred Adler, Harold Mosak y los Ansbacher.",
+  "respuesta": "El laboratorio del estilo de vida propone ejercicios inspirados en Alfred Adler, Harold Mosak y Heinz y Rowena Ansbacher: escribir tu primer recuerdo, pensar tu lugar entre los hermanos, formular tus convicciones básicas sobre vos, los otros y el mundo, y reconocer qué compensás. Son herramientas de reflexión y no reemplazan una consulta.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio del estilo de vida",
+  "articulos": [
+    "psicologia-adleriana-despues-de-adler",
+    "recuerdos-tempranos",
+    "harold-mosak",
+    "inferioridad-y-compensacion"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios toman ideas de Alfred Adler y sus continuadores para pensar tu estilo de vida, tu forma de alentar y tu lugar con los otros. Muchas de estas ideas se usan en la práctica y se han estudiado poco. No reemplazan una consulta.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Para Alfred Adler, cada persona arma desde chica un estilo de vida: convicciones sobre sí misma, los otros y el mundo, y metas que muchas veces no conoce. Harold Mosak propuso explorarlo con los recuerdos tempranos y la constelación familiar.</p>
+        <p>Para el marco general, leé <a href="/recursos/psicologia-adleriana-despues-de-adler/">la psicología adleriana después de Adler</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin buscar culpables.</strong> Adler miraba las metas, no los culpables.</li>
+        <li><strong>Con coraje.</strong> Probar algo nuevo ya es avanzar.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#recuerdo">Tu primer recuerdo</a>
+      <a href="#hermanos">Tu lugar entre los hermanos</a>
+      <a href="#convicciones">Tus convicciones básicas</a>
+      <a href="#compenso">Lo que compensás</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="recuerdo" aria-labelledby="t-recuerdo">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-recuerdo">Tu primer recuerdo</h2>
+      <p class="lab-estacion__bajada">Escribí una escena concreta de antes de los ocho años: un momento puntual, no algo que se repetía.</p>
+      <form class="lab-tarjeta" data-lab-form="primer-recuerdo" data-lab-form-titulo="Primer recuerdo" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="pr-escena">La escena</label><textarea class="lab-texto" id="pr-escena" rows="3"></textarea></div>
+          <div><label for="pr-vivido">El momento más vívido</label><textarea class="lab-texto" id="pr-vivido" rows="1"></textarea></div>
+          <div><label for="pr-siento">Lo que siento</label><textarea class="lab-texto" id="pr-siento" rows="1"></textarea></div>
+          <div><label for="pr-dice">¿Qué dice sobre cómo veo la vida hoy?</label><textarea class="lab-texto" id="pr-dice" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">No importa si es exacto. Más en <a href="/recursos/recuerdos-tempranos/">los recuerdos tempranos</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="hermanos" aria-labelledby="t-hermanos">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-hermanos">Tu lugar entre los hermanos</h2>
+      <p class="lab-estacion__bajada">Adler pensaba que lo importante no es el lugar en sí, sino cómo lo interpretamos. La evidencia muestra efectos pequeños; aun así, tu historia importa.</p>
+      <form class="lab-tarjeta" data-lab-form="lugar-hermanos" data-lab-form-titulo="Lugar entre hermanos" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="lh-lugar">Mi lugar (mayor, del medio, menor, único)</label><textarea class="lab-texto" id="lh-lugar" rows="1"></textarea></div>
+          <div><label for="lh-papel">El papel que tenía en mi familia</label><textarea class="lab-texto" id="lh-papel" rows="2"></textarea></div>
+          <div><label for="lh-hoy">¿Sigo cumpliendo ese papel hoy?</label><textarea class="lab-texto" id="lh-hoy" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/orden-de-nacimiento-y-la-evidencia/">el orden de nacimiento</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="convicciones" aria-labelledby="t-convicciones">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-convicciones">Tus convicciones básicas</h2>
+      <p class="lab-estacion__bajada">Mosak buscaba frases como «Yo soy…», «Los otros son…», «La vida es…». Completalas sin pensar demasiado.</p>
+      <form class="lab-tarjeta" data-lab-form="convicciones" data-lab-form-titulo="Convicciones" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="cv-yo">Yo soy…</label><textarea class="lab-texto" id="cv-yo" rows="1"></textarea></div>
+          <div><label for="cv-otros">Los otros son…</label><textarea class="lab-texto" id="cv-otros" rows="1"></textarea></div>
+          <div><label for="cv-vida">La vida es…</label><textarea class="lab-texto" id="cv-vida" rows="1"></textarea></div>
+          <div><label for="cv-por">Por eso, yo tengo que…</label><textarea class="lab-texto" id="cv-por" rows="1"></textarea></div>
+          <div><label for="cv-revisar">¿Cuál me gustaría revisar?</label><textarea class="lab-texto" id="cv-revisar" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/harold-mosak/">Harold Mosak</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="compenso" aria-labelledby="t-compenso">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-compenso">Lo que compensás</h2>
+      <p class="lab-estacion__bajada">Adler propuso que compensamos lo que sentimos como inferioridad. A veces de forma sana, a veces rígida.</p>
+      <form class="lab-tarjeta" data-lab-form="lo-que-compenso" data-lab-form-titulo="Lo que compenso" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="lc-inferior">Algo en lo que me sentí inferior</label><textarea class="lab-texto" id="lc-inferior" rows="1"></textarea></div>
+          <div><label for="lc-como">Cómo lo compensé</label><textarea class="lab-texto" id="lc-como" rows="2"></textarea></div>
+          <div><label for="lc-sano">¿Fue una compensación sana o rígida?</label><textarea class="lab-texto" id="lc-sano" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/inferioridad-y-compensacion/">la inferioridad y la compensación</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="estilo-vida-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Revisar la infancia puede remover recuerdos difíciles. Si un recuerdo te desborda, pará y volvé al presente. Si estás en riesgo, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre psicología adleriana: el <a href="/laboratorio-del-aliento/">laboratorio del aliento</a>, el <a href="/laboratorio-del-coraje-y-la-comunidad/">laboratorio del coraje y la comunidad</a>. Para la crianza, mirá también el <a href="/laboratorio-de-crianza/">laboratorio de crianza</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Ansbacher, H. L. y Ansbacher, R. R. (1956). <em>The Individual Psychology of Alfred Adler</em>.</li>
+        <li>Rohrer, J. M. y colaboradores (2015). Examining the effects of birth order on personality. <em>PNAS</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}
