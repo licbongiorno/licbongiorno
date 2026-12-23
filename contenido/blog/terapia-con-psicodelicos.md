@@ -21,6 +21,40 @@ La idea general es administrar una sustancia psicodélica, como la psilocibina o
 
 Un trabajo muy citado es el de Griffiths y colaboradores (2006), en *Psychopharmacology*: en condiciones controladas, la psilocibina produjo experiencias de tipo místico que los participantes valoraron como de significado personal y espiritual sostenido. Si te interesa ese costado, hay más en [la experiencia mística](/recursos/experiencia-mistica/).
 
+## Estudios con resultados favorables
+
+Estos son ensayos clínicos publicados en revistas con revisión por pares que encontraron mejoras con la sustancia y apoyo psicoterapéutico. La mayoría tiene muestras chicas o medianas; los matices están en la sección siguiente.
+
+### Psilocibina y depresión
+
+- Carhart-Harris, R. L. y colaboradores (2016). Psilocybin with psychological support for treatment-resistant depression: an open-label feasibility study. *The Lancet Psychiatry*, 3(7), 619–627. Estudio abierto, sin grupo control, con 12 pacientes: los síntomas bajaron a la semana y a los tres meses.
+- Davis, A. K. y colaboradores (2021). Effects of psilocybin-assisted therapy on major depressive disorder: a randomized clinical trial. *JAMA Psychiatry*, 78(5), 481–489. Dos sesiones, comparadas con una lista de espera: mejora grande a las cuatro semanas.
+- Goodwin, G. M. y colaboradores (2022). Single-dose psilocybin for a treatment-resistant episode of major depression. *New England Journal of Medicine*, 387(18), 1637–1648. Con 233 pacientes, la dosis de 25 mg redujo los síntomas más que la de 1 mg a las tres semanas.
+- Raison, C. L. y colaboradores (2023). Single-dose psilocybin treatment for major depressive disorder: a randomized clinical trial. *JAMA*, 330(9), 843–853. Una dosis, comparada con niacina como placebo activo: mejora sostenida durante seis semanas.
+- von Rotz, R. y colaboradores (2023). Single-dose psilocybin-assisted therapy in major depressive disorder: a placebo-controlled, double-blind, randomised clinical trial. *eClinicalMedicine*, 56, 101809. Mejora frente a placebo a las dos semanas.
+
+### Psilocibina y LSD en enfermedades graves y ansiedad
+
+- Griffiths, R. R. y colaboradores (2016). Psilocybin produces substantial and sustained decreases in depression and anxiety in patients with life-threatening cancer: a randomized double-blind trial. *Journal of Psychopharmacology*, 30(12), 1181–1197.
+- Ross, S. y colaboradores (2016). Rapid and sustained symptom reduction following psilocybin treatment for anxiety and depression in patients with life-threatening cancer: a randomized controlled trial. *Journal of Psychopharmacology*, 30(12), 1165–1180.
+- Gasser, P. y colaboradores (2014). Safety and efficacy of lysergic acid diethylamide-assisted psychotherapy for anxiety associated with life-threatening diseases. *The Journal of Nervous and Mental Disease*, 202(7), 513–520. Estudio piloto con 12 pacientes.
+- Holze, F. y colaboradores (2023). Lysergic acid diethylamide-assisted therapy in patients with anxiety with and without a life-threatening illness: a randomized, double-blind, placebo-controlled phase II study. *Biological Psychiatry*, 93(3), 215–223.
+
+### Psilocibina y adicciones
+
+- Johnson, M. W. y colaboradores (2014). Pilot study of the 5-HT2AR agonist psilocybin in the treatment of tobacco addiction. *Journal of Psychopharmacology*, 28(11), 983–992. Estudio piloto abierto con 15 fumadores.
+- Bogenschutz, M. P. y colaboradores (2022). Percentage of heavy drinking days following psilocybin-assisted psychotherapy vs placebo in the treatment of adult patients with alcohol use disorder: a randomized clinical trial. *JAMA Psychiatry*, 79(10), 953–962. Menos días de consumo intenso que con placebo durante ocho meses.
+
+### MDMA y estrés postraumático
+
+- Mitchell, J. M. y colaboradores (2021). MDMA-assisted therapy for severe PTSD: a randomized, double-blind, placebo-controlled phase 3 study. *Nature Medicine*, 27(6), 1025–1033.
+- Mitchell, J. M. y colaboradores (2023). MDMA-assisted therapy for moderate to severe PTSD: a randomized, placebo-controlled phase 3 trial. *Nature Medicine*, 29(10), 2473–2480.
+
+### Ayahuasca y esketamina
+
+- Palhano-Fontes, F. y colaboradores (2019). Rapid antidepressant effects of the psychedelic ayahuasca in treatment-resistant depression: a randomized placebo-controlled trial. *Psychological Medicine*, 49(4), 655–663. Ensayo chico, con 29 pacientes.
+- Popova, V. y colaboradores (2019). Efficacy and safety of flexibly dosed esketamine nasal spray combined with a newly initiated oral antidepressant in treatment-resistant depression (TRANSFORM-2). *American Journal of Psychiatry*, 176(6), 428–438. Es uno de los ensayos en los que se basó la aprobación de la esketamina para la depresión resistente en Estados Unidos (2019).
+
 ## Qué tiene respaldo y qué no
 
 Los resultados son prometedores, pero no tan limpios como suele contarse.
