@@ -1,0 +1,174 @@
+<!--{
+  "ruta": "/laboratorio-de-la-vivencia/",
+  "titulo": "Laboratorio de la vivencia: Vasiliuk, Vygotsky y Spielrein",
+  "descripcion": "Ejercicios de psicología rusa: la vivencia de un mismo hecho, tu situación crítica, tu forma de atravesar una crisis y lo que muere para que algo nazca.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Vivencia",
+      "/laboratorio-de-la-vivencia/"
+    ]
+  ],
+  "antetitulo": "Psicología rusa",
+  "h1": "Laboratorio de la <em>vivencia</em>",
+  "bajada": "Un mismo hecho se vive distinto según quién lo atraviesa. Estos ejercicios toman a Fiódor Vasiliuk, Lev Vygotsky y Sabina Spielrein.",
+  "respuesta": "El laboratorio de la vivencia propone ejercicios inspirados en Fiódor Vasiliuk, Lev Vygotsky y Sabina Spielrein: comparar cómo distintas personas vivieron un mismo hecho, identificar el tipo de situación crítica que atravesás, reconocer tu forma de vivir una crisis y pensar qué tuvo que terminar para que algo nuevo naciera. Son herramientas de reflexión y no reemplazan una terapia.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de la vivencia",
+  "articulos": [
+    "la-psicologia-rusa-despues-de-vygotsky",
+    "fiodor-vasiliuk",
+    "sabina-spielrein",
+    "lev-vygotsky"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios toman ideas de la psicología rusa y soviética para pensar lo que hacés, cómo aprendés y cómo atravesás las crisis. Son herramientas de reflexión y no reemplazan una consulta.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Vygotsky usó la palabra rusa perezhivanie —vivencia— para explicar por qué un mismo hecho afecta distinto a cada persona. Fiódor Vasiliuk desarrolló una psicología de la vivencia: el trabajo interno con que reconstruimos el sentido cuando una crisis interrumpe lo que nos importaba. Antes, Sabina Spielrein había pensado la destrucción como parte necesaria del devenir.</p>
+        <p>Para el marco general, leé <a href="/recursos/la-psicologia-rusa-despues-de-vygotsky/">la psicología rusa después de Vygotsky</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con calma.</strong> Elegí ejemplos de tu vida cotidiana.</li>
+        <li><strong>Con curiosidad.</strong> Mirá antes de juzgar.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#mismo">Un mismo hecho, distintas vivencias</a>
+      <a href="#situacion">Tu situación crítica</a>
+      <a href="#tipo">Tu forma de vivir una crisis</a>
+      <a href="#devenir">Lo que muere para que algo nazca</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="mismo" aria-labelledby="t-mismo">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-mismo">Un mismo hecho, distintas vivencias</h2>
+      <p class="lab-estacion__bajada">Vygotsky observó que hermanos de una misma familia viven de forma muy distinta el mismo hecho. Pensá en algo que viviste con otras personas.</p>
+      <form class="lab-tarjeta" data-lab-form="un-mismo-hecho" data-lab-form-titulo="Un mismo hecho" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="mh-hecho">Un hecho compartido (una mudanza, una pérdida, una crisis familiar)</label><textarea class="lab-texto" id="mh-hecho" rows="1"></textarea></div>
+          <div><label for="mh-yo">Cómo lo viví yo</label><textarea class="lab-texto" id="mh-yo" rows="2"></textarea></div>
+          <div><label for="mh-otro">Cómo lo vivió otra persona</label><textarea class="lab-texto" id="mh-otro" rows="2"></textarea></div>
+          <div><label for="mh-por">¿Por qué creo que lo vivimos distinto?</label><textarea class="lab-texto" id="mh-por" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/lev-vygotsky/">Lev Vygotsky</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="situacion" aria-labelledby="t-situacion">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-situacion">Tu situación crítica</h2>
+      <p class="lab-estacion__bajada">Vasiliuk distinguió cuatro situaciones críticas. Cada una pide un trabajo distinto.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Situaciones críticas">
+          <label class="opcion"><input type="radio" name="vi-situacion" value="estres" checked><span>Estrés</span></label>
+          <label class="opcion"><input type="radio" name="vi-situacion" value="frustracion"><span>Frustración</span></label>
+          <label class="opcion"><input type="radio" name="vi-situacion" value="conflicto"><span>Conflicto</span></label>
+          <label class="opcion"><input type="radio" name="vi-situacion" value="crisis"><span>Crisis</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="estres"><p>Las exigencias superan mis recursos.</p></div>
+        <div class="lab-panel" data-lab-panel="frustracion"><p>Algo me impide lograr lo que quiero.</p></div>
+        <div class="lab-panel" data-lab-panel="conflicto"><p>Dos cosas que quiero se oponen.</p></div>
+        <div class="lab-panel" data-lab-panel="crisis"><p>Lo que daba sentido a mi vida ya no puede realizarse.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="mi-situacion-critica" data-lab-form-titulo="Mi situación crítica" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="sc-que">La situación difícil que estoy atravesando o atravesé</label><textarea class="lab-texto" id="sc-que" rows="2"></textarea></div>
+          <div><label for="sc-tipo">¿Qué tipo de situación es?</label><textarea class="lab-texto" id="sc-tipo" rows="1"></textarea></div>
+          <div><label for="sc-pide">¿Qué me pide esa situación?</label><textarea class="lab-texto" id="sc-pide" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/fiodor-vasiliuk/">Fiódor Vasiliuk</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="tipo" aria-labelledby="t-tipo">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-tipo">Tu forma de vivir una crisis</h2>
+      <p class="lab-estacion__bajada">Vasiliuk describió cuatro formas de vivencia, según el mundo de cada persona. Todas tienen su lugar; el problema es quedar atrapado en una sola.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Tipos de vivencia">
+          <label class="opcion"><input type="radio" name="vi-tipo" value="hedonista" checked><span>Hedonista</span></label>
+          <label class="opcion"><input type="radio" name="vi-tipo" value="realista"><span>Realista</span></label>
+          <label class="opcion"><input type="radio" name="vi-tipo" value="valores"><span>De valores</span></label>
+          <label class="opcion"><input type="radio" name="vi-tipo" value="creativa"><span>Creativa</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="hedonista"><p>Busco no sentir, distraerme, que pase rápido.</p></div>
+        <div class="lab-panel" data-lab-panel="realista"><p>Me adapto y busco un reemplazo práctico.</p></div>
+        <div class="lab-panel" data-lab-panel="valores"><p>Reviso qué es importante para mí.</p></div>
+        <div class="lab-panel" data-lab-panel="creativa"><p>Me reinvento y construyo un sentido nuevo.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="mi-forma-de-vivir-la-crisis" data-lab-form-titulo="Mi forma de vivir la crisis" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="fv-mia">La forma que más uso</label><textarea class="lab-texto" id="fv-mia" rows="1"></textarea></div>
+          <div><label for="fv-sirve">¿En qué me sirve?</label><textarea class="lab-texto" id="fv-sirve" rows="2"></textarea></div>
+          <div><label for="fv-otra">¿Qué otra forma podría probar?</label><textarea class="lab-texto" id="fv-otra" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Ninguna forma es mejor en sí misma; ayuda poder moverse entre ellas.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="devenir" aria-labelledby="t-devenir">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-devenir">Lo que muere para que algo nazca</h2>
+      <p class="lab-estacion__bajada">Spielrein pensó que la destrucción es parte del devenir: para que surja algo nuevo, una forma anterior tiene que terminar.</p>
+      <form class="lab-tarjeta" data-lab-form="lo-que-muere" data-lab-form-titulo="Lo que muere para que algo nazca" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="lm-termino">Algo que tuvo que terminar en mi vida (una relación, una identidad, un proyecto)</label><textarea class="lab-texto" id="lm-termino" rows="2"></textarea></div>
+          <div><label for="lm-nacio">¿Qué nació después?</label><textarea class="lab-texto" id="lm-nacio" rows="2"></textarea></div>
+          <div><label for="lm-ahora">¿Hay algo que hoy necesita terminar para que algo nuevo aparezca?</label><textarea class="lab-texto" id="lm-ahora" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/sabina-spielrein/">Sabina Spielrein</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="vivencia-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Pensar una crisis personal puede remover emociones fuertes. Si algo te desborda, consultá a un profesional. Si estás en peligro, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre la psicología rusa: el <a href="/laboratorio-de-la-actividad/">laboratorio de la actividad</a>, el <a href="/laboratorio-de-la-zona-de-desarrollo/">laboratorio de la zona de desarrollo</a>, el <a href="/laboratorio-del-movimiento-y-la-anticipacion/">laboratorio del movimiento y la anticipación</a>. Para las tareas interrumpidas, mirá el <a href="/laboratorio-de-zeigarnik/">laboratorio de Zeigarnik</a>, y para los conceptos, el <a href="/glosario-de-psicologia-rusa/">glosario de psicología rusa</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Vasilyuk, F. (1984). <em>The Psychology of Experiencing</em>.</li>
+        <li>Vygotsky, L. S. (1934/1994). The problem of the environment.</li>
+        <li>Spielrein, S. (1912). La destrucción como causa del devenir.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

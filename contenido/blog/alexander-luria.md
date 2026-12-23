@@ -87,6 +87,8 @@ El método de evaluación neuropsicológica de Luria y la idea de sistemas funci
 
 Si vos o alguien cercano nota cambios bruscos en la memoria, el lenguaje o la orientación, conviene consultar pronto a un médico. Una evaluación neuropsicológica, que hace un profesional formado, ayuda a entender qué está pasando y a planificar la rehabilitación.
 
+Sobre otros integrantes de la escuela de Vygotsky, leé [la psicología rusa después de Vygotsky](/recursos/la-psicologia-rusa-despues-de-vygotsky/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué son los tres bloques funcionales de Luria?

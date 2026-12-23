@@ -54,6 +54,8 @@ Las ideas de Jung entraron en el lenguaje común —introvertido, extravertido, 
 
 La psicología analítica es el eje de mi trabajo: escuchar los sueños, los símbolos y las crisis como parte de un proceso con sentido. Podés leer más en [terapia junguiana](/terapia-junguiana/) o empezar por [los sueños según Jung](/recursos/los-suenos-segun-jung/).
 
+Sobre su paciente que se volvió psicoanalista, leé [Sabina Spielrein](/recursos/sabina-spielrein/).
+
 ## Preguntas frecuentes
 
 ### ¿Por qué se separaron Freud y Jung?

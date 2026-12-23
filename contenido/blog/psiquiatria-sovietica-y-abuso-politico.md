@@ -95,6 +95,8 @@ Si te toca consultar, tenés derecho a preguntar qué diagnóstico te dan, en qu
 
 Si estás atravesando una crisis, esta historia no debería alejarte de pedir ayuda. Los tratamientos psiquiátricos y psicológicos actuales ayudan a muchas personas, y el tratamiento farmacológico, cuando hace falta, lo indica un médico psiquiatra. Si sentís que corrés riesgo, mirá [ayuda urgente](/ayuda-urgente/) o llamá al Centro de Asistencia al Suicida, 135 (CABA y GBA) o 0800-345-1435 (todo el país).
 
+Sobre un psiquiatra ruso anterior que promovió un trato sin contenciones, leé [Serguéi Korsakov](/recursos/sergei-korsakov/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué era la esquizofrenia lenta?

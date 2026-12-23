@@ -95,6 +95,8 @@ La teoría de Galperin se apoya en muchos experimentos formativos realizados en 
 
 Si a vos o a un chico cercano aprender algo le cuesta mucho más que a otros, y eso dura en el tiempo, vale la pena consultar. Una evaluación con un psicopedagogo o un psicólogo puede ayudar a entender qué pasa y qué apoyos sirven. Las dificultades de aprendizaje tienen abordajes eficaces y no hablan del valor de nadie.
 
+Sobre los demás herederos de Vygotsky, leé [la psicología rusa después de Vygotsky](/recursos/la-psicologia-rusa-despues-de-vygotsky/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la formación por etapas de las acciones mentales?

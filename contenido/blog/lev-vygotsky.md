@@ -68,6 +68,8 @@ Se usa en la escuela, en la formación de docentes y en la evaluación dinámica
 - **Respaldo mixto.** Hay mucha investigación educativa que apoya el valor de la ayuda ajustada y del trabajo en colaboración, pero la zona de desarrollo próximo es difícil de medir con precisión.
 - **No se opone del todo a Piaget.** Hoy se los suele pensar como complementarios más que como rivales.
 
+Sobre sus discípulos y herederos, leé [la psicología rusa después de Vygotsky](/recursos/la-psicologia-rusa-despues-de-vygotsky/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la zona de desarrollo próximo?

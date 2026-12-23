@@ -106,6 +106,8 @@ El condicionamiento clásico tiene un respaldo experimental muy sólido. La neur
 
 Esta serie es divulgación histórica y no reemplaza una consulta. Si estás pasando por un momento difícil y sentís desesperanza o pensamientos de hacerte daño, mirá [ayuda urgente](/ayuda-urgente/) o llamá al Centro de Asistencia al Suicida, 135 (CABA y GBA) o 0800-345-1435 (todo el país).
 
+Para los herederos de Vygotsky, la fisiología del movimiento, la vivencia y el psicoanálisis ruso, leé [la psicología rusa después de Vygotsky](/recursos/la-psicologia-rusa-despues-de-vygotsky/).
+
 ## Preguntas frecuentes
 
 ### ¿Hay una «psicología rusa» única?

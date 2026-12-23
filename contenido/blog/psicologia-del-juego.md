@@ -60,6 +60,8 @@ Sobre su eficacia, un metaanálisis de Bratton y colaboradores (2005) encontró 
 
 Si un niño parece haber dejado de jugar, juega siempre lo mismo con mucha angustia, o muestra cambios fuertes en el sueño, el ánimo o la conducta, conviene consultar con un profesional de la salud mental infantil. Y si como adulto sentís que perdiste la capacidad de jugar, de disfrutar o de sorprenderte, también es una conversación que vale la pena tener.
 
+Sobre el juego de roles en la psicología rusa, leé [Daniil Elkonin](/recursos/daniil-elkonin/).
+
 ## Preguntas frecuentes
 
 ### ¿Jugar es una pérdida de tiempo?

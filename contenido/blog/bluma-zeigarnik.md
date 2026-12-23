@@ -93,6 +93,8 @@ Si los pensamientos repetitivos no te dejan dormir, te angustian todo el día o 
 
 Para el resto de la escuela, leé [las escuelas de la Gestalt](/recursos/escuelas-de-la-gestalt/).
 
+Sobre otros autores de la psicología rusa, leé [la psicología rusa después de Vygotsky](/recursos/la-psicologia-rusa-despues-de-vygotsky/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es el efecto Zeigarnik?

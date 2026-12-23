@@ -1,0 +1,151 @@
+<!--{
+  "ruta": "/laboratorio-de-la-zona-de-desarrollo/",
+  "titulo": "Laboratorio de la zona de desarrollo: Vygotsky y Elkonin",
+  "descripcion": "Ejercicios de psicología rusa: tu zona de desarrollo próximo, el juego de roles, aprender de lo abstracto a lo concreto y amplificar en vez de acelerar.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Zona de desarrollo",
+      "/laboratorio-de-la-zona-de-desarrollo/"
+    ]
+  ],
+  "antetitulo": "Psicología rusa",
+  "h1": "Laboratorio de la <em>zona de desarrollo</em>",
+  "bajada": "Aprendemos mejor con alguien que nos acompaña un paso más allá. Estos ejercicios toman a Vygotsky, Elkonin, Davydov y Zaporózhets.",
+  "respuesta": "El laboratorio de la zona de desarrollo propone ejercicios inspirados en Lev Vygotsky, Daniil Elkonin, Vasili Davydov y Alexander Zaporózhets: ubicar tu zona de desarrollo próximo en algo que estás aprendiendo, revisar el juego de roles en la infancia y en la vida adulta, aprender desde el principio general hacia los casos y pensar cómo enriquecer una etapa en lugar de apurarla. Son herramientas de reflexión y no reemplazan una consulta.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de la zona de desarrollo",
+  "articulos": [
+    "la-psicologia-rusa-despues-de-vygotsky",
+    "lev-vygotsky",
+    "daniil-elkonin",
+    "vasili-davydov",
+    "alexander-zaporozhets"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios toman ideas de la psicología rusa y soviética para pensar lo que hacés, cómo aprendés y cómo atravesás las crisis. Son herramientas de reflexión y no reemplazan una consulta.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Lev Vygotsky llamó zona de desarrollo próximo a la distancia entre lo que alguien puede hacer solo y lo que puede hacer con ayuda. Sus herederos llevaron esa idea a la escuela y a la crianza: Daniil Elkonin estudió el juego de roles, Vasili Davydov propuso enseñar pensamiento teórico desde la primaria, y Alexander Zaporózhets defendió enriquecer la infancia en lugar de apurarla. Más en <a href="/recursos/lev-vygotsky/">Vygotsky</a>.</p>
+        <p>Para el marco general, leé <a href="/recursos/la-psicologia-rusa-despues-de-vygotsky/">la psicología rusa después de Vygotsky</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con calma.</strong> Elegí ejemplos de tu vida cotidiana.</li>
+        <li><strong>Con curiosidad.</strong> Mirá antes de juzgar.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#zdp">Tu zona de desarrollo próximo</a>
+      <a href="#juego">El juego de roles</a>
+      <a href="#teorico">De lo abstracto a lo concreto</a>
+      <a href="#amplificar">Amplificar, no acelerar</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="zdp" aria-labelledby="t-zdp">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-zdp">Tu zona de desarrollo próximo</h2>
+      <p class="lab-estacion__bajada">Pensá en algo que estás aprendiendo. Hay lo que ya hacés solo, lo que podés hacer con ayuda y lo que todavía está lejos.</p>
+      <form class="lab-tarjeta" data-lab-form="mi-zona-de-desarrollo" data-lab-form-titulo="Mi zona de desarrollo" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="zd-que">Lo que estoy aprendiendo</label><textarea class="lab-texto" id="zd-que" rows="1"></textarea></div>
+          <div><label for="zd-solo">Lo que ya hago solo</label><textarea class="lab-texto" id="zd-solo" rows="2"></textarea></div>
+          <div><label for="zd-ayuda">Lo que puedo hacer con ayuda</label><textarea class="lab-texto" id="zd-ayuda" rows="2"></textarea></div>
+          <div><label for="zd-quien">¿Quién o qué podría acompañarme en esa zona?</label><textarea class="lab-texto" id="zd-quien" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/lev-vygotsky/">Lev Vygotsky</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="juego" aria-labelledby="t-juego">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-juego">El juego de roles</h2>
+      <p class="lab-estacion__bajada">Elkonin vio en el juego de roles la forma en que los niños exploran las relaciones adultas. Los adultos también ensayamos roles.</p>
+      <form class="lab-tarjeta" data-lab-form="el-juego-de-roles" data-lab-form-titulo="El juego de roles" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="jr-infancia">Un juego de roles de mi infancia (maestra, médico, familia, superhéroes)</label><textarea class="lab-texto" id="jr-infancia" rows="2"></textarea></div>
+          <div><label for="jr-exploraba">¿Qué exploraba con ese juego?</label><textarea class="lab-texto" id="jr-exploraba" rows="2"></textarea></div>
+          <div><label for="jr-adulto">Un rol que hoy ensayo en mi vida adulta</label><textarea class="lab-texto" id="jr-adulto" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Si convivís con niños, podés observar qué roles eligen y qué exploran con ellos. Más en <a href="/recursos/daniil-elkonin/">Daniil Elkonin</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="teorico" aria-labelledby="t-teorico">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-teorico">De lo abstracto a lo concreto</h2>
+      <p class="lab-estacion__bajada">Davydov propuso aprender primero la relación esencial que origina un concepto, y después los casos. Probalo con algo que te cueste.</p>
+      <form class="lab-tarjeta" data-lab-form="de-lo-abstracto-a-lo-concreto" data-lab-form-titulo="De lo abstracto a lo concreto" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ac-tema">Un tema que aprendí de memoria, sin entenderlo del todo</label><textarea class="lab-texto" id="ac-tema" rows="1"></textarea></div>
+          <div><label for="ac-esencia">¿Cuál es la idea o relación de fondo que lo explica?</label><textarea class="lab-texto" id="ac-esencia" rows="2"></textarea></div>
+          <div><label for="ac-casos">Tres casos que se entienden desde esa idea</label><textarea class="lab-texto" id="ac-casos" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/vasili-davydov/">Vasili Davydov</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="amplificar" aria-labelledby="t-amplificar">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-amplificar">Amplificar, no acelerar</h2>
+      <p class="lab-estacion__bajada">Zaporózhets defendió enriquecer las actividades propias de cada edad. Vale para la infancia y también para tus propias etapas.</p>
+      <form class="lab-tarjeta" data-lab-form="amplificar-no-acelerar" data-lab-form-titulo="Amplificar, no acelerar" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="an-etapa">Una etapa (de un niño o mía) que siento que se quiere apurar</label><textarea class="lab-texto" id="an-etapa" rows="1"></textarea></div>
+          <div><label for="an-prisa">¿De dónde viene la prisa?</label><textarea class="lab-texto" id="an-prisa" rows="2"></textarea></div>
+          <div><label for="an-enriquecer">¿Cómo podría enriquecer esa etapa en lugar de apurarla?</label><textarea class="lab-texto" id="an-enriquecer" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/alexander-zaporozhets/">Alexander Zaporózhets</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="zona-desarrollo-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Pensar una crisis personal puede remover emociones fuertes. Si algo te desborda, consultá a un profesional. Si estás en peligro, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre la psicología rusa: el <a href="/laboratorio-de-la-actividad/">laboratorio de la actividad</a>, el <a href="/laboratorio-del-movimiento-y-la-anticipacion/">laboratorio del movimiento y la anticipación</a>, el <a href="/laboratorio-de-la-vivencia/">laboratorio de la vivencia</a>. Para las tareas interrumpidas, mirá el <a href="/laboratorio-de-zeigarnik/">laboratorio de Zeigarnik</a>, y para los conceptos, el <a href="/glosario-de-psicologia-rusa/">glosario de psicología rusa</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Vygotsky, L. S. (1934). <em>Pensamiento y lenguaje</em>.</li>
+        <li>Elkonin, D. B. (1978). <em>Psicología del juego</em>.</li>
+        <li>Davydov, V. V. (1972). <em>Tipos de generalización en la enseñanza</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

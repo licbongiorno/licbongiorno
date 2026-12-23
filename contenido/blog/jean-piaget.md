@@ -66,6 +66,8 @@ La investigación posterior corrigió parte de su obra. Con métodos más sensib
 
 Con todo, su aporte duradero no depende de las edades exactas: es la imagen de un chico activo, que piensa a su manera y merece que se lo escuche. Se complementa con [las inteligencias múltiples](/recursos/inteligencias-multiples/) y con el trabajo de [Galperin](/recursos/galperin-y-las-etapas-del-aprendizaje/) sobre las etapas del aprendizaje.
 
+Sobre la psicoanalista que lo analizó en Ginebra, leé [Sabina Spielrein](/recursos/sabina-spielrein/).
+
 ## Preguntas frecuentes
 
 ### ¿Cuáles son las etapas del desarrollo de Piaget?

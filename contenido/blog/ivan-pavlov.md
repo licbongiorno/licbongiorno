@@ -72,6 +72,8 @@ Pávlov también propuso que el lenguaje funciona como un «segundo sistema de s
 - **No todos los miedos se aprenden así.** Hay miedos por observación, por lo que nos contaron o por predisposiciones. La explicación de Pávlov es una parte del cuadro.
 - **No hay que confundirlo con el conductismo posterior.** Pávlov era fisiólogo y pensaba en el cerebro. Su trabajo fue luego adoptado por otras escuelas con fines distintos.
 
+Sobre dos fisiólogos que fueron más allá del reflejo, leé [Piotr Anojin](/recursos/piotr-anojin/) y [Nikolái Bernstein](/recursos/nikolai-bernstein/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es el condicionamiento clásico?

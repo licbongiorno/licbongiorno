@@ -1,0 +1,165 @@
+<!--{
+  "ruta": "/laboratorio-de-la-actividad/",
+  "titulo": "Laboratorio de la actividad: Leóntiev y Bozhóvich",
+  "descripcion": "Ejercicios de psicología rusa: motivo, acción y operación, el sentido personal de lo que hacés, la actividad rectora de tu etapa y tu posición interna.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Actividad",
+      "/laboratorio-de-la-actividad/"
+    ]
+  ],
+  "antetitulo": "Psicología rusa",
+  "h1": "Laboratorio de la <em>actividad</em>",
+  "bajada": "Lo que hacés tiene un motivo, aunque no lo sepas. Estos ejercicios toman a Alexéi Leóntiev, Daniil Elkonin, Lidia Bozhóvich e Ilienkov.",
+  "respuesta": "El laboratorio de la actividad propone ejercicios inspirados en Alexéi Leóntiev, Daniil Elkonin, Lidia Bozhóvich y Evald Ilienkov: separar el motivo, las acciones y las operaciones de algo que hacés, distinguir el significado social de una tarea de su sentido personal, pensar cuál es la actividad que hoy organiza tu vida y mirar el lugar que sentís que ocupás. Son herramientas de reflexión y no reemplazan una consulta.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de la actividad",
+  "articulos": [
+    "la-psicologia-rusa-despues-de-vygotsky",
+    "alexei-leontiev",
+    "lidia-bozhovich",
+    "teoria-de-la-actividad"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios toman ideas de la psicología rusa y soviética para pensar lo que hacés, cómo aprendés y cómo atravesás las crisis. Son herramientas de reflexión y no reemplazan una consulta.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Alexéi Leóntiev, discípulo de Vygotsky, propuso que la mente se entiende a partir de la actividad: lo que hacemos, con qué motivo y en qué condiciones. Distinguió el significado que algo tiene para todos del sentido personal que tiene para cada uno. Daniil Elkonin habló de una actividad rectora en cada etapa de la vida, y Lidia Bozhóvich, del lugar que sentimos ocupar entre los demás. Más en <a href="/recursos/teoria-de-la-actividad/">la teoría de la actividad</a>.</p>
+        <p>Para el marco general, leé <a href="/recursos/la-psicologia-rusa-despues-de-vygotsky/">la psicología rusa después de Vygotsky</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con calma.</strong> Elegí ejemplos de tu vida cotidiana.</li>
+        <li><strong>Con curiosidad.</strong> Mirá antes de juzgar.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#niveles">Motivo, acción y operación</a>
+      <a href="#sentido">Significado y sentido personal</a>
+      <a href="#rectora">La actividad que organiza tu vida</a>
+      <a href="#posicion">Tu posición interna</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="niveles" aria-labelledby="t-niveles">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-niveles">Motivo, acción y operación</h2>
+      <p class="lab-estacion__bajada">Leóntiev distinguió tres niveles: la actividad responde a un motivo; las acciones, a metas; las operaciones, a condiciones, y suelen ser automáticas.</p>
+      <form class="lab-tarjeta" data-lab-form="motivo-accion-operacion" data-lab-form-titulo="Motivo, acción y operación" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="mao-que">Algo que hago seguido (trabajar, cocinar, entrenar, estudiar)</label><textarea class="lab-texto" id="mao-que" rows="1"></textarea></div>
+          <div><label for="mao-motivo">El motivo de fondo: ¿para qué lo hago, en el fondo?</label><textarea class="lab-texto" id="mao-motivo" rows="2"></textarea></div>
+          <div><label for="mao-acciones">Las acciones que incluye, con sus metas</label><textarea class="lab-texto" id="mao-acciones" rows="2"></textarea></div>
+          <div><label for="mao-operaciones">Las operaciones que ya hago sin pensar</label><textarea class="lab-texto" id="mao-operaciones" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/alexei-leontiev/">Alexéi Leóntiev</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="sentido" aria-labelledby="t-sentido">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-sentido">Significado y sentido personal</h2>
+      <p class="lab-estacion__bajada">El significado de una tarea es el mismo para todos; el sentido depende de tus motivos. Por eso la misma tarea puede pesar o entusiasmar.</p>
+      <form class="lab-tarjeta" data-lab-form="significado-y-sentido" data-lab-form-titulo="Significado y sentido" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ss-tarea">Una tarea que me pesa</label><textarea class="lab-texto" id="ss-tarea" rows="1"></textarea></div>
+          <div><label for="ss-significado">Su significado social (para qué sirve, en general)</label><textarea class="lab-texto" id="ss-significado" rows="1"></textarea></div>
+          <div><label for="ss-sentido">Su sentido para mí hoy</label><textarea class="lab-texto" id="ss-sentido" rows="2"></textarea></div>
+          <div><label for="ss-otro">¿Podría conectarla con otro motivo mío que le dé más sentido?</label><textarea class="lab-texto" id="ss-otro" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Cuando el sentido personal se vacía, una tarea puede volverse insoportable aunque sea simple.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="rectora" aria-labelledby="t-rectora">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-rectora">La actividad que organiza tu vida</h2>
+      <p class="lab-estacion__bajada">Elkonin pensó que en cada etapa hay una actividad rectora que impulsa el desarrollo. En la vida adulta también hay actividades que organizan a las demás.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Actividades rectoras">
+          <label class="opcion"><input type="radio" name="ac-rectora" value="estudio" checked><span>Estudio</span></label>
+          <label class="opcion"><input type="radio" name="ac-rectora" value="trabajo"><span>Trabajo</span></label>
+          <label class="opcion"><input type="radio" name="ac-rectora" value="vinculos"><span>Vínculos íntimos</span></label>
+          <label class="opcion"><input type="radio" name="ac-rectora" value="cuidado"><span>Cuidado</span></label>
+          <label class="opcion"><input type="radio" name="ac-rectora" value="creacion"><span>Creación</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="estudio"><p>Aprender, formarme.</p></div>
+        <div class="lab-panel" data-lab-panel="trabajo"><p>Producir, construir una profesión.</p></div>
+        <div class="lab-panel" data-lab-panel="vinculos"><p>Pareja, amistades, comunidad.</p></div>
+        <div class="lab-panel" data-lab-panel="cuidado"><p>Criar, cuidar a otros.</p></div>
+        <div class="lab-panel" data-lab-panel="creacion"><p>Un proyecto propio, arte, una causa.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="mi-actividad-rectora" data-lab-form-titulo="Mi actividad rectora" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="ar-hoy">La actividad que hoy organiza mi vida</label><textarea class="lab-texto" id="ar-hoy" rows="1"></textarea></div>
+          <div><label for="ar-antes">La que la organizaba hace diez años</label><textarea class="lab-texto" id="ar-antes" rows="1"></textarea></div>
+          <div><label for="ar-proxima">¿Cuál me gustaría que ocupara más lugar?</label><textarea class="lab-texto" id="ar-proxima" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/daniil-elkonin/">Daniil Elkonin</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="posicion" aria-labelledby="t-posicion">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-posicion">Tu posición interna</h2>
+      <p class="lab-estacion__bajada">Bozhóvich llamó posición interna a la forma en que vivimos el lugar que ocupamos entre los demás. A veces cambia antes que nuestro lugar real.</p>
+      <form class="lab-tarjeta" data-lab-form="mi-posicion-interna" data-lab-form-titulo="Mi posición interna" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="pi-lugar">El lugar que ocupo en mi familia, trabajo o grupo</label><textarea class="lab-texto" id="pi-lugar" rows="2"></textarea></div>
+          <div><label for="pi-siento">El lugar que siento que me corresponde</label><textarea class="lab-texto" id="pi-siento" rows="2"></textarea></div>
+          <div><label for="pi-brecha">¿Hay una brecha? ¿Qué podría hacer con ella?</label><textarea class="lab-texto" id="pi-brecha" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/lidia-bozhovich/">Lidia Bozhóvich</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="actividad-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Pensar una crisis personal puede remover emociones fuertes. Si algo te desborda, consultá a un profesional. Si estás en peligro, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre la psicología rusa: el <a href="/laboratorio-de-la-zona-de-desarrollo/">laboratorio de la zona de desarrollo</a>, el <a href="/laboratorio-del-movimiento-y-la-anticipacion/">laboratorio del movimiento y la anticipación</a>, el <a href="/laboratorio-de-la-vivencia/">laboratorio de la vivencia</a>. Para las tareas interrumpidas, mirá el <a href="/laboratorio-de-zeigarnik/">laboratorio de Zeigarnik</a>, y para los conceptos, el <a href="/glosario-de-psicologia-rusa/">glosario de psicología rusa</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Leóntiev, A. N. (1975). <em>Actividad, conciencia y personalidad</em>.</li>
+        <li>Elkonin, D. B. (1978). <em>Psicología del juego</em>.</li>
+        <li>Bozhóvich, L. I. (1968). <em>La personalidad y su formación en la edad infantil</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

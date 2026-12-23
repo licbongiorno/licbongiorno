@@ -99,6 +99,8 @@ La teoría de la actividad es un **marco teórico y metodológico**, no una hip�
 
 Sentir que lo que hacés no tiene sentido puede ser parte de una etapa de cambio, pero también puede acompañar un desgaste profundo o una depresión. Si esa sensación se prolonga, te quita las ganas de casi todo o se mezcla con desesperanza, consultá. Y si aparecen pensamientos de hacerte daño, mirá [ayuda urgente](/ayuda-urgente/) o llamá al Centro de Asistencia al Suicida, 135 (CABA y GBA) o 0800-345-1435 (todo el país).
 
+Sobre su fundador, leé [Alexéi Leóntiev](/recursos/alexei-leontiev/), y sobre otros herederos de Vygotsky, [la psicología rusa después de Vygotsky](/recursos/la-psicologia-rusa-despues-de-vygotsky/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la teoría de la actividad?

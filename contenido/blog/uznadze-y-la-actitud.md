@@ -97,6 +97,8 @@ Si querés seguir practicando, el [laboratorio de flexibilidad ante las expectat
 
 Reconocer una disposición no la disuelve de un día para otro. Si notás que una expectativa de ataque, rechazo o fracaso te acompaña en casi todos los vínculos, o te genera mucha ansiedad, vale la pena trabajarlo con un profesional. Podés mirar [ansiedad y ataques de pánico](/ansiedad-y-ataques-de-panico/) o [dificultades vinculares](/dificultades-vinculares/).
 
+Sobre otros autores de la psicología rusa, leé [la psicología rusa después de Vygotsky](/recursos/la-psicologia-rusa-despues-de-vygotsky/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la ustanovka de Uznadze?

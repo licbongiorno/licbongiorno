@@ -837,6 +837,34 @@
   { t: "Estos ejercicios sirven para acercarse a la propia psique, no para diagnosticarla.", r: "b", e: "Y si una imagen te angustia, el laboratorio sugiere dejarla y volver a la respiración. Este trabajo, en la terapia junguiana, se acompaña con tiempo." },
   ]);
 
+  LAB.quiz("actividad-mitos", [
+  {"t": "Para Leóntiev, la actividad responde a un motivo.", "r": "b", "e": "Las acciones responden a metas y las operaciones a condiciones."},
+  {"t": "El significado y el sentido personal son lo mismo.", "r": "a", "e": "El significado es compartido; el sentido depende de los motivos de cada uno."},
+  {"t": "Elkonin propuso una actividad rectora para cada etapa del desarrollo.", "r": "b", "e": "Por ejemplo, el juego de roles en la edad preescolar."},
+  {"t": "Bozhóvich estudió la posición interna del niño.", "r": "b", "e": "Cómo vive el lugar que ocupa entre los demás."},
+  {"t": "Para Ilienkov, la mente está solo en el cerebro.", "r": "a", "e": "Se forma en la actividad social con objetos y personas."}
+  ]);
+  LAB.quiz("zona-desarrollo-mitos", [
+  {"t": "La zona de desarrollo próximo es lo que alguien puede hacer con ayuda pero todavía no solo.", "r": "b", "e": "Concepto de Vygotsky."},
+  {"t": "Para Elkonin, el juego de roles es una pérdida de tiempo escolar.", "r": "a", "e": "Es la actividad que más impulsa el desarrollo en preescolar."},
+  {"t": "Davydov propuso enseñar de lo abstracto a lo concreto.", "r": "b", "e": "Partir de la relación esencial que origina un concepto."},
+  {"t": "Zaporózhets defendió acelerar el desarrollo infantil.", "r": "a", "e": "Defendió amplificarlo, enriqueciendo cada etapa."},
+  {"t": "El sistema Elkonin-Davydov busca formar pensamiento teórico desde la primaria.", "r": "b", "e": "La enseñanza desarrolladora."}
+  ]);
+  LAB.quiz("movimiento-mitos", [
+  {"t": "Para Bernstein, practicar es repetir exactamente el mismo movimiento.", "r": "a", "e": "Es repetición sin repetición: resolver el problema cada vez."},
+  {"t": "Bernstein fue criticado en 1950 por apartarse de la ortodoxia pavloviana.", "r": "b", "e": "Perdió sus cargos."},
+  {"t": "Anojin describió el aceptor del resultado de la acción.", "r": "b", "e": "Un modelo anticipado de lo que debería ocurrir."},
+  {"t": "La aferentación inversa es una forma de retroalimentación.", "r": "b", "e": "La información que vuelve sobre el resultado."},
+  {"t": "Los errores motores no sirven para aprender.", "r": "a", "e": "El error entre lo esperado y lo obtenido permite corregir."}
+  ]);
+  LAB.quiz("vivencia-mitos", [
+  {"t": "Vygotsky usó la palabra perezhivanie para hablar de la vivencia.", "r": "b", "e": "Explica por qué un mismo hecho afecta distinto a cada persona."},
+  {"t": "Para Vasiliuk, la vivencia es una emoción pasajera.", "r": "a", "e": "Es un trabajo interno para reconstruir el sentido."},
+  {"t": "Vasiliuk distinguió estrés, frustración, conflicto y crisis.", "r": "b", "e": "Cuatro situaciones críticas."},
+  {"t": "Spielrein propuso que la destrucción puede ser parte del devenir.", "r": "b", "e": "En un artículo de 1912."},
+  {"t": "Spielrein fue solo una paciente de Jung.", "r": "a", "e": "Fue psicoanalista, autora y pionera del psicoanálisis infantil en Rusia."}
+  ]);
   LAB.quiz("finitud-mitos", [
   {"t": "Para Becker, gran parte de la cultura es una defensa contra el miedo a morir.", "r": "b", "e": "La negación de la muerte (1973)."},
   {"t": "Becker ganó el Premio Pulitzer en 1974.", "r": "b", "e": "Por La negación de la muerte."},
