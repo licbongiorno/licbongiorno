@@ -16,7 +16,7 @@ Un príncipe descubre que su madre, antes de que naciera, quiso deshacerse de é
 
 ## Quién fue
 
-Heisaku Kosawa nació en 1897 en Japón. Estudió medicina y, en 1932, viajó a Viena, donde se formó en psicoanálisis y le entregó a [Freud](/recursos/sigmund-freud/) su trabajo sobre el complejo de Ajase. De vuelta en Tokio, practicó el psicoanálisis y contribuyó a fundar la Sociedad Psicoanalítica de Japón. Murió en 1968. Keigo Okonogi (1930-2003), discípulo de su línea, desarrolló y difundió la idea en los años setenta y ochenta.
+Heisaku Kosawa nació en 1897 en Japón. Estudió medicina y, en 1932, viajó a Viena, donde se formó en psicoanálisis y le entregó a [Freud](/recursos/sigmund-freud/) su trabajo sobre el complejo de Ajase. De vuelta en Tokio, practicó el psicoanálisis y contribuyó a fundar la Sociedad Psicoanalítica de Japón. Murió en 1968. [Keigo Okonogi](/recursos/keigo-okonogi/) (1930-2003), discípulo de su línea, desarrolló y difundió la idea en los años setenta y ochenta.
 
 ## Sus aportes
 

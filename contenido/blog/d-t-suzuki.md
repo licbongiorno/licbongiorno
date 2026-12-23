@@ -67,6 +67,8 @@ El satori es una experiencia descrita por la tradición, y no se puede comprobar
 
 Los paralelos entre el zen y el psicoanálisis, como hacer consciente lo inconsciente, son analogías sugerentes y no equivalencias. El zen no es una psicoterapia, y su práctica intensiva no es adecuada para cualquier persona en cualquier momento, sobre todo en una crisis. Además, como se dijo, la imagen del zen que Suzuki difundió fue criticada por idealizada. Conviene leerlo como un puente cultural valioso y no como el zen mismo.
 
+Sobre su amigo filósofo, leé [Kitarō Nishida](/recursos/kitaro-nishida/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es un koan?

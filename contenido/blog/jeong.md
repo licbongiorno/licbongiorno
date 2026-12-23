@@ -82,6 +82,8 @@ Lo que no tiene respaldo es la idea, muy repetida en notas de divulgación, de q
 
 Si sentís que un lazo te ata a una relación en la que hay maltrato, o que no podés irte aunque quieras, conviene consultar. Y si aparecen pensamientos de hacerte daño, mirá [ayuda urgente](/ayuda-urgente/) o llamá al Centro de Asistencia al Suicida, 135 (CABA y GBA) o 0800-345-1435 (todo el país).
 
+Sobre los psicólogos que lo estudiaron, leé [Uichol Kim y Sang-Chin Choi](/recursos/uichol-kim-y-sang-chin-choi/).
+
 ## Preguntas frecuentes
 
 ### ¿Jeong significa amor?

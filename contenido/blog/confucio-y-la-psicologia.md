@@ -89,6 +89,8 @@ El confucianismo no se evaluó como tratamiento y no hay que presentarlo así. L
 
 Si en tu familia el deber pesa más que el cariño, o sentís culpa constante por no estar a la altura, conversarlo con un profesional puede ayudarte a distinguir qué querés sostener y qué no. Si la angustia te desborda o aparecen pensamientos de hacerte daño, mirá [ayuda urgente](/ayuda-urgente/) o llamá al Centro de Asistencia al Suicida, 135 (CABA y GBA) o 0800-345-1435 (todo el país).
 
+Sobre la piedad filial en la psicología actual, leé [David Y. F. Ho](/recursos/david-y-f-ho/).
+
 ## Preguntas frecuentes
 
 ### ¿El confucianismo es una religión o una psicología?

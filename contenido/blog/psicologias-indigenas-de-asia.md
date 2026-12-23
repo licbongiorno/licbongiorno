@@ -34,6 +34,13 @@ Una psicóloga filipina aplica un test estadounidense y los resultados no tienen
 
 [Virgilio Enriquez](/recursos/virgilio-enriquez/) fundó la Sikolohiyang Pilipino, centrada en el *kapwa*. [Durganand Sinha](/recursos/durganand-sinha/) pensó la indigenización en India, y [Ashis Nandy](/recursos/ashis-nandy/), la psicología del colonialismo.
 
+## Más voces
+
+- **Japón:** [Kitarō Nishida](/recursos/kitaro-nishida/) pensó la experiencia pura, [Chie Nakane](/recursos/chie-nakane/) describió la sociedad vertical y [Keigo Okonogi](/recursos/keigo-okonogi/), la era de la moratoria.
+- **Corea:** [Uichol Kim y Sang-Chin Choi](/recursos/uichol-kim-y-sang-chin-choi/) estudiaron el cheong y el «nosotros» coreano.
+- **Hong Kong:** [David Y. F. Ho](/recursos/david-y-f-ho/) analizó la cara y la piedad filial.
+- **India:** [Jai B. P. Sinha](/recursos/jai-b-p-sinha/) propuso el líder que nutre y exige, y [Anand Paranjpe](/recursos/anand-paranjpe/) comparó el yo en Occidente y en el pensamiento indio.
+
 ## Un resumen
 
 | Región | Autores | Idea central |

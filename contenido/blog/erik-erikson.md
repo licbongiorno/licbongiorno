@@ -62,6 +62,8 @@ En la clínica con adolescentes y adultos jóvenes, la pregunta por la identidad
 
 Las etapas de Erikson salieron de la observación clínica y de la cultura de Estados Unidos de mediados del siglo XX. No son pasos que se superan de una vez y para siempre ni siguen el mismo orden en todos: hay personas que revisan su identidad a los cuarenta o que transitan la intimidad antes de resolver la identidad. Tampoco hay edades exactas. Es un mapa orientador, no un baremo para evaluar si alguien «va bien». Comparalo con las etapas de [Jean Piaget](/recursos/jean-piaget/), que describen otro aspecto del desarrollo, el cognitivo.
 
+Sobre la moratoria en Japón, leé [Keigo Okonogi](/recursos/keigo-okonogi/), y sobre la identidad en India, [Anand Paranjpe](/recursos/anand-paranjpe/).
+
 ## Preguntas frecuentes
 
 ### ¿Cuáles son las etapas de Erikson?

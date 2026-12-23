@@ -72,6 +72,8 @@ Las tesis del Vedanta son filosóficas y religiosas: no se contrastan con un exp
 
 Esta lectura no reemplaza una evaluación profesional. Si el malestar es intenso o te sentís desconectado de vos o del mundo, consultá con un profesional. Si hay riesgo para vos o para otros, mirá [ayuda urgente](/ayuda-urgente/) o llamá al Centro de Asistencia al Suicida: 135 (CABA y GBA) o 0800-345-1435 (todo el país).
 
+Sobre el yo testigo en la psicología actual, leé [Anand Paranjpe](/recursos/anand-paranjpe/).
+
 ## Para seguir
 
 Los términos están en el [glosario de psicología india](/glosario-de-psicologia-india/). Para el método que acompañó a esta filosofía, mirá [el yoga como psicología](/recursos/yoga-como-psicologia/) y [Patañjali](/recursos/patanjali/); para una figura moderna de la misma región, [Sri Aurobindo](/recursos/sri-aurobindo/). Y para el panorama de las psicologías espirituales, el [mapa](/recursos/mapa-de-las-psicologias-espirituales/).

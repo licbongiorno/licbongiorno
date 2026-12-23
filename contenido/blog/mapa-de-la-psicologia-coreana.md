@@ -75,6 +75,8 @@ Una advertencia de método: buena parte de lo que circula en español sobre esta
 
 Ninguna de estas ideas reemplaza una evaluación profesional cuando hay un sufrimiento intenso. Si sentís desesperanza o pensamientos de hacerte daño, mirá [ayuda urgente](/ayuda-urgente/) o llamá al Centro de Asistencia al Suicida, 135 (CABA y GBA) o 0800-345-1435 (todo el país).
 
+Sobre la psicología indígena coreana, leé [Uichol Kim y Sang-Chin Choi](/recursos/uichol-kim-y-sang-chin-choi/).
+
 ## Preguntas frecuentes
 
 ### ¿Existe una «psicología coreana»?

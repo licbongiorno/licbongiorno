@@ -65,6 +65,8 @@ El modelo de «demandas y recursos laborales» (Demerouti, Bakker y colaboradore
 
 Si el trabajo te deja sin energía de manera sostenida, aparece insomnio, ansiedad o tristeza que no cede, cada domingo te cae una angustia fuerte, o sufrís maltrato o acoso, conviene consultar a un psicólogo. Un buen proceso no se limita a «aguantar mejor»: puede ayudar a pensar qué cambiar, qué límites poner y cuándo pedir apoyo legal o sindical. No reemplaza una evaluación médica si hay síntomas físicos.
 
+Sobre el liderazgo en la cultura india, leé [Jai B. P. Sinha](/recursos/jai-b-p-sinha/).
+
 ## Preguntas frecuentes
 
 ### ¿Todo malestar laboral es burnout?
