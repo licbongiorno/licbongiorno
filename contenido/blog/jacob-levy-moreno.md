@@ -54,6 +54,8 @@ Sobre la eficacia: un metaanálisis de Kipper y Ritchie (2003) sobre técnicas p
 
 Dramatizar una escena dolorosa frente a un grupo puede movilizar mucho. Importan la formación del director, el ritmo, el cierre y la posibilidad de parar en cualquier momento. En casos de trauma reciente o de violencia, conviene hacerlo con acompañamiento específico.
 
+Sobre sus continuadores, de Zerka Moreno a Boal, leé [el psicodrama y el teatro terapéutico después de Moreno](/recursos/psicodrama-y-teatro-terapeutico/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la sociometría?

@@ -33,6 +33,8 @@ En un grupo, una persona cuenta una discusión con su madre. Los demás improvis
 
 - **Poco sistematizada en investigación.** La multiplicación dramática es una técnica clínica más que un modelo con estudios controlados.
 
+Sobre su colega en la multiplicación dramática, leé [Eduardo Pavlovsky](/recursos/eduardo-pavlovsky/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la multiplicación dramática?

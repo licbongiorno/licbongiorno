@@ -71,6 +71,8 @@ Se le han hecho críticas razonables: que su lenguaje sobre «opresores» y «op
 
 Si te reconocés en esa voz interior que te descalifica con palabras ajenas, eso se puede trabajar, y no tenés que hacerlo solo. Si sentís desesperanza o pensamientos de hacerte daño, mirá [ayuda urgente](/ayuda-urgente/) o llamá al Centro de Asistencia al Suicida, 135 (CABA y GBA) o 0800-345-1435 (todo el país).
 
+Sobre el teatro que nació de su pedagogía, leé [Augusto Boal](/recursos/augusto-boal/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la educación bancaria?

@@ -53,6 +53,8 @@ En síntesis: hay evidencia favorable, pero con límites metodológicos que pide
 
 Revivir una escena dolorosa frente a un grupo puede movilizar mucho. Un buen director cuida el ritmo, no empuja al protagonista más allá de lo que quiere mostrar y cierra la escena con contención. Si trabajás con situaciones de violencia o de trauma, preguntá por la formación de quien dirige y asegurate de que tengas un cierre y un acompañamiento posterior. Podés pedir parar en cualquier momento.
 
+Para las escuelas que surgieron después de Moreno, leé [el psicodrama y el teatro terapéutico después de Moreno](/recursos/psicodrama-y-teatro-terapeutico/).
+
 ## Para seguir
 
 Para ubicar el psicodrama entre otras propuestas que trabajan con el cuerpo y la acción, podés recorrer [el mapa de las psicoterapias corporales](/recursos/mapa-de-las-psicoterapias-corporales/). Para probar una versión en pequeño, está el [laboratorio de psicodrama](/laboratorio-de-psicodrama/), y también el [laboratorio de terapias corporales](/laboratorio-de-terapias-corporales/).

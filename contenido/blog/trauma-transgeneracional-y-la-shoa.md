@@ -66,6 +66,8 @@ Si en tu familia hay una historia de persecución, guerra o exilio y sentís que
 
 Sobre un estudio de los sobrevivientes de Auschwitz, leé [Antoni Kępiński](/recursos/antoni-kepinski/).
 
+Sobre el genosociograma y el síndrome de aniversario, leé [Anne Ancelin Schützenberger](/recursos/anne-ancelin-schutzenberger/).
+
 ## Para seguir
 
 Este texto es parte de la serie sobre psicología judía: mirá el [mapa de la psicología judía](/recursos/mapa-de-la-psicologia-judia/) y el [glosario de psicología judía](/glosario-de-psicologia-judia/). Para la mirada de un sobreviviente sobre el sentido, [Viktor Frankl](/recursos/viktor-frankl/). Para otros contextos donde la violencia colectiva marca la salud mental, [Ignacio Martín-Baró](/recursos/ignacio-martin-baro/).

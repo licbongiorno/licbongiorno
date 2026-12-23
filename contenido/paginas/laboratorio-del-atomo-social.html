@@ -1,0 +1,160 @@
+<!--{
+  "ruta": "/laboratorio-del-atomo-social/",
+  "titulo": "Laboratorio del átomo social: Moreno y Schützenberger",
+  "descripcion": "Ejercicios de psicodrama: tu átomo social, elecciones y rechazos, los clusters de roles y un genosociograma con cuidado.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Átomo social",
+      "/laboratorio-del-atomo-social/"
+    ]
+  ],
+  "antetitulo": "Psicodrama",
+  "h1": "Laboratorio <em>del átomo social</em>",
+  "bajada": "¿Quiénes son las personas que importan en tu vida? Estos ejercicios toman la sociometría de Moreno, los clusters de Dalmiro Bustos y el genosociograma de Schützenberger.",
+  "respuesta": "El laboratorio del átomo social propone ejercicios inspirados en la sociometría de Jacob Levy Moreno, los clusters de Dalmiro Bustos y el genosociograma de Anne Ancelin Schützenberger: dibujar tu átomo social, pensar tus elecciones en un grupo, revisar tus roles de cuidado, autonomía y pares, y explorar tu historia familiar con cuidado. Son herramientas de reflexión y no reemplazan una consulta.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio del átomo social",
+  "articulos": [
+    "psicodrama-y-teatro-terapeutico",
+    "sociometria-y-el-atomo-social",
+    "dalmiro-bustos",
+    "anne-ancelin-schutzenberger"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> El psicodrama se hace en grupo y con un director formado. Estos ejercicios son versiones escritas, para hacer en soledad, de algunas de sus ideas. No reemplazan una sesión ni una consulta.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Moreno llamó átomo social a las personas significativas para alguien y creó la sociometría para estudiar las elecciones en un grupo. Dalmiro Bustos agrupó los roles en tres racimos. Anne Ancelin Schützenberger propuso el genosociograma, un árbol familiar con hechos y vínculos.</p>
+        <p>Para el marco general, leé <a href="/recursos/psicodrama-y-teatro-terapeutico/">el psicodrama y el teatro terapéutico después de Moreno</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con el cuerpo.</strong> Si podés, ponete de pie y probá los gestos.</li>
+        <li><strong>Sin actuar bien.</strong> No se trata de actuar, sino de explorar.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#atomo">Tu átomo social</a>
+      <a href="#elecciones">Elecciones en un grupo</a>
+      <a href="#clusters">Tus clusters de roles</a>
+      <a href="#geno">Un genosociograma con cuidado</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="atomo" aria-labelledby="t-atomo">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-atomo">Tu átomo social</h2>
+      <p class="lab-estacion__bajada">Dibujá en un papel un círculo con tu nombre en el centro y ubicá a las personas importantes, más cerca o más lejos. Incluí a quienes ya no están.</p>
+      <form class="lab-tarjeta" data-lab-form="mi-atomo" data-lab-form-titulo="Mi átomo social" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="at-cerca">Personas cerca del centro</label><textarea class="lab-texto" id="at-cerca" rows="2"></textarea></div>
+          <div><label for="at-lejos">Personas lejos, pero importantes</label><textarea class="lab-texto" id="at-lejos" rows="2"></textarea></div>
+          <div><label for="at-ausentes">Personas que ya no están y siguen en mi átomo</label><textarea class="lab-texto" id="at-ausentes" rows="1"></textarea></div>
+          <div><label for="at-nota">Lo que noto al mirarlo</label><textarea class="lab-texto" id="at-nota" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/sociometria-y-el-atomo-social/">la sociometría</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="elecciones" aria-labelledby="t-elecciones">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-elecciones">Elecciones en un grupo</h2>
+      <p class="lab-estacion__bajada">Moreno preguntaba a quién elegirías para una tarea concreta. Pensá en un grupo al que pertenecés.</p>
+      <form class="lab-tarjeta" data-lab-form="elecciones" data-lab-form-titulo="Elecciones" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="el-grupo">El grupo</label><textarea class="lab-texto" id="el-grupo" rows="1"></textarea></div>
+          <div><label for="el-elijo">A quién elegiría y para qué</label><textarea class="lab-texto" id="el-elijo" rows="1"></textarea></div>
+          <div><label for="el-eligen">Quién creo que me elige a mí</label><textarea class="lab-texto" id="el-eligen" rows="1"></textarea></div>
+          <div><label for="el-aislado">¿Hay alguien que nadie elige? ¿Qué podría hacer?</label><textarea class="lab-texto" id="el-aislado" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">La sociometría pide cuidado: no se trata de exponer rechazos.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="clusters" aria-labelledby="t-clusters">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-clusters">Tus clusters de roles</h2>
+      <p class="lab-estacion__bajada">Bustos propuso tres racimos de roles que se aprenden en la familia. ¿Cuál te resulta más fácil y cuál más difícil?</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Tres clusters">
+          <label class="opcion"><input type="radio" name="as-clusters" value="materno" checked><span>Cluster materno</span></label>
+          <label class="opcion"><input type="radio" name="as-clusters" value="paterno"><span>Cluster paterno</span></label>
+          <label class="opcion"><input type="radio" name="as-clusters" value="fraterno"><span>Cluster fraterno</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="materno"><p>Recibir cuidado, depender, dejarse sostener.</p></div>
+        <div class="lab-panel" data-lab-panel="paterno"><p>Autonomía, límites, decidir.</p></div>
+        <div class="lab-panel" data-lab-panel="fraterno"><p>Compartir y competir con pares.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="mis-clusters" data-lab-form-titulo="Mis clusters" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="mc-facil">El que me resulta más fácil</label><textarea class="lab-texto" id="mc-facil" rows="1"></textarea></div>
+          <div><label for="mc-dificil">El que me cuesta</label><textarea class="lab-texto" id="mc-dificil" rows="1"></textarea></div>
+          <div><label for="mc-escena">Una escena donde se nota</label><textarea class="lab-texto" id="mc-escena" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/dalmiro-bustos/">Dalmiro Bustos</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="geno" aria-labelledby="t-geno">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-geno">Un genosociograma con cuidado</h2>
+      <p class="lab-estacion__bajada">Schützenberger propuso un árbol familiar con hechos, vínculos y fechas. Sus ideas tienen poco respaldo empírico, pero el ejercicio puede ayudar a conversar la historia familiar.</p>
+      <form class="lab-tarjeta" data-lab-form="genosociograma" data-lab-form-titulo="Genosociograma" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="gs-generaciones">Tres generaciones: nombres y hechos importantes</label><textarea class="lab-texto" id="gs-generaciones" rows="3"></textarea></div>
+          <div><label for="gs-patron">¿Veo algo que se repite?</label><textarea class="lab-texto" id="gs-patron" rows="2"></textarea></div>
+          <div><label for="gs-distinto">¿Qué quiero hacer distinto en mi generación?</label><textarea class="lab-texto" id="gs-distinto" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Un patrón no es un destino. Más en <a href="/recursos/anne-ancelin-schutzenberger/">Anne Ancelin Schützenberger</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="atomo-social-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Las escenas pueden despertar emociones fuertes. Si un recuerdo te desborda, pará, respirá y volvé al presente. Si estás en riesgo, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre psicodrama: el <a href="/laboratorio-del-teatro-del-oprimido/">laboratorio del teatro del oprimido</a>, el <a href="/laboratorio-de-la-escena-y-el-rol/">laboratorio de la escena y el rol</a>. Para las técnicas básicas, mirá el <a href="/laboratorio-de-psicodrama/">laboratorio de psicodrama</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Moreno, J. L. (1934). <em>Who Shall Survive?</em></li>
+        <li>Schützenberger, A. A. (1988). <em>¡Ay, mis ancestros!</em></li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

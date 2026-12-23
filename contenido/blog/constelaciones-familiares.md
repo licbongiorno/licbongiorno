@@ -50,6 +50,8 @@ La señal de alarma más clara: que se te sugiera que, siendo víctima de abuso 
 
 Si después de un encuentro sentís angustia que no cede o pensamientos de hacerte daño, buscá ayuda en [ayuda urgente](/ayuda-urgente/), llamá al 911 o al Centro de Asistencia al Suicida: 135 (CABA y GBA) o 0800-345-1435 (todo el país).
 
+Sobre otro enfoque de la historia familiar, también con poco respaldo empírico, leé [Anne Ancelin Schützenberger](/recursos/anne-ancelin-schutzenberger/).
+
 ## Para seguir
 
 Si te interesa ubicar este método entre otras propuestas, podés recorrer [el mapa de las psicologías espirituales](/recursos/mapa-de-las-psicologias-espirituales/), donde también aparecen la terapia con psicodélicos, la respiración holotrópica y la contemplación cristiana. Y si preferís explorar por tu cuenta, está el [laboratorio de espiritualidad y psique](/laboratorio-de-espiritualidad-y-psique/).

@@ -1,0 +1,151 @@
+<!--{
+  "ruta": "/laboratorio-de-la-escena-y-el-rol/",
+  "titulo": "Laboratorio de la escena y el rol: Zerka Moreno y Pavlovsky",
+  "descripcion": "Ejercicios de psicodrama: la realidad suplementaria, el objeto intermediario, multiplicar una escena y ensayar un rol nuevo.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Escena y rol",
+      "/laboratorio-de-la-escena-y-el-rol/"
+    ]
+  ],
+  "antetitulo": "Psicodrama",
+  "h1": "Laboratorio de <em>la escena y el rol</em>",
+  "bajada": "¿Qué escena nunca ocurrió y te gustaría vivir? Estos ejercicios toman a Zerka Moreno, Rojas-Bermúdez, Pavlovsky, el teatro playback y Adam Blatner.",
+  "respuesta": "El laboratorio de la escena y el rol propone ejercicios inspirados en Zerka Moreno, Jaime Rojas-Bermúdez, Eduardo Pavlovsky, el teatro playback y Adam Blatner: escribir una escena de realidad suplementaria, hablar a través de un objeto, multiplicar una escena con distintas miradas y ensayar un rol nuevo antes de una situación difícil. Son herramientas de reflexión y no reemplazan una consulta.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de la escena y el rol",
+  "articulos": [
+    "psicodrama-y-teatro-terapeutico",
+    "zerka-moreno",
+    "jaime-rojas-bermudez",
+    "eduardo-pavlovsky"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> El psicodrama se hace en grupo y con un director formado. Estos ejercicios son versiones escritas, para hacer en soledad, de algunas de sus ideas. No reemplazan una sesión ni una consulta.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Zerka Moreno llamó realidad suplementaria a representar lo que nunca ocurrió. Jaime Rojas-Bermúdez usó títeres como objetos intermediarios. Eduardo Pavlovsky y Hernán Kesselman crearon la multiplicación dramática. Adam Blatner llevó el juego de roles a la vida cotidiana.</p>
+        <p>Para el marco general, leé <a href="/recursos/psicodrama-y-teatro-terapeutico/">el psicodrama y el teatro terapéutico después de Moreno</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con el cuerpo.</strong> Si podés, ponete de pie y probá los gestos.</li>
+        <li><strong>Sin actuar bien.</strong> No se trata de actuar, sino de explorar.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#suplementaria">Realidad suplementaria</a>
+      <a href="#objeto">Hablar a través de un objeto</a>
+      <a href="#multiplicar">Multiplicar una escena</a>
+      <a href="#ensayo">Ensayar un rol nuevo</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="suplementaria" aria-labelledby="t-suplementaria">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-suplementaria">Realidad suplementaria</h2>
+      <p class="lab-estacion__bajada">Escribí una escena que nunca ocurrió y que necesitás: una despedida, un pedido de perdón, una conversación pendiente.</p>
+      <form class="lab-tarjeta" data-lab-form="realidad-suplementaria" data-lab-form-titulo="Realidad suplementaria" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="rs-quien">Con quién</label><textarea class="lab-texto" id="rs-quien" rows="1"></textarea></div>
+          <div><label for="rs-digo">Lo que le digo</label><textarea class="lab-texto" id="rs-digo" rows="3"></textarea></div>
+          <div><label for="rs-responde">Lo que me gustaría que me respondiera</label><textarea class="lab-texto" id="rs-responde" rows="2"></textarea></div>
+          <div><label for="rs-siento">Cómo me siento al escribirlo</label><textarea class="lab-texto" id="rs-siento" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/zerka-moreno/">Zerka Moreno</a>. Si se trata de un duelo, leé <a href="/recursos/el-duelo-y-sus-tiempos/">el duelo y sus tiempos</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="objeto" aria-labelledby="t-objeto">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-objeto">Hablar a través de un objeto</h2>
+      <p class="lab-estacion__bajada">Elegí un objeto de tu casa (una taza, un muñeco, una planta) y dejá que «hable» de algo difícil.</p>
+      <form class="lab-tarjeta" data-lab-form="objeto-intermediario" data-lab-form-titulo="Objeto intermediario" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="oi-objeto">El objeto</label><textarea class="lab-texto" id="oi-objeto" rows="1"></textarea></div>
+          <div><label for="oi-dice">Lo que dice</label><textarea class="lab-texto" id="oi-dice" rows="3"></textarea></div>
+          <div><label for="oi-facil">¿Fue más fácil decirlo así?</label><textarea class="lab-texto" id="oi-facil" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/jaime-rojas-bermudez/">Jaime Rojas-Bermúdez</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="multiplicar" aria-labelledby="t-multiplicar">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-multiplicar">Multiplicar una escena</h2>
+      <p class="lab-estacion__bajada">En la multiplicación dramática, cada persona del grupo representa la misma escena a su manera. Imaginá cómo la verían otros.</p>
+      <form class="lab-tarjeta" data-lab-form="multiplicar" data-lab-form-titulo="Multiplicar" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="mu-escena">Una escena breve de mi vida</label><textarea class="lab-texto" id="mu-escena" rows="2"></textarea></div>
+          <div><label for="mu-amigo">Cómo la contaría un amigo</label><textarea class="lab-texto" id="mu-amigo" rows="2"></textarea></div>
+          <div><label for="mu-otro">Cómo la contaría alguien que me quiere mucho</label><textarea class="lab-texto" id="mu-otro" rows="2"></textarea></div>
+          <div><label for="mu-nuevo">¿Qué sentido nuevo aparece?</label><textarea class="lab-texto" id="mu-nuevo" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/eduardo-pavlovsky/">Eduardo Pavlovsky</a> y <a href="/recursos/teatro-playback/">el teatro playback</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="ensayo" aria-labelledby="t-ensayo">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-ensayo">Ensayar un rol nuevo</h2>
+      <p class="lab-estacion__bajada">Blatner propuso usar el juego de roles para prepararse. Elegí una situación próxima y ensayá.</p>
+      <form class="lab-tarjeta" data-lab-form="ensayo" data-lab-form-titulo="Ensayo" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="en-situacion">La situación (una entrevista, un pedido, una conversación difícil)</label><textarea class="lab-texto" id="en-situacion" rows="1"></textarea></div>
+          <div><label for="en-rol">Cómo me gustaría estar en ese rol</label><textarea class="lab-texto" id="en-rol" rows="2"></textarea></div>
+          <div><label for="en-frase">La primera frase que diría</label><textarea class="lab-texto" id="en-frase" rows="1"></textarea></div>
+          <div><label for="en-inversion">Si invierto los roles: ¿qué escucharía la otra persona?</label><textarea class="lab-texto" id="en-inversion" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/adam-blatner/">Adam Blatner</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="escena-rol-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Las escenas pueden despertar emociones fuertes. Si un recuerdo te desborda, pará, respirá y volvé al presente. Si estás en riesgo, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre psicodrama: el <a href="/laboratorio-del-atomo-social/">laboratorio del átomo social</a>, el <a href="/laboratorio-del-teatro-del-oprimido/">laboratorio del teatro del oprimido</a>. Para las técnicas básicas, mirá el <a href="/laboratorio-de-psicodrama/">laboratorio de psicodrama</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Moreno, Z. T. (2006). <em>The Quintessential Zerka</em>.</li>
+        <li>Blatner, A. (1973). <em>Acting-In</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

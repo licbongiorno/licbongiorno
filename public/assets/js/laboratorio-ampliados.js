@@ -837,6 +837,27 @@
   { t: "Estos ejercicios sirven para acercarse a la propia psique, no para diagnosticarla.", r: "b", e: "Y si una imagen te angustia, el laboratorio sugiere dejarla y volver a la respiración. Este trabajo, en la terapia junguiana, se acompaña con tiempo." },
   ]);
 
+  LAB.quiz("atomo-social-mitos", [
+  {"t": "Moreno llamó átomo social a las personas significativas para alguien.", "r": "b", "e": "Cercanas o lejanas, vivas o no."},
+  {"t": "El sociograma es un dibujo de las elecciones y rechazos de un grupo.", "r": "b", "e": "Lo presentó en Who Shall Survive? (1934)."},
+  {"t": "Bustos propuso tres clusters de roles: materno, paterno y fraterno.", "r": "b", "e": "Que se aprenden en la familia."},
+  {"t": "El síndrome de aniversario tiene un fuerte respaldo empírico.", "r": "a", "e": "Las coincidencias pueden deberse al azar o a la búsqueda selectiva."},
+  {"t": "Un patrón familiar determina el destino de cada persona.", "r": "a", "e": "Un patrón no es un destino."}
+  ]);
+  LAB.quiz("teatro-oprimido-mitos", [
+  {"t": "Boal creó el teatro del oprimido.", "r": "b", "e": "Influido por Paulo Freire."},
+  {"t": "En el teatro foro, el público solo mira.", "r": "a", "e": "Los espectadores interrumpen y prueban otras salidas."},
+  {"t": "El policía en la cabeza son prohibiciones que interiorizamos.", "r": "b", "e": "Una técnica de El arco iris del deseo."},
+  {"t": "Boal fue encarcelado por la dictadura brasileña.", "r": "b", "e": "En 1971, y luego vivió en el exilio."},
+  {"t": "El teatro del oprimido es una forma de psicoterapia individual.", "r": "a", "e": "Es teatro, con objetivos sociales y políticos."}
+  ]);
+  LAB.quiz("escena-rol-mitos", [
+  {"t": "La realidad suplementaria representa escenas que nunca ocurrieron.", "r": "b", "e": "Una despedida que no hubo, por ejemplo."},
+  {"t": "Rojas-Bermúdez introdujo el psicodrama en la Argentina.", "r": "b", "e": "A comienzos de los años sesenta."},
+  {"t": "Un objeto intermediario es un objeto que permite comunicarse sin contacto directo amenazante.", "r": "b", "e": "Como un títere."},
+  {"t": "Para hacer psicodrama hay que saber actuar.", "r": "a", "e": "No se trata de actuar bien, sino de explorar."},
+  {"t": "El teatro playback representa historias inventadas por los actores.", "r": "a", "e": "Representa historias reales del público."}
+  ]);
   LAB.quiz("voz-propia-mitos", [
   {"t": "Gilligan propuso la ética del cuidado frente a la ética de la justicia de Kohlberg.", "r": "b", "e": "En In a Different Voice (1982)."},
   {"t": "Los metaanálisis mostraron enormes diferencias de género en el razonamiento moral.", "r": "a", "e": "Las diferencias encontradas fueron pequeñas."},

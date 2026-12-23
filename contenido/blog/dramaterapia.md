@@ -63,6 +63,8 @@ Todos hacemos algo parecido: ensayamos en la cabeza una conversación difícil, 
 
 Puede ser una vía interesante si te cuesta poner en palabras lo que sentís, si trabajás con niños que se expresan mejor jugando, o si buscás un espacio grupal. Consultá a profesionales con formación en dramaterapia o psicodrama y salud mental. No reemplaza la atención médica ni psiquiátrica cuando hacen falta. Si tenés pensamientos de hacerte daño, pedí ayuda ahora: llamá al 911 o al 135 (CABA y GBA, o 0800-345-1435 en todo el país). Más teléfonos en [ayuda urgente](/ayuda-urgente/).
 
+Para otras formas de teatro terapéutico, leé [el psicodrama y el teatro terapéutico después de Moreno](/recursos/psicodrama-y-teatro-terapeutico/).
+
 ## Preguntas frecuentes
 
 ### ¿Hay que saber actuar para hacer dramaterapia?
