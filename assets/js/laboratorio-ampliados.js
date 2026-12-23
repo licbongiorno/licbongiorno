@@ -837,6 +837,27 @@
   { t: "Estos ejercicios sirven para acercarse a la propia psique, no para diagnosticarla.", r: "b", e: "Y si una imagen te angustia, el laboratorio sugiere dejarla y volver a la respiración. Este trabajo, en la terapia junguiana, se acompaña con tiempo." },
   ]);
 
+  LAB.quiz("memoria-maleable-mitos", [
+  {"t": "La memoria funciona como una grabación fiel.", "r": "a", "e": "Se reconstruye cada vez que recordamos."},
+  {"t": "La forma de hacer una pregunta puede cambiar lo que recuerda un testigo.", "r": "b", "e": "Loftus y Palmer, 1974."},
+  {"t": "Que la memoria sea maleable significa que las víctimas de abuso no recuerdan bien.", "r": "a", "e": "La mayoría de las personas recuerda lo que vivió."},
+  {"t": "Las preguntas repetidas y sugestivas pueden llevar a niños a relatar hechos falsos.", "r": "b", "e": "Estudio Sam Stone."},
+  {"t": "Münsterberg publicó On the Witness Stand en 1908.", "r": "b", "e": "Fue un pionero de la psicología forense."}
+  ]);
+  LAB.quiz("interrogatorio-mitos", [
+  {"t": "Nadie confiesa un delito que no cometió.", "r": "a", "e": "Muchas condenas erróneas incluyeron confesiones falsas."},
+  {"t": "La seguridad de un testigo en el juicio garantiza que tenga razón.", "r": "a", "e": "La seguridad puede crecer sin que crezca la exactitud."},
+  {"t": "En una rueda a doble ciego, quien la conduce no sabe quién es el sospechoso.", "r": "b", "e": "Así no influye sin querer."},
+  {"t": "Evitar la mirada es una señal confiable de mentira.", "r": "a", "e": "Se relaciona poco con mentir."},
+  {"t": "El polígrafo mide la activación fisiológica, no la mentira.", "r": "b", "e": "Y tiene problemas de validez."}
+  ]);
+  LAB.quiz("riesgo-cambio-mitos", [
+  {"t": "La PCL-R de Hare es un diagnóstico oficial del DSM.", "r": "a", "e": "El DSM habla de trastorno antisocial de la personalidad."},
+  {"t": "Lombroso demostró que los criminales se reconocen por la cara.", "r": "a", "e": "Su teoría fue refutada."},
+  {"t": "Los programas adecuados pueden reducir la reincidencia.", "r": "b", "e": "Según los metaanálisis del modelo RNR."},
+  {"t": "Para Andrews y Bonta, conviene dar más intervención a quien tiene más riesgo.", "r": "b", "e": "Es el principio de riesgo."},
+  {"t": "Pensar en la reinserción implica restar importancia al daño de las víctimas.", "r": "a", "e": "Son cosas distintas."}
+  ]);
   LAB.quiz("relacion-terapeutica-mitos", [
   {"t": "La FAP usa la relación terapéutica como lugar de cambio.", "r": "b", "e": "Kohlenberg y Tsai, 1991."},
   {"t": "Para la terapia de esquemas, los esquemas se forman cuando necesidades de la infancia no fueron cubiertas.", "r": "b", "e": "Según Jeffrey Young."},

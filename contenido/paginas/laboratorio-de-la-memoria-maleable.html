@@ -1,0 +1,158 @@
+<!--{
+  "ruta": "/laboratorio-de-la-memoria-maleable/",
+  "titulo": "Laboratorio de la memoria maleable: Loftus y Münsterberg",
+  "descripcion": "Ejercicios de psicología forense: un recuerdo compartido, la palabra que cambia todo, recuerdos de fotos y cómo preguntar a un chico.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Memoria maleable",
+      "/laboratorio-de-la-memoria-maleable/"
+    ]
+  ],
+  "antetitulo": "Psicología forense",
+  "h1": "Laboratorio de <em>la memoria maleable</em>",
+  "bajada": "¿Tus recuerdos son una grabación? Estos ejercicios toman a Elizabeth Loftus, Hugo Münsterberg y Ceci y Bruck.",
+  "respuesta": "El laboratorio de la memoria maleable propone ejercicios inspirados en Elizabeth Loftus, Hugo Münsterberg y Stephen Ceci y Maggie Bruck: comparar un recuerdo compartido, notar cómo una palabra cambia una respuesta, distinguir recuerdos de fotos y relatos, y practicar preguntas abiertas. Son herramientas de reflexión y no sirven para evaluar testimonios reales.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de la memoria maleable",
+  "articulos": [
+    "autores-de-la-psicologia-forense",
+    "elizabeth-loftus",
+    "hugo-munsterberg",
+    "ceci-y-bruck-el-testimonio-infantil"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios usan hallazgos de la psicología forense para pensar la memoria, las preguntas y los juicios cotidianos. No sirven para evaluar a una persona real, investigar un delito ni reemplazan a un profesional o a la justicia.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Hugo Münsterberg advirtió en 1908 que los testigos se equivocan. Elizabeth Loftus mostró que la memoria se reconstruye y puede modificarse con información posterior. Stephen Ceci y Maggie Bruck mostraron cómo las preguntas sugestivas afectan los relatos de los niños.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-forense/">los autores de la psicología forense</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con curiosidad.</strong> Mirá cómo funciona tu memoria.</li>
+        <li><strong>Con humildad.</strong> Todos nos equivocamos al juzgar.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#compartido">Un recuerdo compartido</a>
+      <a href="#palabra">La palabra que cambia todo</a>
+      <a href="#fotos">¿Recuerdo o relato?</a>
+      <a href="#preguntar">Preguntar sin sugerir</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="compartido" aria-labelledby="t-compartido">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-compartido">Un recuerdo compartido</h2>
+      <p class="lab-estacion__bajada">Elegí algo que viviste con otra persona hace años y compará versiones.</p>
+      <form class="lab-tarjeta" data-lab-form="recuerdo-compartido" data-lab-form-titulo="Recuerdo compartido" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="rc-hecho">El hecho</label><textarea class="lab-texto" id="rc-hecho" rows="1"></textarea></div>
+          <div><label for="rc-mio">Cómo lo recuerdo yo</label><textarea class="lab-texto" id="rc-mio" rows="2"></textarea></div>
+          <div><label for="rc-otro">Cómo lo recuerda la otra persona</label><textarea class="lab-texto" id="rc-otro" rows="2"></textarea></div>
+          <div><label for="rc-diferencias">Qué diferencias aparecieron</label><textarea class="lab-texto" id="rc-diferencias" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Que difieran no significa que alguien mienta. Más en <a href="/recursos/hugo-munsterberg/">Hugo Münsterberg</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="palabra" aria-labelledby="t-palabra">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-palabra">La palabra que cambia todo</h2>
+      <p class="lab-estacion__bajada">Loftus y Palmer mostraron que el verbo de la pregunta cambia la velocidad que recuerdan los testigos.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Verbos de la pregunta">
+          <label class="opcion"><input type="radio" name="fo-palabras" value="estrello" checked><span>«Se estrellaron»</span></label>
+          <label class="opcion"><input type="radio" name="fo-palabras" value="choco"><span>«Chocaron»</span></label>
+          <label class="opcion"><input type="radio" name="fo-palabras" value="toco"><span>«Se tocaron»</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="estrello"><p>Sugiere violencia y velocidad.</p></div>
+        <div class="lab-panel" data-lab-panel="choco"><p>Más neutra.</p></div>
+        <div class="lab-panel" data-lab-panel="toco"><p>Sugiere algo leve.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="palabra" data-lab-form-titulo="Palabra" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="pa-pregunta">Una pregunta que me hicieron y que daba por supuesta una respuesta</label><textarea class="lab-texto" id="pa-pregunta" rows="1"></textarea></div>
+          <div><label for="pa-neutra">Cómo sería una versión neutral</label><textarea class="lab-texto" id="pa-neutra" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/elizabeth-loftus/">Elizabeth Loftus</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="fotos" aria-labelledby="t-fotos">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-fotos">¿Recuerdo o relato?</h2>
+      <p class="lab-estacion__bajada">Muchos recuerdos de la infancia se construyen con fotos y con lo que nos contaron.</p>
+      <form class="lab-tarjeta" data-lab-form="recuerdo-relato" data-lab-form-titulo="Recuerdo o relato" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="rr-recuerdo">Un recuerdo de mi infancia</label><textarea class="lab-texto" id="rr-recuerdo" rows="1"></textarea></div>
+          <div><label for="rr-fuente">¿Lo recuerdo, lo vi en fotos o me lo contaron?</label><textarea class="lab-texto" id="rr-fuente" rows="1"></textarea></div>
+          <div><label for="rr-seguro">¿Qué tan seguro estoy? ¿Cambia algo saber de dónde viene?</label><textarea class="lab-texto" id="rr-seguro" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Un recuerdo reconstruido sigue siendo parte de tu historia.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="preguntar" aria-labelledby="t-preguntar">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-preguntar">Preguntar sin sugerir</h2>
+      <p class="lab-estacion__bajada">Ceci y Bruck recomiendan preguntas abiertas, sin repetir y sin dar información. Practicá con una situación cotidiana, no con una sospecha de abuso.</p>
+      <form class="lab-tarjeta" data-lab-form="preguntar" data-lab-form-titulo="Preguntar" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="pr-sugestiva">Una pregunta sugestiva («¿Te portaste mal en el cole?»)</label><textarea class="lab-texto" id="pr-sugestiva" rows="1"></textarea></div>
+          <div><label for="pr-abierta">Su versión abierta («Contame cómo fue tu día»)</label><textarea class="lab-texto" id="pr-abierta" rows="1"></textarea></div>
+          <div><label for="pr-seguir">Cómo seguiría sin dar información («¿Y después?»)</label><textarea class="lab-texto" id="pr-seguir" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Si sospechás un abuso, no interrogues al chico: consultá a profesionales. Más en <a href="/recursos/ceci-y-bruck-el-testimonio-infantil/">Ceci y Bruck</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="memoria-maleable-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si sufriste un delito o un abuso, que la memoria sea reconstructiva no significa que no te vayan a creer: la mayoría de las personas recuerda lo que vivió. Si sospechás que un chico está en riesgo, no lo interrogues: consultá a profesionales. Si estás en peligro, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre psicología forense: el <a href="/laboratorio-del-interrogatorio-y-la-prueba/">laboratorio del interrogatorio y la prueba</a>, el <a href="/laboratorio-del-riesgo-y-el-cambio/">laboratorio del riesgo y el cambio</a>. También está el <a href="/laboratorio-narrativa-testigos/">laboratorio de la narrativa de los testigos</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Loftus, E. F. y Palmer, J. C. (1974). Reconstruction of automobile destruction.</li>
+        <li>Ceci, S. J. y Bruck, M. (1995). <em>Jeopardy in the Courtroom</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

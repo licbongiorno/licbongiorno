@@ -1,0 +1,159 @@
+<!--{
+  "ruta": "/laboratorio-del-interrogatorio-y-la-prueba/",
+  "titulo": "Laboratorio del interrogatorio y la prueba: Kassin y Wells",
+  "descripcion": "Ejercicios de psicología forense: ceder ante la presión, la seguridad no es prueba, señales de mentira y una rueda justa.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Interrogatorio y prueba",
+      "/laboratorio-del-interrogatorio-y-la-prueba/"
+    ]
+  ],
+  "antetitulo": "Psicología forense",
+  "h1": "Laboratorio <em>del interrogatorio y la prueba</em>",
+  "bajada": "¿Confesarías algo que no hiciste? ¿Sabés detectar una mentira? Estos ejercicios toman a Saul Kassin, Gisli Gudjonsson y Gary Wells.",
+  "respuesta": "El laboratorio del interrogatorio y la prueba propone ejercicios inspirados en Saul Kassin, Gisli Gudjonsson y Gary Wells: recordar una vez que cediste ante la presión, separar seguridad y exactitud, revisar tus creencias sobre las mentiras y diseñar una rueda de reconocimiento justa. Son herramientas de reflexión y no sirven para investigar casos reales.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio del interrogatorio y la prueba",
+  "articulos": [
+    "autores-de-la-psicologia-forense",
+    "saul-kassin-y-las-falsas-confesiones",
+    "gisli-gudjonsson",
+    "gary-wells-y-los-testigos-presenciales"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios usan hallazgos de la psicología forense para pensar la memoria, las preguntas y los juicios cotidianos. No sirven para evaluar a una persona real, investigar un delito ni reemplazan a un profesional o a la justicia.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Saul Kassin y Gisli Gudjonsson estudiaron por qué personas inocentes confiesan. Gary Wells estudió cómo reducir los errores de los testigos. Y los estudios sobre la mentira muestran que la detectamos mucho peor de lo que creemos.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-forense/">los autores de la psicología forense</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con curiosidad.</strong> Mirá cómo funciona tu memoria.</li>
+        <li><strong>Con humildad.</strong> Todos nos equivocamos al juzgar.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#ceder">Ceder ante la presión</a>
+      <a href="#seguridad">La seguridad no es prueba</a>
+      <a href="#mentira">Tus señales de mentira</a>
+      <a href="#rueda">Una rueda justa</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="ceder" aria-labelledby="t-ceder">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-ceder">Ceder ante la presión</h2>
+      <p class="lab-estacion__bajada">Kassin describió confesiones complacientes: se acepta algo para que termine la presión.</p>
+      <form class="lab-tarjeta" data-lab-form="ceder" data-lab-form-titulo="Ceder" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ce-vez">Una vez que acepté algo que no era cierto para que terminara una discusión</label><textarea class="lab-texto" id="ce-vez" rows="1"></textarea></div>
+          <div><label for="ce-por">Qué me llevó a hacerlo</label><textarea class="lab-texto" id="ce-por" rows="1"></textarea></div>
+          <div><label for="ce-hoy">Qué haría distinto hoy</label><textarea class="lab-texto" id="ce-hoy" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/saul-kassin-y-las-falsas-confesiones/">Saul Kassin</a> y <a href="/recursos/gisli-gudjonsson/">Gisli Gudjonsson</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="seguridad" aria-labelledby="t-seguridad">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-seguridad">La seguridad no es prueba</h2>
+      <p class="lab-estacion__bajada">Wells mostró que la seguridad de un testigo puede crecer con el tiempo sin que crezca la exactitud.</p>
+      <form class="lab-tarjeta" data-lab-form="seguridad" data-lab-form-titulo="Seguridad" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="se-seguro">Algo de lo que estaba seguro y resultó falso</label><textarea class="lab-texto" id="se-seguro" rows="1"></textarea></div>
+          <div><label for="se-crecio">¿Mi seguridad creció con el tiempo o con lo que otros dijeron?</label><textarea class="lab-texto" id="se-crecio" rows="1"></textarea></div>
+          <div><label for="se-aprendo">Qué aprendo de eso</label><textarea class="lab-texto" id="se-aprendo" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/gary-wells-y-los-testigos-presenciales/">Gary Wells</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mentira" aria-labelledby="t-mentira">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-mentira">Tus señales de mentira</h2>
+      <p class="lab-estacion__bajada">Las personas aciertan alrededor del 54 % de las veces al detectar mentiras.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Señales de mentira">
+          <label class="opcion"><input type="radio" name="fo-senales" value="mirada" checked><span>Evitar la mirada</span></label>
+          <label class="opcion"><input type="radio" name="fo-senales" value="nervios"><span>Nerviosismo</span></label>
+          <label class="opcion"><input type="radio" name="fo-senales" value="detalles"><span>Detalles verificables</span></label>
+          <label class="opcion"><input type="radio" name="fo-senales" value="contradicciones"><span>Contradicciones</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="mirada"><p>Señal popular, poco confiable.</p></div>
+        <div class="lab-panel" data-lab-panel="nervios"><p>Puede deberse a la propia acusación.</p></div>
+        <div class="lab-panel" data-lab-panel="detalles"><p>Algo más útil, aunque no infalible.</p></div>
+        <div class="lab-panel" data-lab-panel="contradicciones"><p>También aparecen en relatos verdaderos.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="senales" data-lab-form-titulo="Señales" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="sn-creo">En qué señal confío para saber si alguien miente</label><textarea class="lab-texto" id="sn-creo" rows="1"></textarea></div>
+          <div><label for="sn-error">Una vez que me equivoqué</label><textarea class="lab-texto" id="sn-error" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/detectar-mentiras-lo-que-dice-la-evidencia/">detectar mentiras</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="rueda" aria-labelledby="t-rueda">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-rueda">Una rueda justa</h2>
+      <p class="lab-estacion__bajada">Wells propuso procedimientos concretos. Imaginá que tenés que diseñar una rueda de reconocimiento.</p>
+      <form class="lab-tarjeta" data-lab-form="rueda" data-lab-form-titulo="Rueda justa" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ru-quien">Quién la conduce (¿sabe quién es el sospechoso?)</label><textarea class="lab-texto" id="ru-quien" rows="1"></textarea></div>
+          <div><label for="ru-advertencia">Qué le digo al testigo antes</label><textarea class="lab-texto" id="ru-advertencia" rows="1"></textarea></div>
+          <div><label for="ru-registro">Qué registro inmediatamente después</label><textarea class="lab-texto" id="ru-registro" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Pista: doble ciego, advertir que el culpable puede no estar y registrar la confianza en el momento.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="interrogatorio-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si sufriste un delito o un abuso, que la memoria sea reconstructiva no significa que no te vayan a creer: la mayoría de las personas recuerda lo que vivió. Si sospechás que un chico está en riesgo, no lo interrogues: consultá a profesionales. Si estás en peligro, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre psicología forense: el <a href="/laboratorio-de-la-memoria-maleable/">laboratorio de la memoria maleable</a>, el <a href="/laboratorio-del-riesgo-y-el-cambio/">laboratorio del riesgo y el cambio</a>. También está el <a href="/laboratorio-narrativa-testigos/">laboratorio de la narrativa de los testigos</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Kassin, S. M. y Kiechel, K. L. (1996). The social psychology of false confessions.</li>
+        <li>Bond, C. F. y DePaulo, B. M. (2006). Accuracy of deception judgments.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

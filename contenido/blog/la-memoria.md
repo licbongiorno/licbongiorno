@@ -78,6 +78,8 @@ En terapia, la memoria importa de otro modo. Freud notó que lo que cuenta un pa
 - **Teoría clínica:** la represión es un concepto central del psicoanálisis, pero su demostración experimental es controvertida.
 - Un tema aparte: la tendencia a recordar mejor lo inconcluso se asocia con [Bluma Zeigarnik](/recursos/bluma-zeigarnik/), aunque las réplicas dieron resultados variables.
 
+Sobre cómo la memoria puede modificarse, leé [Elizabeth Loftus](/recursos/elizabeth-loftus/).
+
 ## Preguntas frecuentes
 
 ### ¿Cuáles son los tipos de memoria?

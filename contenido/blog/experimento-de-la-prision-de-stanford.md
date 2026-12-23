@@ -78,6 +78,8 @@ Zimbardo respondió públicamente a las críticas, y hay detalles que siguen en 
 
 Sobre la revisión de otros estudios famosos, leé [la crisis de replicación](/recursos/la-crisis-de-replicacion-en-psicologia/).
 
+Para otros estudios sobre psicología y justicia, leé [los autores de la psicología forense](/recursos/autores-de-la-psicologia-forense/).
+
 ## Preguntas frecuentes
 
 ### ¿Quién dirigió el experimento?

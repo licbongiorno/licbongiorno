@@ -67,6 +67,8 @@ En Argentina, la **Línea 144** atiende de forma gratuita y confidencial las 24 
 
 Sobre el ciclo de la violencia, leé [Lenore Walker](/recursos/lenore-walker/); sobre la recuperación, [Judith Herman](/recursos/judith-herman/).
 
+Sobre los límites de etiquetas como «psicópata», leé [Robert Hare](/recursos/robert-hare-y-la-psicopatia/).
+
 ## Preguntas frecuentes
 
 ### ¿La Línea 144 es gratuita?

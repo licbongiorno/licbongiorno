@@ -76,6 +76,8 @@ Rigen el Código de Ética de la Federación de Psicólogos de la República Arg
 
 Si fuiste víctima de un delito, si participás de un proceso judicial (denuncia, juicio de familia, régimen de visitas) o si te citaron como perito o testigo, conviene contar con acompañamiento psicológico y con asesoramiento legal. Atravesar un proceso judicial es una carga emocional: pedir apoyo es válido. Ante peligro inmediato llamá al 911; por violencia de género, a la línea 144; y por niñez en riesgo, a la línea 102. Más teléfonos en [ayuda urgente](/ayuda-urgente/).
 
+Para los autores que estudiaron testigos, confesiones y riesgo, leé [los autores de la psicología forense](/recursos/autores-de-la-psicologia-forense/).
+
 ## Para seguir
 
 Ubicá este campo en el [mapa de la psicología](/recursos/mapa-de-la-psicologia/) y buscá los términos en el [glosario clínico](/glosario-clinico/). Otras áreas aplicadas: [psicología de la salud](/recursos/psicologia-de-la-salud/), [psicología perinatal](/recursos/psicologia-perinatal/) y [neuropsicología](/recursos/neuropsicologia/).

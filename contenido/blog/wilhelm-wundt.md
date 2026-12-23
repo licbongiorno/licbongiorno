@@ -67,6 +67,8 @@ Cada vez que se evalúa la atención o la velocidad de respuesta de una persona,
 
 El 1879 es una fecha convencional: otros ya hacían experimentos, y James tenía un laboratorio de demostración en Harvard desde 1875. La introspección de Wundt fue criticada por falta de acuerdo entre observadores y, más tarde, por [John B. Watson](/recursos/john-b-watson/), que propuso estudiar solo la conducta observable. Tampoco hay que pensar que Wundt se limitó al laboratorio: su *Psicología de los pueblos* muestra que consideraba la cultura indispensable.
 
+Sobre uno de sus discípulos que llevó la psicología a los tribunales, leé [Hugo Münsterberg](/recursos/hugo-munsterberg/).
+
 ## Preguntas frecuentes
 
 ### ¿Por qué se considera a Wundt el padre de la psicología?
