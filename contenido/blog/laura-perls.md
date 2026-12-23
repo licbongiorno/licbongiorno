@@ -63,6 +63,8 @@ Esta lógica es compatible con enfoques actuales sobre el trauma, que cuidan el 
 
 La investigación sobre la terapia Gestalt es menor que la de otros enfoques, como la terapia cognitivo-conductual. Hay estudios con resultados favorables, pero no tantos ni tan sólidos, y la idea de contacto y apoyo es sobre todo un marco clínico, una manera de pensar el trabajo, y no una hipótesis comprobada. Además, «apoyo» es un concepto amplio, lo que lo vuelve útil en la consulta y difícil de medir. Por último, conviene leer con cuidado los testimonios sobre su figura: parte de lo que se cuenta de ella pasa por la mirada de discípulos y colegas.
 
+Para ubicarla entre los demás autores, leé [las escuelas de la Gestalt](/recursos/escuelas-de-la-gestalt/) y el artículo de [Isadore From](/recursos/isadore-from/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué aportó Laura Perls a la terapia Gestalt?

@@ -66,6 +66,8 @@ Hoy, la investigación sobre psicoterapia muestra que la calidad de la relación
 - **Riesgo de idealizar.** Pensar que toda relación debería ser Yo-Tú lleva a la frustración. Para Buber, el mundo del Ello es necesario, y la vida cotidiana está hecha en buena parte de él.
 - **No sustituye otras ayudas.** Un buen encuentro no reemplaza un tratamiento cuando hay un cuadro que lo requiere.
 
+Sobre cómo la terapia Gestalt tomó su filosofía del diálogo, leé [Gary Yontef](/recursos/gary-yontef/) y [Richard Hycner y Lynne Jacobs](/recursos/richard-hycner-y-lynne-jacobs/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la relación Yo-Tú?

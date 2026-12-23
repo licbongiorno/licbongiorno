@@ -1,0 +1,188 @@
+<!--{
+  "ruta": "/laboratorio-de-la-gestalt-relacional/",
+  "titulo": "Laboratorio de la Gestalt relacional: Yontef, Parlett y Robine",
+  "descripcion": "Ejercicios de Gestalt relacional y de campo: presencia e inclusión, los cinco principios del campo, la situación, el ahora-para-lo-siguiente y lo que falta.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Gestalt relacional",
+      "/laboratorio-de-la-gestalt-relacional/"
+    ]
+  ],
+  "antetitulo": "Gestalt",
+  "h1": "Laboratorio de la <em>Gestalt relacional</em>",
+  "bajada": "Lo que cura ocurre entre las personas, en una situación compartida. Estos ejercicios toman a Gary Yontef, Richard Hycner, Lynne Jacobs, Malcolm Parlett, Jean-Marie Robine, Margherita Spagnuolo Lobb y Gianni Francesetti.",
+  "respuesta": "El laboratorio de la Gestalt relacional propone ejercicios inspirados en la Gestalt dialógica y de campo: revisar la presencia, la inclusión y la confirmación en un vínculo; aplicar los cinco principios del campo de Malcolm Parlett a una situación; mirar cómo cambiás según la situación, como propone Jean-Marie Robine; leer la intención de un gesto con el ahora-para-lo-siguiente de Spagnuolo Lobb y preguntarte qué falta en un sufrimiento, como propone Francesetti. Son herramientas de reflexión y no reemplazan una terapia.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de la Gestalt relacional",
+  "articulos": [
+    "escuelas-de-la-gestalt",
+    "gary-yontef",
+    "richard-hycner-y-lynne-jacobs",
+    "malcolm-parlett",
+    "jean-marie-robine",
+    "margherita-spagnuolo-lobb",
+    "gianni-francesetti"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> La Gestalt trabaja con lo que pasa ahora, en el cuerpo y en el contacto. Estos ejercicios son para explorar con curiosidad, a tu ritmo. Si algo te desborda, frená y volvé otro día.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Desde los años ochenta, muchos terapeutas gestálticos dejaron atrás el estilo confrontativo de los sesenta. Tomaron la filosofía del diálogo de <a href="/recursos/martin-buber/">Martin Buber</a> y la teoría de campo de Kurt Lewin, y empezaron a pensar que la experiencia no está encerrada en una persona: aparece en la relación y en la situación.</p>
+        <p>Para el marco general, leé <a href="/recursos/escuelas-de-la-gestalt/">las escuelas de la Gestalt</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Describir antes que explicar.</strong> Quedate con lo que notás.</li>
+        <li><strong>En primera persona.</strong> «Yo siento», «yo hago».</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#dialogo">El diálogo en un vínculo</a>
+      <a href="#campo">Tu situación como campo</a>
+      <a href="#situacion">Quién sos según la situación</a>
+      <a href="#siguiente">El gesto que apunta hacia algo</a>
+      <a href="#ausencia">Lo que falta</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="dialogo" aria-labelledby="t-dialogo">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-dialogo">El diálogo en un vínculo</h2>
+      <p class="lab-estacion__bajada">Gary Yontef, Richard Hycner y Lynne Jacobs describieron las actitudes que hacen posible un encuentro. Pensá en un vínculo importante y mirá cuáles aparecen.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Actitudes dialógicas">
+          <label class="opcion"><input type="radio" name="gr-actitud" value="presencia" checked><span>Presencia</span></label>
+          <label class="opcion"><input type="radio" name="gr-actitud" value="inclusion"><span>Inclusión</span></label>
+          <label class="opcion"><input type="radio" name="gr-actitud" value="confirmacion"><span>Confirmación</span></label>
+          <label class="opcion"><input type="radio" name="gr-actitud" value="apertura"><span>Apertura al diálogo</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="presencia"><p>Estar como persona real, sin esconderse detrás de un rol.</p></div>
+        <div class="lab-panel" data-lab-panel="inclusion"><p>Sentir lo más posible la experiencia del otro sin perder la propia.</p></div>
+        <div class="lab-panel" data-lab-panel="confirmacion"><p>Reconocer al otro en lo que es y en lo que puede llegar a ser.</p></div>
+        <div class="lab-panel" data-lab-panel="apertura"><p>No manipular el resultado: dejar que la conversación lleve a algún lado.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="mi-dialogo" data-lab-form-titulo="El diálogo en un vínculo" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="di-vinculo">El vínculo</label><textarea class="lab-texto" id="di-vinculo" rows="1"></textarea></div>
+          <div><label for="di-doy">¿Qué actitud le ofrezco con más facilidad?</label><textarea class="lab-texto" id="di-doy" rows="2"></textarea></div>
+          <div><label for="di-cuesta">¿Cuál me cuesta?</label><textarea class="lab-texto" id="di-cuesta" rows="2"></textarea></div>
+          <div><label for="di-recibo">¿Cuál recibo de esa persona, y cuál me falta?</label><textarea class="lab-texto" id="di-recibo" rows="2"></textarea></div>
+          <div><label for="di-momento">Un momento en que nos encontramos de verdad</label><textarea class="lab-texto" id="di-momento" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/gary-yontef/">Gary Yontef</a> y en <a href="/recursos/richard-hycner-y-lynne-jacobs/">Hycner y Jacobs</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="campo" aria-labelledby="t-campo">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-campo">Tu situación como campo</h2>
+      <p class="lab-estacion__bajada">Malcolm Parlett resumió la teoría de campo en cinco principios. Aplicalos a algo que te preocupa, para verlo más allá de tu cabeza.</p>
+      <form class="lab-tarjeta" data-lab-form="mi-campo" data-lab-form-titulo="Mi situación como campo" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ca-problema">Lo que me preocupa</label><textarea class="lab-texto" id="ca-problema" rows="1"></textarea></div>
+          <div><label for="ca-organizacion">Organización: ¿en qué contexto aparece? ¿Qué sentido toma ahí?</label><textarea class="lab-texto" id="ca-organizacion" rows="2"></textarea></div>
+          <div><label for="ca-contemporaneidad">Contemporaneidad: ¿cómo está presente hoy el pasado en esto?</label><textarea class="lab-texto" id="ca-contemporaneidad" rows="2"></textarea></div>
+          <div><label for="ca-singularidad">Singularidad: ¿qué tiene de único esta vez?</label><textarea class="lab-texto" id="ca-singularidad" rows="2"></textarea></div>
+          <div><label for="ca-proceso">Proceso cambiante: ¿qué se está moviendo ya?</label><textarea class="lab-texto" id="ca-proceso" rows="2"></textarea></div>
+          <div><label for="ca-relevancia">Relevancia posible: ¿qué detalle que parecía menor podría importar?</label><textarea class="lab-texto" id="ca-relevancia" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/malcolm-parlett/">Malcolm Parlett</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="situacion" aria-labelledby="t-situacion">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-situacion">Quién sos según la situación</h2>
+      <p class="lab-estacion__bajada">Jean-Marie Robine propone que el self emerge de la situación. No sos dos personas distintas en la casa de tus padres y con tus amigos: la situación hace aparecer formas distintas de vos.</p>
+      <form class="lab-tarjeta" data-lab-form="mis-situaciones" data-lab-form-titulo="Quién soy según la situación" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="si-1">En una situación (con quién, dónde): cómo aparezco</label><textarea class="lab-texto" id="si-1" rows="2"></textarea></div>
+          <div><label for="si-2">En otra situación muy distinta: cómo aparezco</label><textarea class="lab-texto" id="si-2" rows="2"></textarea></div>
+          <div><label for="si-que">¿Qué de cada situación hace aparecer esa forma de mí?</label><textarea class="lab-texto" id="si-que" rows="2"></textarea></div>
+          <div><label for="si-quiero">¿Hay alguna situación que quisiera buscar más, porque me hace aparecer de un modo que me gusta?</label><textarea class="lab-texto" id="si-quiero" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/jean-marie-robine/">Jean-Marie Robine</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="siguiente" aria-labelledby="t-siguiente">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-siguiente">El gesto que apunta hacia algo</h2>
+      <p class="lab-estacion__bajada">Margherita Spagnuolo Lobb habla del ahora-para-lo-siguiente: cada gesto ya apunta a lo que viene, aunque se interrumpa. Elegí un gesto o una costumbre tuya que te moleste y preguntale hacia dónde va.</p>
+      <form class="lab-tarjeta" data-lab-form="mi-ahora-para-lo-siguiente" data-lab-form-titulo="El ahora-para-lo-siguiente" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="as-gesto">El gesto o la costumbre (llegar tarde, callarme, reírme cuando algo me duele)</label><textarea class="lab-texto" id="as-gesto" rows="2"></textarea></div>
+          <div><label for="as-hacia">¿Hacia dónde va? ¿Qué intenta lograr con el otro?</label><textarea class="lab-texto" id="as-hacia" rows="2"></textarea></div>
+          <div><label for="as-corta">¿Dónde se corta?</label><textarea class="lab-texto" id="as-corta" rows="2"></textarea></div>
+          <div><label for="as-completo">¿Cómo sería dejar que llegue un poco más lejos?</label><textarea class="lab-texto" id="as-completo" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/margherita-spagnuolo-lobb/">Margherita Spagnuolo Lobb</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="ausencia" aria-labelledby="t-ausencia">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-ausencia">Lo que falta</h2>
+      <p class="lab-estacion__bajada">Gianni Francesetti propone leer el sufrimiento como una ausencia en el contacto: algo o alguien que no pudo estar. Pensá en un malestar actual y preguntate qué falta, no qué sobra.</p>
+      <form class="lab-tarjeta" data-lab-form="mi-ausencia" data-lab-form-titulo="Lo que falta" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="au-malestar">El malestar</label><textarea class="lab-texto" id="au-malestar" rows="2"></textarea></div>
+          <div><label for="au-falta">¿Qué falta? (una persona, un sostén, un reconocimiento, una experiencia)</label><textarea class="lab-texto" id="au-falta" rows="2"></textarea></div>
+          <div><label for="au-cuando">¿Cuándo empezó a faltar?</label><textarea class="lab-texto" id="au-cuando" rows="2"></textarea></div>
+          <div><label for="au-presencia">¿Qué presencia, aunque sea pequeña, podría acercarse?</label><textarea class="lab-texto" id="au-presencia" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/gianni-francesetti/">Gianni Francesetti</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">06</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="gestalt-relacional-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Estos ejercicios no reemplazan una terapia ni un tratamiento médico. Si estás atravesando un duelo reciente, una enfermedad, un trauma o pensamientos de hacerte daño, buscá acompañamiento. Si estás en peligro, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre la Gestalt: el <a href="/laboratorio-de-la-percepcion-gestaltica/">laboratorio de la percepción gestáltica</a>, el <a href="/laboratorio-del-contacto-y-el-self/">laboratorio del contacto y el self</a>, el <a href="/laboratorio-del-cuerpo-y-la-creatividad/">laboratorio del cuerpo y la creatividad</a>. Para la silla vacía, las interrupciones del contacto y los experimentos, mirá el <a href="/laboratorio-gestalt/">laboratorio de Gestalt</a>, el <a href="/laboratorio-gestalt-darse-cuenta/">del darse cuenta</a>, el <a href="/laboratorio-gestalt-contacto/">de contacto</a> y el <a href="/laboratorio-gestalt-experimentos/">de experimentos</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Yontef, G. (1993). <em>Proceso y diálogo en psicoterapia gestáltica</em>.</li>
+        <li>Hycner, R. y Jacobs, L. (1995). <em>La relación que cura en terapia Gestalt</em>.</li>
+        <li>Parlett, M. (1991). Reflections on field theory.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

@@ -91,6 +91,8 @@ La tendencia a retomar tareas interrumpidas (efecto Ovsiankina) tiene buen respa
 
 Si los pensamientos repetitivos no te dejan dormir, te angustian todo el día o se mezclan con tristeza profunda, vale la pena consultar. Y si sentís desesperanza o pensamientos de hacerte daño, mirá [ayuda urgente](/ayuda-urgente/) o llamá al Centro de Asistencia al Suicida, 135 (CABA y GBA) o 0800-345-1435 (todo el país).
 
+Para el resto de la escuela, leé [las escuelas de la Gestalt](/recursos/escuelas-de-la-gestalt/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es el efecto Zeigarnik?

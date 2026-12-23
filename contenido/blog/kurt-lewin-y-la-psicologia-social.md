@@ -55,6 +55,8 @@ Los grupos T influyeron en la psicología organizacional y en la terapia de grup
 
 De Lewin quedan una forma de pensar (la persona dentro de su situación), una manera de investigar (grupos, experimentos y acción) y un grupo de discípulos que llenó la psicología social del siglo XX. Sus modelos formales fueron menos usados que sus intuiciones, y algunas de sus mediciones no resistirían los estándares actuales. Pero la idea de que cambiar la situación y cambiar al grupo puede cambiar a las personas sigue más viva que muchos de sus diagramas.
 
+Sobre cómo la terapia Gestalt tomó su teoría de campo, leé [Malcolm Parlett](/recursos/malcolm-parlett/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué significa B = f(P, E)?

@@ -837,6 +837,35 @@
   { t: "Estos ejercicios sirven para acercarse a la propia psique, no para diagnosticarla.", r: "b", e: "Y si una imagen te angustia, el laboratorio sugiere dejarla y volver a la respiración. Este trabajo, en la terapia junguiana, se acompaña con tiempo." },
   ]);
 
+  LAB.quiz("percepcion-gestaltica-mitos", [
+  {"t": "Wertheimer estudió el fenómeno phi en 1912, con Köhler y Koffka como sujetos.", "r": "b", "e": "Ese estudio se toma como el nacimiento de la psicología de la Gestalt."},
+  {"t": "Para la Gestalt, percibimos sumando sensaciones sueltas.", "r": "a", "e": "Sostuvo lo contrario: percibimos totalidades organizadas."},
+  {"t": "Köhler estudió el insight en chimpancés en Tenerife.", "r": "b", "e": "Entre 1913 y 1920."},
+  {"t": "La psicología de la Gestalt y la terapia Gestalt son la misma escuela.", "r": "a", "e": "La primera estudió la percepción; la segunda es una psicoterapia que tomó algunas de sus ideas."},
+  {"t": "Kurt Goldstein usó el término autorrealización antes que Maslow.", "r": "b", "e": "En El organismo (1934)."}
+  ]);
+  LAB.quiz("contacto-self-mitos", [
+  {"t": "Para Goodman, el self es una estructura fija dentro de la persona.", "r": "a", "e": "Es un proceso de contacto en la frontera entre organismo y ambiente."},
+  {"t": "Paul Goodman escribió la parte teórica de Terapia Gestalt (1951).", "r": "b", "e": "El libro lo firmaron Perls, Hefferline y Goodman."},
+  {"t": "Los Polster describieron funciones de contacto como mirar, escuchar, tocar y hablar.", "r": "b", "e": "También moverse, oler y saborear."},
+  {"t": "En el ciclo de Salama, la postergación es dejar para después lo que empieza a aparecer.", "r": "b", "e": "Es el bloqueo entre el reposo y la sensación."},
+  {"t": "La Gestalt de la costa este fue la de Fritz Perls en Esalen.", "r": "a", "e": "La costa este fue la de Laura Perls, Goodman e Isadore From en Nueva York."}
+  ]);
+  LAB.quiz("gestalt-relacional-mitos", [
+  {"t": "La Gestalt dialógica se inspira en la filosofía de Martin Buber.", "r": "b", "e": "Sobre todo en su distinción entre yo-tú y yo-ello."},
+  {"t": "Para Yontef, el terapeuta debe frustrar y confrontar al paciente para que cambie.", "r": "a", "e": "Criticó ese estilo y propuso el diálogo, la presencia y el cuidado de la vergüenza."},
+  {"t": "Inclusión significa sentir la experiencia del otro sin perder la propia.", "r": "b", "e": "Es una de las actitudes dialógicas."},
+  {"t": "Parlett tomó la teoría de campo de Kurt Lewin.", "r": "b", "e": "La resumió en cinco principios en 1991."},
+  {"t": "Para Robine, el self pertenece solo a la persona y no depende de la situación.", "r": "a", "e": "Propone que el self emerge de la situación y del contacto."},
+  {"t": "Francesetti propone leer el sufrimiento como una ausencia en el contacto.", "r": "b", "e": "Algo que falta en el campo relacional."}
+  ]);
+  LAB.quiz("cuerpo-creatividad-mitos", [
+  {"t": "Para Zinker, un experimento gestáltico se gradúa según el riesgo que la persona puede tomar.", "r": "b", "e": "Se diseña en pasos y se acuerda con la persona."},
+  {"t": "La teoría paradójica del cambio dice que hay que esforzarse por ser distinto.", "r": "a", "e": "Dice que el cambio llega cuando uno se vuelve lo que es."},
+  {"t": "Arnold Beisser quedó paralizado por la polio a los veinticinco años.", "r": "b", "e": "Aun así se formó como psiquiatra."},
+  {"t": "El diálogo con los órganos de Schnake reemplaza el tratamiento médico.", "r": "a", "e": "Acompaña la experiencia de la enfermedad, no sustituye la medicina."},
+  {"t": "El vacío fértil es el momento de no saber entre lo viejo y lo nuevo.", "r": "b", "e": "Si se atraviesa sin llenarlo enseguida, puede dar lugar a algo nuevo."}
+  ]);
   LAB.quiz("formulacion-cognitiva-mitos", [
   {"t": "Judith Beck distingue pensamientos automáticos, creencias intermedias y creencias nucleares.", "r": "b", "e": "Son los tres niveles de su formulación cognitiva."},
   {"t": "Una creencia nuclear se cambia en una sola sesión si se la discute bien.", "r": "a", "e": "Suele cambiar de a poco, con datos y experiencias que se acumulan."},

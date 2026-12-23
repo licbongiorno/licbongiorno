@@ -54,6 +54,8 @@ La evidencia científica de cada una es distinta. Las leyes de la percepción ti
 
 El aporte de la escuela está en haber puesto en el centro la idea de que la mente organiza la experiencia, y no solo la recibe. Influyó en la psicología cognitiva, en el estudio de la resolución de problemas, en la psicología social de Lewin y en el diseño. También dejó un límite: algunas de sus explicaciones neurológicas fueron superadas.
 
+Para ver a cada uno de sus fundadores, leé [Max Wertheimer](/recursos/max-wertheimer/), [Wolfgang Köhler](/recursos/wolfgang-kohler/) y [Kurt Koffka](/recursos/kurt-koffka/). Para todas las ramas, [las escuelas de la Gestalt](/recursos/escuelas-de-la-gestalt/).
+
 ## Para seguir
 
 La escuela de la Gestalt tiene su lugar en el [mapa de dónde nació la psicología](/recursos/donde-nacio-la-psicologia/), y sus términos están en el [glosario de la psicología occidental](/glosario-de-la-psicologia-occidental/).

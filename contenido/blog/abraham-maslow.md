@@ -65,6 +65,8 @@ La jerarquía se puso a prueba. Un estudio con datos de más de cien países, pu
 
 La mirada de Maslow ayuda a formular un caso con generosidad: ¿qué necesita esta persona hoy?, ¿qué parte está sosteniendo?, ¿qué quisiera desplegar? Es también un antídoto contra la idea de que la terapia solo sirve para arreglar lo que falla. Para ver cómo funciona el impulso de hacer, leé sobre [la motivación](/recursos/la-motivacion/).
 
+Sobre el origen del término autorrealización, leé [Kurt Goldstein](/recursos/kurt-goldstein/).
+
 ## Preguntas frecuentes
 
 ### ¿Maslow dibujó la pirámide de necesidades?

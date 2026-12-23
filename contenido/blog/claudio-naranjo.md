@@ -61,6 +61,8 @@ El eneagrama se usa en psicoterapia, coaching y educación, a menudo sin la form
 
 La investigación sobre el eneagrama es escasa y sus resultados no alcanzan el nivel de otros modelos de personalidad. Por eso es una herramienta para reflexionar, no para predecir conductas ni para decidir sobre una persona. Los textos de Naranjo mezclan observación clínica, teoría e intuición, y no siempre se distingue una cosa de otra. También hay quienes cuestionan la dimensión espiritual de su propuesta por falta de verificación. Un test en internet no reemplaza un proceso de autoconocimiento.
 
+Para ubicarlo entre los demás autores, leé [las escuelas de la Gestalt](/recursos/escuelas-de-la-gestalt/), y los artículos de [Adriana Schnake](/recursos/adriana-schnake/) y [Francisco Peñarrubia](/recursos/francisco-penarrubia/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué hizo Claudio Naranjo con el eneagrama?

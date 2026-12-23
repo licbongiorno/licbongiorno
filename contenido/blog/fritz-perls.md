@@ -65,6 +65,8 @@ La técnica de las dos sillas se retomó en la terapia focalizada en las emocion
 
 La Gestalt tiene menos investigación sistemática que otros enfoques como la terapia cognitivo-conductual, aunque ha crecido en los últimos años. La relación entre los asuntos inconclusos y el efecto Zeigarnik, que muestra que recordamos mejor las tareas interrumpidas, es una analogía: ese efecto se estudió en tareas de laboratorio y sus réplicas dieron resultados dispares. Ver [Bluma Zeigarnik](/recursos/bluma-zeigarnik/). Además, el estilo confrontativo de Perls en las demostraciones no es el de la Gestalt actual, y no se aconseja a quien esté atravesando una crisis aguda sin acompañamiento profesional.
 
+Para ver cómo siguió la Gestalt después de él, leé [las escuelas de la Gestalt](/recursos/escuelas-de-la-gestalt/), y los artículos de [Paul Goodman](/recursos/paul-goodman/) y [Kurt Goldstein](/recursos/kurt-goldstein/).
+
 ## Preguntas frecuentes
 
 ### ¿Quién creó la terapia Gestalt?

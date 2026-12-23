@@ -71,6 +71,8 @@ Qué tiene investigación: la silla vacía y el trabajo con emociones tienen res
 
 Podés profundizar en [Fritz Perls](/recursos/fritz-perls/), [Laura Perls](/recursos/laura-perls/), [la escuela de la Gestalt](/recursos/la-escuela-de-la-gestalt/) y el [laboratorio de darse cuenta](/laboratorio-gestalt-darse-cuenta/).
 
+Para un mapa de sus autores y corrientes, leé [las escuelas de la Gestalt](/recursos/escuelas-de-la-gestalt/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la terapia Gestalt?

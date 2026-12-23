@@ -1,0 +1,167 @@
+<!--{
+  "ruta": "/laboratorio-de-la-percepcion-gestaltica/",
+  "titulo": "Laboratorio de la percepción gestáltica: Wertheimer y Köhler",
+  "descripcion": "Ejercicios con la psicología de la Gestalt: cómo agrupás lo que vivís, un problema que pide insight, el mundo como se te presenta y la reacción catastrófica.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Percepción gestáltica",
+      "/laboratorio-de-la-percepcion-gestaltica/"
+    ]
+  ],
+  "antetitulo": "Gestalt",
+  "h1": "Laboratorio de la <em>percepción gestáltica</em>",
+  "bajada": "El todo es distinto de la suma de las partes. Estos ejercicios llevan a la vida cotidiana las ideas de Max Wertheimer, Wolfgang Köhler, Kurt Koffka y Kurt Goldstein.",
+  "respuesta": "El laboratorio de la percepción gestáltica propone ejercicios inspirados en la psicología de la Gestalt: usar las leyes de organización perceptiva para mirar cómo agrupás personas y hechos, reorganizar un problema trabado como en el insight de Köhler, distinguir el mundo como es del mundo como se te presenta según Koffka y reconocer la reacción catastrófica de Goldstein. Son herramientas de reflexión y no reemplazan una terapia.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de la percepción gestáltica",
+  "articulos": [
+    "escuelas-de-la-gestalt",
+    "max-wertheimer",
+    "wolfgang-kohler",
+    "kurt-koffka",
+    "kurt-goldstein"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> La Gestalt trabaja con lo que pasa ahora, en el cuerpo y en el contacto. Estos ejercicios son para explorar con curiosidad, a tu ritmo. Si algo te desborda, frená y volvé otro día.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Antes de ser una terapia, la Gestalt fue una escuela que estudió cómo percibimos. Wertheimer, Köhler y Koffka mostraron que no vemos puntos sueltos sino formas organizadas, y que a veces un problema se resuelve cuando lo vemos organizado de otra manera. El neurólogo Kurt Goldstein llevó esa idea al organismo entero. Estos ejercicios usan sus ideas como lentes para mirar tu vida.</p>
+        <p>Para el marco general, leé <a href="/recursos/escuelas-de-la-gestalt/">las escuelas de la Gestalt</a>. Si te interesa la percepción, mirá también el <a href="/laboratorio-de-duda-y-percepcion/">laboratorio de duda y percepción</a> y el <a href="/laboratorio-de-zeigarnik/">de Zeigarnik</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Describir antes que explicar.</strong> Quedate con lo que notás.</li>
+        <li><strong>En primera persona.</strong> «Yo siento», «yo hago».</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#leyes">Las leyes de la forma en tu vida</a>
+      <a href="#insight">Un problema que pide insight</a>
+      <a href="#entorno">El mundo como es y como se te presenta</a>
+      <a href="#catastrofica">Achicar el mundo</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="leyes" aria-labelledby="t-leyes">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-leyes">Las leyes de la forma en tu vida</h2>
+      <p class="lab-estacion__bajada">Wertheimer describió cómo el ojo agrupa lo que ve. Esas mismas tendencias aparecen cuando organizamos personas y hechos. Elegí una ley y buscá un ejemplo propio.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Leyes de organización">
+          <label class="opcion"><input type="radio" name="pg-ley" value="proximidad" checked><span>Proximidad</span></label>
+          <label class="opcion"><input type="radio" name="pg-ley" value="semejanza"><span>Semejanza</span></label>
+          <label class="opcion"><input type="radio" name="pg-ley" value="cierre"><span>Cierre</span></label>
+          <label class="opcion"><input type="radio" name="pg-ley" value="continuidad"><span>Continuidad</span></label>
+          <label class="opcion"><input type="radio" name="pg-ley" value="pregnancia"><span>Buena forma</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="proximidad"><p>Lo que está cerca va junto.</p><p><strong>En la vida:</strong> asumir que dos personas piensan igual porque andan juntas.</p></div>
+        <div class="lab-panel" data-lab-panel="semejanza"><p>Lo parecido va junto.</p><p><strong>En la vida:</strong> meter en la misma bolsa a todas las personas que te recuerdan a alguien.</p></div>
+        <div class="lab-panel" data-lab-panel="cierre"><p>Completamos lo incompleto.</p><p><strong>En la vida:</strong> llenar el silencio de alguien con lo que imaginamos que piensa.</p></div>
+        <div class="lab-panel" data-lab-panel="continuidad"><p>Seguimos la línea más suave.</p><p><strong>En la vida:</strong> suponer que algo va a seguir igual porque siempre fue así.</p></div>
+        <div class="lab-panel" data-lab-panel="pregnancia"><p>Preferimos la organización más simple y estable.</p><p><strong>En la vida:</strong> quedarnos con una explicación sencilla aunque deje cosas afuera.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="mis-leyes-de-la-forma" data-lab-form-titulo="Las leyes en mi vida" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="lf-ley">La ley que más reconozco en mí</label><textarea class="lab-texto" id="lf-ley" rows="1"></textarea></div>
+          <div><label for="lf-ejemplo">Un ejemplo reciente</label><textarea class="lab-texto" id="lf-ejemplo" rows="2"></textarea></div>
+          <div><label for="lf-dejo">¿Qué dejó afuera esa forma de agrupar?</label><textarea class="lab-texto" id="lf-dejo" rows="2"></textarea></div>
+          <div><label for="lf-otra">¿Cómo se vería organizado de otra manera?</label><textarea class="lab-texto" id="lf-otra" rows="2"></textarea></div>
+        </div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="insight" aria-labelledby="t-insight">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-insight">Un problema que pide insight</h2>
+      <p class="lab-estacion__bajada">Köhler vio a sus chimpancés quedarse quietos y, de golpe, encajar dos palos. No sumaron datos: reorganizaron la situación. Probá con un problema que tengas trabado.</p>
+      <form class="lab-tarjeta" data-lab-form="mi-insight" data-lab-form-titulo="Reorganizar un problema" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="in-problema">El problema, como lo vengo viendo</label><textarea class="lab-texto" id="in-problema" rows="2"></textarea></div>
+          <div><label for="in-elementos">Todos los elementos que hay en la situación, incluso los que parecen irrelevantes (personas, objetos, tiempos, recursos)</label><textarea class="lab-texto" id="in-elementos" rows="3"></textarea></div>
+          <div><label for="in-dar-vuelta">¿Qué pasaría si uno de esos elementos fuera la solución y no el obstáculo?</label><textarea class="lab-texto" id="in-dar-vuelta" rows="2"></textarea></div>
+          <div><label for="in-pausa">Después de una pausa (una caminata, una noche de sueño): ¿apareció otra forma de verlo?</label><textarea class="lab-texto" id="in-pausa" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/wolfgang-kohler/">Wolfgang Köhler</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="entorno" aria-labelledby="t-entorno">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-entorno">El mundo como es y como se te presenta</h2>
+      <p class="lab-estacion__bajada">Koffka distinguía el entorno geográfico, el mundo físico, del entorno conductual, el mundo tal como lo vive quien actúa. Actuamos según el segundo.</p>
+      <form class="lab-tarjeta" data-lab-form="mi-entorno-conductual" data-lab-form-titulo="Mi entorno conductual" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ec-situacion">Una situación que me cuesta (una reunión, un lugar, una persona)</label><textarea class="lab-texto" id="ec-situacion" rows="2"></textarea></div>
+          <div><label for="ec-geografico">Cómo la describiría una cámara: hechos, sin interpretación</label><textarea class="lab-texto" id="ec-geografico" rows="2"></textarea></div>
+          <div><label for="ec-conductual">Cómo se me presenta a mí: qué parece, qué amenaza o promete</label><textarea class="lab-texto" id="ec-conductual" rows="2"></textarea></div>
+          <div><label for="ec-diferencia">¿Qué noto al poner las dos descripciones juntas?</label><textarea class="lab-texto" id="ec-diferencia" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/kurt-koffka/">Kurt Koffka</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="catastrofica" aria-labelledby="t-catastrofica">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-catastrofica">Achicar el mundo</h2>
+      <p class="lab-estacion__bajada">Goldstein observó que, frente a lo que no pueden manejar, los organismos reducen su mundo para protegerse. Lo hacemos todos en épocas difíciles.</p>
+      <form class="lab-tarjeta" data-lab-form="mi-mundo-reducido" data-lab-form-titulo="Achicar el mundo" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="mr-desborda">Una situación que me desborda o me desbordó</label><textarea class="lab-texto" id="mr-desborda" rows="2"></textarea></div>
+          <div><label for="mr-reduje">¿Cómo reduje mi mundo? (rutinas rígidas, evitar lugares, cerrarme)</label><textarea class="lab-texto" id="mr-reduje" rows="2"></textarea></div>
+          <div><label for="mr-protegio">¿De qué me protegió?</label><textarea class="lab-texto" id="mr-protegio" rows="2"></textarea></div>
+          <div><label for="mr-ampliar">¿Qué pequeña parte podría volver a ampliar hoy?</label><textarea class="lab-texto" id="mr-ampliar" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Achicar el mundo no es un defecto: es una forma de sobrevivir. Más en <a href="/recursos/kurt-goldstein/">Kurt Goldstein</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="percepcion-gestaltica-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Estos ejercicios no reemplazan una terapia ni un tratamiento médico. Si estás atravesando un duelo reciente, una enfermedad, un trauma o pensamientos de hacerte daño, buscá acompañamiento. Si estás en peligro, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre la Gestalt: el <a href="/laboratorio-del-contacto-y-el-self/">laboratorio del contacto y el self</a>, el <a href="/laboratorio-de-la-gestalt-relacional/">laboratorio de la Gestalt relacional</a>, el <a href="/laboratorio-del-cuerpo-y-la-creatividad/">laboratorio del cuerpo y la creatividad</a>. Para la silla vacía, las interrupciones del contacto y los experimentos, mirá el <a href="/laboratorio-gestalt/">laboratorio de Gestalt</a>, el <a href="/laboratorio-gestalt-darse-cuenta/">del darse cuenta</a>, el <a href="/laboratorio-gestalt-contacto/">de contacto</a> y el <a href="/laboratorio-gestalt-experimentos/">de experimentos</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Köhler, W. (1929). <em>Psicología de la forma</em>.</li>
+        <li>Wertheimer, M. (1945). <em>El pensamiento productivo</em>.</li>
+        <li>Goldstein, K. (1934). <em>The Organism</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}
