@@ -92,6 +92,8 @@ Las tradiciones filosóficas no son tratamientos y no tienen ese respaldo. Las p
 
 Ninguna de estas ideas reemplaza una evaluación profesional cuando hay un sufrimiento intenso. Si sentís desesperanza o pensamientos de hacerte daño, mirá [ayuda urgente](/ayuda-urgente/) o llamá al Centro de Asistencia al Suicida, 135 (CABA y GBA) o 0800-345-1435 (todo el país).
 
+Sobre la psicología indígena china, leé [Japón moderno y las psicologías indígenas de Asia](/recursos/psicologias-indigenas-de-asia/).
+
 ## Preguntas frecuentes
 
 ### ¿Hay una «psicología china»?

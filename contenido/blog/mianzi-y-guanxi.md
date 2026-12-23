@@ -82,6 +82,8 @@ Los trabajos de Hu y de Ho son marcos conceptuales clásicos, y Hwang y otros lo
 
 Si la vergüenza o el miedo a quedar mal te llevan a aislarte, a no pedir ayuda o a sostener algo que te hace daño, vale la pena consultar. Si aparece desesperanza o pensamientos de hacerte daño, mirá [ayuda urgente](/ayuda-urgente/) o llamá al Centro de Asistencia al Suicida, 135 (CABA y GBA) o 0800-345-1435 (todo el país).
 
+Sobre el psicólogo que estudió la cara y el favor, leé [Hwang Kwang-Kuo](/recursos/hwang-kwang-kuo/).
+
 ## Preguntas frecuentes
 
 ### ¿Cuál es la diferencia entre mianzi y lian?

@@ -67,6 +67,8 @@ La psicología de la liberación tiene también críticas. Una objeción razonab
 
 Si viviste violencia política, institucional o comunitaria y eso sigue afectando tu vida, hay profesionales que trabajan con esa experiencia desde una mirada que incluye lo social. Podés empezar por [trauma](/trauma/). Si sentís desesperanza o pensamientos de hacerte daño, mirá [ayuda urgente](/ayuda-urgente/) o llamá al Centro de Asistencia al Suicida, 135 (CABA y GBA) o 0800-345-1435 (todo el país).
 
+Sobre una psicología de la liberación en Filipinas, leé [Virgilio Enriquez](/recursos/virgilio-enriquez/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la psicología de la liberación?

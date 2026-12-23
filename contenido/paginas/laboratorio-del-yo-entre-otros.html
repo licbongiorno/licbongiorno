@@ -1,0 +1,150 @@
+<!--{
+  "ruta": "/laboratorio-del-yo-entre-otros/",
+  "titulo": "Laboratorio del yo entre otros: Watsuji, Kitayama y Enriquez",
+  "descripcion": "Ejercicios de psicologías de Asia: el «yo soy» independiente e interdependiente, tu aidagara, el kapwa y sentir el ambiente.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Yo entre otros",
+      "/laboratorio-del-yo-entre-otros/"
+    ]
+  ],
+  "antetitulo": "Psicologías de Asia",
+  "h1": "Laboratorio del <em>yo entre otros</em>",
+  "bajada": "¿Sos algo por dentro o algo entre otros? Estos ejercicios toman a Hazel Markus y Shinobu Kitayama, Tetsuro Watsuji y Virgilio Enriquez.",
+  "respuesta": "El laboratorio del yo entre otros propone ejercicios inspirados en Hazel Markus y Shinobu Kitayama, Tetsuro Watsuji y Virgilio Enriquez: completar la frase «yo soy» para ver si te describís por rasgos o por relaciones, mirar tus relaciones como parte de tu ser, pensar qué compartís con el otro (kapwa) y practicar la sensibilidad para sentir el ambiente. Son herramientas de reflexión y no reemplazan una consulta.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio del yo entre otros",
+  "articulos": [
+    "psicologias-indigenas-de-asia",
+    "hazel-markus-y-shinobu-kitayama",
+    "tetsuro-watsuji",
+    "virgilio-enriquez"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios toman conceptos de psicologías de Japón, Taiwán, Filipinas e India para pensar tu propia forma de ser. No describen a «los asiáticos»: son herramientas para mirarte desde otro ángulo. No reemplazan una consulta.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Hazel Markus y Shinobu Kitayama distinguieron un yo independiente, que se define por rasgos internos, y un yo interdependiente, que se define por relaciones. Tetsuro Watsuji señaló que la palabra japonesa para ser humano une persona y «entre». Virgilio Enriquez construyó una psicología filipina sobre el kapwa, el yo compartido con el otro. Más en <a href="/recursos/oriente-y-occidente-psicologia-cultural/">Oriente y Occidente en la psicología cultural</a>.</p>
+        <p>Para el marco general, leé <a href="/recursos/psicologias-indigenas-de-asia/">Japón moderno y las psicologías indígenas de Asia</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin estereotipos.</strong> Ninguna cultura es un molde.</li>
+        <li><strong>Con curiosidad.</strong> Probá mirarte con palabras de otra lengua.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#yosoy">«Yo soy…»</a>
+      <a href="#aidagara">Tu aidagara</a>
+      <a href="#kapwa">Kapwa: lo que compartís con el otro</a>
+      <a href="#ambiente">Sentir el ambiente</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="yosoy" aria-labelledby="t-yosoy">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-yosoy">«Yo soy…»</h2>
+      <p class="lab-estacion__bajada">Completá diez veces la frase «Yo soy…» sin pensar mucho. Después mirá cuántas respuestas son rasgos («soy curioso») y cuántas son relaciones o roles («soy hija de…»).</p>
+      <form class="lab-tarjeta" data-lab-form="yo-soy" data-lab-form-titulo="Yo soy" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ys-lista">Diez frases «Yo soy…»</label><textarea class="lab-texto" id="ys-lista" rows="5"></textarea></div>
+          <div><label for="ys-rasgos">¿Cuántas son rasgos y cuántas relaciones?</label><textarea class="lab-texto" id="ys-rasgos" rows="1"></textarea></div>
+          <div><label for="ys-contexto">¿Cambiarían si las escribiera en el trabajo o con mi familia?</label><textarea class="lab-texto" id="ys-contexto" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">No hay una forma mejor: la mayoría combinamos ambas. Más en <a href="/recursos/hazel-markus-y-shinobu-kitayama/">Markus y Kitayama</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="aidagara" aria-labelledby="t-aidagara">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-aidagara">Tu aidagara</h2>
+      <p class="lab-estacion__bajada">Para Watsuji, el ser humano existe entre otros. Tus relaciones no son algo que tenés: son parte de lo que sos.</p>
+      <form class="lab-tarjeta" data-lab-form="mi-aidagara" data-lab-form-titulo="Mi aidagara" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ai-relaciones">Las relaciones que más me hacen ser quien soy</label><textarea class="lab-texto" id="ai-relaciones" rows="2"></textarea></div>
+          <div><label for="ai-sin">¿Quién sería sin alguna de ellas?</label><textarea class="lab-texto" id="ai-sin" rows="2"></textarea></div>
+          <div><label for="ai-cuidar">¿Cómo cuido ese «entre»?</label><textarea class="lab-texto" id="ai-cuidar" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/tetsuro-watsuji/">Tetsuro Watsuji</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="kapwa" aria-labelledby="t-kapwa">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-kapwa">Kapwa: lo que compartís con el otro</h2>
+      <p class="lab-estacion__bajada">Enriquez decía que el kapwa no es «el otro», sino el yo compartido con el otro. Pensá en alguien que no te cae bien.</p>
+      <form class="lab-tarjeta" data-lab-form="mi-kapwa" data-lab-form-titulo="Mi kapwa" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="kp-quien">Una persona con la que me cuesta</label><textarea class="lab-texto" id="kp-quien" rows="1"></textarea></div>
+          <div><label for="kp-compartimos">Lo que compartimos (un miedo, un deseo, una historia, una condición humana)</label><textarea class="lab-texto" id="kp-compartimos" rows="2"></textarea></div>
+          <div><label for="kp-cambia">¿Cambia algo cuando lo veo así?</label><textarea class="lab-texto" id="kp-cambia" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/virgilio-enriquez/">Virgilio Enriquez</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="ambiente" aria-labelledby="t-ambiente">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-ambiente">Sentir el ambiente</h2>
+      <p class="lab-estacion__bajada">El pakikiramdam es la sensibilidad para percibir lo que el otro siente sin que lo diga. En la próxima conversación, antes de hablar, prestá atención al ambiente.</p>
+      <form class="lab-tarjeta" data-lab-form="sentir-el-ambiente" data-lab-form-titulo="Sentir el ambiente" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="sa-quien">Con quién hablé</label><textarea class="lab-texto" id="sa-quien" rows="1"></textarea></div>
+          <div><label for="sa-percibi">Lo que percibí sin palabras (tono, gestos, silencios)</label><textarea class="lab-texto" id="sa-percibi" rows="2"></textarea></div>
+          <div><label for="sa-cambie">¿Cambié algo de lo que iba a decir?</label><textarea class="lab-texto" id="sa-cambie" rows="2"></textarea></div>
+          <div><label for="sa-limite">¿Cuándo sentir demasiado el ambiente me hace callar lo que necesito?</label><textarea class="lab-texto" id="sa-limite" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">La sensibilidad al otro es valiosa, pero no debería impedirte decir lo que necesitás.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="yo-entre-otros-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Pensar la familia, la dependencia o las heridas culturales puede remover emociones fuertes. Si algo te desborda, consultá a un profesional. Si estás en peligro, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre Japón moderno y las psicologías indígenas de Asia: el <a href="/laboratorio-del-amae-y-el-ajase/">laboratorio del amae y el Ajase</a>, el <a href="/laboratorio-de-la-cara-y-el-favor/">laboratorio de la cara y el favor</a>, el <a href="/laboratorio-de-la-mente-descolonizada/">laboratorio de la mente descolonizada</a>. Para la aceptación y las tres preguntas del naikan, mirá el <a href="/laboratorio-morita-y-naikan/">laboratorio de Morita y naikan</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Markus, H. R. y Kitayama, S. (1991). Culture and the self.</li>
+        <li>Watsuji, T. (1935). <em>Fudo</em>.</li>
+        <li>Enriquez, V. G. (1992). <em>From Colonial to Liberation Psychology</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

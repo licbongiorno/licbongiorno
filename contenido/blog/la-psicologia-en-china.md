@@ -92,6 +92,8 @@ La periodización general (Leipzig, 1921, la etapa soviética, la Revolución Cu
 
 Esta es una síntesis, y la historia de la psicología china tiene muchos matices que dependen de las fuentes. Si estás atravesando un malestar y esta lectura te movilizó, consultá con un profesional. Si hay desesperanza o pensamientos de hacerte daño, mirá [ayuda urgente](/ayuda-urgente/) o llamá al Centro de Asistencia al Suicida, 135 (CABA y GBA) o 0800-345-1435 (todo el país).
 
+Sobre la psicología indígena china en Taiwán, leé [Yang Kuo-Shu](/recursos/yang-kuo-shu/).
+
 ## Preguntas frecuentes
 
 ### ¿Quién llevó la psicología experimental a China?

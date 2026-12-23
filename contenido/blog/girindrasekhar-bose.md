@@ -82,6 +82,8 @@ La **historia** de Bose, la sociedad y la correspondencia con Freud está bien d
 
 Si leer sobre deseo, culpa o conflicto te remueve algo personal que no sabés cómo procesar, podés hablarlo con un profesional. Si sentís desesperanza o pensamientos de hacerte daño, mirá [ayuda urgente](/ayuda-urgente/) o llamá al Centro de Asistencia al Suicida, 135 (CABA y GBA) o 0800-345-1435 (todo el país).
 
+Sobre la indigenización de la psicología en India, leé [Durganand Sinha](/recursos/durganand-sinha/).
+
 ## Preguntas frecuentes
 
 ### ¿Quién fue el primer psicoanalista de la India?

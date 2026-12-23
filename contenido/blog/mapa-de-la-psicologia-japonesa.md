@@ -78,6 +78,8 @@ Entre las psicoterapias japonesas, la terapia Morita es la que tiene más litera
 
 Ninguna de estas ideas reemplaza una evaluación profesional cuando hay un sufrimiento intenso. Si sentís desesperanza o pensamientos de hacerte daño, mirá [ayuda urgente](/ayuda-urgente/) o llamá al Centro de Asistencia al Suicida, 135 (CABA y GBA) o 0800-345-1435 (todo el país).
 
+Para los autores de la psicología japonesa moderna, leé [Japón moderno y las psicologías indígenas de Asia](/recursos/psicologias-indigenas-de-asia/).
+
 ## Preguntas frecuentes
 
 ### ¿Hay una «psicología japonesa»?

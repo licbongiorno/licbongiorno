@@ -69,6 +69,8 @@ Heidegger no escribió psicología ni psicoterapia: es una ontología filosófic
 
 Sobre el estudio psicológico de la muerte, leé [las corrientes de la psicotanatología](/recursos/corrientes-de-la-psicotanatologia/).
 
+Sobre un filósofo japonés que dialogó con su obra, leé [Tetsuro Watsuji](/recursos/tetsuro-watsuji/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es el Dasein?

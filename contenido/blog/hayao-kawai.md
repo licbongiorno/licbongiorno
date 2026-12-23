@@ -62,6 +62,8 @@ Para quien lee desde fuera de la clínica, lo más fértil es su manera de mirar
 - **El enfoque comparativo.** Contrastar «Occidente» y «Japón» corre el riesgo de crear dos caricaturas, y varias críticas a la psicología cultural advierten ese peligro.
 - **Evidencia de la caja de arena.** Es un método muy valorado por terapeutas, pero la investigación con controles rigurosos es todavía limitada, por lo que se lo suele usar como complemento y no como tratamiento aislado.
 
+Sobre otros autores de la psicología japonesa moderna, leé [Japón moderno y las psicologías indígenas de Asia](/recursos/psicologias-indigenas-de-asia/).
+
 ## Preguntas frecuentes
 
 ### ¿Quién fue Hayao Kawai?

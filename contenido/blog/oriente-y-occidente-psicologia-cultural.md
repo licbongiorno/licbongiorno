@@ -80,6 +80,8 @@ Pasar de «tendencia promedio» a «los chinos piensan así» es un error frecue
 
 Si te reconociste en alguna de estas descripciones, tomala como una pregunta y no como una etiqueta. Si algo de tu forma de vincularte o de pensar te genera sufrimiento, una consulta psicológica puede ayudar a mirarlo sin encasillarte. Si hay desesperanza o pensamientos de hacerte daño, mirá [ayuda urgente](/ayuda-urgente/) o llamá al Centro de Asistencia al Suicida, 135 (CABA y GBA) o 0800-345-1435 (todo el país).
 
+Sobre el yo independiente e interdependiente, leé [Markus y Kitayama](/recursos/hazel-markus-y-shinobu-kitayama/).
+
 ## Preguntas frecuentes
 
 ### ¿Los orientales piensan distinto que los occidentales?

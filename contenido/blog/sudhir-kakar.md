@@ -80,6 +80,8 @@ La obra de Kakar es **clínica e interpretativa**: se apoya en casos, en observa
 
 Si leer sobre la propia historia familiar te remueve cosas difíciles, puede ser un buen momento para hablarlo con un profesional. Si sentís desesperanza o pensamientos de hacerte daño, mirá [ayuda urgente](/ayuda-urgente/) o llamá al Centro de Asistencia al Suicida, 135 (CABA y GBA) o 0800-345-1435 (todo el país).
 
+Sobre otros psicólogos de India y de Asia, leé [Japón moderno y las psicologías indígenas de Asia](/recursos/psicologias-indigenas-de-asia/).
+
 ## Preguntas frecuentes
 
 ### ¿Quién fue Sudhir Kakar?

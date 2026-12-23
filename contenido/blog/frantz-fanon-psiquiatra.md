@@ -61,6 +61,8 @@ La pregunta que dejó, qué hace el contexto social con la mente y con el diagn�
 
 Leer a Fanon como si diera instrucciones sobre cómo tratar a una persona concreta, o convertir sus ideas en una consigna para explicar todo sufrimiento por la política, es un error. El contexto importa y la historia personal también. Si sufrís discriminación y te está afectando, consultá con un profesional que escuche eso sin minimizarlo. Ante riesgo para vos o para otros, llamá al 911 o al Centro de Asistencia al Suicida: 135 (CABA y GBA) o 0800-345-1435 (todo el país).
 
+Sobre la psicología del colonialismo en India, leé [Ashis Nandy](/recursos/ashis-nandy/).
+
 ## Para seguir
 
 Este texto es parte de la serie de psicología africana: [mapa de la psicología africana](/recursos/mapa-de-la-psicologia-africana/) y [glosario de psicología africana](/glosario-de-psicologia-africana/). Para otra experiencia clínica del continente, mirá [la aldea terapéutica de Aro](/recursos/la-aldea-terapeutica-de-aro/) y el [Friendship Bench](/recursos/friendship-bench/).

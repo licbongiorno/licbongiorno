@@ -83,6 +83,8 @@ Sin retiro ni rigor, en media hora:
 
 Hay una versión guiada en el [laboratorio Morita y Naikan](/laboratorio-morita-y-naikan/).
 
+Sobre su creador, leé [Ishin Yoshimoto](/recursos/ishin-yoshimoto/).
+
 ## Preguntas frecuentes
 
 ### ¿El Naikan es una religión?

@@ -78,6 +78,8 @@ En la Argentina, la Ley de Migraciones 25.871 (2003) reconoce el derecho de las 
 
 Si vos o alguien cercano está atravesando un malestar intenso, buscá a un profesional que escuche tu forma de explicar lo que pasa. Ante riesgo para vos o para otros, llamá al 911 o al Centro de Asistencia al Suicida: 135 (CABA y GBA) o 0800-345-1435 (todo el país).
 
+Sobre las psicologías indígenas de Asia, leé [Japón moderno y las psicologías indígenas de Asia](/recursos/psicologias-indigenas-de-asia/).
+
 ## Para seguir
 
 Este artículo se apoya en otros de la web sobre cómo se dice el sufrimiento en cada cultura: [Han y hwa-byung](/recursos/han-y-hwa-byung/), [mapa de la psicología latinoamericana](/recursos/mapa-de-la-psicologia-latinoamericana/) y el [glosario de psicoterapia](/glosario-clinico/).

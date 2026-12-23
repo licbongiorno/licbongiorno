@@ -837,6 +837,34 @@
   { t: "Estos ejercicios sirven para acercarse a la propia psique, no para diagnosticarla.", r: "b", e: "Y si una imagen te angustia, el laboratorio sugiere dejarla y volver a la respiración. Este trabajo, en la terapia junguiana, se acompaña con tiempo." },
   ]);
 
+  LAB.quiz("yo-entre-otros-mitos", [
+  {"t": "Markus y Kitayama distinguieron el yo independiente del interdependiente.", "r": "b", "e": "En «Cultura y el yo» (1991)."},
+  {"t": "Todos los japoneses tienen un yo interdependiente.", "r": "a", "e": "Son tendencias promedio con mucha variación."},
+  {"t": "Para Watsuji, la palabra ningen une persona y «entre».", "r": "b", "e": "El ser humano existe entre otros."},
+  {"t": "El kapwa es simplemente «el otro», alguien ajeno.", "r": "a", "e": "Es el yo compartido con el otro."},
+  {"t": "El pakikiramdam es la sensibilidad para sentir lo que el otro siente.", "r": "b", "e": "Concepto de la psicología filipina."}
+  ]);
+  LAB.quiz("amae-ajase-mitos", [
+  {"t": "Para Doi, el amae solo existe en Japón.", "r": "a", "e": "Es universal; lo propio de Japón es tener una palabra y un lugar para él."},
+  {"t": "Omote es la cara pública y ura lo que queda detrás.", "r": "b", "e": "Doi, La anatomía del yo (1985)."},
+  {"t": "El complejo de Ajase está centrado en la madre y el perdón.", "r": "b", "e": "A diferencia del Edipo, centrado en el padre y el castigo."},
+  {"t": "Kosawa presentó su trabajo sobre el Ajase a Freud.", "r": "b", "e": "En Viena, en 1932."},
+  {"t": "Ante festum y post festum son diagnósticos de la vida cotidiana.", "r": "a", "e": "Kimura los pensó para cuadros clínicos; en la vida cotidiana son solo una analogía."}
+  ]);
+  LAB.quiz("cara-favor-mitos", [
+  {"t": "Hwang describió la cara y el favor en las relaciones chinas.", "r": "b", "e": "«Cara y favor: el juego de poder chino» (1987)."},
+  {"t": "El renqing es el favor y la reciprocidad.", "r": "b", "e": "Organiza los vínculos mixtos."},
+  {"t": "La lógica de la cara existe solo en China.", "r": "a", "e": "Existe, con otras formas, en muchas culturas."},
+  {"t": "Yang Kuo-Shu impulsó la indigenización de la psicología en Taiwán.", "r": "b", "e": "Desde fines de los años setenta."},
+  {"t": "Para Yang, tradición y modernidad son incompatibles.", "r": "a", "e": "Conviven en las personas de maneras complejas."}
+  ]);
+  LAB.quiz("mente-descolonizada-mitos", [
+  {"t": "Para Nandy, el colonialismo puede seguir dentro de la mente.", "r": "b", "e": "Es el enemigo íntimo."},
+  {"t": "Nandy pensó que el colonialismo solo afecta al colonizado.", "r": "a", "e": "Transforma también al colonizador."},
+  {"t": "Sinha distinguió la indigenización desde afuera y desde adentro.", "r": "b", "e": "En La psicología en un país del Tercer Mundo (1986)."},
+  {"t": "Enriquez fundó la Sikolohiyang Pilipino.", "r": "b", "e": "Desde 1975."},
+  {"t": "Las psicologías indígenas rechazan toda ciencia occidental.", "r": "a", "e": "Buscan que la psicología responda a la propia cultura."}
+  ]);
   LAB.quiz("actividad-mitos", [
   {"t": "Para Leóntiev, la actividad responde a un motivo.", "r": "b", "e": "Las acciones responden a metas y las operaciones a condiciones."},
   {"t": "El significado y el sentido personal son lo mismo.", "r": "a", "e": "El significado es compartido; el sentido depende de los motivos de cada uno."},

@@ -81,6 +81,8 @@ El **yoga** tiene ensayos clínicos y metaanálisis para ansiedad y depresión, 
 
 Ninguna práctica tradicional reemplaza una evaluación profesional cuando el sufrimiento es intenso. Si tomás suplementos o preparados ayurvédicos, contáselo a tu médico. Si sentís desesperanza o pensamientos de hacerte daño, mirá [ayuda urgente](/ayuda-urgente/) o llamá al Centro de Asistencia al Suicida, 135 (CABA y GBA) o 0800-345-1435 (todo el país).
 
+Sobre la indigenización de la psicología en India, leé [Japón moderno y las psicologías indígenas de Asia](/recursos/psicologias-indigenas-de-asia/).
+
 ## Preguntas frecuentes
 
 ### ¿Existe una «psicología india»?

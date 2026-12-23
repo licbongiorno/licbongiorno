@@ -71,6 +71,8 @@ Pensar en términos de amae puede ayudar a una persona a preguntarse si puede ap
 
 Si en tus vínculos sentís miedo constante al abandono, o aguantás maltrato por no perder a alguien, conviene consultar. Y si aparecen pensamientos de hacerte daño, mirá [ayuda urgente](/ayuda-urgente/) o llamá al Centro de Asistencia al Suicida, 135 (CABA y GBA) o 0800-345-1435 (todo el país).
 
+Sobre el autor que lo describió, leé [Takeo Doi](/recursos/takeo-doi/).
+
 ## Preguntas frecuentes
 
 ### ¿Amae significa dependencia?

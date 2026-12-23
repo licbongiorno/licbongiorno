@@ -84,6 +84,8 @@ Otras críticas son de fondo. El modelo original se formuló antes de la psicofa
 
 El reposo y el aislamiento prolongados del método clásico no son algo para improvisar por tu cuenta, y la ansiedad intensa merece una evaluación profesional. Existen tratamientos con más respaldo, incluida la terapia cognitivo conductual, y hay tratamiento farmacológico que indica un médico psiquiatra. Si la ansiedad te ocupa buena parte del día, mirá [ansiedad y ataques de pánico](/ansiedad-y-ataques-de-panico/) y el artículo sobre [ansiedad generalizada](/recursos/ansiedad-generalizada/). Si aparecen pensamientos de hacerte daño, mirá [ayuda urgente](/ayuda-urgente/) o llamá al Centro de Asistencia al Suicida, 135 (CABA y GBA) o 0800-345-1435 (todo el país).
 
+Sobre su creador, leé [Shoma Morita](/recursos/shoma-morita/), y sobre la psicología japonesa moderna, [Japón moderno y las psicologías indígenas de Asia](/recursos/psicologias-indigenas-de-asia/).
+
 ## Preguntas frecuentes
 
 ### ¿La terapia Morita es lo mismo que la ACT?
