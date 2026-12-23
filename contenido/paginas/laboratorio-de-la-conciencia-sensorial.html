@@ -1,0 +1,169 @@
+<!--{
+  "ruta": "/laboratorio-de-la-conciencia-sensorial/",
+  "titulo": "Laboratorio de la conciencia sensorial: Gindler y Middendorf",
+  "descripcion": "Ejercicios de percepción del cuerpo: actos simples como estar de pie, la respiración perceptible, tu relación con la gravedad y una emoción en movimiento.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Conciencia sensorial",
+      "/laboratorio-de-la-conciencia-sensorial/"
+    ]
+  ],
+  "antetitulo": "Psicología corporal",
+  "h1": "Laboratorio de la <em>conciencia sensorial</em>",
+  "bajada": "Percibir antes que corregir. Estos ejercicios toman a Elsa Gindler, Charlotte Selver, Ilse Middendorf, Ida Rolf y Patricia Stokoe.",
+  "respuesta": "El laboratorio de la conciencia sensorial propone ejercicios inspirados en Elsa Gindler, Charlotte Selver, Ilse Middendorf, Ida Rolf y Patricia Stokoe: percibir actos simples como estar de pie o levantar un objeto, dejar venir la respiración sin manejarla, notar cómo te sostenés frente a la gravedad y mover una emoción con la expresión corporal. Son herramientas de exploración y no reemplazan una terapia.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de la conciencia sensorial",
+  "articulos": [
+    "linajes-de-la-psicologia-corporal",
+    "elsa-gindler-y-charlotte-selver",
+    "ilse-middendorf",
+    "ida-rolf",
+    "patricia-stokoe"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios son suaves y se hacen a tu ritmo. Si algún movimiento duele, si tenés una lesión o una condición médica, adaptalo o salteálo. Si algo te angustia mucho, frená, apoyá los pies en el piso y mirá a tu alrededor.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>No toda la psicología corporal viene de Reich. En Berlín, la pedagoga Elsa Gindler enseñaba a percibir los actos más simples: pararse, sentarse, respirar. Su alumna Charlotte Selver llevó ese trabajo a Estados Unidos, donde influyó en la terapia Gestalt. En la misma familia están la respiración perceptible de Ilse Middendorf y, en la Argentina, la expresión corporal de Patricia Stokoe. La pregunta no es «¿cómo debería estar?», sino «¿cómo estoy?».</p>
+        <p>Para el marco general, leé <a href="/recursos/linajes-de-la-psicologia-corporal/">los linajes de la psicología corporal</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin forzar.</strong> Nada de descargas intensas: notar alcanza.</li>
+        <li><strong>Podés parar.</strong> Abrir los ojos y mirar alrededor siempre está permitido.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#actos">Un acto simple</a>
+      <a href="#respiracion">Dejar venir la respiración</a>
+      <a href="#gravedad">Vos y la gravedad</a>
+      <a href="#expresion">Una emoción en movimiento</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="actos" aria-labelledby="t-actos">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-actos">Un acto simple</h2>
+      <p class="lab-estacion__bajada">Gindler y Selver trabajaban con actos cotidianos, haciéndose preguntas abiertas. Elegí uno, hacelo despacio durante unos minutos y respondé sin buscar la forma correcta.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Actos simples">
+          <label class="opcion"><input type="radio" name="cs-acto" value="parado" checked><span>Estar de pie</span></label>
+          <label class="opcion"><input type="radio" name="cs-acto" value="sentado"><span>Sentarte</span></label>
+          <label class="opcion"><input type="radio" name="cs-acto" value="acostado"><span>Acostarte</span></label>
+          <label class="opcion"><input type="radio" name="cs-acto" value="levantar"><span>Levantar un objeto</span></label>
+          <label class="opcion"><input type="radio" name="cs-acto" value="tocar"><span>Tocar</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="parado"><p>¿Dónde está tu peso? ¿Qué partes trabajan para sostenerte? ¿Cuáles podrían descansar?</p></div>
+        <div class="lab-panel" data-lab-panel="sentado"><p>¿Te dejás apoyar en la silla o la mantenés a distancia?</p></div>
+        <div class="lab-panel" data-lab-panel="acostado"><p>¿Qué partes llegan al piso y cuáles quedan levantadas?</p></div>
+        <div class="lab-panel" data-lab-panel="levantar"><p>¿Usás la fuerza que hace falta o mucho más? ¿Contenés la respiración?</p></div>
+        <div class="lab-panel" data-lab-panel="tocar"><p>Apoyá la mano en una superficie. ¿Tocás o te dejás tocar por ella?</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="mi-acto-simple" data-lab-form-titulo="Un acto simple" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="as-acto">El acto que elegí</label><textarea class="lab-texto" id="as-acto" rows="1"></textarea></div>
+          <div><label for="as-note">Qué noté</label><textarea class="lab-texto" id="as-note" rows="3"></textarea></div>
+          <div><label for="as-sobra">¿Había esfuerzo de más en algún lugar?</label><textarea class="lab-texto" id="as-sobra" rows="2"></textarea></div>
+          <div><label for="as-cambio">¿Cambió algo solo por notarlo?</label><textarea class="lab-texto" id="as-cambio" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/elsa-gindler-y-charlotte-selver/">Elsa Gindler y Charlotte Selver</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="respiracion" aria-labelledby="t-respiracion">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-respiracion">Dejar venir la respiración</h2>
+      <p class="lab-estacion__bajada">Ilse Middendorf proponía no manejar la respiración: dejarla venir, dejarla ir y esperar a que vuelva sola. Probalo cinco minutos, sentado o acostado.</p>
+      <form class="lab-tarjeta" data-lab-form="mi-respiracion-perceptible" data-lab-form-titulo="La respiración perceptible" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="rp-viene">Cuando el aire viene, ¿dónde lo siento? (vientre, costillas, pecho, espalda)</label><textarea class="lab-texto" id="rp-viene" rows="2"></textarea></div>
+          <div><label for="rp-va">Cuando se va, ¿qué pasa?</label><textarea class="lab-texto" id="rp-va" rows="2"></textarea></div>
+          <div><label for="rp-pausa">La pausa antes de que vuelva: ¿cómo es esperarla?</label><textarea class="lab-texto" id="rp-pausa" rows="2"></textarea></div>
+          <div><label for="rp-ganas">¿Tuve ganas de controlarla? ¿Qué pasó cuando la dejé?</label><textarea class="lab-texto" id="rp-ganas" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Si esperar la respiración te da ansiedad, abrí los ojos y respirá con normalidad. Para otras técnicas, mirá el <a href="/laboratorio-de-respiraciones/">laboratorio de respiraciones</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="gravedad" aria-labelledby="t-gravedad">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-gravedad">Vos y la gravedad</h2>
+      <p class="lab-estacion__bajada">Ida Rolf pensaba que el cuerpo vive en relación con la gravedad: cuando una parte se adelanta o se hunde, otras tienen que compensar. Parate frente a un espejo, o pedile a alguien que te mire de costado.</p>
+      <form class="lab-tarjeta" data-lab-form="mi-relacion-con-la-gravedad" data-lab-form-titulo="Vos y la gravedad" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="gr-cabeza">¿Dónde está mi cabeza respecto de los hombros?</label><textarea class="lab-texto" id="gr-cabeza" rows="1"></textarea></div>
+          <div><label for="gr-peso">¿Mi peso cae más adelante, atrás o a un costado?</label><textarea class="lab-texto" id="gr-peso" rows="1"></textarea></div>
+          <div><label for="gr-compensa">¿Qué parte trabaja de más para compensar?</label><textarea class="lab-texto" id="gr-compensa" rows="2"></textarea></div>
+          <div><label for="gr-dia">¿En qué momento del día me pasa más? (computadora, celular, cansancio)</label><textarea class="lab-texto" id="gr-dia" rows="2"></textarea></div>
+          <div><label for="gr-alivio">Un pequeño ajuste que me alivia</label><textarea class="lab-texto" id="gr-alivio" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">No se trata de una postura perfecta, sino de notar el esfuerzo. Más en <a href="/recursos/ida-rolf/">Ida Rolf</a> y en el <a href="/laboratorio-de-tono-postura-y-movimiento/">laboratorio de tono, postura y movimiento</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="expresion" aria-labelledby="t-expresion">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-expresion">Una emoción en movimiento</h2>
+      <p class="lab-estacion__bajada">Patricia Stokoe pensaba que todas las personas tienen un lenguaje corporal propio. Empezá por la sensopercepción: sentí el peso, el apoyo, la piel. Después, dejá que una emoción reciente se mueva, sin hacerlo bien.</p>
+      <form class="lab-tarjeta" data-lab-form="mi-expresion-corporal" data-lab-form-titulo="Una emoción en movimiento" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ex-emocion">La emoción</label><textarea class="lab-texto" id="ex-emocion" rows="1"></textarea></div>
+          <div><label for="ex-sentir">Antes de moverme, noté en el cuerpo…</label><textarea class="lab-texto" id="ex-sentir" rows="2"></textarea></div>
+          <div><label for="ex-mov">Cómo se movió (rápido o lento, grande o chico, hacia afuera o hacia adentro)</label><textarea class="lab-texto" id="ex-mov" rows="2"></textarea></div>
+          <div><label for="ex-descubri">¿Qué descubrí que no sabía con palabras?</label><textarea class="lab-texto" id="ex-descubri" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/patricia-stokoe/">Patricia Stokoe</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="conciencia-sensorial-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> El trabajo corporal puede despertar emociones y recuerdos. Si atravesaste un trauma, hacelo con un profesional formado. Estos ejercicios no reemplazan una terapia ni una consulta médica. Si estás en peligro, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre los autores de la psicología corporal: el <a href="/laboratorio-de-la-coraza-y-los-segmentos/">laboratorio de la coraza y los segmentos</a>, el <a href="/laboratorio-de-la-energia-y-el-caracter/">laboratorio de la energía y el carácter</a>, el <a href="/laboratorio-del-cuerpo-y-la-memoria/">laboratorio del cuerpo y la memoria</a>. Para el enraizamiento, la ventana de tolerancia y la interocepción, mirá los laboratorios de <a href="/laboratorio-de-psicologia-corporal/">psicología corporal</a>, <a href="/laboratorio-de-regulacion/">regulación</a> e <a href="/laboratorio-de-interocepcion/">interocepción</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Brooks, C. (1974). <em>Sensory Awareness</em>.</li>
+        <li>Middendorf, I. (1990). <em>The Perceptible Breath</em>.</li>
+        <li>Stokoe, P. y Harf, R. (1980). <em>La expresión corporal en el jardín de infantes</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

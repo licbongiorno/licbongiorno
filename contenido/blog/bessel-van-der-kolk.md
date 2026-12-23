@@ -59,6 +59,8 @@ Van der Kolk se ubica en una línea que empieza con Janet y la histeria del sigl
 
 Si leíste el libro y algo te removió, o si vivís con síntomas de estrés postraumático, hablar con un profesional con formación en trauma puede ayudar; no hace falta avanzar solo. Podés empezar por [trauma](/trauma/). Si estás en una situación de riesgo, mirá [ayuda urgente](/ayuda-urgente/) o llamá al Centro de Asistencia al Suicida, 135 (CABA y GBA) o 0800-345-1435 (todo el país).
 
+Sobre otra mirada del trauma en el cuerpo, leé [Babette Rothschild](/recursos/babette-rothschild/).
+
 ## Preguntas frecuentes
 
 ### ¿Quién es Bessel van der Kolk?

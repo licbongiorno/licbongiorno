@@ -80,6 +80,8 @@ Si pensás en una de estas terapias, preguntá qué formación tiene quien la of
 
 Lecturas: Reich, W. (1933), *Charakteranalyse*. Lowen, A. (1975), *Bioenergetics*. Gendlin, E. T. (1978), *Focusing*. Levine, P. (1997), *Waking the Tiger*. Ogden, P., Minton, K. y Pain, C. (2006), *Trauma and the Body: A Sensorimotor Approach to Psychotherapy*, W. W. Norton. Kurtz, R. (1990), *Body-Centered Psychotherapy: The Hakomi Method*, LifeRhythm.
 
+Para un recorrido por autores y linajes, leé [los linajes de la psicología corporal](/recursos/linajes-de-la-psicologia-corporal/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué terapias corporales tienen más respaldo?

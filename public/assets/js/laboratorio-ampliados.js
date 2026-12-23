@@ -837,6 +837,34 @@
   { t: "Estos ejercicios sirven para acercarse a la propia psique, no para diagnosticarla.", r: "b", e: "Y si una imagen te angustia, el laboratorio sugiere dejarla y volver a la respiración. Este trabajo, en la terapia junguiana, se acompaña con tiempo." },
   ]);
 
+  LAB.quiz("coraza-segmentos-mitos", [
+  {"t": "Reich describió la coraza muscular como anillos de tensión de los ojos a la pelvis.", "r": "b", "e": "Navarro la organizó en siete segmentos."},
+  {"t": "Navarro proponía empezar el trabajo por el segmento pélvico.", "r": "a", "e": "Proponía empezar por los ojos e ir bajando."},
+  {"t": "La relación entre cada segmento y una emoción está comprobada científicamente.", "r": "a", "e": "Es una hipótesis clínica de esta tradición."},
+  {"t": "La energía orgónica de Reich no tiene respaldo científico.", "r": "b", "e": "Es la parte de su obra que la ciencia no confirmó."},
+  {"t": "Elsworth Baker continuó la orgonomía médica en Estados Unidos.", "r": "b", "e": "Escribió El hombre en la trampa (1967)."}
+  ]);
+  LAB.quiz("energia-caracter-mitos", [
+  {"t": "Pierrakos y Lowen fundaron juntos la bioenergética.", "r": "b", "e": "En 1956."},
+  {"t": "Para Pierrakos, conviene saltear el yo inferior e ir directo al núcleo.", "r": "a", "e": "Proponía reconocer esa capa antes de llegar al núcleo."},
+  {"t": "Boadella habló de centrarse, enraizarse y enfrentar.", "r": "b", "e": "Son las tres corrientes de la biosíntesis."},
+  {"t": "Para Marcher, todos los músculos con problemas están tensos.", "r": "a", "e": "También describió músculos flojos o hiporreactivos."},
+  {"t": "El psicoperistaltismo de Boyesen está confirmado por la investigación.", "r": "a", "e": "Es una hipótesis clínica."}
+  ]);
+  LAB.quiz("conciencia-sensorial-mitos", [
+  {"t": "Elsa Gindler enseñaba a percibir actos simples como estar de pie o respirar.", "r": "b", "e": "Su escuela es una raíz de muchos métodos somáticos."},
+  {"t": "Toda la psicología corporal viene de Wilhelm Reich.", "r": "a", "e": "Una parte importante viene de Gindler y la pedagogía del cuerpo."},
+  {"t": "Charlotte Selver trabajó con Fritz Perls.", "r": "b", "e": "Su conciencia sensorial influyó en la terapia Gestalt."},
+  {"t": "Middendorf proponía imponer un ritmo fijo a la respiración.", "r": "a", "e": "Proponía dejarla venir, dejarla ir y esperar que vuelva."},
+  {"t": "Patricia Stokoe pensaba la expresión corporal para todas las personas.", "r": "b", "e": "No solo para bailarines."}
+  ]);
+  LAB.quiz("cuerpo-memoria-mitos", [
+  {"t": "Rothschild propone desarrollar recursos para calmarse antes de acercarse al trauma.", "r": "b", "e": "Frenar antes de acelerar."},
+  {"t": "Toda persona con trauma necesita revivir sus recuerdos para mejorar.", "r": "a", "e": "A veces alcanza con fortalecer recursos y entender lo que pasó."},
+  {"t": "Pesso describió cinco necesidades: lugar, alimento, apoyo, protección y límites.", "r": "b", "e": "Son las necesidades básicas de su sistema."},
+  {"t": "Imaginar una figura ideal borra lo que pasó.", "r": "a", "e": "No lo borra, pero puede darle al cuerpo una experiencia nueva."},
+  {"t": "Totton piensa el cuerpo en relación con los otros y con el mundo.", "r": "b", "e": "Es la base de la terapia corporal relacional."}
+  ]);
   LAB.quiz("percepcion-gestaltica-mitos", [
   {"t": "Wertheimer estudió el fenómeno phi en 1912, con Köhler y Koffka como sujetos.", "r": "b", "e": "Ese estudio se toma como el nacimiento de la psicología de la Gestalt."},
   {"t": "Para la Gestalt, percibimos sumando sensaciones sueltas.", "r": "a", "e": "Sostuvo lo contrario: percibimos totalidades organizadas."},

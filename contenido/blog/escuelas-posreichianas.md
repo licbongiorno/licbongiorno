@@ -49,6 +49,8 @@ Una teoría que explica cada tensión corporal con una historia emocional result
 
 Si estás en una situación de urgencia o de riesgo, llamá al 911 o al Centro de Asistencia al Suicida: 135 (CABA y GBA) o 0800-345-1435.
 
+Cada autor tiene su propio artículo: [John Pierrakos](/recursos/john-pierrakos/), [David Boadella](/recursos/david-boadella/), [Lisbeth Marcher](/recursos/lisbeth-marcher/) y [Gerda Boyesen](/recursos/gerda-boyesen/).
+
 ## Para seguir
 
 Para ubicar estas escuelas entre las demás, mirá [el mapa de las psicoterapias corporales](/recursos/mapa-de-las-psicoterapias-corporales/). Para probar en primera persona cómo se sienten el tono, la postura y el movimiento, pasá por [el laboratorio de tono, postura y movimiento](/laboratorio-de-tono-postura-y-movimiento/).

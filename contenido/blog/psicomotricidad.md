@@ -47,6 +47,8 @@ También importa lo que no es. No es un método para corregir a un niño ni para
 
 Si un niño tiene dificultades persistentes en el movimiento, el lenguaje, la atención o el vínculo, la psicomotricidad no reemplaza una evaluación médica y psicológica completa. Funciona mejor como parte de un abordaje conjunto. Ante una urgencia, llamá al 911 o al Centro de Asistencia al Suicida (135 en CABA y GBA, 0800-345-1435).
 
+Sobre la expresión corporal en la Argentina, leé [Patricia Stokoe](/recursos/patricia-stokoe/).
+
 ## Para seguir
 
 Para ubicarla entre otras propuestas que trabajan con el cuerpo, podés ver [el mapa de las psicoterapias corporales](/recursos/mapa-de-las-psicoterapias-corporales/) y [el laboratorio de tono, postura y movimiento](/laboratorio-de-tono-postura-y-movimiento/).

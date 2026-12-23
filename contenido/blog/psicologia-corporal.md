@@ -79,6 +79,8 @@ Para el psicoanálisis, el cuerpo es el origen de la vida pulsional; para Jung, 
 - Cuando se habla del cuerpo, conviene no caer en un «todo es psicosomático»: muchas dolencias tienen causas médicas que hay que descartar primero.
 - La psicología corporal no es un solo método, y la calidad de la formación varía mucho. Vale preguntar a quien la ofrece cómo se formó y cómo trabaja el consentimiento.
 
+Para un recorrido por sus autores, leé [los linajes de la psicología corporal](/recursos/linajes-de-la-psicologia-corporal/).
+
 ## Preguntas frecuentes
 
 ### ¿Es lo mismo que la fisioterapia?

@@ -49,6 +49,8 @@ Tiene respaldo la idea general de que el trauma se vive también en el cuerpo y 
 
 Si vivís con síntomas de estrés postraumático, no dejes de consultar por tratamientos psicológicos centrados en el trauma porque un libro, un curso o una práctica corporal prometan más. Si estás en una situación de riesgo, mirá [ayuda urgente](/ayuda-urgente/), llamá al 911 o al Centro de Asistencia al Suicida: 135 (CABA y GBA) o 0800-345-1435 (todo el país).
 
+Sobre otra mirada del trauma en el cuerpo, leé [Babette Rothschild](/recursos/babette-rothschild/).
+
 ## Para seguir
 
 Este tema se ubica dentro de [el mapa de las psicoterapias corporales](/recursos/mapa-de-las-psicoterapias-corporales/). Para probar ejercicios de atención al cuerpo con cuidado, está el [laboratorio de terapias corporales](/laboratorio-de-terapias-corporales/).

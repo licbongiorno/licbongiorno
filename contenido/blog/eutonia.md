@@ -47,6 +47,8 @@ Las ideas de la eutonía se entienden mejor con el cuerpo que con la teoría. Re
 
 Si una persona busca tratamiento para un trastorno, la eutonía no lo reemplaza. Puede ser un complemento para ganar conciencia corporal, siempre que quien la enseñe no la presente como cura. Y si al registrar el cuerpo aparecen recuerdos o emociones que abruman, es mejor llevarlo a una consulta psicológica. Ante una urgencia, llamá al 911 o al Centro de Asistencia al Suicida (135 en CABA y GBA, 0800-345-1435).
 
+Sobre la raíz común de la pedagogía del cuerpo, leé [Elsa Gindler y Charlotte Selver](/recursos/elsa-gindler-y-charlotte-selver/).
+
 ## Para seguir
 
 Para ver cómo se ubica entre otras propuestas, podés recorrer [el mapa de las psicoterapias corporales](/recursos/mapa-de-las-psicoterapias-corporales/) y [el laboratorio de tono, postura y movimiento](/laboratorio-de-tono-postura-y-movimiento/). Y para comparar con el otro método que lleva el apellido Alexander, está el artículo sobre la [técnica Alexander](/recursos/tecnica-alexander/).

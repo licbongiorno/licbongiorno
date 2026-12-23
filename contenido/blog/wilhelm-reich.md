@@ -65,6 +65,8 @@ Conviene separar lo que tiene valor de lo que no. El análisis del carácter y l
 
 Dentro de lo valioso, tampoco hay que confundir teoría con prueba: el modelo de la coraza es una manera de pensar la clínica, y no un hecho comprobado. Hoy el contacto físico en terapia, que Reich usaba con libertad, exige consentimiento claro y un marco muy cuidado, y muchas escuelas trabajan sin tocar. La investigación sobre terapias corporales es variable: algunas prácticas tienen resultados alentadores, otras apenas fueron estudiadas.
 
+Para ver cómo siguió su obra, leé [los linajes de la psicología corporal](/recursos/linajes-de-la-psicologia-corporal/), y los artículos de [Federico Navarro](/recursos/federico-navarro/), [Elsworth Baker](/recursos/elsworth-baker/) y [John Pierrakos](/recursos/john-pierrakos/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la coraza muscular de Reich?

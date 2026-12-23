@@ -66,6 +66,8 @@ Una clase de bioenergética combina observación y movimiento: respiración prof
 
 La psicología corporal actual, con la atención a la respiración, a la postura y a las sensaciones, tiene un linaje que pasa por Lowen. Hoy la investigación sobre la interocepción, la percepción de las señales internas del cuerpo, y las terapias para el trauma que trabajan con el cuerpo retoman la intuición de que lo emocional también se siente por dentro. Algunos ensayos sobre psicoterapia corporal en general muestran resultados prometedores pero heterogéneos, sin que alcancen para respaldar específicamente la bioenergética. Podés ampliar con [respiración y emociones](/recursos/respiracion-y-emociones/), [el cuerpo lleva la cuenta](/recursos/el-cuerpo-lleva-la-cuenta/) y [psicología corporal](/recursos/psicologia-corporal/).
 
+Sobre su socio en la bioenergética, leé [John Pierrakos](/recursos/john-pierrakos/). Para el resto de los autores, [los linajes de la psicología corporal](/recursos/linajes-de-la-psicologia-corporal/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la bioenergética?

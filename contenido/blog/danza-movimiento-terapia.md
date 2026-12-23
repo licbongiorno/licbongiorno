@@ -46,6 +46,8 @@ El psicodrama, otra forma de trabajo grupal con el cuerpo en escena, tiene su pr
 
 En términos prácticos, entonces, la DMT se parece más a una psicoterapia que usa el cuerpo como lenguaje que a una clase de baile con buena intención. Para quien duda entre una cosa y la otra, la pregunta útil es qué busca: si es tratar un malestar, conviene un encuadre terapéutico; si es disfrutar y sumar movimiento a la vida, la danza también tiene su valor.
 
+Sobre la expresión corporal en la Argentina, leé [Patricia Stokoe](/recursos/patricia-stokoe/).
+
 ## Para seguir
 
 Si querés ubicar la DMT entre otras propuestas, mirá [el mapa de las psicoterapias corporales](/recursos/mapa-de-las-psicoterapias-corporales/). Y para explorar cómo se vive el cuerpo en terapia, pasá por [el laboratorio de terapias corporales](/laboratorio-de-terapias-corporales/).

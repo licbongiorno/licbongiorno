@@ -73,6 +73,8 @@ Podés profundizar en [Fritz Perls](/recursos/fritz-perls/), [Laura Perls](/recu
 
 Para un mapa de sus autores y corrientes, leé [las escuelas de la Gestalt](/recursos/escuelas-de-la-gestalt/).
 
+Sobre la conciencia sensorial que influyó en la Gestalt, leé [Elsa Gindler y Charlotte Selver](/recursos/elsa-gindler-y-charlotte-selver/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la terapia Gestalt?
