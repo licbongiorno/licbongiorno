@@ -57,6 +57,8 @@ Si pasadas algunas sesiones sentís que no hay conexión, o que algo no cierra, 
 
 Si estás en una situación de mucho sufrimiento no esperes a encontrar al terapeuta perfecto. Mirá [ayuda urgente](/ayuda-urgente/) o llamá al Centro de Asistencia al Suicida, 135 (CABA y GBA) o 0800-345-1435 (todo el país).
 
+Sobre por qué importa reparar los desencuentros con tu terapeuta, leé [Safran y Muran](/recursos/jeremy-safran-y-christopher-muran/).
+
 ## Preguntas frecuentes
 
 ### ¿Cómo sé si un psicólogo está matriculado?

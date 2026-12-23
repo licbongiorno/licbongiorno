@@ -1,0 +1,161 @@
+<!--{
+  "ruta": "/laboratorio-de-las-rupturas-y-reparaciones/",
+  "titulo": "Laboratorio de las rupturas y reparaciones: Safran y Muran",
+  "descripcion": "Ejercicios relacionales: rupturas de retirada y de confrontación, metacomunicar, los círculos viciosos y preguntar qué está pasando acá.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Rupturas y reparaciones",
+      "/laboratorio-de-las-rupturas-y-reparaciones/"
+    ]
+  ],
+  "antetitulo": "Psicoanálisis relacional",
+  "h1": "Laboratorio de las <em>rupturas y reparaciones</em>",
+  "bajada": "Todo vínculo tiene desencuentros; lo que importa es cómo se reparan. Estos ejercicios toman a Safran y Muran, Paul Wachtel y Edgar Levenson.",
+  "respuesta": "El laboratorio de las rupturas y reparaciones propone ejercicios inspirados en Jeremy Safran, Christopher Muran, Paul Wachtel y Edgar Levenson: reconocer si en una ruptura te retirás o confrontás, practicar la metacomunicación, ver cómo tus expectativas provocan las respuestas que temés y preguntar qué está pasando, en detalle. Son herramientas de reflexión y no reemplazan una terapia.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de las rupturas y reparaciones",
+  "articulos": [
+    "autores-del-psicoanalisis-relacional",
+    "jeremy-safran-y-christopher-muran",
+    "paul-wachtel",
+    "edgar-levenson"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios toman ideas del psicoanálisis relacional para pensar tus vínculos. No son una terapia ni la reemplazan. Si en un vínculo hay violencia o miedo, lo primero es tu seguridad: buscá ayuda.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Safran y Muran estudiaron las rupturas en la alianza terapéutica y mostraron que repararlas es uno de los factores que más ayudan en terapia. Lo mismo vale para cualquier vínculo. Paul Wachtel describió los círculos viciosos en los que nuestras expectativas provocan lo que tememos, y Edgar Levenson propuso una pregunta simple: ¿qué está pasando acá? Para ruptura y reparación en la infancia, mirá el <a href="/laboratorio-de-la-motivacion-y-el-vinculo-temprano/">laboratorio de la motivación y el vínculo temprano</a>.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-del-psicoanalisis-relacional/">los autores del psicoanálisis relacional</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Entre dos.</strong> Lo que pasa en un vínculo no es culpa de uno solo.</li>
+        <li><strong>Con curiosidad.</strong> Mirá lo que pasa antes de juzgarlo.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#tipo">¿Me retiro o confronto?</a>
+      <a href="#metacomunicar">Metacomunicar</a>
+      <a href="#circulo">Tu círculo vicioso</a>
+      <a href="#detalle">¿Qué está pasando acá?</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="tipo" aria-labelledby="t-tipo">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-tipo">¿Me retiro o confronto?</h2>
+      <p class="lab-estacion__bajada">Safran y Muran distinguieron dos formas de ruptura. Pensá en un desencuentro reciente con alguien cercano.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Tipos de ruptura">
+          <label class="opcion"><input type="radio" name="rr-tipo" value="retirada" checked><span>Retirada</span></label>
+          <label class="opcion"><input type="radio" name="rr-tipo" value="confrontacion"><span>Confrontación</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="retirada"><p>Me alejo, callo, digo «todo bien», complazco, cambio de tema.</p></div>
+        <div class="lab-panel" data-lab-panel="confrontacion"><p>Me enojo, critico, reclamo, ataco.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="mi-tipo-de-ruptura" data-lab-form-titulo="Mi forma de romper" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="tr-desencuentro">El desencuentro</label><textarea class="lab-texto" id="tr-desencuentro" rows="1"></textarea></div>
+          <div><label for="tr-hice">¿Me retiré o confronté?</label><textarea class="lab-texto" id="tr-hice" rows="1"></textarea></div>
+          <div><label for="tr-protegia">¿Qué protegía con eso?</label><textarea class="lab-texto" id="tr-protegia" rows="2"></textarea></div>
+          <div><label for="tr-otro">¿Qué hizo el otro?</label><textarea class="lab-texto" id="tr-otro" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/jeremy-safran-y-christopher-muran/">Safran y Muran</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="metacomunicar" aria-labelledby="t-metacomunicar">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-metacomunicar">Metacomunicar</h2>
+      <p class="lab-estacion__bajada">Metacomunicar es hablar de lo que pasa entre los dos, en el momento: sin acusar, describiendo lo que notás y preguntando.</p>
+      <form class="lab-tarjeta" data-lab-form="mi-metacomunicacion" data-lab-form-titulo="Metacomunicar" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="mc-noto">Lo que noto en el vínculo («te noto distante desde ayer»)</label><textarea class="lab-texto" id="mc-noto" rows="2"></textarea></div>
+          <div><label for="mc-yo">Lo que me pasa a mí («y me quedé preocupado»)</label><textarea class="lab-texto" id="mc-yo" rows="2"></textarea></div>
+          <div><label for="mc-pregunta">Una pregunta abierta («¿pasó algo entre nosotros?»)</label><textarea class="lab-texto" id="mc-pregunta" rows="2"></textarea></div>
+          <div><label for="mc-dificil">¿Qué me cuesta de decirlo así?</label><textarea class="lab-texto" id="mc-dificil" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Una metacomunicación no busca tener razón, sino abrir una conversación.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="circulo" aria-labelledby="t-circulo">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-circulo">Tu círculo vicioso</h2>
+      <p class="lab-estacion__bajada">Wachtel mostró que nuestras expectativas guían conductas que provocan en otros las respuestas que tememos. Así se confirma lo que creíamos.</p>
+      <form class="lab-tarjeta" data-lab-form="mi-circulo-vicioso" data-lab-form-titulo="Mi círculo vicioso" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="cv-espero">Lo que espero de los demás («me van a rechazar», «no me van a tomar en serio»)</label><textarea class="lab-texto" id="cv-espero" rows="2"></textarea></div>
+          <div><label for="cv-hago">Lo que hago por esa expectativa (me pongo distante, hablo de más, me anticipo)</label><textarea class="lab-texto" id="cv-hago" rows="2"></textarea></div>
+          <div><label for="cv-responden">Cómo responden los demás</label><textarea class="lab-texto" id="cv-responden" rows="2"></textarea></div>
+          <div><label for="cv-cortar">Un punto donde podría cortar el círculo, desde la conducta</label><textarea class="lab-texto" id="cv-cortar" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/paul-wachtel/">Paul Wachtel</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="detalle" aria-labelledby="t-detalle">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-detalle">¿Qué está pasando acá?</h2>
+      <p class="lab-estacion__bajada">Levenson proponía la indagación detallada: antes de interpretar, saber qué pasó exactamente. Y después preguntarse si algo parecido pasa en la conversación actual.</p>
+      <form class="lab-tarjeta" data-lab-form="que-esta-pasando" data-lab-form-titulo="¿Qué está pasando acá?" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="qp-escena">Una situación que me molestó</label><textarea class="lab-texto" id="qp-escena" rows="1"></textarea></div>
+          <div><label for="qp-detalle">Qué pasó exactamente: quién dijo qué, en qué tono, qué hice después</label><textarea class="lab-texto" id="qp-detalle" rows="4"></textarea></div>
+          <div><label for="qp-interpretacion">La interpretación que hice («me desprecia», «no le importo»)</label><textarea class="lab-texto" id="qp-interpretacion" rows="2"></textarea></div>
+          <div><label for="qp-ahora">¿Pasa algo parecido cuando se lo cuento a alguien?</label><textarea class="lab-texto" id="qp-ahora" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/edgar-levenson/">Edgar Levenson</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="rupturas-reparaciones-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Explorar vínculos y estados del self puede remover emociones intensas. Si sentís que te desconectás de vos mismo con frecuencia, que perdés recuerdos o que algo te desborda, consultá a un profesional. Si estás en peligro, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre el psicoanálisis relacional: el <a href="/laboratorio-del-reconocimiento-mutuo/">laboratorio del reconocimiento mutuo</a>, el <a href="/laboratorio-de-los-estados-del-self/">laboratorio de los estados del self</a>, el <a href="/laboratorio-de-los-momentos-de-encuentro/">laboratorio de los momentos de encuentro</a>. Para el tema relacional conflictivo y los roles recíprocos, mirá el <a href="/laboratorio-de-los-patrones-relacionales/">laboratorio de los patrones relacionales</a>; para los principios organizadores, el <a href="/laboratorio-de-la-intersubjetividad/">de la intersubjetividad</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Safran, J. y Muran, J. C. (2000). <em>Negotiating the Therapeutic Alliance</em>.</li>
+        <li>Wachtel, P. (2008). <em>Relational Theory and the Practice of Psychotherapy</em>.</li>
+        <li>Levenson, E. (1972). <em>The Fallacy of Understanding</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

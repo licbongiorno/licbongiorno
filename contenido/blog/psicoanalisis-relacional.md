@@ -72,6 +72,8 @@ Sobre el uso de la contratransferencia, leé [Paula Heimann](/recursos/paula-hei
 
 Sobre la teoría intersubjetiva, leé [Robert Stolorow y George Atwood](/recursos/robert-stolorow-y-george-atwood/) y [Donna Orange](/recursos/donna-orange/).
 
+Para un recorrido por todos sus autores, leé [los autores del psicoanálisis relacional](/recursos/autores-del-psicoanalisis-relacional/).
+
 ## Para seguir
 
 Ver también [Winnicott](/recursos/donald-winnicott/), [Kohut](/recursos/heinz-kohut/), [yo-tú y yo-ello](/recursos/yo-tu-y-yo-ello/) y el [laboratorio de psicoanálisis de Klein y Winnicott](/laboratorio-psicoanalisis-klein-winnicott/). Los términos están en el [glosario de la psicología occidental](/glosario-de-la-psicologia-occidental/).

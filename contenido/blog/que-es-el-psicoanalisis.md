@@ -60,6 +60,8 @@ Para la tradición británica, leé [la escuela inglesa de psicoanálisis](/recu
 
 Para la psicología del self, leé [la psicología del self después de Kohut](/recursos/la-psicologia-del-self/).
 
+Para el psicoanálisis relacional, leé [los autores del psicoanálisis relacional](/recursos/autores-del-psicoanalisis-relacional/).
+
 ## Preguntas frecuentes
 
 ### ¿Hace falta usar el diván para hacer psicoanálisis?

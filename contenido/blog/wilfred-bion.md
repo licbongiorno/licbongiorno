@@ -68,6 +68,8 @@ La idea de que una mente puede ayudar a otra a pensar lo que no puede pensar sol
 
 Para los demás poskleinianos, leé [la escuela inglesa de psicoanálisis](/recursos/escuela-inglesa-de-psicoanalisis/).
 
+Sobre un autor que desarrolló la ensoñación, leé [Thomas Ogden](/recursos/thomas-ogden/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la función alfa según Bion?

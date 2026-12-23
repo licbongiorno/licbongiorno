@@ -837,6 +837,34 @@
   { t: "Estos ejercicios sirven para acercarse a la propia psique, no para diagnosticarla.", r: "b", e: "Y si una imagen te angustia, el laboratorio sugiere dejarla y volver a la respiración. Este trabajo, en la terapia junguiana, se acompaña con tiempo." },
   ]);
 
+  LAB.quiz("reconocimiento-mutuo-mitos", [
+  {"t": "Para Benjamin, necesitamos ser reconocidos por alguien a quien también reconocemos.", "r": "b", "e": "Es el reconocimiento mutuo."},
+  {"t": "En la lógica del hacedor y el padecido hay lugar para los dos.", "r": "a", "e": "Solo hay lugar para uno: uno hace y el otro padece."},
+  {"t": "Rendirse y someterse son lo mismo para Ghent.", "r": "a", "e": "Rendirse abre y libera; someterse empobrece."},
+  {"t": "Aron pensó la relación terapéutica como mutua pero asimétrica.", "r": "b", "e": "Ambos se influyen, pero los roles son distintos."},
+  {"t": "El tercero, para Benjamin, es un espacio compartido más allá de los dos.", "r": "b", "e": "Permite salir del uno-u-otro."}
+  ]);
+  LAB.quiz("estados-del-self-mitos", [
+  {"t": "Para Bromberg, la salud es tener un self único y sin fisuras.", "r": "a", "e": "Es poder estar en los espacios entre estados distintos."},
+  {"t": "La disociación puede ser una defensa ante el trauma.", "r": "b", "e": "Protege, pero desconecta partes del self."},
+  {"t": "La experiencia no formulada es lo mismo que lo reprimido.", "r": "a", "e": "Lo no formulado nunca llegó a pensarse."},
+  {"t": "Donnel Stern sostiene que pensamos con otros.", "r": "b", "e": "Partners in Thought (2010)."},
+  {"t": "Tener distintos estados del self es siempre un trastorno.", "r": "a", "e": "La multiplicidad es normal; los trastornos disociativos son otra cosa."}
+  ]);
+  LAB.quiz("rupturas-reparaciones-mitos", [
+  {"t": "Safran y Muran distinguieron rupturas de retirada y de confrontación.", "r": "b", "e": "Dos formas de deterioro en la alianza."},
+  {"t": "Reparar rupturas en terapia se asocia con mejores resultados.", "r": "b", "e": "Lo muestran estudios y metaanálisis."},
+  {"t": "Metacomunicar es acusar al otro de lo que hizo.", "r": "a", "e": "Es describir lo que pasa entre los dos y preguntar."},
+  {"t": "Para Wachtel, nuestras conductas pueden provocar lo que tememos.", "r": "b", "e": "Es la psicodinámica cíclica."},
+  {"t": "Levenson proponía interpretar antes de conocer los detalles.", "r": "a", "e": "Proponía la indagación detallada."}
+  ]);
+  LAB.quiz("momentos-encuentro-mitos", [
+  {"t": "Stern llamó sintonía afectiva a copiar exactamente la conducta del otro.", "r": "a", "e": "Es responder al estado interno con otra forma."},
+  {"t": "Para el Grupo de Boston, la terapia cambia solo por la interpretación.", "r": "a", "e": "También por momentos de encuentro y conocimiento implícito."},
+  {"t": "Ogden propuso el tercero analítico.", "r": "b", "e": "Una subjetividad creada entre paciente y analista."},
+  {"t": "Para Hoffman, ritual y espontaneidad son ambos necesarios.", "r": "b", "e": "La tensión entre los dos es terapéutica."},
+  {"t": "Mitchell pensó que la seguridad total en la pareja aviva la pasión.", "r": "a", "e": "Sostuvo que puede apagar el deseo."}
+  ]);
   LAB.quiz("necesidades-self-mitos", [
   {"t": "Para Kohut, al crecer dejamos de necesitar a otros.", "r": "a", "e": "Necesitamos selfobjetos toda la vida; cambia la forma."},
   {"t": "El espejamiento es que alguien refleje con alegría lo que somos.", "r": "b", "e": "Es una de las tres necesidades básicas del self."},

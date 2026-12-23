@@ -68,6 +68,8 @@ Tampoco conviene exagerar el alcance de la «síntesis». No todo conflicto se r
 
 Sobre un filósofo que lee a Hegel con Lacan, leé [Slavoj Žižek](/recursos/slavoj-zizek/).
 
+Sobre el reconocimiento en el psicoanálisis, leé [Jessica Benjamin](/recursos/jessica-benjamin/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la dialéctica de Hegel?

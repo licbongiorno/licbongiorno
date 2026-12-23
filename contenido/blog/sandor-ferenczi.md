@@ -64,6 +64,8 @@ No hay que idealizarlo. Sus experimentos, como el análisis mutuo, borraron lím
 
 De Ferenczi nos queda la actitud: tomar en serio la experiencia del paciente, ser honesto con los propios errores y cuidar la forma en que se escucha. Sobre cómo los vínculos tempranos marcan los posteriores, mirá [el apego](/recursos/el-apego/).
 
+Sobre su redescubrimiento por los relacionales, leé [Lewis Aron](/recursos/lewis-aron/) y [los autores del psicoanálisis relacional](/recursos/autores-del-psicoanalisis-relacional/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la confusión de lenguas según Ferenczi?

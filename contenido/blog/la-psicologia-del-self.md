@@ -55,6 +55,8 @@ Más en [el narcisismo](/recursos/narcisismo/) y [la empatía](/recursos/la-empa
 - **Críticas.** Otto Kernberg y otros le reprocharon descuidar la agresión y el conflicto. Más en [Otto Kernberg](/recursos/otto-kernberg/).
 - **Evidencia.** La investigación con bebés le dio un apoyo parcial; muchas ideas siguen siendo clínicas.
 
+Para la corriente vecina, leé [los autores del psicoanálisis relacional](/recursos/autores-del-psicoanalisis-relacional/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es un selfobjeto?

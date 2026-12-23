@@ -61,6 +61,8 @@ Su mirada se nota en la terapia de pareja y de familia: preguntar si el amor es 
 
 Las ideas de Fromm son teoría social y psicológica, no hallazgos medidos: su tipología de caracteres no se validó con instrumentos y es difícil de poner a prueba. Fue criticado por un optimismo sobre la naturaleza humana que otros consideran ingenuo, y *El arte de amar* se leyó, a veces, como un libro de autoayuda, cuando es un ensayo con ambición filosófica. Aun así, su pregunta sigue siendo útil: cuánto de lo que sentimos como «propio» es, en realidad, lo que el entorno nos pide. Conviene leerlo como un mirador, no como una guía de conducta.
 
+Sobre la tradición del Instituto William Alanson White, leé [Edgar Levenson](/recursos/edgar-levenson/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué dice Erich Fromm en El arte de amar?

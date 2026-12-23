@@ -62,6 +62,8 @@ Su herencia más visible es el psicoanálisis interpersonal y relacional, con au
 
 Conviene separar planos. La terapia interpersonal tiene ensayos clínicos, pero es un desarrollo posterior y distinto. Los conceptos propios de Sullivan, como las personificaciones o los modos de experiencia, son teoría clínica con poca investigación directa. Lo mismo vale para su trabajo en Sheppard Pratt: se conoce por testimonios y registros de la época, no por estudios controlados modernos. Y como su obra se publicó sobre todo a partir de notas de clases, su lenguaje es denso y muchas veces difícil de leer. Hoy se lo lee como un pionero que abrió una pregunta, no como una teoría cerrada.
 
+Sobre sus herederos en el psicoanálisis relacional, leé [los autores del psicoanálisis relacional](/recursos/autores-del-psicoanalisis-relacional/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la psiquiatría interpersonal de Sullivan?

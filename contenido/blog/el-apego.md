@@ -79,6 +79,8 @@ La teoría del apego es una de las más estudiadas de la psicología del desarro
 
 Sobre la investigación microanalítica madre-bebé, leé [Beatrice Beebe y Frank Lachmann](/recursos/beatrice-beebe-y-frank-lachmann/).
 
+Sobre la sintonía afectiva y el mundo interpersonal del bebé, leé [Daniel Stern](/recursos/daniel-stern/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es el apego en psicología?
