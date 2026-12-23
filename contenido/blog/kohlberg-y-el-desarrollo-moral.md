@@ -62,6 +62,8 @@ No conviene usar los estadios para etiquetar personas («esa gente está en el e
 
 Sobre la crítica de su discípula, que propuso la ética del cuidado, leé [Carol Gilligan](/recursos/carol-gilligan/).
 
+Para otros autores del desarrollo, leé [la psicología del desarrollo a lo largo de la vida](/recursos/psicologia-del-desarrollo-a-lo-largo-de-la-vida/).
+
 ## Preguntas frecuentes
 
 ### ¿Cuáles son los niveles de Kohlberg?

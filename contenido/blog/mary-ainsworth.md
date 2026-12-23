@@ -63,6 +63,8 @@ Los hallazgos de Ainsworth sostienen programas para madres, padres y cuidadores,
 
 Hay varios para tener presentes. La situación extraña se diseñó con familias de clase media occidental, y la distribución de los estilos varía entre culturas, como mostró un metaanálisis de van IJzendoorn y Kroonenberg (1988). La relación entre sensibilidad materna y apego seguro existe, pero es moderada, según otro metaanálisis (De Wolff y van IJzendoorn, 1997): el temperamento del bebé, el contexto y los demás cuidadores también cuentan. Los estilos describen un patrón en una relación concreta, no un rasgo fijo de la persona, y pueden cambiar con nuevas experiencias. Y hablar de «la madre» deja afuera a los padres y a otras figuras de cuidado, que también construyen apego. Un test de estilos de apego para adultos no es lo mismo que la situación extraña, y no sirve para diagnosticar. Ver [John Bowlby](/recursos/john-bowlby/).
 
+Para otros autores del desarrollo, leé [la psicología del desarrollo a lo largo de la vida](/recursos/psicologia-del-desarrollo-a-lo-largo-de-la-vida/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la situación extraña de Ainsworth?

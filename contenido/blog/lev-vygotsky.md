@@ -70,6 +70,8 @@ Se usa en la escuela, en la formación de docentes y en la evaluación dinámica
 
 Sobre sus discípulos y herederos, leé [la psicología rusa después de Vygotsky](/recursos/la-psicologia-rusa-despues-de-vygotsky/).
 
+Sobre una idea afín a la zona de desarrollo próximo, leé [Jerome Bruner](/recursos/jerome-bruner/) y su andamiaje.
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la zona de desarrollo próximo?

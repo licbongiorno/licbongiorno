@@ -71,6 +71,8 @@ Los bebés que Spitz observó vivían, además, en condiciones precarias: poca e
 
 Sobre estudios parecidos en Praga, leé [Langmeier y Matějček](/recursos/langmeier-y-matejcek/).
 
+Sobre una institución que mostró que el cuidado de calidad cambia todo, leé [Emmi Pikler](/recursos/emmi-pikler/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es el hospitalismo?

@@ -83,6 +83,8 @@ Aberastury y Knobel escribieron desde una teoría psicoanalítica; sus tres duel
 
 Si preocupa una posible depresión, ver [depresión: señales y tratamiento](/recursos/depresion-senales-y-tratamiento/) y [prevención del suicidio](/recursos/prevencion-del-suicidio/), y ante cualquier urgencia, [Ayuda urgente](/ayuda-urgente/).
 
+Sobre la etapa que sigue, leé [la adultez emergente](/recursos/jeffrey-arnett-y-la-adultez-emergente/).
+
 ## Preguntas frecuentes
 
 ### ¿Es normal que mi hijo adolescente no quiera hablar conmigo?

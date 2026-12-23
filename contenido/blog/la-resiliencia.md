@@ -72,6 +72,8 @@ Desde un enfoque integrativo, la resiliencia no se «instala»: se acompaña. El
 
 Para profundizar en la investigación, leé sobre [Ann Masten](/recursos/ann-masten/) y la resiliencia como magia ordinaria, y probá el [laboratorio de la esperanza y la resiliencia](/laboratorio-de-la-esperanza-y-la-resiliencia/).
 
+Sobre los estudios clásicos, leé [Emmy Werner](/recursos/emmy-werner/) y [Michael Rutter](/recursos/michael-rutter/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la resiliencia en psicología?

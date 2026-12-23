@@ -62,6 +62,8 @@ Si un niño parece haber dejado de jugar, juega siempre lo mismo con mucha angus
 
 Sobre el juego de roles en la psicología rusa, leé [Daniil Elkonin](/recursos/daniil-elkonin/).
 
+Sobre el juego autónomo en la primera infancia, leé [Emmi Pikler](/recursos/emmi-pikler/) y [Maria Montessori](/recursos/maria-montessori/).
+
 ## Preguntas frecuentes
 
 ### ¿Jugar es una pérdida de tiempo?

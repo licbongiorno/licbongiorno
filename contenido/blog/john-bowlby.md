@@ -67,6 +67,8 @@ Sobre su colaborador en el estudio del duelo, leé [Colin Murray Parkes](/recurs
 
 Sobre un antecedente húngaro de la teoría del apego, leé [Imre Hermann](/recursos/imre-hermann/), y sobre la privación infantil en Praga, [Langmeier y Matějček](/recursos/langmeier-y-matejcek/).
 
+Sobre los experimentos con monos que apoyaron su teoría, leé [Harry Harlow](/recursos/harry-harlow/); sobre su revisión crítica, [Michael Rutter](/recursos/michael-rutter/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la teoría del apego de Bowlby?

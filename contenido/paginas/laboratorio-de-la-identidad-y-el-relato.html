@@ -1,0 +1,162 @@
+<!--{
+  "ruta": "/laboratorio-de-la-identidad-y-el-relato/",
+  "titulo": "Laboratorio de identidad y relato: Marcia, Arnett y Bruner",
+  "descripcion": "Ejercicios de desarrollo: tus estados de identidad por área, la adultez emergente, tu relato de vida y el andamiaje.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Identidad y relato",
+      "/laboratorio-de-la-identidad-y-el-relato/"
+    ]
+  ],
+  "antetitulo": "Psicología del desarrollo",
+  "h1": "Laboratorio de <em>la identidad y el relato</em>",
+  "bajada": "¿Elegiste o heredaste lo que sos? Estos ejercicios toman a James Marcia, Jeffrey Arnett y Jerome Bruner.",
+  "respuesta": "El laboratorio de la identidad y el relato propone ejercicios inspirados en James Marcia, Jeffrey Arnett y Jerome Bruner: ubicar tus estados de identidad en distintas áreas, pensar la etapa de la adultez emergente, escribir tu relato de vida de dos maneras y recordar quién te dio andamiaje. Son herramientas de reflexión y no reemplazan una consulta.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de la identidad y el relato",
+  "articulos": [
+    "psicologia-del-desarrollo-a-lo-largo-de-la-vida",
+    "james-marcia",
+    "jeffrey-arnett-y-la-adultez-emergente",
+    "jerome-bruner"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios toman ideas de la psicología del desarrollo para pensar tu historia, la de tus hijos o la de tus mayores. Las etapas son orientativas, no reglas. No reemplazan una consulta ni una evaluación del desarrollo.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>James Marcia describió cuatro estados de identidad según la exploración y el compromiso. Jeffrey Arnett propuso la adultez emergente, entre los 18 y los 25 años. Jerome Bruner mostró que damos sentido a la vida contando historias y describió el andamiaje.</p>
+        <p>Para el marco general, leé <a href="/recursos/psicologia-del-desarrollo-a-lo-largo-de-la-vida/">la psicología del desarrollo a lo largo de la vida</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin culpas.</strong> No se trata de buscar responsables.</li>
+        <li><strong>Con perspectiva.</strong> El desarrollo dura toda la vida.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#estados">Tus estados de identidad</a>
+      <a href="#emergente">La adultez emergente</a>
+      <a href="#relato">Tu relato de vida</a>
+      <a href="#andamio">Quién te dio andamiaje</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="estados" aria-labelledby="t-estados">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-estados">Tus estados de identidad</h2>
+      <p class="lab-estacion__bajada">Marcia propuso que podemos estar en distintos estados según el área de la vida.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Cuatro estados">
+          <label class="opcion"><input type="radio" name="ir-estados" value="difusion" checked><span>Difusión</span></label>
+          <label class="opcion"><input type="radio" name="ir-estados" value="hipotecada"><span>Hipotecada</span></label>
+          <label class="opcion"><input type="radio" name="ir-estados" value="moratoria"><span>Moratoria</span></label>
+          <label class="opcion"><input type="radio" name="ir-estados" value="lograda"><span>Lograda</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="difusion"><p>No exploré ni me comprometí.</p></div>
+        <div class="lab-panel" data-lab-panel="hipotecada"><p>Me comprometí sin explorar.</p></div>
+        <div class="lab-panel" data-lab-panel="moratoria"><p>Estoy explorando, sin comprometerme todavía.</p></div>
+        <div class="lab-panel" data-lab-panel="lograda"><p>Exploré y elegí.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="mis-estados" data-lab-form-titulo="Mis estados" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="me-trabajo">Trabajo o estudio: ¿en qué estado estoy?</label><textarea class="lab-texto" id="me-trabajo" rows="1"></textarea></div>
+          <div><label for="me-valores">Valores o creencias</label><textarea class="lab-texto" id="me-valores" rows="1"></textarea></div>
+          <div><label for="me-vinculos">Vínculos y pareja</label><textarea class="lab-texto" id="me-vinculos" rows="1"></textarea></div>
+          <div><label for="me-explorar">Un área que me gustaría explorar más</label><textarea class="lab-texto" id="me-explorar" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/james-marcia/">James Marcia</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="emergente" aria-labelledby="t-emergente">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-emergente">La adultez emergente</h2>
+      <p class="lab-estacion__bajada">Arnett describió una etapa de exploración e inestabilidad. Si estás en ella o la recordás, revisala.</p>
+      <form class="lab-tarjeta" data-lab-form="adultez-emergente" data-lab-form-titulo="Adultez emergente" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ae-explore">Qué exploré (o estoy explorando)</label><textarea class="lab-texto" id="ae-explore" rows="2"></textarea></div>
+          <div><label for="ae-inestable">Qué fue (o es) inestable</label><textarea class="lab-texto" id="ae-inestable" rows="1"></textarea></div>
+          <div><label for="ae-entre">¿Me siento (o me sentía) entre dos etapas?</label><textarea class="lab-texto" id="ae-entre" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Si la incertidumbre se volvió angustia intensa, consultá. Más en <a href="/recursos/jeffrey-arnett-y-la-adultez-emergente/">Jeffrey Arnett</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="relato" aria-labelledby="t-relato">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-relato">Tu relato de vida</h2>
+      <p class="lab-estacion__bajada">Bruner mostró que damos sentido contando historias. Contá un hecho difícil de dos maneras.</p>
+      <form class="lab-tarjeta" data-lab-form="mi-relato" data-lab-form-titulo="Mi relato" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="mr-hecho">Un hecho difícil</label><textarea class="lab-texto" id="mr-hecho" rows="1"></textarea></div>
+          <div><label for="mr-uno">Contado como derrota</label><textarea class="lab-texto" id="mr-uno" rows="2"></textarea></div>
+          <div><label for="mr-dos">Contado como capítulo de aprendizaje o de cambio</label><textarea class="lab-texto" id="mr-dos" rows="2"></textarea></div>
+          <div><label for="mr-cual">¿Cuál se acerca más a cómo quiero vivirlo?</label><textarea class="lab-texto" id="mr-cual" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">No se trata de negar el dolor, sino de ampliar el relato.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="andamio" aria-labelledby="t-andamio">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-andamio">Quién te dio andamiaje</h2>
+      <p class="lab-estacion__bajada">Bruner llamó andamiaje al apoyo que se retira cuando ya podés solo.</p>
+      <form class="lab-tarjeta" data-lab-form="andamiaje" data-lab-form-titulo="Andamiaje" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="an-quien">Alguien que me enseñó algo así</label><textarea class="lab-texto" id="an-quien" rows="1"></textarea></div>
+          <div><label for="an-como">Cómo me ayudó y cómo se retiró</label><textarea class="lab-texto" id="an-como" rows="2"></textarea></div>
+          <div><label for="an-yo">A quién puedo dar andamiaje hoy</label><textarea class="lab-texto" id="an-yo" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/jerome-bruner/">Jerome Bruner</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="identidad-relato-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Mirar la propia infancia puede remover recuerdos difíciles. Si te preocupa el desarrollo de un chico, consultá con su pediatra. Si estás en riesgo, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre psicología del desarrollo: el <a href="/laboratorio-del-ecosistema/">laboratorio del ecosistema</a>, el <a href="/laboratorio-del-temperamento-y-el-ambiente/">laboratorio del temperamento y el ambiente</a>, el <a href="/laboratorio-de-envejecer-bien/">laboratorio de envejecer bien</a>. Para el apego y la crianza, mirá el <a href="/laboratorio-del-desarrollo-y-el-apego/">laboratorio del desarrollo y el apego</a> y el <a href="/laboratorio-de-crianza/">de crianza</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Marcia, J. E. (1966). Development and validation of ego-identity status.</li>
+        <li>Arnett, J. J. (2000). Emerging adulthood.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

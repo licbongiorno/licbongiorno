@@ -68,6 +68,8 @@ Con todo, su aporte duradero no depende de las edades exactas: es la imagen de u
 
 Sobre la psicoanalista que lo analizó en Ginebra, leé [Sabina Spielrein](/recursos/sabina-spielrein/).
 
+Para otros autores del desarrollo, de Montessori a Baltes, leé [la psicología del desarrollo a lo largo de la vida](/recursos/psicologia-del-desarrollo-a-lo-largo-de-la-vida/).
+
 ## Preguntas frecuentes
 
 ### ¿Cuáles son las etapas del desarrollo de Piaget?

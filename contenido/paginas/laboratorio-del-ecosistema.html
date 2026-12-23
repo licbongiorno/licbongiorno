@@ -1,0 +1,163 @@
+<!--{
+  "ruta": "/laboratorio-del-ecosistema/",
+  "titulo": "Laboratorio del ecosistema: Bronfenbrenner, Werner y Rutter",
+  "descripcion": "Ejercicios de psicología del desarrollo: los círculos de tu ecosistema, tus factores protectores, los puntos de giro y la cooperación.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Ecosistema",
+      "/laboratorio-del-ecosistema/"
+    ]
+  ],
+  "antetitulo": "Psicología del desarrollo",
+  "h1": "Laboratorio <em>del ecosistema</em>",
+  "bajada": "¿Qué te sostuvo para llegar hasta acá? Estos ejercicios toman a Urie Bronfenbrenner, Emmy Werner, Michael Rutter y Michael Tomasello.",
+  "respuesta": "El laboratorio del ecosistema propone ejercicios inspirados en Urie Bronfenbrenner, Emmy Werner, Michael Rutter y Michael Tomasello: dibujar los círculos de tu ecosistema, identificar los factores que te protegieron, reconocer puntos de giro en tu vida y notar dónde cooperás. Son herramientas de reflexión y no reemplazan una consulta.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio del ecosistema",
+  "articulos": [
+    "psicologia-del-desarrollo-a-lo-largo-de-la-vida",
+    "urie-bronfenbrenner",
+    "emmy-werner",
+    "michael-rutter"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios toman ideas de la psicología del desarrollo para pensar tu historia, la de tus hijos o la de tus mayores. Las etapas son orientativas, no reglas. No reemplazan una consulta ni una evaluación del desarrollo.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Urie Bronfenbrenner propuso que nos desarrollamos en sistemas encajados, de la familia a la cultura. Emmy Werner mostró que muchos chicos de alto riesgo salen adelante si tienen al menos un adulto que los sostiene. Michael Rutter estudió la recuperación después de la adversidad. Michael Tomasello estudió la cooperación.</p>
+        <p>Para el marco general, leé <a href="/recursos/psicologia-del-desarrollo-a-lo-largo-de-la-vida/">la psicología del desarrollo a lo largo de la vida</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin culpas.</strong> No se trata de buscar responsables.</li>
+        <li><strong>Con perspectiva.</strong> El desarrollo dura toda la vida.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#circulos">Los círculos de tu ecosistema</a>
+      <a href="#proteccion">Tus factores protectores</a>
+      <a href="#giro">Los puntos de giro</a>
+      <a href="#cooperar">Cooperar</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="circulos" aria-labelledby="t-circulos">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-circulos">Los círculos de tu ecosistema</h2>
+      <p class="lab-estacion__bajada">Dibujá círculos concéntricos con vos en el centro y completá cada nivel.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Los sistemas">
+          <label class="opcion"><input type="radio" name="ec-circulos" value="micro" checked><span>Microsistema</span></label>
+          <label class="opcion"><input type="radio" name="ec-circulos" value="meso"><span>Mesosistema</span></label>
+          <label class="opcion"><input type="radio" name="ec-circulos" value="exo"><span>Exosistema</span></label>
+          <label class="opcion"><input type="radio" name="ec-circulos" value="macro"><span>Macrosistema</span></label>
+          <label class="opcion"><input type="radio" name="ec-circulos" value="crono"><span>Cronosistema</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="micro"><p>Familia, escuela, trabajo, amigos.</p></div>
+        <div class="lab-panel" data-lab-panel="meso"><p>Cómo se conectan esos entornos.</p></div>
+        <div class="lab-panel" data-lab-panel="exo"><p>Lo que te afecta sin que participes, como el trabajo de otros.</p></div>
+        <div class="lab-panel" data-lab-panel="macro"><p>La cultura, la economía, las leyes.</p></div>
+        <div class="lab-panel" data-lab-panel="crono"><p>El momento histórico y los cambios en el tiempo.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="mis-circulos" data-lab-form-titulo="Mis círculos" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="mc-micro">Mi microsistema</label><textarea class="lab-texto" id="mc-micro" rows="2"></textarea></div>
+          <div><label for="mc-meso">Cómo se conectan (o chocan) mis entornos</label><textarea class="lab-texto" id="mc-meso" rows="2"></textarea></div>
+          <div><label for="mc-macro">Algo de la cultura o la época que me influye</label><textarea class="lab-texto" id="mc-macro" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/urie-bronfenbrenner/">Urie Bronfenbrenner</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="proteccion" aria-labelledby="t-proteccion">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-proteccion">Tus factores protectores</h2>
+      <p class="lab-estacion__bajada">Werner encontró que casi siempre había al menos un adulto que sostenía a los chicos que salían adelante. ¿Quién fue esa persona para vos?</p>
+      <form class="lab-tarjeta" data-lab-form="factores-protectores" data-lab-form-titulo="Factores protectores" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="fp-persona">Una persona que me sostuvo</label><textarea class="lab-texto" id="fp-persona" rows="1"></textarea></div>
+          <div><label for="fp-como">Cómo lo hizo</label><textarea class="lab-texto" id="fp-como" rows="2"></textarea></div>
+          <div><label for="fp-mio">Algo mío que me ayudó (un rasgo, una habilidad)</label><textarea class="lab-texto" id="fp-mio" rows="1"></textarea></div>
+          <div><label for="fp-hoy">¿Para quién puedo ser esa persona hoy?</label><textarea class="lab-texto" id="fp-hoy" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/emmy-werner/">Emmy Werner</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="giro" aria-labelledby="t-giro">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-giro">Los puntos de giro</h2>
+      <p class="lab-estacion__bajada">Rutter llamó puntos de giro a experiencias que cambian una trayectoria: una mudanza, un vínculo, una oportunidad.</p>
+      <form class="lab-tarjeta" data-lab-form="puntos-de-giro" data-lab-form-titulo="Puntos de giro" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="pg-cual">Un punto de giro en mi vida</label><textarea class="lab-texto" id="pg-cual" rows="2"></textarea></div>
+          <div><label for="pg-cambio">Qué cambió a partir de ahí</label><textarea class="lab-texto" id="pg-cambio" rows="2"></textarea></div>
+          <div><label for="pg-proximo">¿Qué punto de giro podría buscar ahora?</label><textarea class="lab-texto" id="pg-proximo" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/michael-rutter/">Michael Rutter</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="cooperar" aria-labelledby="t-cooperar">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-cooperar">Cooperar</h2>
+      <p class="lab-estacion__bajada">Tomasello mostró que los chicos ayudan sin que se lo pidan. Mirá la cooperación en tu vida.</p>
+      <form class="lab-tarjeta" data-lab-form="cooperar" data-lab-form-titulo="Cooperar" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="co-ayude">Una vez que ayudé sin que me lo pidieran</label><textarea class="lab-texto" id="co-ayude" rows="1"></textarea></div>
+          <div><label for="co-ayudaron">Una vez que me ayudaron así</label><textarea class="lab-texto" id="co-ayudaron" rows="1"></textarea></div>
+          <div><label for="co-comun">Una meta que comparto con otros</label><textarea class="lab-texto" id="co-comun" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/michael-tomasello/">Michael Tomasello</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="ecosistema-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Mirar la propia infancia puede remover recuerdos difíciles. Si te preocupa el desarrollo de un chico, consultá con su pediatra. Si estás en riesgo, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre psicología del desarrollo: el <a href="/laboratorio-del-temperamento-y-el-ambiente/">laboratorio del temperamento y el ambiente</a>, el <a href="/laboratorio-de-la-identidad-y-el-relato/">laboratorio de la identidad y el relato</a>, el <a href="/laboratorio-de-envejecer-bien/">laboratorio de envejecer bien</a>. Para el apego y la crianza, mirá el <a href="/laboratorio-del-desarrollo-y-el-apego/">laboratorio del desarrollo y el apego</a> y el <a href="/laboratorio-de-crianza/">de crianza</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Bronfenbrenner, U. (1979). <em>The Ecology of Human Development</em>.</li>
+        <li>Werner, E. E. y Smith, R. S. (1992). <em>Overcoming the Odds</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

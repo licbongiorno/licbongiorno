@@ -64,6 +64,8 @@ Las etapas de Erikson salieron de la observación clínica y de la cultura de Es
 
 Sobre la moratoria en Japón, leé [Keigo Okonogi](/recursos/keigo-okonogi/), y sobre la identidad en India, [Anand Paranjpe](/recursos/anand-paranjpe/).
 
+Sobre los estados de identidad que se inspiraron en su obra, leé [James Marcia](/recursos/james-marcia/).
+
 ## Preguntas frecuentes
 
 ### ¿Cuáles son las etapas de Erikson?

@@ -1,0 +1,159 @@
+<!--{
+  "ruta": "/laboratorio-de-envejecer-bien/",
+  "titulo": "Laboratorio de envejecer bien: Baltes y Carstensen",
+  "descripcion": "Ejercicios de desarrollo: selección, optimización y compensación, tu horizonte temporal, los vínculos que importan y la sabiduría.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Envejecer bien",
+      "/laboratorio-de-envejecer-bien/"
+    ]
+  ],
+  "antetitulo": "Psicología del desarrollo",
+  "h1": "Laboratorio de <em>envejecer bien</em>",
+  "bajada": "¿Qué elegís cuidar cuando el tiempo se vuelve valioso? Estos ejercicios toman a Paul Baltes y Laura Carstensen.",
+  "respuesta": "El laboratorio de envejecer bien propone ejercicios inspirados en Paul Baltes y Laura Carstensen: aplicar la selección, optimización y compensación a una actividad, pensar tu horizonte temporal, revisar tus vínculos significativos y escribir algo de lo que la vida te enseñó. Sirve para cualquier edad. Son herramientas de reflexión y no reemplazan una consulta.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de envejecer bien",
+  "articulos": [
+    "psicologia-del-desarrollo-a-lo-largo-de-la-vida",
+    "paul-baltes",
+    "laura-carstensen",
+    "vejez-y-jubilacion"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios toman ideas de la psicología del desarrollo para pensar tu historia, la de tus hijos o la de tus mayores. Las etapas son orientativas, no reglas. No reemplazan una consulta ni una evaluación del desarrollo.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Paul Baltes propuso que el desarrollo dura toda la vida y combina ganancias y pérdidas, y describió tres estrategias para envejecer bien: selección, optimización y compensación. Laura Carstensen mostró que, cuando el tiempo se percibe limitado, elegimos vínculos y metas con más sentido.</p>
+        <p>Para el marco general, leé <a href="/recursos/psicologia-del-desarrollo-a-lo-largo-de-la-vida/">la psicología del desarrollo a lo largo de la vida</a>. Más en <a href="/recursos/vejez-y-jubilacion/">la vejez y la jubilación</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin culpas.</strong> No se trata de buscar responsables.</li>
+        <li><strong>Con perspectiva.</strong> El desarrollo dura toda la vida.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#soc">Selección, optimización y compensación</a>
+      <a href="#horizonte">Tu horizonte temporal</a>
+      <a href="#vinculos">Los vínculos que importan</a>
+      <a href="#sabiduria">Lo que la vida te enseñó</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="soc" aria-labelledby="t-soc">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-soc">Selección, optimización y compensación</h2>
+      <p class="lab-estacion__bajada">Pensá en una actividad que te importa y que se volvió más difícil.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Tres estrategias">
+          <label class="opcion"><input type="radio" name="eb-soc" value="seleccion" checked><span>Selección</span></label>
+          <label class="opcion"><input type="radio" name="eb-soc" value="optimizacion"><span>Optimización</span></label>
+          <label class="opcion"><input type="radio" name="eb-soc" value="compensacion"><span>Compensación</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="seleccion"><p>Elegir en qué concentrarse.</p></div>
+        <div class="lab-panel" data-lab-panel="optimizacion"><p>Invertir para mejorar en eso.</p></div>
+        <div class="lab-panel" data-lab-panel="compensacion"><p>Buscar otros medios cuando algo se pierde.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="mi-soc" data-lab-form-titulo="Mi SOC" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="ms-actividad">La actividad</label><textarea class="lab-texto" id="ms-actividad" rows="1"></textarea></div>
+          <div><label for="ms-seleccion">Qué parte elijo conservar</label><textarea class="lab-texto" id="ms-seleccion" rows="1"></textarea></div>
+          <div><label for="ms-optimizacion">Cómo puedo practicarla mejor</label><textarea class="lab-texto" id="ms-optimizacion" rows="1"></textarea></div>
+          <div><label for="ms-compensacion">Qué ayuda puedo usar</label><textarea class="lab-texto" id="ms-compensacion" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/paul-baltes/">Paul Baltes</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="horizonte" aria-labelledby="t-horizonte">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-horizonte">Tu horizonte temporal</h2>
+      <p class="lab-estacion__bajada">Carstensen mostró que cómo percibimos el tiempo cambia lo que priorizamos, a cualquier edad.</p>
+      <form class="lab-tarjeta" data-lab-form="horizonte" data-lab-form-titulo="Horizonte" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ho-si">Si supiera que me quedan pocos años sanos, qué priorizaría</label><textarea class="lab-texto" id="ho-si" rows="2"></textarea></div>
+          <div><label for="ho-hoy">Qué de eso ya hago</label><textarea class="lab-texto" id="ho-hoy" rows="1"></textarea></div>
+          <div><label for="ho-paso">Un paso para hacer más</label><textarea class="lab-texto" id="ho-paso" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/laura-carstensen/">Laura Carstensen</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="vinculos" aria-labelledby="t-vinculos">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-vinculos">Los vínculos que importan</h2>
+      <p class="lab-estacion__bajada">Con los años, muchas personas reducen su red pero la hacen más significativa.</p>
+      <form class="lab-tarjeta" data-lab-form="vinculos-importan" data-lab-form-titulo="Vínculos que importan" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="vi-cerca">Las personas que más me importan</label><textarea class="lab-texto" id="vi-cerca" rows="2"></textarea></div>
+          <div><label for="vi-tiempo">Cuánto tiempo les dedico</label><textarea class="lab-texto" id="vi-tiempo" rows="1"></textarea></div>
+          <div><label for="vi-soltar">Un compromiso social que podría soltar</label><textarea class="lab-texto" id="vi-soltar" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Si la soledad pesa, buscá espacios de encuentro y, si hace falta, consultá.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="sabiduria" aria-labelledby="t-sabiduria">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-sabiduria">Lo que la vida te enseñó</h2>
+      <p class="lab-estacion__bajada">El paradigma de Berlín, de Baltes, estudió la sabiduría como saber sobre la vida. Escribí algo de lo tuyo.</p>
+      <form class="lab-tarjeta" data-lab-form="sabiduria" data-lab-form-titulo="Sabiduría" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="sa-aprendi">Algo que aprendí y me hubiera gustado saber antes</label><textarea class="lab-texto" id="sa-aprendi" rows="2"></textarea></div>
+          <div><label for="sa-dudas">Algo de lo que hoy tengo más dudas que antes</label><textarea class="lab-texto" id="sa-dudas" rows="1"></textarea></div>
+          <div><label for="sa-legar">A quién me gustaría transmitírselo</label><textarea class="lab-texto" id="sa-legar" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">La sabiduría incluye saber que no todo se sabe.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="envejecer-bien-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Mirar la propia infancia puede remover recuerdos difíciles. Si te preocupa el desarrollo de un chico, consultá con su pediatra. Si estás en riesgo, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre psicología del desarrollo: el <a href="/laboratorio-del-ecosistema/">laboratorio del ecosistema</a>, el <a href="/laboratorio-del-temperamento-y-el-ambiente/">laboratorio del temperamento y el ambiente</a>, el <a href="/laboratorio-de-la-identidad-y-el-relato/">laboratorio de la identidad y el relato</a>. Para el apego y la crianza, mirá el <a href="/laboratorio-del-desarrollo-y-el-apego/">laboratorio del desarrollo y el apego</a> y el <a href="/laboratorio-de-crianza/">de crianza</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Baltes, P. B. y Baltes, M. M. (1990). <em>Successful Aging</em>.</li>
+        <li>Carstensen, L. L. y colaboradores (1999). Taking time seriously.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

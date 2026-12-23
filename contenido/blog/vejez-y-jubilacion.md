@@ -47,6 +47,8 @@ Tiene respaldo que las prioridades emocionales cambian con la percepción del ti
 
 Algunas tristezas de esta etapa son esperables: duelos, cambios de rol, nostalgia. Pero si el ánimo bajo se sostiene durante semanas, si aparece desinterés por todo, aislamiento, problemas de sueño o pensamientos de no querer vivir, no es «cosa de la edad»: es motivo de consulta. En una situación de riesgo, la ayuda está en [ayuda urgente](/ayuda-urgente/), en el 911, o en el Centro de Asistencia al Suicida, 135 (CABA y GBA) o 0800-345-1435 (todo el país).
 
+Sobre cómo envejecer bien, leé [Paul Baltes](/recursos/paul-baltes/) y [Laura Carstensen](/recursos/laura-carstensen/).
+
 ## Para seguir
 
 - Pensar qué da sentido hoy: [ikigai](/recursos/ikigai/) y [el laboratorio de sentido](/laboratorio-de-sentido/).

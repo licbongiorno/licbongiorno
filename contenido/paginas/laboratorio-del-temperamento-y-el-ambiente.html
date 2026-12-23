@@ -1,0 +1,158 @@
+<!--{
+  "ruta": "/laboratorio-del-temperamento-y-el-ambiente/",
+  "titulo": "Laboratorio de temperamento y ambiente: Thomas, Chess y Pikler",
+  "descripcion": "Ejercicios de desarrollo: el temperamento de un chico (o el tuyo), la bondad de ajuste, el contacto y un ambiente preparado.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Temperamento y ambiente",
+      "/laboratorio-del-temperamento-y-el-ambiente/"
+    ]
+  ],
+  "antetitulo": "Psicología del desarrollo",
+  "h1": "Laboratorio <em>del temperamento y el ambiente</em>",
+  "bajada": "¿Cómo es tu hijo, o cómo eras vos de chico? Estos ejercicios toman a Thomas y Chess, Harry Harlow, Maria Montessori y Emmi Pikler.",
+  "respuesta": "El laboratorio del temperamento y el ambiente propone ejercicios inspirados en Thomas y Chess, Harry Harlow, Maria Montessori y Emmi Pikler: describir un temperamento, pensar la bondad de ajuste entre un chico y su ambiente, revisar el lugar del contacto y adaptar un espacio para la autonomía. Son herramientas de reflexión y no reemplazan una consulta.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio del temperamento y el ambiente",
+  "articulos": [
+    "psicologia-del-desarrollo-a-lo-largo-de-la-vida",
+    "thomas-y-chess-el-temperamento",
+    "maria-montessori",
+    "emmi-pikler"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios toman ideas de la psicología del desarrollo para pensar tu historia, la de tus hijos o la de tus mayores. Las etapas son orientativas, no reglas. No reemplazan una consulta ni una evaluación del desarrollo.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Thomas y Chess mostraron que cada chico nace con un temperamento propio y que lo importante es el ajuste con su ambiente. Harry Harlow mostró la importancia del contacto. Maria Montessori y Emmi Pikler propusieron ambientes que respeten la autonomía.</p>
+        <p>Para el marco general, leé <a href="/recursos/psicologia-del-desarrollo-a-lo-largo-de-la-vida/">la psicología del desarrollo a lo largo de la vida</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin culpas.</strong> No se trata de buscar responsables.</li>
+        <li><strong>Con perspectiva.</strong> El desarrollo dura toda la vida.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#temperamento">Un temperamento</a>
+      <a href="#ajuste">La bondad de ajuste</a>
+      <a href="#contacto">El contacto</a>
+      <a href="#ambiente">Un ambiente preparado</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="temperamento" aria-labelledby="t-temperamento">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-temperamento">Un temperamento</h2>
+      <p class="lab-estacion__bajada">Pensá en un chico que conozcas, o en vos mismo de chico.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Tres tipos orientativos">
+          <label class="opcion"><input type="radio" name="ta-temperamento" value="facil" checked><span>Fácil</span></label>
+          <label class="opcion"><input type="radio" name="ta-temperamento" value="dificil"><span>Difícil</span></label>
+          <label class="opcion"><input type="radio" name="ta-temperamento" value="lento"><span>Lento para entusiasmarse</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="facil"><p>Ritmos regulares, se adapta, humor positivo.</p></div>
+        <div class="lab-panel" data-lab-panel="dificil"><p>Ritmos irregulares, reacciones intensas, le cuestan los cambios.</p></div>
+        <div class="lab-panel" data-lab-panel="lento"><p>Se retira ante lo nuevo, necesita tiempo, después se suma.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="un-temperamento" data-lab-form-titulo="Un temperamento" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="ut-quien">De quién se trata</label><textarea class="lab-texto" id="ut-quien" rows="1"></textarea></div>
+          <div><label for="ut-rasgos">Cómo reacciona ante lo nuevo, los cambios, la frustración</label><textarea class="lab-texto" id="ut-rasgos" rows="2"></textarea></div>
+          <div><label for="ut-tipo">¿Se parece a algún tipo? (muchos chicos no encajan en ninguno)</label><textarea class="lab-texto" id="ut-tipo" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/thomas-y-chess-el-temperamento/">Thomas y Chess</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="ajuste" aria-labelledby="t-ajuste">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-ajuste">La bondad de ajuste</h2>
+      <p class="lab-estacion__bajada">No hay temperamentos buenos o malos: hay buenos o malos ajustes con el ambiente.</p>
+      <form class="lab-tarjeta" data-lab-form="bondad-de-ajuste" data-lab-form-titulo="Bondad de ajuste" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ba-choca">Dónde choca su temperamento con lo que se le pide</label><textarea class="lab-texto" id="ba-choca" rows="2"></textarea></div>
+          <div><label for="ba-ajustar">Qué se podría ajustar en el ambiente</label><textarea class="lab-texto" id="ba-ajustar" rows="2"></textarea></div>
+          <div><label for="ba-yo">¿Cómo encaja con mi propio temperamento?</label><textarea class="lab-texto" id="ba-yo" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Si te preocupa el desarrollo de un chico, consultá con su pediatra.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="contacto" aria-labelledby="t-contacto">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-contacto">El contacto</h2>
+      <p class="lab-estacion__bajada">Harlow mostró, en monos, que el contacto reconfortante importa más que la comida.</p>
+      <form class="lab-tarjeta" data-lab-form="el-contacto" data-lab-form-titulo="El contacto" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ec-infancia">Cómo era el contacto físico en mi familia</label><textarea class="lab-texto" id="ec-infancia" rows="2"></textarea></div>
+          <div><label for="ec-hoy">Cómo es hoy con las personas que quiero</label><textarea class="lab-texto" id="ec-hoy" rows="2"></textarea></div>
+          <div><label for="ec-gesto">Un gesto de contacto que me gustaría dar más</label><textarea class="lab-texto" id="ec-gesto" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/harry-harlow/">Harry Harlow</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="ambiente" aria-labelledby="t-ambiente">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-ambiente">Un ambiente preparado</h2>
+      <p class="lab-estacion__bajada">Montessori y Pikler propusieron adaptar el ambiente para que el chico actúe solo. También sirve para adultos.</p>
+      <form class="lab-tarjeta" data-lab-form="ambiente-preparado" data-lab-form-titulo="Ambiente preparado" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ap-espacio">Un espacio de mi casa</label><textarea class="lab-texto" id="ap-espacio" rows="1"></textarea></div>
+          <div><label for="ap-cambio">Un cambio para que un chico (o yo) pueda hacer algo solo</label><textarea class="lab-texto" id="ap-cambio" rows="2"></textarea></div>
+          <div><label for="ap-esperar">Algo que hago por otro y podría dejar que haga solo</label><textarea class="lab-texto" id="ap-esperar" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/maria-montessori/">Maria Montessori</a> y <a href="/recursos/emmi-pikler/">Emmi Pikler</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="temperamento-ambiente-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Mirar la propia infancia puede remover recuerdos difíciles. Si te preocupa el desarrollo de un chico, consultá con su pediatra. Si estás en riesgo, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre psicología del desarrollo: el <a href="/laboratorio-del-ecosistema/">laboratorio del ecosistema</a>, el <a href="/laboratorio-de-la-identidad-y-el-relato/">laboratorio de la identidad y el relato</a>, el <a href="/laboratorio-de-envejecer-bien/">laboratorio de envejecer bien</a>. Para el apego y la crianza, mirá el <a href="/laboratorio-del-desarrollo-y-el-apego/">laboratorio del desarrollo y el apego</a> y el <a href="/laboratorio-de-crianza/">de crianza</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Thomas, A. y Chess, S. (1977). <em>Temperament and Development</em>.</li>
+        <li>Harlow, H. F. (1958). The nature of love.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

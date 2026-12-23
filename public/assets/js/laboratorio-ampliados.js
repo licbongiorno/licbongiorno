@@ -837,6 +837,34 @@
   { t: "Estos ejercicios sirven para acercarse a la propia psique, no para diagnosticarla.", r: "b", e: "Y si una imagen te angustia, el laboratorio sugiere dejarla y volver a la respiración. Este trabajo, en la terapia junguiana, se acompaña con tiempo." },
   ]);
 
+  LAB.quiz("ecosistema-mitos", [
+  {"t": "Bronfenbrenner propuso que el desarrollo ocurre en sistemas encajados.", "r": "b", "e": "Del microsistema al macrosistema."},
+  {"t": "El exosistema son los entornos en los que la persona participa directamente.", "r": "a", "e": "Son entornos que la afectan sin que participe, como el trabajo de los padres."},
+  {"t": "En Kauai, ningún chico de alto riesgo llegó bien a la adultez.", "r": "a", "e": "Alrededor de un tercio lo logró."},
+  {"t": "Los chicos adoptados de orfanatos rumanos tras pocos meses se recuperaron casi por completo.", "r": "b", "e": "Según el estudio de Rutter."},
+  {"t": "Los bebés señalan solo para pedir cosas.", "r": "a", "e": "También señalan para compartir la atención."}
+  ]);
+  LAB.quiz("temperamento-ambiente-mitos", [
+  {"t": "Thomas y Chess describieron tres tipos: fácil, difícil y lento para entusiasmarse.", "r": "b", "e": "Muchos chicos no encajan en ninguno."},
+  {"t": "Un niño de temperamento difícil está destinado a tener problemas.", "r": "a", "e": "Depende de la bondad de ajuste con su ambiente."},
+  {"t": "Los monos de Harlow preferían la madre de alambre que daba leche.", "r": "a", "e": "Preferían la de tela, que daba contacto."},
+  {"t": "Pikler propuso sentar al bebé lo antes posible para estimularlo.", "r": "a", "e": "Propuso el movimiento libre, a su ritmo."},
+  {"t": "La evidencia sobre el método Montessori es todavía limitada.", "r": "b", "e": "Hay estudios favorables con muestras chicas."}
+  ]);
+  LAB.quiz("identidad-relato-mitos", [
+  {"t": "Marcia describió cuatro estados de identidad.", "r": "b", "e": "Difusión, hipotecada, moratoria y lograda."},
+  {"t": "La identidad hipotecada es un compromiso asumido sin explorar alternativas.", "r": "b", "e": "Por ejemplo, seguir la carrera que eligió la familia."},
+  {"t": "La adultez emergente es igual en todos los países.", "r": "a", "e": "Depende del contexto económico y cultural."},
+  {"t": "Bruner llamó andamiaje al apoyo que se retira a medida que el niño gana competencia.", "r": "b", "e": "Con Wood y Ross, en 1976."},
+  {"t": "Una vez lograda, la identidad ya no cambia.", "r": "a", "e": "Puede revisarse a lo largo de la vida."}
+  ]);
+  LAB.quiz("envejecer-bien-mitos", [
+  {"t": "Para Baltes, el desarrollo termina en la adultez temprana.", "r": "a", "e": "Dura toda la vida, con ganancias y pérdidas."},
+  {"t": "SOC significa selección, optimización y compensación.", "r": "b", "e": "Tres estrategias para envejecer bien."},
+  {"t": "Las personas mayores tienden a reducir su red social y priorizar vínculos significativos.", "r": "b", "e": "Según la selectividad socioemocional."},
+  {"t": "En promedio, el bienestar emocional empeora siempre con la edad.", "r": "a", "e": "Suele mejorar, aunque no en todos los casos."},
+  {"t": "La selectividad socioemocional depende solo de la edad.", "r": "a", "e": "Depende de cómo se percibe el tiempo que queda."}
+  ]);
   LAB.quiz("atomo-social-mitos", [
   {"t": "Moreno llamó átomo social a las personas significativas para alguien.", "r": "b", "e": "Cercanas o lejanas, vivas o no."},
   {"t": "El sociograma es un dibujo de las elecciones y rechazos de un grupo.", "r": "b", "e": "Lo presentó en Who Shall Survive? (1934)."},
