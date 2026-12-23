@@ -837,6 +837,27 @@
   { t: "Estos ejercicios sirven para acercarse a la propia psique, no para diagnosticarla.", r: "b", e: "Y si una imagen te angustia, el laboratorio sugiere dejarla y volver a la respiración. Este trabajo, en la terapia junguiana, se acompaña con tiempo." },
   ]);
 
+  LAB.quiz("imagen-dios-mitos", [
+  {"t": "Según Rizzuto, también las personas no creyentes tienen una imagen de Dios.", "r": "b", "e": "Se forma con la historia personal."},
+  {"t": "La imagen de Dios no cambia a lo largo de la vida.", "r": "a", "e": "Puede transformarse."},
+  {"t": "Para Freud, una ilusión es siempre una creencia falsa.", "r": "a", "e": "Es una creencia motivada por un deseo."},
+  {"t": "Boyer propuso que las ideas apenas extrañas se recuerdan mejor.", "r": "b", "e": "Los conceptos mínimamente contraintuitivos."},
+  {"t": "La psicología puede probar si Dios existe.", "r": "a", "e": "Estudia la experiencia, no la verdad de la creencia."}
+  ]);
+  LAB.quiz("afrontamiento-espiritual-mitos", [
+  {"t": "La religión siempre ayuda a afrontar las crisis.", "r": "a", "e": "Pargament mostró formas que ayudan y formas que dañan."},
+  {"t": "Sentirse castigado por Dios se asocia con peor salud mental.", "r": "b", "e": "Es una lucha espiritual."},
+  {"t": "La participación religiosa se asocia en promedio con menos depresión.", "r": "b", "e": "Según las revisiones de Koenig, como asociación."},
+  {"t": "Koenig propone que los médicos receten religión.", "r": "a", "e": "Propone respetar la fe del paciente."},
+  {"t": "Enojarse con Dios en un duelo es una experiencia común.", "r": "b", "e": "Merece ser escuchada."}
+  ]);
+  LAB.quiz("sagrado-experiencia-mitos", [
+  {"t": "Para Otto, lo numinoso produce temor y fascinación a la vez.", "r": "b", "e": "Tremendum et fascinans."},
+  {"t": "Solo las personas religiosas tienen experiencias de unidad.", "r": "a", "e": "También las reportan no religiosos."},
+  {"t": "Luhrmann mostró que sentir la presencia de Dios puede aprenderse con prácticas.", "r": "b", "e": "Como la oración imaginativa."},
+  {"t": "En el experimento del buen samaritano, la prisa redujo la ayuda.", "r": "b", "e": "Batson y Darley, 1973."},
+  {"t": "Encontrar una base cerebral de una experiencia prueba que es falsa.", "r": "a", "e": "Según Newberg, no decide la cuestión."}
+  ]);
   LAB.quiz("atajos-mentales-mitos", [
   {"t": "Una heurística es un atajo mental para decidir rápido.", "r": "b", "e": "Según Tversky y Kahneman."},
   {"t": "Los atajos mentales siempre llevan a errores.", "r": "a", "e": "Gigerenzer mostró que muchas veces funcionan."},

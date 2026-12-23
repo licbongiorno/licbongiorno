@@ -40,6 +40,8 @@ Sobre la reducción del prejuicio en el aula, leé [Elliot Aronson](/recursos/el
 
 Sobre quien cuestionó el poder de los rasgos, leé [Walter Mischel](/recursos/walter-mischel/).
 
+Sobre la religión como búsqueda, leé [Daniel Batson](/recursos/daniel-batson-y-el-buen-samaritano/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la autonomía funcional de los motivos?

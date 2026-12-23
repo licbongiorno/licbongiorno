@@ -54,6 +54,8 @@ Cuando la vivencia llega con varias noches sin dormir, voces que otros no oyen, 
 
 Sobre cómo distinguir una experiencia mística de un cuadro psiquiátrico, leé [David Lukoff](/recursos/david-lukoff/).
 
+Sobre cómo se midió la experiencia mística, leé [Ralph Hood](/recursos/ralph-hood-y-la-escala-de-misticismo/).
+
 ## Para seguir
 
 Seguí con [el mapa de las psicologías espirituales](/recursos/mapa-de-las-psicologias-espirituales/) y el [laboratorio de espiritualidad y psique](/laboratorio-de-espiritualidad-y-psique/).

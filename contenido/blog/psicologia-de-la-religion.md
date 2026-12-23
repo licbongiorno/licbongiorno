@@ -46,6 +46,8 @@ Lo que está respaldado son asociaciones: en muchas muestras, ciertas formas de 
 
 No se trata de recomendar una religión ni de descalificarla. Si alguien siente que su fe lo castiga o lo abandona, eso merece ser escuchado con respeto en terapia, sin empujar ni a creer más ni a creer menos.
 
+Para los autores de este campo, de Freud a Luhrmann, leé [los autores de la psicología de la religión](/recursos/autores-de-la-psicologia-de-la-religion/).
+
 ## Para seguir
 
 Sumá estas lecturas al [mapa de las psicologías espirituales](/recursos/mapa-de-las-psicologias-espirituales/) y explorá el [laboratorio de espiritualidad y psique](/laboratorio-de-espiritualidad-y-psique/).

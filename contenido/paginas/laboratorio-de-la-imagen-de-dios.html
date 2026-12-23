@@ -1,0 +1,157 @@
+<!--{
+  "ruta": "/laboratorio-de-la-imagen-de-dios/",
+  "titulo": "Laboratorio de la imagen de Dios: Rizzuto y Freud",
+  "descripcion": "Ejercicios de psicología de la religión: tu imagen de Dios o de lo sagrado, de dónde viene, cómo cambió y el deseo de protección.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Imagen de Dios",
+      "/laboratorio-de-la-imagen-de-dios/"
+    ]
+  ],
+  "antetitulo": "Psicología de la religión",
+  "h1": "Laboratorio de <em>la imagen de Dios</em>",
+  "bajada": "¿Cómo es el Dios, o la ausencia de Dios, que llevás adentro? Estos ejercicios toman a Ana-María Rizzuto, Freud y Pascal Boyer.",
+  "respuesta": "El laboratorio de la imagen de Dios propone ejercicios inspirados en Ana-María Rizzuto, Freud y Pascal Boyer: describir tu imagen de Dios o de lo sagrado, ver de dónde viene, notar cómo cambió y pensar el deseo de protección. Sirve para creyentes y no creyentes.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de la imagen de Dios",
+  "articulos": [
+    "autores-de-la-psicologia-de-la-religion",
+    "ana-maria-rizzuto",
+    "freud-y-la-religion",
+    "pascal-boyer-y-la-ciencia-cognitiva-de-la-religion"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios sirven para creyentes, no creyentes y personas en búsqueda. No buscan convencerte de nada ni juzgar tu fe o tu falta de fe.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Ana-María Rizzuto mostró que cada persona forma una imagen de Dios con su historia, crea o no. Freud vio en la religión el deseo de protección. Pascal Boyer estudió por qué ciertas ideas religiosas se recuerdan tanto.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-de-la-religion/">los autores de la psicología de la religión</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Desde donde estés.</strong> Creyente, ateo, agnóstico o en búsqueda.</li>
+        <li><strong>Con respeto.</strong> Por tu historia y la de otros.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#imagen">Tu imagen</a>
+      <a href="#origen">De dónde viene</a>
+      <a href="#cambio">Cómo cambió</a>
+      <a href="#proteccion">El deseo de protección</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="imagen" aria-labelledby="t-imagen">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-imagen">Tu imagen</h2>
+      <p class="lab-estacion__bajada">Rizzuto pedía a sus pacientes que describieran o dibujaran a Dios.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Imagen de Dios">
+          <label class="opcion"><input type="radio" name="re-imagen" value="juez" checked><span>Un juez</span></label>
+          <label class="opcion"><input type="radio" name="re-imagen" value="padre"><span>Un padre o madre</span></label>
+          <label class="opcion"><input type="radio" name="re-imagen" value="lejano"><span>Algo lejano</span></label>
+          <label class="opcion"><input type="radio" name="re-imagen" value="ausente"><span>Una ausencia</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="juez"><p>Vigila y castiga.</p></div>
+        <div class="lab-panel" data-lab-panel="padre"><p>Cuida y protege.</p></div>
+        <div class="lab-panel" data-lab-panel="lejano"><p>Existe, pero no se ocupa.</p></div>
+        <div class="lab-panel" data-lab-panel="ausente"><p>No hay nada ahí.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="imagen" data-lab-form-titulo="Imagen" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="im-desc">Cómo es mi imagen de Dios o de lo sagrado (o de su ausencia)</label><textarea class="lab-texto" id="im-desc" rows="2"></textarea></div>
+          <div><label for="im-siento">Qué siento frente a ella</label><textarea class="lab-texto" id="im-siento" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">No hay respuestas correctas.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="origen" aria-labelledby="t-origen">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-origen">De dónde viene</h2>
+      <p class="lab-estacion__bajada">Para Rizzuto, la imagen se forma con los vínculos tempranos.</p>
+      <form class="lab-tarjeta" data-lab-form="origen" data-lab-form-titulo="Origen" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="or-quien">A quién se parece (mamá, papá, un abuelo, un maestro)</label><textarea class="lab-texto" id="or-quien" rows="1"></textarea></div>
+          <div><label for="or-ensenaron">Qué me enseñaron de chico</label><textarea class="lab-texto" id="or-ensenaron" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/ana-maria-rizzuto/">Ana-María Rizzuto</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="cambio" aria-labelledby="t-cambio">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-cambio">Cómo cambió</h2>
+      <p class="lab-estacion__bajada">La imagen de Dios puede transformarse a lo largo de la vida.</p>
+      <form class="lab-tarjeta" data-lab-form="cambio" data-lab-form-titulo="Cambio" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ca-antes">Cómo era antes</label><textarea class="lab-texto" id="ca-antes" rows="1"></textarea></div>
+          <div><label for="ca-ahora">Cómo es ahora</label><textarea class="lab-texto" id="ca-ahora" rows="1"></textarea></div>
+          <div><label for="ca-que">Qué la cambió</label><textarea class="lab-texto" id="ca-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/etapas-de-la-fe-fowler/">las etapas de la fe</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="proteccion" aria-labelledby="t-proteccion">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-proteccion">El deseo de protección</h2>
+      <p class="lab-estacion__bajada">Freud vio en la religión el deseo de un padre protector. Sin decidir si tenía razón, podés mirar qué buscás.</p>
+      <form class="lab-tarjeta" data-lab-form="proteccion" data-lab-form-titulo="Protección" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="pr-busco">Qué busco cuando rezo, medito o pienso en lo sagrado</label><textarea class="lab-texto" id="pr-busco" rows="1"></textarea></div>
+          <div><label for="pr-otro">Dónde más encuentro protección</label><textarea class="lab-texto" id="pr-otro" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/freud-y-la-religion/">Freud y la religión</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="imagen-dios-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si una experiencia religiosa o espiritual te asusta, si sentís culpa intensa o si un grupo te presiona o te aísla, buscá ayuda profesional. Si estás en riesgo, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre psicología de la religión: el <a href="/laboratorio-del-afrontamiento-espiritual/">laboratorio del afrontamiento espiritual</a>, el <a href="/laboratorio-de-lo-sagrado-y-la-experiencia/">laboratorio de lo sagrado y la experiencia</a>. También está el <a href="/laboratorio-de-espiritualidad-y-psique/">laboratorio de espiritualidad y psique</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Rizzuto, A.-M. (1979). <em>The Birth of the Living God</em>.</li>
+        <li>Freud, S. (1927). <em>El porvenir de una ilusión</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

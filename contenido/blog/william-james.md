@@ -64,6 +64,8 @@ James era un escritor brillante pero no un investigador sistemático: *Principio
 
 Sobre su alumna, a quien Harvard le negó el doctorado, leé [Mary Whiton Calkins](/recursos/mary-whiton-calkins/).
 
+Sobre quienes siguieron estudiando la experiencia religiosa, leé [los autores de la psicología de la religión](/recursos/autores-de-la-psicologia-de-la-religion/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la corriente de la conciencia?

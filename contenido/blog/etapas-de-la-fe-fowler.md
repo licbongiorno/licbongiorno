@@ -50,6 +50,8 @@ Qué tiene respaldo: la idea de que la manera de creer cambia a lo largo de la v
 
 Las crisis de fe pueden doler, sobre todo cuando implican perder una comunidad. Si se acompañan de un malestar que desborda o de ideas de hacerte daño, pedí ayuda: 911 o Centro de Asistencia al Suicida, 135 (CABA y GBA) o 0800-345-1435 (todo el país).
 
+Sobre cómo se forma la imagen de Dios, leé [Ana-María Rizzuto](/recursos/ana-maria-rizzuto/).
+
 ## Para seguir
 
 Podés ampliar con [el mapa de las psicologías espirituales](/recursos/mapa-de-las-psicologias-espirituales/) y [el laboratorio de espiritualidad y psique](/laboratorio-de-espiritualidad-y-psique/).
