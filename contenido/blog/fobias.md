@@ -46,6 +46,8 @@ Con la práctica, el sistema nervioso aprende que lo temido es tolerable. Para p
 
 La fobia a la sangre o a las inyecciones puede producir desmayo, porque la presión baja de golpe. Si te pasa, consultá antes de hacer exposición por tu cuenta. Lo mismo corresponde si tenés problemas cardíacos, si estás embarazada o si el miedo es muy intenso: en esos casos, trabajá con un profesional. Y si la angustia te desborda o aparecen pensamientos de hacerte daño, mirá [ayuda urgente](/ayuda-urgente/) o llamá al Centro de Asistencia al Suicida, 135 (CABA y GBA) o 0800-345-1435 (todo el país).
 
+Sobre los orígenes del tratamiento de las fobias, leé [Joseph Wolpe](/recursos/joseph-wolpe/) y [Edna Foa](/recursos/edna-foa/).
+
 ## Para seguir
 
 - [Laboratorio de miedos y fobias](/laboratorio-de-miedos-y-fobias/)

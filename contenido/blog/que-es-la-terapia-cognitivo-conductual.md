@@ -79,6 +79,8 @@ No. Que tenga mucha evidencia no significa que sea la única que sirve ni que si
 - [Activación conductual](/recursos/activacion-conductual/)
 - [Terapia de aceptación y compromiso](/recursos/terapia-de-aceptacion-y-compromiso/)
 
+Para un mapa de sus autores y escuelas, leé [las corrientes de la terapia cognitivo-conductual](/recursos/corrientes-de-la-terapia-cognitivo-conductual/). Y para practicar sus modelos, probá el [laboratorio de la formulación cognitiva](/laboratorio-de-la-formulacion-cognitiva/) y el [de la metacognición](/laboratorio-de-la-metacognicion/).
+
 ## Para seguir leyendo
 
 - Hofmann, S. G., Asnaani, A., Vonk, I. J. J., Sawyer, A. T. y Fang, A. (2012). «The efficacy of cognitive behavioral therapy: A review of meta-analyses». *Cognitive Therapy and Research*, 36(5), 427-440.

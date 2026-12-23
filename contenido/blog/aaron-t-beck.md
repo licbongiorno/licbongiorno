@@ -79,6 +79,8 @@ Es la visión negativa de uno mismo, del mundo y del futuro que, según Beck, ca
 
 Es un cuestionario que mide la intensidad de los síntomas depresivos. Lo publicó en 1961 y tuvo varias revisiones. No reemplaza una evaluación profesional.
 
+Para ver cómo siguió su obra, leé [las corrientes de la terapia cognitivo-conductual](/recursos/corrientes-de-la-terapia-cognitivo-conductual/), y los artículos de [Judith Beck](/recursos/judith-beck/), [Christine Padesky](/recursos/christine-padesky/) y [David M. Clark](/recursos/david-m-clark/).
+
 ## Para seguir leyendo
 
 - Beck, A. T. (1976). *La terapia cognitiva y los trastornos emocionales*.

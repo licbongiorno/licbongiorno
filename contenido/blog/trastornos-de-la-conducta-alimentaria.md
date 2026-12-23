@@ -60,6 +60,8 @@ No hace falta cumplir todas ni esperar a que sea «lo bastante grave»: con una 
 
 Si hay pensamientos de hacerse daño o riesgo para la vida, no esperes: mirá [ayuda urgente](/ayuda-urgente/), llamá al 911 o al Centro de Asistencia al Suicida, 135 (CABA y GBA) o 0800-345-1435 (todo el país). Este texto informa y no reemplaza una evaluación profesional.
 
+Sobre el tratamiento cognitivo-conductual, leé [Christopher Fairburn](/recursos/christopher-fairburn/).
+
 ## Para seguir
 
 - [Autoexigencia y perfeccionismo](/recursos/autoexigencia-y-perfeccionismo/)

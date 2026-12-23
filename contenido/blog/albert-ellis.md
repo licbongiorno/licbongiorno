@@ -79,6 +79,8 @@ Son exigencias absolutas y rígidas, como «debo hacerlo todo bien» o «no sopo
 
 Los dos trabajan con los pensamientos. Ellis fue más directo y filosófico, y se centró en las exigencias absolutas. Beck desarrolló un método más colaborativo y basado en la investigación, centrado en los pensamientos automáticos.
 
+Para ubicarlo entre los demás autores, leé [las corrientes de la terapia cognitivo-conductual](/recursos/corrientes-de-la-terapia-cognitivo-conductual/).
+
 ## Para seguir leyendo
 
 - Ellis, A. (1962). *Razón y emoción en psicoterapia*.

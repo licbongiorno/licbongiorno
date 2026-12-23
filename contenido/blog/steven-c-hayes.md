@@ -76,6 +76,8 @@ Es la capacidad de tomar distancia de los pensamientos y verlos como pensamiento
 
 Es el modelo de seis procesos de la ACT: contacto con el presente, aceptación, defusión, yo observador, valores y acción comprometida.
 
+Para ubicarlo entre las demás corrientes, leé [las corrientes de la terapia cognitivo-conductual](/recursos/corrientes-de-la-terapia-cognitivo-conductual/).
+
 ## Para seguir leyendo
 
 - Hayes, S. C., Strosahl, K. y Wilson, K. G. (1999). *Terapia de aceptación y compromiso*.

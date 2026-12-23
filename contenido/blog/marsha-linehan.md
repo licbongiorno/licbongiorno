@@ -81,6 +81,8 @@ Mindfulness, tolerancia al malestar, regulación emocional y eficacia interperso
 
 Que se sostienen a la vez dos posturas que parecen opuestas, como la aceptación y el cambio, buscando una síntesis entre ellas.
 
+Para ubicarla entre las demás corrientes, leé [las corrientes de la terapia cognitivo-conductual](/recursos/corrientes-de-la-terapia-cognitivo-conductual/).
+
 ## Para seguir leyendo
 
 - Linehan, M. M. (1993). *Cognitive-Behavioral Treatment of Borderline Personality Disorder*.

@@ -1,0 +1,197 @@
+<!--{
+  "ruta": "/laboratorio-de-la-inoculacion-de-estres/",
+  "titulo": "Laboratorio de la inoculación de estrés: Lazarus y Meichenbaum",
+  "descripcion": "Ejercicios de terapia de conducta: tu perfil multimodal, la escala de malestar, una respuesta incompatible, autoinstrucciones y un plan de inoculación.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Inoculación de estrés",
+      "/laboratorio-de-la-inoculacion-de-estres/"
+    ]
+  ],
+  "antetitulo": "Cognitivo-conductual",
+  "h1": "Laboratorio de la <em>inoculación de estrés</em>",
+  "bajada": "Prepararse para el estrés como para una vacuna. Estos ejercicios toman a Joseph Wolpe, Arnold Lazarus y Donald Meichenbaum, pioneros de la terapia de conducta y de su giro cognitivo.",
+  "respuesta": "El laboratorio de la inoculación de estrés propone ejercicios inspirados en Joseph Wolpe, Arnold Lazarus y Donald Meichenbaum: armar un perfil multimodal de un problema, puntuar el malestar con la escala SUDS, ensayar una respuesta incompatible con la ansiedad, escribir autoinstrucciones para cuatro momentos y diseñar un plan de inoculación de estrés. Son herramientas de reflexión y no reemplazan una terapia.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de la inoculación de estrés",
+  "articulos": [
+    "corrientes-de-la-terapia-cognitivo-conductual",
+    "joseph-wolpe",
+    "arnold-lazarus",
+    "donald-meichenbaum",
+    "hans-eysenck"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estas herramientas vienen de tratamientos que se hacen con un terapeuta. Acá las adaptamos para que puedas probarlas por tu cuenta. Si algo te angustia mucho, frená y volvé otro día.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>En los años cincuenta, Joseph Wolpe mostró que se puede desaprender un miedo de a poco. Arnold Lazarus, su colaborador, propuso mirar cada problema en siete dimensiones. Y en los setenta, Donald Meichenbaum sumó lo que nos decimos a nosotros mismos y diseñó una forma de prepararse para el estrés como para una vacuna.</p>
+        <p>Para el marco general, leé <a href="/recursos/corrientes-de-la-terapia-cognitivo-conductual/">las corrientes de la terapia cognitivo-conductual</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con tus palabras.</strong> No hay respuestas correctas.</li>
+        <li><strong>Datos, no juicios.</strong> Mirá lo que pasa como un investigador curioso.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#multimodal">Tu perfil multimodal</a>
+      <a href="#suds">La escala de malestar</a>
+      <a href="#incompatible">Una respuesta incompatible</a>
+      <a href="#autoinstrucciones">Autoinstrucciones en cuatro momentos</a>
+      <a href="#plan">Tu plan de inoculación</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="multimodal" aria-labelledby="t-multimodal">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-multimodal">Tu perfil multimodal</h2>
+      <p class="lab-estacion__bajada">Arnold Lazarus propuso mirar cada problema en siete modalidades, resumidas en la sigla BASIC I.D. Elegí un problema y recorrelas.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Modalidades del BASIC I.D.">
+          <label class="opcion"><input type="radio" name="ie-modalidad" value="B" checked><span>Conducta</span></label>
+          <label class="opcion"><input type="radio" name="ie-modalidad" value="A"><span>Afecto</span></label>
+          <label class="opcion"><input type="radio" name="ie-modalidad" value="S"><span>Sensaciones</span></label>
+          <label class="opcion"><input type="radio" name="ie-modalidad" value="I"><span>Imágenes</span></label>
+          <label class="opcion"><input type="radio" name="ie-modalidad" value="C"><span>Cogniciones</span></label>
+          <label class="opcion"><input type="radio" name="ie-modalidad" value="Ip"><span>Relaciones</span></label>
+          <label class="opcion"><input type="radio" name="ie-modalidad" value="D"><span>Cuerpo y biología</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="B"><p>Lo que hacés o dejás de hacer: evitar, controlar, comer de más, aislarte.</p></div>
+        <div class="lab-panel" data-lab-panel="A"><p>Las emociones: miedo, tristeza, enojo, culpa.</p></div>
+        <div class="lab-panel" data-lab-panel="S"><p>Lo que pasa en el cuerpo: tensión, palpitaciones, dolor, mareo.</p></div>
+        <div class="lab-panel" data-lab-panel="I"><p>Las escenas que se te cruzan, los recuerdos, lo que imaginás que va a pasar.</p></div>
+        <div class="lab-panel" data-lab-panel="C"><p>Los pensamientos, creencias y frases que te decís.</p></div>
+        <div class="lab-panel" data-lab-panel="Ip"><p>Cómo influye el problema en tus vínculos y cómo influyen ellos en el problema.</p></div>
+        <div class="lab-panel" data-lab-panel="D"><p>Sueño, alimentación, alcohol, cafeína, medicación, salud física.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="mi-perfil-multimodal" data-lab-form-titulo="Mi perfil multimodal" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="pm-problema">El problema</label><textarea class="lab-texto" id="pm-problema" rows="1"></textarea></div>
+          <div><label for="pm-b">Conducta</label><textarea class="lab-texto" id="pm-b" rows="1"></textarea></div>
+          <div><label for="pm-a">Afecto</label><textarea class="lab-texto" id="pm-a" rows="1"></textarea></div>
+          <div><label for="pm-s">Sensaciones</label><textarea class="lab-texto" id="pm-s" rows="1"></textarea></div>
+          <div><label for="pm-i">Imágenes</label><textarea class="lab-texto" id="pm-i" rows="1"></textarea></div>
+          <div><label for="pm-c">Cogniciones</label><textarea class="lab-texto" id="pm-c" rows="1"></textarea></div>
+          <div><label for="pm-ip">Relaciones</label><textarea class="lab-texto" id="pm-ip" rows="1"></textarea></div>
+          <div><label for="pm-d">Cuerpo y biología</label><textarea class="lab-texto" id="pm-d" rows="1"></textarea></div>
+          <div><label for="pm-donde">¿En qué modalidad podría empezar a cambiar algo?</label><textarea class="lab-texto" id="pm-donde" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/arnold-lazarus/">Arnold Lazarus</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="suds" aria-labelledby="t-suds">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-suds">La escala de malestar</h2>
+      <p class="lab-estacion__bajada">Wolpe creó la escala de unidades subjetivas de malestar, de 0 (calma total) a 100 (el peor malestar imaginable). Sirve para darle números a lo que sentimos y ver cambios. Puntuá algunas situaciones de tu semana.</p>
+      <form class="lab-tarjeta" data-lab-form="mi-escala-suds" data-lab-form-titulo="Mi escala de malestar" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="su-0">Una situación de 0-10 para mí</label><textarea class="lab-texto" id="su-0" rows="1"></textarea></div>
+          <div><label for="su-30">Una de 30</label><textarea class="lab-texto" id="su-30" rows="1"></textarea></div>
+          <div><label for="su-50">Una de 50</label><textarea class="lab-texto" id="su-50" rows="1"></textarea></div>
+          <div><label for="su-70">Una de 70</label><textarea class="lab-texto" id="su-70" rows="1"></textarea></div>
+          <div><label for="su-90">Una de 90</label><textarea class="lab-texto" id="su-90" rows="1"></textarea></div>
+          <div><label for="su-nota">¿Qué noté al ponerle números?</label><textarea class="lab-texto" id="su-nota" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Para recorrer estas situaciones de a poco, armá una escalera en el <a href="/laboratorio-de-miedos-y-fobias/">laboratorio de miedos y fobias</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="incompatible" aria-labelledby="t-incompatible">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-incompatible">Una respuesta incompatible</h2>
+      <p class="lab-estacion__bajada">Wolpe partía de una idea: no se puede estar muy relajado y muy ansioso a la vez. Probá una relajación breve y anotá tu malestar antes y después.</p>
+      <form class="lab-tarjeta" data-lab-form="mi-respuesta-incompatible" data-lab-form-titulo="Una respuesta incompatible" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ri-antes">Malestar antes (0-100)</label><textarea class="lab-texto" id="ri-antes" rows="1"></textarea></div>
+          <div><label for="ri-practica">Lo que hice: por ejemplo, tensar y soltar los músculos de las manos, los hombros y la cara, de a uno, durante cinco minutos</label><textarea class="lab-texto" id="ri-practica" rows="2"></textarea></div>
+          <div><label for="ri-despues">Malestar después (0-100)</label><textarea class="lab-texto" id="ri-despues" rows="1"></textarea></div>
+          <div><label for="ri-otras">Otras respuestas incompatibles con mi ansiedad (reír, moverme, decir lo que siento, cantar)</label><textarea class="lab-texto" id="ri-otras" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Hoy se sabe que lo que más ayuda con los miedos es exponerse, pero la relajación puede hacer más llevadero el camino. Más en <a href="/recursos/joseph-wolpe/">Joseph Wolpe</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="autoinstrucciones" aria-labelledby="t-autoinstrucciones">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-autoinstrucciones">Autoinstrucciones en cuatro momentos</h2>
+      <p class="lab-estacion__bajada">Donald Meichenbaum enseñó a usar frases realistas para guiarse en una situación estresante. Pensá en una situación próxima y escribí qué te dirías en cada momento.</p>
+      <form class="lab-tarjeta" data-lab-form="mis-autoinstrucciones" data-lab-form-titulo="Autoinstrucciones" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ai-situacion">La situación</label><textarea class="lab-texto" id="ai-situacion" rows="1"></textarea></div>
+          <div><label for="ai-preparar">1. Prepararme: «¿Qué tengo que hacer? Ya lo pensé…»</label><textarea class="lab-texto" id="ai-preparar" rows="2"></textarea></div>
+          <div><label for="ai-enfrentar">2. Enfrentarla: «Un paso por vez, respiro…»</label><textarea class="lab-texto" id="ai-enfrentar" rows="2"></textarea></div>
+          <div><label for="ai-critico">3. Si me desborda: «Es normal, puedo frenar un segundo…»</label><textarea class="lab-texto" id="ai-critico" rows="2"></textarea></div>
+          <div><label for="ai-despues">4. Después: «Lo hice, aunque no haya salido perfecto…»</label><textarea class="lab-texto" id="ai-despues" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">No son frases para convencerte de que todo está bien, sino para orientarte en la tarea. Mirá también el <a href="/laboratorio-de-habla-interna/">laboratorio de habla interna</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="plan" aria-labelledby="t-plan">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-plan">Tu plan de inoculación</h2>
+      <p class="lab-estacion__bajada">Meichenbaum organizó la inoculación de estrés en tres fases. Armá tu propio plan para un estrés que sabés que va a volver.</p>
+      <form class="lab-tarjeta" data-lab-form="mi-plan-de-inoculacion" data-lab-form-titulo="Mi plan de inoculación" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="pi-entender">1. Entender: ¿cómo funciona mi estrés? ¿Qué lo dispara, qué hago, qué pienso?</label><textarea class="lab-texto" id="pi-entender" rows="3"></textarea></div>
+          <div><label for="pi-habilidades">2. Habilidades: ¿qué herramientas voy a practicar? (respiración, autoinstrucciones, resolver problemas, pedir ayuda)</label><textarea class="lab-texto" id="pi-habilidades" rows="3"></textarea></div>
+          <div><label for="pi-aplicar">3. Aplicar: tres situaciones de menor a mayor exigencia para practicar</label><textarea class="lab-texto" id="pi-aplicar" rows="3"></textarea></div>
+          <div><label for="pi-recaida">¿Qué voy a hacer si me sale mal una vez?</label><textarea class="lab-texto" id="pi-recaida" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/donald-meichenbaum/">Donald Meichenbaum</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">06</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="inoculacion-estres-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si estás atravesando una depresión, un trauma reciente, un trastorno alimentario o pensamientos de hacerte daño, estas herramientas no alcanzan solas: buscá un profesional. Si estás en peligro, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie cognitivo-conductual: el <a href="/laboratorio-de-la-formulacion-cognitiva/">laboratorio de la formulación cognitiva</a>, el <a href="/laboratorio-de-la-metacognicion/">laboratorio de la metacognición</a>, el <a href="/laboratorio-cognitivo-constructivista/">laboratorio cognitivo constructivista</a>. Para técnicas prácticas, mirá los laboratorios de <a href="/laboratorio-de-ansiedad/">ansiedad</a>, <a href="/laboratorio-de-animo/">ánimo</a>, <a href="/laboratorio-de-miedos-y-fobias/">miedos y fobias</a> y <a href="/laboratorio-de-dialogo-socratico/">diálogo socrático</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Wolpe, J. (1958). <em>Psicoterapia por inhibición recíproca</em>.</li>
+        <li>Lazarus, A. A. (1989). <em>The Practice of Multimodal Therapy</em>.</li>
+        <li>Meichenbaum, D. (1985). <em>Manual de inoculación de estrés</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

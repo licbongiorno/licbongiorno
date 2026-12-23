@@ -76,6 +76,8 @@ Sí. Tiene buen respaldo en la investigación como tratamiento para la depresió
 
 Es esperable. La activación conductual parte de que las ganas suelen llegar después de empezar. Por eso se proponen pasos muy pequeños y planificados.
 
+Sobre sus antecedentes, leé [Peter Lewinsohn](/recursos/peter-lewinsohn/).
+
 ## Para seguir leyendo
 
 - Jacobson, N. S. y otros (1996). «A component analysis of cognitive-behavioral treatment for depression». *Journal of Consulting and Clinical Psychology*, 64(2).

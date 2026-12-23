@@ -89,6 +89,8 @@ Sí. La psicoterapia, en especial la terapia cognitivo-conductual, tiene muy bue
 
 El rubor es una respuesta automática del cuerpo ante la exposición. Cuanto más se lo intenta controlar, más aparece; aceptarlo suele hacer que pierda fuerza.
 
+Sobre el modelo cognitivo de la ansiedad social, leé [David M. Clark](/recursos/david-m-clark/) y probá el [laboratorio de la metacognición](/laboratorio-de-la-metacognicion/).
+
 ## Para seguir leyendo
 
 - Clark, D. M. y Wells, A. (1995). «A cognitive model of social phobia». En R. G. Heimberg y otros (eds.), *Social Phobia: Diagnosis, Assessment, and Treatment*.

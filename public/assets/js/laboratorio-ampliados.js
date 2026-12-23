@@ -837,6 +837,38 @@
   { t: "Estos ejercicios sirven para acercarse a la propia psique, no para diagnosticarla.", r: "b", e: "Y si una imagen te angustia, el laboratorio sugiere dejarla y volver a la respiración. Este trabajo, en la terapia junguiana, se acompaña con tiempo." },
   ]);
 
+  LAB.quiz("formulacion-cognitiva-mitos", [
+  {"t": "Judith Beck distingue pensamientos automáticos, creencias intermedias y creencias nucleares.", "r": "b", "e": "Son los tres niveles de su formulación cognitiva."},
+  {"t": "Una creencia nuclear se cambia en una sola sesión si se la discute bien.", "r": "a", "e": "Suele cambiar de a poco, con datos y experiencias que se acumulan."},
+  {"t": "La flecha descendente pregunta qué significaría un pensamiento si fuera cierto.", "r": "b", "e": "Así se baja del pensamiento a la creencia."},
+  {"t": "Padesky propone que el terapeuta convenza al paciente de que su creencia es irracional.", "r": "a", "e": "Propone guiar el descubrimiento, no cambiar la mente del otro."},
+  {"t": "El continuo reemplaza el todo o nada por una escala.", "r": "b", "e": "Ayuda a ver los grises entre los extremos."},
+  {"t": "Un experimento conductual busca demostrar que la persona estaba equivocada.", "r": "a", "e": "Busca averiguar qué pasa en la realidad, sin un resultado decidido de antemano."},
+  {"t": "Las reglas como «tengo que agradar a todos» suelen proteger de una creencia más dolorosa.", "r": "b", "e": "Son estrategias que protegen, pero tienen costos."}
+  ]);
+  LAB.quiz("inoculacion-estres-mitos", [
+  {"t": "Wolpe creó la desensibilización sistemática.", "r": "b", "e": "La presentó en Psicoterapia por inhibición recíproca (1958)."},
+  {"t": "El artículo de Eysenck de 1952 demostró que la psicoterapia no sirve.", "r": "a", "e": "Tenía errores y fue refutado; pero impulsó la investigación sobre la eficacia."},
+  {"t": "La escala SUDS mide el malestar subjetivo de 0 a 100.", "r": "b", "e": "La creó Wolpe y se usa en cualquier exposición."},
+  {"t": "El BASIC I.D. de Lazarus tiene siete modalidades.", "r": "b", "e": "Conducta, afecto, sensaciones, imágenes, cogniciones, relaciones y biología."},
+  {"t": "Las autoinstrucciones de Meichenbaum son frases para convencerse de que todo está bien.", "r": "a", "e": "Son frases realistas que guían la tarea."},
+  {"t": "La inoculación de estrés tiene tres fases: entender, adquirir habilidades y aplicarlas.", "r": "b", "e": "Así la organizó Meichenbaum."}
+  ]);
+  LAB.quiz("metacognicion-mitos", [
+  {"t": "Para Wells, creer que preocuparse ayuda puede mantener la preocupación.", "r": "b", "e": "Es una creencia metacognitiva positiva."},
+  {"t": "En la ansiedad social conviene concentrarse en cómo uno se ve para corregirlo.", "r": "a", "e": "Clark y Wells mostraron que la atención autofocalizada empeora la ansiedad."},
+  {"t": "Los pensamientos intrusivos son raros y señal de un trastorno.", "r": "a", "e": "Casi todo el mundo los tiene; lo que importa es cómo se interpretan."},
+  {"t": "Salkovskis vinculó el TOC con un sentido de responsabilidad inflado.", "r": "b", "e": "Lo propuso en 1985."},
+  {"t": "Las conductas de seguridad impiden comprobar que lo temido no iba a pasar.", "r": "b", "e": "Por eso mantienen el miedo."},
+  {"t": "El protocolo unificado de Barlow es un tratamiento distinto para cada trastorno.", "r": "a", "e": "Es transdiagnóstico: apunta a lo común de los trastornos emocionales."}
+  ]);
+  LAB.quiz("constructivista-mitos", [
+  {"t": "Para el constructivismo, las personas construyen activamente sus significados.", "r": "b", "e": "Es la idea central de Mahoney y Guidano."},
+  {"t": "Guidano llamaba moviola a una técnica para reconstruir escenas.", "r": "b", "e": "Como la máquina de edición de películas: panorámica, zoom y vuelta atrás."},
+  {"t": "Las organizaciones de significado personal de Guidano son diagnósticos psiquiátricos.", "r": "a", "e": "Son estilos de construir el sentido de sí, no diagnósticos."},
+  {"t": "Mahoney pensaba que el cambio siempre es lineal y progresivo.", "r": "a", "e": "Pensaba que suele pasar por desorden y reorganización."},
+  {"t": "Fernández-Álvarez fundó la Fundación Aiglé en Buenos Aires.", "r": "b", "e": "En 1977."}
+  ]);
   LAB.quiz("terapia-estrategica-mitos", [
   {"t": "Don Jackson describió la homeostasis familiar: la tendencia de la familia a mantener su equilibrio.", "r": "b", "e": "Lo propuso en 1957 y fundó el MRI en 1959."},
   {"t": "La terapia estratégica busca sobre todo que la familia entienda el origen del problema.", "r": "a", "e": "Busca cambiar las secuencias que lo mantienen, más que explicarlo."},

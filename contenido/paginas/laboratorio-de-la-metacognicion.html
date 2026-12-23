@@ -1,0 +1,171 @@
+<!--{
+  "ruta": "/laboratorio-de-la-metacognicion/",
+  "titulo": "Laboratorio de la metacognición: Wells, Clark y Barlow",
+  "descripcion": "Ejercicios sobre cómo te relacionás con lo que pensás: la preocupación, la atención, la responsabilidad y las conductas impulsadas por la emoción.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Metacognición",
+      "/laboratorio-de-la-metacognicion/"
+    ]
+  ],
+  "antetitulo": "Cognitivo-conductual",
+  "h1": "Laboratorio de la <em>metacognición</em>",
+  "bajada": "Lo que creés sobre tus pensamientos, adónde va tu atención, cuánta responsabilidad te cargás y qué hacés empujado por la emoción. Estos ejercicios toman a Adrian Wells, David M. Clark, Paul Salkovskis y David Barlow.",
+  "respuesta": "El laboratorio de la metacognición propone ejercicios inspirados en los modelos cognitivos de la ansiedad: las creencias sobre la preocupación de Adrian Wells, la atención autofocalizada de David M. Clark, la responsabilidad inflada de Paul Salkovskis y las conductas impulsadas por la emoción del protocolo unificado de David Barlow. Son herramientas de reflexión y no reemplazan una terapia.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de la metacognición",
+  "articulos": [
+    "corrientes-de-la-terapia-cognitivo-conductual",
+    "adrian-wells",
+    "david-m-clark",
+    "paul-salkovskis",
+    "david-barlow"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estas herramientas vienen de tratamientos que se hacen con un terapeuta. Acá las adaptamos para que puedas probarlas por tu cuenta. Si algo te angustia mucho, frená y volvé otro día.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Desde los años ochenta, la terapia cognitiva desarrolló modelos para entender qué mantiene cada forma de ansiedad. Sus autores descubrieron algo común: el problema muchas veces no está en lo que pensamos, sino en cómo nos relacionamos con lo que pensamos y sentimos. Para el registro de pensamientos y la postergación de la preocupación, mirá el <a href="/laboratorio-de-ansiedad/">laboratorio de ansiedad</a>; para las conductas de seguridad del pánico, el <a href="/laboratorio-de-ataques-de-panico/">de ataques de pánico</a>.</p>
+        <p>Para el marco general, leé <a href="/recursos/corrientes-de-la-terapia-cognitivo-conductual/">las corrientes de la terapia cognitivo-conductual</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con tus palabras.</strong> No hay respuestas correctas.</li>
+        <li><strong>Datos, no juicios.</strong> Mirá lo que pasa como un investigador curioso.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#creencias">Lo que creés sobre preocuparte</a>
+      <a href="#atencion">Atención hacia adentro, atención hacia afuera</a>
+      <a href="#torta">La torta de la responsabilidad</a>
+      <a href="#conductas">Conductas impulsadas por la emoción</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="creencias" aria-labelledby="t-creencias">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-creencias">Lo que creés sobre preocuparte</h2>
+      <p class="lab-estacion__bajada">Adrian Wells encontró que quienes se preocupan mucho suelen tener dos tipos de creencias sobre la preocupación: positivas («me ayuda») y negativas («es incontrolable», «me hace daño»). Las dos juntas la mantienen.</p>
+      <form class="lab-tarjeta" data-lab-form="mis-creencias-metacognitivas" data-lab-form-titulo="Mis creencias sobre preocuparme" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="cm-positivas">Creencias positivas: ¿para qué creo que me sirve preocuparme?</label><textarea class="lab-texto" id="cm-positivas" rows="2"></textarea></div>
+          <div><label for="cm-negativas">Creencias negativas: ¿qué temo de mis preocupaciones?</label><textarea class="lab-texto" id="cm-negativas" rows="2"></textarea></div>
+          <div><label for="cm-tipo2">¿Me preocupo por estar preocupado?</label><textarea class="lab-texto" id="cm-tipo2" rows="2"></textarea></div>
+          <div><label for="cm-prueba">¿Cómo podría poner a prueba alguna de estas creencias? (por ejemplo, postergar la preocupación un día y ver si pierdo el control)</label><textarea class="lab-texto" id="cm-prueba" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/adrian-wells/">Adrian Wells</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="atencion" aria-labelledby="t-atencion">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-atencion">Atención hacia adentro, atención hacia afuera</h2>
+      <p class="lab-estacion__bajada">David M. Clark y Adrian Wells mostraron que en la ansiedad social la atención se vuelve hacia uno mismo: cómo me ven, si se me nota. Eso hace que todo salga peor. Probá un experimento en dos conversaciones.</p>
+      <form class="lab-tarjeta" data-lab-form="mi-experimento-atencion" data-lab-form-titulo="Experimento de atención" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="at-1">Conversación 1: atención en mí (cómo me veo, qué piensan). ¿Cómo me sentí? ¿Cómo salió? (0-100)</label><textarea class="lab-texto" id="at-1" rows="2"></textarea></div>
+          <div><label for="at-2">Conversación 2: atención afuera (lo que dice el otro, su cara, el tema). ¿Cómo me sentí? ¿Cómo salió? (0-100)</label><textarea class="lab-texto" id="at-2" rows="2"></textarea></div>
+          <div><label for="at-dif">¿Qué diferencia noté?</label><textarea class="lab-texto" id="at-dif" rows="2"></textarea></div>
+          <div><label for="at-imagen">¿Qué imagen tengo de cómo me ven? ¿Coincide con lo que realmente pasó?</label><textarea class="lab-texto" id="at-imagen" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/david-m-clark/">David M. Clark</a> y en el <a href="/laboratorio-de-ansiedad-social/">laboratorio de ansiedad social</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="torta" aria-labelledby="t-torta">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-torta">La torta de la responsabilidad</h2>
+      <p class="lab-estacion__bajada">Paul Salkovskis mostró que muchas obsesiones se sostienen en un sentido de responsabilidad inflado: si no reviso, si no prevengo, será mi culpa. Una forma de verlo es repartir la responsabilidad como una torta.</p>
+      <form class="lab-tarjeta" data-lab-form="mi-torta-de-responsabilidad" data-lab-form-titulo="La torta de la responsabilidad" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="to-temor">Lo que temo que pase</label><textarea class="lab-texto" id="to-temor" rows="2"></textarea></div>
+          <div><label for="to-antes">¿Cuánta responsabilidad siento que tendría yo? (0-100 %)</label><textarea class="lab-texto" id="to-antes" rows="1"></textarea></div>
+          <div><label for="to-factores">Todos los factores que podrían contribuir (otras personas, el azar, objetos, circunstancias), con su porcentaje</label><textarea class="lab-texto" id="to-factores" rows="3"></textarea></div>
+          <div><label for="to-final">Lo que queda para mí al final</label><textarea class="lab-texto" id="to-final" rows="1"></textarea></div>
+          <div><label for="to-nota">¿Qué noto al ver la torta completa?</label><textarea class="lab-texto" id="to-nota" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Este ejercicio puede ayudar con dudas cotidianas. Si las revisiones o rituales te ocupan mucho tiempo, consultá: el TOC tiene tratamiento eficaz. Más en <a href="/recursos/paul-salkovskis/">Paul Salkovskis</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="conductas" aria-labelledby="t-conductas">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-conductas">Conductas impulsadas por la emoción</h2>
+      <p class="lab-estacion__bajada">David Barlow observó que en muchos trastornos emocionales hacemos cosas empujados por la emoción que alivian en el momento pero la mantienen. El protocolo unificado propone notar esas conductas y probar una alternativa.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Conductas impulsadas por la emoción">
+          <label class="opcion"><input type="radio" name="mc-conducta" value="huir" checked><span>Huir o evitar</span></label>
+          <label class="opcion"><input type="radio" name="mc-conducta" value="atacar"><span>Atacar o gritar</span></label>
+          <label class="opcion"><input type="radio" name="mc-conducta" value="aislar"><span>Aislarse y quedarse en la cama</span></label>
+          <label class="opcion"><input type="radio" name="mc-conducta" value="controlar"><span>Controlar o revisar</span></label>
+          <label class="opcion"><input type="radio" name="mc-conducta" value="esconder"><span>Esconderse o disculparse de más</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="huir"><p><strong>Emoción:</strong> miedo o ansiedad.</p><p><strong>Alternativa:</strong> quedarse o acercarse de a poco.</p></div>
+        <div class="lab-panel" data-lab-panel="atacar"><p><strong>Emoción:</strong> enojo.</p><p><strong>Alternativa:</strong> pausa, decir lo que molesta con calma, alejarse un momento.</p></div>
+        <div class="lab-panel" data-lab-panel="aislar"><p><strong>Emoción:</strong> tristeza.</p><p><strong>Alternativa:</strong> hacer algo pequeño, contactar a alguien.</p></div>
+        <div class="lab-panel" data-lab-panel="controlar"><p><strong>Emoción:</strong> ansiedad o incertidumbre.</p><p><strong>Alternativa:</strong> tolerar la duda un rato sin revisar.</p></div>
+        <div class="lab-panel" data-lab-panel="esconder"><p><strong>Emoción:</strong> vergüenza o culpa.</p><p><strong>Alternativa:</strong> mostrarse, reparar lo que corresponde y nada más.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="mis-conductas-emocionales" data-lab-form-titulo="Mis conductas impulsadas por la emoción" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="ce-emocion">Una emoción frecuente en mí</label><textarea class="lab-texto" id="ce-emocion" rows="1"></textarea></div>
+          <div><label for="ce-hago">Lo que hago empujado por ella</label><textarea class="lab-texto" id="ce-hago" rows="2"></textarea></div>
+          <div><label for="ce-alivio">El alivio que me da en el momento</label><textarea class="lab-texto" id="ce-alivio" rows="1"></textarea></div>
+          <div><label for="ce-costo">Lo que me cuesta a la larga</label><textarea class="lab-texto" id="ce-costo" rows="2"></textarea></div>
+          <div><label for="ce-alt">Una conducta alternativa para probar</label><textarea class="lab-texto" id="ce-alt" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/david-barlow/">David Barlow</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">06</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="metacognicion-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si estás atravesando una depresión, un trauma reciente, un trastorno alimentario o pensamientos de hacerte daño, estas herramientas no alcanzan solas: buscá un profesional. Si estás en peligro, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie cognitivo-conductual: el <a href="/laboratorio-de-la-formulacion-cognitiva/">laboratorio de la formulación cognitiva</a>, el <a href="/laboratorio-de-la-inoculacion-de-estres/">laboratorio de la inoculación de estrés</a>, el <a href="/laboratorio-cognitivo-constructivista/">laboratorio cognitivo constructivista</a>. Para técnicas prácticas, mirá los laboratorios de <a href="/laboratorio-de-ansiedad/">ansiedad</a>, <a href="/laboratorio-de-animo/">ánimo</a>, <a href="/laboratorio-de-miedos-y-fobias/">miedos y fobias</a> y <a href="/laboratorio-de-dialogo-socratico/">diálogo socrático</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Wells, A. (2009). <em>Terapia metacognitiva para la ansiedad y la depresión</em>.</li>
+        <li>Clark, D. M. y Wells, A. (1995). A cognitive model of social phobia.</li>
+        <li>Salkovskis, P. M. (1985). Obsessional-compulsive problems.</li>
+        <li>Barlow, D. H. y otros (2011). <em>Protocolo unificado</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

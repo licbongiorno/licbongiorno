@@ -97,6 +97,8 @@ Es la actitud del terapeuta de ofrecer, dentro de los límites profesionales, pa
 ### ¿Tiene evidencia?
 Sí, sobre todo en trastornos de la personalidad, como el trastorno límite, con ensayos controlados. En otros problemas hay estudios iniciales, y muchos de los trabajos vienen de investigadores cercanos al modelo.
 
+Para ubicarla entre las demás corrientes, leé [las corrientes de la terapia cognitivo-conductual](/recursos/corrientes-de-la-terapia-cognitivo-conductual/).
+
 ## Para seguir leyendo
 
 - Young, J. E., Klosko, J. S. y Weishaar, M. E. (2003). *Schema Therapy: A Practitioner's Guide*. Guilford Press.

@@ -84,6 +84,8 @@ No. Un tratamiento centrado en el trauma primero construye seguridad y recursos,
 
 Sobre las fases de la respuesta al estrés, leé [Mardi Horowitz](/recursos/mardi-horowitz/).
 
+Sobre dos tratamientos con mucha evidencia, leé [Edna Foa](/recursos/edna-foa/) y [Patricia Resick](/recursos/patricia-resick/).
+
 ## Para seguir leyendo
 
 - Organización Mundial de la Salud (2013). *Guidelines for the management of conditions specifically related to stress*. OMS.

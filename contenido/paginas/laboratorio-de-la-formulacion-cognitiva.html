@@ -1,0 +1,201 @@
+<!--{
+  "ruta": "/laboratorio-de-la-formulacion-cognitiva/",
+  "titulo": "Laboratorio de la formulación cognitiva: Judith Beck y Padesky",
+  "descripcion": "Ejercicios de terapia cognitiva: los niveles del pensamiento, la flecha descendente, tus reglas, el continuo, el registro de datos y un experimento.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Formulación cognitiva",
+      "/laboratorio-de-la-formulacion-cognitiva/"
+    ]
+  ],
+  "antetitulo": "Cognitivo-conductual",
+  "h1": "Laboratorio de la <em>formulación cognitiva</em>",
+  "bajada": "Del pensamiento del momento a la creencia profunda, y de ahí a una creencia nueva. Estos ejercicios toman a Aaron y Judith Beck y a Christine Padesky.",
+  "respuesta": "El laboratorio de la formulación cognitiva propone ejercicios inspirados en Aaron Beck, Judith Beck y Christine Padesky: distinguir pensamientos automáticos, creencias intermedias y creencias nucleares, bajar por la flecha descendente, revisar las propias reglas, ubicar una creencia en un continuo, juntar datos a favor de una creencia nueva y diseñar un experimento conductual. Son herramientas de reflexión y no reemplazan una terapia.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de la formulación cognitiva",
+  "articulos": [
+    "corrientes-de-la-terapia-cognitivo-conductual",
+    "judith-beck",
+    "christine-padesky",
+    "aaron-t-beck"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estas herramientas vienen de tratamientos que se hacen con un terapeuta. Acá las adaptamos para que puedas probarlas por tu cuenta. Si algo te angustia mucho, frená y volvé otro día.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>El registro de pensamientos, que ya podés practicar en el <a href="/laboratorio-de-ansiedad/">laboratorio de ansiedad</a>, trabaja con lo que pensás en un momento concreto. La formulación cognitiva va más abajo: busca las reglas y las creencias que hacen que esos pensamientos aparezcan una y otra vez. Judith Beck ordenó esos niveles y Christine Padesky propuso cómo construir creencias nuevas.</p>
+        <p>Para el marco general, leé <a href="/recursos/corrientes-de-la-terapia-cognitivo-conductual/">las corrientes de la terapia cognitivo-conductual</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con tus palabras.</strong> No hay respuestas correctas.</li>
+        <li><strong>Datos, no juicios.</strong> Mirá lo que pasa como un investigador curioso.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#niveles">Los tres niveles</a>
+      <a href="#flecha">La flecha descendente</a>
+      <a href="#reglas">Tus reglas</a>
+      <a href="#continuo">El continuo</a>
+      <a href="#datos">Registro de datos de la creencia nueva</a>
+      <a href="#experimento">Un experimento conductual</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="niveles" aria-labelledby="t-niveles">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-niveles">Los tres niveles</h2>
+      <p class="lab-estacion__bajada">Judith Beck distingue tres niveles del pensamiento. Elegí una situación reciente que te afectó y recorré los tres.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Niveles del pensamiento">
+          <label class="opcion"><input type="radio" name="fc-nivel" value="automatico" checked><span>Pensamiento automático</span></label>
+          <label class="opcion"><input type="radio" name="fc-nivel" value="intermedia"><span>Creencia intermedia</span></label>
+          <label class="opcion"><input type="radio" name="fc-nivel" value="nuclear"><span>Creencia nuclear</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="automatico"><p>Rápido, ligado a una situación, suele aparecer como una frase o una imagen.</p><p><strong>Ejemplo:</strong> «Va a salir mal».</p></div>
+        <div class="lab-panel" data-lab-panel="intermedia"><p>Reglas, actitudes y supuestos, muchas veces con forma de «si… entonces» o «tengo que…».</p><p><strong>Ejemplo:</strong> «Si no hago todo perfecto, voy a fracasar».</p></div>
+        <div class="lab-panel" data-lab-panel="nuclear"><p>Una idea profunda y general sobre vos, los otros o el mundo.</p><p><strong>Ejemplo:</strong> «Soy incapaz».</p><p>Judith Beck las agrupa en tres familias: desvalimiento, no ser querible y falta de valor.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="mis-tres-niveles" data-lab-form-titulo="Mis tres niveles" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="tn-situacion">La situación</label><textarea class="lab-texto" id="tn-situacion" rows="2"></textarea></div>
+          <div><label for="tn-automatico">Pensamiento automático</label><textarea class="lab-texto" id="tn-automatico" rows="2"></textarea></div>
+          <div><label for="tn-intermedia">Regla o supuesto que hay detrás</label><textarea class="lab-texto" id="tn-intermedia" rows="2"></textarea></div>
+          <div><label for="tn-nuclear">Creencia sobre mí, los otros o el mundo</label><textarea class="lab-texto" id="tn-nuclear" rows="2"></textarea></div>
+        </div>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="flecha" aria-labelledby="t-flecha">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-flecha">La flecha descendente</h2>
+      <p class="lab-estacion__bajada">Una forma de bajar desde un pensamiento hasta la creencia es preguntarse una y otra vez: <em>si eso fuera cierto, ¿qué significaría para mí?</em></p>
+      <form class="lab-tarjeta" data-lab-form="mi-flecha-descendente" data-lab-form-titulo="La flecha descendente" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="fd-1">Pensamiento: …</label><textarea class="lab-texto" id="fd-1" rows="1"></textarea></div>
+          <div><label for="fd-2">Si fuera cierto, ¿qué significaría?</label><textarea class="lab-texto" id="fd-2" rows="1"></textarea></div>
+          <div><label for="fd-3">Y si eso fuera cierto, ¿qué significaría?</label><textarea class="lab-texto" id="fd-3" rows="1"></textarea></div>
+          <div><label for="fd-4">¿Y eso qué diría de mí?</label><textarea class="lab-texto" id="fd-4" rows="1"></textarea></div>
+          <div><label for="fd-fondo">La creencia que aparece al fondo</label><textarea class="lab-texto" id="fd-fondo" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Pará cuando llegues a algo que se siente como una verdad sobre vos. No hace falta forzar.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="reglas" aria-labelledby="t-reglas">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-reglas">Tus reglas</h2>
+      <p class="lab-estacion__bajada">Las creencias intermedias funcionan como reglas: nos protegen de la creencia nuclear, pero tienen costos. Por ejemplo, «tengo que agradar a todos» protege de «nadie me va a querer», pero agota.</p>
+      <form class="lab-tarjeta" data-lab-form="mis-reglas" data-lab-form-titulo="Mis reglas" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="re-regla">Una regla que sigo («tengo que…», «nunca debo…», «si… entonces…»)</label><textarea class="lab-texto" id="re-regla" rows="2"></textarea></div>
+          <div><label for="re-protege">¿De qué creencia me protege?</label><textarea class="lab-texto" id="re-protege" rows="2"></textarea></div>
+          <div><label for="re-gana">¿Qué gano siguiéndola?</label><textarea class="lab-texto" id="re-gana" rows="2"></textarea></div>
+          <div><label for="re-cuesta">¿Qué me cuesta?</label><textarea class="lab-texto" id="re-cuesta" rows="2"></textarea></div>
+          <div><label for="re-flexible">Una versión más flexible de la regla</label><textarea class="lab-texto" id="re-flexible" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Una regla flexible suele sonar a preferencia: «Me gusta hacer las cosas bien, y puedo equivocarme».</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="continuo" aria-labelledby="t-continuo">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-continuo">El continuo</h2>
+      <p class="lab-estacion__bajada">Christine Padesky propone no discutir una creencia de todo o nada, sino ubicarla en una escala. ¿Qué haría alguien que estuviera en el 0? ¿Y en el 100? ¿Dónde estás vos realmente?</p>
+      <form class="lab-tarjeta" data-lab-form="mi-continuo" data-lab-form-titulo="El continuo" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="co-creencia">La creencia nueva que me gustaría tener (por ejemplo, «soy capaz»)</label><textarea class="lab-texto" id="co-creencia" rows="1"></textarea></div>
+          <div><label for="co-cero">Cómo sería alguien en el 0</label><textarea class="lab-texto" id="co-cero" rows="2"></textarea></div>
+          <div><label for="co-cien">Cómo sería alguien en el 100</label><textarea class="lab-texto" id="co-cien" rows="2"></textarea></div>
+          <div><label for="co-yo">Dónde me ubico de 0 a 100 y por qué</label><textarea class="lab-texto" id="co-yo" rows="2"></textarea></div>
+          <div><label for="co-otros">Dónde ubicaría a alguien que quiero y respeto</label><textarea class="lab-texto" id="co-otros" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Casi nadie está en los extremos. Ver los grises suele aflojar la creencia. Más en <a href="/recursos/christine-padesky/">Christine Padesky</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="datos" aria-labelledby="t-datos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-datos">Registro de datos de la creencia nueva</h2>
+      <p class="lab-estacion__bajada">En lugar de discutir la creencia vieja, Padesky propone juntar evidencia de la nueva. Durante una semana, anotá cada pequeño hecho que la apoye, por chico que sea.</p>
+      <form class="lab-tarjeta" data-lab-form="mi-registro-de-datos" data-lab-form-titulo="Registro de datos" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="rd-creencia">Mi creencia nueva</label><textarea class="lab-texto" id="rd-creencia" rows="1"></textarea></div>
+          <div><label for="rd-dia1">Datos del día 1</label><textarea class="lab-texto" id="rd-dia1" rows="2"></textarea></div>
+          <div><label for="rd-dia2">Datos del día 2</label><textarea class="lab-texto" id="rd-dia2" rows="2"></textarea></div>
+          <div><label for="rd-dia3">Datos del día 3</label><textarea class="lab-texto" id="rd-dia3" rows="2"></textarea></div>
+          <div><label for="rd-resto">Datos de los días siguientes</label><textarea class="lab-texto" id="rd-resto" rows="3"></textarea></div>
+        </div>
+        <p class="lab-nota">La creencia vieja va a decir que esos datos «no cuentan». Anotalos igual.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="experimento" aria-labelledby="t-experimento">
+      <p class="lab-estacion__num">06</p>
+      <h2 id="t-experimento">Un experimento conductual</h2>
+      <p class="lab-estacion__bajada">Un experimento conductual pone a prueba una predicción en la realidad. No es para demostrar que la creencia es falsa, sino para averiguar qué pasa.</p>
+      <form class="lab-tarjeta" data-lab-form="mi-experimento-conductual" data-lab-form-titulo="Un experimento conductual" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ex-prediccion">Mi predicción («si hago X, va a pasar Y»)</label><textarea class="lab-texto" id="ex-prediccion" rows="2"></textarea></div>
+          <div><label for="ex-cuanto">Cuánto la creo (0-100)</label><textarea class="lab-texto" id="ex-cuanto" rows="1"></textarea></div>
+          <div><label for="ex-plan">El experimento: qué voy a hacer, cuándo, dónde</label><textarea class="lab-texto" id="ex-plan" rows="2"></textarea></div>
+          <div><label for="ex-paso">Qué pasó en realidad</label><textarea class="lab-texto" id="ex-paso" rows="2"></textarea></div>
+          <div><label for="ex-aprendi">Qué aprendí y cuánto creo ahora la predicción</label><textarea class="lab-texto" id="ex-aprendi" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Elegí experimentos pequeños y seguros. Si involucran algo que da mucho miedo, mejor hacerlos con acompañamiento.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">07</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="formulacion-cognitiva-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si estás atravesando una depresión, un trauma reciente, un trastorno alimentario o pensamientos de hacerte daño, estas herramientas no alcanzan solas: buscá un profesional. Si estás en peligro, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie cognitivo-conductual: el <a href="/laboratorio-de-la-inoculacion-de-estres/">laboratorio de la inoculación de estrés</a>, el <a href="/laboratorio-de-la-metacognicion/">laboratorio de la metacognición</a>, el <a href="/laboratorio-cognitivo-constructivista/">laboratorio cognitivo constructivista</a>. Para técnicas prácticas, mirá los laboratorios de <a href="/laboratorio-de-ansiedad/">ansiedad</a>, <a href="/laboratorio-de-animo/">ánimo</a>, <a href="/laboratorio-de-miedos-y-fobias/">miedos y fobias</a> y <a href="/laboratorio-de-dialogo-socratico/">diálogo socrático</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Beck, J. S. (2021). <em>Terapia cognitiva: conceptos básicos y profundización</em>.</li>
+        <li>Greenberger, D. y Padesky, C. A. (2016). <em>El control de tu estado de ánimo</em>.</li>
+        <li>Bennett-Levy, J. y otros (2004). <em>Oxford Guide to Behavioural Experiments in Cognitive Therapy</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}
