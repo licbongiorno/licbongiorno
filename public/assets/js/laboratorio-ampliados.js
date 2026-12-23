@@ -837,6 +837,27 @@
   { t: "Estos ejercicios sirven para acercarse a la propia psique, no para diagnosticarla.", r: "b", e: "Y si una imagen te angustia, el laboratorio sugiere dejarla y volver a la respiración. Este trabajo, en la terapia junguiana, se acompaña con tiempo." },
   ]);
 
+  LAB.quiz("aceleradores-frenos-mitos", [
+  {"t": "El deseo depende de un acelerador y de un freno.", "r": "b", "e": "El modelo de control dual."},
+  {"t": "Si no aparece el deseo antes de empezar, hay un problema.", "r": "a", "e": "El deseo responsivo es normal."},
+  {"t": "El estrés y el cansancio pueden frenar el deseo.", "r": "b", "e": "Son frenos frecuentes."},
+  {"t": "Para aumentar el deseo, lo único que sirve es más estimulación.", "r": "a", "e": "Muchas veces ayuda más soltar los frenos."},
+  {"t": "El mindfulness se estudió para dificultades del deseo.", "r": "b", "e": "Lori Brotto lo investigó."}
+  ]);
+  LAB.quiz("deseo-pareja-mitos", [
+  {"t": "Para Perel, el deseo necesita cierta distancia y autonomía.", "r": "b", "e": "Ver al otro como alguien separado."},
+  {"t": "La presión por rendir ayuda a disfrutar.", "r": "a", "e": "La ansiedad de desempeño suele apagar."},
+  {"t": "Kaplan agregó el deseo al modelo de respuesta sexual.", "r": "b", "e": "Deseo, excitación y orgasmo."},
+  {"t": "Que el deseo cambie en una relación larga significa que se terminó el amor.", "r": "a", "e": "Es frecuente que cambie."},
+  {"t": "La focalización sensorial propone contacto sin presión por cumplir.", "r": "b", "e": "Según Masters y Johnson."}
+  ]);
+  LAB.quiz("diversidad-estigma-mitos", [
+  {"t": "Evelyn Hooker mostró que no había más patología en hombres homosexuales no clínicos.", "r": "b", "e": "Estudio de 1957."},
+  {"t": "La homosexualidad sigue figurando como trastorno en el DSM.", "r": "a", "e": "Se quitó en 1973."},
+  {"t": "Los informes Kinsey usaron muestras representativas de toda la población.", "r": "a", "e": "Sus muestras tenían sesgos."},
+  {"t": "Los nazis quemaron la biblioteca del instituto de Hirschfeld en 1933.", "r": "b", "e": "Una de las quemas de libros más conocidas."},
+  {"t": "El caso Reimer fue un éxito de la teoría de Money.", "r": "a", "e": "Fue un fracaso con consecuencias trágicas."}
+  ]);
   LAB.quiz("sentido-comunidad-mitos", [
   {"t": "Para Sarason, el sentido de comunidad debía ser un valor central.", "r": "b", "e": "En 1974."},
   {"t": "McMillan y Chavis describieron cuatro elementos del sentido de comunidad.", "r": "b", "e": "Pertenencia, influencia, necesidades y conexión."},

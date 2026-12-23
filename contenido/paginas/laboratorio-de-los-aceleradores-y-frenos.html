@@ -1,0 +1,169 @@
+<!--{
+  "ruta": "/laboratorio-de-los-aceleradores-y-frenos/",
+  "titulo": "Laboratorio de aceleradores y frenos: Nagoski y Basson",
+  "descripcion": "Ejercicios de sexología para adultos: tus aceleradores, tus frenos, deseo espontáneo o responsivo y la atención al presente.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Aceleradores y frenos",
+      "/laboratorio-de-los-aceleradores-y-frenos/"
+    ]
+  ],
+  "antetitulo": "Psicología de la sexualidad",
+  "h1": "Laboratorio de <em>los aceleradores y frenos</em>",
+  "bajada": "¿Qué activa y qué apaga tu deseo? Estos ejercicios toman a Emily Nagoski, Rosemary Basson y Lori Brotto.",
+  "respuesta": "El laboratorio de los aceleradores y frenos propone ejercicios para personas adultas, inspirados en Emily Nagoski, Rosemary Basson y Lori Brotto: identificar lo que acelera y lo que frena el deseo, distinguir deseo espontáneo y responsivo, y practicar la atención al presente. No reemplaza una consulta.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de los aceleradores y frenos",
+  "articulos": [
+    "autores-de-la-psicologia-de-la-sexualidad",
+    "emily-nagoski-aceleradores-y-frenos",
+    "rosemary-basson-y-el-deseo-responsivo",
+    "lori-brotto-y-el-mindfulness-sexual"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios son para personas adultas. Se inspiran en la sexología para reflexionar sobre el deseo, la pareja y la diversidad, sin entrar en detalles explícitos. No reemplazan una consulta.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Emily Nagoski popularizó la idea de que el deseo tiene un acelerador y un freno. Rosemary Basson mostró que el deseo puede aparecer después de empezar. Lori Brotto propuso entrenar la atención.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-de-la-sexualidad/">los autores de la psicología de la sexualidad</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin juicio.</strong> Hay mucha variación y no hay una forma correcta.</li>
+        <li><strong>A tu ritmo.</strong> Podés saltear lo que no quieras hacer.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#acelera">Tus aceleradores</a>
+      <a href="#frenos">Tus frenos</a>
+      <a href="#tipo">Espontáneo o responsivo</a>
+      <a href="#atencion">Volver al presente</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="acelera" aria-labelledby="t-acelera">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-acelera">Tus aceleradores</h2>
+      <p class="lab-estacion__bajada">Pensá en contextos, no en detalles: qué situaciones te acercan al deseo.</p>
+      <form class="lab-tarjeta" data-lab-form="acelera" data-lab-form-titulo="Aceleradores" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ac-cont">Contextos que me acercan (descanso, risa, sentirme vista o visto)</label><textarea class="lab-texto" id="ac-cont" rows="2"></textarea></div>
+          <div><label for="ac-reciente">La última vez que lo noté</label><textarea class="lab-texto" id="ac-reciente" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/emily-nagoski-aceleradores-y-frenos/">Emily Nagoski</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="frenos" aria-labelledby="t-frenos">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-frenos">Tus frenos</h2>
+      <p class="lab-estacion__bajada">Para Nagoski, muchas veces el problema no es falta de acelerador sino exceso de freno.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Frenos frecuentes">
+          <label class="opcion"><input type="radio" name="sx-frenos" value="estres" checked><span>Estrés</span></label>
+          <label class="opcion"><input type="radio" name="sx-frenos" value="cansancio"><span>Cansancio</span></label>
+          <label class="opcion"><input type="radio" name="sx-frenos" value="cuerpo"><span>El cuerpo</span></label>
+          <label class="opcion"><input type="radio" name="sx-frenos" value="vinculo"><span>El vínculo</span></label>
+          <label class="opcion"><input type="radio" name="sx-frenos" value="contexto"><span>El contexto</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="estres"><p>Trabajo, dinero, pendientes.</p></div>
+        <div class="lab-panel" data-lab-panel="cansancio"><p>Dormir poco.</p></div>
+        <div class="lab-panel" data-lab-panel="cuerpo"><p>Incomodidad o juicio.</p></div>
+        <div class="lab-panel" data-lab-panel="vinculo"><p>Enojo, distancia.</p></div>
+        <div class="lab-panel" data-lab-panel="contexto"><p>Falta de privacidad, tiempo.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="frenos" data-lab-form-titulo="Frenos" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="fr-cual">Mi freno más fuerte hoy</label><textarea class="lab-texto" id="fr-cual" rows="1"></textarea></div>
+          <div><label for="fr-soltar">Algo que podría ayudar a soltarlo</label><textarea class="lab-texto" id="fr-soltar" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Soltar frenos suele ayudar más que forzar.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="tipo" aria-labelledby="t-tipo">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-tipo">Espontáneo o responsivo</h2>
+      <p class="lab-estacion__bajada">Basson mostró que el deseo responsivo es normal.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Tipos de deseo">
+          <label class="opcion"><input type="radio" name="sx-deseo" value="espontaneo" checked><span>Espontáneo</span></label>
+          <label class="opcion"><input type="radio" name="sx-deseo" value="responsivo"><span>Responsivo</span></label>
+          <label class="opcion"><input type="radio" name="sx-deseo" value="ambos"><span>Los dos</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="espontaneo"><p>Aparece antes, de la nada.</p></div>
+        <div class="lab-panel" data-lab-panel="responsivo"><p>Aparece después de empezar.</p></div>
+        <div class="lab-panel" data-lab-panel="ambos"><p>Según el momento.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="tipo" data-lab-form-titulo="Tipo" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="tp-mio">Cómo suele aparecer en mí</label><textarea class="lab-texto" id="tp-mio" rows="1"></textarea></div>
+          <div><label for="tp-alivio">¿Cambia algo saber que las dos formas son normales?</label><textarea class="lab-texto" id="tp-alivio" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/rosemary-basson-y-el-deseo-responsivo/">Rosemary Basson</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="atencion" aria-labelledby="t-atencion">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-atencion">Volver al presente</h2>
+      <p class="lab-estacion__bajada">Brotto propuso entrenar la atención. Probá con algo no sexual: una ducha, una comida.</p>
+      <form class="lab-tarjeta" data-lab-form="atencion" data-lab-form-titulo="Atención" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="at-que">Qué actividad elegí</label><textarea class="lab-texto" id="at-que" rows="1"></textarea></div>
+          <div><label for="at-sentir">Qué sensaciones noté</label><textarea class="lab-texto" id="at-sentir" rows="1"></textarea></div>
+          <div><label for="at-mente">Adónde se fue mi mente y cómo volví</label><textarea class="lab-texto" id="at-mente" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/lori-brotto-y-el-mindfulness-sexual/">Lori Brotto</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="aceleradores-frenos-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> La sexualidad se basa en el consentimiento. Si viviste violencia sexual, si sentís presión o si algo de esto te angustia, buscá ayuda profesional. Si estás en riesgo, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre psicología de la sexualidad: el <a href="/laboratorio-del-deseo-en-la-pareja/">laboratorio del deseo en la pareja</a>, el <a href="/laboratorio-de-la-diversidad-y-el-estigma/">laboratorio de la diversidad y el estigma</a>. También está el <a href="/laboratorio-de-pareja/">laboratorio de pareja</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Nagoski, E. (2015). <em>Come as You Are</em>.</li>
+        <li>Basson, R. (2000). The female sexual response: a different model.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

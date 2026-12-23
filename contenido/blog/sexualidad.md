@@ -45,6 +45,8 @@ Tiene respaldo que la respuesta sexual no sigue un único recorrido, que el dese
 
 Si hay dolor, cambios bruscos, malestar persistente, conflictos que no se resuelven o secuelas de experiencias que no fueron consentidas, conviene consultar con profesionales de la salud: médico, psicólogo o sexólogo. Si estás en peligro o alguien te está haciendo daño, la ayuda está en [ayuda urgente](/ayuda-urgente/) y en el 911.
 
+Para los autores de la sexología, de Havelock Ellis a Nagoski, leé [los autores de la psicología de la sexualidad](/recursos/autores-de-la-psicologia-de-la-sexualidad/).
+
 ## Para seguir
 
 - La pareja y sus encuentros y desencuentros: [el laboratorio de pareja](/laboratorio-de-pareja/).

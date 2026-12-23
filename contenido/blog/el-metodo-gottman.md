@@ -67,6 +67,8 @@ La evidencia de la terapia como tratamiento es más acotada que la de la investi
 
 El método supone una relación en la que ambos están a salvo. Si hay miedo, control, amenazas o golpes, la terapia de pareja no es el primer paso: mirá [violencia en la pareja](/recursos/violencia-en-la-pareja/) y la Línea 144 (atención por violencia de género). Usar «los cuatro jinetes» como lista para acusar al otro («¡eso fue desprecio!») va en contra de lo que el método busca.
 
+Sobre otra mirada del deseo en la pareja, leé [Esther Perel](/recursos/esther-perel/).
+
 ## Para seguir
 
 Ubicalo en el [mapa de la psicología](/recursos/mapa-de-la-psicologia/) y buscá los términos en el [glosario de psicoterapia](/glosario-clinico/). Para mirar el vínculo desde otros lados, leé [patrones que se repiten en los vínculos](/recursos/patrones-que-se-repiten-en-los-vinculos/), [infidelidad](/recursos/infidelidad/) y [el enojo](/recursos/el-enojo/).
