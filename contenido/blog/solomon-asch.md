@@ -63,6 +63,8 @@ Estás en una reunión y todos están de acuerdo con una propuesta que a vos te 
 
 Se usa para pensar la dinámica de los grupos de trabajo, de los equipos de salud y de los espacios de terapia grupal. En ese terreno aparece el concepto de pensamiento de grupo, que Irving Janis describió en 1972 para analizar decisiones colectivas fallidas. En la consulta, el estudio ayuda a mirar sin culpa una situación frecuente: callar para no desentonar. La idea de la presión social para ajustarse se relaciona con [la persona o máscara social](/recursos/la-persona-mascara-social/) y con lo que [Leon Festinger](/recursos/leon-festinger/) describió sobre la disonancia entre lo que se piensa y se dice. También ayuda a entender la presión de [pantallas y redes sociales](/recursos/pantallas-y-redes-sociales/), aunque eso Asch no lo estudió.
 
+Sobre la influencia en sentido contrario, de la minoría sobre la mayoría, leé [Serge Moscovici](/recursos/serge-moscovici/).
+
 ## Preguntas frecuentes
 
 ### ¿Quiénes eran los cómplices?

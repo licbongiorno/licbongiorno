@@ -1,0 +1,148 @@
+<!--{
+  "ruta": "/laboratorio-de-las-representaciones-sociales/",
+  "titulo": "Laboratorio de representaciones sociales: Moscovici y Jodelet",
+  "descripcion": "Ejercicios de psicología social: qué se dice en tu entorno sobre la salud mental, las distancias no dichas, la minoría constante y el estereotipo.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Representaciones sociales",
+      "/laboratorio-de-las-representaciones-sociales/"
+    ]
+  ],
+  "antetitulo": "Psicología social",
+  "h1": "Laboratorio de <em>las representaciones sociales</em>",
+  "bajada": "¿Qué se piensa en tu entorno sobre la locura, la terapia o tu grupo? Estos ejercicios toman a Serge Moscovici, Denise Jodelet y Claude Steele.",
+  "respuesta": "El laboratorio de las representaciones sociales propone ejercicios inspirados en Serge Moscovici, Denise Jodelet y Claude Steele: explorar qué se dice en tu entorno sobre la salud mental, detectar distancias que nadie nombra, pensar cómo sostener una posición minoritaria y reconocer situaciones en que pesa un estereotipo. Son herramientas de reflexión y no reemplazan una consulta.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de las representaciones sociales",
+  "articulos": [
+    "corrientes-de-la-psicologia-social",
+    "serge-moscovici",
+    "denise-jodelet",
+    "claude-steele"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios toman hallazgos de la psicología social para mirar tu vida cotidiana. Algunos efectos son sólidos y otros se discuten: en cada caso lo aclaramos. No reemplazan una consulta.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Serge Moscovici propuso que los grupos construyen representaciones sociales: formas compartidas de entender algo nuevo. Denise Jodelet estudió las representaciones de la locura en un pueblo francés. Moscovici mostró también que una minoría constante puede cambiar a la mayoría. Claude Steele estudió el peso de los estereotipos.</p>
+        <p>Para el marco general, leé <a href="/recursos/corrientes-de-la-psicologia-social/">las corrientes de la psicología social</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con curiosidad.</strong> Mirá tus reacciones sin juzgarte.</li>
+        <li><strong>Con criterio.</strong> No todos los efectos famosos se replicaron.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#salud">Lo que se dice de la salud mental</a>
+      <a href="#distancias">Las distancias no dichas</a>
+      <a href="#minoria">La minoría constante</a>
+      <a href="#estereotipo">El peso del estereotipo</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="salud" aria-labelledby="t-salud">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-salud">Lo que se dice de la salud mental</h2>
+      <p class="lab-estacion__bajada">Para Moscovici, cada grupo construye su forma de entender las ideas psicológicas. Pensá en tu entorno.</p>
+      <form class="lab-tarjeta" data-lab-form="lo-que-se-dice" data-lab-form-titulo="Lo que se dice" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="sd-palabras">Palabras que se usan en mi entorno para hablar de la salud mental</label><textarea class="lab-texto" id="sd-palabras" rows="2"></textarea></div>
+          <div><label for="sd-terapia">Lo que se piensa de ir a terapia</label><textarea class="lab-texto" id="sd-terapia" rows="2"></textarea></div>
+          <div><label for="sd-yo">Lo que yo pienso, y de dónde lo saqué</label><textarea class="lab-texto" id="sd-yo" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/serge-moscovici/">Serge Moscovici</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="distancias" aria-labelledby="t-distancias">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-distancias">Las distancias no dichas</h2>
+      <p class="lab-estacion__bajada">Jodelet encontró que una aceptación aparente convivía con distancias concretas, como separar los platos.</p>
+      <form class="lab-tarjeta" data-lab-form="distancias-no-dichas" data-lab-form-titulo="Distancias no dichas" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="dn-grupo">Un grupo que digo aceptar</label><textarea class="lab-texto" id="dn-grupo" rows="1"></textarea></div>
+          <div><label for="dn-gestos">Gestos de distancia que tengo o que veo</label><textarea class="lab-texto" id="dn-gestos" rows="2"></textarea></div>
+          <div><label for="dn-miedo">¿Qué miedo hay detrás?</label><textarea class="lab-texto" id="dn-miedo" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/denise-jodelet/">Denise Jodelet</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="minoria" aria-labelledby="t-minoria">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-minoria">La minoría constante</h2>
+      <p class="lab-estacion__bajada">Moscovici mostró que una minoría influye si es consistente y firme. Pensá en una posición tuya que es minoritaria.</p>
+      <form class="lab-tarjeta" data-lab-form="la-minoria" data-lab-form-titulo="La minoría" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="lm-posicion">Una posición que sostengo y es minoritaria en un grupo</label><textarea class="lab-texto" id="lm-posicion" rows="1"></textarea></div>
+          <div><label for="lm-consistente">¿La sostengo de forma consistente?</label><textarea class="lab-texto" id="lm-consistente" rows="2"></textarea></div>
+          <div><label for="lm-escuchar">¿Cómo puedo sostenerla sin dejar de escuchar?</label><textarea class="lab-texto" id="lm-escuchar" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Ser minoría no te da la razón; ser constante te da la chance de ser escuchado.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="estereotipo" aria-labelledby="t-estereotipo">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-estereotipo">El peso del estereotipo</h2>
+      <p class="lab-estacion__bajada">Steele estudió la preocupación por confirmar un estereotipo sobre el propio grupo. Los efectos son más chicos de lo que se pensó, pero la experiencia existe.</p>
+      <form class="lab-tarjeta" data-lab-form="el-estereotipo" data-lab-form-titulo="El estereotipo" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ee-situacion">Una situación en que sentí que tenía que demostrar algo por mi grupo (género, edad, origen, clase)</label><textarea class="lab-texto" id="ee-situacion" rows="2"></textarea></div>
+          <div><label for="ee-efecto">Cómo me afectó</label><textarea class="lab-texto" id="ee-efecto" rows="2"></textarea></div>
+          <div><label for="ee-pertenencia">Qué me ayudaría a sentir que pertenezco</label><textarea class="lab-texto" id="ee-pertenencia" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/claude-steele/">Claude Steele</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="representaciones-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si estás frente a una emergencia real, tu seguridad va primero: llamá a los servicios de emergencia. Si vivís discriminación o violencia, buscá apoyo. Si estás en peligro, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre psicología social: el <a href="/laboratorio-de-las-atribuciones/">laboratorio de las atribuciones</a>, el <a href="/laboratorio-del-espectador/">laboratorio del espectador</a>, el <a href="/laboratorio-de-la-persuasion-y-la-evidencia/">laboratorio de la persuasión y la evidencia</a>. Para la conformidad y el desacuerdo, mirá el <a href="/laboratorio-de-influencia-social/">laboratorio de influencia social</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Moscovici, S. (1961). <em>El psicoanálisis, su imagen y su público</em>.</li>
+        <li>Jodelet, D. (1989). <em>Folies et représentations sociales</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

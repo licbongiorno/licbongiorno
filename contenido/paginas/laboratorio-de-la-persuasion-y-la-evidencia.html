@@ -1,0 +1,164 @@
+<!--{
+  "ruta": "/laboratorio-de-la-persuasion-y-la-evidencia/",
+  "titulo": "Laboratorio de persuasión y evidencia: Cialdini y Aronson",
+  "descripcion": "Ejercicios de psicología social: los principios de la persuasión en tu día, lo que te costó y valorás, y cómo leer un titular sobre un estudio.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Persuasión y evidencia",
+      "/laboratorio-de-la-persuasion-y-la-evidencia/"
+    ]
+  ],
+  "antetitulo": "Psicología social",
+  "h1": "Laboratorio de <em>la persuasión y la evidencia</em>",
+  "bajada": "¿Te convencieron o te convenciste? ¿Ese estudio se repitió? Estos ejercicios toman a Robert Cialdini, Elliot Aronson y la crisis de replicación.",
+  "respuesta": "El laboratorio de la persuasión y la evidencia propone ejercicios inspirados en Robert Cialdini, Elliot Aronson y la crisis de replicación: detectar los principios de la persuasión en una compra o un pedido, pensar algo que valorás porque te costó, darte tiempo antes de decir que sí y leer con criterio un titular sobre un estudio. Son herramientas de reflexión y no reemplazan una consulta.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de la persuasión y la evidencia",
+  "articulos": [
+    "corrientes-de-la-psicologia-social",
+    "robert-cialdini",
+    "elliot-aronson",
+    "la-crisis-de-replicacion-en-psicologia"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios toman hallazgos de la psicología social para mirar tu vida cotidiana. Algunos efectos son sólidos y otros se discuten: en cada caso lo aclaramos. No reemplazan una consulta.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Robert Cialdini describió los principios de la persuasión: reciprocidad, compromiso, prueba social, autoridad, simpatía y escasez. Elliot Aronson mostró que valoramos más lo que nos costó. La crisis de replicación enseñó a leer los estudios con más cuidado. Más en <a href="/recursos/psicologia-de-la-persuasion-y-la-desinformacion/">la persuasión y la desinformación</a>.</p>
+        <p>Para el marco general, leé <a href="/recursos/corrientes-de-la-psicologia-social/">las corrientes de la psicología social</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con curiosidad.</strong> Mirá tus reacciones sin juzgarte.</li>
+        <li><strong>Con criterio.</strong> No todos los efectos famosos se replicaron.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#principios">Los principios en tu día</a>
+      <a href="#costo">Lo que te costó</a>
+      <a href="#tiempo">Darte tiempo</a>
+      <a href="#titular">Leer un titular</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="principios" aria-labelledby="t-principios">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-principios">Los principios en tu día</h2>
+      <p class="lab-estacion__bajada">Cialdini describió principios que usamos todos, para bien o para mal. Pensá en una compra o un pedido reciente.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Principios de la persuasión">
+          <label class="opcion"><input type="radio" name="pe-principios" value="reciprocidad" checked><span>Reciprocidad</span></label>
+          <label class="opcion"><input type="radio" name="pe-principios" value="compromiso"><span>Compromiso</span></label>
+          <label class="opcion"><input type="radio" name="pe-principios" value="prueba"><span>Prueba social</span></label>
+          <label class="opcion"><input type="radio" name="pe-principios" value="autoridad"><span>Autoridad</span></label>
+          <label class="opcion"><input type="radio" name="pe-principios" value="simpatia"><span>Simpatía</span></label>
+          <label class="opcion"><input type="radio" name="pe-principios" value="escasez"><span>Escasez</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="reciprocidad"><p>Me dieron algo y siento que debo devolver.</p></div>
+        <div class="lab-panel" data-lab-panel="compromiso"><p>Ya dije que sí a algo chico y me cuesta decir que no a lo grande.</p></div>
+        <div class="lab-panel" data-lab-panel="prueba"><p>Todos lo hacen.</p></div>
+        <div class="lab-panel" data-lab-panel="autoridad"><p>Lo dice un experto o alguien con uniforme.</p></div>
+        <div class="lab-panel" data-lab-panel="simpatia"><p>Me cae bien quien me lo pide.</p></div>
+        <div class="lab-panel" data-lab-panel="escasez"><p>Quedan pocos, es por tiempo limitado.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="mis-principios" data-lab-form-titulo="Mis principios" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="mpr-situacion">La situación</label><textarea class="lab-texto" id="mpr-situacion" rows="1"></textarea></div>
+          <div><label for="mpr-cual">Qué principio estaba en juego</label><textarea class="lab-texto" id="mpr-cual" rows="1"></textarea></div>
+          <div><label for="mpr-decidi">¿Decidí yo o me empujaron?</label><textarea class="lab-texto" id="mpr-decidi" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/robert-cialdini/">Robert Cialdini</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="costo" aria-labelledby="t-costo">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-costo">Lo que te costó</h2>
+      <p class="lab-estacion__bajada">Aronson mostró que valoramos más un grupo o un objetivo si nos costó llegar.</p>
+      <form class="lab-tarjeta" data-lab-form="lo-que-me-costo" data-lab-form-titulo="Lo que me costó" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="lc-algo">Algo que valoro mucho y me costó conseguir</label><textarea class="lab-texto" id="lc-algo" rows="1"></textarea></div>
+          <div><label for="lc-objetivo">¿Lo valoro por lo que es o por lo que me costó?</label><textarea class="lab-texto" id="lc-objetivo" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/elliot-aronson/">Elliot Aronson</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="tiempo" aria-labelledby="t-tiempo">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-tiempo">Darte tiempo</h2>
+      <p class="lab-estacion__bajada">La mejor defensa ante la presión es el tiempo. Prepará una frase para no decidir en el momento.</p>
+      <form class="lab-tarjeta" data-lab-form="darme-tiempo" data-lab-form-titulo="Darme tiempo" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="dt-frase">Mi frase (por ejemplo: «Lo pienso y te aviso mañana»)</label><textarea class="lab-texto" id="dt-frase" rows="1"></textarea></div>
+          <div><label for="dt-cuando">Una situación en que me va a servir</label><textarea class="lab-texto" id="dt-cuando" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Decir «lo pienso» es una forma de cuidarte.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="titular" aria-labelledby="t-titular">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-titular">Leer un titular</h2>
+      <p class="lab-estacion__bajada">Después de la crisis de replicación, conviene leer los estudios con preguntas.</p>
+      <form class="lab-tarjeta" data-lab-form="leer-un-titular" data-lab-form-titulo="Leer un titular" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="lt-titular">Un titular reciente sobre un estudio de psicología</label><textarea class="lab-texto" id="lt-titular" rows="1"></textarea></div>
+          <div><label for="lt-cuantos">¿Cuántas personas participaron?</label><textarea class="lab-texto" id="lt-cuantos" rows="1"></textarea></div>
+          <div><label for="lt-repetido">¿Se repitió en otros estudios?</label><textarea class="lab-texto" id="lt-repetido" rows="1"></textarea></div>
+          <div><label for="lt-quien">¿Quién lo hizo y quién lo cuenta?</label><textarea class="lab-texto" id="lt-quien" rows="1"></textarea></div>
+          <div><label for="lt-conclusion">Mi conclusión</label><textarea class="lab-texto" id="lt-conclusion" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/la-crisis-de-replicacion-en-psicologia/">la crisis de replicación</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="persuasion-evidencia-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si estás frente a una emergencia real, tu seguridad va primero: llamá a los servicios de emergencia. Si vivís discriminación o violencia, buscá apoyo. Si estás en peligro, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre psicología social: el <a href="/laboratorio-de-las-atribuciones/">laboratorio de las atribuciones</a>, el <a href="/laboratorio-del-espectador/">laboratorio del espectador</a>, el <a href="/laboratorio-de-las-representaciones-sociales/">laboratorio de las representaciones sociales</a>. Para la conformidad y el desacuerdo, mirá el <a href="/laboratorio-de-influencia-social/">laboratorio de influencia social</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Cialdini, R. B. (1984). <em>Influence</em>.</li>
+        <li>Open Science Collaboration (2015). Estimating the reproducibility of psychological science. <em>Science</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

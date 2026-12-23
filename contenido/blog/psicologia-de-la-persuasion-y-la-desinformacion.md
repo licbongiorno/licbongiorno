@@ -75,6 +75,8 @@ Estudios posteriores no lo reprodujeron. Wood y Porter (2019) probaron 52 temas 
 
 Creer cosas dudosas no es un problema clínico. Sí vale consultar si el miedo, la desconfianza o la obsesión con una idea te quitan el sueño, te aíslan o dañan tus vínculos, o si notás que una persona cercana se retrae de forma marcada. Ver también [psicología política](/recursos/psicologia-politica/) y [psicología de la ciberseguridad](/recursos/psicologia-de-la-ciberseguridad/).
 
+Sobre los principios de la influencia, leé [Robert Cialdini](/recursos/robert-cialdini/).
+
 ## Preguntas frecuentes
 
 ### ¿Las personas inteligentes se dejan engañar menos?

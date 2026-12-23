@@ -75,6 +75,8 @@ Conviene ser preciso sobre lo que esa literatura muestra. Describe procesos y ca
 
 Organizarse con otros puede hacer mucho bien, pero no reemplaza la atención cuando el sufrimiento es intenso. Si estás atravesando un momento muy difícil, consultá. Si sentís desesperanza o pensamientos de hacerte daño, mirá [ayuda urgente](/ayuda-urgente/) o llamá al Centro de Asistencia al Suicida, 135 (CABA y GBA) o 0800-345-1435 (todo el país).
 
+Sobre la teoría de las representaciones sociales, muy usada en América Latina, leé [Serge Moscovici](/recursos/serge-moscovici/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la psicología comunitaria?

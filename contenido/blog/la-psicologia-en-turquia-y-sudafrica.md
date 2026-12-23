@@ -69,6 +69,8 @@ Hablar de apartheid, tortura y violencia política puede despertar recuerdos o a
 
 Sobre dos figuras de la psicología sudafricana, leé [Wulf Sachs](/recursos/wulf-sachs/) y [Chabani Manganyi](/recursos/chabani-manganyi/).
 
+Para un artículo dedicado a Sherif, leé [Muzafer Sherif](/recursos/muzafer-sherif/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué mostró el experimento de Robbers Cave?

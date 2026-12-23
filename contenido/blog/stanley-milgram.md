@@ -69,6 +69,8 @@ En años recientes, historiadores y psicólogos revisaron los archivos de Milgra
 
 Y una advertencia final: que muchas personas hayan obedecido no significa que sea inevitable. Una parte importante de los participantes se negó, y las variantes muestran que el contexto puede favorecer la desobediencia. Más información en el [Experimento de la prisión de Stanford](/recursos/experimento-de-la-prision-de-stanford/).
 
+Para otros autores de la psicología social, leé [las corrientes de la psicología social](/recursos/corrientes-de-la-psicologia-social/).
+
 ## Preguntas frecuentes
 
 ### ¿Las descargas eran reales?

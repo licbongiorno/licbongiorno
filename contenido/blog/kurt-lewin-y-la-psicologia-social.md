@@ -57,6 +57,8 @@ De Lewin quedan una forma de pensar (la persona dentro de su situación), una ma
 
 Sobre cómo la terapia Gestalt tomó su teoría de campo, leé [Malcolm Parlett](/recursos/malcolm-parlett/).
 
+Para otros autores de la psicología social, leé [las corrientes de la psicología social](/recursos/corrientes-de-la-psicologia-social/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué significa B = f(P, E)?

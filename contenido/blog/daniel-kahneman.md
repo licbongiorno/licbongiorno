@@ -53,6 +53,8 @@ Un detalle que vale la pena destacar es el tono de su obra. Kahneman insistía e
 
 En la vida cotidiana, esto invita a una actitud más humilde frente a las propias certezas. Cuando algo nos parece evidente, puede valer la pena preguntarse en qué se apoya esa sensación. Y cuando una decisión es importante, darle tiempo, pedir otras miradas y comparar alternativas por escrito son maneras sencillas de darle más lugar al pensamiento lento.
 
+Sobre los estudios que no resistieron la replicación, leé [la crisis de replicación](/recursos/la-crisis-de-replicacion-en-psicologia/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la aversión a las pérdidas?

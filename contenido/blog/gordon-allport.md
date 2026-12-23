@@ -36,6 +36,8 @@ Un hombre empezó a tocar la guitarra para impresionar a una chica. Cuarenta añ
 - **Un humanista con método.** Allport no rechazó la medición, pero criticó que reemplazara a la persona.
 - **Los criterios de madurez reflejan valores.** Su ideal de madurez tiene marcas de su época y su cultura.
 
+Sobre la reducción del prejuicio en el aula, leé [Elliot Aronson](/recursos/elliot-aronson/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la autonomía funcional de los motivos?

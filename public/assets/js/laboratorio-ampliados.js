@@ -837,6 +837,34 @@
   { t: "Estos ejercicios sirven para acercarse a la propia psique, no para diagnosticarla.", r: "b", e: "Y si una imagen te angustia, el laboratorio sugiere dejarla y volver a la respiración. Este trabajo, en la terapia junguiana, se acompaña con tiempo." },
   ]);
 
+  LAB.quiz("atribuciones-mitos", [
+  {"t": "Heider fundó la teoría de la atribución.", "r": "b", "e": "En The Psychology of Interpersonal Relations (1958)."},
+  {"t": "Solemos explicar la conducta ajena por la situación más que por la persona.", "r": "a", "e": "Tendemos a lo contrario: es el error fundamental de atribución."},
+  {"t": "En la animación de Heider y Simmel, la gente vio intenciones en figuras geométricas.", "r": "b", "e": "Un triángulo «matón», por ejemplo."},
+  {"t": "Fiske propuso que juzgamos a los grupos por su calidez y su competencia.", "r": "b", "e": "El modelo del contenido de los estereotipos."},
+  {"t": "La mera exposición hace que lo repetido nos guste menos.", "r": "a", "e": "En general nos gusta más, sobre todo si era neutro."}
+  ]);
+  LAB.quiz("espectador-mitos", [
+  {"t": "Darley y Latané mostraron que, con más testigos, cada uno ayuda menos.", "r": "b", "e": "Por la difusión de la responsabilidad."},
+  {"t": "En el caso Kitty Genovese hubo 38 testigos que vieron todo y no hicieron nada.", "r": "a", "e": "El relato del diario fue exagerado; algunos llamaron a la policía."},
+  {"t": "En conflictos reales grabados por cámaras, casi siempre alguien interviene.", "r": "b", "e": "En nueve de cada diez casos, según un estudio de 2020."},
+  {"t": "Janis propuso designar un abogado del diablo para evitar el pensamiento grupal.", "r": "b", "e": "Junto con otros remedios."},
+  {"t": "En Robbers Cave, el conflicto se resolvió con charlas sobre la paz.", "r": "a", "e": "Se redujo con objetivos que exigían cooperar."}
+  ]);
+  LAB.quiz("representaciones-mitos", [
+  {"t": "Moscovici propuso la teoría de las representaciones sociales.", "r": "b", "e": "En 1961."},
+  {"t": "Una minoría nunca puede influir en la mayoría.", "r": "a", "e": "Moscovici mostró que una minoría consistente puede hacerlo."},
+  {"t": "Jodelet estudió un pueblo donde familias alojaban a pacientes psiquiátricos.", "r": "b", "e": "Ainay-le-Château, en Francia."},
+  {"t": "La amenaza del estereotipo se replicó siempre con efectos grandes.", "r": "a", "e": "Los estudios posteriores encontraron efectos más pequeños y variables."},
+  {"t": "El test de asociación implícita sirve para diagnosticar si una persona es racista.", "r": "a", "e": "Predice poco la conducta individual."}
+  ]);
+  LAB.quiz("persuasion-evidencia-mitos", [
+  {"t": "La reciprocidad es uno de los principios de Cialdini.", "r": "b", "e": "Junto con la prueba social, la autoridad y la escasez."},
+  {"t": "Valoramos menos lo que nos costó conseguir.", "r": "a", "e": "Aronson mostró que tendemos a valorarlo más."},
+  {"t": "En 2015, la mayoría de los 100 estudios replicados dio el mismo resultado.", "r": "a", "e": "Alrededor del 36% dio resultados significativos."},
+  {"t": "El prerregistro consiste en declarar las hipótesis antes de recoger los datos.", "r": "b", "e": "Es una de las respuestas a la crisis."},
+  {"t": "La crisis de replicación significa que toda la psicología es falsa.", "r": "a", "e": "Muchos hallazgos sí se replicaron."}
+  ]);
   LAB.quiz("aferramiento-mitos", [
   {"t": "Imre Hermann describió un instinto de aferrarse.", "r": "b", "e": "Observando bebés y primates."},
   {"t": "Bowlby nunca citó a Hermann.", "r": "a", "e": "Lo citó como antecedente de la teoría del apego."},

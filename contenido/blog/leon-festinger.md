@@ -55,6 +55,8 @@ Si el experimento de Festinger te dice algo, que sea una pregunta más que una c
 
 Es una idea que además dialoga con otros clásicos de la época. Festinger comparte con [Solomon Asch](/recursos/solomon-asch/) el interés por cómo lo social entra en lo que creemos, y con [Stanley Milgram](/recursos/stanley-milgram/) la costumbre de usar el laboratorio para mostrar algo del comportamiento cotidiano. Si querés ver cómo se trabaja la dinámica de un grupo en la práctica, probá el [Laboratorio de grupos](/laboratorio-de-grupos/).
 
+Sobre su discípulo, que desarrolló la disonancia cognitiva, leé [Elliot Aronson](/recursos/elliot-aronson/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la disonancia cognitiva?

@@ -1,0 +1,162 @@
+<!--{
+  "ruta": "/laboratorio-del-espectador/",
+  "titulo": "Laboratorio del espectador: Darley, Latané, Janis y Sherif",
+  "descripcion": "Ejercicios de psicología social: los cinco pasos para ayudar, cómo romper la difusión, el abogado del diablo en tu grupo y un objetivo que una.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "El espectador",
+      "/laboratorio-del-espectador/"
+    ]
+  ],
+  "antetitulo": "Psicología social",
+  "h1": "Laboratorio <em>del espectador</em>",
+  "bajada": "¿Por qué, a veces, nadie hace nada? Estos ejercicios toman a Darley y Latané, Irving Janis y Muzafer Sherif.",
+  "respuesta": "El laboratorio del espectador propone ejercicios inspirados en Darley y Latané, Irving Janis y Muzafer Sherif: recorrer los cinco pasos para ayudar en una emergencia, preparar una frase para romper la difusión de la responsabilidad, ensayar el rol de abogado del diablo en un grupo y buscar un objetivo común entre dos partes enfrentadas. Son herramientas de reflexión y no reemplazan una consulta.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio del espectador",
+  "articulos": [
+    "corrientes-de-la-psicologia-social",
+    "darley-y-latane-el-efecto-espectador",
+    "irving-janis",
+    "muzafer-sherif"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios toman hallazgos de la psicología social para mirar tu vida cotidiana. Algunos efectos son sólidos y otros se discuten: en cada caso lo aclaramos. No reemplazan una consulta.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Darley y Latané mostraron que, a veces, cuantos más testigos hay, menos ayuda cada uno. Irving Janis describió cómo los grupos cohesionados deciden mal por evitar el desacuerdo. Muzafer Sherif mostró que un objetivo común reduce el conflicto entre grupos.</p>
+        <p>Para el marco general, leé <a href="/recursos/corrientes-de-la-psicologia-social/">las corrientes de la psicología social</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con curiosidad.</strong> Mirá tus reacciones sin juzgarte.</li>
+        <li><strong>Con criterio.</strong> No todos los efectos famosos se replicaron.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#pasos">Los cinco pasos</a>
+      <a href="#frase">Romper la difusión</a>
+      <a href="#diablo">El abogado del diablo</a>
+      <a href="#objetivo">Un objetivo que una</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="pasos" aria-labelledby="t-pasos">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-pasos">Los cinco pasos</h2>
+      <p class="lab-estacion__bajada">Darley y Latané propusieron cinco pasos para ayudar. Pensá en una situación en que no ayudaste, o en que dudaste.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Los cinco pasos">
+          <label class="opcion"><input type="radio" name="es-pasos" value="notar" checked><span>Notar</span></label>
+          <label class="opcion"><input type="radio" name="es-pasos" value="interpretar"><span>Interpretar</span></label>
+          <label class="opcion"><input type="radio" name="es-pasos" value="asumir"><span>Asumir</span></label>
+          <label class="opcion"><input type="radio" name="es-pasos" value="saber"><span>Saber cómo</span></label>
+          <label class="opcion"><input type="radio" name="es-pasos" value="decidir"><span>Decidir</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="notar"><p>Darme cuenta de que algo pasa.</p></div>
+        <div class="lab-panel" data-lab-panel="interpretar"><p>Entender que es una emergencia.</p></div>
+        <div class="lab-panel" data-lab-panel="asumir"><p>Sentir que me toca a mí.</p></div>
+        <div class="lab-panel" data-lab-panel="saber"><p>Saber qué hacer.</p></div>
+        <div class="lab-panel" data-lab-panel="decidir"><p>Actuar.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="mis-pasos" data-lab-form-titulo="Mis pasos" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="mp-situacion">La situación</label><textarea class="lab-texto" id="mp-situacion" rows="1"></textarea></div>
+          <div><label for="mp-paso">En qué paso me trabé</label><textarea class="lab-texto" id="mp-paso" rows="1"></textarea></div>
+          <div><label for="mp-ayuda">Qué me habría ayudado</label><textarea class="lab-texto" id="mp-ayuda" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/darley-y-latane-el-efecto-espectador/">Darley y Latané</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="frase" aria-labelledby="t-frase">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-frase">Romper la difusión</h2>
+      <p class="lab-estacion__bajada">La difusión se rompe asignando tareas concretas a personas concretas. Prepará una frase para una emergencia.</p>
+      <form class="lab-tarjeta" data-lab-form="romper-la-difusion" data-lab-form-titulo="Romper la difusión" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="rd-frase">Mi frase (por ejemplo: «Vos, la de campera roja, llamá al 107»)</label><textarea class="lab-texto" id="rd-frase" rows="1"></textarea></div>
+          <div><label for="rd-numeros">Los números de emergencia de mi lugar</label><textarea class="lab-texto" id="rd-numeros" rows="1"></textarea></div>
+          <div><label for="rd-saber">Algo que me gustaría aprender (primeros auxilios, RCP)</label><textarea class="lab-texto" id="rd-saber" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Tu seguridad va primero: ayudar también es llamar a quien puede.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="diablo" aria-labelledby="t-diablo">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-diablo">El abogado del diablo</h2>
+      <p class="lab-estacion__bajada">Janis propuso que alguien tenga la tarea explícita de criticar el plan del grupo.</p>
+      <form class="lab-tarjeta" data-lab-form="el-abogado-del-diablo" data-lab-form-titulo="El abogado del diablo" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ad-grupo">Un grupo donde todos parecen estar de acuerdo</label><textarea class="lab-texto" id="ad-grupo" rows="1"></textarea></div>
+          <div><label for="ad-dudas">Las dudas que nadie dice</label><textarea class="lab-texto" id="ad-dudas" rows="2"></textarea></div>
+          <div><label for="ad-como">Cómo podría plantearlas sin romper el grupo</label><textarea class="lab-texto" id="ad-como" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/irving-janis/">Irving Janis</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="objetivo" aria-labelledby="t-objetivo">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-objetivo">Un objetivo que una</h2>
+      <p class="lab-estacion__bajada">Sherif mostró que los grupos enfrentados se reconcilian cuando necesitan cooperar para algo que ninguno logra solo.</p>
+      <form class="lab-tarjeta" data-lab-form="un-objetivo-comun" data-lab-form-titulo="Un objetivo común" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="oc-partes">Dos partes enfrentadas (en mi familia, trabajo o barrio)</label><textarea class="lab-texto" id="oc-partes" rows="1"></textarea></div>
+          <div><label for="oc-objetivo">Un objetivo que ninguna logra sola</label><textarea class="lab-texto" id="oc-objetivo" rows="2"></textarea></div>
+          <div><label for="oc-paso">Un primer paso para proponerlo</label><textarea class="lab-texto" id="oc-paso" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/muzafer-sherif/">Muzafer Sherif</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="espectador-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si estás frente a una emergencia real, tu seguridad va primero: llamá a los servicios de emergencia. Si vivís discriminación o violencia, buscá apoyo. Si estás en peligro, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre psicología social: el <a href="/laboratorio-de-las-atribuciones/">laboratorio de las atribuciones</a>, el <a href="/laboratorio-de-las-representaciones-sociales/">laboratorio de las representaciones sociales</a>, el <a href="/laboratorio-de-la-persuasion-y-la-evidencia/">laboratorio de la persuasión y la evidencia</a>. Para la conformidad y el desacuerdo, mirá el <a href="/laboratorio-de-influencia-social/">laboratorio de influencia social</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Darley, J. M. y Latané, B. (1968). Bystander intervention in emergencies.</li>
+        <li>Janis, I. L. (1972). <em>Victims of Groupthink</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

@@ -76,6 +76,8 @@ Aunque no tenga que ver con un consultorio, este episodio dejó una enseñanza q
 
 Zimbardo respondió públicamente a las críticas, y hay detalles que siguen en discusión. Lo que sí parece claro es que el estudio, por sí solo, no alcanza para sostener la tesis fuerte con la que se difundió. Para entrenar el ojo crítico sobre otros relatos atractivos, puede servir leer sobre [Daniel Kahneman](/recursos/daniel-kahneman/) y los sesgos de la intuición.
 
+Sobre la revisión de otros estudios famosos, leé [la crisis de replicación](/recursos/la-crisis-de-replicacion-en-psicologia/).
+
 ## Preguntas frecuentes
 
 ### ¿Quién dirigió el experimento?

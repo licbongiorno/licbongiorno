@@ -64,6 +64,8 @@ De esos debates, y de escándalos de la investigación médica como el de Tuskeg
 
 También hubo una lectura que une identidad y obediencia: Haslam y Reicher plantearon que en Milgram y en Stanford las personas no obedecían ciegamente, sino que se identificaban con una causa, la ciencia, y que esa identificación explica mucho. Es una hipótesis que sigue en discusión.
 
+Sobre el conflicto entre grupos según la teoría del conflicto realista, leé [Muzafer Sherif](/recursos/muzafer-sherif/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué son los grupos mínimos?
