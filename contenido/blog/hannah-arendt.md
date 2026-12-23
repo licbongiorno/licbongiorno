@@ -59,6 +59,8 @@ Su biografía, sus obras y la reacción que provocó *Eichmann en Jerusalén* es
 
 Para quienes trabajan con historias atravesadas por la violencia masiva, el artículo sobre [trauma transgeneracional y la Shoá](/recursos/trauma-transgeneracional-y-la-shoa/) ofrece otra mirada.
 
+Sobre la psicología del autoritarismo y las masas, leé [los autores de la psicología política](/recursos/autores-de-la-psicologia-politica/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la banalidad del mal?

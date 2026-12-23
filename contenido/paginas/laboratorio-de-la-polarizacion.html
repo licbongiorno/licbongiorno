@@ -1,0 +1,147 @@
+<!--{
+  "ruta": "/laboratorio-de-la-polarizacion/",
+  "titulo": "Laboratorio de la polarización: Kahan y Tetlock",
+  "descripcion": "Ejercicios de psicología política: tu termómetro, lo que creés que piensa el otro, pensar como zorro y conversar con quien cree en conspiraciones.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Polarización",
+      "/laboratorio-de-la-polarizacion/"
+    ]
+  ],
+  "antetitulo": "Psicología política",
+  "h1": "Laboratorio de <em>la polarización</em>",
+  "bajada": "¿Te cae peor el otro bando que hace diez años? Estos ejercicios toman la polarización afectiva, a Dan Kahan, Philip Tetlock y las teorías conspirativas.",
+  "respuesta": "El laboratorio de la polarización propone ejercicios inspirados en la investigación sobre polarización afectiva, Dan Kahan, Philip Tetlock y las teorías conspirativas: medir tu termómetro, revisar lo que creés que piensa el otro, pensar como un zorro y conversar con alguien que cree en una conspiración.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de la polarización",
+  "articulos": [
+    "autores-de-la-psicologia-politica",
+    "la-polarizacion-afectiva",
+    "dan-kahan-y-la-cognicion-cultural",
+    "philip-tetlock-y-los-expertos"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios no buscan cambiar tu voto ni decirte qué pensar. Sirven para mirar cómo pensás y sentís en política, sea cual sea tu postura.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>La polarización afectiva es el rechazo creciente hacia quienes votan distinto. Dan Kahan mostró que evaluamos la evidencia para proteger nuestra identidad. Philip Tetlock encontró que los que dudan predicen mejor.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-politica/">los autores de la psicología política</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con honestidad.</strong> Nadie más va a leer tus respuestas.</li>
+        <li><strong>Para todo el espectro.</strong> Los sesgos aparecen en todos los bandos.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#termometro">Tu termómetro</a>
+      <a href="#percepcion">Lo que creés que piensa el otro</a>
+      <a href="#zorro">Pensar como zorro</a>
+      <a href="#conversar">Conversar con quien cree</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="termometro" aria-labelledby="t-termometro">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-termometro">Tu termómetro</h2>
+      <p class="lab-estacion__bajada">Los investigadores piden puntuar de 0 a 100 cuánto te cae bien un grupo.</p>
+      <form class="lab-tarjeta" data-lab-form="termometro" data-lab-form-titulo="Termómetro" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="te-mio">Mi bando: de 0 a 100</label><textarea class="lab-texto" id="te-mio" rows="1"></textarea></div>
+          <div><label for="te-otro">El otro bando: de 0 a 100</label><textarea class="lab-texto" id="te-otro" rows="1"></textarea></div>
+          <div><label for="te-antes">¿Cómo era hace diez años?</label><textarea class="lab-texto" id="te-antes" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/la-polarizacion-afectiva/">la polarización afectiva</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="percepcion" aria-labelledby="t-percepcion">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-percepcion">Lo que creés que piensa el otro</h2>
+      <p class="lab-estacion__bajada">Solemos creer que los otros son más extremos de lo que son.</p>
+      <form class="lab-tarjeta" data-lab-form="percepcion" data-lab-form-titulo="Percepción" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="pe-creo">Qué creo que piensa la mayoría del otro bando sobre un tema</label><textarea class="lab-texto" id="pe-creo" rows="1"></textarea></div>
+          <div><label for="pe-pregunta">Cómo podría averiguarlo (preguntando, leyendo encuestas)</label><textarea class="lab-texto" id="pe-pregunta" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/dan-kahan-y-la-cognicion-cultural/">Dan Kahan</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="zorro" aria-labelledby="t-zorro">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-zorro">Pensar como zorro</h2>
+      <p class="lab-estacion__bajada">Tetlock encontró que los zorros, que dudan y combinan ideas, aciertan más.</p>
+      <form class="lab-tarjeta" data-lab-form="zorro" data-lab-form-titulo="Zorro" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="zo-seguro">Algo político de lo que estoy muy seguro</label><textarea class="lab-texto" id="zo-seguro" rows="1"></textarea></div>
+          <div><label for="zo-cambiar">Qué evidencia me haría cambiar de opinión</label><textarea class="lab-texto" id="zo-cambiar" rows="1"></textarea></div>
+          <div><label for="zo-prob">Qué probabilidad le daría, de 0 a 100</label><textarea class="lab-texto" id="zo-prob" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/philip-tetlock-y-los-expertos/">Philip Tetlock</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="conversar" aria-labelledby="t-conversar">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-conversar">Conversar con quien cree</h2>
+      <p class="lab-estacion__bajada">Las teorías conspirativas satisfacen necesidades de entender, sentirse seguro y pertenecer.</p>
+      <form class="lab-tarjeta" data-lab-form="conversar" data-lab-form-titulo="Conversar" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="co-quien">Alguien cercano que cree en una teoría conspirativa</label><textarea class="lab-texto" id="co-quien" rows="1"></textarea></div>
+          <div><label for="co-necesidad">Qué necesidad podría estar satisfaciendo</label><textarea class="lab-texto" id="co-necesidad" rows="1"></textarea></div>
+          <div><label for="co-pregunta">Una pregunta respetuosa que podría hacerle</label><textarea class="lab-texto" id="co-pregunta" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/las-teorias-conspirativas/">las teorías conspirativas</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="polarizacion-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si las discusiones políticas te generan mucha angustia, conflictos graves en tu familia o miedo, hablalo con alguien de confianza o con un profesional. Si estás en riesgo, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre psicología política: el <a href="/laboratorio-del-autoritarismo-y-el-grupo/">laboratorio del autoritarismo y el grupo</a>, el <a href="/laboratorio-de-los-fundamentos-morales/">laboratorio de los fundamentos morales</a>. También está el <a href="/laboratorio-de-grupos/">laboratorio de grupos</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Iyengar, S. y colegas (2019). The origins and consequences of affective polarization.</li>
+        <li>Tetlock, P. E. y Gardner, D. (2015). <em>Superforecasting</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

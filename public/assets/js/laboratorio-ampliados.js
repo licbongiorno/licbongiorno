@@ -837,6 +837,27 @@
   { t: "Estos ejercicios sirven para acercarse a la propia psique, no para diagnosticarla.", r: "b", e: "Y si una imagen te angustia, el laboratorio sugiere dejarla y volver a la respiración. Este trabajo, en la terapia junguiana, se acompaña con tiempo." },
   ]);
 
+  LAB.quiz("autoritarismo-grupo-mitos", [
+  {"t": "Le Bon sostuvo que en la multitud la persona pierde su juicio.", "r": "b", "e": "Hoy se critica esa idea."},
+  {"t": "La escala F de Adorno no tuvo críticas.", "r": "a", "e": "Tuvo problemas de medición."},
+  {"t": "Altemeyer definió el autoritarismo con sumisión, agresión y convencionalismo.", "r": "b", "e": "El RWA."},
+  {"t": "La dominancia social y el autoritarismo son exactamente lo mismo.", "r": "a", "e": "Uno se centra en obedecer; la otra, en la jerarquía."},
+  {"t": "Los sesgos autoritarios aparecen solo en un lado del espectro político.", "r": "a", "e": "Se estudian en distintos grupos."}
+  ]);
+  LAB.quiz("fundamentos-morales-mitos", [
+  {"t": "Para Haidt, el juicio moral suele llegar antes que el razonamiento.", "r": "b", "e": "El elefante y el jinete."},
+  {"t": "Todas las personas priorizan los mismos fundamentos morales.", "r": "a", "e": "Varían entre personas y grupos."},
+  {"t": "Según Lakoff, negar un marco lo refuerza.", "r": "b", "e": "«No pienses en un elefante»."},
+  {"t": "La justificación del sistema implica defender el orden incluso si nos perjudica.", "r": "b", "e": "Según Jost."},
+  {"t": "La psicología puede decir qué ideología es la correcta.", "r": "a", "e": "Estudia cómo pensamos, no qué es correcto."}
+  ]);
+  LAB.quiz("polarizacion-mitos", [
+  {"t": "La polarización afectiva es el rechazo hacia quienes votan distinto.", "r": "b", "e": "Más allá de las ideas."},
+  {"t": "Solemos estimar bien qué piensan los del otro bando.", "r": "a", "e": "Tendemos a exagerar su extremismo."},
+  {"t": "Kahan encontró que saber más de números siempre reduce el sesgo político.", "r": "a", "e": "En temas identitarios puede aumentarlo."},
+  {"t": "Tetlock encontró que los expertos que dudan aciertan más.", "r": "b", "e": "Los zorros."},
+  {"t": "Burlarse de alguien que cree en una conspiración suele hacerlo cambiar de idea.", "r": "a", "e": "Suele reforzar la creencia."}
+  ]);
   LAB.quiz("imagen-dios-mitos", [
   {"t": "Según Rizzuto, también las personas no creyentes tienen una imagen de Dios.", "r": "b", "e": "Se forma con la historia personal."},
   {"t": "La imagen de Dios no cambia a lo largo de la vida.", "r": "a", "e": "Puede transformarse."},

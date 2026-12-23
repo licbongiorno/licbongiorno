@@ -64,6 +64,8 @@ Sobre la crítica de su discípula, que propuso la ética del cuidado, leé [Car
 
 Para otros autores del desarrollo, leé [la psicología del desarrollo a lo largo de la vida](/recursos/psicologia-del-desarrollo-a-lo-largo-de-la-vida/).
 
+Sobre una mirada que pone la intuición antes que la razón, leé [Jonathan Haidt](/recursos/jonathan-haidt-y-los-fundamentos-morales/).
+
 ## Preguntas frecuentes
 
 ### ¿Cuáles son los niveles de Kohlberg?

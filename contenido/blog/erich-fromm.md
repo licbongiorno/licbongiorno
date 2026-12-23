@@ -65,6 +65,8 @@ Sobre la tradición del Instituto William Alanson White, leé [Edgar Levenson](/
 
 Sobre quien retomó su idea del amor como práctica, leé [bell hooks](/recursos/bell-hooks/).
 
+Sobre el estudio de la personalidad autoritaria, leé [Adorno y La personalidad autoritaria](/recursos/adorno-y-la-personalidad-autoritaria/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué dice Erich Fromm en El arte de amar?

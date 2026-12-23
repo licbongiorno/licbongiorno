@@ -1,0 +1,162 @@
+<!--{
+  "ruta": "/laboratorio-de-los-fundamentos-morales/",
+  "titulo": "Laboratorio de los fundamentos morales: Haidt y Lakoff",
+  "descripcion": "Ejercicios de psicología política: tus fundamentos morales, la intuición antes que la razón, tus marcos y el statu quo.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Fundamentos morales",
+      "/laboratorio-de-los-fundamentos-morales/"
+    ]
+  ],
+  "antetitulo": "Psicología política",
+  "h1": "Laboratorio de <em>los fundamentos morales</em>",
+  "bajada": "¿Qué te importa cuando decís que algo está mal? Estos ejercicios toman a Jonathan Haidt, George Lakoff y John Jost.",
+  "respuesta": "El laboratorio de los fundamentos morales propone ejercicios inspirados en Jonathan Haidt, George Lakoff y John Jost: reconocer tus fundamentos morales, notar cómo la intuición llega antes que la razón, revisar los marcos de tus palabras y pensar el statu quo.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de los fundamentos morales",
+  "articulos": [
+    "autores-de-la-psicologia-politica",
+    "jonathan-haidt-y-los-fundamentos-morales",
+    "george-lakoff-y-los-marcos",
+    "john-jost-y-la-justificacion-del-sistema"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios no buscan cambiar tu voto ni decirte qué pensar. Sirven para mirar cómo pensás y sentís en política, sea cual sea tu postura.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Jonathan Haidt propuso que la moral se basa en intuiciones, y que cada uno prioriza fundamentos distintos. George Lakoff estudió los marcos con que pensamos. John Jost, por qué defendemos el orden existente.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-politica/">los autores de la psicología política</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con honestidad.</strong> Nadie más va a leer tus respuestas.</li>
+        <li><strong>Para todo el espectro.</strong> Los sesgos aparecen en todos los bandos.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#fundamentos">Tus fundamentos</a>
+      <a href="#elefante">El elefante y el jinete</a>
+      <a href="#marcos">Tus marcos</a>
+      <a href="#statu">El statu quo</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="fundamentos" aria-labelledby="t-fundamentos">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-fundamentos">Tus fundamentos</h2>
+      <p class="lab-estacion__bajada">Haidt propuso seis fundamentos morales.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Fundamentos morales">
+          <label class="opcion"><input type="radio" name="po-fund" value="cuidado" checked><span>Cuidado</span></label>
+          <label class="opcion"><input type="radio" name="po-fund" value="justicia"><span>Justicia</span></label>
+          <label class="opcion"><input type="radio" name="po-fund" value="lealtad"><span>Lealtad</span></label>
+          <label class="opcion"><input type="radio" name="po-fund" value="autoridad"><span>Autoridad</span></label>
+          <label class="opcion"><input type="radio" name="po-fund" value="santidad"><span>Santidad</span></label>
+          <label class="opcion"><input type="radio" name="po-fund" value="libertad"><span>Libertad</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="cuidado"><p>Proteger a los vulnerables.</p></div>
+        <div class="lab-panel" data-lab-panel="justicia"><p>Que cada uno reciba lo que corresponde.</p></div>
+        <div class="lab-panel" data-lab-panel="lealtad"><p>Ser fiel al grupo.</p></div>
+        <div class="lab-panel" data-lab-panel="autoridad"><p>Respetar el orden y las jerarquías.</p></div>
+        <div class="lab-panel" data-lab-panel="santidad"><p>Cuidar lo puro y lo sagrado.</p></div>
+        <div class="lab-panel" data-lab-panel="libertad"><p>No ser dominado.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="fundamentos" data-lab-form-titulo="Fundamentos" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="fu-mio">Los dos que más me importan</label><textarea class="lab-texto" id="fu-mio" rows="1"></textarea></div>
+          <div><label for="fu-otro">Los que más le importan a alguien con quien discuto</label><textarea class="lab-texto" id="fu-otro" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/jonathan-haidt-y-los-fundamentos-morales/">Jonathan Haidt</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="elefante" aria-labelledby="t-elefante">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-elefante">El elefante y el jinete</h2>
+      <p class="lab-estacion__bajada">Para Haidt, primero sentimos y después razonamos.</p>
+      <form class="lab-tarjeta" data-lab-form="elefante" data-lab-form-titulo="Elefante" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="el-tema">Un tema político que me indigna</label><textarea class="lab-texto" id="el-tema" rows="1"></textarea></div>
+          <div><label for="el-primero">Qué sentí primero</label><textarea class="lab-texto" id="el-primero" rows="1"></textarea></div>
+          <div><label for="el-razones">Qué razones busqué después</label><textarea class="lab-texto" id="el-razones" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">No es un defecto: es cómo funciona la mente.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="marcos" aria-labelledby="t-marcos">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-marcos">Tus marcos</h2>
+      <p class="lab-estacion__bajada">Lakoff mostró que las palabras activan marcos.</p>
+      <form class="lab-tarjeta" data-lab-form="marcos" data-lab-form-titulo="Marcos" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ma-palabra">Una palabra que uso para hablar del otro bando</label><textarea class="lab-texto" id="ma-palabra" rows="1"></textarea></div>
+          <div><label for="ma-marco">Qué supone esa palabra</label><textarea class="lab-texto" id="ma-marco" rows="1"></textarea></div>
+          <div><label for="ma-otra">Otra forma de decirlo</label><textarea class="lab-texto" id="ma-otra" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/george-lakoff-y-los-marcos/">George Lakoff</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="statu" aria-labelledby="t-statu">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-statu">El statu quo</h2>
+      <p class="lab-estacion__bajada">Jost propuso que tendemos a justificar el orden existente.</p>
+      <form class="lab-tarjeta" data-lab-form="statu" data-lab-form-titulo="Statu quo" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="st-algo">Algo injusto que justifico con «las cosas son así»</label><textarea class="lab-texto" id="st-algo" rows="1"></textarea></div>
+          <div><label for="st-si">Qué pasaría si no lo justificara</label><textarea class="lab-texto" id="st-si" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/john-jost-y-la-justificacion-del-sistema/">John Jost</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="fundamentos-morales-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si las discusiones políticas te generan mucha angustia, conflictos graves en tu familia o miedo, hablalo con alguien de confianza o con un profesional. Si estás en riesgo, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre psicología política: el <a href="/laboratorio-del-autoritarismo-y-el-grupo/">laboratorio del autoritarismo y el grupo</a>, el <a href="/laboratorio-de-la-polarizacion/">laboratorio de la polarización</a>. También está el <a href="/laboratorio-de-grupos/">laboratorio de grupos</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Haidt, J. (2012). <em>The Righteous Mind</em>.</li>
+        <li>Lakoff, G. (2004). <em>Don’t Think of an Elephant!</em></li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

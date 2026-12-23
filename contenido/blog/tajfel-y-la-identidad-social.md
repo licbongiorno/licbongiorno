@@ -66,6 +66,8 @@ También hubo una lectura que une identidad y obediencia: Haslam y Reicher plant
 
 Sobre el conflicto entre grupos según la teoría del conflicto realista, leé [Muzafer Sherif](/recursos/muzafer-sherif/).
 
+Sobre la polarización entre grupos políticos, leé [la polarización afectiva](/recursos/la-polarizacion-afectiva/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué son los grupos mínimos?

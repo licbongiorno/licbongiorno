@@ -66,6 +66,8 @@ Nada de esto prueba un problema psicológico. Son mecanismos normales de pertene
 
 Si las discusiones políticas te generan angustia persistente, insomnio, conflictos que rompen vínculos que querés conservar, o si vivís una situación de violencia, persecución o pérdida vinculada a un contexto político, un psicólogo puede ayudarte a procesarlo. Es una consulta como cualquier otra, sin importar qué pensás.
 
+Para los autores de este campo, de Le Bon a Kahan, leé [los autores de la psicología política](/recursos/autores-de-la-psicologia-politica/).
+
 ## Preguntas frecuentes
 
 ### ¿Hay una personalidad de derecha o de izquierda?
