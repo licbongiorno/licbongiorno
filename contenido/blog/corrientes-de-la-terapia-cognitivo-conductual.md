@@ -64,6 +64,8 @@ Desde los años noventa aparecieron la [terapia dialéctica conductual](/recurso
 - **Mucha evidencia, pero no para todo.** La TCC es la terapia más investigada, lo que no significa que sea la única eficaz ni que sirva a todos.
 - **Críticas.** Se le reprocha a veces descuidar la relación terapéutica y la historia; las corrientes más recientes intentaron responder a eso.
 
+Sobre las terapias de aceptación, mindfulness y procesos que surgieron después, leé [las terapias de tercera generación](/recursos/terapias-de-tercera-generacion/).
+
 ## Preguntas frecuentes
 
 ### ¿Cuáles son las olas de la terapia cognitivo-conductual?

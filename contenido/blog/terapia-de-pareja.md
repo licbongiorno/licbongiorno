@@ -53,6 +53,8 @@ Si en tu relación hay miedo, control, amenazas o golpes, la terapia de pareja n
 
 Sobre el psicoanálisis de la pareja, leé [Puget y Berenstein](/recursos/janine-puget-e-isidoro-berenstein/).
 
+Sobre una terapia que combina cambio y aceptación, leé [Jacobson y Christensen](/recursos/jacobson-y-christensen-terapia-de-pareja-integral/).
+
 ## Preguntas frecuentes
 
 ### ¿Hace falta que vayan los dos?

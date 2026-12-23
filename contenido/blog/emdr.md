@@ -43,6 +43,8 @@ El trauma no se trabaja a la fuerza ni con apuro. Si estás atravesando un momen
 
 Y si ya hiciste un tratamiento con un terapeuta y algo te desbordó, decíselo. Ajustar el ritmo forma parte del trabajo, no es una falla tuya.
 
+Sobre su creadora, leé [Francine Shapiro](/recursos/francine-shapiro/).
+
 ## Para seguir
 
 Si querés ubicar el EMDR entre otras formas de trabajar con el cuerpo y el trauma, podés mirar [el mapa de las psicoterapias corporales](/recursos/mapa-de-las-psicoterapias-corporales/). Y para explorar la relación entre tono, postura y movimiento desde la experiencia, está [el laboratorio de tono, postura y movimiento](/laboratorio-de-tono-postura-y-movimiento/).

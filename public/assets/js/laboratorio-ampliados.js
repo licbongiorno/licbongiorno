@@ -837,6 +837,27 @@
   { t: "Estos ejercicios sirven para acercarse a la propia psique, no para diagnosticarla.", r: "b", e: "Y si una imagen te angustia, el laboratorio sugiere dejarla y volver a la respiración. Este trabajo, en la terapia junguiana, se acompaña con tiempo." },
   ]);
 
+  LAB.quiz("relacion-terapeutica-mitos", [
+  {"t": "La FAP usa la relación terapéutica como lugar de cambio.", "r": "b", "e": "Kohlenberg y Tsai, 1991."},
+  {"t": "Para la terapia de esquemas, los esquemas se forman cuando necesidades de la infancia no fueron cubiertas.", "r": "b", "e": "Según Jeffrey Young."},
+  {"t": "Mentalizar es adivinar con certeza lo que piensa el otro.", "r": "a", "e": "Es entender la conducta en términos de estados mentales, con curiosidad."},
+  {"t": "La terapia basada en la mentalización se desarrolló para el trastorno límite.", "r": "b", "e": "Por Bateman y Fonagy."},
+  {"t": "La reparentalización limitada significa que el terapeuta reemplaza a los padres.", "r": "a", "e": "Ofrece, dentro de límites, algo de lo que faltó."}
+  ]);
+  LAB.quiz("pareja-aceptacion-mitos", [
+  {"t": "La terapia de pareja integral combina cambio y aceptación.", "r": "b", "e": "Jacobson y Christensen."},
+  {"t": "Aceptar una diferencia significa resignarse a cualquier cosa.", "r": "a", "e": "Aceptar no es tolerar el maltrato ni renunciar a pedir."},
+  {"t": "La distancia unificada propone mirar juntos el problema como un tercero.", "r": "b", "e": "A veces con humor."},
+  {"t": "Si hay violencia en la pareja, la terapia de pareja es la primera opción.", "r": "a", "e": "La prioridad es la seguridad."},
+  {"t": "En un gran ensayo, alrededor de la mitad de las parejas con problemas graves mejoró a largo plazo.", "r": "b", "e": "Christensen y colegas, 2010."}
+  ]);
+  LAB.quiz("procesos-mitos", [
+  {"t": "La RFT es la base teórica de la terapia de aceptación y compromiso.", "r": "b", "e": "Hayes, Barnes-Holmes y Roche."},
+  {"t": "La MBCT se pensó sobre todo para prevenir recaídas en la depresión.", "r": "b", "e": "En personas con varios episodios."},
+  {"t": "Las terapias de tercera generación son siempre mucho mejores que la TCC clásica.", "r": "a", "e": "En general, los resultados son parecidos."},
+  {"t": "La terapia basada en procesos propone tratar lo que mantiene el sufrimiento de cada persona.", "r": "b", "e": "Hofmann y Hayes."},
+  {"t": "Ver un pensamiento como un evento mental significa que no importa.", "r": "a", "e": "Significa tomar distancia, no ignorarlo."}
+  ]);
   LAB.quiz("emociones-alarmas-mitos", [
   {"t": "Darwin escribió sobre la expresión de las emociones en humanos y animales.", "r": "b", "e": "En 1872."},
   {"t": "Según Nesse, la ansiedad se dispara de más porque una falsa alarma cuesta menos que no reaccionar.", "r": "b", "e": "Es el principio del detector de humo."},

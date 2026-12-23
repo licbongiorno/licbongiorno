@@ -62,6 +62,8 @@ La ACT se aplica en ansiedad, depresión, dolor crónico, consumo de sustancias 
 
 La ACT tiene muchos ensayos y metaanálisis que muestran buenos resultados, en general comparables a otras terapias cognitivo-conductuales; no siempre superiores, y parte de los estudios es de calidad variable. La teoría de los marcos relacionales, en cambio, tiene un respaldo experimental menor y es discutida dentro de la psicología. Aceptar no es resignarse ni aguantar una situación injusta: se acepta la emoción, no el daño. Y no es un método para todos: hay personas que necesitan primero estabilizar la crisis, y en cuadros graves conviene un acompañamiento profesional, no solo ejercicios.
 
+Sobre su propuesta más reciente, leé [la terapia basada en procesos](/recursos/terapia-basada-en-procesos/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la terapia de aceptación y compromiso?

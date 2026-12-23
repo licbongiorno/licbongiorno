@@ -79,6 +79,8 @@ Qué tiene investigación: ensayos controlados en trastornos de la personalidad.
 
 Leer sobre esquemas puede llevar a culpar a los padres o a explicarse toda la vida con una infancia reconstruida de memoria. Los recuerdos cambian y lo que importa en terapia es qué se hace hoy con esos patrones. Si lo que aparece son recuerdos muy dolorosos, de maltrato o abuso, mirá también [trauma complejo](/recursos/trauma-complejo/) y consultá con un profesional. Ante riesgo para vos o para otros, llamá al 911 o al Centro de Asistencia al Suicida: 135 (CABA y GBA) o 0800-345-1435 (todo el país).
 
+Sobre su creador, leé [Jeffrey Young](/recursos/jeffrey-young/).
+
 ## Para seguir
 
 La terapia de esquemas dialoga con [el apego](/recursos/el-apego/) y con los [patrones que se repiten en los vínculos](/recursos/patrones-que-se-repiten-en-los-vinculos/). Para los cuadros donde más se la estudió, mirá [trastorno límite de la personalidad](/recursos/trastorno-limite-de-la-personalidad/) y [la vergüenza](/recursos/la-verguenza/). Ubicala en el [mapa de la psicología](/recursos/mapa-de-la-psicologia/) y buscá los términos en el [glosario de psicoterapia](/glosario-clinico/).

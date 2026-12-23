@@ -1,0 +1,164 @@
+<!--{
+  "ruta": "/laboratorio-de-la-relacion-terapeutica/",
+  "titulo": "Laboratorio de la relación terapéutica: FAP, esquemas y MBT",
+  "descripcion": "Ejercicios de tercera generación: tus patrones en los vínculos, tus necesidades no cubiertas, mentalizar y pedir lo que necesitás.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Relación terapéutica",
+      "/laboratorio-de-la-relacion-terapeutica/"
+    ]
+  ],
+  "antetitulo": "Terapias de tercera generación",
+  "h1": "Laboratorio de <em>la relación terapéutica</em>",
+  "bajada": "¿Qué de tus patrones aparece también en tus vínculos más cercanos? Estos ejercicios toman a Kohlenberg y Tsai, Jeffrey Young y Fonagy y Bateman.",
+  "respuesta": "El laboratorio de la relación terapéutica propone ejercicios inspirados en la psicoterapia analítica funcional, la terapia de esquemas y la terapia basada en la mentalización: reconocer cómo tus patrones aparecen en los vínculos, identificar necesidades no cubiertas, practicar la mentalización y animarte a pedir. Son herramientas de reflexión y no reemplazan una terapia.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de la relación terapéutica",
+  "articulos": [
+    "terapias-de-tercera-generacion",
+    "kohlenberg-y-tsai-la-psicoterapia-analitica-funcional",
+    "jeffrey-young",
+    "fonagy-y-bateman-la-terapia-basada-en-la-mentalizacion"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios se inspiran en terapias de tercera generación. Son herramientas de reflexión: no reemplazan una terapia ni enseñan a aplicar estas técnicas a otros.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Kohlenberg y Tsai propusieron que los patrones de vínculo aparecen en la propia relación terapéutica, y que ahí pueden cambiar. Jeffrey Young describió esquemas que se forman cuando necesidades de la infancia no fueron cubiertas. Fonagy y Bateman estudiaron la capacidad de entender lo que pasa en uno y en los demás.</p>
+        <p>Para el marco general, leé <a href="/recursos/terapias-de-tercera-generacion/">las terapias de tercera generación</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con curiosidad.</strong> Observá sin juzgarte.</li>
+        <li><strong>A tu ritmo.</strong> Podés saltear lo que no quieras hacer.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#patron">Tu patrón en los vínculos</a>
+      <a href="#necesidades">Necesidades de la infancia</a>
+      <a href="#mentalizar">Mentalizar</a>
+      <a href="#pedir">Animarte a pedir</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="patron" aria-labelledby="t-patron">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-patron">Tu patrón en los vínculos</h2>
+      <p class="lab-estacion__bajada">La FAP llama conductas clínicamente relevantes a los problemas que aparecen en la relación misma.</p>
+      <form class="lab-tarjeta" data-lab-form="patron-vinculo" data-lab-form-titulo="Patrón en los vínculos" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="pv-patron">Algo que me pasa una y otra vez en mis vínculos</label><textarea class="lab-texto" id="pv-patron" rows="2"></textarea></div>
+          <div><label for="pv-ahora">Una vez reciente en que pasó</label><textarea class="lab-texto" id="pv-ahora" rows="1"></textarea></div>
+          <div><label for="pv-distinto">Qué sería hacerlo un poco distinto</label><textarea class="lab-texto" id="pv-distinto" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/kohlenberg-y-tsai-la-psicoterapia-analitica-funcional/">Kohlenberg y Tsai</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="necesidades" aria-labelledby="t-necesidades">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-necesidades">Necesidades de la infancia</h2>
+      <p class="lab-estacion__bajada">Young propuso que los esquemas se forman cuando necesidades básicas no fueron satisfechas.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Necesidades básicas">
+          <label class="opcion"><input type="radio" name="tg-necesidades" value="seguridad" checked><span>Seguridad</span></label>
+          <label class="opcion"><input type="radio" name="tg-necesidades" value="autonomia"><span>Autonomía</span></label>
+          <label class="opcion"><input type="radio" name="tg-necesidades" value="expresion"><span>Expresión</span></label>
+          <label class="opcion"><input type="radio" name="tg-necesidades" value="juego"><span>Juego</span></label>
+          <label class="opcion"><input type="radio" name="tg-necesidades" value="limites"><span>Límites</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="seguridad"><p>Sentirme protegido y aceptado.</p></div>
+        <div class="lab-panel" data-lab-panel="autonomia"><p>Sentirme capaz y con identidad propia.</p></div>
+        <div class="lab-panel" data-lab-panel="expresion"><p>Poder decir lo que siento y necesito.</p></div>
+        <div class="lab-panel" data-lab-panel="juego"><p>Espontaneidad y disfrute.</p></div>
+        <div class="lab-panel" data-lab-panel="limites"><p>Autocontrol y límites realistas.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="necesidades" data-lab-form-titulo="Necesidades" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="nc-falto">Una necesidad que creo que me faltó</label><textarea class="lab-texto" id="nc-falto" rows="1"></textarea></div>
+          <div><label for="nc-hoy">Cómo aparece hoy en mi vida</label><textarea class="lab-texto" id="nc-hoy" rows="2"></textarea></div>
+          <div><label for="nc-cuidar">Una forma de cuidarla ahora</label><textarea class="lab-texto" id="nc-cuidar" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Si esto toca heridas profundas, conviene hacerlo en terapia. Más en <a href="/recursos/jeffrey-young/">Jeffrey Young</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mentalizar" aria-labelledby="t-mentalizar">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-mentalizar">Mentalizar</h2>
+      <p class="lab-estacion__bajada">Fonagy y Bateman llaman mentalizar a entender la conducta en términos de estados mentales.</p>
+      <form class="lab-tarjeta" data-lab-form="mentalizar" data-lab-form-titulo="Mentalizar" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="mz-situacion">Una situación en que interpreté mal a alguien</label><textarea class="lab-texto" id="mz-situacion" rows="1"></textarea></div>
+          <div><label for="mz-pense">Qué pensé que pasaba en su cabeza</label><textarea class="lab-texto" id="mz-pense" rows="1"></textarea></div>
+          <div><label for="mz-otras">Otras tres explicaciones posibles</label><textarea class="lab-texto" id="mz-otras" rows="2"></textarea></div>
+          <div><label for="mz-mia">Qué pasaba en mí en ese momento</label><textarea class="lab-texto" id="mz-mia" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/fonagy-y-bateman-la-terapia-basada-en-la-mentalizacion/">Fonagy y Bateman</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="pedir" aria-labelledby="t-pedir">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-pedir">Animarte a pedir</h2>
+      <p class="lab-estacion__bajada">En la FAP, pedir lo que uno necesita dentro de una relación segura puede ser un gran paso.</p>
+      <form class="lab-tarjeta" data-lab-form="pedir" data-lab-form-titulo="Pedir" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="pd-necesito">Algo que necesito y no pido</label><textarea class="lab-texto" id="pd-necesito" rows="1"></textarea></div>
+          <div><label for="pd-quien">A quién podría pedírselo</label><textarea class="lab-texto" id="pd-quien" rows="1"></textarea></div>
+          <div><label for="pd-frase">Cómo lo diría</label><textarea class="lab-texto" id="pd-frase" rows="1"></textarea></div>
+          <div><label for="pd-miedo">Qué temo que pase</label><textarea class="lab-texto" id="pd-miedo" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Empezá por pedidos chicos y con personas seguras.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="relacion-terapeutica-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si al hacer estos ejercicios aparecen recuerdos traumáticos, ideas de hacerte daño o un malestar muy intenso, pará y buscá ayuda profesional. Si estás en riesgo, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre terapias de tercera generación: el <a href="/laboratorio-de-la-pareja-y-la-aceptacion/">laboratorio de la pareja y la aceptación</a>, el <a href="/laboratorio-de-los-procesos/">laboratorio de los procesos</a>. También hay laboratorios de <a href="/laboratorio-act/">ACT</a> y <a href="/laboratorio-de-habilidades-dbt/">DBT</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Kohlenberg, R. J. y Tsai, M. (1991). <em>Functional Analytic Psychotherapy</em>.</li>
+        <li>Young, J. E., Klosko, J. S. y Weishaar, M. E. (2003). <em>Schema Therapy</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

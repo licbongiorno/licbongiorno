@@ -66,6 +66,8 @@ Tiene respaldo la MBCT para prevenir recaídas en depresión recurrente en remis
 
 Si estás atravesando una depresión ahora, la MBCT no es lo que corresponde empezar sola con un audio. Consultá a un profesional. Si sentís desesperanza o pensamientos de hacerte daño, mirá [ayuda urgente](/ayuda-urgente/) o llamá al Centro de Asistencia al Suicida, 135 (CABA y GBA) o 0800-345-1435 (todo el país).
 
+Sobre sus creadores, leé [Segal, Williams y Teasdale](/recursos/segal-williams-y-teasdale/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la MBCT?

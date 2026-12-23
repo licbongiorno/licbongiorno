@@ -70,6 +70,8 @@ Las sesiones combinan conversación, ejercicios experienciales y metáforas. Se 
 
 Qué tiene investigación: el metaanálisis de A-Tjak y colaboradores (2015, *Psychotherapy and Psychosomatics*) encontró que la ACT fue superior a las listas de espera y al tratamiento habitual, y de eficacia similar a otros tratamientos, aunque sin superar de modo claro a la terapia cognitivo-conductual tradicional. Qué se discute: hay quien sostiene que mucho de lo que ofrece ya estaba en la tradición cognitivo-conductual, y que algunas escalas de «inflexibilidad psicológica» se superponen con medidas de malestar general. Qué es teoría: la teoría de los marcos relacionales es un programa de investigación propio, con apoyo experimental, pero no es aceptada de modo general. Y un cuidado: en una situación de peligro o de abuso, «aceptar» no corresponde; primero hay que protegerse. Para entender el contexto más amplio, mirá [qué es la terapia cognitivo-conductual](/recursos/que-es-la-terapia-cognitivo-conductual/).
 
+Sobre su base teórica, leé [la teoría de los marcos relacionales](/recursos/teoria-de-los-marcos-relacionales/); para el conjunto de estas terapias, [las terapias de tercera generación](/recursos/terapias-de-tercera-generacion/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la terapia de aceptación y compromiso?

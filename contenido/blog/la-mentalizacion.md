@@ -51,6 +51,8 @@ Quien consulta puede aprender a frenar ante una certeza, a preguntarse qué esta
 
 Si los vínculos se viven con intensidad desbordante, hay autolesiones o pensamientos suicidas, la consulta debe ser con un profesional, idealmente con experiencia en el tema. Mirá [ayuda urgente](/ayuda-urgente/) o llamá al Centro de Asistencia al Suicida, 135 (CABA y GBA) o 0800-345-1435 (todo el país).
 
+Sobre la terapia basada en la mentalización, leé [Fonagy y Bateman](/recursos/fonagy-y-bateman-la-terapia-basada-en-la-mentalizacion/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué significa mentalizar?

@@ -67,6 +67,8 @@ La evidencia más sólida de la DBT es para el trastorno límite de la personali
 
 Tampoco es una terapia para todos. Hay personas a las que les sirve más otro abordaje, y la calidad de la relación con quien trata pesa mucho. Si el sufrimiento es muy intenso o aparecen ideas de hacerse daño, lo indicado es consultar con un profesional y buscar ayuda sin demora.
 
+Para otras terapias de esta familia y su evidencia, leé [las terapias de tercera generación](/recursos/terapias-de-tercera-generacion/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la terapia dialéctica conductual?
