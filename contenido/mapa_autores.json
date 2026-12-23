@@ -4207,6 +4207,86 @@
       "x": 1941,
       "escuela": "cc",
       "resumen": "La rehabilitación."
+    },
+    {
+      "slug": "el-paciente-tan-y-paul-broca",
+      "corto": "Broca",
+      "anios": "1824–1880",
+      "x": 1824,
+      "escuela": "cc",
+      "resumen": "Localizó el lenguaje en el lóbulo frontal izquierdo."
+    },
+    {
+      "slug": "alexander-luria",
+      "corto": "Luria",
+      "anios": "1902–1977",
+      "x": 1902,
+      "escuela": "des",
+      "resumen": "El cerebro como sistemas funcionales."
+    },
+    {
+      "slug": "donald-hebb",
+      "corto": "Hebb",
+      "anios": "1904–1985",
+      "x": 1904,
+      "escuela": "cc",
+      "resumen": "Las neuronas que se activan juntas se conectan."
+    },
+    {
+      "slug": "hans-selye",
+      "corto": "Selye",
+      "anios": "1907–1982",
+      "x": 1907,
+      "escuela": "cc",
+      "resumen": "El estrés y el síndrome general de adaptación."
+    },
+    {
+      "slug": "brenda-milner",
+      "corto": "B. Milner",
+      "anios": "1918",
+      "x": 1918,
+      "escuela": "cc",
+      "resumen": "El caso H. M. y la memoria."
+    },
+    {
+      "slug": "eric-kandel",
+      "corto": "Kandel",
+      "anios": "1929",
+      "x": 1929,
+      "escuela": "cc",
+      "resumen": "Las bases moleculares de la memoria."
+    },
+    {
+      "slug": "oliver-sacks",
+      "corto": "Sacks",
+      "anios": "1933–2015",
+      "x": 1933,
+      "escuela": "cc",
+      "resumen": "Casos neurológicos contados como relatos."
+    },
+    {
+      "slug": "michael-gazzaniga",
+      "corto": "Gazzaniga",
+      "anios": "1939",
+      "x": 1939,
+      "escuela": "cc",
+      "resumen": "El cerebro dividido y el intérprete."
+    },
+    {
+      "slug": "jaak-panksepp",
+      "corto": "Panksepp",
+      "anios": "1943–2017",
+      "x": 1943,
+      "escuela": "cc",
+      "resumen": "Los sistemas emocionales del cerebro."
+    },
+    {
+      "slug": "antonio-damasio",
+      "corto": "Damasio",
+      "anios": "1944",
+      "x": 1944,
+      "escuela": "cc",
+      "resumen": "Los marcadores somáticos: emoción y decisión."
     }
   ],
   "relaciones": [
@@ -6951,6 +7031,96 @@
       "a": "barbara-wilson-y-la-rehabilitacion-neuropsicologica",
       "tipo": "dialogo",
       "nota": "Las funciones ejecutivas en la vida diaria."
+    },
+    {
+      "de": "el-paciente-tan-y-paul-broca",
+      "a": "carl-wernicke",
+      "tipo": "influencia",
+      "nota": "Las dos grandes afasias."
+    },
+    {
+      "de": "karl-lashley",
+      "a": "donald-hebb",
+      "tipo": "formacion",
+      "nota": "Maestro y discípulo."
+    },
+    {
+      "de": "donald-hebb",
+      "a": "brenda-milner",
+      "tipo": "formacion",
+      "nota": "Dirigió su doctorado en McGill."
+    },
+    {
+      "de": "wilder-penfield",
+      "a": "brenda-milner",
+      "tipo": "colaboracion",
+      "nota": "Los pacientes de Montreal."
+    },
+    {
+      "de": "brenda-milner",
+      "a": "endel-tulving",
+      "tipo": "dialogo",
+      "nota": "Los sistemas de memoria."
+    },
+    {
+      "de": "donald-hebb",
+      "a": "eric-kandel",
+      "tipo": "influencia",
+      "nota": "La plasticidad sináptica."
+    },
+    {
+      "de": "lev-vygotsky",
+      "a": "alexander-luria",
+      "tipo": "colaboracion",
+      "nota": "La escuela histórico-cultural."
+    },
+    {
+      "de": "carl-wernicke",
+      "a": "alexander-luria",
+      "tipo": "influencia",
+      "nota": "De las conexiones a los sistemas."
+    },
+    {
+      "de": "alexander-luria",
+      "a": "elkhonon-goldberg",
+      "tipo": "formacion",
+      "nota": "Maestro y discípulo."
+    },
+    {
+      "de": "alexander-luria",
+      "a": "oliver-sacks",
+      "tipo": "influencia",
+      "nota": "La ciencia romántica: casos como relatos."
+    },
+    {
+      "de": "michael-gazzaniga",
+      "a": "joseph-ledoux",
+      "tipo": "formacion",
+      "nota": "LeDoux se doctoró con Gazzaniga."
+    },
+    {
+      "de": "jaak-panksepp",
+      "a": "joseph-ledoux",
+      "tipo": "dialogo",
+      "nota": "Emociones en el cerebro."
+    },
+    {
+      "de": "jaak-panksepp",
+      "a": "antonio-damasio",
+      "tipo": "dialogo",
+      "nota": "Emoción y conciencia."
+    },
+    {
+      "de": "oliver-sacks",
+      "a": "vilayanur-ramachandran",
+      "tipo": "dialogo",
+      "nota": "Casos neurológicos."
+    },
+    {
+      "de": "walter-cannon",
+      "a": "hans-selye",
+      "tipo": "influencia",
+      "nota": "De la homeostasis al estrés."
     }
   ]
 }
