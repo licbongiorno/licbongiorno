@@ -89,6 +89,8 @@ Para ver patrones que se repiten entre generaciones, alianzas, conflictos, corte
 
 Sí, una versión simple: vos en el centro, tus padres arriba, tus abuelos más arriba, y líneas que muestren cómo son los vínculos. Si remueve cosas dolorosas, conviene hacerlo acompañado.
 
+Sobre quien sistematizó el genograma, leé [Monica McGoldrick](/recursos/monica-mcgoldrick/).
+
 ## Para seguir leyendo
 
 - McGoldrick, M. y Gerson, R. (1985). *Genogramas en la evaluación familiar*.

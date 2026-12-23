@@ -1,0 +1,191 @@
+<!--{
+  "ruta": "/laboratorio-de-las-generaciones-y-el-ciclo-vital/",
+  "titulo": "Laboratorio de las generaciones y el ciclo vital",
+  "descripcion": "Ejercicios intergeneracionales: el libro de lo que diste y recibiste, la parentificación, la exoneración, las etapas del ciclo vital familiar y el juego.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Generaciones y ciclo vital",
+      "/laboratorio-de-las-generaciones-y-el-ciclo-vital/"
+    ]
+  ],
+  "antetitulo": "Sistémica y familia",
+  "h1": "Laboratorio de las <em>generaciones y el ciclo vital</em>",
+  "bajada": "Lo que se hereda, lo que se debe, lo que se puede soltar. Estos ejercicios toman a Iván Boszormenyi-Nagy, Monica McGoldrick y Carl Whitaker para pensar la familia a través del tiempo.",
+  "respuesta": "El laboratorio de las generaciones y el ciclo vital propone ejercicios inspirados en Iván Boszormenyi-Nagy, Monica McGoldrick y Carl Whitaker: revisar el libro mayor de lo dado y recibido, reconocer la parentificación, pensar la exoneración de los padres, ubicar la familia en el ciclo vital con sus estresores verticales y horizontales, y recuperar el juego. Son herramientas de reflexión y no reemplazan una terapia.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de las generaciones y el ciclo vital",
+  "articulos": [
+    "escuelas-de-la-terapia-familiar-sistemica",
+    "ivan-boszormenyi-nagy",
+    "monica-mcgoldrick",
+    "carl-whitaker",
+    "murray-bowen",
+    "el-genograma"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Mirar la propia familia como un sistema no es buscar culpables. Cada uno hizo lo que pudo con lo que tenía. Estos ejercicios sirven para ver patrones, no para juzgar a nadie, tampoco a vos.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Toda familia tiene una historia más larga que la de sus miembros. Iván Boszormenyi-Nagy pensó esa historia como una cuestión de justicia: lo que se da, lo que se recibe y lo que queda pendiente entre generaciones. Monica McGoldrick la pensó como un ciclo, con etapas y transiciones. Carl Whitaker recordaba que, además, una familia necesita poder jugar. Si querés armar tu genograma o trabajar con Bowen, mirá el <a href="/laboratorio-sistemico/">laboratorio sistémico</a> y el <a href="/laboratorio-sistemica-bowen/">de Bowen</a>.</p>
+        <p>Para el marco general, leé <a href="/recursos/escuelas-de-la-terapia-familiar-sistemica/">las escuelas de la terapia familiar sistémica</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con tus palabras.</strong> No hay respuestas correctas.</li>
+        <li><strong>Patrones, no culpables.</strong> Buscá lo que se repite, no quién empezó.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#libro">El libro de lo dado y recibido</a>
+      <a href="#parentificacion">¿Fuiste padre de tus padres?</a>
+      <a href="#exoneracion">Exonerar sin negar</a>
+      <a href="#ciclo">El ciclo vital y sus presiones</a>
+      <a href="#juego">Recuperar el juego</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="libro" aria-labelledby="t-libro">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-libro">El libro de lo dado y recibido</h2>
+      <p class="lab-estacion__bajada">Boszormenyi-Nagy hablaba de un <strong>libro mayor</strong> invisible en el que cada familia anota lo que cada uno dio y recibió. Cuando el balance es muy injusto, aparecen culpas, reclamos o síntomas.</p>
+      <form class="lab-tarjeta" data-lab-form="mi-libro-mayor" data-lab-form-titulo="Mi libro de lo dado y recibido" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="lm-recibi">Lo que recibí de mi familia (cuidados, oportunidades, valores)</label><textarea class="lab-texto" id="lm-recibi" rows="2"></textarea></div>
+          <div><label for="lm-di">Lo que di a mi familia</label><textarea class="lab-texto" id="lm-di" rows="2"></textarea></div>
+          <div><label for="lm-falto">Lo que me faltó recibir</label><textarea class="lab-texto" id="lm-falto" rows="2"></textarea></div>
+          <div><label for="lm-debo">¿Siento que debo algo? ¿A quién?</label><textarea class="lab-texto" id="lm-debo" rows="2"></textarea></div>
+          <div><label for="lm-cobro">¿Estoy cobrando a alguien (pareja, hijos, amigos) algo que me debía otra persona?</label><textarea class="lab-texto" id="lm-cobro" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Boszormenyi-Nagy llamó <em>derecho destructivo</em> a cobrarle a otros lo que nos hicieron. Reconocerlo es el primer paso para no repetirlo. Más en <a href="/recursos/ivan-boszormenyi-nagy/">Iván Boszormenyi-Nagy</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="parentificacion" aria-labelledby="t-parentificacion">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-parentificacion">¿Fuiste padre de tus padres?</h2>
+      <p class="lab-estacion__bajada">La <strong>parentificación</strong> sucede cuando un hijo asume funciones que no corresponden a su edad: cuidar a sus hermanos, consolar a un padre, sostener la casa. A veces es necesario por las circunstancias; el problema es cuando nadie lo reconoce.</p>
+      <form class="lab-tarjeta" data-lab-form="mi-parentificacion" data-lab-form-titulo="Parentificación" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="pa-tareas">¿Qué tareas de adulto tuve de chico o de joven?</label><textarea class="lab-texto" id="pa-tareas" rows="2"></textarea></div>
+          <div><label for="pa-reconocido">¿Alguien lo reconoció? ¿Me lo agradecieron?</label><textarea class="lab-texto" id="pa-reconocido" rows="2"></textarea></div>
+          <div><label for="pa-gane">¿Qué gané con eso? (fuerza, responsabilidad, sensibilidad)</label><textarea class="lab-texto" id="pa-gane" rows="2"></textarea></div>
+          <div><label for="pa-perdi">¿Qué me perdí?</label><textarea class="lab-texto" id="pa-perdi" rows="2"></textarea></div>
+          <div><label for="pa-hoy">¿Sigo cuidando de más a otros? ¿Quién me cuida a mí?</label><textarea class="lab-texto" id="pa-hoy" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Reconocer lo que diste es parte de la justicia familiar, aunque llegue tarde.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="exoneracion" aria-labelledby="t-exoneracion">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-exoneracion">Exonerar sin negar</h2>
+      <p class="lab-estacion__bajada">Para Boszormenyi-Nagy, <strong>exonerar</strong> no es perdonar todo ni olvidar el daño. Es entender las limitaciones de los padres a la luz de su propia historia, lo que puede liberar a quien carga con el reproche.</p>
+      <form class="lab-tarjeta" data-lab-form="mi-exoneracion" data-lab-form-titulo="Exonerar sin negar" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ex-quien">Un padre, madre u otra figura con quien tengo un reproche</label><textarea class="lab-texto" id="ex-quien" rows="1"></textarea></div>
+          <div><label for="ex-dano">Lo que me hizo o no me dio (sin minimizarlo)</label><textarea class="lab-texto" id="ex-dano" rows="2"></textarea></div>
+          <div><label for="ex-historia">¿Qué sé de su propia historia? ¿Qué recibió y qué le faltó?</label><textarea class="lab-texto" id="ex-historia" rows="2"></textarea></div>
+          <div><label for="ex-pudo">¿Qué podía y qué no podía dar, con lo que tenía?</label><textarea class="lab-texto" id="ex-pudo" rows="2"></textarea></div>
+          <div><label for="ex-libera">¿Qué cambiaría en mí si pudiera mirarlo así, sin dejar de reconocer el daño?</label><textarea class="lab-texto" id="ex-libera" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Si hubo abuso o violencia, no tenés que exonerar a nadie. Este ejercicio es para quien sienta que le sirve.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="ciclo" aria-labelledby="t-ciclo">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-ciclo">El ciclo vital y sus presiones</h2>
+      <p class="lab-estacion__bajada">Monica McGoldrick y Betty Carter describieron etapas del ciclo vital de la familia. En cada transición se juntan dos presiones: los <strong>estresores horizontales</strong> del presente y los <strong>verticales</strong>, las heridas y pautas que vienen de generaciones anteriores.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Etapas del ciclo vital familiar">
+          <label class="opcion"><input type="radio" name="gc-etapa" value="joven" checked><span>Jóvenes adultos que se van de casa</span></label>
+          <label class="opcion"><input type="radio" name="gc-etapa" value="pareja"><span>La formación de la pareja</span></label>
+          <label class="opcion"><input type="radio" name="gc-etapa" value="pequenos"><span>Familias con hijos pequeños</span></label>
+          <label class="opcion"><input type="radio" name="gc-etapa" value="adolescentes"><span>Familias con adolescentes</span></label>
+          <label class="opcion"><input type="radio" name="gc-etapa" value="lanzamiento"><span>El lanzamiento de los hijos</span></label>
+          <label class="opcion"><input type="radio" name="gc-etapa" value="vejez"><span>La familia en la vejez</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="joven"><p><strong>Tarea:</strong> separarse de la familia de origen sin cortar, armar una vida propia.</p></div>
+        <div class="lab-panel" data-lab-panel="pareja"><p><strong>Tarea:</strong> comprometerse con un nuevo sistema, renegociar la relación con las familias de origen.</p></div>
+        <div class="lab-panel" data-lab-panel="pequenos"><p><strong>Tarea:</strong> hacer lugar a los hijos, repartir tareas, convertirse en padres sin dejar de ser pareja.</p></div>
+        <div class="lab-panel" data-lab-panel="adolescentes"><p><strong>Tarea:</strong> dar más autonomía a los hijos, revisar la propia mitad de la vida, cuidar a los abuelos.</p></div>
+        <div class="lab-panel" data-lab-panel="lanzamiento"><p><strong>Tarea:</strong> aceptar las salidas y entradas, reencontrarse como pareja, sumar nueras, yernos, nietos.</p></div>
+        <div class="lab-panel" data-lab-panel="vejez"><p><strong>Tarea:</strong> aceptar los cambios del cuerpo y los roles, acompañar duelos, transmitir lo vivido.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="mi-ciclo-vital" data-lab-form-titulo="Mi ciclo vital" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="cv-etapa">¿En qué etapa está mi familia hoy?</label><textarea class="lab-texto" id="cv-etapa" rows="1"></textarea></div>
+          <div><label for="cv-horizontal">Estresores horizontales: ¿qué está cambiando ahora? (nacimientos, mudanzas, enfermedades, pérdidas)</label><textarea class="lab-texto" id="cv-horizontal" rows="2"></textarea></div>
+          <div><label for="cv-vertical">Estresores verticales: ¿qué historia familiar se activa con este cambio?</label><textarea class="lab-texto" id="cv-vertical" rows="2"></textarea></div>
+          <div><label for="cv-tarea">¿Qué tarea de esta etapa me cuesta más?</label><textarea class="lab-texto" id="cv-tarea" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Estas etapas se pensaron para un tipo de familia; adaptalas a la tuya, sea monoparental, ensamblada o elegida. Más en <a href="/recursos/monica-mcgoldrick/">Monica McGoldrick</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="juego" aria-labelledby="t-juego">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-juego">Recuperar el juego</h2>
+      <p class="lab-estacion__bajada">Carl Whitaker usaba el juego y el absurdo para aflojar la rigidez de las familias. Pensaba que una familia sana puede reírse de sí misma.</p>
+      <form class="lab-tarjeta" data-lab-form="el-juego-en-mi-familia" data-lab-form-titulo="El juego en mi familia" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ju-reia">¿De qué nos reíamos en mi familia? ¿Cuándo?</label><textarea class="lab-texto" id="ju-reia" rows="2"></textarea></div>
+          <div><label for="ju-serio">¿Qué tema era tan serio que no admitía humor?</label><textarea class="lab-texto" id="ju-serio" rows="2"></textarea></div>
+          <div><label for="ju-absurdo">Si llevara al extremo un problema familiar, ¿cómo sería la versión absurda?</label><textarea class="lab-texto" id="ju-absurdo" rows="2"></textarea></div>
+          <div><label for="ju-jugar">Una forma de jugar o reírnos juntos que podría proponer</label><textarea class="lab-texto" id="ju-jugar" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">El humor no sirve para tapar lo que duele, sino para poder mirarlo con un poco más de aire. Más en <a href="/recursos/carl-whitaker/">Carl Whitaker</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">06</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="generaciones-ciclo-vital-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> La mirada sistémica no se aplica igual cuando hay violencia: ahí hay responsables, y la prioridad es la seguridad. Si vivís una situación de violencia o pensás en hacerte daño, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sistémica: el <a href="/laboratorio-de-la-terapia-estrategica/">laboratorio de la terapia estratégica</a>, el <a href="/laboratorio-de-la-escuela-de-milan/">laboratorio de la escuela de Milán</a>, el <a href="/laboratorio-de-la-conversacion-colaborativa/">laboratorio de la conversación colaborativa</a>. También podés recorrer los laboratorios <a href="/laboratorio-sistemico/">sistémico</a>, <a href="/laboratorio-sistemica-bowen/">de Bowen</a>, <a href="/laboratorio-sistemica-comunicacion/">de la comunicación</a> y <a href="/laboratorio-mi-mapa-de-vinculos/">de tu mapa de vínculos</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Boszormenyi-Nagy, I. y Spark, G. (1973). <em>Lealtades invisibles</em>.</li>
+        <li>Carter, B. y McGoldrick, M. (2005). <em>The Expanded Family Life Cycle</em>.</li>
+        <li>Napier, A. Y. y Whitaker, C. A. (1978). <em>El crisol de la familia</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

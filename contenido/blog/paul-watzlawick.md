@@ -81,6 +81,8 @@ Es un enfoque desarrollado en el Mental Research Institute que se centra en el p
 
 Es un libro irónico que describe, como si fueran recetas, las formas en que las personas se complican la vida, por ejemplo aferrándose al pasado o a soluciones que no funcionan.
 
+Su línea siguió con [Giorgio Nardone](/recursos/giorgio-nardone/) en Italia. Más en [las escuelas de la terapia familiar sistémica](/recursos/escuelas-de-la-terapia-familiar-sistemica/).
+
 ## Para seguir leyendo
 
 - Watzlawick, P., Beavin, J. H. y Jackson, D. D. (1967). *Teoría de la comunicación humana*.

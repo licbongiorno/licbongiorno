@@ -89,6 +89,8 @@ Es hablar del problema como algo separado de la persona, ponerle nombre y explor
 
 Es una metodología narrativa de Ncazelo Ncube y David Denborough que invita a describir la propia vida como un árbol: raíces, suelo, tronco, ramas, hojas y frutos, para hablar primero de los recursos y después de las dificultades.
 
+Sobre sus creadores, leé [Michael White y David Epston](/recursos/michael-white-y-david-epston/).
+
 ## Para seguir leyendo
 
 - White, M. y Epston, D. (1990). *Medios narrativos para fines terapéuticos*.

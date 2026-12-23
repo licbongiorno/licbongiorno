@@ -80,6 +80,8 @@ Es el nombre que el psiquiatra Joseba Achotegui dio al cuadro de estrés crónic
 
 Para muchas personas sí: hay emociones que se expresan con más facilidad en la lengua en que fueron vividas.
 
+Sobre las etapas del proceso migratorio en la familia, leé [Carlos Sluzki](/recursos/carlos-sluzki/).
+
 ## Para seguir leyendo
 
 - Achotegui, J. (2009). *Migración y salud mental. El síndrome del inmigrante con estrés crónico y múltiple (síndrome de Ulises)*. Zerbitzuan, 46.

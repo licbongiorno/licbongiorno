@@ -81,6 +81,8 @@ Es una configuración de tres personas en la que la tensión entre dos se desví
 
 Es la forma de manejar los conflictos con la familia cortando el contacto. Alivia en el momento, pero no resuelve la fusión emocional.
 
+Otras miradas intergeneracionales son las de [Iván Boszormenyi-Nagy](/recursos/ivan-boszormenyi-nagy/) y [Monica McGoldrick](/recursos/monica-mcgoldrick/). Más en [las escuelas de la terapia familiar sistémica](/recursos/escuelas-de-la-terapia-familiar-sistemica/).
+
 ## Para seguir leyendo
 
 - Bowen, M. (1978). *La terapia familiar en la práctica clínica*.

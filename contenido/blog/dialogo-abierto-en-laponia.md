@@ -92,6 +92,8 @@ Comparte raíces con la terapia sistémica, pero se organiza como un servicio de
 ### ¿Tiene evidencia científica?
 Tiene estudios de seguimiento con resultados favorables, sobre todo de la región donde nació, y ensayos en otros países todavía en curso o con resultados que se están discutiendo. Es una propuesta prometedora, no una conclusión cerrada.
 
+Sobre el equipo reflexivo que lo inspiró, leé [Tom Andersen](/recursos/tom-andersen/).
+
 ## Para seguir leyendo
 
 - Seikkula, J. y Olson, M. E. (2003). The open dialogue approach to acute psychosis: Its poetics and micropolitics. *Family Process*, 42(3), 403-418.

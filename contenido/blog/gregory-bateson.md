@@ -77,6 +77,8 @@ Su proyecto de investigación en Palo Alto reunió a varios de los fundadores de
 
 Es el estudio de cómo se regulan los sistemas, vivos o mecánicos, mediante la información y la retroalimentación. Bateson la aplicó a la comunicación humana.
 
+Sus colaboradores en Palo Alto fueron [Don Jackson](/recursos/don-jackson/) y [Jay Haley](/recursos/jay-haley/). Más en [las escuelas de la terapia familiar sistémica](/recursos/escuelas-de-la-terapia-familiar-sistemica/).
+
 ## Para seguir leyendo
 
 - Bateson, G., Jackson, D. D., Haley, J. y Weakland, J. (1956). «Hacia una teoría de la esquizofrenia».

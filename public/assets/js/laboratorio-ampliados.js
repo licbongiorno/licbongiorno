@@ -837,7 +837,40 @@
   { t: "Estos ejercicios sirven para acercarse a la propia psique, no para diagnosticarla.", r: "b", e: "Y si una imagen te angustia, el laboratorio sugiere dejarla y volver a la respiración. Este trabajo, en la terapia junguiana, se acompaña con tiempo." },
   ]);
 
-  LAB.quiz("triangulos-conflicto-mitos", [
+  LAB.quiz("terapia-estrategica-mitos", [
+  {"t": "Don Jackson describió la homeostasis familiar: la tendencia de la familia a mantener su equilibrio.", "r": "b", "e": "Lo propuso en 1957 y fundó el MRI en 1959."},
+  {"t": "La terapia estratégica busca sobre todo que la familia entienda el origen del problema.", "r": "a", "e": "Busca cambiar las secuencias que lo mantienen, más que explicarlo."},
+  {"t": "Haley llamó triángulo perverso a una coalición encubierta entre generaciones.", "r": "b", "e": "Por ejemplo, una madre y un hijo aliados contra el padre."},
+  {"t": "Para Madanes, un síntoma nunca cumple ninguna función en la familia.", "r": "a", "e": "Observó que a veces un síntoma protege o une a otros miembros."},
+  {"t": "La técnica de cómo empeorar invita a hacer lo que empeora el problema.", "r": "a", "e": "Invita a pensarlo, para ver lo que ya se hace y dejar de hacerlo."}
+]);
+
+LAB.quiz("escuela-milan-mitos", [
+  {"t": "La escuela de Milán fue fundada por Mara Selvini Palazzoli y sus colegas.", "r": "b", "e": "Con Boscolo, Cecchin y Prata, desde 1967."},
+  {"t": "Para el equipo de Milán, una hipótesis debe descubrir la verdad sobre la familia.", "r": "a", "e": "Buscaban hipótesis útiles para orientar las preguntas, no la verdad."},
+  {"t": "La connotación positiva valora la conducta de todos, incluido el síntoma.", "r": "b", "e": "La presenta como un intento de mantener unido el sistema."},
+  {"t": "Cecchin propuso reemplazar la neutralidad por la curiosidad.", "r": "b", "e": "Lo hizo en un artículo de 1987."},
+  {"t": "En los casos de violencia también hay que connotar positivamente al agresor.", "r": "a", "e": "Ante la violencia, la prioridad es la protección y hay responsables."}
+]);
+
+LAB.quiz("generaciones-ciclo-vital-mitos", [
+  {"t": "Boszormenyi-Nagy pensó la familia como un libro mayor de lo dado y recibido.", "r": "b", "e": "Cuando el balance es muy injusto, aparecen síntomas."},
+  {"t": "Exonerar a los padres significa negar el daño que hicieron.", "r": "a", "e": "Es entender sus límites a la luz de su historia, sin negar el daño."},
+  {"t": "La parentificación es cuando un hijo asume funciones de adulto en la familia.", "r": "b", "e": "Como cuidar a sus hermanos o consolar a un padre."},
+  {"t": "McGoldrick distinguió estresores horizontales del presente y verticales heredados.", "r": "b", "e": "Cuando se cruzan en una transición, aumenta el riesgo de síntomas."},
+  {"t": "Las etapas del ciclo vital valen igual para todos los tipos de familia.", "r": "a", "e": "Se pensaron para un modelo de familia y hoy se adaptan a familias diversas."},
+  {"t": "Carl Whitaker usaba el juego y el absurdo en la terapia.", "r": "b", "e": "Para aflojar la rigidez y llegar a la experiencia emocional."}
+]);
+
+LAB.quiz("conversacion-colaborativa-mitos", [
+  {"t": "En la terapia colaborativa, el cliente es considerado experto en su propia vida.", "r": "b", "e": "Es la idea de Anderson y Goolishian."},
+  {"t": "La posición de no saber significa que el terapeuta no tiene opinión.", "r": "a", "e": "Es dejar en suspenso lo que cree saber para escuchar algo nuevo."},
+  {"t": "En el equipo reflexivo los terapeutas conversan delante de la familia.", "r": "b", "e": "Tom Andersen lo creó en 1985 en Noruega."},
+  {"t": "Para Linares, alcanza con que los padres sientan amor para que un hijo crezca nutrido.", "r": "a", "e": "El amor tiene que llegar como reconocimiento, valoración, cariño, protección y normas."},
+  {"t": "El diálogo abierto busca que todas las voces de la red se escuchen.", "r": "b", "e": "Y tolerar la incertidumbre sin apurarse a decidir."}
+]);
+
+LAB.quiz("triangulos-conflicto-mitos", [
   {"t": "Una defensa es siempre algo malo que hay que eliminar.", "r": "a", "e": "Las defensas protegieron alguna vez; el trabajo es reconocerlas y que se vuelvan menos necesarias."},
   {"t": "El triángulo del conflicto de Malan une sentimiento, ansiedad y defensa.", "r": "b", "e": "Un sentimiento temido despierta ansiedad, que se maneja con una defensa."},
   {"t": "Según Malan, un mismo patrón puede repetirse con los otros de hoy, las figuras del pasado y el terapeuta.", "r": "b", "e": "Es el triángulo de las personas."},

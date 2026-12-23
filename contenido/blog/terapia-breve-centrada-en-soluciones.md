@@ -75,6 +75,8 @@ Comparten raíces en el pensamiento sistémico y en Erickson y Bateson. Milán f
 ### ¿Sirve para cualquier problema?
 No. Tiene más apoyo en problemas leves o moderados. En trauma, duelo o cuadros graves conviene una evaluación profesional y, a menudo, otros abordajes.
 
+Sobre sus creadores, leé [Steve de Shazer e Insoo Kim Berg](/recursos/steve-de-shazer-e-insoo-kim-berg/).
+
 ## Para seguir leyendo
 
 - de Shazer, S. (1985). *Keys to Solution in Brief Therapy*. W. W. Norton.

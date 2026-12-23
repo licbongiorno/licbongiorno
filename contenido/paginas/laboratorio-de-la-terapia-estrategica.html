@@ -1,0 +1,172 @@
+<!--{
+  "ruta": "/laboratorio-de-la-terapia-estrategica/",
+  "titulo": "Laboratorio de la terapia estratégica: Haley, Madanes, Nardone",
+  "descripcion": "Ejercicios de terapia estratégica: las reglas de tu familia, jerarquías y coaliciones, la función de un síntoma y la técnica de cómo empeorar.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Terapia estratégica",
+      "/laboratorio-de-la-terapia-estrategica/"
+    ]
+  ],
+  "antetitulo": "Sistémica y familia",
+  "h1": "Laboratorio de la <em>terapia estratégica</em>",
+  "bajada": "Reglas que nadie dijo, coaliciones que nadie admite, síntomas que también ayudan. Estos ejercicios toman a Don Jackson, Jay Haley, Cloé Madanes y Giorgio Nardone para mirar cómo se mantiene un problema.",
+  "respuesta": "El laboratorio de la terapia estratégica propone ejercicios inspirados en Don Jackson, Jay Haley, Cloé Madanes y Giorgio Nardone: descubrir las reglas implícitas de la familia, revisar jerarquías y coaliciones, pensar qué función cumple un síntoma en el sistema y preguntarse cómo se podría empeorar un problema para ver lo que lo mantiene. Son herramientas de reflexión y no reemplazan una terapia.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de la terapia estratégica",
+  "articulos": [
+    "escuelas-de-la-terapia-familiar-sistemica",
+    "don-jackson",
+    "jay-haley",
+    "cloe-madanes",
+    "giorgio-nardone",
+    "paul-watzlawick"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Mirar la propia familia como un sistema no es buscar culpables. Cada uno hizo lo que pudo con lo que tenía. Estos ejercicios sirven para ver patrones, no para juzgar a nadie, tampoco a vos.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>La terapia estratégica nació en Palo Alto con una pregunta práctica: no tanto por qué existe un problema, sino qué lo mantiene. Don Jackson vio que las familias tienden a conservar su equilibrio. Jay Haley miró la jerarquía y el poder. Cloé Madanes descubrió que un síntoma también puede ser una forma de ayudar. Giorgio Nardone convirtió todo eso en técnicas breves.</p>
+        <p>Para el marco general, leé <a href="/recursos/escuelas-de-la-terapia-familiar-sistemica/">las escuelas de la terapia familiar sistémica</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con tus palabras.</strong> No hay respuestas correctas.</li>
+        <li><strong>Patrones, no culpables.</strong> Buscá lo que se repite, no quién empezó.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#reglas">Las reglas que nadie dijo</a>
+      <a href="#jerarquia">Jerarquías y coaliciones</a>
+      <a href="#funcion">Lo que un síntoma también hace</a>
+      <a href="#empeorar">Cómo empeorarlo</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="reglas" aria-labelledby="t-reglas">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-reglas">Las reglas que nadie dijo</h2>
+      <p class="lab-estacion__bajada">Para Don Jackson, cada familia funciona con reglas, casi siempre implícitas: qué se puede decir, quién se enoja, cómo se muestra el cariño. Muchas se descubren solo cuando alguien las rompe.</p>
+      <form class="lab-tarjeta" data-lab-form="mis-reglas-familiares" data-lab-form-titulo="Las reglas de mi familia" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="rf-hablar">¿De qué no se hablaba? (dinero, sexo, enfermedades, un pariente, el pasado)</label><textarea class="lab-texto" id="rf-hablar" rows="2"></textarea></div>
+          <div><label for="rf-emocion">¿Qué emociones estaban permitidas y cuáles no? ¿Para quién?</label><textarea class="lab-texto" id="rf-emocion" rows="2"></textarea></div>
+          <div><label for="rf-conflicto">¿Cómo se manejaban los conflictos?</label><textarea class="lab-texto" id="rf-conflicto" rows="2"></textarea></div>
+          <div><label for="rf-romper">¿Qué pasaba cuando alguien rompía una regla?</label><textarea class="lab-texto" id="rf-romper" rows="2"></textarea></div>
+          <div><label for="rf-hoy">¿Qué regla sigo cumpliendo hoy sin darme cuenta?</label><textarea class="lab-texto" id="rf-hoy" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/don-jackson/">Don Jackson</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="jerarquia" aria-labelledby="t-jerarquia">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-jerarquia">Jerarquías y coaliciones</h2>
+      <p class="lab-estacion__bajada">Jay Haley pensaba que muchos problemas aparecen cuando la jerarquía de la familia se confunde. Mirá cómo era en tu familia de origen, o cómo es en la actual.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Formas de organización familiar">
+          <label class="opcion"><input type="radio" name="te-jerarquia" value="padres" checked><span>Padres que deciden juntos</span></label>
+          <label class="opcion"><input type="radio" name="te-jerarquia" value="coalicion"><span>Coalición entre generaciones</span></label>
+          <label class="opcion"><input type="radio" name="te-jerarquia" value="abuelo"><span>Un abuelo por encima</span></label>
+          <label class="opcion"><input type="radio" name="te-jerarquia" value="hijo"><span>Un hijo que manda</span></label>
+          <label class="opcion"><input type="radio" name="te-jerarquia" value="parental"><span>Un hijo parental</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="padres"><p>Los adultos acuerdan, aunque discutan en privado. Los hijos saben quién decide.</p><p>Es la organización que Haley y Minuchin consideraban más clara.</p></div>
+        <div class="lab-panel" data-lab-panel="coalicion"><p>Un padre y un hijo se alían, a veces sin decirlo, contra el otro padre.</p><p>Haley lo llamó triángulo perverso cuando además se niega.</p></div>
+        <div class="lab-panel" data-lab-panel="abuelo"><p>Un abuelo o abuela decide o desautoriza a los padres delante de los hijos.</p></div>
+        <div class="lab-panel" data-lab-panel="hijo"><p>Los adultos no logran poner límites y un hijo termina organizando la casa.</p></div>
+        <div class="lab-panel" data-lab-panel="parental"><p>Un hijo asume tareas de adulto: cuida a sus hermanos, consuela a un padre.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="mi-jerarquia" data-lab-form-titulo="Jerarquías en mi familia" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="je-quien">¿Quién decidía (o decide) en casa?</label><textarea class="lab-texto" id="je-quien" rows="2"></textarea></div>
+          <div><label for="je-alianzas">¿Qué alianzas había? ¿Alguien quedaba afuera?</label><textarea class="lab-texto" id="je-alianzas" rows="2"></textarea></div>
+          <div><label for="je-lugar">¿Qué lugar ocupaba yo?</label><textarea class="lab-texto" id="je-lugar" rows="2"></textarea></div>
+          <div><label for="je-hoy">¿Repito ese lugar hoy en otros grupos?</label><textarea class="lab-texto" id="je-hoy" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/jay-haley/">Jay Haley</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="funcion" aria-labelledby="t-funcion">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-funcion">Lo que un síntoma también hace</h2>
+      <p class="lab-estacion__bajada">Cloé Madanes observó que un síntoma, además de hacer sufrir, a veces cumple una función en la familia: une a los padres, distrae de un conflicto, mantiene a alguien cerca. Pensá en un problema tuyo o de alguien de tu familia, sin culpar a nadie.</p>
+      <form class="lab-tarjeta" data-lab-form="la-funcion-del-sintoma" data-lab-form-titulo="Lo que un síntoma también hace" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="fs-sintoma">El problema o síntoma</label><textarea class="lab-texto" id="fs-sintoma" rows="2"></textarea></div>
+          <div><label for="fs-cambia">¿Qué cambió en la familia desde que apareció? ¿Quién se acercó, quién se alejó?</label><textarea class="lab-texto" id="fs-cambia" rows="2"></textarea></div>
+          <div><label for="fs-evita">¿Hay algo que el problema ayuda a no ver o a no enfrentar?</label><textarea class="lab-texto" id="fs-evita" rows="2"></textarea></div>
+          <div><label for="fs-ayuda">Si el problema fuera, en parte, una forma de cuidar a alguien, ¿a quién cuidaría?</label><textarea class="lab-texto" id="fs-ayuda" rows="2"></textarea></div>
+          <div><label for="fs-otra">¿De qué otra manera se podría cuidar eso sin el síntoma?</label><textarea class="lab-texto" id="fs-otra" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Esto no significa que el síntoma sea «a propósito» ni que no tenga causas propias. Es una mirada más. Más en <a href="/recursos/cloe-madanes/">Cloé Madanes</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="empeorar" aria-labelledby="t-empeorar">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-empeorar">Cómo empeorarlo</h2>
+      <p class="lab-estacion__bajada">Giorgio Nardone usa una pregunta paradójica: ¿qué tendrías que hacer para que tu problema empeore? Al responder, muchas personas descubren que ya hacen varias de esas cosas.</p>
+      <form class="lab-tarjeta" data-lab-form="como-empeorar" data-lab-form-titulo="Cómo empeorarlo" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ce-problema">El problema</label><textarea class="lab-texto" id="ce-problema" rows="1"></textarea></div>
+          <div><label for="ce-lista">Si quisiera empeorarlo a propósito, haría…</label><textarea class="lab-texto" id="ce-lista" rows="3"></textarea></div>
+          <div><label for="ce-ya">De esa lista, ¿qué ya hago?</label><textarea class="lab-texto" id="ce-ya" rows="2"></textarea></div>
+          <div><label for="ce-solucion">¿Cuál de esas cosas es en realidad una «solución» que intento para sentirme mejor?</label><textarea class="lab-texto" id="ce-solucion" rows="2"></textarea></div>
+          <div><label for="ce-distinto">Una cosa pequeña que podría dejar de hacer esta semana</label><textarea class="lab-texto" id="ce-distinto" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Es un ejercicio para pensar, no para hacer lo que empeora. Más en <a href="/recursos/giorgio-nardone/">Giorgio Nardone</a> y en el <a href="/laboratorio-sistemica-comunicacion/">laboratorio de la comunicación</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="terapia-estrategica-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> La mirada sistémica no se aplica igual cuando hay violencia: ahí hay responsables, y la prioridad es la seguridad. Si vivís una situación de violencia o pensás en hacerte daño, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sistémica: el <a href="/laboratorio-de-la-escuela-de-milan/">laboratorio de la escuela de Milán</a>, el <a href="/laboratorio-de-las-generaciones-y-el-ciclo-vital/">laboratorio de las generaciones y el ciclo vital</a>, el <a href="/laboratorio-de-la-conversacion-colaborativa/">laboratorio de la conversación colaborativa</a>. También podés recorrer los laboratorios <a href="/laboratorio-sistemico/">sistémico</a>, <a href="/laboratorio-sistemica-bowen/">de Bowen</a>, <a href="/laboratorio-sistemica-comunicacion/">de la comunicación</a> y <a href="/laboratorio-mi-mapa-de-vinculos/">de tu mapa de vínculos</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Haley, J. (1976). <em>Terapia para resolver problemas</em>.</li>
+        <li>Madanes, C. (1981). <em>Terapia familiar estratégica</em>.</li>
+        <li>Nardone, G. y Watzlawick, P. (1990). <em>El arte del cambio</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

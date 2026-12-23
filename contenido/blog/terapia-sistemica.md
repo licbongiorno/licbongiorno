@@ -90,6 +90,8 @@ No. Se puede trabajar con familias, parejas o de forma individual, siempre miran
 
 Son preguntas desarrolladas por la escuela de Milán que exploran relaciones y diferencias en lugar de causas lineales, por ejemplo: «¿quién se preocupa más cuando pasa esto?».
 
+Para conocer a cada escuela y sus autores —Jackson, Haley, Madanes, Selvini Palazzoli, Boszormenyi-Nagy, Whitaker, Andersen y otros—, leé [las escuelas de la terapia familiar sistémica](/recursos/escuelas-de-la-terapia-familiar-sistemica/).
+
 ## Para seguir leyendo
 
 - Minuchin, S. (1974). *Familias y terapia familiar*.

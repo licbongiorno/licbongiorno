@@ -86,6 +86,8 @@ La investigación asocia el estilo autoritativo, con afecto y límites claros, c
 ### ¿Los hijos de familias no tradicionales están en desventaja?
 Los estudios muestran que el bienestar depende más de la calidad de los vínculos, la estabilidad y los recursos que de la forma de la familia.
 
+Para las escuelas de terapia familiar, leé [las escuelas de la terapia familiar sistémica](/recursos/escuelas-de-la-terapia-familiar-sistemica/).
+
 ## Para seguir leyendo
 
 - Minuchin, S. (1974). *Families and Family Therapy*. Harvard University Press.

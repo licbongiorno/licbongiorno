@@ -78,6 +78,8 @@ Los difusos son los de las familias en las que todos se meten en todo y cuesta d
 
 Estudió medicina en la Universidad Nacional de Córdoba, en la Argentina, y se formó en psiquiatría infantil y en psicoanálisis en Estados Unidos.
 
+Trabajó en Filadelfia con [Jay Haley](/recursos/jay-haley/) y [Cloé Madanes](/recursos/cloe-madanes/). Más en [las escuelas de la terapia familiar sistémica](/recursos/escuelas-de-la-terapia-familiar-sistemica/).
+
 ## Para seguir leyendo
 
 - Minuchin, S. (1974). *Familias y terapia familiar*.

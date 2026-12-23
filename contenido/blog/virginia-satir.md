@@ -81,6 +81,8 @@ Es la que expresa lo que uno siente y piensa de manera honesta, teniendo en cuen
 
 Fue una de sus pioneras: atendió a familias completas, cofundó el MRI de Palo Alto y puso en el centro la autoestima y la comunicación.
 
+La otra gran figura experiencial fue [Carl Whitaker](/recursos/carl-whitaker/). Más en [las escuelas de la terapia familiar sistémica](/recursos/escuelas-de-la-terapia-familiar-sistemica/).
+
 ## Para seguir leyendo
 
 - Satir, V. (1964). *Psicoterapia familiar conjunta*.
