@@ -43,6 +43,8 @@ A veces ayuda buscar a alguien que sí lo entienda: un amigo que también perdi�
 
 El duelo no tiene una duración fija, ni etapas que haya que cumplir. Consultá si pasan los meses y el dolor no cede, si no podés hacer tu vida cotidiana, si te encerrás o si aparecen ideas de que ya nada tiene sentido. Y si pensás en hacerte daño, mirá [ayuda urgente](/ayuda-urgente/) o llamá al Centro de Asistencia al Suicida, 135 (CABA y GBA) o 0800-345-1435 (todo el país). En terapia, el primer paso es reconocer la pérdida como lo que es.
 
+Sobre los duelos que el entorno no reconoce, leé [Kenneth Doka](/recursos/kenneth-doka/).
+
 ## Preguntas frecuentes
 
 ### ¿Es normal sentir tanto dolor por la muerte de una mascota?

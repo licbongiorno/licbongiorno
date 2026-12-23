@@ -59,6 +59,8 @@ La clínica existencial, de [Rollo May](/recursos/rollo-may/) a [Irvin Yalom](/r
 
 Kierkegaard era un filósofo y un teólogo, no un clínico, y escribía desde una fe cristiana que atraviesa todas sus categorías, incluida la de «desesperación». Sus ideas son una mirada para pensar, no un modelo con pruebas. Además, hay que distinguir su angustia filosófica de los trastornos de ansiedad: los ataques de pánico, la ansiedad generalizada y las fobias tienen tratamientos con respaldo y no conviene confundirlos con «el vértigo de la libertad». Podés leerlo como una compañía para pensar la vida, sin dejar de consultar si la angustia es intensa o te limita en el día a día; ver [ansiedad generalizada](/recursos/ansiedad-generalizada/).
 
+Sobre la negación de la muerte, leé [Ernest Becker](/recursos/ernest-becker/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la angustia para Kierkegaard?

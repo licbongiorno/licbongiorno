@@ -68,6 +68,8 @@ El concepto de duelo migratorio es una construcción clínica útil; las investi
 
 Sobre el psicoanálisis de la migración y el exilio, leé [León Grinberg](/recursos/leon-grinberg/).
 
+Sobre los modelos del duelo, leé [las corrientes de la psicotanatología](/recursos/corrientes-de-la-psicotanatologia/).
+
 ## Preguntas frecuentes
 
 ### ¿Es normal sentirse triste después de emigrar aunque haya sido mi decisión?

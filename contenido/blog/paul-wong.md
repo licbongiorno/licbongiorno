@@ -35,6 +35,8 @@ Una mujer cuida durante años a su madre con demencia. No puede cambiar la enfer
 - **Menos investigación experimental.** La psicología positiva existencial tiene menos ensayos controlados que otras corrientes.
 - **El riesgo de romantizar el sufrimiento.** El sentido no justifica el dolor evitable; Wong lo distingue con claridad, pero la idea se presta a malentendidos.
 
+Sobre otros autores que estudiaron las actitudes ante la muerte, leé [las corrientes de la psicotanatología](/recursos/corrientes-de-la-psicotanatologia/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la psicología positiva 2.0?

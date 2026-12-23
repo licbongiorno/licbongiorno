@@ -63,6 +63,8 @@ De Rank quedó la idea de que la relación presente en el consultorio es un luga
 
 La tesis central de *El trauma del nacimiento* no tiene respaldo empírico: no hay evidencia de que el parto deje una huella psicológica que sea el origen de la angustia posterior. Se la valora hoy más como metáfora de la separación que como explicación causal. Sus aportes más sólidos son otros: la importancia del vínculo presente, la voluntad y la creatividad, y la atención al final del tratamiento. Además, su obra es desigual y se la conoce poco, en parte por la ruptura con Freud y en parte porque murió pronto. Conviene leerlo como un pensador original, no como una teoría validada.
 
+Sobre un autor que retomó sus ideas sobre la muerte, leé [Ernest Becker](/recursos/ernest-becker/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es el trauma del nacimiento según Rank?

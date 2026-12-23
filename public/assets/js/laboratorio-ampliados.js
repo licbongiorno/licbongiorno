@@ -837,6 +837,34 @@
   { t: "Estos ejercicios sirven para acercarse a la propia psique, no para diagnosticarla.", r: "b", e: "Y si una imagen te angustia, el laboratorio sugiere dejarla y volver a la respiración. Este trabajo, en la terapia junguiana, se acompaña con tiempo." },
   ]);
 
+  LAB.quiz("finitud-mitos", [
+  {"t": "Para Becker, gran parte de la cultura es una defensa contra el miedo a morir.", "r": "b", "e": "La negación de la muerte (1973)."},
+  {"t": "Becker ganó el Premio Pulitzer en 1974.", "r": "b", "e": "Por La negación de la muerte."},
+  {"t": "Todos los efectos de la teoría del manejo del terror están confirmados.", "r": "a", "e": "Un gran estudio de 2022 no replicó el efecto básico."},
+  {"t": "Yalom propuso que mirar la muerte puede despertarnos a una vida más plena.", "r": "b", "e": "Mirar al sol (2008)."},
+  {"t": "Pensar en la propia finitud siempre hace daño.", "r": "a", "e": "Con cuidado, puede ayudar a elegir con más conciencia."}
+  ]);
+  LAB.quiz("actitudes-muerte-mitos", [
+  {"t": "Feifel publicó The Meaning of Death en 1959.", "r": "b", "e": "Uno de los textos fundadores de la tanatología."},
+  {"t": "Todas las personas tienen la misma actitud ante la muerte.", "r": "a", "e": "Hay varias actitudes, y suelen mezclarse."},
+  {"t": "Para Ariès, la modernidad oculta la muerte.", "r": "b", "e": "Es la muerte prohibida."},
+  {"t": "En la Edad Media, según Ariès, la muerte era pública y familiar.", "r": "b", "e": "La muerte domesticada."},
+  {"t": "Hablar de la muerte con quien está enfermo siempre lo daña.", "r": "a", "e": "Muchas personas se sienten aliviadas al poder hablar."}
+  ]);
+  LAB.quiz("proceso-dual-mitos", [
+  {"t": "Para Stroebe y Schut, distraerse del dolor es negar la pérdida.", "r": "a", "e": "Tomarse descansos es parte del duelo sano."},
+  {"t": "El modelo de proceso dual habla de oscilar entre pérdida y restauración.", "r": "b", "e": "Propuesto en 1999."},
+  {"t": "Parkes pensó el duelo como una transición psicosocial.", "r": "b", "e": "Hay que reconstruir el mundo asumido."},
+  {"t": "El estilo de duelo instrumental indica que la persona no siente.", "r": "a", "e": "Siente, pero lo procesa actuando y pensando."},
+  {"t": "El trastorno por duelo prolongado está en la CIE-11 y el DSM-5-TR.", "r": "b", "e": "Con criterios de tiempo y afectación de la vida diaria."}
+  ]);
+  LAB.quiz("legado-dignidad-mitos", [
+  {"t": "Cicely Saunders fundó el primer hospicio moderno en 1967.", "r": "b", "e": "El St Christopher's Hospice, en Londres."},
+  {"t": "El dolor total es solo el dolor físico intenso.", "r": "a", "e": "Incluye lo físico, psicológico, social y espiritual."},
+  {"t": "La terapia de la dignidad produce un documento de legado.", "r": "b", "e": "Una entrevista que se transcribe y se entrega."},
+  {"t": "Las etapas de Kübler-Ross se viven siempre en orden.", "r": "a", "e": "Pueden aparecer en cualquier orden, o no aparecer."},
+  {"t": "Para Neimeyer, el duelo implica reconstruir el significado.", "r": "b", "e": "La pérdida rompe la narrativa de vida."}
+  ]);
   LAB.quiz("campo-analitico-mitos", [
   {"t": "Para Racker, lo que siente el analista puede ser información sobre el paciente.", "r": "b", "e": "Es la contratransferencia como instrumento."},
   {"t": "En la identificación complementaria, el analista siente lo mismo que el paciente.", "r": "a", "e": "Eso es la concordante; la complementaria es con sus figuras internas."},

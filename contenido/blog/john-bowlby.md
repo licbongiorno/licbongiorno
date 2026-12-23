@@ -63,6 +63,8 @@ La teoría del apego influye en el trabajo con bebés y familias, en la adopció
 
 El apego tiene mucha investigación, pero no es destino. Los estilos pueden cambiar con nuevas relaciones, y el temperamento, la cultura y las circunstancias también pesan. Bowlby fue criticado por poner el foco casi exclusivamente en la madre, cuando después se vio que los bebés se apegan a varias figuras; y la medición del apego en adultos es más discutida que la de los bebés. No conviene usar la teoría para culpar a madres y padres: criar bien no exige perfección sino una respuesta suficientemente sensible, algo que Winnicott llamaba «suficientemente buena». Y los estilos de apego son tendencias, no diagnósticos.
 
+Sobre su colaborador en el estudio del duelo, leé [Colin Murray Parkes](/recursos/colin-murray-parkes/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la teoría del apego de Bowlby?

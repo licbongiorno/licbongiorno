@@ -67,6 +67,8 @@ La terapia existencial tiene menos ensayos que otros enfoques. Un metaanálisis 
 
 Sus novelas y relatos son ficción o casos con datos cambiados, y no deberían leerse como historias clínicas ni como un manual. Por último, hablar de la muerte en terapia no es para todos los momentos: se hace al ritmo de cada persona.
 
+Sobre la negación de la muerte, leé [Ernest Becker](/recursos/ernest-becker/).
+
 ## Preguntas frecuentes
 
 ### ¿Cuáles son las cuatro preocupaciones últimas según Yalom?

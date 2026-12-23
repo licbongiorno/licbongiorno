@@ -77,6 +77,8 @@ En el siglo XX, Martha Nussbaum (*The Therapy of Desire*, 1994) trabajó la idea
 
 Estas ideas no tratan la ansiedad, la depresión ni el duelo complicado. El argumento sobre la muerte, dicho a alguien que perdió a un ser querido, puede sonar a desconocimiento. Si sentís un malestar que dura o te impide vivir, consultá con un profesional. Ante riesgo para vos o para otros, llamá al 911 o al Centro de Asistencia al Suicida: 135 (CABA y GBA) o 0800-345-1435 (todo el país).
 
+Sobre la psicología de la muerte, leé [las corrientes de la psicotanatología](/recursos/corrientes-de-la-psicotanatologia/).
+
 ## Para seguir
 
 Este artículo forma parte de la serie de psicología griega antigua: el [mapa de la psicología griega antigua](/recursos/mapa-de-la-psicologia-griega-antigua/) y el [glosario de psicología griega antigua](/glosario-de-psicologia-griega-antigua/) ordenan las escuelas. Para el contraste, mirá [los escépticos y la suspensión del juicio](/recursos/los-escepticos-y-la-suspension-del-juicio/), [Epicteto](/recursos/epicteto/) y el [laboratorio estoico](/laboratorio-estoico/).

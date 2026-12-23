@@ -79,6 +79,8 @@ Si en tu duelo hay ideas de hacerte daño, llamá al 911 o al Centro de Asistenc
 
 Sobre el dolor de amar desde el psicoanálisis, leé [Juan-David Nasio](/recursos/juan-david-nasio/).
 
+Para los autores que estudiaron el duelo, leé [las corrientes de la psicotanatología](/recursos/corrientes-de-la-psicotanatologia/).
+
 ## Preguntas frecuentes
 
 ### ¿Cuánto dura un duelo?

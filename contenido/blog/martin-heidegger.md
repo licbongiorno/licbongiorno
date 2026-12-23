@@ -67,6 +67,8 @@ Heidegger no escribió psicología ni psicoterapia: es una ontología filosófic
 
 «Ser para la muerte» tampoco es una técnica para pensar en morir. Si alguien tiene ideas de hacerse daño o de no seguir viviendo, eso pide una consulta profesional, no una reflexión filosófica. Por último, queda la pregunta que el propio artículo plantea: si un pensamiento se puede separar de la persona que lo escribió. Hay quienes leen su obra sin perder de vista su compromiso político, y quienes la rechazan por completo. La discusión sigue abierta.
 
+Sobre el estudio psicológico de la muerte, leé [las corrientes de la psicotanatología](/recursos/corrientes-de-la-psicotanatologia/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es el Dasein?

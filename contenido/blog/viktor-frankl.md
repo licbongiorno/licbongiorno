@@ -63,6 +63,8 @@ La logoterapia usa técnicas como la intención paradójica, en la que se invita
 
 Frankl contó su experiencia, no hizo un estudio: de su testimonio no se puede deducir que «quien tiene un sentido sobrevive», y él mismo reconoció el papel del azar. Pensar eso sería injusto con quienes murieron. La noción de una dimensión noética que no se enferma es una afirmación filosófica, no un dato. Además, buscar sentido no reemplaza el tratamiento de una depresión o de un cuadro clínico, y exigirle sentido a alguien en pleno duelo puede resultar cruel. La logoterapia funciona mejor como una invitación que como una tarea. Hay buena evidencia de que el sentido se asocia con bienestar, y evidencia menos firme sobre la logoterapia clásica como método completo.
 
+Sobre el sentido en el duelo, leé [Robert Neimeyer](/recursos/robert-neimeyer/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué le pasó a Viktor Frankl en los campos de concentración?

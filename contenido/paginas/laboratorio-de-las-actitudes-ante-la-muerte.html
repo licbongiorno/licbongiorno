@@ -1,0 +1,164 @@
+<!--{
+  "ruta": "/laboratorio-de-las-actitudes-ante-la-muerte/",
+  "titulo": "Laboratorio de las actitudes ante la muerte: Ariès y Feifel",
+  "descripcion": "Ejercicios de psicotanatología: tu actitud ante la muerte, qué te da miedo exactamente, cómo se hablaba de la muerte en tu familia y en tu cultura.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Actitudes ante la muerte",
+      "/laboratorio-de-las-actitudes-ante-la-muerte/"
+    ]
+  ],
+  "antetitulo": "Psicotanatología",
+  "h1": "Laboratorio de las <em>actitudes ante la muerte</em>",
+  "bajada": "No todos vivimos la muerte igual: cada persona, familia y época tiene su actitud. Estos ejercicios toman a Herman Feifel, Paul Wong y Philippe Ariès.",
+  "respuesta": "El laboratorio de las actitudes ante la muerte propone ejercicios inspirados en Herman Feifel, Paul Wong y Philippe Ariès: reconocer tu actitud predominante ante la muerte, precisar qué te da miedo exactamente, recordar cómo se hablaba de la muerte en tu familia y ver cómo la vive tu cultura. Son herramientas de reflexión y no reemplazan una terapia.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de las actitudes ante la muerte",
+  "articulos": [
+    "corrientes-de-la-psicotanatologia",
+    "herman-feifel",
+    "philippe-aries",
+    "paul-wong"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios invitan a pensar la muerte y el duelo. Si tuviste una pérdida reciente, andá despacio y elegí solo lo que puedas sostener hoy. Si tenés pensamientos de muerte o de hacerte daño, no sigas: buscá ayuda ahora en la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Herman Feifel abrió el estudio de las actitudes ante la muerte en los años cincuenta. Paul Wong distinguió varias: el miedo, la evitación, la aceptación neutral, la aceptación que se acerca a la muerte con esperanza y la que la ve como alivio. Philippe Ariès mostró que las actitudes también cambian con las épocas: de la muerte familiar de la Edad Media a la muerte oculta del hospital moderno.</p>
+        <p>Para el marco general, leé <a href="/recursos/corrientes-de-la-psicotanatologia/">las corrientes de la psicotanatología</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>A tu ritmo.</strong> Podés saltear lo que hoy no quieras mirar.</li>
+        <li><strong>Sin respuestas correctas.</strong> Cada persona vive la muerte a su manera.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#actitud">Tu actitud ante la muerte</a>
+      <a href="#miedo">Qué te da miedo exactamente</a>
+      <a href="#familia">La muerte en tu familia</a>
+      <a href="#cultura">La muerte en tu cultura</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="actitud" aria-labelledby="t-actitud">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-actitud">Tu actitud ante la muerte</h2>
+      <p class="lab-estacion__bajada">Paul Wong describió cinco actitudes. La mayoría tenemos una mezcla, que cambia con la edad y las experiencias.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Actitudes ante la muerte">
+          <label class="opcion"><input type="radio" name="am-actitud" value="miedo" checked><span>Miedo</span></label>
+          <label class="opcion"><input type="radio" name="am-actitud" value="evitacion"><span>Evitación</span></label>
+          <label class="opcion"><input type="radio" name="am-actitud" value="neutral"><span>Aceptación neutral</span></label>
+          <label class="opcion"><input type="radio" name="am-actitud" value="acercamiento"><span>Aceptación con esperanza</span></label>
+          <label class="opcion"><input type="radio" name="am-actitud" value="alivio"><span>Como alivio</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="miedo"><p>Pensar en la muerte me angustia.</p></div>
+        <div class="lab-panel" data-lab-panel="evitacion"><p>Prefiero no pensar en eso.</p></div>
+        <div class="lab-panel" data-lab-panel="neutral"><p>Es parte natural de la vida.</p></div>
+        <div class="lab-panel" data-lab-panel="acercamiento"><p>La veo como paso a algo más, desde una fe o una creencia.</p></div>
+        <div class="lab-panel" data-lab-panel="alivio"><p>La pienso como fin del sufrimiento.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="mi-actitud-ante-la-muerte" data-lab-form-titulo="Mi actitud ante la muerte" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="aa-predomina">La actitud que predomina en mí</label><textarea class="lab-texto" id="aa-predomina" rows="1"></textarea></div>
+          <div><label for="aa-mezcla">¿Qué otras aparecen?</label><textarea class="lab-texto" id="aa-mezcla" rows="1"></textarea></div>
+          <div><label for="aa-cambio">¿Cambió con los años o con alguna experiencia?</label><textarea class="lab-texto" id="aa-cambio" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Si pensás la muerte como alivio porque estás sufriendo mucho, no estás solo: hablá hoy con alguien o mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>. Más en <a href="/recursos/paul-wong/">Paul Wong</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="miedo" aria-labelledby="t-miedo">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-miedo">Qué te da miedo exactamente</h2>
+      <p class="lab-estacion__bajada">El miedo a la muerte tiene muchas caras: el dolor, la dependencia, lo desconocido, dejar a otros, no haber vivido. Precisarlo ayuda.</p>
+      <form class="lab-tarjeta" data-lab-form="que-me-da-miedo" data-lab-form-titulo="Qué me da miedo" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="qm-morir">Del proceso de morir, me preocupa…</label><textarea class="lab-texto" id="qm-morir" rows="2"></textarea></div>
+          <div><label for="qm-despues">De lo que viene después (o de que no haya nada), me preocupa…</label><textarea class="lab-texto" id="qm-despues" rows="2"></textarea></div>
+          <div><label for="qm-otros">De lo que pasará con otros, me preocupa…</label><textarea class="lab-texto" id="qm-otros" rows="2"></textarea></div>
+          <div><label for="qm-hacer">¿Hay algo que pueda hacer hoy con alguna de esas preocupaciones?</label><textarea class="lab-texto" id="qm-hacer" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Hablar del miedo con alguien de confianza o con un profesional suele aliviar.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="familia" aria-labelledby="t-familia">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-familia">La muerte en tu familia</h2>
+      <p class="lab-estacion__bajada">Cada familia tiene su forma de hablar —o callar— sobre la muerte. Esa forma se hereda.</p>
+      <form class="lab-tarjeta" data-lab-form="la-muerte-en-mi-familia" data-lab-form-titulo="La muerte en mi familia" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="mf-primera">La primera muerte que recuerdo de chico</label><textarea class="lab-texto" id="mf-primera" rows="2"></textarea></div>
+          <div><label for="mf-hablaba">¿Cómo se hablaba de la muerte en casa? ¿Me llevaban a velorios?</label><textarea class="lab-texto" id="mf-hablaba" rows="2"></textarea></div>
+          <div><label for="mf-hoy">¿Qué de eso repito hoy? ¿Qué quiero hacer distinto?</label><textarea class="lab-texto" id="mf-hoy" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/herman-feifel/">Herman Feifel</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="cultura" aria-labelledby="t-cultura">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-cultura">La muerte en tu cultura</h2>
+      <p class="lab-estacion__bajada">Ariès describió la muerte prohibida: en la modernidad, la muerte se oculta, se lleva al hospital y el duelo se vuelve privado.</p>
+      <form class="lab-tarjeta" data-lab-form="la-muerte-en-mi-cultura" data-lab-form-titulo="La muerte en mi cultura" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="mc-ritos">Los rituales de muerte que conozco (velorios, entierros, aniversarios, el Día de los Muertos)</label><textarea class="lab-texto" id="mc-ritos" rows="2"></textarea></div>
+          <div><label for="mc-oculta">¿Qué se oculta hoy de la muerte en mi entorno?</label><textarea class="lab-texto" id="mc-oculta" rows="2"></textarea></div>
+          <div><label for="mc-recuperar">¿Qué me gustaría recuperar o crear?</label><textarea class="lab-texto" id="mc-recuperar" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/philippe-aries/">Philippe Ariès</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="actitudes-muerte-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Pensar la muerte puede remover emociones fuertes. Si el dolor por una pérdida no cede con el tiempo e impide tu vida diaria, consultá a un profesional: hay tratamientos que ayudan. Si pensás en quitarte la vida, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a> o leé sobre la <a href="/recursos/prevencion-del-suicidio/">prevención del suicidio</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre psicotanatología: el <a href="/laboratorio-de-la-conciencia-de-la-finitud/">laboratorio de la conciencia de la finitud</a>, el <a href="/laboratorio-del-proceso-dual-del-duelo/">laboratorio del proceso dual del duelo</a>, el <a href="/laboratorio-del-legado-y-la-dignidad/">laboratorio del legado y la dignidad</a>. Para los deseos para el final, el dolor total y el vínculo que continúa, mirá el <a href="/laboratorio-de-psicotanatologia/">laboratorio de psicotanatología</a>; para una carta, los rituales y las fechas difíciles, el <a href="/laboratorio-de-duelo/">laboratorio de duelo</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Feifel, H. (1959). <em>The Meaning of Death</em>.</li>
+        <li>Wong, P., Reker, G. y Gesser, G. (1994). Death Attitude Profile-Revised.</li>
+        <li>Ariès, P. (1975). <em>Historia de la muerte en Occidente</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

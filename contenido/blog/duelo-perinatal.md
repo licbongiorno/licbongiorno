@@ -59,6 +59,8 @@ Si pasaron varias semanas y el ánimo no mejora, la [escala de Edimburgo](/escal
 
 Nadie puede decirte cómo tenés que sentirte ni cuánto tiempo tenés para sentirlo. Lo que sí podés hacer es permitirte nombrar lo que pasó y dejar que te acompañen.
 
+Sobre las pérdidas que el entorno no reconoce, leé [Kenneth Doka](/recursos/kenneth-doka/).
+
 ## Para seguir
 
 Lecturas: Doka, K. J. (1989), concepto de duelo no reconocido. Kersting, A. y Wagner, B. (2012), «Complicated grief after perinatal loss», *Dialogues in Clinical Neuroscience*, 14(2), 187–194.
