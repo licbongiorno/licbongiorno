@@ -72,6 +72,8 @@ Sobre sus discípulos y herederos, leé [la psicología rusa después de Vygotsk
 
 Sobre una idea afín a la zona de desarrollo próximo, leé [Jerome Bruner](/recursos/jerome-bruner/) y su andamiaje.
 
+Sobre quien difundió su obra en inglés y desarrolló la psicología cultural, leé [Michael Cole](/recursos/michael-cole/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la zona de desarrollo próximo?

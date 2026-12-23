@@ -1,0 +1,159 @@
+<!--{
+  "ruta": "/laboratorio-de-las-dimensiones-culturales/",
+  "titulo": "Laboratorio de dimensiones culturales: Hofstede y Triandis",
+  "descripcion": "Ejercicios de psicología cultural: tu yo y tu nosotros, la distancia de poder, la incertidumbre y cómo mirás una escena.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Dimensiones culturales",
+      "/laboratorio-de-las-dimensiones-culturales/"
+    ]
+  ],
+  "antetitulo": "Psicología cultural",
+  "h1": "Laboratorio de <em>las dimensiones culturales</em>",
+  "bajada": "¿Qué de tu forma de ser viene de tu cultura? Estos ejercicios toman a Geert Hofstede, Harry Triandis y Richard Nisbett.",
+  "respuesta": "El laboratorio de las dimensiones culturales propone ejercicios inspirados en Geert Hofstede, Harry Triandis y Richard Nisbett: describirte como yo y como nosotros, revisar la distancia de poder en tus ámbitos, mirar tu relación con la incertidumbre y notar cómo describís una escena. Son herramientas de reflexión y no miden tu cultura.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de las dimensiones culturales",
+  "articulos": [
+    "corrientes-de-la-psicologia-cultural",
+    "geert-hofstede",
+    "harry-triandis",
+    "richard-nisbett"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios usan ideas de la psicología cultural para mirar tu propia cultura. Las diferencias entre culturas son promedios: no describen a ninguna persona concreta ni sirven para juzgar a otros grupos.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Geert Hofstede propuso dimensiones para comparar culturas. Harry Triandis estudió el individualismo y el colectivismo. Richard Nisbett mostró que la cultura influye en cómo miramos y pensamos.</p>
+        <p>Para el marco general, leé <a href="/recursos/corrientes-de-la-psicologia-cultural/">las corrientes de la psicología cultural</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con curiosidad.</strong> Mirá tu cultura como si fuera ajena.</li>
+        <li><strong>Sin estereotipos.</strong> Nadie es un promedio.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#yo">Yo y nosotros</a>
+      <a href="#poder">La distancia de poder</a>
+      <a href="#incertidumbre">La incertidumbre</a>
+      <a href="#escena">Cómo mirás una escena</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="yo" aria-labelledby="t-yo">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-yo">Yo y nosotros</h2>
+      <p class="lab-estacion__bajada">Triandis estudió si las personas se definen por sí mismas o por sus grupos.</p>
+      <form class="lab-tarjeta" data-lab-form="yo-nosotros" data-lab-form-titulo="Yo y nosotros" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="yn-yo">Describite en tres frases que empiecen con «Soy…»</label><textarea class="lab-texto" id="yn-yo" rows="2"></textarea></div>
+          <div><label for="yn-tipo">¿Cuántas hablan de rasgos y cuántas de grupos o vínculos?</label><textarea class="lab-texto" id="yn-tipo" rows="1"></textarea></div>
+          <div><label for="yn-familia">¿Cómo se describiría alguien de tu familia mayor?</label><textarea class="lab-texto" id="yn-familia" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/harry-triandis/">Harry Triandis</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="poder" aria-labelledby="t-poder">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-poder">La distancia de poder</h2>
+      <p class="lab-estacion__bajada">Hofstede describió cuánto se acepta la desigualdad. Pensalo en tus ámbitos.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Dimensiones de Hofstede">
+          <label class="opcion"><input type="radio" name="cu-dimensiones" value="poder" checked><span>Distancia de poder</span></label>
+          <label class="opcion"><input type="radio" name="cu-dimensiones" value="incertidumbre"><span>Evitación de la incertidumbre</span></label>
+          <label class="opcion"><input type="radio" name="cu-dimensiones" value="individualismo"><span>Individualismo</span></label>
+          <label class="opcion"><input type="radio" name="cu-dimensiones" value="masculinidad"><span>Competencia o cuidado</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="poder"><p>¿Se discute con el jefe?</p></div>
+        <div class="lab-panel" data-lab-panel="incertidumbre"><p>¿Incomoda lo ambiguo?</p></div>
+        <div class="lab-panel" data-lab-panel="individualismo"><p>¿Primero yo o primero el grupo?</p></div>
+        <div class="lab-panel" data-lab-panel="masculinidad"><p>¿Se valora ganar o cuidar?</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="distancia" data-lab-form-titulo="Distancia" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="dp-trabajo">En mi trabajo o estudio, ¿se puede discutir con quien manda?</label><textarea class="lab-texto" id="dp-trabajo" rows="1"></textarea></div>
+          <div><label for="dp-familia">¿Y en mi familia?</label><textarea class="lab-texto" id="dp-familia" rows="1"></textarea></div>
+          <div><label for="dp-yo">¿Dónde me siento más cómodo?</label><textarea class="lab-texto" id="dp-yo" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/geert-hofstede/">Geert Hofstede</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="incertidumbre" aria-labelledby="t-incertidumbre">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-incertidumbre">La incertidumbre</h2>
+      <p class="lab-estacion__bajada">Algunas culturas toleran mejor lo ambiguo que otras. También las personas.</p>
+      <form class="lab-tarjeta" data-lab-form="incertidumbre" data-lab-form-titulo="Incertidumbre" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="in-situacion">Una situación ambigua reciente</label><textarea class="lab-texto" id="in-situacion" rows="1"></textarea></div>
+          <div><label for="in-hice">Qué hice para manejarla</label><textarea class="lab-texto" id="in-hice" rows="1"></textarea></div>
+          <div><label for="in-aprendi">De dónde aprendí esa forma de reaccionar</label><textarea class="lab-texto" id="in-aprendi" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">No hay una forma correcta: cada estilo tiene ventajas.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="escena" aria-labelledby="t-escena">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-escena">Cómo mirás una escena</h2>
+      <p class="lab-estacion__bajada">Nisbett mostró que unos describen primero el objeto central y otros el contexto.</p>
+      <form class="lab-tarjeta" data-lab-form="escena" data-lab-form-titulo="Escena" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="es-describir">Describí lo que ves ahora alrededor tuyo en tres frases</label><textarea class="lab-texto" id="es-describir" rows="2"></textarea></div>
+          <div><label for="es-empece">¿Empezaste por un objeto o por el conjunto?</label><textarea class="lab-texto" id="es-empece" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/richard-nisbett/">Richard Nisbett</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="dimensiones-culturales-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si estás atravesando una migración difícil, con miedo, soledad o falta de recursos, buscá apoyo en organizaciones de tu comunidad o servicios de salud. Si estás en riesgo, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre psicología cultural: el <a href="/laboratorio-de-la-aculturacion/">laboratorio de la aculturación</a>, el <a href="/laboratorio-de-la-mente-cultural/">laboratorio de la mente cultural</a>. También está el <a href="/laboratorio-de-la-culpa-y-la-migracion/">laboratorio de la culpa y la migración</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Hofstede, G. (1980). <em>Culture’s Consequences</em>.</li>
+        <li>Nisbett, R. E. (2003). <em>The Geography of Thought</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

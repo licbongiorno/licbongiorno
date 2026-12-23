@@ -1,0 +1,160 @@
+<!--{
+  "ruta": "/laboratorio-de-la-aculturacion/",
+  "titulo": "Laboratorio de la aculturación: Berry, Kleinman y Achotegui",
+  "descripcion": "Ejercicios de psicología cultural: tu estrategia de aculturación, los siete duelos, tu modelo explicativo y lo que llevás con vos.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Aculturación",
+      "/laboratorio-de-la-aculturacion/"
+    ]
+  ],
+  "antetitulo": "Psicología cultural",
+  "h1": "Laboratorio de <em>la aculturación</em>",
+  "bajada": "¿Qué conservás y qué cambiás al vivir entre culturas? Estos ejercicios toman a John Berry, Joseba Achotegui y Arthur Kleinman.",
+  "respuesta": "El laboratorio de la aculturación propone ejercicios inspirados en John Berry, Joseba Achotegui y Arthur Kleinman: ubicar tu estrategia de aculturación, revisar los siete duelos migratorios, explicitar tu modelo explicativo de un malestar y pensar lo que llevás con vos. Sirve si migraste, si tu familia migró o si vivís entre culturas. No reemplaza una consulta.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de la aculturación",
+  "articulos": [
+    "corrientes-de-la-psicologia-cultural",
+    "john-berry-y-la-aculturacion",
+    "joseba-achotegui-y-el-sindrome-de-ulises",
+    "arthur-kleinman"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios usan ideas de la psicología cultural para mirar tu propia cultura. Las diferencias entre culturas son promedios: no describen a ninguna persona concreta ni sirven para juzgar a otros grupos.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>John Berry propuso estrategias de aculturación. Joseba Achotegui describió los duelos y el estrés de la migración. Arthur Kleinman pidió escuchar cómo cada persona explica su malestar.</p>
+        <p>Sirve si migraste, si tu familia migró o si te mudaste dentro de tu país. Para el marco general, leé <a href="/recursos/corrientes-de-la-psicologia-cultural/">las corrientes de la psicología cultural</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con curiosidad.</strong> Mirá tu cultura como si fuera ajena.</li>
+        <li><strong>Sin estereotipos.</strong> Nadie es un promedio.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#estrategia">Tu estrategia</a>
+      <a href="#duelos">Los siete duelos</a>
+      <a href="#modelo">Tu modelo explicativo</a>
+      <a href="#llevo">Lo que llevo conmigo</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="estrategia" aria-labelledby="t-estrategia">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-estrategia">Tu estrategia</h2>
+      <p class="lab-estacion__bajada">Berry propuso dos preguntas: ¿mantengo mi cultura? ¿Me relaciono con la nueva?</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Estrategias de aculturación">
+          <label class="opcion"><input type="radio" name="cu-estrategias" value="integracion" checked><span>Integración</span></label>
+          <label class="opcion"><input type="radio" name="cu-estrategias" value="asimilacion"><span>Asimilación</span></label>
+          <label class="opcion"><input type="radio" name="cu-estrategias" value="separacion"><span>Separación</span></label>
+          <label class="opcion"><input type="radio" name="cu-estrategias" value="marginacion"><span>Marginación</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="integracion"><p>Mantengo mi cultura y me relaciono con la nueva.</p></div>
+        <div class="lab-panel" data-lab-panel="asimilacion"><p>Adopto la nueva y dejo la mía.</p></div>
+        <div class="lab-panel" data-lab-panel="separacion"><p>Mantengo la mía y me relaciono poco con la nueva.</p></div>
+        <div class="lab-panel" data-lab-panel="marginacion"><p>Siento que no pertenezco a ninguna.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="estrategia" data-lab-form-titulo="Estrategia" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="ea-mantengo">Qué mantengo de mi cultura de origen</label><textarea class="lab-texto" id="ea-mantengo" rows="1"></textarea></div>
+          <div><label for="ea-adopte">Qué adopté de la nueva</label><textarea class="lab-texto" id="ea-adopte" rows="1"></textarea></div>
+          <div><label for="ea-elegi">¿Lo elegí o me tocó?</label><textarea class="lab-texto" id="ea-elegi" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">La discriminación puede empujar a estrategias que no elegimos. Más en <a href="/recursos/john-berry-y-la-aculturacion/">John Berry</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="duelos" aria-labelledby="t-duelos">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-duelos">Los siete duelos</h2>
+      <p class="lab-estacion__bajada">Achotegui describió duelos por la familia, la lengua, la cultura, la tierra, el estatus, el grupo y la seguridad.</p>
+      <form class="lab-tarjeta" data-lab-form="duelos" data-lab-form-titulo="Duelos" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="du-cual">Cuál de los siete duelos me pesa más</label><textarea class="lab-texto" id="du-cual" rows="1"></textarea></div>
+          <div><label for="du-como">Cómo lo vivo hoy</label><textarea class="lab-texto" id="du-como" rows="2"></textarea></div>
+          <div><label for="du-cuida">Algo que me ayuda a sobrellevarlo</label><textarea class="lab-texto" id="du-cuida" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/joseba-achotegui-y-el-sindrome-de-ulises/">el síndrome de Ulises</a> y <a href="/recursos/duelo-migratorio/">el duelo migratorio</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="modelo" aria-labelledby="t-modelo">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-modelo">Tu modelo explicativo</h2>
+      <p class="lab-estacion__bajada">Kleinman propuso preguntar qué cree cada persona sobre su malestar.</p>
+      <form class="lab-tarjeta" data-lab-form="modelo" data-lab-form-titulo="Modelo explicativo" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="me-malestar">Un malestar que tengo o tuve</label><textarea class="lab-texto" id="me-malestar" rows="1"></textarea></div>
+          <div><label for="me-nombre">Cómo lo llamaría en mi cultura de origen o en mi familia</label><textarea class="lab-texto" id="me-nombre" rows="1"></textarea></div>
+          <div><label for="me-causa">Qué creo que lo causa</label><textarea class="lab-texto" id="me-causa" rows="1"></textarea></div>
+          <div><label for="me-ayuda">Qué creo que ayudaría</label><textarea class="lab-texto" id="me-ayuda" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/arthur-kleinman/">Arthur Kleinman</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="llevo" aria-labelledby="t-llevo">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-llevo">Lo que llevo conmigo</h2>
+      <p class="lab-estacion__bajada">No todo lo que se deja se pierde. Algunas cosas viajan con nosotros.</p>
+      <form class="lab-tarjeta" data-lab-form="llevo" data-lab-form-titulo="Lo que llevo" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ll-costumbre">Una costumbre, comida, palabra o canción que sigo practicando</label><textarea class="lab-texto" id="ll-costumbre" rows="1"></textarea></div>
+          <div><label for="ll-transmitir">Algo que me gustaría transmitir</label><textarea class="lab-texto" id="ll-transmitir" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Mantener raíces puede ser un recurso, no un obstáculo.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="aculturacion-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si estás atravesando una migración difícil, con miedo, soledad o falta de recursos, buscá apoyo en organizaciones de tu comunidad o servicios de salud. Si estás en riesgo, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre psicología cultural: el <a href="/laboratorio-de-las-dimensiones-culturales/">laboratorio de las dimensiones culturales</a>, el <a href="/laboratorio-de-la-mente-cultural/">laboratorio de la mente cultural</a>. También está el <a href="/laboratorio-de-la-culpa-y-la-migracion/">laboratorio de la culpa y la migración</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Berry, J. W. (1997). Immigration, acculturation, and adaptation.</li>
+        <li>Kleinman, A. (1988). <em>The Illness Narratives</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

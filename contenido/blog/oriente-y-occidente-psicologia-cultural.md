@@ -82,6 +82,8 @@ Si te reconociste en alguna de estas descripciones, tomala como una pregunta y n
 
 Sobre el yo independiente e interdependiente, leé [Markus y Kitayama](/recursos/hazel-markus-y-shinobu-kitayama/).
 
+Sobre Nisbett en profundidad, leé [su artículo](/recursos/richard-nisbett/); para el panorama completo, [las corrientes de la psicología cultural](/recursos/corrientes-de-la-psicologia-cultural/).
+
 ## Preguntas frecuentes
 
 ### ¿Los orientales piensan distinto que los occidentales?

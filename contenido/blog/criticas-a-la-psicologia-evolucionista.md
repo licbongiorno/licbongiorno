@@ -37,6 +37,8 @@ Alguien dice «los hombres son infieles por naturaleza». La crítica preguntar�
 
 - **No se trata de descartar todo.** La evolución influye en la mente; la pregunta es cuánto y cómo.
 
+Sobre el problema de las muestras WEIRD, leé [Joseph Henrich](/recursos/joseph-henrich-y-los-weird/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es una historia ad hoc?

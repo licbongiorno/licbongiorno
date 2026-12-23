@@ -84,6 +84,8 @@ Sobre la integración de la fe musulmana en la clínica, leé [la psicología is
 
 Sobre la escuela de Fann, en Dakar, leé [Henri Collomb](/recursos/henri-collomb-y-la-escuela-de-fann/).
 
+Sobre Kleinman en profundidad, leé [su artículo](/recursos/arthur-kleinman/); sobre la migración, [el síndrome de Ulises](/recursos/joseba-achotegui-y-el-sindrome-de-ulises/) y [la aculturación](/recursos/john-berry-y-la-aculturacion/).
+
 ## Para seguir
 
 Este artículo se apoya en otros de la web sobre cómo se dice el sufrimiento en cada cultura: [Han y hwa-byung](/recursos/han-y-hwa-byung/), [mapa de la psicología latinoamericana](/recursos/mapa-de-la-psicologia-latinoamericana/) y el [glosario de psicoterapia](/glosario-clinico/).

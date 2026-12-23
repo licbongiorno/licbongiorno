@@ -1,0 +1,157 @@
+<!--{
+  "ruta": "/laboratorio-de-la-mente-cultural/",
+  "titulo": "Laboratorio de la mente cultural: Rogoff, Cole y Shweder",
+  "descripcion": "Ejercicios de psicología cultural: cómo aprendiste, tus tres éticas, la adolescencia en tu cultura y qué tan WEIRD sos.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Mente cultural",
+      "/laboratorio-de-la-mente-cultural/"
+    ]
+  ],
+  "antetitulo": "Psicología cultural",
+  "h1": "Laboratorio de <em>la mente cultural</em>",
+  "bajada": "¿Cuánto de tu forma de pensar viene de tu cultura? Estos ejercicios toman a Barbara Rogoff, Michael Cole, Richard Shweder, Benedict y Mead, y Joseph Henrich.",
+  "respuesta": "El laboratorio de la mente cultural propone ejercicios inspirados en Barbara Rogoff, Michael Cole, Richard Shweder, Ruth Benedict y Margaret Mead y Joseph Henrich: recordar cómo aprendiste algo importante, ubicar tus éticas morales, comparar la adolescencia entre generaciones y preguntarte qué tan WEIRD sos. Son herramientas de reflexión.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de la mente cultural",
+  "articulos": [
+    "corrientes-de-la-psicologia-cultural",
+    "barbara-rogoff",
+    "richard-shweder",
+    "joseph-henrich-y-los-weird"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios usan ideas de la psicología cultural para mirar tu propia cultura. Las diferencias entre culturas son promedios: no describen a ninguna persona concreta ni sirven para juzgar a otros grupos.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Barbara Rogoff y Michael Cole mostraron que aprendemos participando en actividades culturales. Richard Shweder propuso que la moral tiene varias lenguas. Ruth Benedict y Margaret Mead estudiaron cómo la cultura moldea la personalidad. Joseph Henrich mostró que la psicología estudia sobre todo a un grupo muy particular.</p>
+        <p>Para el marco general, leé <a href="/recursos/corrientes-de-la-psicologia-cultural/">las corrientes de la psicología cultural</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con curiosidad.</strong> Mirá tu cultura como si fuera ajena.</li>
+        <li><strong>Sin estereotipos.</strong> Nadie es un promedio.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#aprendi">Cómo aprendiste</a>
+      <a href="#eticas">Tus tres éticas</a>
+      <a href="#adolescencia">La adolescencia en tu cultura</a>
+      <a href="#weird">¿Qué tan WEIRD sos?</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="aprendi" aria-labelledby="t-aprendi">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-aprendi">Cómo aprendiste</h2>
+      <p class="lab-estacion__bajada">Rogoff describió la participación guiada: aprender haciendo con otros.</p>
+      <form class="lab-tarjeta" data-lab-form="como-aprendi" data-lab-form-titulo="Cómo aprendí" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ca-algo">Algo importante que sé hacer (cocinar, arreglar, cuidar, negociar)</label><textarea class="lab-texto" id="ca-algo" rows="1"></textarea></div>
+          <div><label for="ca-quien">De quién lo aprendí</label><textarea class="lab-texto" id="ca-quien" rows="1"></textarea></div>
+          <div><label for="ca-como">¿Me lo explicaron o lo aprendí mirando y ayudando?</label><textarea class="lab-texto" id="ca-como" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/barbara-rogoff/">Barbara Rogoff</a> y <a href="/recursos/michael-cole/">Michael Cole</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="eticas" aria-labelledby="t-eticas">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-eticas">Tus tres éticas</h2>
+      <p class="lab-estacion__bajada">Shweder propuso que la moral se organiza en tres éticas.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Las tres éticas">
+          <label class="opcion"><input type="radio" name="cu-eticas" value="autonomia" checked><span>Autonomía</span></label>
+          <label class="opcion"><input type="radio" name="cu-eticas" value="comunidad"><span>Comunidad</span></label>
+          <label class="opcion"><input type="radio" name="cu-eticas" value="divinidad"><span>Divinidad</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="autonomia"><p>Derechos, libertad, daño.</p></div>
+        <div class="lab-panel" data-lab-panel="comunidad"><p>Deberes, lealtad, respeto.</p></div>
+        <div class="lab-panel" data-lab-panel="divinidad"><p>Pureza, lo sagrado.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="eticas" data-lab-form-titulo="Éticas" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="et-dilema">Un dilema moral reciente</label><textarea class="lab-texto" id="et-dilema" rows="1"></textarea></div>
+          <div><label for="et-cual">Desde qué ética lo pensé</label><textarea class="lab-texto" id="et-cual" rows="1"></textarea></div>
+          <div><label for="et-otra">Cómo lo vería alguien desde otra</label><textarea class="lab-texto" id="et-otra" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/richard-shweder/">Richard Shweder</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="adolescencia" aria-labelledby="t-adolescencia">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-adolescencia">La adolescencia en tu cultura</h2>
+      <p class="lab-estacion__bajada">Mead sostuvo que la adolescencia depende de la cultura.</p>
+      <form class="lab-tarjeta" data-lab-form="adolescencia" data-lab-form-titulo="Adolescencia" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ad-mia">Cómo fue mi adolescencia: qué se esperaba de mí</label><textarea class="lab-texto" id="ad-mia" rows="1"></textarea></div>
+          <div><label for="ad-otra">Cómo fue la de mis padres o abuelos</label><textarea class="lab-texto" id="ad-otra" rows="1"></textarea></div>
+          <div><label for="ad-diferencia">Qué cambió y por qué</label><textarea class="lab-texto" id="ad-diferencia" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/benedict-y-mead-cultura-y-personalidad/">Benedict y Mead</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="weird" aria-labelledby="t-weird">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-weird">¿Qué tan WEIRD sos?</h2>
+      <p class="lab-estacion__bajada">Henrich mostró que la psicología estudia sobre todo a personas occidentales, educadas, industrializadas, ricas y democráticas.</p>
+      <form class="lab-tarjeta" data-lab-form="weird" data-lab-form-titulo="WEIRD" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="we-cuales">¿Cuáles de esas cinco letras me describen?</label><textarea class="lab-texto" id="we-cuales" rows="1"></textarea></div>
+          <div><label for="we-diferente">Algo de lo que leí sobre psicología que quizás no aplica a mi contexto</label><textarea class="lab-texto" id="we-diferente" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/joseph-henrich-y-los-weird/">Joseph Henrich</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="mente-cultural-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si estás atravesando una migración difícil, con miedo, soledad o falta de recursos, buscá apoyo en organizaciones de tu comunidad o servicios de salud. Si estás en riesgo, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre psicología cultural: el <a href="/laboratorio-de-las-dimensiones-culturales/">laboratorio de las dimensiones culturales</a>, el <a href="/laboratorio-de-la-aculturacion/">laboratorio de la aculturación</a>. También está el <a href="/laboratorio-de-la-culpa-y-la-migracion/">laboratorio de la culpa y la migración</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Rogoff, B. (2003). <em>The Cultural Nature of Human Development</em>.</li>
+        <li>Henrich, J., Heine, S. J. y Norenzayan, A. (2010). The weirdest people in the world?</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

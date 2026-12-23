@@ -837,6 +837,27 @@
   { t: "Estos ejercicios sirven para acercarse a la propia psique, no para diagnosticarla.", r: "b", e: "Y si una imagen te angustia, el laboratorio sugiere dejarla y volver a la respiración. Este trabajo, en la terapia junguiana, se acompaña con tiempo." },
   ]);
 
+  LAB.quiz("dimensiones-culturales-mitos", [
+  {"t": "Hofstede propuso sus dimensiones a partir de encuestas a empleados de IBM.", "r": "b", "e": "Entre 1967 y 1973."},
+  {"t": "Las dimensiones de un país describen bien a cada persona de ese país.", "r": "a", "e": "Son promedios; dentro de cada país hay mucha variedad."},
+  {"t": "Triandis distinguió formas horizontales y verticales de individualismo y colectivismo.", "r": "b", "e": "Igualdad o jerarquía."},
+  {"t": "Nisbett encontró diferencias en cómo personas de distintas culturas describen una escena.", "r": "b", "e": "El estudio del acuario."},
+  {"t": "El colectivismo es una forma inferior de organización.", "r": "a", "e": "Ninguna orientación es mejor en sí misma."}
+  ]);
+  LAB.quiz("aculturacion-mitos", [
+  {"t": "Para Berry, la aculturación implica dos preguntas: mantener la cultura propia y relacionarse con la nueva.", "r": "b", "e": "De ahí salen cuatro estrategias."},
+  {"t": "Las personas siempre eligen libremente su estrategia de aculturación.", "r": "a", "e": "La discriminación puede empujar a estrategias no elegidas."},
+  {"t": "Achotegui considera el síndrome de Ulises una enfermedad mental.", "r": "a", "e": "Lo considera una reacción a condiciones extremas."},
+  {"t": "Kleinman distinguió entre la enfermedad biológica y la dolencia vivida.", "r": "b", "e": "Disease e illness."},
+  {"t": "Preguntar al paciente qué cree que tiene es parte de los modelos explicativos.", "r": "b", "e": "Según Kleinman."}
+  ]);
+  LAB.quiz("mente-cultural-mitos", [
+  {"t": "Rogoff estudió cómo los chicos aprenden participando en actividades con otros.", "r": "b", "e": "La participación guiada."},
+  {"t": "Shweder propuso que toda la moral se reduce a evitar el daño.", "r": "a", "e": "Propuso tres éticas: autonomía, comunidad y divinidad."},
+  {"t": "La investigación de Mead en Samoa no recibió críticas.", "r": "a", "e": "Derek Freeman la criticó en 1983."},
+  {"t": "WEIRD significa occidental, educado, industrializado, rico y democrático.", "r": "b", "e": "Henrich, Heine y Norenzayan, 2010."},
+  {"t": "Cole mostró que los resultados en tareas cognitivas dependen de que la tarea sea familiar.", "r": "b", "e": "En sus estudios en Liberia."}
+  ]);
   LAB.quiz("coherencia-salud-mitos", [
   {"t": "Antonovsky se preguntó qué nos mantiene sanos, no solo qué nos enferma.", "r": "b", "e": "Es la salutogénesis."},
   {"t": "El modelo biopsicosocial dice que todas las enfermedades son psicológicas.", "r": "a", "e": "Integra lo biológico, lo psicológico y lo social."},

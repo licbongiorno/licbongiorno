@@ -70,6 +70,8 @@ Sobre el psicoanálisis de la migración y el exilio, leé [León Grinberg](/rec
 
 Sobre los modelos del duelo, leé [las corrientes de la psicotanatología](/recursos/corrientes-de-la-psicotanatologia/).
 
+Sobre el estrés extremo de la migración, leé [el síndrome de Ulises](/recursos/joseba-achotegui-y-el-sindrome-de-ulises/); sobre las estrategias de aculturación, [John Berry](/recursos/john-berry-y-la-aculturacion/).
+
 ## Preguntas frecuentes
 
 ### ¿Es normal sentirse triste después de emigrar aunque haya sido mi decisión?

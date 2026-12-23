@@ -34,6 +34,8 @@ Un estudiante recibe un premio. Uno dice «me esforcé mucho». Otro dice «grac
 - **Diferencias promedio.** Dentro de cada cultura hay gran variación, y una misma persona combina ambos estilos.
 - **Investigación posterior.** Algunos metaanálisis encontraron diferencias más matizadas de lo esperado. La idea sigue siendo útil, pero no es un molde.
 
+Para otros autores que compararon culturas, como Hofstede y Triandis, leé [las corrientes de la psicología cultural](/recursos/corrientes-de-la-psicologia-cultural/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es el yo interdependiente?

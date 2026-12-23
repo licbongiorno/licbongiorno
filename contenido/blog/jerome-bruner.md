@@ -33,6 +33,8 @@ Una persona que perdió su trabajo cuenta su historia de dos maneras: «todo me 
 
 - **Conceptos muy difundidos,** a veces usados de forma vaga en la educación.
 
+Para otros autores de la psicología cultural, leé [las corrientes de la psicología cultural](/recursos/corrientes-de-la-psicologia-cultural/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es el andamiaje?
