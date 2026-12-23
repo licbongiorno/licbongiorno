@@ -73,6 +73,8 @@ El [laboratorio de naturaleza y psique](/laboratorio-de-naturaleza-y-psique/) ti
 
 Lecturas: Cunsolo, A. y Ellis, N. R. (2018), «Ecological grief as a mental health response to climate change-related loss», *Nature Climate Change*, 8, 275–281. Freud, S. (1917), «Duelo y melancolía». Doka, K. J. (ed.) (1989), *Disenfranchised Grief*, Lexington Books. Boss, P. (1999), *Ambiguous Loss*, Harvard University Press. Albrecht, G. y colaboradores (2007), «Solastalgia: the distress caused by environmental change», *Australasian Psychiatry*, 15(supl. 1), S95–S98. Clayton, S. (2020), «Climate anxiety: Psychological responses to climate change», *Journal of Anxiety Disorders*, 74, 102263. Hickman, C. y colaboradores (2021), «Climate anxiety in children and young people and their beliefs about government responses to climate change: a global survey», *The Lancet Planetary Health*, 5, e863–e873. Ojala, M. (2012), «Hope and climate change: the importance of hope for environmental engagement among young people», *Environmental Education Research*, 18(5), 625–642. Neff, K. D. (2003), *Self and Identity*, 2(2), 85–101.
 
+Sobre quien acuñó la solastalgia, leé [Glenn Albrecht](/recursos/glenn-albrecht-y-la-solastalgia/).
+
 ## Preguntas frecuentes
 
 ### ¿Es normal sentir tristeza por la pérdida de un paisaje o una especie?

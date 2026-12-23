@@ -70,6 +70,8 @@ En síntesis, la evidencia es **prometedora pero limitada**. Hay señales de ben
 
 Si estás pensando en una terapia asistida para vos o para un hijo, consultá primero con el profesional de salud que ya te acompaña: puede ayudarte a decidir si tiene sentido y a elegir un programa confiable. Preguntá por la formación del equipo, por cómo se cuida a los animales y por qué objetivos se miden. Evitá las ofertas que prometen curas. Si tenés fobia a los animales, alergias o inmunosupresión, esta no es una opción para empezar sin una indicación médica.
 
+Sobre el pionero de este campo, leé [Boris Levinson](/recursos/boris-levinson/).
+
 ## Preguntas frecuentes
 
 ### ¿Las terapias con animales curan?

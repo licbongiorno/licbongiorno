@@ -45,6 +45,8 @@ El duelo no tiene una duración fija, ni etapas que haya que cumplir. Consultá 
 
 Sobre los duelos que el entorno no reconoce, leé [Kenneth Doka](/recursos/kenneth-doka/).
 
+Para practicar, probá el [laboratorio de los animales compañeros](/laboratorio-de-los-animales-companeros/).
+
 ## Preguntas frecuentes
 
 ### ¿Es normal sentir tanto dolor por la muerte de una mascota?

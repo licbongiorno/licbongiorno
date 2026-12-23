@@ -1,0 +1,160 @@
+<!--{
+  "ruta": "/laboratorio-de-la-atencion-restaurada/",
+  "titulo": "Laboratorio de la atención restaurada: Kaplan y Ulrich",
+  "descripcion": "Ejercicios de psicología de la naturaleza: tu fatiga de atención, la fascinación suave, tu ventana y tus dos horas por semana.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Atención restaurada",
+      "/laboratorio-de-la-atencion-restaurada/"
+    ]
+  ],
+  "antetitulo": "Psicología de la naturaleza",
+  "h1": "Laboratorio de <em>la atención restaurada</em>",
+  "bajada": "¿Qué te devuelve la concentración? Estos ejercicios toman a Rachel y Stephen Kaplan, Roger Ulrich y Richard Louv.",
+  "respuesta": "El laboratorio de la atención restaurada propone ejercicios inspirados en Rachel y Stephen Kaplan, Roger Ulrich y Richard Louv: reconocer tu fatiga de atención, practicar la fascinación suave, mirar tu ventana y planear tiempo en la naturaleza. Son herramientas de reflexión y no reemplazan una consulta.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de la atención restaurada",
+  "articulos": [
+    "autores-de-la-psicologia-de-la-naturaleza",
+    "rachel-y-stephen-kaplan",
+    "roger-ulrich",
+    "conexion-con-la-naturaleza"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios se inspiran en la psicología de la naturaleza. Muchos se hacen mejor afuera, pero también sirven desde una ventana o con una planta. No reemplazan una consulta.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Rachel y Stephen Kaplan propusieron que la naturaleza ayuda a recuperar la atención cansada. Roger Ulrich mostró que una ventana con árboles puede influir en la recuperación. Richard Louv advirtió sobre las infancias lejos de lo natural.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-de-la-naturaleza/">los autores de la psicología de la naturaleza</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con los sentidos.</strong> Mirá, escuchá, tocá.</li>
+        <li><strong>A tu ritmo.</strong> Podés saltear lo que no quieras hacer.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#fatiga">Tu fatiga de atención</a>
+      <a href="#fascinacion">La fascinación suave</a>
+      <a href="#ventana">Tu ventana</a>
+      <a href="#horas">Tus dos horas por semana</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="fatiga" aria-labelledby="t-fatiga">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-fatiga">Tu fatiga de atención</h2>
+      <p class="lab-estacion__bajada">Los Kaplan describieron la fatiga de la atención dirigida: concentrarse a la fuerza cansa.</p>
+      <form class="lab-tarjeta" data-lab-form="fatiga" data-lab-form-titulo="Fatiga" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="fa-cuando">Cuándo siento que ya no puedo concentrarme</label><textarea class="lab-texto" id="fa-cuando" rows="1"></textarea></div>
+          <div><label for="fa-senales">Cómo me doy cuenta (irritación, errores, distracción)</label><textarea class="lab-texto" id="fa-senales" rows="1"></textarea></div>
+          <div><label for="fa-hago">Qué hago en ese momento</label><textarea class="lab-texto" id="fa-hago" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/rachel-y-stephen-kaplan/">Rachel y Stephen Kaplan</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="fascinacion" aria-labelledby="t-fascinacion">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-fascinacion">La fascinación suave</h2>
+      <p class="lab-estacion__bajada">Mirá algo natural cinco minutos, sin hacer nada más.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Fascinación suave">
+          <label class="opcion"><input type="radio" name="na-fascinacion" value="agua" checked><span>Agua</span></label>
+          <label class="opcion"><input type="radio" name="na-fascinacion" value="hojas"><span>Hojas</span></label>
+          <label class="opcion"><input type="radio" name="na-fascinacion" value="nubes"><span>Nubes</span></label>
+          <label class="opcion"><input type="radio" name="na-fascinacion" value="fuego"><span>Fuego</span></label>
+          <label class="opcion"><input type="radio" name="na-fascinacion" value="animales"><span>Animales</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="agua"><p>Un río, una fuente, la lluvia.</p></div>
+        <div class="lab-panel" data-lab-panel="hojas"><p>El movimiento de los árboles.</p></div>
+        <div class="lab-panel" data-lab-panel="nubes"><p>El cielo que cambia.</p></div>
+        <div class="lab-panel" data-lab-panel="fuego"><p>Una vela, un fogón.</p></div>
+        <div class="lab-panel" data-lab-panel="animales"><p>Pájaros, insectos.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="fascinacion" data-lab-form-titulo="Fascinación" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="fs-mire">Qué miré</label><textarea class="lab-texto" id="fs-mire" rows="1"></textarea></div>
+          <div><label for="fs-note">Qué noté en mí después</label><textarea class="lab-texto" id="fs-note" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Si no podés salir, una ventana o una planta también sirven.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="ventana" aria-labelledby="t-ventana">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-ventana">Tu ventana</h2>
+      <p class="lab-estacion__bajada">Ulrich mostró que la vista desde una ventana puede importar.</p>
+      <form class="lab-tarjeta" data-lab-form="ventana" data-lab-form-titulo="Ventana" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ve-veo">Qué veo desde donde paso más tiempo</label><textarea class="lab-texto" id="ve-veo" rows="1"></textarea></div>
+          <div><label for="ve-cambiar">Algo que podría cambiar (mover el escritorio, una planta, una foto)</label><textarea class="lab-texto" id="ve-cambiar" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/roger-ulrich/">Roger Ulrich</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="horas" aria-labelledby="t-horas">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-horas">Tus dos horas por semana</h2>
+      <p class="lab-estacion__bajada">Un estudio encontró beneficios a partir de unas dos horas semanales en la naturaleza.</p>
+      <form class="lab-tarjeta" data-lab-form="dos-horas" data-lab-form-titulo="Dos horas" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="dh-ahora">Cuánto tiempo paso hoy en espacios verdes por semana</label><textarea class="lab-texto" id="dh-ahora" rows="1"></textarea></div>
+          <div><label for="dh-donde">Dónde podría ir cerca</label><textarea class="lab-texto" id="dh-donde" rows="1"></textarea></div>
+          <div><label for="dh-cuando">Cuándo, y con quién</label><textarea class="lab-texto" id="dh-cuando" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/conexion-con-la-naturaleza/">la conexión con la naturaleza</a> y <a href="/recursos/richard-louv/">Richard Louv</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="atencion-restaurada-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si la angustia por el clima o por la pérdida de un animal te impide dormir, trabajar o disfrutar durante semanas, consultá. Si estás en riesgo, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre psicología de la naturaleza: el <a href="/laboratorio-de-la-tierra-que-duele/">laboratorio de la tierra que duele</a>, el <a href="/laboratorio-de-los-animales-companeros/">laboratorio de los animales compañeros</a>. También está el <a href="/laboratorio-de-naturaleza-y-psique/">laboratorio de naturaleza y psique</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Kaplan, R. y Kaplan, S. (1989). <em>The Experience of Nature</em>.</li>
+        <li>White, M. P. y colegas (2019). Spending at least 120 minutes a week in nature.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

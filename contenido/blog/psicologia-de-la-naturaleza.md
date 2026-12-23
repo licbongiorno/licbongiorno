@@ -89,6 +89,8 @@ Lecturas: Ulrich, R. S. (1984), «View through a window may influence recovery f
 
 Una de las prácticas de naturaleza más estudiadas nació en Japón: el [shinrin-yoku o baño de bosque](/recursos/shinrin-yoku/).
 
+Sobre los Kaplan, Ulrich y Louv en profundidad, y otros autores, leé [los autores de la psicología de la naturaleza](/recursos/autores-de-la-psicologia-de-la-naturaleza/).
+
 ## Preguntas frecuentes
 
 ### ¿Pasar tiempo en la naturaleza mejora la salud mental?

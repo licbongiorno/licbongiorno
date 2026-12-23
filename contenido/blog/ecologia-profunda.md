@@ -66,6 +66,8 @@ No hace falta ninguna doctrina. Algunas ideas, sin promesas:
 
 La angustia por el estado del mundo puede volverse intensa. Si te quita el sueño, el apetito o las ganas de hacer cosas, consultá con un profesional. Ante riesgo para vos o para otros, llamá al 911 o al Centro de Asistencia al Suicida: 135 (CABA y GBA) o 0800-345-1435 (todo el país).
 
+Sobre Joanna Macy en profundidad, leé [su artículo](/recursos/joanna-macy/).
+
 ## Para seguir
 
 Esta corriente tiene su lugar en la psicología contemporánea de Occidente; sus términos y los de otras escuelas están en el [glosario de la psicología occidental](/glosario-de-la-psicologia-occidental/), y para ver el panorama general podés mirar [dónde nació la psicología](/recursos/donde-nacio-la-psicologia/). Para practicar, el [laboratorio de naturaleza y psique](/laboratorio-de-naturaleza-y-psique/) propone ejercicios concretos.

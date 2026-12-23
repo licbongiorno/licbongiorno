@@ -67,6 +67,8 @@ El [laboratorio de naturaleza y psique](/laboratorio-de-naturaleza-y-psique/) ti
 
 Lecturas: Lorenz, K. (1954), *Man Meets Dog*. Harlow, H. F. (1958), «The Nature of Love», *American Psychologist*, 13(12), 673–685. Bowlby, J. (1969–1980), *Attachment and Loss*, 3 vols. Herzog, H. (2011), «The impact of pets on human health and psychological well-being: fact, fiction, or hypothesis?», *Current Directions in Psychological Science*, 20(4), 236–239. Brooks, H. L. y colaboradoras (2018), «The power of support from companion animals for people living with mental health problems: a systematic review and narrative synthesis of the evidence», *BMC Psychiatry*, 18, 31. Doka, K. J. (ed.) (1989), *Disenfranchised Grief: Recognizing Hidden Sorrow*, Lexington Books.
 
+Sobre quien aprendió a ver el mundo como los animales, leé [Temple Grandin](/recursos/temple-grandin/).
+
 ## Preguntas frecuentes
 
 ### ¿Tener una mascota mejora la salud mental?

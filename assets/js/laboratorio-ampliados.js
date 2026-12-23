@@ -837,6 +837,27 @@
   { t: "Estos ejercicios sirven para acercarse a la propia psique, no para diagnosticarla.", r: "b", e: "Y si una imagen te angustia, el laboratorio sugiere dejarla y volver a la respiración. Este trabajo, en la terapia junguiana, se acompaña con tiempo." },
   ]);
 
+  LAB.quiz("atencion-restaurada-mitos", [
+  {"t": "Los Kaplan propusieron que la naturaleza ayuda a recuperar la atención cansada.", "r": "b", "e": "La teoría de la restauración de la atención."},
+  {"t": "En el estudio de Ulrich, los pacientes con vista a árboles se recuperaron un poco mejor.", "r": "b", "e": "Science, 1984."},
+  {"t": "El déficit de naturaleza es un diagnóstico médico oficial.", "r": "a", "e": "Louv aclaró que es una metáfora."},
+  {"t": "Un estudio encontró beneficios a partir de unas dos horas por semana en la naturaleza.", "r": "b", "e": "White y colegas, 2019."},
+  {"t": "Caminar por un parque reemplaza cualquier tratamiento psicológico.", "r": "a", "e": "Puede complementar, no reemplazar."}
+  ]);
+  LAB.quiz("tierra-duele-mitos", [
+  {"t": "La solastalgia es el malestar de ver cómo se degrada el lugar donde uno vive.", "r": "b", "e": "Acuñada por Glenn Albrecht."},
+  {"t": "La ansiedad climática siempre es un trastorno mental.", "r": "a", "e": "Puede ser una respuesta razonable."},
+  {"t": "Joanna Macy propone honrar el dolor por el mundo en lugar de esconderlo.", "r": "b", "e": "En el trabajo que reconecta."},
+  {"t": "Harold Searles escribió sobre el ambiente no humano en 1960.", "r": "b", "e": "Un antecedente de la ecopsicología."},
+  {"t": "Theodore Roszak acuñó la palabra ecopsicología.", "r": "b", "e": "En La voz de la Tierra, 1992."}
+  ]);
+  LAB.quiz("animales-companeros-mitos", [
+  {"t": "Boris Levinson notó que su perro ayudaba a un chico retraído en la consulta.", "r": "b", "e": "El perro se llamaba Jingles."},
+  {"t": "La evidencia sobre terapias con animales es definitiva y muy sólida.", "r": "a", "e": "Todavía es limitada."},
+  {"t": "Temple Grandin diseñó instalaciones para reducir el estrés del ganado.", "r": "b", "e": "Mirando lo que veían los animales."},
+  {"t": "Todas las personas autistas piensan en imágenes.", "r": "a", "e": "Grandin describe su propia experiencia."},
+  {"t": "El duelo por un animal no puede ser tan intenso como otros duelos.", "r": "a", "e": "Puede doler mucho, aunque a veces no se reconozca."}
+  ]);
   LAB.quiz("dimensiones-culturales-mitos", [
   {"t": "Hofstede propuso sus dimensiones a partir de encuestas a empleados de IBM.", "r": "b", "e": "Entre 1967 y 1973."},
   {"t": "Las dimensiones de un país describen bien a cada persona de ese país.", "r": "a", "e": "Son promedios; dentro de cada país hay mucha variedad."},

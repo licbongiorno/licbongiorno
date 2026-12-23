@@ -78,6 +78,8 @@ Para ponerlo en práctica con más guía, está el [laboratorio de naturaleza y 
 
 Una caminata no reemplaza el tratamiento de una depresión o de una ansiedad intensa. Si el cansancio, la tensión o la tristeza duran semanas y afectan tu vida, consultá. Hay más sobre el tema en [estrés y agotamiento](/estres-y-agotamiento/). Si aparecen pensamientos de hacerte daño, mirá [ayuda urgente](/ayuda-urgente/) o llamá al Centro de Asistencia al Suicida, 135 (CABA y GBA) o 0800-345-1435 (todo el país).
 
+Sobre cuánto tiempo en la naturaleza se asocia con bienestar, leé [la conexión con la naturaleza](/recursos/conexion-con-la-naturaleza/).
+
 ## Preguntas frecuentes
 
 ### ¿Es una terapia japonesa tradicional?

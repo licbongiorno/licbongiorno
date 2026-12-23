@@ -67,6 +67,8 @@ Hacemos mucho de lo que vemos que otros hacen. En un conocido estudio, Wesley Sc
 
 Conviene consultar si la angustia por el clima te quita el sueño o el apetito, si te impide trabajar, estudiar o estar con otros, si sentís desesperanza persistente o si tenés pensamientos de hacerte daño. Un profesional puede ayudarte a ordenar lo que sentís sin quitarle validez a tu preocupación. Si estás en riesgo ahora, mirá [ayuda urgente](/ayuda-urgente/).
 
+Sobre quien midió la ansiedad climática, leé [Susan Clayton](/recursos/susan-clayton/); sobre la solastalgia, [Glenn Albrecht](/recursos/glenn-albrecht-y-la-solastalgia/).
+
 ## Preguntas frecuentes
 
 ### ¿La ecoansiedad es una enfermedad?

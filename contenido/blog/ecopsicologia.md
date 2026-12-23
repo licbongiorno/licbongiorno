@@ -72,6 +72,8 @@ Aquí conviene separar con cuidado lo que es ecopsicología de lo que es investi
 
 Si la tristeza, la angustia o la desesperanza por el estado del mundo te impiden dormir, trabajar o disfrutar, o si aparecen pensamientos de hacerte daño, conviene consultar a un profesional de la salud mental. Podés mencionar tu preocupación ecológica en la consulta: es un contenido legítimo. Para urgencias, mirá [ayuda urgente](/ayuda-urgente/).
 
+Sobre sus autores en profundidad, leé [Theodore Roszak](/recursos/theodore-roszak/), [Harold Searles](/recursos/harold-searles-y-el-ambiente-no-humano/) y [Joanna Macy](/recursos/joanna-macy/).
+
 ## Preguntas frecuentes
 
 ### ¿Quién creó la ecopsicología?

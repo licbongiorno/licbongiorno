@@ -59,6 +59,8 @@ Para que un lugar sea restaurador, plantean cuatro condiciones: estar «lejos» 
 
 La naturaleza, cerca o lejos, puede acompañar, pero no sustituye un tratamiento. Si la tristeza, la ansiedad o el agotamiento llevan semanas y afectan tu vida, conviene consultar. Para ideas de cuidado cotidiano, mirá [estrés crónico y cuerpo](/recursos/estres-cronico-y-cuerpo/). Y si tenés pensamientos de hacerte daño, pedí ayuda ahora: [ayuda urgente](/ayuda-urgente/).
 
+Sobre el estudio de la ventana, leé [Roger Ulrich](/recursos/roger-ulrich/); sobre la restauración de la atención, [Rachel y Stephen Kaplan](/recursos/rachel-y-stephen-kaplan/).
+
 ## Para seguir leyendo
 
 - Wilson, E. O. (1984). *Biophilia*. Harvard University Press.
