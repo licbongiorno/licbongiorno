@@ -1,0 +1,152 @@
+<!--{
+  "ruta": "/laboratorio-del-diseno-y-el-error-humano/",
+  "titulo": "Laboratorio del diseño y el error humano",
+  "descripcion": "Ejercicios de psicología del diseño: los objetos que te confunden, tus deslices y lapsus, el queso suizo de un error y cómo prevenirlo.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Diseño y error humano",
+      "/laboratorio-del-diseno-y-el-error-humano/"
+    ]
+  ],
+  "antetitulo": "La psicología y otras ciencias",
+  "h1": "Laboratorio del <em>diseño y el error humano</em>",
+  "bajada": "Muchos «errores humanos» son errores de diseño. Estos ejercicios toman a Don Norman y James Reason.",
+  "respuesta": "El laboratorio del diseño y el error humano propone ejercicios inspirados en Don Norman y James Reason: identificar objetos mal diseñados, distinguir tus deslices y lapsus, analizar un error con el modelo del queso suizo y diseñar una forma de prevenirlo.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio del diseño y el error humano",
+  "articulos": [
+    "la-psicologia-y-otras-ciencias",
+    "don-norman-y-el-diseno-centrado-en-las-personas",
+    "los-factores-humanos-y-el-error-humano"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios cruzan la psicología con la física, la matemática, el diseño, la historia y la medicina. No hace falta saber de esas disciplinas.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Norman mostró que cuando no sabemos usar un objeto, el problema suele ser el diseño. Reason propuso que los accidentes ocurren cuando se alinean varias fallas.</p>
+        <p>Para el marco general, leé <a href="/recursos/la-psicologia-y-otras-ciencias/">la psicología y otras ciencias</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con curiosidad.</strong> No hay respuestas correctas.</li>
+        <li><strong>A tu ritmo.</strong> Podés volver cuando quieras.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#objeto">Un objeto que te confunde</a>
+      <a href="#tipo">Tus errores</a>
+      <a href="#queso">El queso suizo</a>
+      <a href="#prevenir">Prevenir</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="objeto" aria-labelledby="t-objeto">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-objeto">Un objeto que te confunde</h2>
+      <p class="lab-estacion__bajada">Norman llamó la atención sobre puertas, canillas y controles confusos.</p>
+      <form class="lab-tarjeta" data-lab-form="objeto" data-lab-form-titulo="Un objeto que te confunde" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ob-cual">Un objeto de mi casa o mi trabajo que me confunde y cómo lo rediseñaría</label><textarea class="lab-texto" id="ob-cual" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/don-norman-y-el-diseno-centrado-en-las-personas/">Don Norman</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="tipo" aria-labelledby="t-tipo">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-tipo">Tus errores</h2>
+      <p class="lab-estacion__bajada">Reason distinguió deslices, lapsus y errores de planificación.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="El error que más me pasa">
+          <label class="opcion"><input type="radio" name="cs-err" value="desliz" checked><span>Deslices</span></label>
+          <label class="opcion"><input type="radio" name="cs-err" value="lapsus"><span>Lapsus</span></label>
+          <label class="opcion"><input type="radio" name="cs-err" value="plan"><span>Errores de plan</span></label>
+          <label class="opcion"><input type="radio" name="cs-err" value="ninguno"><span>No sé</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="desliz"><p>Hacer algo distinto de lo que quería.</p></div>
+        <div class="lab-panel" data-lab-panel="lapsus"><p>Olvidar un paso.</p></div>
+        <div class="lab-panel" data-lab-panel="plan"><p>Decidir mal por falta de información.</p></div>
+        <div class="lab-panel" data-lab-panel="ninguno"><p>Nunca lo observé.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="tipo" data-lab-form-titulo="Tus errores" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="ti-ej">Un ejemplo reciente</label><textarea class="lab-texto" id="ti-ej" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/los-factores-humanos-y-el-error-humano/">los factores humanos</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="queso" aria-labelledby="t-queso">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-queso">El queso suizo</h2>
+      <p class="lab-estacion__bajada">Un error suele tener varias causas que se alinean.</p>
+      <form class="lab-tarjeta" data-lab-form="queso" data-lab-form-titulo="El queso suizo" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="qu-capas">Un error que cometí y las «capas» que fallaron: cansancio, apuro, diseño, falta de ayuda</label><textarea class="lab-texto" id="qu-capas" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Buscar causas no es buscar excusas.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="prevenir" aria-labelledby="t-prevenir">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-prevenir">Prevenir</h2>
+      <p class="lab-estacion__bajada">Las listas, los recordatorios y el orden del entorno previenen errores.</p>
+      <form class="lab-tarjeta" data-lab-form="prevenir" data-lab-form-titulo="Prevenir" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="pr-cambio">Un cambio en mi entorno que haría menos probable ese error</label><textarea class="lab-texto" id="pr-cambio" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Mejor cambiar el entorno que confiar solo en la voluntad.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="diseno-error-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Algunos ejercicios invitan a pensar experiencias difíciles de la infancia. Si te movilizan mucho, frená y buscá apoyo. Si estás en riesgo, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre la psicología y otras ciencias: el <a href="/laboratorio-de-la-mente-y-los-numeros/">laboratorio de la mente y los números</a>, el <a href="/laboratorio-de-la-historia-el-lugar-y-el-relato/">laboratorio de la historia, el lugar y el relato</a>. También está el <a href="/experimentos-de-psicologia/en-casa/">los experimentos para hacer en casa</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Norman, D. A. (1988). <em>La psicología de los objetos cotidianos</em>.</li>
+        <li>Reason, J. (1990). <em>Human Error</em>.</li>
+        <li>Reason, J. (2000). Human error: models and management.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

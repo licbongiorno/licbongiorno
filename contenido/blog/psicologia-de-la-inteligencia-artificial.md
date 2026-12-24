@@ -82,6 +82,8 @@ Si sentís tristeza, ansiedad o soledad que no ceden, o una conversación con un
 
 Sobre el primer chatbot y su advertencia, leé [Joseph Weizenbaum y ELIZA](/recursos/joseph-weizenbaum-y-eliza/).
 
+Sobre la historia de la mente como computadora, leé [la ciencia cognitiva](/recursos/la-ciencia-cognitiva/).
+
 ## Preguntas frecuentes
 
 ### ¿Un chatbot puede reemplazar a un psicólogo?

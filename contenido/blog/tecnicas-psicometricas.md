@@ -81,6 +81,8 @@ Aun así, ninguna es perfecta. Un puntaje tiene un **margen de error**, y puede 
 
 En un proceso terapéutico integrativo, con base psicoanalítica y junguiana, los tests no son el centro: son una herramienta puntual para aclarar una pregunta (por ejemplo, si hay un problema atencional o cuánto pesa la ansiedad). La vida de una persona no cabe en un puntaje, pero a veces un puntaje bien ubicado ayuda a dejar de pelearse con uno mismo. Para ver cómo se combinan estas técnicas con las proyectivas, mirá [qué es un psicodiagnóstico](/recursos/que-es-un-psicodiagnostico/) y el [laboratorio del psicodiagnóstico](/laboratorio-del-psicodiagnostico/).
 
+Sobre otros usos de la matemática, leé [la psicología y la matemática](/recursos/la-psicologia-y-la-matematica/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué son las técnicas psicométricas?

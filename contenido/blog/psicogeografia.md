@@ -56,6 +56,8 @@ Desde la psicología, hay evidencia modesta pero consistente de que caminar se a
 
 Caminar puede acompañar, pero no reemplaza la atención profesional. Si la tristeza, la ansiedad o la apatía te sacan las ganas de salir, o si salir se vuelve imposible por miedo, conviene hablar con un psicólogo. Si tenés pensamientos de hacerte daño, pedí ayuda ahora: [ayuda urgente](/ayuda-urgente/).
 
+Sobre las diferencias de personalidad entre regiones, leé [la geografía de la personalidad](/recursos/la-geografia-de-la-personalidad/).
+
 ## Para seguir leyendo
 
 - Debord, G. (1955). «Introduction à une critique de la géographie urbaine». *Les Lèvres nues*, n.º 6.

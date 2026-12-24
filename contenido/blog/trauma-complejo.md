@@ -94,6 +94,8 @@ Si tenés recuerdos que te desbordan, usás sustancias para soportarlos, seguís
 
 Sobre quien propuso el concepto, leé [Judith Herman](/recursos/judith-herman/).
 
+Sobre la infancia y la salud adulta, leé [el estudio ACE](/recursos/el-estudio-ace-experiencias-adversas/).
+
 ## Preguntas frecuentes
 
 ### ¿Cuál es la diferencia entre trauma y trauma complejo?

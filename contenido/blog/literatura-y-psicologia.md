@@ -62,6 +62,8 @@ Para ver cómo se usa la lectura de manera más deliberada en el cuidado de la s
 
 La lectura puede acompañar, pero no reemplaza una consulta cuando algo te supera. Si un libro te moviliza más de lo que podés tolerar, si leer ya no te alcanza para sobrellevar un malestar, o si necesitás hablar con alguien de lo que te pasa, un profesional puede ayudar.
 
+Sobre las historias en la salud, leé [la medicina narrativa](/recursos/la-medicina-narrativa/).
+
 ## Preguntas frecuentes
 
 ### ¿Leer novelas te vuelve más empático?

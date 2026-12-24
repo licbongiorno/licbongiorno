@@ -57,6 +57,8 @@ Son resultados interesantes y de utilidad para generar hipótesis. De ahí a dec
 
 Un espacio mejor pensado puede ayudar, pero no reemplaza el tratamiento. Si la tristeza, la angustia o el insomnio persisten por semanas, afectan tu trabajo o tus vínculos, o sentís que ningún cambio en el entorno alcanza, conviene consultar con un profesional de la salud mental. Si tenés pensamientos de hacerte daño, pedí ayuda ahora: [ayuda urgente](/ayuda-urgente/). Para un campo vecino, mirá [psicología y naturaleza](/recursos/psicologia-de-la-naturaleza/).
 
+Para otros cruces, leé [la psicología y otras ciencias](/recursos/la-psicologia-y-otras-ciencias/).
+
 ## Preguntas frecuentes
 
 ### ¿La neuroarquitectura demuestra que un edificio puede curar?

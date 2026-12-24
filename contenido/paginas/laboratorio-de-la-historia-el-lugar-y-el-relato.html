@@ -1,0 +1,155 @@
+<!--{
+  "ruta": "/laboratorio-de-la-historia-el-lugar-y-el-relato/",
+  "titulo": "Laboratorio de la historia, el lugar y el relato",
+  "descripcion": "Ejercicios que cruzan psicología, historia, geografía y medicina: las emociones de tu familia, tu lugar, tu historia de salud y la infancia.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Historia, lugar y relato",
+      "/laboratorio-de-la-historia-el-lugar-y-el-relato/"
+    ]
+  ],
+  "antetitulo": "La psicología y otras ciencias",
+  "h1": "Laboratorio de la <em>historia, el lugar y el relato</em>",
+  "bajada": "Las emociones tienen historia, los lugares tienen carácter y la salud tiene relato. Estos ejercicios cruzan la psicología con la historia, la geografía y la medicina.",
+  "respuesta": "El laboratorio de la historia, el lugar y el relato propone ejercicios inspirados en la historia de las emociones, la geografía de la personalidad, la medicina narrativa y el estudio ACE: revisar las reglas emocionales de tu familia, pensar cómo te marcó tu lugar, contar tu historia de salud y reconocer qué te protegió en la infancia.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de la historia, el lugar y el relato",
+  "articulos": [
+    "la-psicologia-y-otras-ciencias",
+    "la-historia-de-las-emociones",
+    "la-geografia-de-la-personalidad",
+    "la-medicina-narrativa",
+    "el-estudio-ace-experiencias-adversas"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios cruzan la psicología con la física, la matemática, el diseño, la historia y la medicina. No hace falta saber de esas disciplinas.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Rosenwein habló de comunidades emocionales. Rentfrow estudió la geografía de la personalidad. Charon propuso escuchar la historia del paciente. El estudio ACE mostró cuánto pesa la infancia en la salud.</p>
+        <p>Para el marco general, leé <a href="/recursos/la-psicologia-y-otras-ciencias/">la psicología y otras ciencias</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con curiosidad.</strong> No hay respuestas correctas.</li>
+        <li><strong>A tu ritmo.</strong> Podés volver cuando quieras.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#comunidad">Tu comunidad emocional</a>
+      <a href="#lugar">Tu lugar</a>
+      <a href="#salud">Tu historia de salud</a>
+      <a href="#protegio">Lo que te protegió</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="comunidad" aria-labelledby="t-comunidad">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-comunidad">Tu comunidad emocional</h2>
+      <p class="lab-estacion__bajada">Cada grupo tiene reglas sobre qué emociones mostrar.</p>
+      <form class="lab-tarjeta" data-lab-form="comunidad" data-lab-form-titulo="Tu comunidad emocional" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="co-regla">Una regla emocional de mi familia (por ejemplo: «no se llora»)</label><textarea class="lab-texto" id="co-regla" rows="1"></textarea></div>
+          <div><label for="co-hoy">Si la sigo hoy</label><textarea class="lab-texto" id="co-hoy" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/la-historia-de-las-emociones/">la historia de las emociones</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="lugar" aria-labelledby="t-lugar">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-lugar">Tu lugar</h2>
+      <p class="lab-estacion__bajada">Los lugares también influyen en cómo somos.</p>
+      <form class="lab-tarjeta" data-lab-form="lugar" data-lab-form-titulo="Tu lugar" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="lu-marca">Algo de mi forma de ser que creo que tiene que ver con el lugar donde crecí</label><textarea class="lab-texto" id="lu-marca" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/la-geografia-de-la-personalidad/">la geografía de la personalidad</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="salud" aria-labelledby="t-salud">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-salud">Tu historia de salud</h2>
+      <p class="lab-estacion__bajada">La medicina narrativa propone escuchar la enfermedad como experiencia.</p>
+      <form class="lab-tarjeta" data-lab-form="salud" data-lab-form-titulo="Tu historia de salud" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="sa-rel">Una vez que estuve enfermo: qué viví, más allá del diagnóstico, y si alguien me escuchó</label><textarea class="lab-texto" id="sa-rel" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/la-medicina-narrativa/">la medicina narrativa</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="protegio" aria-labelledby="t-protegio">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-protegio">Lo que te protegió</h2>
+      <p class="lab-estacion__bajada">El estudio ACE muestra los riesgos, pero los vínculos protegen.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Lo que más me protegió de chico">
+          <label class="opcion"><input type="radio" name="cs-prot" value="adulto" checked><span>Un adulto</span></label>
+          <label class="opcion"><input type="radio" name="cs-prot" value="amigos"><span>Amigos</span></label>
+          <label class="opcion"><input type="radio" name="cs-prot" value="escuela"><span>La escuela</span></label>
+          <label class="opcion"><input type="radio" name="cs-prot" value="otro"><span>Otra cosa</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="adulto"><p>Alguien que me cuidó.</p></div>
+        <div class="lab-panel" data-lab-panel="amigos"><p>Compañía de pares.</p></div>
+        <div class="lab-panel" data-lab-panel="escuela"><p>Un lugar seguro.</p></div>
+        <div class="lab-panel" data-lab-panel="otro"><p>Algo que me sostuvo.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="protegio" data-lab-form-titulo="Lo que te protegió" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="pr-gracias">A quién le agradezco eso</label><textarea class="lab-texto" id="pr-gracias" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/el-estudio-ace-experiencias-adversas/">el estudio ACE</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="historia-lugar-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Algunos ejercicios invitan a pensar experiencias difíciles de la infancia. Si te movilizan mucho, frená y buscá apoyo. Si estás en riesgo, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre la psicología y otras ciencias: el <a href="/laboratorio-de-la-mente-y-los-numeros/">laboratorio de la mente y los números</a>, el <a href="/laboratorio-del-diseno-y-el-error-humano/">laboratorio del diseño y el error humano</a>. También está el <a href="/experimentos-de-psicologia/en-casa/">los experimentos para hacer en casa</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Rosenwein, B. H. (2006). <em>Emotional Communities in the Early Middle Ages</em>.</li>
+        <li>Charon, R. (2006). <em>Narrative Medicine</em>.</li>
+        <li>Felitti, V. J. et al. (1998). Relationship of childhood abuse and household dysfunction to many of the leading causes of death in adults.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

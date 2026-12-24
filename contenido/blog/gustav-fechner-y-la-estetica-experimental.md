@@ -35,6 +35,8 @@ Una encuesta que pregunta qué logo te gusta más. Fechner fue pionero de ese ti
 - **El rectángulo áureo no se confirmó** con claridad en estudios posteriores.
 - Más en [la neuroestética](/recursos/neuroestetica/).
 
+Sobre la medida de la sensación, leé [la psicofísica](/recursos/la-psicofisica/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la estética desde abajo?

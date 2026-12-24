@@ -1054,6 +1054,27 @@
   {"t": "Para Nussbaum, las emociones son impulsos ciegos sin pensamiento.", "r": "a", "e": "Las consideraba juicios de valor."},
   {"t": "Foucault trabajó en un hospital psiquiátrico.", "r": "b", "e": "Antes de escribir sobre la locura."}
   ]);
+  LAB.quiz("mente-numeros-mitos", [
+  {"t": "Weber encontró que notamos los cambios en proporción a lo que ya había.", "r": "b", "e": "Es la ley de Weber."},
+  {"t": "Fechner era físico.", "r": "b", "e": "Y fundó la psicofísica en 1860."},
+  {"t": "La detección de señales separa la sensibilidad del criterio para decir que sí.", "r": "b", "e": "Se desarrolló con los radares."},
+  {"t": "La ciencia cognitiva nació en el siglo XXI con la inteligencia artificial.", "r": "a", "e": "Nació en los años cincuenta."},
+  {"t": "Las redes neuronales artificiales se inspiraron en un modelo de la neurona de 1943.", "r": "b", "e": "El de McCulloch y Pitts."}
+  ]);
+  LAB.quiz("diseno-error-mitos", [
+  {"t": "Si no sabés usar una puerta, siempre es tu culpa.", "r": "a", "e": "Norman mostró que suele ser un problema de diseño."},
+  {"t": "El modelo del queso suizo explica los accidentes por varias fallas alineadas.", "r": "b", "e": "Lo propuso James Reason."},
+  {"t": "Castigar a quien se equivoca es la mejor forma de prevenir errores.", "r": "a", "e": "Lleva a ocultarlos; la cultura justa busca aprender."},
+  {"t": "Las listas de verificación ayudan a prevenir errores en cirugía y aviación.", "r": "b", "e": "Se usan en ambos campos."},
+  {"t": "Un lapsus es olvidar un paso de algo que queríamos hacer.", "r": "b", "e": "Según la clasificación de Reason."}
+  ]);
+  LAB.quiz("historia-lugar-mitos", [
+  {"t": "En el siglo XVII, la nostalgia se consideraba una enfermedad.", "r": "b", "e": "La describió Johannes Hofer en 1688."},
+  {"t": "Las emociones se viven igual en todas las épocas y culturas.", "r": "a", "e": "Su forma de vivirse cambia con la historia."},
+  {"t": "Las diferencias regionales de personalidad permiten juzgar a cada persona por su origen.", "r": "a", "e": "Son promedios, con mucha variedad."},
+  {"t": "El estudio ACE encuestó a más de 17.000 adultos.", "r": "b", "e": "Entre 1995 y 1997."},
+  {"t": "Un puntaje ACE alto determina el destino de una persona.", "r": "a", "e": "Indica riesgo, no destino."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

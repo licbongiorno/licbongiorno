@@ -1,0 +1,153 @@
+<!--{
+  "ruta": "/laboratorio-de-la-mente-y-los-numeros/",
+  "titulo": "Laboratorio de la mente y los números",
+  "descripcion": "Ejercicios que cruzan psicología, física y matemática: la diferencia que notás, decidir con dudas, lo que esperás ver y la mente como computadora.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Mente y números",
+      "/laboratorio-de-la-mente-y-los-numeros/"
+    ]
+  ],
+  "antetitulo": "La psicología y otras ciencias",
+  "h1": "Laboratorio de la <em>mente y los números</em>",
+  "bajada": "La psicofísica, la detección de señales, el cerebro bayesiano y la ciencia cognitiva, en ejercicios cotidianos.",
+  "respuesta": "El laboratorio de la mente y los números propone ejercicios inspirados en la psicofísica de Weber y Fechner, la teoría de detección de señales, el enfoque bayesiano y la ciencia cognitiva: notar cuánto tiene que cambiar algo para percibirlo, pensar tus falsas alarmas, ver cómo tus expectativas cambian lo que percibís y discutir si la mente es una computadora.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de la mente y los números",
+  "articulos": [
+    "la-psicologia-y-otras-ciencias",
+    "la-psicofisica",
+    "la-psicologia-y-la-matematica",
+    "la-ciencia-cognitiva"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios cruzan la psicología con la física, la matemática, el diseño, la historia y la medicina. No hace falta saber de esas disciplinas.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Weber y Fechner midieron lo que sentimos. La detección de señales separa ver de decidir. El enfoque bayesiano propone que el cerebro combina expectativas y datos. La ciencia cognitiva pensó la mente como procesamiento de información.</p>
+        <p>Para el marco general, leé <a href="/recursos/la-psicologia-y-otras-ciencias/">la psicología y otras ciencias</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con curiosidad.</strong> No hay respuestas correctas.</li>
+        <li><strong>A tu ritmo.</strong> Podés volver cuando quieras.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#weber">La diferencia que notás</a>
+      <a href="#senal">Tus falsas alarmas</a>
+      <a href="#bayes">Lo que esperás ver</a>
+      <a href="#computadora">¿La mente es una computadora?</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="weber" aria-labelledby="t-weber">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-weber">La diferencia que notás</h2>
+      <p class="lab-estacion__bajada">Weber mostró que notamos los cambios en proporción a lo que ya había.</p>
+      <form class="lab-tarjeta" data-lab-form="weber" data-lab-form-titulo="La diferencia que notás" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="we-ej">Un ejemplo cotidiano: un aumento de precio, de ruido o de peso que noté o no noté según el total</label><textarea class="lab-texto" id="we-ej" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/la-psicofisica/">la psicofísica</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="senal" aria-labelledby="t-senal">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-senal">Tus falsas alarmas</h2>
+      <p class="lab-estacion__bajada">La detección de señales distingue entre detectar bien y el criterio para decir que sí.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Ante una posible amenaza, suelo">
+          <label class="opcion"><input type="radio" name="cs-crit" value="alarma" checked><span>Ver peligro de más</span></label>
+          <label class="opcion"><input type="radio" name="cs-crit" value="pierdo"><span>Ver peligro de menos</span></label>
+          <label class="opcion"><input type="radio" name="cs-crit" value="equil"><span>Estar equilibrado</span></label>
+          <label class="opcion"><input type="radio" name="cs-crit" value="nose"><span>No lo sé</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="alarma"><p>Muchas falsas alarmas.</p></div>
+        <div class="lab-panel" data-lab-panel="pierdo"><p>Se me pasan cosas.</p></div>
+        <div class="lab-panel" data-lab-panel="equil"><p>Según la situación.</p></div>
+        <div class="lab-panel" data-lab-panel="nose"><p>Nunca lo pensé.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="senal" data-lab-form-titulo="Tus falsas alarmas" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="se-ej">Un ejemplo reciente</label><textarea class="lab-texto" id="se-ej" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/la-psicologia-y-la-matematica/">la psicología y la matemática</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="bayes" aria-labelledby="t-bayes">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-bayes">Lo que esperás ver</h2>
+      <p class="lab-estacion__bajada">El cerebro mezcla lo que espera con lo que percibe.</p>
+      <form class="lab-tarjeta" data-lab-form="bayes" data-lab-form-titulo="Lo que esperás ver" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ba-ej">Una vez que vi u oí algo que esperaba, y no era así</label><textarea class="lab-texto" id="ba-ej" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Es la idea del cerebro predictivo.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="computadora" aria-labelledby="t-computadora">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-computadora">¿La mente es una computadora?</h2>
+      <p class="lab-estacion__bajada">La ciencia cognitiva usó esa metáfora durante décadas.</p>
+      <form class="lab-tarjeta" data-lab-form="computadora" data-lab-form-titulo="¿La mente es una computadora?" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="co-pare">En qué se parece y en qué no mi mente a una computadora</label><textarea class="lab-texto" id="co-pare" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/la-ciencia-cognitiva/">la ciencia cognitiva</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="mente-numeros-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Algunos ejercicios invitan a pensar experiencias difíciles de la infancia. Si te movilizan mucho, frená y buscá apoyo. Si estás en riesgo, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre la psicología y otras ciencias: el <a href="/laboratorio-del-diseno-y-el-error-humano/">laboratorio del diseño y el error humano</a>, el <a href="/laboratorio-de-la-historia-el-lugar-y-el-relato/">laboratorio de la historia, el lugar y el relato</a>. También está el <a href="/experimentos-de-psicologia/en-casa/">los experimentos para hacer en casa</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Fechner, G. T. (1860). <em>Elemente der Psychophysik</em>.</li>
+        <li>Green, D. M. y Swets, J. A. (1966). <em>Signal Detection Theory and Psychophysics</em>.</li>
+        <li>Gardner, H. (1985). <em>La nueva ciencia de la mente</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}
