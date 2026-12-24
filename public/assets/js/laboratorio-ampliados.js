@@ -900,6 +900,27 @@
   {"t": "Evitar mirar las deudas ayuda a sentirse mejor a largo plazo.", "r": "a", "e": "Alivia un momento, pero aumenta el problema."},
   {"t": "La escasez ocupa la mente y deja menos espacio para planificar.", "r": "b", "e": "Lo propusieron Mullainathan y Shafir."}
   ]);
+  LAB.quiz("imagen-corporal-mitos", [
+  {"t": "La imagen corporal depende solo de cómo es el cuerpo.", "r": "a", "e": "Incluye lo que pensamos, sentimos y hacemos."},
+  {"t": "Una imagen corporal positiva significa creer que el cuerpo es perfecto.", "r": "a", "e": "Significa apreciarlo y respetarlo como es."},
+  {"t": "Escribir sobre lo que el cuerpo hace puede mejorar la imagen corporal.", "r": "b", "e": "Lo mostró el programa de Jessica Alleva."},
+  {"t": "Una cirugía estética suele resolver el trastorno dismórfico corporal.", "r": "a", "e": "En general la preocupación sigue o se traslada."},
+  {"t": "La dismorfia muscular afecta sobre todo a varones.", "r": "b", "e": "Pope y colegas la describieron en 1997."}
+  ]);
+  LAB.quiz("mirada-otros-mitos", [
+  {"t": "Señalar el peso de alguien lo motiva a cuidarse.", "r": "a", "e": "El estigma se asocia con más estrés y atracones."},
+  {"t": "Tendemos a atribuir cualidades positivas a las personas atractivas.", "r": "b", "e": "Es el efecto halo de la belleza."},
+  {"t": "Tras la llegada de la televisión a Fiyi aumentaron las conductas alimentarias de riesgo.", "r": "b", "e": "Lo estudió Anne Becker."},
+  {"t": "La autoobjetivación es mirarse desde afuera, como un objeto evaluado.", "r": "b", "e": "Fredrickson y Roberts, 1997."},
+  {"t": "Los medios causan por sí solos los trastornos alimentarios.", "r": "a", "e": "Son un factor de riesgo entre muchos."}
+  ]);
+  LAB.quiz("cuerpo-pantallas-mitos", [
+  {"t": "Compararse en redes puede empeorar el ánimo por la apariencia.", "r": "b", "e": "Lo mostraron Fardouly y colegas."},
+  {"t": "Editar las propias fotos no tiene relación con la imagen corporal.", "r": "a", "e": "Se asocia con más insatisfacción."},
+  {"t": "La «dismorfia de Snapchat» es un diagnóstico oficial.", "r": "a", "e": "Es un término descriptivo, no un diagnóstico."},
+  {"t": "Elegir qué cuentas seguir puede influir en cómo te sentís.", "r": "b", "e": "Ver cuerpos diversos puede ayudar."},
+  {"t": "Todas las imágenes que vemos en redes muestran cuerpos reales sin editar.", "r": "a", "e": "Muchas se eligen, iluminan y editan."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

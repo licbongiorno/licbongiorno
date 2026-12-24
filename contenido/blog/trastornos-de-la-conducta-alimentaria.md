@@ -62,6 +62,8 @@ Si hay pensamientos de hacerse daño o riesgo para la vida, no esperes: mirá [a
 
 Sobre el tratamiento cognitivo-conductual, leé [Christopher Fairburn](/recursos/christopher-fairburn/).
 
+Sobre cómo vemos nuestro cuerpo, leé [los autores de la psicología de la imagen corporal](/recursos/autores-de-la-psicologia-de-la-imagen-corporal/).
+
 ## Para seguir
 
 - [Autoexigencia y perfeccionismo](/recursos/autoexigencia-y-perfeccionismo/)

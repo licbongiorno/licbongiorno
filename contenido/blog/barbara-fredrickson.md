@@ -36,6 +36,8 @@ En 2005, con Marcial Losada, publicó que las personas florecen cuando tienen al
 
 Un equipo de trabajo está trabado buscando una solución. Alguien cuenta algo gracioso y todos se ríen. Al rato aparecen ideas nuevas. No es casualidad: la risa amplió el foco.
 
+Sobre su teoría de la objetivación, leé [Fredrickson y Roberts y la teoría de la objetivación](/recursos/fredrickson-y-roberts-la-teoria-de-la-objetivacion/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la teoría de ampliación y construcción?

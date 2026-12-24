@@ -1,0 +1,156 @@
+<!--{
+  "ruta": "/laboratorio-de-tu-imagen-corporal/",
+  "titulo": "Laboratorio de tu imagen corporal: Cash y Tylka",
+  "descripcion": "Ejercicios de imagen corporal: tu historia con tu cuerpo, lo que evitás, cuánto te revisás y tres cosas que tu cuerpo hizo hoy por vos.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Tu imagen corporal",
+      "/laboratorio-de-tu-imagen-corporal/"
+    ]
+  ],
+  "antetitulo": "Psicología de la imagen corporal",
+  "h1": "Laboratorio de <em>tu imagen corporal</em>",
+  "bajada": "¿Cómo te llevás con tu cuerpo? Estos ejercicios toman a Thomas Cash, Tracy Tylka y Jessica Alleva.",
+  "respuesta": "El laboratorio de tu imagen corporal propone ejercicios inspirados en Thomas Cash, Tracy Tylka y Jessica Alleva: recordar tu historia con tu cuerpo, reconocer lo que evitás y lo que revisás, y valorar lo que tu cuerpo hace.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de tu imagen corporal",
+  "articulos": [
+    "autores-de-la-psicologia-de-la-imagen-corporal",
+    "thomas-cash-y-la-imagen-corporal",
+    "tracy-tylka-y-la-imagen-corporal-positiva",
+    "la-funcionalidad-del-cuerpo",
+    "el-dismorfismo-corporal"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios te invitan a mirar la relación con tu cuerpo. No buscan que lo ames a la fuerza, sino que lo mires con un poco más de amabilidad.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Thomas Cash mostró que la imagen corporal incluye lo que pensamos, sentimos y hacemos. Tracy Tylka estudió cómo es una relación sana con el cuerpo. Jessica Alleva, cómo ayuda valorar lo que el cuerpo hace.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-de-la-imagen-corporal/">los autores de la psicología de la imagen corporal</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con amabilidad.</strong> Hablale a tu cuerpo como a un amigo.</li>
+        <li><strong>A tu ritmo.</strong> Podés saltear lo que te incomode.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#historia">Tu historia con tu cuerpo</a>
+      <a href="#evitar">Lo que evitás</a>
+      <a href="#revisar">Cuánto te revisás</a>
+      <a href="#hace">Lo que tu cuerpo hizo hoy</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="historia" aria-labelledby="t-historia">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-historia">Tu historia con tu cuerpo</h2>
+      <p class="lab-estacion__bajada">La imagen corporal se forma a lo largo de la vida.</p>
+      <form class="lab-tarjeta" data-lab-form="historia" data-lab-form-titulo="Tu historia con tu cuerpo" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="hi-frase">Un comentario sobre mi cuerpo que me quedó grabado</label><textarea class="lab-texto" id="hi-frase" rows="1"></textarea></div>
+          <div><label for="hi-hoy">Si hoy lo diría igual o le respondería algo</label><textarea class="lab-texto" id="hi-hoy" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/thomas-cash-y-la-imagen-corporal/">Thomas Cash</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="evitar" aria-labelledby="t-evitar">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-evitar">Lo que evitás</h2>
+      <p class="lab-estacion__bajada">Cash propuso notar las situaciones que evitamos por el cuerpo.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Lo que más evito">
+          <label class="opcion"><input type="radio" name="ic-evito" value="fotos" checked><span>Fotos</span></label>
+          <label class="opcion"><input type="radio" name="ic-evito" value="playa"><span>La playa o la pileta</span></label>
+          <label class="opcion"><input type="radio" name="ic-evito" value="espejo"><span>Espejos</span></label>
+          <label class="opcion"><input type="radio" name="ic-evito" value="ropa"><span>Cierta ropa</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="fotos"><p>Salir en fotos.</p></div>
+        <div class="lab-panel" data-lab-panel="playa"><p>Mostrar el cuerpo.</p></div>
+        <div class="lab-panel" data-lab-panel="espejo"><p>Mirarme.</p></div>
+        <div class="lab-panel" data-lab-panel="ropa"><p>Que me deja ver.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="evitar" data-lab-form-titulo="Lo que evitás" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="ev-paso">Un paso chico para animarme un poco</label><textarea class="lab-texto" id="ev-paso" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">De a una situación por vez.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="revisar" aria-labelledby="t-revisar">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-revisar">Cuánto te revisás</h2>
+      <p class="lab-estacion__bajada">La vigilancia corporal alimenta la preocupación.</p>
+      <form class="lab-tarjeta" data-lab-form="revisar" data-lab-form-titulo="Cuánto te revisás" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="re-veces">Cuántas veces por día me miro o me reviso</label><textarea class="lab-texto" id="re-veces" rows="1"></textarea></div>
+          <div><label for="re-siento">Qué siento después</label><textarea class="lab-texto" id="re-siento" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/el-dismorfismo-corporal/">el dismorfismo corporal</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="hace" aria-labelledby="t-hace">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-hace">Lo que tu cuerpo hizo hoy</h2>
+      <p class="lab-estacion__bajada">Alleva mostró que escribir sobre la funcionalidad mejora la imagen corporal.</p>
+      <form class="lab-tarjeta" data-lab-form="hace" data-lab-form-titulo="Lo que tu cuerpo hizo hoy" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ha-tres">Tres cosas que mi cuerpo hizo hoy por mí</label><textarea class="lab-texto" id="ha-tres" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/la-funcionalidad-del-cuerpo/">la funcionalidad del cuerpo</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="imagen-corporal-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si la preocupación por tu cuerpo te lleva a dejar de comer, a vomitar, a lastimarte o a pensar en no seguir viviendo, pedí ayuda ya. Mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre psicología de la imagen corporal: el <a href="/laboratorio-del-cuerpo-y-la-mirada-de-los-otros/">laboratorio del cuerpo y la mirada de los otros</a>, el <a href="/laboratorio-del-cuerpo-en-las-pantallas/">laboratorio del cuerpo en las pantallas</a>. También está el <a href="/laboratorio-del-cuerpo-vivido/">laboratorio del cuerpo vivido</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Cash, T. F. (2008). <em>The Body Image Workbook</em>.</li>
+        <li>Tylka, T. L. y Wood-Barcalow, N. L. (2015). What is and what is not positive body image?</li>
+        <li>Alleva, J. M. et al. (2015). Expand Your Horizon.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

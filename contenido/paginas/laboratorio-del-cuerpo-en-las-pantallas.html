@@ -1,0 +1,155 @@
+<!--{
+  "ruta": "/laboratorio-del-cuerpo-en-las-pantallas/",
+  "titulo": "Laboratorio del cuerpo en las pantallas: selfies y filtros",
+  "descripcion": "Ejercicios de imagen corporal: cómo te sentís después de las redes, tus selfies y filtros, ordenar lo que seguís y una foto sin retoques.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "El cuerpo en las pantallas",
+      "/laboratorio-del-cuerpo-en-las-pantallas/"
+    ]
+  ],
+  "antetitulo": "Psicología de la imagen corporal",
+  "h1": "Laboratorio del <em>cuerpo en las pantallas</em>",
+  "bajada": "Las redes nos llenan de cuerpos editados. Estos ejercicios ayudan a usar las pantallas sin que te dejen peor.",
+  "respuesta": "El laboratorio del cuerpo en las pantallas propone ejercicios sobre las selfies, los filtros y la comparación en redes: notar cómo te sentís después de mirar, revisar cuánto editás tus fotos, ordenar lo que seguís y probar una foto sin retoques.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio del cuerpo en las pantallas",
+  "articulos": [
+    "autores-de-la-psicologia-de-la-imagen-corporal",
+    "las-selfies-y-los-filtros",
+    "el-ideal-de-delgadez-y-los-medios",
+    "tracy-tylka-y-la-imagen-corporal-positiva"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios te invitan a mirar la relación con tu cuerpo. No buscan que lo ames a la fuerza, sino que lo mires con un poco más de amabilidad.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Jasmine Fardouly mostró que compararse en redes empeora el ánimo por la apariencia. Editar las propias fotos también. Elegir qué mirar ayuda.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-de-la-imagen-corporal/">los autores de la psicología de la imagen corporal</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con amabilidad.</strong> Hablale a tu cuerpo como a un amigo.</li>
+        <li><strong>A tu ritmo.</strong> Podés saltear lo que te incomode.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#despues">Después de las redes</a>
+      <a href="#filtros">Tus filtros</a>
+      <a href="#ordenar">Ordenar lo que seguís</a>
+      <a href="#sinretoque">Una foto sin retoques</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="despues" aria-labelledby="t-despues">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-despues">Después de las redes</h2>
+      <p class="lab-estacion__bajada">Fardouly mostró que la comparación en redes empeora el ánimo por el cuerpo.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Después de mirar redes, en general me siento">
+          <label class="opcion"><input type="radio" name="ic-despues" value="mejor" checked><span>Mejor</span></label>
+          <label class="opcion"><input type="radio" name="ic-despues" value="igual"><span>Igual</span></label>
+          <label class="opcion"><input type="radio" name="ic-despues" value="peor"><span>Peor</span></label>
+          <label class="opcion"><input type="radio" name="ic-despues" value="depende"><span>Depende</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="mejor"><p>Me inspira.</p></div>
+        <div class="lab-panel" data-lab-panel="igual"><p>No me afecta.</p></div>
+        <div class="lab-panel" data-lab-panel="peor"><p>Me comparo.</p></div>
+        <div class="lab-panel" data-lab-panel="depende"><p>Según qué miro.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="despues" data-lab-form-titulo="Después de las redes" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="de-cuentas">Qué cuentas me dejan peor</label><textarea class="lab-texto" id="de-cuentas" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/las-selfies-y-los-filtros/">las selfies y los filtros</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="filtros" aria-labelledby="t-filtros">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-filtros">Tus filtros</h2>
+      <p class="lab-estacion__bajada">Editar las propias fotos se asocia con más insatisfacción.</p>
+      <form class="lab-tarjeta" data-lab-form="filtros" data-lab-form-titulo="Tus filtros" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="fi-cuanto">Cuántas fotos me saco antes de elegir una, y cuánto la edito</label><textarea class="lab-texto" id="fi-cuanto" rows="1"></textarea></div>
+          <div><label for="fi-espejo">Qué siento cuando me miro al espejo después</label><textarea class="lab-texto" id="fi-espejo" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Los filtros cambian lo que vemos como normal.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="ordenar" aria-labelledby="t-ordenar">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-ordenar">Ordenar lo que seguís</h2>
+      <p class="lab-estacion__bajada">Dejar de seguir lo que daña y sumar cuerpos diversos puede ayudar.</p>
+      <form class="lab-tarjeta" data-lab-form="ordenar" data-lab-form-titulo="Ordenar lo que seguís" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="or-dejar">Tres cuentas que podría dejar de seguir</label><textarea class="lab-texto" id="or-dejar" rows="1"></textarea></div>
+          <div><label for="or-sumar">Qué tipo de cuentas me gustaría sumar</label><textarea class="lab-texto" id="or-sumar" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/pantallas-y-redes-sociales/">pantallas y redes sociales</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="sinretoque" aria-labelledby="t-sinretoque">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-sinretoque">Una foto sin retoques</h2>
+      <p class="lab-estacion__bajada">Mirarse sin filtros, de vez en cuando, ayuda a acostumbrar la mirada.</p>
+      <form class="lab-tarjeta" data-lab-form="sinretoque" data-lab-form-titulo="Una foto sin retoques" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="si-foto">Cómo me sentí al sacarme o mirar una foto sin editar</label><textarea class="lab-texto" id="si-foto" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/tracy-tylka-y-la-imagen-corporal-positiva/">Tracy Tylka</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="cuerpo-pantallas-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si la preocupación por tu cuerpo te lleva a dejar de comer, a vomitar, a lastimarte o a pensar en no seguir viviendo, pedí ayuda ya. Mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre psicología de la imagen corporal: el <a href="/laboratorio-de-tu-imagen-corporal/">laboratorio de tu imagen corporal</a>, el <a href="/laboratorio-del-cuerpo-y-la-mirada-de-los-otros/">laboratorio del cuerpo y la mirada de los otros</a>. También está el <a href="/laboratorio-del-cuerpo-vivido/">laboratorio del cuerpo vivido</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Fardouly, J. et al. (2015). Social comparisons on social media.</li>
+        <li>Rajanala, S. et al. (2018). Selfies: living in the era of filtered photographs.</li>
+        <li>Tylka, T. L. y Wood-Barcalow, N. L. (2015). The Body Appreciation Scale-2.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

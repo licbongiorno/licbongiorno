@@ -57,6 +57,8 @@ En resumen, hay un nivel de evidencia **prometedor** para el bienestar y el come
 
 Conviene consultar si sentís que perdés el control al comer, si hay atracones frecuentes, si usás conductas para compensar, si evitás comer o si la culpa después de comer te condiciona el día. Un equipo con psicólogo y nutricionista, con formación en alimentación, puede ayudarte a ver qué enfoque tiene sentido en tu caso. Estas prácticas acompañan, pero no reemplazan la atención médica ni psicológica.
 
+Sobre la imagen corporal positiva, leé [Tracy Tylka](/recursos/tracy-tylka-y-la-imagen-corporal-positiva/).
+
 ## Para seguir
 
 Para entender mejor las señales del cuerpo, podés leer sobre [interocepción](/recursos/interocepcion/); para el marco general, [psiconutrición](/recursos/psiconutricion/).

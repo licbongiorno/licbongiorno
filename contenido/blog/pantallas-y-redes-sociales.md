@@ -56,6 +56,8 @@ Si el uso de pantallas viene acompañado de tristeza persistente, aislamiento, p
 
 Para el debate entre investigadores, leé [Orben y Przybylski](/recursos/orben-y-przybylski-el-tiempo-de-pantalla/) y [Jean Twenge](/recursos/jean-twenge-y-la-generacion-del-celular/).
 
+Sobre el cuerpo en las redes, leé [las selfies y los filtros](/recursos/las-selfies-y-los-filtros/).
+
 ## Para seguir
 
 - [Laboratorio de pantallas](/laboratorio-de-pantallas/)
