@@ -1,0 +1,169 @@
+<!--{
+  "ruta": "/laboratorio-de-vivir-con-una-enfermedad-cronica/",
+  "titulo": "Laboratorio de vivir con una enfermedad crónica",
+  "descripcion": "Ejercicios para vivir con una enfermedad crónica: tu malestar del 0 al 10, quién sos hoy, el relato que contás y un plan de acción para la semana.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Vivir con una enfermedad crónica",
+      "/laboratorio-de-vivir-con-una-enfermedad-cronica/"
+    ]
+  ],
+  "antetitulo": "Enfermedad crónica y cuidado",
+  "h1": "Laboratorio de <em>vivir con una enfermedad crónica</em>",
+  "bajada": "Una enfermedad crónica se aprende a vivir. Estos ejercicios toman a Jimmie Holland, Kathy Charmaz, Arthur Frank y Kate Lorig.",
+  "respuesta": "El laboratorio de vivir con una enfermedad crónica propone ejercicios inspirados en Jimmie Holland, Kathy Charmaz, Arthur Frank y Kate Lorig: medir tu malestar, pensar quién sos hoy con la enfermedad, reconocer el relato que contás y armar un plan de acción para la semana.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de vivir con una enfermedad crónica",
+  "articulos": [
+    "autores-de-la-psicologia-de-la-enfermedad-cronica",
+    "jimmie-holland-y-la-psicooncologia",
+    "kathy-charmaz-y-la-perdida-del-yo",
+    "arthur-frank-y-el-narrador-herido",
+    "kate-lorig-y-el-autocuidado-de-la-enfermedad-cronica",
+    "la-diabetes-y-el-malestar-emocional"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios acompañan, no reemplazan la atención médica ni psicológica.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Holland propuso medir el malestar emocional. Charmaz estudió la pérdida y reconstrucción del yo. Frank, los relatos de la enfermedad. Lorig, el autocuidado con planes de acción.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-de-la-enfermedad-cronica/">los autores de la psicología de la enfermedad crónica</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin juicio.</strong> No hay respuestas correctas.</li>
+        <li><strong>A tu ritmo.</strong> Podés volver cuando quieras.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#termometro">Tu malestar del 0 al 10</a>
+      <a href="#yo">Quién sos hoy</a>
+      <a href="#relato">Tu relato</a>
+      <a href="#plan">Tu plan de la semana</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="termometro" aria-labelledby="t-termometro">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-termometro">Tu malestar del 0 al 10</h2>
+      <p class="lab-estacion__bajada">Holland difundió el termómetro del malestar emocional.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Mi malestar emocional esta semana">
+          <label class="opcion"><input type="radio" name="ec-ter" value="bajo" checked><span>0 a 3</span></label>
+          <label class="opcion"><input type="radio" name="ec-ter" value="medio"><span>4 a 6</span></label>
+          <label class="opcion"><input type="radio" name="ec-ter" value="alto"><span>7 a 10</span></label>
+          <label class="opcion"><input type="radio" name="ec-ter" value="nose"><span>No sé</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="bajo"><p>Bajo.</p></div>
+        <div class="lab-panel" data-lab-panel="medio"><p>Moderado.</p></div>
+        <div class="lab-panel" data-lab-panel="alto"><p>Alto: vale consultar.</p></div>
+        <div class="lab-panel" data-lab-panel="nose"><p>Me cuesta medirlo.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="termometro" data-lab-form-titulo="Tu malestar del 0 al 10" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="te-que">Qué es lo que más me pesa</label><textarea class="lab-texto" id="te-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/jimmie-holland-y-la-psicooncologia/">Jimmie Holland</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="yo" aria-labelledby="t-yo">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-yo">Quién sos hoy</h2>
+      <p class="lab-estacion__bajada">Charmaz describió la pérdida y la reconstrucción del yo.</p>
+      <form class="lab-tarjeta" data-lab-form="yo" data-lab-form-titulo="Quién sos hoy" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="yo-perdi">Algo de quien era que siento que perdí</label><textarea class="lab-texto" id="yo-perdi" rows="1"></textarea></div>
+          <div><label for="yo-nuevo">Algo nuevo que descubrí de mí con la enfermedad</label><textarea class="lab-texto" id="yo-nuevo" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/kathy-charmaz-y-la-perdida-del-yo/">Kathy Charmaz</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="relato" aria-labelledby="t-relato">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-relato">Tu relato</h2>
+      <p class="lab-estacion__bajada">Frank distinguió los relatos de restitución, caos y búsqueda.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Hoy mi relato se parece más a">
+          <label class="opcion"><input type="radio" name="ec-rel" value="rest" checked><span>Restitución</span></label>
+          <label class="opcion"><input type="radio" name="ec-rel" value="caos"><span>Caos</span></label>
+          <label class="opcion"><input type="radio" name="ec-rel" value="busq"><span>Búsqueda</span></label>
+          <label class="opcion"><input type="radio" name="ec-rel" value="mezcla"><span>Una mezcla</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="rest"><p>Esto es un paréntesis.</p></div>
+        <div class="lab-panel" data-lab-panel="caos"><p>No le encuentro orden.</p></div>
+        <div class="lab-panel" data-lab-panel="busq"><p>Me está transformando.</p></div>
+        <div class="lab-panel" data-lab-panel="mezcla"><p>Según el día.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="relato" data-lab-form-titulo="Tu relato" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="re-quien">Con quién puedo contarlo tal como es</label><textarea class="lab-texto" id="re-quien" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/arthur-frank-y-el-narrador-herido/">Arthur Frank</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="plan" aria-labelledby="t-plan">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-plan">Tu plan de la semana</h2>
+      <p class="lab-estacion__bajada">Lorig propone metas concretas con confianza de al menos 7 sobre 10.</p>
+      <form class="lab-tarjeta" data-lab-form="plan" data-lab-form-titulo="Tu plan de la semana" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="pl-meta">Qué voy a hacer, cuándo y cuántas veces</label><textarea class="lab-texto" id="pl-meta" rows="1"></textarea></div>
+          <div><label for="pl-conf">Mi confianza del 0 al 10 (si es menos de 7, achicá la meta)</label><textarea class="lab-texto" id="pl-conf" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/kate-lorig-y-el-autocuidado-de-la-enfermedad-cronica/">Kate Lorig</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="enfermedad-cronica-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Vivir con una enfermedad o cuidar a alguien puede ser muy pesado. Si sentís que no podés más, pedí ayuda. Si estás en riesgo, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre enfermedad crónica y cuidado: el <a href="/laboratorio-de-acompanar-a-quien-cuidamos/">laboratorio de acompañar a quien cuidamos</a>. También está el <a href="/laboratorio-de-dolor-cronico/">laboratorio de dolor crónico</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Holland, J. C. y Lewis, S. (2000). <em>The Human Side of Cancer</em>.</li>
+        <li>Charmaz, K. (1991). <em>Good Days, Bad Days</em>.</li>
+        <li>Frank, A. W. (1995). <em>The Wounded Storyteller</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

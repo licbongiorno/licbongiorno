@@ -1117,6 +1117,20 @@
   {"t": "Para Vygotsky, las consecuencias sociales pesan más que la deficiencia.", "r": "b", "e": "El defecto secundario."},
   {"t": "El diseño universal beneficia solo a las personas con discapacidad.", "r": "a", "e": "Facilita la vida de todas las personas."}
   ]);
+  LAB.quiz("enfermedad-cronica-mitos", [
+  {"t": "Una actitud positiva cura el cáncer.", "r": "a", "e": "No hay evidencia; esa idea puede culpar a quien empeora."},
+  {"t": "Holland propuso medir el malestar emocional en todos los pacientes.", "r": "b", "e": "Como un sexto signo vital."},
+  {"t": "El malestar por diabetes es lo mismo que la depresión.", "r": "a", "e": "Es distinto, aunque pueden combinarse."},
+  {"t": "Con carga viral indetectable, el VIH no se transmite por vía sexual.", "r": "b", "e": "Indetectable es igual a intransmisible."},
+  {"t": "Los talleres de Lorig los guían personas que también tienen enfermedades crónicas.", "r": "b", "e": "Son talleres entre pares."}
+  ]);
+  LAB.quiz("cuidar-mitos", [
+  {"t": "La persona con demencia deja de ser una persona.", "r": "a", "e": "Kitwood mostró que sigue teniendo emociones y necesidades."},
+  {"t": "Aunque olvide los hechos, suele conservar la emoción de una interacción.", "r": "b", "e": "Por eso el trato importa."},
+  {"t": "La sobrecarga depende solo de la gravedad de la enfermedad.", "r": "a", "e": "Depende mucho del apoyo y los recursos del cuidador."},
+  {"t": "Los servicios de respiro pueden reducir el estrés del cuidador.", "r": "b", "e": "Según los estudios de Zarit."},
+  {"t": "Pedir ayuda es un signo de que se cuida mal.", "r": "a", "e": "Pedir ayuda también es cuidar."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

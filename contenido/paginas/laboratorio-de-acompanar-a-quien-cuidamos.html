@@ -1,0 +1,153 @@
+<!--{
+  "ruta": "/laboratorio-de-acompanar-a-quien-cuidamos/",
+  "titulo": "Laboratorio de acompañar a quien cuidamos",
+  "descripcion": "Ejercicios para quienes cuidan: tu sobrecarga, lo que necesita la persona que cuidás, el trato que la cuida y tu propio espacio de respiro.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Acompañar a quien cuidamos",
+      "/laboratorio-de-acompanar-a-quien-cuidamos/"
+    ]
+  ],
+  "antetitulo": "Enfermedad crónica y cuidado",
+  "h1": "Laboratorio de <em>acompañar a quien cuidamos</em>",
+  "bajada": "Cuidar a alguien con demencia u otra enfermedad crónica pesa. Estos ejercicios toman a Tom Kitwood y Steven Zarit.",
+  "respuesta": "El laboratorio de acompañar a quien cuidamos propone ejercicios para cuidadores inspirados en Tom Kitwood y Steven Zarit: reconocer tu sobrecarga, pensar las necesidades de la persona que cuidás, revisar el trato cotidiano y planificar espacios de respiro.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de acompañar a quien cuidamos",
+  "articulos": [
+    "autores-de-la-psicologia-de-la-enfermedad-cronica",
+    "tom-kitwood-y-la-demencia-centrada-en-la-persona",
+    "steven-zarit-y-la-sobrecarga-del-cuidador"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios acompañan, no reemplazan la atención médica ni psicológica.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Kitwood propuso un cuidado centrado en la persona. Zarit estudió la sobrecarga de quienes cuidan y el valor del respiro.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-de-la-enfermedad-cronica/">los autores de la psicología de la enfermedad crónica</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin juicio.</strong> No hay respuestas correctas.</li>
+        <li><strong>A tu ritmo.</strong> Podés volver cuando quieras.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#carga">Tu sobrecarga</a>
+      <a href="#necesidades">Lo que necesita</a>
+      <a href="#trato">El trato que cuida</a>
+      <a href="#respiro">Tu respiro</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="carga" aria-labelledby="t-carga">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-carga">Tu sobrecarga</h2>
+      <p class="lab-estacion__bajada">Zarit distinguió la carga objetiva de la subjetiva.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Siento que no tengo tiempo para mí">
+          <label class="opcion"><input type="radio" name="ec-car" value="nunca" checked><span>Casi nunca</span></label>
+          <label class="opcion"><input type="radio" name="ec-car" value="aveces"><span>A veces</span></label>
+          <label class="opcion"><input type="radio" name="ec-car" value="seguido"><span>Seguido</span></label>
+          <label class="opcion"><input type="radio" name="ec-car" value="siempre"><span>Casi siempre</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="nunca"><p>Tengo espacio propio.</p></div>
+        <div class="lab-panel" data-lab-panel="aveces"><p>Algunas semanas.</p></div>
+        <div class="lab-panel" data-lab-panel="seguido"><p>Me cuesta mucho.</p></div>
+        <div class="lab-panel" data-lab-panel="siempre"><p>No me queda nada.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="carga" data-lab-form-titulo="Tu sobrecarga" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="ca-pesa">Lo que más me pesa de cuidar</label><textarea class="lab-texto" id="ca-pesa" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/steven-zarit-y-la-sobrecarga-del-cuidador/">Steven Zarit</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="necesidades" aria-labelledby="t-necesidades">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-necesidades">Lo que necesita</h2>
+      <p class="lab-estacion__bajada">Kitwood propuso cinco necesidades: consuelo, apego, inclusión, ocupación e identidad.</p>
+      <form class="lab-tarjeta" data-lab-form="necesidades" data-lab-form-titulo="Lo que necesita" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ne-cual">Cuál de esas necesidades podría atender mejor en la persona que cuido, y cómo</label><textarea class="lab-texto" id="ne-cual" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/tom-kitwood-y-la-demencia-centrada-en-la-persona/">Tom Kitwood</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="trato" aria-labelledby="t-trato">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-trato">El trato que cuida</h2>
+      <p class="lab-estacion__bajada">Kitwood describió gestos que desvalorizan sin querer, como apurar o hablar por encima.</p>
+      <form class="lab-tarjeta" data-lab-form="trato" data-lab-form-titulo="El trato que cuida" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="tr-gesto">Un gesto cotidiano que podría cambiar</label><textarea class="lab-texto" id="tr-gesto" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Lo que queda es la emoción de la interacción.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="respiro" aria-labelledby="t-respiro">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-respiro">Tu respiro</h2>
+      <p class="lab-estacion__bajada">El descanso del cuidador reduce el estrés.</p>
+      <form class="lab-tarjeta" data-lab-form="respiro" data-lab-form-titulo="Tu respiro" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="re-quien">Quién podría reemplazarme unas horas por semana</label><textarea class="lab-texto" id="re-quien" rows="1"></textarea></div>
+          <div><label for="re-que">Qué haría con ese tiempo</label><textarea class="lab-texto" id="re-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Pedir ayuda también es cuidar.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="cuidar-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Vivir con una enfermedad o cuidar a alguien puede ser muy pesado. Si sentís que no podés más, pedí ayuda. Si estás en riesgo, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre enfermedad crónica y cuidado: el <a href="/laboratorio-de-vivir-con-una-enfermedad-cronica/">laboratorio de vivir con una enfermedad crónica</a>. También está el <a href="/laboratorio-de-dolor-cronico/">laboratorio de dolor crónico</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Kitwood, T. (1997). <em>Dementia Reconsidered</em>.</li>
+        <li>Zarit, S. H. et al. (1980). Relatives of the impaired elderly.</li>
+        <li>Lorig, K. et al. (2012). <em>Living a Healthy Life with Chronic Conditions</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

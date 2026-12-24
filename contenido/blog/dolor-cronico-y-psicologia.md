@@ -49,6 +49,8 @@ Nada de esto reemplaza la evaluación ni el tratamiento médico. Un dolor nuevo,
 
 Sobre la teoría que cambió la forma de entender el dolor, leé [Melzack y Wall](/recursos/melzack-y-wall-la-teoria-de-la-compuerta/).
 
+Para otros autores, leé [los autores de la psicología de la enfermedad crónica](/recursos/autores-de-la-psicologia-de-la-enfermedad-cronica/).
+
 ## Preguntas frecuentes
 
 ### ¿Si no hay lesión, el dolor es psicológico?

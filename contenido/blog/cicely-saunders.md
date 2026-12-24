@@ -33,6 +33,8 @@ Una persona con una enfermedad avanzada sigue con dolor aunque la medicación fu
 
 - **Una idea vigente.** El dolor total sigue siendo un principio central de los cuidados paliativos en el mundo.
 
+Sobre la atención psicológica en el cáncer, leé [Jimmie Holland y la psicooncología](/recursos/jimmie-holland-y-la-psicooncologia/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es el dolor total?

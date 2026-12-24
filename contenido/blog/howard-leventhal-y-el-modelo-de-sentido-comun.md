@@ -36,6 +36,8 @@ Alguien cree que su diabetes «es pasajera» y no cambia su alimentación. Leven
 - **Un modelo complejo,** que no siempre explica por qué las personas cambian.
 - Más en [la psicología de la salud](/recursos/psicologia-de-la-salud/).
 
+Para otros autores, leé [los autores de la psicología de la enfermedad crónica](/recursos/autores-de-la-psicologia-de-la-enfermedad-cronica/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es el modelo de sentido común?

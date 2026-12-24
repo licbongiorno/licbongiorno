@@ -33,6 +33,8 @@ Cuando un médico pregunta «¿cómo está viviendo esto?», además de «¿dón
 
 La evidencia sobre sus efectos en los resultados de salud es todavía limitada, aunque hay estudios sobre empatía y bienestar de los profesionales.
 
+Sobre los relatos de la enfermedad, leé [Arthur Frank y el narrador herido](/recursos/arthur-frank-y-el-narrador-herido/).
+
 ## Preguntas frecuentes
 
 ### ¿Es solo para médicos?

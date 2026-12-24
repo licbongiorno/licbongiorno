@@ -65,6 +65,8 @@ Sobre otros modelos del cambio de conductas de salud, leé [las etapas del cambi
 
 Sobre la autoeficacia en el deporte, leé [los autores de la psicología del deporte](/recursos/autores-de-la-psicologia-del-deporte/).
 
+Sobre una aplicación en salud, leé [Kate Lorig y el autocuidado](/recursos/kate-lorig-y-el-autocuidado-de-la-enfermedad-cronica/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la autoeficacia según Bandura?
