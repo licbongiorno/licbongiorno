@@ -33,6 +33,8 @@ Una familia adopta a un chico de dos años que vivió en una institución. Rutte
 
 - **Recuperación con límites.** Los estudios muestran gran recuperación y también efectos duraderos en algunos chicos.
 
+Sobre el estudio con asignación al azar en Rumania, leé [el proyecto de Bucarest](/recursos/el-proyecto-de-bucarest/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué estudió con los chicos rumanos?

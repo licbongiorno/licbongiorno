@@ -72,6 +72,8 @@ El concepto de apego desorganizado tiene un sólido respaldo en la investigació
 
 El [laboratorio del apego temeroso y desorganizado](/laboratorio-del-apego-temeroso-y-desorganizado/) tiene ejercicios suaves para volver al presente, ubicarte en tu ventana de tolerancia, mapear el vaivén y escuchar a las partes. Si algo te desborda, frená. Si aparecen pensamientos de hacerte daño, mirá [ayuda urgente](/ayuda-urgente/) o llamá al 135 (CABA y GBA) o al 0800-345-1435 (todo el país).
 
+Sobre el apego en la adopción y el acogimiento, leé [los autores de la psicología de la adopción y las familias](/recursos/autores-de-la-psicologia-de-la-adopcion-y-las-familias/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué diferencia hay entre apego desorganizado y apego temeroso?

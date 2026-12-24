@@ -1,0 +1,153 @@
+<!--{
+  "ruta": "/laboratorio-de-las-familias-de-hoy/",
+  "titulo": "Laboratorio de las familias de hoy",
+  "descripcion": "Ejercicios sobre familias diversas: el mapa de tu familia, lo que importa en los vínculos, la vida ensamblada y las lealtades.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Familias de hoy",
+      "/laboratorio-de-las-familias-de-hoy/"
+    ]
+  ],
+  "antetitulo": "Adopción y familias",
+  "h1": "Laboratorio de las <em>familias de hoy</em>",
+  "bajada": "Las familias se forman de muchas maneras. Estos ejercicios toman a Susan Golombok, Mavis Hetherington, Patricia Papernow y Mary Dozier.",
+  "respuesta": "El laboratorio de las familias de hoy propone ejercicios inspirados en Susan Golombok, Mavis Hetherington, Patricia Papernow y Mary Dozier: dibujar el mapa de tu familia, reconocer lo que importa en los vínculos, ubicar tu familia ensamblada en sus etapas y pensar las lealtades.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de las familias de hoy",
+  "articulos": [
+    "autores-de-la-psicologia-de-la-adopcion-y-las-familias",
+    "susan-golombok-y-las-familias-modernas",
+    "las-familias-ensambladas",
+    "el-acogimiento-familiar"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios sirven para personas adoptadas, familias adoptivas, de acogida o ensambladas, y para cualquiera que quiera pensar su historia familiar.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Golombok mostró que importan los vínculos, no la estructura. Hetherington y Papernow estudiaron las familias ensambladas. Dozier, el apego en el acogimiento.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-de-la-adopcion-y-las-familias/">los autores de la psicología de la adopción y las familias</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin juicio.</strong> Cada familia es distinta.</li>
+        <li><strong>A tu ritmo.</strong> Podés volver cuando quieras.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#mapa">El mapa de tu familia</a>
+      <a href="#vinculos">Lo que importa</a>
+      <a href="#etapa">La vida ensamblada</a>
+      <a href="#lealtad">Las lealtades</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="mapa" aria-labelledby="t-mapa">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-mapa">El mapa de tu familia</h2>
+      <p class="lab-estacion__bajada">Las familias de hoy tienen muchas formas.</p>
+      <form class="lab-tarjeta" data-lab-form="mapa" data-lab-form-titulo="El mapa de tu familia" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ma-quien">Quiénes forman mi familia hoy, de sangre, de elección o de vida</label><textarea class="lab-texto" id="ma-quien" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">La familia también se elige.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="vinculos" aria-labelledby="t-vinculos">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-vinculos">Lo que importa</h2>
+      <p class="lab-estacion__bajada">Golombok encontró que pesa más la calidad de los vínculos.</p>
+      <form class="lab-tarjeta" data-lab-form="vinculos" data-lab-form-titulo="Lo que importa" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="vi-que">Lo que más me hizo sentir cuidado en mi familia</label><textarea class="lab-texto" id="vi-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/susan-golombok-y-las-familias-modernas/">Susan Golombok</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="etapa" aria-labelledby="t-etapa">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-etapa">La vida ensamblada</h2>
+      <p class="lab-estacion__bajada">Papernow describió etapas, de la fantasía a la integración.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Si vivo en una familia ensamblada, estamos en">
+          <label class="opcion"><input type="radio" name="ad-eta" value="fant" checked><span>Fantasía</span></label>
+          <label class="opcion"><input type="radio" name="ad-eta" value="tension"><span>Tensiones</span></label>
+          <label class="opcion"><input type="radio" name="ad-eta" value="negocia"><span>Negociación</span></label>
+          <label class="opcion"><input type="radio" name="ad-eta" value="integr"><span>Integración</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="fant"><p>Esperamos que todo encaje rápido.</p></div>
+        <div class="lab-panel" data-lab-panel="tension"><p>Aparecen los roces.</p></div>
+        <div class="lab-panel" data-lab-panel="negocia"><p>Armamos reglas nuevas.</p></div>
+        <div class="lab-panel" data-lab-panel="integr"><p>Ya somos una familia propia.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="etapa" data-lab-form-titulo="La vida ensamblada" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="et-ayuda">Qué nos ayudaría hoy</label><textarea class="lab-texto" id="et-ayuda" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/las-familias-ensambladas/">las familias ensambladas</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="lealtad" aria-labelledby="t-lealtad">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-lealtad">Las lealtades</h2>
+      <p class="lab-estacion__bajada">Los chicos pueden sentir que querer a alguien nuevo traiciona a otro.</p>
+      <form class="lab-tarjeta" data-lab-form="lealtad" data-lab-form-titulo="Las lealtades" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="le-como">Cómo podría hacerle sentir a un chico que puede querer a todos sin traicionar a nadie</label><textarea class="lab-texto" id="le-como" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Querer no se divide: se multiplica.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="familias-hoy-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> La historia de origen puede tocar temas dolorosos. Si algo te moviliza mucho, buscá acompañamiento. Si estás en riesgo, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre adopción y familias diversas: el <a href="/laboratorio-de-la-historia-de-origen/">laboratorio de la historia de origen</a>. También está el <a href="/laboratorio-de-seguridad-y-reconexion/">laboratorio de seguridad y reconexión</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Golombok, S. (2015). <em>Modern Families</em>.</li>
+        <li>Papernow, P. L. (2013). <em>Surviving and Thriving in Stepfamily Relationships</em>.</li>
+        <li>Hetherington, E. M. y Kelly, J. (2002). <em>For Better or for Worse</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

@@ -1131,6 +1131,20 @@
   {"t": "Los servicios de respiro pueden reducir el estrés del cuidador.", "r": "b", "e": "Según los estudios de Zarit."},
   {"t": "Pedir ayuda es un signo de que se cuida mal.", "r": "a", "e": "Pedir ayuda también es cuidar."}
   ]);
+  LAB.quiz("historia-origen-mitos", [
+  {"t": "Es mejor esperar a la adolescencia para contarle a un chico que es adoptado.", "r": "a", "e": "Conviene hablarlo desde temprano, con palabras simples."},
+  {"t": "Hacia los 6 a 8 años, muchos chicos comprenden que la adopción implica una pérdida.", "r": "b", "e": "Según Brodzinsky."},
+  {"t": "La adopción abierta confunde a los chicos sobre quiénes son sus padres.", "r": "a", "e": "Los estudios no encuentran que confunda."},
+  {"t": "En Argentina, la persona adoptada tiene derecho a conocer sus orígenes.", "r": "b", "e": "Lo establece el Código Civil y Comercial."},
+  {"t": "En el proyecto de Bucarest, cuanto antes los chicos pasaron a una familia, mayores fueron las mejoras.", "r": "b", "e": "Especialmente antes de los dos años."}
+  ]);
+  LAB.quiz("familias-hoy-mitos", [
+  {"t": "Los hijos de parejas del mismo sexo tienen peor desarrollo.", "r": "a", "e": "Los estudios no encuentran diferencias en su bienestar."},
+  {"t": "Lo que más importa es la calidad de los vínculos.", "r": "b", "e": "Según Golombok."},
+  {"t": "Una familia ensamblada se consolida en pocos meses.", "r": "a", "e": "Puede llevar de cuatro a siete años o más."},
+  {"t": "Conviene que el nuevo adulto se encargue de la disciplina desde el principio.", "r": "a", "e": "Ayuda que primero construya un vínculo."},
+  {"t": "La mayoría de los chicos se adapta bien con el tiempo después del divorcio.", "r": "b", "e": "Según los estudios de Hetherington."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

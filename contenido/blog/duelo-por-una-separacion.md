@@ -84,6 +84,8 @@ Hablar mal de la otra persona, buscar que se te dé la razón o hacerle responsa
 
 Sobre la separación en un clásico andalusí, leé [Ibn Hazm](/recursos/ibn-hazm/).
 
+Sobre lo que viene después, leé [las familias ensambladas](/recursos/las-familias-ensambladas/).
+
 ## Preguntas frecuentes
 
 ### ¿Es normal sentir que estoy en duelo si nadie murió?

@@ -1,0 +1,155 @@
+<!--{
+  "ruta": "/laboratorio-de-la-historia-de-origen/",
+  "titulo": "Laboratorio de la historia de origen",
+  "descripcion": "Ejercicios sobre la historia de origen: cómo se cuenta en tu familia, las preguntas que quedan, las ganancias y pérdidas, y la búsqueda.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Historia de origen",
+      "/laboratorio-de-la-historia-de-origen/"
+    ]
+  ],
+  "antetitulo": "Adopción y familias",
+  "h1": "Laboratorio de la <em>historia de origen</em>",
+  "bajada": "Toda persona tiene derecho a conocer su historia. Estos ejercicios toman a David Brodzinsky y Harold Grotevant.",
+  "respuesta": "El laboratorio de la historia de origen propone ejercicios inspirados en David Brodzinsky y Harold Grotevant: pensar cómo se habla de la historia de origen en tu familia, nombrar las preguntas que quedan, reconocer ganancias y pérdidas, y reflexionar sobre la búsqueda.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de la historia de origen",
+  "articulos": [
+    "autores-de-la-psicologia-de-la-adopcion-y-las-familias",
+    "david-brodzinsky-y-la-apertura-comunicativa",
+    "harold-grotevant-y-la-adopcion-abierta",
+    "la-busqueda-de-los-origenes-y-el-derecho-a-la-identidad",
+    "el-proyecto-de-bucarest"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios sirven para personas adoptadas, familias adoptivas, de acogida o ensambladas, y para cualquiera que quiera pensar su historia familiar.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Brodzinsky mostró la importancia de la apertura comunicativa. Grotevant estudió la adopción abierta. El derecho a la identidad reconoce el derecho a conocer los orígenes.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-de-la-adopcion-y-las-familias/">los autores de la psicología de la adopción y las familias</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin juicio.</strong> Cada familia es distinta.</li>
+        <li><strong>A tu ritmo.</strong> Podés volver cuando quieras.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#apertura">Cómo se habla</a>
+      <a href="#preguntas">Las preguntas que quedan</a>
+      <a href="#ganancias">Ganancias y pérdidas</a>
+      <a href="#busqueda">La búsqueda</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="apertura" aria-labelledby="t-apertura">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-apertura">Cómo se habla</h2>
+      <p class="lab-estacion__bajada">Brodzinsky propuso que lo que más ayuda es poder hablar con honestidad.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="En mi familia, la historia de origen">
+          <label class="opcion"><input type="radio" name="ad-hab" value="abierta" checked><span>Se habla con naturalidad</span></label>
+          <label class="opcion"><input type="radio" name="ad-hab" value="aveces"><span>Se habla a veces</span></label>
+          <label class="opcion"><input type="radio" name="ad-hab" value="tabu"><span>No se habla</span></label>
+          <label class="opcion"><input type="radio" name="ad-hab" value="na"><span>No aplica</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="abierta"><p>Hay lugar para preguntas.</p></div>
+        <div class="lab-panel" data-lab-panel="aveces"><p>Con algo de incomodidad.</p></div>
+        <div class="lab-panel" data-lab-panel="tabu"><p>Es un tema difícil.</p></div>
+        <div class="lab-panel" data-lab-panel="na"><p>Lo pienso para otra historia.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="apertura" data-lab-form-titulo="Cómo se habla" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="ap-gust">Qué me gustaría que se pudiera hablar</label><textarea class="lab-texto" id="ap-gust" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/david-brodzinsky-y-la-apertura-comunicativa/">David Brodzinsky</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="preguntas" aria-labelledby="t-preguntas">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-preguntas">Las preguntas que quedan</h2>
+      <p class="lab-estacion__bajada">Muchas personas tienen preguntas sobre sus orígenes.</p>
+      <form class="lab-tarjeta" data-lab-form="preguntas" data-lab-form-titulo="Las preguntas que quedan" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="pr-cual">Una pregunta sobre mi historia (o la de alguien que quiero) que sigue abierta</label><textarea class="lab-texto" id="pr-cual" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Tener preguntas no es deslealtad.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="ganancias" aria-labelledby="t-ganancias">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-ganancias">Ganancias y pérdidas</h2>
+      <p class="lab-estacion__bajada">La adopción, y muchas historias familiares, tienen ganancias y pérdidas.</p>
+      <form class="lab-tarjeta" data-lab-form="ganancias" data-lab-form-titulo="Ganancias y pérdidas" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ga-gan">Algo que gané</label><textarea class="lab-texto" id="ga-gan" rows="1"></textarea></div>
+          <div><label for="ga-per">Algo que perdí o me falta</label><textarea class="lab-texto" id="ga-per" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Las dos cosas pueden ser verdad.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="busqueda" aria-labelledby="t-busqueda">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-busqueda">La búsqueda</h2>
+      <p class="lab-estacion__bajada">Conocer los orígenes es un derecho.</p>
+      <form class="lab-tarjeta" data-lab-form="busqueda" data-lab-form-titulo="La búsqueda" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="bu-que">Si buscara algo de mi historia, qué esperaría encontrar y qué me daría miedo</label><textarea class="lab-texto" id="bu-que" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/la-busqueda-de-los-origenes-y-el-derecho-a-la-identidad/">la búsqueda de los orígenes</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="historia-origen-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> La historia de origen puede tocar temas dolorosos. Si algo te moviliza mucho, buscá acompañamiento. Si estás en riesgo, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre adopción y familias diversas: el <a href="/laboratorio-de-las-familias-de-hoy/">laboratorio de las familias de hoy</a>. También está el <a href="/laboratorio-de-seguridad-y-reconexion/">laboratorio de seguridad y reconexión</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Brodzinsky, D. M. et al. (1992). <em>Being Adopted</em>.</li>
+        <li>Grotevant, H. D. y McRoy, R. G. (1998). <em>Openness in Adoption</em>.</li>
+        <li>Nelson, C. A. et al. (2014). <em>Romania's Abandoned Children</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}
