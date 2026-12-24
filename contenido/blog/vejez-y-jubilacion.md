@@ -49,6 +49,8 @@ Algunas tristezas de esta etapa son esperables: duelos, cambios de rol, nostalgi
 
 Sobre cómo envejecer bien, leé [Paul Baltes](/recursos/paul-baltes/) y [Laura Carstensen](/recursos/laura-carstensen/).
 
+Sobre si conviene retirarse o seguir activo, leé [las teorías de la desvinculación y la actividad](/recursos/las-teorias-de-la-desvinculacion-y-la-actividad/).
+
 ## Para seguir
 
 - Pensar qué da sentido hoy: [ikigai](/recursos/ikigai/) y [el laboratorio de sentido](/laboratorio-de-sentido/).

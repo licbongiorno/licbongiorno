@@ -54,6 +54,8 @@ Una abuela que deja de ir a tres reuniones y concentra su energía en una; un ju
 
 Conviene consultar si hay cambios de memoria que interfieren con la vida diaria, desorientación, tristeza o desinterés que se prolongan, aislamiento, duelos acumulados, o si la familia está desbordada. La puerta de entrada suele ser el médico clínico o geriatra, y de ahí un psicólogo con formación en personas mayores o un neuropsicólogo. Ni la tristeza ni el olvido se aceptan como «cosas de la edad» sin evaluarlos antes. Más sobre cuadros depresivos: [depresión: señales y tratamiento](/recursos/depresion-senales-y-tratamiento/).
 
+Para los autores de este campo, leé [los autores de la psicología del envejecimiento](/recursos/autores-de-la-psicologia-del-envejecimiento/).
+
 ## Preguntas frecuentes
 
 ### ¿Se puede aprender a cualquier edad?

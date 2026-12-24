@@ -837,6 +837,27 @@
   { t: "Estos ejercicios sirven para acercarse a la propia psique, no para diagnosticarla.", r: "b", e: "Y si una imagen te angustia, el laboratorio sugiere dejarla y volver a la respiración. Este trabajo, en la terapia junguiana, se acompaña con tiempo." },
   ]);
 
+  LAB.quiz("reloj-social-mitos", [
+  {"t": "Cada sociedad tiene expectativas sobre la edad adecuada para cada evento.", "r": "b", "e": "El reloj social de Neugarten."},
+  {"t": "Los eventos fuera de tiempo suelen ser más estresantes.", "r": "b", "e": "Según Neugarten."},
+  {"t": "Hay una sola manera correcta de envejecer.", "r": "a", "e": "La investigación muestra muchas."},
+  {"t": "La teoría de la desvinculación fue criticada por justificar el abandono de las personas mayores.", "r": "b", "e": "Una de sus críticas."},
+  {"t": "Según Rowe y Kahn, el estilo de vida influye en cómo envejecemos.", "r": "b", "e": "El estudio MacArthur."}
+  ]);
+  LAB.quiz("revision-vida-mitos", [
+  {"t": "Butler propuso que repasar la vida puede ayudar a darle sentido.", "r": "b", "e": "La revisión de vida."},
+  {"t": "La terapia de reminiscencia no tiene evidencia.", "r": "a", "e": "Reduce síntomas de depresión en personas mayores."},
+  {"t": "Recordar siempre es agradable.", "r": "a", "e": "Puede traer conflictos no resueltos."},
+  {"t": "Tornstam describió un cambio hacia una mirada más amplia en la vejez.", "r": "b", "e": "La gerotrascendencia."},
+  {"t": "Querer estar más a solas en la vejez siempre es depresión.", "r": "a", "e": "Puede ser soledad elegida, aunque conviene distinguirlo."}
+  ]);
+  LAB.quiz("estereotipos-edad-mitos", [
+  {"t": "Las creencias sobre la vejez pueden afectar la salud.", "r": "b", "e": "Según Becca Levy."},
+  {"t": "El edadismo es la palabra que acuñó Butler para los prejuicios por la edad.", "r": "b", "e": "En 1969."},
+  {"t": "La reserva cognitiva impide el Alzheimer.", "r": "a", "e": "Puede retrasar sus efectos, no impedirlo."},
+  {"t": "Muchas personas mayores reportan más bienestar emocional que los jóvenes.", "r": "b", "e": "La paradoja del bienestar."},
+  {"t": "Todas las personas mayores están bien emocionalmente.", "r": "a", "e": "La depresión en la vejez existe y tiene tratamiento."}
+  ]);
   LAB.quiz("cooperacion-conflicto-mitos", [
   {"t": "Según Deutsch, todo conflicto es destructivo.", "r": "a", "e": "Puede ser constructivo."},
   {"t": "Centrarse en los intereses ayuda más que discutir posiciones.", "r": "b", "e": "Según Fisher y Ury."},

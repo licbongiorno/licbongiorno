@@ -68,6 +68,8 @@ Sobre los estados de identidad que se inspiraron en su obra, leé [James Marcia]
 
 Sobre la generatividad en los relatos de vida, leé [Dan McAdams](/recursos/dan-mcadams/).
 
+Sobre cómo repasar la vida en la vejez, leé [la revisión de vida](/recursos/la-revision-de-vida/).
+
 ## Preguntas frecuentes
 
 ### ¿Cuáles son las etapas de Erikson?

@@ -33,6 +33,8 @@ Una persona joven con una enfermedad grave también prioriza a los seres querido
 
 - **Promedios.** No todas las personas mayores se sienten mejor; la soledad y la depresión existen y requieren atención. Más en [la vejez y la jubilación](/recursos/vejez-y-jubilacion/).
 
+Sobre el hallazgo que su teoría explica, leé [la paradoja del bienestar en la vejez](/recursos/la-paradoja-del-bienestar-en-la-vejez/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la selectividad socioemocional?
