@@ -35,6 +35,8 @@ Alguien que aprende un idioma mezcla vocabulario de distintos temas en lugar de 
 - **No toda dificultad sirve.** Tiene que poder superarse.
 - **Contraintuitivo.** Se siente peor, aunque funcione mejor. Probá el [laboratorio de aprender a aprender](/laboratorio-de-aprender-a-aprender/).
 
+Sobre la práctica de recuperación, leé [Roediger y Karpicke](/recursos/roediger-y-karpicke-el-efecto-del-testeo/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué son las dificultades deseables?

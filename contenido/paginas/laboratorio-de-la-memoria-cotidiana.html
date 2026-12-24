@@ -1,0 +1,155 @@
+<!--{
+  "ruta": "/laboratorio-de-la-memoria-cotidiana/",
+  "titulo": "Laboratorio de la memoria cotidiana: recordar y olvidar",
+  "descripcion": "Ejercicios de memoria: la curva del olvido, tus pecados de memoria, estudiar recordando activamente y revisar un recuerdo destello.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Memoria cotidiana",
+      "/laboratorio-de-la-memoria-cotidiana/"
+    ]
+  ],
+  "antetitulo": "Psicología de la memoria",
+  "h1": "Laboratorio de la <em>memoria cotidiana</em>",
+  "bajada": "Recordar es reconstruir. Estos ejercicios toman a Ebbinghaus, Schacter, Roediger y Karpicke y Neisser.",
+  "respuesta": "El laboratorio de la memoria cotidiana propone ejercicios inspirados en Hermann Ebbinghaus, Daniel Schacter, Roediger y Karpicke y los estudios sobre recuerdos destello: medir tu propio olvido, reconocer tus errores de memoria más frecuentes, practicar recordar activamente y revisar un recuerdo vívido.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de la memoria cotidiana",
+  "articulos": [
+    "autores-de-la-psicologia-de-la-memoria",
+    "hermann-ebbinghaus-y-la-curva-del-olvido",
+    "daniel-schacter-y-los-siete-pecados-de-la-memoria",
+    "roediger-y-karpicke-el-efecto-del-testeo",
+    "los-recuerdos-destello",
+    "karim-nader-y-la-reconsolidacion"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios no evalúan tu memoria ni diagnostican nada.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Ebbinghaus midió el olvido. Schacter clasificó los errores de la memoria. Roediger y Karpicke mostraron el valor de recordar activamente. Los recuerdos destello muestran que la confianza no garantiza exactitud.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-de-la-memoria/">los autores de la psicología de la memoria</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin examen.</strong> Olvidar es normal.</li>
+        <li><strong>A tu ritmo.</strong> Podés volver cuando quieras.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#olvido">Tu curva del olvido</a>
+      <a href="#pecados">Tus pecados de memoria</a>
+      <a href="#testeo">Recordar activamente</a>
+      <a href="#destello">Un recuerdo destello</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="olvido" aria-labelledby="t-olvido">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-olvido">Tu curva del olvido</h2>
+      <p class="lab-estacion__bajada">Ebbinghaus mostró que olvidamos rápido al principio.</p>
+      <form class="lab-tarjeta" data-lab-form="olvido" data-lab-form-titulo="Tu curva del olvido" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ol-lista">Escribí diez palabras al azar. Mañana, sin mirar, anotá las que recuerdes. Cuántas fueron</label><textarea class="lab-texto" id="ol-lista" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/hermann-ebbinghaus-y-la-curva-del-olvido/">Hermann Ebbinghaus</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="pecados" aria-labelledby="t-pecados">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-pecados">Tus pecados de memoria</h2>
+      <p class="lab-estacion__bajada">Schacter describió siete errores de la memoria.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="El que más me pasa es">
+          <label class="opcion"><input type="radio" name="me-pec" value="dis" checked><span>La distracción</span></label>
+          <label class="opcion"><input type="radio" name="me-pec" value="blo"><span>El bloqueo</span></label>
+          <label class="opcion"><input type="radio" name="me-pec" value="tra"><span>La transitoriedad</span></label>
+          <label class="opcion"><input type="radio" name="me-pec" value="per"><span>La persistencia</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="dis"><p>Las llaves, los anteojos.</p></div>
+        <div class="lab-panel" data-lab-panel="blo"><p>La punta de la lengua.</p></div>
+        <div class="lab-panel" data-lab-panel="tra"><p>Me olvido con el tiempo.</p></div>
+        <div class="lab-panel" data-lab-panel="per"><p>No puedo olvidar algo.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="pecados" data-lab-form-titulo="Tus pecados de memoria" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="pe-ej">Un ejemplo reciente</label><textarea class="lab-texto" id="pe-ej" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/daniel-schacter-y-los-siete-pecados-de-la-memoria/">Daniel Schacter</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="testeo" aria-labelledby="t-testeo">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-testeo">Recordar activamente</h2>
+      <p class="lab-estacion__bajada">Roediger y Karpicke mostraron que intentar recordar fija mejor que releer.</p>
+      <form class="lab-tarjeta" data-lab-form="testeo" data-lab-form-titulo="Recordar activamente" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="te-rec">Elegí algo que leíste hace poco. Sin mirar, escribí todo lo que recuerdes</label><textarea class="lab-texto" id="te-rec" rows="3"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/roediger-y-karpicke-el-efecto-del-testeo/">el efecto del testeo</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="destello" aria-labelledby="t-destello">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-destello">Un recuerdo destello</h2>
+      <p class="lab-estacion__bajada">Los recuerdos de noticias impactantes son vívidos, pero cambian.</p>
+      <form class="lab-tarjeta" data-lab-form="destello" data-lab-form-titulo="Un recuerdo destello" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="de-rec">Dónde estabas cuando te enteraste de una noticia muy impactante, y qué tan seguro estás</label><textarea class="lab-texto" id="de-rec" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/los-recuerdos-destello/">los recuerdos destello</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="memoria-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si notás olvidos que te preocupan y afectan tu vida diaria, consultá con un profesional.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre memoria: . También está el <a href="/laboratorio-de-la-creatividad/">laboratorio de la creatividad</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Ebbinghaus, H. (1885). <em>Sobre la memoria</em>.</li>
+        <li>Schacter, D. L. (2001). <em>Los siete pecados de la memoria</em>.</li>
+        <li>Roediger, H. L. y Karpicke, J. D. (2006). Test-enhanced learning.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

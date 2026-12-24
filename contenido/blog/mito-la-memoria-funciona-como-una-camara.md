@@ -33,6 +33,8 @@ La metáfora de la grabación es intuitiva y fue reforzada por la idea de que la
 
 Recordamos muchas cosas bien, sobre todo lo esencial. El problema son los detalles, que se completan y se mezclan.
 
+Sobre los recuerdos de noticias impactantes, leé [los recuerdos destello](/recursos/los-recuerdos-destello/).
+
 ## Preguntas frecuentes
 
 ### ¿Entonces no podemos confiar en la memoria?

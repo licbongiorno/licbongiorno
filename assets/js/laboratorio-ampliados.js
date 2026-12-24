@@ -1222,6 +1222,13 @@
   {"t": "Está comprobado que cada persona tiene un único lenguaje del amor.", "r": "a", "e": "La evidencia no lo confirma."},
   {"t": "Diferenciarse en la pareja es volverse distante.", "r": "a", "e": "Es poder estar cerca sin perderse."}
   ]);
+  LAB.quiz("memoria-mitos", [
+  {"t": "Releer es la mejor forma de estudiar.", "r": "a", "e": "Recordar activamente funciona mejor."},
+  {"t": "Olvidamos más rápido al principio y más despacio después.", "r": "b", "e": "Es la curva del olvido de Ebbinghaus."},
+  {"t": "Si estoy muy seguro de un recuerdo, es exacto.", "r": "a", "e": "La confianza no garantiza exactitud."},
+  {"t": "Al recordar algo, el recuerdo puede modificarse.", "r": "b", "e": "Es la reconsolidación."},
+  {"t": "Hay un solo sistema de memoria en el cerebro.", "r": "a", "e": "Hay varios, según Squire."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

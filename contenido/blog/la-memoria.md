@@ -82,6 +82,8 @@ Sobre cómo la memoria puede modificarse, leé [Elizabeth Loftus](/recursos/eliz
 
 Sobre la distinción entre memoria episódica y semántica, leé [Endel Tulving](/recursos/endel-tulving/).
 
+Para más autores, leé [los autores de la psicología de la memoria](/recursos/autores-de-la-psicologia-de-la-memoria/).
+
 ## Preguntas frecuentes
 
 ### ¿Cuáles son los tipos de memoria?

@@ -39,6 +39,8 @@ Para otros autores de la memoria y la atención, leé [los autores de la psicolo
 
 Sobre recordar e imaginar el futuro, leé [el viaje mental en el tiempo](/recursos/el-viaje-mental-en-el-tiempo/).
 
+Para más autores, leé [los autores de la psicología de la memoria](/recursos/autores-de-la-psicologia-de-la-memoria/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la memoria episódica?
