@@ -1,0 +1,160 @@
+<!--{
+  "ruta": "/laboratorio-de-la-motivacion/",
+  "titulo": "Laboratorio de la motivación: de querer a hacer",
+  "descripcion": "Ejercicios de motivación: una meta específica, tu motivo principal, cómo explicás un fracaso y el método WOOP con un plan si-entonces.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Motivación",
+      "/laboratorio-de-la-motivacion/"
+    ]
+  ],
+  "antetitulo": "Psicología de la motivación",
+  "h1": "Laboratorio de la <em>motivación</em>",
+  "bajada": "Querer no alcanza. Estos ejercicios toman a Locke y Latham, McClelland, Weiner, Oettingen y Gollwitzer.",
+  "respuesta": "El laboratorio de la motivación propone ejercicios inspirados en Locke y Latham, David McClelland, Bernard Weiner, Gabriele Oettingen y Peter Gollwitzer: convertir un deseo en una meta específica, reconocer tu motivo principal, revisar cómo explicás un fracaso y armar un plan WOOP.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de la motivación",
+  "articulos": [
+    "autores-de-la-psicologia-de-la-motivacion",
+    "locke-y-latham-la-teoria-del-establecimiento-de-metas",
+    "david-mcclelland-y-las-necesidades-de-logro",
+    "bernard-weiner-y-las-atribuciones",
+    "gabriele-oettingen-y-el-contraste-mental",
+    "peter-gollwitzer-y-las-intenciones-de-implementacion"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios sirven para metas cotidianas. Si la falta de ganas es persistente y se acompaña de tristeza, puede ser otra cosa.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Locke y Latham mostraron el valor de las metas específicas. McClelland describió tres motivos. Weiner, cómo explicamos el fracaso. Oettingen y Gollwitzer crearon el método WOOP.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-de-la-motivacion/">los autores de la psicología de la motivación</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin juicio.</strong> A todos nos cuesta empezar.</li>
+        <li><strong>A tu ritmo.</strong> Podés volver cuando quieras.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#meta">Una meta específica</a>
+      <a href="#motivo">Tu motivo principal</a>
+      <a href="#fracaso">Cómo explicás un fracaso</a>
+      <a href="#woop">Tu WOOP</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="meta" aria-labelledby="t-meta">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-meta">Una meta específica</h2>
+      <p class="lab-estacion__bajada">Locke y Latham: las metas específicas y desafiantes funcionan mejor.</p>
+      <form class="lab-tarjeta" data-lab-form="meta" data-lab-form-titulo="Una meta específica" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="me-vaga">Una meta vaga que tengo</label><textarea class="lab-texto" id="me-vaga" rows="1"></textarea></div>
+          <div><label for="me-esp">La misma meta, escrita de forma específica y medible</label><textarea class="lab-texto" id="me-esp" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/locke-y-latham-la-teoria-del-establecimiento-de-metas/">Locke y Latham</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="motivo" aria-labelledby="t-motivo">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-motivo">Tu motivo principal</h2>
+      <p class="lab-estacion__bajada">McClelland describió tres necesidades.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Lo que más me mueve es">
+          <label class="opcion"><input type="radio" name="mo-mot" value="logro" checked><span>Logro</span></label>
+          <label class="opcion"><input type="radio" name="mo-mot" value="poder"><span>Influencia</span></label>
+          <label class="opcion"><input type="radio" name="mo-mot" value="afil"><span>Vínculos</span></label>
+          <label class="opcion"><input type="radio" name="mo-mot" value="mezcla"><span>Una mezcla</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="logro"><p>Hacer las cosas cada vez mejor.</p></div>
+        <div class="lab-panel" data-lab-panel="poder"><p>Tener impacto en otros.</p></div>
+        <div class="lab-panel" data-lab-panel="afil"><p>Estar cerca de otros.</p></div>
+        <div class="lab-panel" data-lab-panel="mezcla"><p>Depende del momento.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="motivo" data-lab-form-titulo="Tu motivo principal" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="mo-ej">Un ejemplo de mi vida</label><textarea class="lab-texto" id="mo-ej" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/david-mcclelland-y-las-necesidades-de-logro/">David McClelland</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="fracaso" aria-labelledby="t-fracaso">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-fracaso">Cómo explicás un fracaso</h2>
+      <p class="lab-estacion__bajada">Weiner mostró que atribuir a algo cambiante y controlable ayuda a volver a intentar.</p>
+      <form class="lab-tarjeta" data-lab-form="fracaso" data-lab-form-titulo="Cómo explicás un fracaso" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="fr-que">Un fracaso reciente y cómo lo expliqué</label><textarea class="lab-texto" id="fr-que" rows="1"></textarea></div>
+          <div><label for="fr-otra">Una explicación más controlable</label><textarea class="lab-texto" id="fr-otra" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/bernard-weiner-y-las-atribuciones/">Bernard Weiner</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="woop" aria-labelledby="t-woop">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-woop">Tu WOOP</h2>
+      <p class="lab-estacion__bajada">Oettingen y Gollwitzer: deseo, resultado, obstáculo y plan si-entonces.</p>
+      <form class="lab-tarjeta" data-lab-form="woop" data-lab-form-titulo="Tu WOOP" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="wo-w">Deseo</label><textarea class="lab-texto" id="wo-w" rows="1"></textarea></div>
+          <div><label for="wo-o">Mejor resultado</label><textarea class="lab-texto" id="wo-o" rows="1"></textarea></div>
+          <div><label for="wo-ob">Obstáculo interno</label><textarea class="lab-texto" id="wo-ob" rows="1"></textarea></div>
+          <div><label for="wo-p">Si aparece el obstáculo, entonces…</label><textarea class="lab-texto" id="wo-p" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/gabriele-oettingen-y-el-contraste-mental/">el método WOOP</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="motivacion-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si hace semanas que nada te interesa y te sentís sin energía, consultá con un profesional. Mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre motivación: . También está el <a href="/laboratorio-de-la-creatividad/">laboratorio de la creatividad</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Locke, E. A. y Latham, G. P. (2002). Building a practically useful theory of goal setting.</li>
+        <li>Oettingen, G. (2014). <em>Rethinking Positive Thinking</em>.</li>
+        <li>Gollwitzer, P. M. (1999). Implementation intentions.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

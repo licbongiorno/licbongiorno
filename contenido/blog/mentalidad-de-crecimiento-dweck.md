@@ -68,6 +68,8 @@ Está respaldado que las creencias sobre la capacidad se asocian, de manera mode
 
 Sobre la práctica que hace expertos, leé [Anders Ericsson](/recursos/anders-ericsson-y-la-practica-deliberada/); sobre las expectativas, [el efecto Pigmalión](/recursos/rosenthal-y-jacobson-el-efecto-pigmalion/).
 
+Sobre cómo explicamos el fracaso, leé [Bernard Weiner](/recursos/bernard-weiner-y-las-atribuciones/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la mentalidad de crecimiento?

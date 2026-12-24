@@ -1201,6 +1201,13 @@
   {"t": "Hacer una pausa con una tarea liviana puede ayudar a resolver un problema.", "r": "b", "e": "Es la incubación."},
   {"t": "Las lluvias de ideas sin reglas siempre generan más ideas que las personas solas.", "r": "a", "e": "Muchos estudios muestran lo contrario."}
   ]);
+  LAB.quiz("motivacion-mitos", [
+  {"t": "«Hacé lo mejor que puedas» motiva más que una meta específica.", "r": "a", "e": "Las metas específicas y desafiantes rinden más."},
+  {"t": "Fantasear con el éxito siempre aumenta el esfuerzo.", "r": "a", "e": "Solo fantasear puede reducirlo, según Oettingen."},
+  {"t": "Un plan «si pasa X, entonces haré Y» ayuda a cumplir metas.", "r": "b", "e": "Son las intenciones de implementación."},
+  {"t": "Premiar algo que ya nos gusta puede reducir el interés.", "r": "b", "e": "Es el efecto de sobrejustificación."},
+  {"t": "Atribuir un fracaso a la falta de capacidad ayuda a volver a intentarlo.", "r": "a", "e": "Ayuda más atribuirlo a algo cambiante y controlable."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

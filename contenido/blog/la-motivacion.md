@@ -83,6 +83,8 @@ Para profundizar, leé sobre [la teoría de la autodeterminación de Deci y Ryan
 
 Sobre la motivación en el trabajo, leé [Frederick Herzberg](/recursos/frederick-herzberg-y-los-dos-factores/) y [Douglas McGregor](/recursos/douglas-mcgregor-teoria-x-y-teoria-y/).
 
+Para más autores, leé [los autores de la psicología de la motivación](/recursos/autores-de-la-psicologia-de-la-motivacion/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la motivación?

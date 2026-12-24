@@ -50,6 +50,8 @@ Una madre quiere que su hijo lea. Si le paga por libro, puede lograr que lea en 
 
 Sobre la motivación en el deporte, leé [Joan Duda](/recursos/joan-duda-y-el-clima-motivacional/).
 
+Sobre el efecto de los premios, leé [el efecto de sobrejustificación](/recursos/el-efecto-de-sobrejustificacion/).
+
 ## Preguntas frecuentes
 
 ### ¿Cuáles son las tres necesidades psicológicas básicas?
