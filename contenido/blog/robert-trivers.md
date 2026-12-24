@@ -34,6 +34,8 @@ Un chico pide upa aunque ya puede caminar, y su mamá, cansada, lo apura. Triver
 
 - **Hipótesis influyentes,** con distinto grado de evidencia. La del autoengaño es la más especulativa.
 
+Sobre el autoengaño, leé también [el autoengaño](/recursos/el-autoengano/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es el altruismo recíproco?

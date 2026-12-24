@@ -65,6 +65,8 @@ Sobre la imagen ideal que los padres depositan en un hijo, leé [Serge Leclaire]
 
 Para la mirada de la psicología del self sobre el narcisismo, leé [la psicología del self después de Kohut](/recursos/la-psicologia-del-self/).
 
+Sobre la manipulación y la tríada oscura, leé [el maquiavelismo y la tríada oscura](/recursos/el-maquiavelismo-y-la-triada-oscura/).
+
 ## Para seguir
 
 Este artículo es informativo y no reemplaza una evaluación profesional.

@@ -69,6 +69,8 @@ Sobre el ciclo de la violencia, leé [Lenore Walker](/recursos/lenore-walker/); 
 
 Sobre los límites de etiquetas como «psicópata», leé [Robert Hare](/recursos/robert-hare-y-la-psicopatia/).
 
+Sobre una forma de manipulación psicológica, leé [el gaslighting](/recursos/el-gaslighting/).
+
 ## Preguntas frecuentes
 
 ### ¿La Línea 144 es gratuita?

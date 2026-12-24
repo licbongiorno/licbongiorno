@@ -837,6 +837,27 @@
   { t: "Estos ejercicios sirven para acercarse a la propia psique, no para diagnosticarla.", r: "b", e: "Y si una imagen te angustia, el laboratorio sugiere dejarla y volver a la respiración. Este trabajo, en la terapia junguiana, se acompaña con tiempo." },
   ]);
 
+  LAB.quiz("mentiras-cotidianas-mitos", [
+  {"t": "Solo las personas deshonestas mienten todos los días.", "r": "a", "e": "DePaulo encontró que casi todos decimos pequeñas mentiras a diario."},
+  {"t": "La mayoría de las mentiras cotidianas son pequeñas.", "r": "b", "e": "Sobre opiniones, sentimientos y planes."},
+  {"t": "Para Bok, las mentiras piadosas son siempre inocentes.", "r": "a", "e": "Se acumulan y pueden erosionar la confianza."},
+  {"t": "Los chicos empiezan a mentir alrededor de los 2 o 3 años.", "r": "b", "e": "Es parte del desarrollo de la teoría de la mente."},
+  {"t": "Castigar con dureza las mentiras vuelve más honestos a los chicos.", "r": "a", "e": "Talwar encontró que los volvía mejores mentirosos."}
+  ]);
+  LAB.quiz("engano-manipulacion-mitos", [
+  {"t": "La mayoría de las personas detecta mentiras con mucha precisión.", "r": "a", "e": "En promedio, alrededor del 54 %, apenas más que el azar."},
+  {"t": "Desviar la mirada es una señal segura de mentira.", "r": "a", "e": "Es un mito: no hay un gesto que delate siempre."},
+  {"t": "Creer por defecto lo que nos dicen es útil la mayoría de las veces.", "r": "b", "e": "Porque casi siempre la gente dice la verdad."},
+  {"t": "Cualquier desacuerdo sobre lo que pasó es gaslighting.", "r": "a", "e": "El gaslighting es un patrón repetido para hacer dudar al otro."},
+  {"t": "El maquiavelismo, el narcisismo y la psicopatía forman la tríada oscura.", "r": "b", "e": "La propusieron Paulhus y Williams en 2002."}
+  ]);
+  LAB.quiz("secretos-autoengano-mitos", [
+  {"t": "Una persona promedio guarda unos 13 secretos.", "r": "b", "e": "Según el estudio de Slepian y colegas."},
+  {"t": "Lo que más pesa de un secreto es ocultarlo en una conversación.", "r": "a", "e": "Pesa más volver a pensar en él a solas."},
+  {"t": "Un poco de optimismo ilusorio puede proteger el ánimo.", "r": "b", "e": "Taylor y Brown lo llamaron ilusiones positivas."},
+  {"t": "La mentira patológica es un diagnóstico oficial del DSM.", "r": "a", "e": "No figura como diagnóstico propio."},
+  {"t": "Algunos primates engañan a otros para obtener comida.", "r": "b", "e": "Byrne y Whiten reunieron cientos de casos."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

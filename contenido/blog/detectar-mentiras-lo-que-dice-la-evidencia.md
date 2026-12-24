@@ -42,6 +42,8 @@ Alguien desconfía de su pareja porque «se puso nervioso cuando le pregunté».
 - **Las microexpresiones** tienen mucha difusión y poca evidencia como detector de mentiras.
 - **Los riesgos.** Confiar en señales falsas puede llevar a acusar a inocentes, como muestran [las falsas confesiones](/recursos/saul-kassin-y-las-falsas-confesiones/).
 
+Para conocer a los autores que estudiaron la mentira, leé [los autores de la psicología de la mentira](/recursos/autores-de-la-psicologia-de-la-mentira/).
+
 ## Preguntas frecuentes
 
 ### ¿Se puede saber si alguien miente por su lenguaje corporal?

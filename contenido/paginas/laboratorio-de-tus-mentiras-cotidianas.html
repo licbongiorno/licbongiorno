@@ -1,0 +1,155 @@
+<!--{
+  "ruta": "/laboratorio-de-tus-mentiras-cotidianas/",
+  "titulo": "Laboratorio de tus mentiras cotidianas: DePaulo y Bok",
+  "descripcion": "Ejercicios de psicología de la mentira: tu diario de mentiras, por qué mentís, la prueba de la publicidad de Bok y las mentiras de la infancia.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Tus mentiras cotidianas",
+      "/laboratorio-de-tus-mentiras-cotidianas/"
+    ]
+  ],
+  "antetitulo": "Psicología de la mentira",
+  "h1": "Laboratorio de <em>tus mentiras cotidianas</em>",
+  "bajada": "¿Cuántas veces mentiste esta semana? Estos ejercicios toman a Bella DePaulo, Sissela Bok y Victoria Talwar.",
+  "respuesta": "El laboratorio de tus mentiras cotidianas propone ejercicios inspirados en Bella DePaulo, Sissela Bok y Victoria Talwar: anotar tus mentiras de un día, pensar para qué las decís, ponerlas a prueba con la mirada de quien las recibe y recordar cómo aprendiste a mentir de chico.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de tus mentiras cotidianas",
+  "articulos": [
+    "autores-de-la-psicologia-de-la-mentira",
+    "bella-depaulo-y-las-mentiras-cotidianas",
+    "sissela-bok-y-la-etica-de-la-mentira",
+    "victoria-talwar-y-las-mentiras-infantiles"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios te invitan a mirar tus propias mentiras, las que te dicen y las que te decís. No buscan juzgarte: casi todos mentimos un poco.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Bella DePaulo pidió a personas que anotaran sus mentiras durante una semana. Sissela Bok propuso que toda mentira necesita una justificación. Victoria Talwar estudió cómo aprenden a mentir los chicos.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-de-la-mentira/">los autores de la psicología de la mentira</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con honestidad.</strong> Nadie más lo lee.</li>
+        <li><strong>Sin juicio.</strong> Todos mentimos alguna vez.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#diario">Tu diario de mentiras</a>
+      <a href="#para">Para qué mentís</a>
+      <a href="#publicidad">La prueba de la publicidad</a>
+      <a href="#infancia">Las mentiras de la infancia</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="diario" aria-labelledby="t-diario">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-diario">Tu diario de mentiras</h2>
+      <p class="lab-estacion__bajada">DePaulo encontró que decimos entre una y dos mentiras por día, casi siempre pequeñas.</p>
+      <form class="lab-tarjeta" data-lab-form="diario" data-lab-form-titulo="Tu diario de mentiras" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="di-hoy">Las mentiras que dije hoy, aunque sean chiquitas</label><textarea class="lab-texto" id="di-hoy" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/bella-depaulo-y-las-mentiras-cotidianas/">Bella DePaulo</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="para" aria-labelledby="t-para">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-para">Para qué mentís</h2>
+      <p class="lab-estacion__bajada">Muchas mentiras buscan quedar bien o no herir al otro.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Mi motivo más frecuente">
+          <label class="opcion"><input type="radio" name="mn-para" value="quedar" checked><span>Quedar bien</span></label>
+          <label class="opcion"><input type="radio" name="mn-para" value="cuidar"><span>No herir</span></label>
+          <label class="opcion"><input type="radio" name="mn-para" value="evitar"><span>Evitar un conflicto</span></label>
+          <label class="opcion"><input type="radio" name="mn-para" value="salir"><span>Salir de un compromiso</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="quedar"><p>Mostrarme mejor.</p></div>
+        <div class="lab-panel" data-lab-panel="cuidar"><p>Cuidar al otro.</p></div>
+        <div class="lab-panel" data-lab-panel="evitar"><p>Que no se enoje.</p></div>
+        <div class="lab-panel" data-lab-panel="salir"><p>No ir o no hacer algo.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="para" data-lab-form-titulo="Para qué mentís" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="pa-verdad">Qué pasaría si dijera la verdad</label><textarea class="lab-texto" id="pa-verdad" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Las mentiras piadosas también se acumulan.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="publicidad" aria-labelledby="t-publicidad">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-publicidad">La prueba de la publicidad</h2>
+      <p class="lab-estacion__bajada">Bok propuso preguntarse si defenderíamos la mentira ante la persona engañada.</p>
+      <form class="lab-tarjeta" data-lab-form="publicidad" data-lab-form-titulo="La prueba de la publicidad" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="pu-mentira">Una mentira que dije hace poco</label><textarea class="lab-texto" id="pu-mentira" rows="1"></textarea></div>
+          <div><label for="pu-otro">Qué sentiría esa persona si se enterara</label><textarea class="lab-texto" id="pu-otro" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/sissela-bok-y-la-etica-de-la-mentira/">Sissela Bok</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="infancia" aria-labelledby="t-infancia">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-infancia">Las mentiras de la infancia</h2>
+      <p class="lab-estacion__bajada">Talwar mostró que los castigos duros vuelven a los chicos mejores mentirosos.</p>
+      <form class="lab-tarjeta" data-lab-form="infancia" data-lab-form-titulo="Las mentiras de la infancia" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="in-recuerdo">Una mentira que dije de chico y por qué</label><textarea class="lab-texto" id="in-recuerdo" rows="1"></textarea></div>
+          <div><label for="in-casa">Qué pasaba en casa cuando alguien decía la verdad</label><textarea class="lab-texto" id="in-casa" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/victoria-talwar-y-las-mentiras-infantiles/">Victoria Talwar</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="mentiras-cotidianas-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si en tu vínculo alguien te hace dudar todo el tiempo de lo que ves o sentís, o hay violencia, pedí ayuda. En Argentina, la Línea 144 atiende violencia de género. Si estás en riesgo, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre psicología de la mentira: el <a href="/laboratorio-del-engano-y-la-manipulacion/">laboratorio del engaño y la manipulación</a>, el <a href="/laboratorio-de-los-secretos-y-el-autoengano/">laboratorio de los secretos y el autoengaño</a>. También está el <a href="/laboratorio-de-asertividad/">laboratorio de asertividad</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>DePaulo, B. M. et al. (1996). Lying in everyday life.</li>
+        <li>Bok, S. (1978). <em>Lying</em>.</li>
+        <li>Talwar, V. y Lee, K. (2011). A punitive environment fosters children's dishonesty.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

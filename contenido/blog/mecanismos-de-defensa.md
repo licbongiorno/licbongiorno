@@ -76,6 +76,8 @@ La técnica clásica es señalar la defensa en el momento en que aparece, con ta
 
 Sobre el humor como defensa, leé [el humor como defensa madura](/recursos/el-humor-como-defensa-madura/).
 
+Sobre cómo nos engañamos a nosotros mismos, leé [el autoengaño](/recursos/el-autoengano/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué son los mecanismos de defensa?

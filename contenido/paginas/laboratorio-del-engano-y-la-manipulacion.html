@@ -1,0 +1,157 @@
+<!--{
+  "ruta": "/laboratorio-del-engano-y-la-manipulacion/",
+  "titulo": "Laboratorio del engaño y la manipulación",
+  "descripcion": "Ejercicios de psicología de la mentira: la verdad por defecto, preguntar detalles, señales de gaslighting y cómo frenar la manipulación.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Engaño y manipulación",
+      "/laboratorio-del-engano-y-la-manipulacion/"
+    ]
+  ],
+  "antetitulo": "Psicología de la mentira",
+  "h1": "Laboratorio del <em>engaño y la manipulación</em>",
+  "bajada": "¿Cómo darte cuenta de que te engañan? Estos ejercicios toman a Timothy Levine, Aldert Vrij, el gaslighting y el maquiavelismo.",
+  "respuesta": "El laboratorio del engaño y la manipulación propone ejercicios inspirados en Timothy Levine, Aldert Vrij, el gaslighting y el maquiavelismo: entender por qué creemos por defecto, preguntar detalles en lugar de mirar gestos, reconocer señales de gaslighting y frenar a quien manipula.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio del engaño y la manipulación",
+  "articulos": [
+    "autores-de-la-psicologia-de-la-mentira",
+    "timothy-levine-y-la-verdad-por-defecto",
+    "aldert-vrij-y-la-carga-cognitiva",
+    "el-gaslighting",
+    "el-maquiavelismo-y-la-triada-oscura"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios te invitan a mirar tus propias mentiras, las que te dicen y las que te decís. No buscan juzgarte: casi todos mentimos un poco.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Timothy Levine mostró que creemos por defecto. Aldert Vrij, que mentir cuesta más que decir la verdad. El gaslighting y el maquiavelismo son formas de engaño que dañan los vínculos.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-de-la-mentira/">los autores de la psicología de la mentira</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con honestidad.</strong> Nadie más lo lee.</li>
+        <li><strong>Sin juicio.</strong> Todos mentimos alguna vez.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#defecto">La verdad por defecto</a>
+      <a href="#detalles">Preguntar detalles</a>
+      <a href="#gas">Señales de gaslighting</a>
+      <a href="#limite">Frenar la manipulación</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="defecto" aria-labelledby="t-defecto">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-defecto">La verdad por defecto</h2>
+      <p class="lab-estacion__bajada">Levine propuso que creemos lo que nos dicen, salvo que algo nos haga dudar.</p>
+      <form class="lab-tarjeta" data-lab-form="defecto" data-lab-form-titulo="La verdad por defecto" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="de-crei">Una vez que me engañaron porque no se me ocurrió dudar</label><textarea class="lab-texto" id="de-crei" rows="1"></textarea></div>
+          <div><label for="de-señal">Qué señal concreta podría haberme alertado</label><textarea class="lab-texto" id="de-señal" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/timothy-levine-y-la-verdad-por-defecto/">Timothy Levine</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="detalles" aria-labelledby="t-detalles">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-detalles">Preguntar detalles</h2>
+      <p class="lab-estacion__bajada">Vrij mostró que los gestos no delatan la mentira, pero los detalles verificables ayudan.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Cuando sospecho de alguien, me fijo en">
+          <label class="opcion"><input type="radio" name="mn-gesto" value="mirada" checked><span>Su mirada</span></label>
+          <label class="opcion"><input type="radio" name="mn-gesto" value="nervios"><span>Sus nervios</span></label>
+          <label class="opcion"><input type="radio" name="mn-gesto" value="detalles"><span>Los detalles</span></label>
+          <label class="opcion"><input type="radio" name="mn-gesto" value="hechos"><span>Los hechos</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="mirada"><p>Es un mito: no delata.</p></div>
+        <div class="lab-panel" data-lab-panel="nervios"><p>Puede estar nervioso sin mentir.</p></div>
+        <div class="lab-panel" data-lab-panel="detalles"><p>Lo que se puede comprobar.</p></div>
+        <div class="lab-panel" data-lab-panel="hechos"><p>Lo que sé por otros medios.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="detalles" data-lab-form-titulo="Preguntar detalles" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="dt-pregunta">Una pregunta concreta que podría hacer la próxima vez</label><textarea class="lab-texto" id="dt-pregunta" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/aldert-vrij-y-la-carga-cognitiva/">Aldert Vrij</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="gas" aria-labelledby="t-gas">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-gas">Señales de gaslighting</h2>
+      <p class="lab-estacion__bajada">El gaslighting busca que dudes de tu memoria y tu percepción.</p>
+      <form class="lab-tarjeta" data-lab-form="gas" data-lab-form-titulo="Señales de gaslighting" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ga-frase">Una frase que me hizo dudar de lo que viví</label><textarea class="lab-texto" id="ga-frase" rows="1"></textarea></div>
+          <div><label for="ga-registro">Qué podría anotar para tener mi propio registro</label><textarea class="lab-texto" id="ga-registro" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/el-gaslighting/">el gaslighting</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="limite" aria-labelledby="t-limite">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-limite">Frenar la manipulación</h2>
+      <p class="lab-estacion__bajada">Las personas con rasgos maquiavélicos usan halagos, culpa y presión.</p>
+      <form class="lab-tarjeta" data-lab-form="limite" data-lab-form-titulo="Frenar la manipulación" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="li-tactica">La táctica que más me cuesta resistir</label><textarea class="lab-texto" id="li-tactica" rows="1"></textarea></div>
+          <div><label for="li-frase">Una frase para tomarme tiempo: por ejemplo, «lo pienso y te digo»</label><textarea class="lab-texto" id="li-frase" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/el-maquiavelismo-y-la-triada-oscura/">el maquiavelismo</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="engano-manipulacion-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si en tu vínculo alguien te hace dudar todo el tiempo de lo que ves o sentís, o hay violencia, pedí ayuda. En Argentina, la Línea 144 atiende violencia de género. Si estás en riesgo, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre psicología de la mentira: el <a href="/laboratorio-de-tus-mentiras-cotidianas/">laboratorio de tus mentiras cotidianas</a>, el <a href="/laboratorio-de-los-secretos-y-el-autoengano/">laboratorio de los secretos y el autoengaño</a>. También está el <a href="/laboratorio-de-asertividad/">laboratorio de asertividad</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Levine, T. R. (2020). <em>Duped</em>.</li>
+        <li>Vrij, A. (2008). <em>Detecting Lies and Deceit</em>.</li>
+        <li>Sweet, P. L. (2019). The sociology of gaslighting.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}
