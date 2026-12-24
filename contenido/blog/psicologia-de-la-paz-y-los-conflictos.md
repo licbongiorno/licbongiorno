@@ -75,6 +75,8 @@ Una escuela donde chicos de distintos barrios arman juntos un proyecto con un ob
 
 Si un conflicto o un hecho de violencia vivido marcó tu vida o la de tu familia, y aparecen angustia persistente, pesadillas, evitación o desconfianza generalizada, conviene consultar con un profesional con formación en trauma. No hay que esperar a que el conflicto esté «resuelto» para pedir ayuda.
 
+Para los autores de este campo, leé [los autores de la psicología de la paz](/recursos/autores-de-la-psicologia-de-la-paz/).
+
 ## Para seguir
 
 Ubicá este campo en el [mapa de la psicología](/recursos/mapa-de-la-psicologia/) y buscá los términos en el [glosario clínico](/glosario-clinico/). Para mirar áreas vecinas: [Kurt Lewin y la psicología social](/recursos/kurt-lewin-y-la-psicologia-social/) y [Stanley Milgram](/recursos/stanley-milgram/). Para llevar estas ideas a la convivencia cotidiana, [cultura de paz](/recursos/cultura-de-paz/) y el [laboratorio de cultura de paz](/laboratorio-de-cultura-de-paz/).

@@ -33,6 +33,8 @@ Dos áreas de una empresa que se pelean empiezan a colaborar cuando aparece un p
 
 - **Revisiones.** Investigaciones históricas, como la de Gina Perry, mostraron que los experimentadores intervinieron más de lo que se contó, y que un estudio anterior fracasó.
 
+Sobre la hipótesis que su experimento ilustra, leé [la hipótesis del contacto](/recursos/la-hipotesis-del-contacto/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué fue el experimento de Robbers Cave?

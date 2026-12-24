@@ -1,0 +1,153 @@
+<!--{
+  "ruta": "/laboratorio-de-la-cooperacion-y-el-conflicto/",
+  "titulo": "Laboratorio de la cooperación y el conflicto: Deutsch",
+  "descripcion": "Ejercicios de psicología de la paz: metas vinculadas, intereses detrás de las posiciones, opciones de beneficio mutuo y tu alternativa.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Cooperación y conflicto",
+      "/laboratorio-de-la-cooperacion-y-el-conflicto/"
+    ]
+  ],
+  "antetitulo": "Psicología de la paz",
+  "h1": "Laboratorio de <em>la cooperación y el conflicto</em>",
+  "bajada": "¿Tu conflicto es destructivo o constructivo? Estos ejercicios toman a Morton Deutsch, Fisher y Ury y Herbert Kelman.",
+  "respuesta": "El laboratorio de la cooperación y el conflicto propone ejercicios inspirados en Morton Deutsch, Fisher y Ury y Herbert Kelman: mirar si las metas están vinculadas, encontrar los intereses detrás de las posiciones, inventar opciones de beneficio mutuo y conocer tu alternativa.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de la cooperación y el conflicto",
+  "articulos": [
+    "autores-de-la-psicologia-de-la-paz",
+    "morton-deutsch-y-la-cooperacion",
+    "fisher-y-ury-la-negociacion-por-principios",
+    "herbert-kelman-y-los-talleres-de-resolucion"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios no te piden ceder ni perdonar. Sirven para mirar tus conflictos desde otro ángulo.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Morton Deutsch estudió cuándo cooperamos y cuándo competimos. Fisher y Ury enseñaron a negociar mirando intereses. Herbert Kelman reunió a adversarios para escuchar las necesidades del otro.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-de-la-paz/">los autores de la psicología de la paz</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con un conflicto real.</strong> Mejor uno leve o moderado.</li>
+        <li><strong>Sin buscar culpables.</strong> Primero entender.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#metas">Metas vinculadas</a>
+      <a href="#intereses">Intereses, no posiciones</a>
+      <a href="#opciones">Opciones de beneficio mutuo</a>
+      <a href="#maan">Tu alternativa</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="metas" aria-labelledby="t-metas">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-metas">Metas vinculadas</h2>
+      <p class="lab-estacion__bajada">Deutsch mostró que cooperamos cuando nuestras metas están unidas.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="En tu conflicto">
+          <label class="opcion"><input type="radio" name="pz-tipo" value="competir" checked><span>Competimos</span></label>
+          <label class="opcion"><input type="radio" name="pz-tipo" value="cooperar"><span>Podríamos cooperar</span></label>
+          <label class="opcion"><input type="radio" name="pz-tipo" value="nose"><span>No sé</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="competir"><p>Si uno gana, el otro pierde.</p></div>
+        <div class="lab-panel" data-lab-panel="cooperar"><p>Hay algo que los dos queremos.</p></div>
+        <div class="lab-panel" data-lab-panel="nose"><p>No lo había pensado.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="metas" data-lab-form-titulo="Metas vinculadas" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="me-comun">Algo que los dos queremos</label><textarea class="lab-texto" id="me-comun" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/morton-deutsch-y-la-cooperacion/">Morton Deutsch</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="intereses" aria-labelledby="t-intereses">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-intereses">Intereses, no posiciones</h2>
+      <p class="lab-estacion__bajada">Fisher y Ury proponen preguntar para qué.</p>
+      <form class="lab-tarjeta" data-lab-form="intereses" data-lab-form-titulo="Intereses, no posiciones" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="in-pos">Lo que pido (mi posición)</label><textarea class="lab-texto" id="in-pos" rows="1"></textarea></div>
+          <div><label for="in-para">Para qué lo quiero (mi interés)</label><textarea class="lab-texto" id="in-para" rows="1"></textarea></div>
+          <div><label for="in-otro">Para qué lo querrá el otro</label><textarea class="lab-texto" id="in-otro" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/fisher-y-ury-la-negociacion-por-principios/">Fisher y Ury</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="opciones" aria-labelledby="t-opciones">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-opciones">Opciones de beneficio mutuo</h2>
+      <p class="lab-estacion__bajada">Antes de decidir, inventar varias opciones.</p>
+      <form class="lab-tarjeta" data-lab-form="opciones" data-lab-form-titulo="Opciones de beneficio mutuo" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="op-lista">Tres opciones que nos sirvan a los dos</label><textarea class="lab-texto" id="op-lista" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">No juzgues mientras inventás.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="maan" aria-labelledby="t-maan">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-maan">Tu alternativa</h2>
+      <p class="lab-estacion__bajada">El MAAN es lo que harías si no hay acuerdo.</p>
+      <form class="lab-tarjeta" data-lab-form="maan" data-lab-form-titulo="Tu alternativa" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ma-que">Qué haría si no llegamos a un acuerdo</label><textarea class="lab-texto" id="ma-que" rows="1"></textarea></div>
+          <div><label for="ma-escuchar">Qué necesito escuchar del otro, como en los talleres de Kelman</label><textarea class="lab-texto" id="ma-escuchar" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/herbert-kelman-y-los-talleres-de-resolucion/">Herbert Kelman</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="cooperacion-conflicto-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si estás en una situación de violencia, tu seguridad es lo primero: no hace falta negociar ni perdonar. Buscá ayuda; mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre psicología de la paz: el <a href="/laboratorio-de-las-narrativas-del-conflicto/">laboratorio de las narrativas del conflicto</a>, el <a href="/laboratorio-de-la-reconciliacion/">laboratorio de la reconciliación</a>. También está el <a href="/laboratorio-de-cultura-de-paz/">laboratorio de cultura de paz</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Deutsch, M. (1973). <em>The Resolution of Conflict</em>.</li>
+        <li>Fisher, R., Ury, W. y Patton, B. (2011). <em>Getting to Yes</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

@@ -61,6 +61,8 @@ La paz grande también se hace con gestos pequeños. Algunos ejemplos que conect
 
 El [laboratorio de cultura de paz](/laboratorio-de-cultura-de-paz/) propone reconocer los tres tipos de violencia de Galtung, buscar metas comunes en un conflicto cercano y preparar una conversación restaurativa.
 
+Sobre la violencia estructural y cultural, leé [Johan Galtung](/recursos/johan-galtung-y-la-violencia-estructural/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué diferencia hay entre paz negativa y paz positiva?

@@ -1,0 +1,151 @@
+<!--{
+  "ruta": "/laboratorio-de-las-narrativas-del-conflicto/",
+  "titulo": "Laboratorio de las narrativas del conflicto: Bar-Tal",
+  "descripcion": "Ejercicios de psicología de la paz: tu relato del conflicto, la violencia que no se ve, el relato del otro y un contacto posible.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Narrativas del conflicto",
+      "/laboratorio-de-las-narrativas-del-conflicto/"
+    ]
+  ],
+  "antetitulo": "Psicología de la paz",
+  "h1": "Laboratorio de <em>las narrativas del conflicto</em>",
+  "bajada": "¿Qué historia te contás sobre tu conflicto? Estos ejercicios toman a Daniel Bar-Tal, Johan Galtung y la hipótesis del contacto.",
+  "respuesta": "El laboratorio de las narrativas del conflicto propone ejercicios inspirados en Daniel Bar-Tal, Johan Galtung y la hipótesis del contacto: revisar tu relato del conflicto, reconocer la violencia que no se ve, imaginar el relato del otro y pensar un contacto posible.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de las narrativas del conflicto",
+  "articulos": [
+    "autores-de-la-psicologia-de-la-paz",
+    "daniel-bar-tal-y-el-ethos-del-conflicto",
+    "johan-galtung-y-la-violencia-estructural",
+    "la-hipotesis-del-contacto"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios no te piden ceder ni perdonar. Sirven para mirar tus conflictos desde otro ángulo.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Daniel Bar-Tal mostró que los conflictos largos se sostienen con relatos compartidos. Johan Galtung distinguió la violencia directa de la estructural y la cultural. La hipótesis del contacto propone que conocer al otro reduce el prejuicio.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-de-la-paz/">los autores de la psicología de la paz</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con un conflicto real.</strong> Mejor uno leve o moderado.</li>
+        <li><strong>Sin buscar culpables.</strong> Primero entender.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#relato">Tu relato</a>
+      <a href="#invisible">La violencia que no se ve</a>
+      <a href="#otro">El relato del otro</a>
+      <a href="#contacto">Un contacto posible</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="relato" aria-labelledby="t-relato">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-relato">Tu relato</h2>
+      <p class="lab-estacion__bajada">Bar-Tal describió creencias como la propia victimización y la maldad del otro.</p>
+      <form class="lab-tarjeta" data-lab-form="relato" data-lab-form-titulo="Tu relato" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="re-yo">Cómo cuento el conflicto (quién empezó, quién sufre)</label><textarea class="lab-texto" id="re-yo" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/daniel-bar-tal-y-el-ethos-del-conflicto/">Daniel Bar-Tal</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="invisible" aria-labelledby="t-invisible">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-invisible">La violencia que no se ve</h2>
+      <p class="lab-estacion__bajada">Galtung habló de violencia estructural y cultural.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="En tu entorno">
+          <label class="opcion"><input type="radio" name="pz-vio" value="directa" checked><span>Directa</span></label>
+          <label class="opcion"><input type="radio" name="pz-vio" value="estructural"><span>Estructural</span></label>
+          <label class="opcion"><input type="radio" name="pz-vio" value="cultural"><span>Cultural</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="directa"><p>Golpes, insultos, amenazas.</p></div>
+        <div class="lab-panel" data-lab-panel="estructural"><p>Desigualdades que dañan.</p></div>
+        <div class="lab-panel" data-lab-panel="cultural"><p>Ideas o chistes que justifican.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="invisible" data-lab-form-titulo="La violencia que no se ve" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="in-ej">Un ejemplo</label><textarea class="lab-texto" id="in-ej" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/johan-galtung-y-la-violencia-estructural/">Johan Galtung</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="otro" aria-labelledby="t-otro">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-otro">El relato del otro</h2>
+      <p class="lab-estacion__bajada">Imaginar cómo cuenta el otro la misma historia.</p>
+      <form class="lab-tarjeta" data-lab-form="otro" data-lab-form-titulo="El relato del otro" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ot-cuenta">Cómo contaría el otro este conflicto</label><textarea class="lab-texto" id="ot-cuenta" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">No hace falta estar de acuerdo para entender.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="contacto" aria-labelledby="t-contacto">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-contacto">Un contacto posible</h2>
+      <p class="lab-estacion__bajada">Allport propuso que el contacto con metas comunes reduce el prejuicio.</p>
+      <form class="lab-tarjeta" data-lab-form="contacto" data-lab-form-titulo="Un contacto posible" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="co-grupo">Un grupo sobre el que tengo prejuicios</label><textarea class="lab-texto" id="co-grupo" rows="1"></textarea></div>
+          <div><label for="co-meta">Una actividad en común donde podría conocer a alguien</label><textarea class="lab-texto" id="co-meta" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/la-hipotesis-del-contacto/">la hipótesis del contacto</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="narrativas-conflicto-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si estás en una situación de violencia, tu seguridad es lo primero: no hace falta negociar ni perdonar. Buscá ayuda; mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre psicología de la paz: el <a href="/laboratorio-de-la-cooperacion-y-el-conflicto/">laboratorio de la cooperación y el conflicto</a>, el <a href="/laboratorio-de-la-reconciliacion/">laboratorio de la reconciliación</a>. También está el <a href="/laboratorio-de-cultura-de-paz/">laboratorio de cultura de paz</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Bar-Tal, D. (2013). <em>Intractable Conflicts</em>.</li>
+        <li>Galtung, J. (1969). Violence, peace, and peace research.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

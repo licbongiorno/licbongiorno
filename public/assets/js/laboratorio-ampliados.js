@@ -837,6 +837,27 @@
   { t: "Estos ejercicios sirven para acercarse a la propia psique, no para diagnosticarla.", r: "b", e: "Y si una imagen te angustia, el laboratorio sugiere dejarla y volver a la respiración. Este trabajo, en la terapia junguiana, se acompaña con tiempo." },
   ]);
 
+  LAB.quiz("cooperacion-conflicto-mitos", [
+  {"t": "Según Deutsch, todo conflicto es destructivo.", "r": "a", "e": "Puede ser constructivo."},
+  {"t": "Centrarse en los intereses ayuda más que discutir posiciones.", "r": "b", "e": "Según Fisher y Ury."},
+  {"t": "El MAAN es lo que harías si no hay acuerdo.", "r": "b", "e": "Mejor alternativa a un acuerdo negociado."},
+  {"t": "Los talleres de Kelman buscaban firmar acuerdos obligatorios.", "r": "a", "e": "Buscaban entender al otro."},
+  {"t": "La cooperación tiende a generar más cooperación.", "r": "b", "e": "La ley rudimentaria de Deutsch."}
+  ]);
+  LAB.quiz("narrativas-conflicto-mitos", [
+  {"t": "La violencia estructural puede dañar sin un agresor visible.", "r": "b", "e": "Según Galtung."},
+  {"t": "Paz es solo ausencia de guerra.", "r": "a", "e": "Galtung habló también de paz positiva."},
+  {"t": "Las creencias compartidas pueden sostener un conflicto largo.", "r": "b", "e": "El ethos del conflicto de Bar-Tal."},
+  {"t": "Cualquier contacto entre grupos reduce el prejuicio.", "r": "a", "e": "El contacto negativo puede aumentarlo."},
+  {"t": "Pettigrew y Tropp encontraron que el contacto reduce el prejuicio en general.", "r": "b", "e": "En más de 500 estudios."}
+  ]);
+  LAB.quiz("reconciliacion-mitos", [
+  {"t": "La violencia colectiva suele avanzar por pasos pequeños.", "r": "b", "e": "El continuo de destrucción."},
+  {"t": "Los espectadores no influyen en la violencia.", "r": "a", "e": "Su silencio habilita."},
+  {"t": "Perdonar obliga a reconciliarse con quien hizo daño.", "r": "a", "e": "Se puede perdonar sin reconciliarse."},
+  {"t": "Worthington distinguió el perdón decisional del emocional.", "r": "b", "e": "Dos procesos distintos."},
+  {"t": "Reconciliarse es olvidar lo que pasó.", "r": "a", "e": "La memoria es parte de la reconciliación."}
+  ]);
   LAB.quiz("ritmo-sueno-mitos", [
   {"t": "Según Borbély, el sueño se regula por la presión de sueño y por un reloj interno.", "r": "b", "e": "El modelo de dos procesos."},
   {"t": "Una siesta larga a la tarde no afecta el sueño nocturno.", "r": "a", "e": "Puede gastar la presión de sueño."},

@@ -71,6 +71,8 @@ También conviene saber que la CNV coincide con ideas de otras tradiciones, como
 
 En consulta, la CNV sirve como un andamio: ayuda a separar lo observable de lo interpretado y a nombrar emociones con precisión. Cuando la persona queda enganchada con frases como «sé que tengo que pedirlo así, pero no puedo», se pasa de la técnica a la historia: qué le impide pedir, qué temió la última vez que lo hizo. Para esa parte son útiles la mirada psicoanalítica de los vínculos y el trabajo con [límites sanos](/recursos/limites-sanos-en-los-vinculos/).
 
+Para negociar mirando intereses, leé [Fisher y Ury](/recursos/fisher-y-ury-la-negociacion-por-principios/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la comunicación no violenta?
