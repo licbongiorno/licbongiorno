@@ -1,0 +1,154 @@
+<!--{
+  "ruta": "/laboratorio-del-tiempo-que-se-estira/",
+  "titulo": "Laboratorio del tiempo que se estira: Fraisse y Wittmann",
+  "descripcion": "Ejercicios de psicología del tiempo: el presente psicológico, la paradoja de las vacaciones, el tiempo en el susto y el tiempo en el cuerpo.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "El tiempo que se estira",
+      "/laboratorio-del-tiempo-que-se-estira/"
+    ]
+  ],
+  "antetitulo": "Psicología del tiempo",
+  "h1": "Laboratorio del <em>tiempo que se estira</em>",
+  "bajada": "¿Por qué algunos minutos son eternos y algunos años vuelan? Estos ejercicios toman a Paul Fraisse, Zakay y Block, David Eagleman y Marc Wittmann.",
+  "respuesta": "El laboratorio del tiempo que se estira propone ejercicios inspirados en Paul Fraisse, Zakay y Block, David Eagleman y Marc Wittmann: notar cuánto dura tu ahora, pensar qué semanas te quedaron en la memoria, recordar un susto y sentir el tiempo en el cuerpo.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio del tiempo que se estira",
+  "articulos": [
+    "autores-de-la-psicologia-del-tiempo",
+    "paul-fraisse-y-el-presente-psicologico",
+    "la-paradoja-de-las-vacaciones",
+    "david-eagleman-y-el-tiempo-en-el-peligro",
+    "marc-wittmann-y-el-tiempo-sentido"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios te invitan a mirar cómo vivís el tiempo: cuándo se estira, hacia dónde mirás y cómo imaginás tu futuro. No hay una forma correcta de vivirlo.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Paul Fraisse estudió el presente psicológico. Zakay y Block explicaron por qué el tiempo se estira o se encoge. David Eagleman, si se frena en el peligro. Marc Wittmann, cómo lo sentimos con el cuerpo.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-del-tiempo/">los autores de la psicología del tiempo</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con honestidad.</strong> Nadie más lo lee.</li>
+        <li><strong>Sin apuro.</strong> Tomate tu tiempo.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#ahora">Cuánto dura tu ahora</a>
+      <a href="#vacaciones">Tu paradoja de las vacaciones</a>
+      <a href="#susto">El tiempo en un susto</a>
+      <a href="#cuerpo">El tiempo en el cuerpo</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="ahora" aria-labelledby="t-ahora">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-ahora">Cuánto dura tu ahora</h2>
+      <p class="lab-estacion__bajada">Fraisse propuso que el presente psicológico dura unos pocos segundos.</p>
+      <form class="lab-tarjeta" data-lab-form="ahora" data-lab-form-titulo="Cuánto dura tu ahora" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ah-prueba">Cerrá los ojos y contá en silencio hasta sentir que pasaron diez segundos. Mirá el reloj: ¿cuánto pasó?</label><textarea class="lab-texto" id="ah-prueba" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/paul-fraisse-y-el-presente-psicologico/">Paul Fraisse</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="vacaciones" aria-labelledby="t-vacaciones">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-vacaciones">Tu paradoja de las vacaciones</h2>
+      <p class="lab-estacion__bajada">Lo que vuela mientras pasa puede parecer largo al recordarlo, y al revés.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Mi última semana, al recordarla">
+          <label class="opcion"><input type="radio" name="ti-semana" value="larga" checked><span>Parece larga</span></label>
+          <label class="opcion"><input type="radio" name="ti-semana" value="corta"><span>Parece que no existió</span></label>
+          <label class="opcion"><input type="radio" name="ti-semana" value="mezcla"><span>Una mezcla</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="larga"><p>Pasaron muchas cosas.</p></div>
+        <div class="lab-panel" data-lab-panel="corta"><p>Fue todo rutina.</p></div>
+        <div class="lab-panel" data-lab-panel="mezcla"><p>Algunos días se destacan.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="vacaciones" data-lab-form-titulo="Tu paradoja de las vacaciones" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="va-nuevo">Una novedad pequeña que podría sumar la próxima semana</label><textarea class="lab-texto" id="va-nuevo" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/la-paradoja-de-las-vacaciones/">la paradoja de las vacaciones</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="susto" aria-labelledby="t-susto">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-susto">El tiempo en un susto</h2>
+      <p class="lab-estacion__bajada">Eagleman mostró que el miedo no frena el tiempo, pero deja recuerdos más densos.</p>
+      <form class="lab-tarjeta" data-lab-form="susto" data-lab-form-titulo="El tiempo en un susto" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="su-recuerdo">Un momento de susto que recuerdo como en cámara lenta</label><textarea class="lab-texto" id="su-recuerdo" rows="1"></textarea></div>
+          <div><label for="su-detalle">Qué detalles recuerdo con claridad</label><textarea class="lab-texto" id="su-detalle" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/david-eagleman-y-el-tiempo-en-el-peligro/">David Eagleman</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="cuerpo" aria-labelledby="t-cuerpo">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-cuerpo">El tiempo en el cuerpo</h2>
+      <p class="lab-estacion__bajada">Wittmann propuso que sentimos el tiempo a través del cuerpo.</p>
+      <form class="lab-tarjeta" data-lab-form="cuerpo" data-lab-form-titulo="El tiempo en el cuerpo" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="cu-espera">Durante una espera, qué siento en el cuerpo</label><textarea class="lab-texto" id="cu-espera" rows="1"></textarea></div>
+          <div><label for="cu-cambio">Qué cambia en la sensación del tiempo si respiro lento o me muevo</label><textarea class="lab-texto" id="cu-cambio" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/marc-wittmann-y-el-tiempo-sentido/">Marc Wittmann</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="tiempo-estira-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si sentís que el futuro se cerró, que no ves un mañana o que nada va a cambiar, no lo pases solo: hablalo con alguien de confianza o con un profesional. Si estás en riesgo, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre psicología del tiempo: el <a href="/laboratorio-de-tu-perspectiva-temporal/">laboratorio de tu perspectiva temporal</a>, el <a href="/laboratorio-del-viaje-mental-en-el-tiempo/">laboratorio del viaje mental en el tiempo</a>. También está el <a href="/laboratorio-de-procrastinacion/">laboratorio de procrastinación</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Fraisse, P. (1957). <em>Psychologie du temps</em>.</li>
+        <li>Stetson, C., Fiesta, M. P. y Eagleman, D. M. (2007). Does time really slow down during a frightening event?</li>
+        <li>Wittmann, M. (2016). <em>Felt Time</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

@@ -37,6 +37,8 @@ Volvés a tu escuela y, de golpe, recordás cosas que creías olvidadas. Tulving
 
 Para otros autores de la memoria y la atención, leé [los autores de la psicología cognitiva](/recursos/autores-de-la-psicologia-cognitiva/).
 
+Sobre recordar e imaginar el futuro, leé [el viaje mental en el tiempo](/recursos/el-viaje-mental-en-el-tiempo/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la memoria episódica?

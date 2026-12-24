@@ -61,6 +61,8 @@ En lo práctico se combinan herramientas de otros enfoques con buen respaldo: fr
 
 Lo que mejor sostiene la investigación es la relación entre procrastinación e impulsividad, y el papel de la regulación emocional (Steel, 2007; Sirois y Pychyl, 2013). Esa explicación no cubre todos los casos: hay quien posterga por sobrecarga real, por problemas de salud, por una tarea mal definida o porque el contexto no da las condiciones. También conviene distinguir la postergación ocasional de un patrón que afecta la vida entera, y de otros cuadros que pueden estar detrás: depresión, ansiedad, dificultades de atención. Por último, las técnicas de productividad pueden ser útiles, pero no son psicoterapia; si la demora se vive con mucha culpa o desesperanza, conviene consultar.
 
+Sobre por qué lo inmediato nos gana, leé [George Ainslie y el descuento hiperbólico](/recursos/george-ainslie-y-el-descuento-hiperbolico/).
+
 ## Preguntas frecuentes
 
 ### ¿La procrastinación es pereza?

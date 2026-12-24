@@ -81,6 +81,8 @@ Sobre el dolor de amar desde el psicoanálisis, leé [Juan-David Nasio](/recurso
 
 Para los autores que estudiaron el duelo, leé [las corrientes de la psicotanatología](/recursos/corrientes-de-la-psicotanatologia/).
 
+Sobre cómo vivimos el tiempo, leé [los autores de la psicología del tiempo](/recursos/autores-de-la-psicologia-del-tiempo/).
+
 ## Preguntas frecuentes
 
 ### ¿Cuánto dura un duelo?

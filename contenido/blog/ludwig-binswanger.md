@@ -61,6 +61,8 @@ La psiquiatría fenomenológica sigue activa. Hay investigación contemporánea 
 
 El análisis existencial no es una técnica con protocolo ni tiene ensayos clínicos que lo comparen con otros tratamientos: es una forma de comprender. Sus historias clínicas son textos filosóficos elaborados, no estudios con método controlado, y su lenguaje puede resultar difícil. El caso de Ellen West, además, se lee hoy con sentimientos encontrados: aporta una descripción de la experiencia de un trastorno alimentario severo, pero también muestra los límites de una época en la que no existían los tratamientos actuales. Tomalo como una mirada que enriquece la escucha, no como un reemplazo de los abordajes con evidencia.
 
+Sobre el tiempo en la psiquiatría fenomenológica, leé [Eugène Minkowski y el tiempo vivido](/recursos/eugene-minkowski-y-el-tiempo-vivido/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es el análisis existencial de Binswanger?

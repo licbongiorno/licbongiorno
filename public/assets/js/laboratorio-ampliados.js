@@ -858,6 +858,27 @@
   {"t": "La mentira patológica es un diagnóstico oficial del DSM.", "r": "a", "e": "No figura como diagnóstico propio."},
   {"t": "Algunos primates engañan a otros para obtener comida.", "r": "b", "e": "Byrne y Whiten reunieron cientos de casos."}
   ]);
+  LAB.quiz("tiempo-estira-mitos", [
+  {"t": "El presente psicológico dura un instante sin duración.", "r": "a", "e": "Según Fraisse, dura unos pocos segundos."},
+  {"t": "Cuando estamos absorbidos en algo, el tiempo parece pasar rápido.", "r": "b", "e": "La atención se va a la tarea y no al tiempo."},
+  {"t": "Unas vacaciones con muchas novedades parecen cortas al recordarlas.", "r": "a", "e": "Parecen largas, porque dejaron muchos recuerdos."},
+  {"t": "En el peligro, el cerebro percibe en cámara lenta.", "r": "a", "e": "Eagleman encontró que lo que cambia es el recuerdo."},
+  {"t": "En la depresión, muchas personas sienten que el tiempo se arrastra.", "r": "b", "e": "Wittmann y Minkowski lo describieron."}
+  ]);
+  LAB.quiz("perspectiva-temporal-mitos", [
+  {"t": "Lo más saludable es vivir solo en el presente.", "r": "a", "e": "Zimbardo propuso una perspectiva equilibrada."},
+  {"t": "El presente fatalista se asocia con más malestar.", "r": "b", "e": "Sentir que nada depende de uno se asocia con depresión y ansiedad."},
+  {"t": "Cambiar de idea cuando la tentación está cerca es solo falta de voluntad.", "r": "a", "e": "Ainslie lo explicó con el descuento hiperbólico."},
+  {"t": "Comprometerse de antemano ayuda a resistir tentaciones.", "r": "b", "e": "Como Ulises atado al mástil."},
+  {"t": "Minkowski describió la melancolía como un futuro que se cierra.", "r": "b", "e": "La persona no puede proyectarse hacia adelante."}
+  ]);
+  LAB.quiz("viaje-mental-mitos", [
+  {"t": "Recordar el pasado e imaginar el futuro usan redes cerebrales muy distintas.", "r": "a", "e": "Usan una red muy parecida."},
+  {"t": "La memoria guarda copias exactas de lo que vivimos.", "r": "a", "e": "Recombina piezas, por eso es imperfecta."},
+  {"t": "La nostalgia es siempre una forma de tristeza dañina.", "r": "a", "e": "En general aumenta la conexión y el sentido."},
+  {"t": "Pensamos en nuestro yo futuro de forma parecida a un desconocido.", "r": "b", "e": "Lo encontró Hershfield con neuroimágenes."},
+  {"t": "El paciente K. C. perdió la memoria episódica y también le costaba imaginar el futuro.", "r": "b", "e": "Lo estudió Tulving."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

@@ -73,6 +73,8 @@ Para ubicar a Csikszentmihalyi entre los demás autores de la psicología positi
 
 Sobre el flujo en el deporte y otros autores, leé [los autores de la psicología del deporte](/recursos/autores-de-la-psicologia-del-deporte/).
 
+Sobre por qué el tiempo vuela cuando estamos absorbidos, leé [la paradoja de las vacaciones](/recursos/la-paradoja-de-las-vacaciones/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es el flujo según Csikszentmihalyi?
