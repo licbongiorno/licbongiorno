@@ -35,6 +35,8 @@ Después de un accidente cerebrovascular, un abuelo habla mucho pero sus palabra
 - **Un modelo simplificado.** Hoy se sabe que el lenguaje usa redes más amplias.
 - Más en [Broca y el paciente Tan](/recursos/el-paciente-tan-y-paul-broca/).
 
+Sobre cómo aprendemos y usamos el lenguaje, leé [los autores de la psicología del lenguaje](/recursos/autores-de-la-psicologia-del-lenguaje/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la afasia de Wernicke?

@@ -1005,6 +1005,27 @@
   {"t": "La mayoría de las personas nunca se recupera de una ruptura importante.", "r": "a", "e": "La mayoría mejora con el tiempo."},
   {"t": "Escribir sobre la ruptura ayuda a todos por igual.", "r": "a", "e": "Sbarra encontró que puede empeorar a quienes rumian."}
   ]);
+  LAB.quiz("lenguaje-pensamiento-mitos", [
+  {"t": "La lengua que hablamos determina por completo lo que podemos pensar.", "r": "a", "e": "La versión fuerte de Sapir-Whorf fue descartada."},
+  {"t": "Los kuuk thaayorre usan puntos cardinales en lugar de izquierda y derecha.", "r": "b", "e": "Lo estudió Lera Boroditsky."},
+  {"t": "Todas las personas piensan con una voz interior.", "r": "a", "e": "Algunas dicen pensar sin palabras."},
+  {"t": "El bilingüismo confunde a los chicos.", "r": "a", "e": "No los confunde ni retrasa su lenguaje de forma importante."},
+  {"t": "Vygotsky propuso que el habla interna nace del diálogo con otros.", "r": "b", "e": "A través del habla privada de los chicos."}
+  ]);
+  LAB.quiz("aprender-hablar-mitos", [
+  {"t": "Los bebés distinguen al nacer los sonidos de todas las lenguas.", "r": "b", "e": "Lo mostró Patricia Kuhl."},
+  {"t": "Los bebés aprenden igual los sonidos de una lengua por video que con una persona.", "r": "a", "e": "Kuhl encontró que aprendían con personas, no por video."},
+  {"t": "Chomsky criticó la explicación del lenguaje de Skinner.", "r": "b", "e": "En su reseña de 1959."},
+  {"t": "Es imposible aprender una lengua de adulto.", "r": "a", "e": "Se puede aprender mucho, aunque cueste más."},
+  {"t": "Los turnos de conversación importan más que la cantidad de palabras.", "r": "b", "e": "Romeo y colegas, 2018."}
+  ]);
+  LAB.quiz("dificultades-lenguaje-mitos", [
+  {"t": "La dislexia consiste en ver las letras al revés.", "r": "a", "e": "Es sobre todo una dificultad para procesar los sonidos."},
+  {"t": "La dislexia no tiene que ver con la inteligencia.", "r": "b", "e": "Afecta a personas de todos los niveles."},
+  {"t": "La tartamudez la causan los nervios.", "r": "a", "e": "Tiene bases genéticas y neurológicas."},
+  {"t": "Completarle las palabras a quien tartamudea lo ayuda.", "r": "a", "e": "Es mejor esperar con calma."},
+  {"t": "Muchos chicos que tartamudean de chicos dejan de hacerlo.", "r": "b", "e": "La mayoría, en los primeros años."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

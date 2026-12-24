@@ -1,0 +1,154 @@
+<!--{
+  "ruta": "/laboratorio-del-lenguaje-y-el-pensamiento/",
+  "titulo": "Laboratorio del lenguaje y el pensamiento",
+  "descripcion": "Ejercicios de psicología del lenguaje: palabras que faltan en tu idioma, tu voz interior, quién sos en cada lengua y las palabras que te definen.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Lenguaje y pensamiento",
+      "/laboratorio-del-lenguaje-y-el-pensamiento/"
+    ]
+  ],
+  "antetitulo": "Psicología del lenguaje",
+  "h1": "Laboratorio del <em>lenguaje y el pensamiento</em>",
+  "bajada": "¿La lengua que hablás cambia cómo pensás? Estos ejercicios toman a Lera Boroditsky, Vygotsky, Charles Fernyhough y Ellen Bialystok.",
+  "respuesta": "El laboratorio del lenguaje y el pensamiento propone ejercicios inspirados en Lera Boroditsky, Lev Vygotsky, Charles Fernyhough y Ellen Bialystok: buscar palabras que faltan en tu idioma, observar tu voz interior, notar si cambiás según la lengua y revisar las palabras con que te nombrás.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio del lenguaje y el pensamiento",
+  "articulos": [
+    "autores-de-la-psicologia-del-lenguaje",
+    "lera-boroditsky-y-el-relativismo-linguistico",
+    "el-habla-interna",
+    "el-bilinguismo"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios te invitan a mirar el lenguaje que usás todos los días: cómo lo aprendiste, cómo piensa con vos y qué pasa cuando cuesta.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Boroditsky estudió cómo la lengua influye en el pensamiento. Vygotsky y Fernyhough, la voz con la que pensamos. Bialystok, qué pasa cuando hablamos más de una lengua.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-del-lenguaje/">los autores de la psicología del lenguaje</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con curiosidad.</strong> No hay respuestas correctas.</li>
+        <li><strong>A tu ritmo.</strong> Podés volver cuando quieras.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#falta">Palabras que faltan</a>
+      <a href="#voz">Tu voz interior</a>
+      <a href="#lenguas">Quién sos en cada lengua</a>
+      <a href="#nombre">Las palabras que te definen</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="falta" aria-labelledby="t-falta">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-falta">Palabras que faltan</h2>
+      <p class="lab-estacion__bajada">Cada lengua recorta el mundo de forma distinta.</p>
+      <form class="lab-tarjeta" data-lab-form="falta" data-lab-form-titulo="Palabras que faltan" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="fa-palabra">Algo que siento o vivo y para lo que no tengo una palabra</label><textarea class="lab-texto" id="fa-palabra" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/lera-boroditsky-y-el-relativismo-linguistico/">Lera Boroditsky</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="voz" aria-labelledby="t-voz">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-voz">Tu voz interior</h2>
+      <p class="lab-estacion__bajada">Hurlburt encontró que muchas personas piensan con palabras menos de lo que creen.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Cuando pienso, sobre todo">
+          <label class="opcion"><input type="radio" name="le-voz" value="palabras" checked><span>Escucho palabras</span></label>
+          <label class="opcion"><input type="radio" name="le-voz" value="imagenes"><span>Veo imágenes</span></label>
+          <label class="opcion"><input type="radio" name="le-voz" value="sensaciones"><span>Siento</span></label>
+          <label class="opcion"><input type="radio" name="le-voz" value="nose"><span>No lo sé</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="palabras"><p>Una voz que habla.</p></div>
+        <div class="lab-panel" data-lab-panel="imagenes"><p>Escenas o figuras.</p></div>
+        <div class="lab-panel" data-lab-panel="sensaciones"><p>Sensaciones en el cuerpo.</p></div>
+        <div class="lab-panel" data-lab-panel="nose"><p>Nunca lo había pensado.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="voz" data-lab-form-titulo="Tu voz interior" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="vo-tono">Cómo me hablo cuando me equivoco</label><textarea class="lab-texto" id="vo-tono" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/el-habla-interna/">el habla interna</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="lenguas" aria-labelledby="t-lenguas">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-lenguas">Quién sos en cada lengua</h2>
+      <p class="lab-estacion__bajada">Muchas personas bilingües sienten que expresan emociones de forma distinta en cada lengua.</p>
+      <form class="lab-tarjeta" data-lab-form="lenguas" data-lab-form-titulo="Quién sos en cada lengua" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="le-otra">Si hablo otra lengua o un dialecto familiar, qué cambia en mí al usarlo</label><textarea class="lab-texto" id="le-otra" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/el-bilinguismo/">el bilingüismo</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="nombre" aria-labelledby="t-nombre">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-nombre">Las palabras que te definen</h2>
+      <p class="lab-estacion__bajada">El lenguaje también moldea cómo nos vemos.</p>
+      <form class="lab-tarjeta" data-lab-form="nombre" data-lab-form-titulo="Las palabras que te definen" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="no-palabras">Tres palabras con las que me describo</label><textarea class="lab-texto" id="no-palabras" rows="1"></textarea></div>
+          <div><label for="no-otra">Una palabra que me gustaría sumar</label><textarea class="lab-texto" id="no-otra" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Las palabras que usamos para nombrarnos importan.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="lenguaje-pensamiento-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si vos o un chico cercano tienen dificultades persistentes para hablar, leer o escribir, consultá con un fonoaudiólogo, un psicopedagogo o un psicólogo. Una evaluación temprana ayuda mucho.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre psicología del lenguaje: el <a href="/laboratorio-de-como-aprendemos-a-hablar/">laboratorio de cómo aprendemos a hablar</a>, el <a href="/laboratorio-de-las-dificultades-del-lenguaje/">laboratorio de las dificultades del lenguaje</a>. También está el <a href="/laboratorio-de-habla-interna/">laboratorio de habla interna</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Boroditsky, L. y Gaby, A. (2010). Remembrances of times east.</li>
+        <li>Fernyhough, C. (2016). <em>The Voices Within</em>.</li>
+        <li>Bialystok, E. et al. (2012). Bilingualism: consequences for mind and brain.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

@@ -1,0 +1,153 @@
+<!--{
+  "ruta": "/laboratorio-de-las-dificultades-del-lenguaje/",
+  "titulo": "Laboratorio de las dificultades del lenguaje",
+  "descripcion": "Ejercicios de psicología del lenguaje: lo que sabés de la dislexia y la tartamudez, cómo acompañar, las etiquetas que dañan y cuándo consultar.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Dificultades del lenguaje",
+      "/laboratorio-de-las-dificultades-del-lenguaje/"
+    ]
+  ],
+  "antetitulo": "Psicología del lenguaje",
+  "h1": "Laboratorio de <em>las dificultades del lenguaje</em>",
+  "bajada": "La dislexia y la tartamudez suelen confundirse con falta de esfuerzo o nervios. Estos ejercicios ayudan a entenderlas y acompañar mejor.",
+  "respuesta": "El laboratorio de las dificultades del lenguaje propone ejercicios sobre la dislexia y la tartamudez: revisar lo que creías saber, pensar cómo acompañar, notar las etiquetas que dañan y reconocer cuándo conviene consultar.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de las dificultades del lenguaje",
+  "articulos": [
+    "autores-de-la-psicologia-del-lenguaje",
+    "la-dislexia",
+    "la-tartamudez"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios te invitan a mirar el lenguaje que usás todos los días: cómo lo aprendiste, cómo piensa con vos y qué pasa cuando cuesta.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>La dislexia es una dificultad para leer que no tiene que ver con la inteligencia. La tartamudez no la causan los nervios. Cómo las recibe el entorno importa mucho.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-del-lenguaje/">los autores de la psicología del lenguaje</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con curiosidad.</strong> No hay respuestas correctas.</li>
+        <li><strong>A tu ritmo.</strong> Podés volver cuando quieras.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#creia">Lo que creías</a>
+      <a href="#acompanar">Cómo acompañar</a>
+      <a href="#etiquetas">Las etiquetas</a>
+      <a href="#consultar">Cuándo consultar</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="creia" aria-labelledby="t-creia">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-creia">Lo que creías</h2>
+      <p class="lab-estacion__bajada">Muchas ideas sobre la dislexia y la tartamudez son mitos.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="La idea que tenía y resultó un mito">
+          <label class="opcion"><input type="radio" name="le-mito" value="letras" checked><span>Ver las letras al revés</span></label>
+          <label class="opcion"><input type="radio" name="le-mito" value="vago"><span>Falta de esfuerzo</span></label>
+          <label class="opcion"><input type="radio" name="le-mito" value="nervios"><span>Los nervios</span></label>
+          <label class="opcion"><input type="radio" name="le-mito" value="crianza"><span>La crianza</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="letras"><p>Así sería la dislexia.</p></div>
+        <div class="lab-panel" data-lab-panel="vago"><p>El chico no se esfuerza.</p></div>
+        <div class="lab-panel" data-lab-panel="nervios"><p>La tartamudez es ansiedad.</p></div>
+        <div class="lab-panel" data-lab-panel="crianza"><p>Los padres la causan.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="creia" data-lab-form-titulo="Lo que creías" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="cr-ahora">Qué entiendo ahora</label><textarea class="lab-texto" id="cr-ahora" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/la-dislexia/">la dislexia</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="acompanar" aria-labelledby="t-acompanar">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-acompanar">Cómo acompañar</h2>
+      <p class="lab-estacion__bajada">No completar palabras ni apurar ayuda a quien tartamudea.</p>
+      <form class="lab-tarjeta" data-lab-form="acompanar" data-lab-form-titulo="Cómo acompañar" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ac-hago">Algo que hago y podría cambiar al hablar con alguien que tartamudea</label><textarea class="lab-texto" id="ac-hago" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/la-tartamudez/">la tartamudez</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="etiquetas" aria-labelledby="t-etiquetas">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-etiquetas">Las etiquetas</h2>
+      <p class="lab-estacion__bajada">Ser tratado de vago o tonto deja marcas.</p>
+      <form class="lab-tarjeta" data-lab-form="etiquetas" data-lab-form-titulo="Las etiquetas" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="et-recuerdo">Una etiqueta que recibí o vi recibir por una dificultad</label><textarea class="lab-texto" id="et-recuerdo" rows="1"></textarea></div>
+          <div><label for="et-diria">Qué le diría hoy a esa persona</label><textarea class="lab-texto" id="et-diria" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Cuidar la autoestima es parte del tratamiento.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="consultar" aria-labelledby="t-consultar">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-consultar">Cuándo consultar</h2>
+      <p class="lab-estacion__bajada">Una evaluación temprana ayuda mucho.</p>
+      <form class="lab-tarjeta" data-lab-form="consultar" data-lab-form-titulo="Cuándo consultar" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="co-quien">Si pienso en alguien que podría necesitar una evaluación, a quién podría consultar</label><textarea class="lab-texto" id="co-quien" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Fonoaudiólogos, psicopedagogos y psicólogos pueden orientar.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="dificultades-lenguaje-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si vos o un chico cercano tienen dificultades persistentes para hablar, leer o escribir, consultá con un fonoaudiólogo, un psicopedagogo o un psicólogo. Una evaluación temprana ayuda mucho.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre psicología del lenguaje: el <a href="/laboratorio-del-lenguaje-y-el-pensamiento/">laboratorio del lenguaje y el pensamiento</a>, el <a href="/laboratorio-de-como-aprendemos-a-hablar/">laboratorio de cómo aprendemos a hablar</a>. También está el <a href="/laboratorio-de-habla-interna/">laboratorio de habla interna</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Shaywitz, S. (2003). <em>Overcoming Dyslexia</em>.</li>
+        <li>Yairi, E. y Ambrose, N. (2013). Epidemiology of stuttering.</li>
+        <li>Onslow, M. et al. (2003). <em>The Lidcombe Program</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

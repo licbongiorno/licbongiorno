@@ -76,6 +76,8 @@ Sobre quien difundió su obra en inglés y desarrolló la psicología cultural, 
 
 Sobre otra idea de mediación en el aprendizaje, leé [Reuven Feuerstein](/recursos/reuven-feuerstein/).
 
+Sobre la voz con la que pensamos, leé [el habla interna](/recursos/el-habla-interna/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la zona de desarrollo próximo?

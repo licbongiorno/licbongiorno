@@ -37,6 +37,8 @@ Para otros autores de la psicología cultural, leé [las corrientes de la psicol
 
 Sobre el antecesor del aprendizaje activo, leé [John Dewey](/recursos/john-dewey/).
 
+Sobre cómo aprenden los bebés los sonidos, leé [Patricia Kuhl](/recursos/patricia-kuhl-y-los-bebes-ciudadanos-del-mundo/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es el andamiaje?

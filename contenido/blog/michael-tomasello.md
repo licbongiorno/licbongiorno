@@ -34,6 +34,8 @@ Un bebé señala un avión y te mira. Si vos mirás y decís «¡un avión!», s
 
 - **Debates.** Algunos estudios con grandes simios muestran más cooperación de la que él proponía.
 
+Sobre su debate con Chomsky, leé [Chomsky y la gramática universal](/recursos/chomsky-y-la-gramatica-universal/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la intención compartida?

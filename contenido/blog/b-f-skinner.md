@@ -70,6 +70,8 @@ Las aplicaciones también se discuten. Los programas conductuales intensivos par
 
 Sobre su antecesor, que formuló la ley del efecto, leé [Edward Thorndike](/recursos/edward-thorndike/).
 
+Sobre la crítica de Chomsky a su teoría del lenguaje, leé [Chomsky y la gramática universal](/recursos/chomsky-y-la-gramatica-universal/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es el condicionamiento operante?
