@@ -53,6 +53,8 @@ El sitio ya tiene artículos sobre [Daniel Kahneman](/recursos/daniel-kahneman/)
 - **No todo es sesgo.** Muchos atajos son razonables.
 - **La crisis de replicación** afectó a varios hallazgos famosos.
 
+Sobre el dinero y el bienestar, leé [los autores de la psicología del dinero](/recursos/autores-de-la-psicologia-del-dinero/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué estudia la economía conductual?

@@ -1,0 +1,155 @@
+<!--{
+  "ruta": "/laboratorio-de-las-compras-y-las-deudas/",
+  "titulo": "Laboratorio de las compras y las deudas",
+  "descripcion": "Ejercicios de psicología del dinero: qué sentís antes de comprar, la pausa antes de pagar, mirar tus deudas y pedir ayuda.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Compras y deudas",
+      "/laboratorio-de-las-compras-y-las-deudas/"
+    ]
+  ],
+  "antetitulo": "Psicología del dinero",
+  "h1": "Laboratorio de <em>las compras y las deudas</em>",
+  "bajada": "Comprar puede calmar un mal día, y las deudas pueden quitar el sueño. Estos ejercicios ayudan a mirar las dos cosas sin juzgarte.",
+  "respuesta": "El laboratorio de las compras y las deudas propone ejercicios sobre la compra compulsiva y las deudas: notar qué emoción aparece antes de comprar, probar una pausa antes de pagar, mirar tus deudas en papel y pensar a quién podrías pedir ayuda.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de las compras y las deudas",
+  "articulos": [
+    "autores-de-la-psicologia-del-dinero",
+    "la-compra-compulsiva",
+    "las-deudas-y-la-salud-mental",
+    "mullainathan-y-shafir-la-escasez"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios te invitan a mirar tu relación con el dinero. No son asesoramiento financiero: buscan que entiendas qué sentís y qué pensás cuando lo usás.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Comprar puede funcionar como una forma rápida de calmar emociones. Las deudas se asocian con más depresión y ansiedad, y la vergüenza las vuelve más pesadas.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-del-dinero/">los autores de la psicología del dinero</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con honestidad.</strong> Nadie más lo lee.</li>
+        <li><strong>Sin juicio.</strong> Todos tenemos una historia con el dinero.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#antes">Antes de comprar</a>
+      <a href="#pausa">La pausa antes de pagar</a>
+      <a href="#mirar">Mirar tus deudas</a>
+      <a href="#ayuda">Pedir ayuda</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="antes" aria-labelledby="t-antes">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-antes">Antes de comprar</h2>
+      <p class="lab-estacion__bajada">La compra compulsiva suele calmar emociones difíciles.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Lo que suelo sentir antes de una compra impulsiva">
+          <label class="opcion"><input type="radio" name="di-emocion" value="aburr" checked><span>Aburrimiento</span></label>
+          <label class="opcion"><input type="radio" name="di-emocion" value="tristeza"><span>Tristeza</span></label>
+          <label class="opcion"><input type="radio" name="di-emocion" value="ansiedad"><span>Ansiedad</span></label>
+          <label class="opcion"><input type="radio" name="di-emocion" value="premio"><span>Ganas de premiarme</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="aburr"><p>No tengo nada que hacer.</p></div>
+        <div class="lab-panel" data-lab-panel="tristeza"><p>Un mal día.</p></div>
+        <div class="lab-panel" data-lab-panel="ansiedad"><p>Necesito calmarme.</p></div>
+        <div class="lab-panel" data-lab-panel="premio"><p>Me lo merezco.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="antes" data-lab-form-titulo="Antes de comprar" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="an-otra">Otra cosa que podría hacer con esa emoción</label><textarea class="lab-texto" id="an-otra" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/la-compra-compulsiva/">la compra compulsiva</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="pausa" aria-labelledby="t-pausa">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-pausa">La pausa antes de pagar</h2>
+      <p class="lab-estacion__bajada">Esperar antes de pagar ayuda a frenar el impulso.</p>
+      <form class="lab-tarjeta" data-lab-form="pausa" data-lab-form-titulo="La pausa antes de pagar" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="pa-regla">Mi regla de espera: por ejemplo, 24 horas antes de comprar algo que no necesito</label><textarea class="lab-texto" id="pa-regla" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Borrar tarjetas guardadas en tiendas online también ayuda.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mirar" aria-labelledby="t-mirar">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-mirar">Mirar tus deudas</h2>
+      <p class="lab-estacion__bajada">Lo que se mira asusta menos que lo que se imagina.</p>
+      <form class="lab-tarjeta" data-lab-form="mirar" data-lab-form-titulo="Mirar tus deudas" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="mi-lista">Qué debo, a quién y cuándo vence (aunque sea aproximado)</label><textarea class="lab-texto" id="mi-lista" rows="2"></textarea></div>
+          <div><label for="mi-primero">Qué es lo más urgente</label><textarea class="lab-texto" id="mi-primero" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/las-deudas-y-la-salud-mental/">las deudas y la salud mental</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="ayuda" aria-labelledby="t-ayuda">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-ayuda">Pedir ayuda</h2>
+      <p class="lab-estacion__bajada">La vergüenza aísla. Hablar del tema alivia.</p>
+      <form class="lab-tarjeta" data-lab-form="ayuda" data-lab-form-titulo="Pedir ayuda" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ay-quien">Con quién podría hablar de esto</label><textarea class="lab-texto" id="ay-quien" rows="1"></textarea></div>
+          <div><label for="ay-paso">Un primer paso concreto: una llamada, una consulta</label><textarea class="lab-texto" id="ay-paso" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Si pensás que no hay salida, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="compras-deudas-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si las deudas o las compras te angustian mucho, no lo cargues solo: hablalo con alguien de confianza o con un profesional. Si pensás que no hay salida, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre psicología del dinero: el <a href="/laboratorio-de-tu-relacion-con-el-dinero/">laboratorio de tu relación con el dinero</a>, el <a href="/laboratorio-de-gastar-mejor/">laboratorio de gastar mejor</a>. También está el <a href="/laboratorio-del-dinero-y-la-mente/">laboratorio del dinero y la mente</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Maraz, A. et al. (2016). The prevalence of compulsive buying: a meta-analysis.</li>
+        <li>Richardson, T. et al. (2013). The relationship between personal unsecured debt and mental and physical health.</li>
+        <li>Mullainathan, S. y Shafir, E. (2013). <em>Scarcity</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

@@ -1,0 +1,157 @@
+<!--{
+  "ruta": "/laboratorio-de-tu-relacion-con-el-dinero/",
+  "titulo": "Laboratorio de tu relación con el dinero",
+  "descripcion": "Ejercicios de psicología del dinero: tus guiones del dinero, lo que escuchabas de chico, tus valores y la cinta hedónica.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Tu relación con el dinero",
+      "/laboratorio-de-tu-relacion-con-el-dinero/"
+    ]
+  ],
+  "antetitulo": "Psicología del dinero",
+  "h1": "Laboratorio de <em>tu relación con el dinero</em>",
+  "bajada": "¿Qué aprendiste del dinero antes de tener el tuyo? Estos ejercicios toman a Brad Klontz, Tim Kasser y la cinta hedónica.",
+  "respuesta": "El laboratorio de tu relación con el dinero propone ejercicios inspirados en Brad Klontz, Tim Kasser y la cinta hedónica: reconocer tu guion del dinero, recordar lo que escuchabas en casa, revisar tus valores y notar a qué te acostumbraste.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de tu relación con el dinero",
+  "articulos": [
+    "autores-de-la-psicologia-del-dinero",
+    "los-guiones-del-dinero",
+    "tim-kasser-y-el-materialismo",
+    "la-cinta-hedonica",
+    "el-dinero-y-la-felicidad"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios te invitan a mirar tu relación con el dinero. No son asesoramiento financiero: buscan que entiendas qué sentís y qué pensás cuando lo usás.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Brad Klontz describió los guiones del dinero que heredamos. Tim Kasser mostró el costo de poner el dinero en el centro. La cinta hedónica explica por qué nos acostumbramos a lo que ganamos.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-del-dinero/">los autores de la psicología del dinero</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con honestidad.</strong> Nadie más lo lee.</li>
+        <li><strong>Sin juicio.</strong> Todos tenemos una historia con el dinero.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#guion">Tu guion del dinero</a>
+      <a href="#casa">Lo que escuchabas en casa</a>
+      <a href="#valores">Tus valores</a>
+      <a href="#cinta">La cinta hedónica</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="guion" aria-labelledby="t-guion">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-guion">Tu guion del dinero</h2>
+      <p class="lab-estacion__bajada">Klontz describió cuatro guiones del dinero.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="El que más reconozco en mí">
+          <label class="opcion"><input type="radio" name="di-guion" value="evitar" checked><span>Evitación</span></label>
+          <label class="opcion"><input type="radio" name="di-guion" value="adorar"><span>Adoración</span></label>
+          <label class="opcion"><input type="radio" name="di-guion" value="estatus"><span>Estatus</span></label>
+          <label class="opcion"><input type="radio" name="di-guion" value="vigilar"><span>Vigilancia</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="evitar"><p>El dinero es malo o no lo merezco.</p></div>
+        <div class="lab-panel" data-lab-panel="adorar"><p>Más dinero resolvería todo.</p></div>
+        <div class="lab-panel" data-lab-panel="estatus"><p>Valgo lo que tengo.</p></div>
+        <div class="lab-panel" data-lab-panel="vigilar"><p>Hay que ahorrar y no hablar de dinero.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="guion" data-lab-form-titulo="Tu guion del dinero" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="gu-efecto">Cómo influye en mis decisiones</label><textarea class="lab-texto" id="gu-efecto" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/los-guiones-del-dinero/">los guiones del dinero</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="casa" aria-labelledby="t-casa">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-casa">Lo que escuchabas en casa</h2>
+      <p class="lab-estacion__bajada">Los guiones se aprenden en la familia.</p>
+      <form class="lab-tarjeta" data-lab-form="casa" data-lab-form-titulo="Lo que escuchabas en casa" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ca-frase">Una frase sobre el dinero que escuchaba de chico</label><textarea class="lab-texto" id="ca-frase" rows="1"></textarea></div>
+          <div><label for="ca-hoy">Si me sirve hoy o la cambiaría</label><textarea class="lab-texto" id="ca-hoy" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Las crisis económicas también dejan huella.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="valores" aria-labelledby="t-valores">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-valores">Tus valores</h2>
+      <p class="lab-estacion__bajada">Kasser distinguió metas extrínsecas (dinero, imagen) e intrínsecas (vínculos, crecimiento).</p>
+      <form class="lab-tarjeta" data-lab-form="valores" data-lab-form-titulo="Tus valores" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="va-tiempo">En qué uso más tiempo y energía</label><textarea class="lab-texto" id="va-tiempo" rows="1"></textarea></div>
+          <div><label for="va-importa">Qué es lo que más me importa de verdad</label><textarea class="lab-texto" id="va-importa" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/tim-kasser-y-el-materialismo/">Tim Kasser</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="cinta" aria-labelledby="t-cinta">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-cinta">La cinta hedónica</h2>
+      <p class="lab-estacion__bajada">Nos acostumbramos a lo bueno y la alegría se apaga.</p>
+      <form class="lab-tarjeta" data-lab-form="cinta" data-lab-form-titulo="La cinta hedónica" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ci-compra">Algo que compré con entusiasmo y hoy ya no me alegra</label><textarea class="lab-texto" id="ci-compra" rows="1"></textarea></div>
+          <div><label for="ci-sabor">Algo que tengo y podría volver a disfrutar</label><textarea class="lab-texto" id="ci-sabor" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/la-cinta-hedonica/">la cinta hedónica</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="relacion-dinero-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si las deudas o las compras te angustian mucho, no lo cargues solo: hablalo con alguien de confianza o con un profesional. Si pensás que no hay salida, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre psicología del dinero: el <a href="/laboratorio-de-gastar-mejor/">laboratorio de gastar mejor</a>, el <a href="/laboratorio-de-las-compras-y-las-deudas/">laboratorio de las compras y las deudas</a>. También está el <a href="/laboratorio-del-dinero-y-la-mente/">laboratorio del dinero y la mente</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Klontz, B. y Klontz, T. (2009). <em>Mind Over Money</em>.</li>
+        <li>Kasser, T. (2002). <em>The High Price of Materialism</em>.</li>
+        <li>Killingsworth, M. A., Kahneman, D. y Mellers, B. (2023). Income and emotional well-being.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

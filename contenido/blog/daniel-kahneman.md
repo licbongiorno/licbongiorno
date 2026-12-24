@@ -59,6 +59,8 @@ Sobre su compañero de trabajo, leé [Amos Tversky](/recursos/amos-tversky/); so
 
 Sobre la atención y su colaboradora Anne Treisman, leé [Anne Treisman](/recursos/anne-treisman-y-la-integracion-de-rasgos/).
 
+Sobre su estudio del dinero y la felicidad, leé [¿el dinero da la felicidad?](/recursos/el-dinero-y-la-felicidad/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la aversión a las pérdidas?

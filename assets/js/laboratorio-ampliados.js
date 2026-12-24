@@ -879,6 +879,27 @@
   {"t": "Pensamos en nuestro yo futuro de forma parecida a un desconocido.", "r": "b", "e": "Lo encontró Hershfield con neuroimágenes."},
   {"t": "El paciente K. C. perdió la memoria episódica y también le costaba imaginar el futuro.", "r": "b", "e": "Lo estudió Tulving."}
   ]);
+  LAB.quiz("relacion-dinero-mitos", [
+  {"t": "Más allá de cierto ingreso, el dinero deja de influir en el bienestar de todos.", "r": "a", "e": "La colaboración de 2023 encontró que para la mayoría sigue subiendo."},
+  {"t": "Nos acostumbramos rápido a muchas mejoras materiales.", "r": "b", "e": "Es la cinta hedónica."},
+  {"t": "Poner el dinero y la imagen en el centro se asocia con menos bienestar.", "r": "b", "e": "Lo encontró Tim Kasser."},
+  {"t": "Las creencias sobre el dinero se aprenden solo de adultos.", "r": "a", "e": "Los guiones del dinero suelen venir de la infancia."},
+  {"t": "Los ganadores de la lotería son mucho más felices años después.", "r": "a", "e": "El estudio de 1978 encontró menos diferencias de las esperadas."}
+  ]);
+  LAB.quiz("gastar-mejor-mitos", [
+  {"t": "Las experiencias suelen dejar más felicidad que las cosas.", "r": "b", "e": "Van Boven y Gilovich, 2003."},
+  {"t": "Gastar en otros hace más feliz que gastar en uno mismo.", "r": "b", "e": "Dunn, Aknin y Norton, 2008, aunque el efecto es modesto."},
+  {"t": "Para que gastar en otros funcione hace falta mucho dinero.", "r": "a", "e": "Con 5 dólares el efecto fue parecido que con 20."},
+  {"t": "Pagar por evitar tareas que no nos gustan se asocia con más bienestar.", "r": "b", "e": "Lo encontró Ashley Whillans."},
+  {"t": "El consumo conspicuo es un invento de las redes sociales.", "r": "a", "e": "Veblen lo describió en 1899."}
+  ]);
+  LAB.quiz("compras-deudas-mitos", [
+  {"t": "La compra compulsiva es un diagnóstico propio del DSM-5.", "r": "a", "e": "No figura como diagnóstico propio."},
+  {"t": "Cerca del 5 % de los adultos tiene compra compulsiva.", "r": "b", "e": "Según un metaanálisis de 2016."},
+  {"t": "Las deudas se asocian con más depresión y ansiedad.", "r": "b", "e": "Richardson y colegas, 2013."},
+  {"t": "Evitar mirar las deudas ayuda a sentirse mejor a largo plazo.", "r": "a", "e": "Alivia un momento, pero aumenta el problema."},
+  {"t": "La escasez ocupa la mente y deja menos espacio para planificar.", "r": "b", "e": "Lo propusieron Mullainathan y Shafir."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

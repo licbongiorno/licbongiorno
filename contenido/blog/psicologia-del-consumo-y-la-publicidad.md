@@ -67,6 +67,8 @@ En septiembre de 1957, James Vicary, un investigador de mercado, anunció que du
 
 Si comprar se volvió una forma de calmarte que te trae problemas económicos o con tus vínculos, si sentís que tu valor depende de tu imagen o de lo que tenés, o si un malestar persistente te acompaña más allá de las compras, un espacio psicológico puede ayudarte a mirar qué hay detrás. Ubicá este campo en el [mapa de la psicología](/recursos/mapa-de-la-psicologia/) y buscá términos en el [glosario clínico](/glosario-clinico/). Un campo vecino: [persuasión y desinformación](/recursos/psicologia-de-la-persuasion-y-la-desinformacion/).
 
+Sobre el dinero y el bienestar, leé [los autores de la psicología del dinero](/recursos/autores-de-la-psicologia-del-dinero/).
+
 ## Preguntas frecuentes
 
 ### ¿La publicidad subliminal funciona?

@@ -35,6 +35,8 @@ Alguien con deudas olvida un turno médico. No es descuido: la preocupación le 
 - **Réplicas mixtas.** Algunos efectos no se repitieron con la misma fuerza.
 - **No culpa a la persona.** Apunta a las condiciones.
 
+Sobre cómo las deudas pesan en la salud mental, leé [las deudas y la salud mental](/recursos/las-deudas-y-la-salud-mental/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la visión de túnel?

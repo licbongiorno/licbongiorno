@@ -34,6 +34,8 @@ En *La ciencia de la felicidad* (2007) presentó un gráfico de torta: 50 % de l
 - **Efectos modestos.** Las intervenciones positivas tienen efectos reales pero pequeños, y menores en estudios más rigurosos.
 - **No reemplazan un tratamiento.** En la depresión clínica pueden ser un complemento, no la terapia principal.
 
+Sobre por qué nos acostumbramos a lo que tenemos, leé [la cinta hedónica](/recursos/la-cinta-hedonica/).
+
 ## Preguntas frecuentes
 
 ### ¿Es verdad que el 40 % de la felicidad depende de nosotros?
