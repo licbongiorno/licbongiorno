@@ -63,6 +63,8 @@ Lo que mejor sostiene la investigación es la relación entre procrastinación e
 
 Sobre por qué lo inmediato nos gana, leé [George Ainslie y el descuento hiperbólico](/recursos/george-ainslie-y-el-descuento-hiperbolico/).
 
+Sobre cómo crear y dejar hábitos, leé [los autores de la psicología de los hábitos](/recursos/autores-de-la-psicologia-de-los-habitos/).
+
 ## Preguntas frecuentes
 
 ### ¿La procrastinación es pereza?

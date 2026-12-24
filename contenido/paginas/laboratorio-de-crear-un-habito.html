@@ -1,0 +1,154 @@
+<!--{
+  "ruta": "/laboratorio-de-crear-un-habito/",
+  "titulo": "Laboratorio de crear un hábito: Gollwitzer, Fogg y Lally",
+  "descripcion": "Ejercicios de psicología de los hábitos: tu plan si-entonces, achicar el hábito al mínimo, anclarlo a una rutina y sostenerlo 66 días.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Crear un hábito",
+      "/laboratorio-de-crear-un-habito/"
+    ]
+  ],
+  "antetitulo": "Psicología de los hábitos",
+  "h1": "Laboratorio de <em>crear un hábito</em>",
+  "bajada": "Un hábito se construye con planes concretos y repetición. Estos ejercicios toman a Peter Gollwitzer, BJ Fogg y Phillippa Lally.",
+  "respuesta": "El laboratorio de crear un hábito propone ejercicios inspirados en Peter Gollwitzer, BJ Fogg y Phillippa Lally: armar un plan si-entonces, achicar el hábito a su versión mínima, anclarlo a algo que ya hacés y sostenerlo sin rendirte si un día fallás.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de crear un hábito",
+  "articulos": [
+    "autores-de-la-psicologia-de-los-habitos",
+    "las-intenciones-de-implementacion",
+    "los-pequenos-habitos-de-bj-fogg",
+    "phillippa-lally-y-los-66-dias"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios te invitan a mirar tus hábitos sin culparte. Los hábitos no son falta de voluntad: son automatismos que se pueden cambiar.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Gollwitzer mostró que los planes «si…, entonces…» ayudan a cumplir metas. Fogg propone empezar con hábitos mínimos. Lally encontró que un hábito tarda en promedio 66 días en formarse.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-de-los-habitos/">los autores de la psicología de los hábitos</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con curiosidad.</strong> Observá sin juzgarte.</li>
+        <li><strong>De a uno.</strong> Un hábito por vez.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#plan">Tu plan si-entonces</a>
+      <a href="#minimo">Achicar al mínimo</a>
+      <a href="#ancla">El ancla</a>
+      <a href="#dias">Los 66 días</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="plan" aria-labelledby="t-plan">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-plan">Tu plan si-entonces</h2>
+      <p class="lab-estacion__bajada">Gollwitzer mostró que decidir cuándo, dónde y cómo duplica las chances.</p>
+      <form class="lab-tarjeta" data-lab-form="plan" data-lab-form-titulo="Tu plan si-entonces" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="pl-si">Si… (la situación: cuándo y dónde)</label><textarea class="lab-texto" id="pl-si" rows="1"></textarea></div>
+          <div><label for="pl-entonces">Entonces… (la acción concreta)</label><textarea class="lab-texto" id="pl-entonces" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/las-intenciones-de-implementacion/">las intenciones de implementación</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="minimo" aria-labelledby="t-minimo">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-minimo">Achicar al mínimo</h2>
+      <p class="lab-estacion__bajada">Fogg propone una versión tan pequeña que no requiera motivación.</p>
+      <form class="lab-tarjeta" data-lab-form="minimo" data-lab-form-titulo="Achicar al mínimo" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="mi-version">La versión mínima de mi hábito</label><textarea class="lab-texto" id="mi-version" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/los-pequenos-habitos-de-bj-fogg/">los pequeños hábitos</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="ancla" aria-labelledby="t-ancla">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-ancla">El ancla</h2>
+      <p class="lab-estacion__bajada">Pegar el hábito a algo que ya hacés todos los días.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Mi ancla podría ser">
+          <label class="opcion"><input type="radio" name="hb-ancla" value="cafe" checked><span>El café o el mate</span></label>
+          <label class="opcion"><input type="radio" name="hb-ancla" value="dientes"><span>Lavarme los dientes</span></label>
+          <label class="opcion"><input type="radio" name="hb-ancla" value="llegar"><span>Llegar a casa</span></label>
+          <label class="opcion"><input type="radio" name="hb-ancla" value="comer"><span>Terminar de comer</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="cafe"><p>De la mañana.</p></div>
+        <div class="lab-panel" data-lab-panel="dientes"><p>A la mañana o a la noche.</p></div>
+        <div class="lab-panel" data-lab-panel="llegar"><p>Al abrir la puerta.</p></div>
+        <div class="lab-panel" data-lab-panel="comer"><p>Después del almuerzo.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="ancla" data-lab-form-titulo="El ancla" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="an-frase">Después de…, voy a…</label><textarea class="lab-texto" id="an-frase" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Celebrar enseguida ayuda a fijarlo.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="dias" aria-labelledby="t-dias">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-dias">Los 66 días</h2>
+      <p class="lab-estacion__bajada">Lally encontró que formar un hábito lleva en promedio 66 días, y que fallar un día no lo arruina.</p>
+      <form class="lab-tarjeta" data-lab-form="dias" data-lab-form-titulo="Los 66 días" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="di-falla">Qué voy a hacer el día que no lo haga</label><textarea class="lab-texto" id="di-falla" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/phillippa-lally-y-los-66-dias/">Phillippa Lally</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="crear-habito-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si un hábito daña tu salud, como lastimarte la piel, arrancarte el pelo o consumir sin control, consultá con un profesional. Si estás en riesgo, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre psicología de los hábitos: el <a href="/laboratorio-de-tus-habitos/">laboratorio de tus hábitos</a>, el <a href="/laboratorio-de-dejar-un-habito/">laboratorio de dejar un hábito</a>. También está el <a href="/laboratorio-de-procrastinacion/">laboratorio de procrastinación</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Gollwitzer, P. M. (1999). Implementation intentions.</li>
+        <li>Fogg, B. J. (2019). <em>Tiny Habits</em>.</li>
+        <li>Lally, P. et al. (2010). How are habits formed.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

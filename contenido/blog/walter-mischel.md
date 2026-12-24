@@ -36,6 +36,8 @@ Una persona es muy paciente con sus alumnos y muy impaciente en el tránsito. Mi
 
 Sobre los impulsos y el autocontrol en las decisiones, leé [George Loewenstein](/recursos/george-loewenstein/).
 
+Sobre la fuerza de voluntad y su crisis, leé [Roy Baumeister y el agotamiento del yo](/recursos/roy-baumeister-y-el-agotamiento-del-yo/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es el test del malvavisco?

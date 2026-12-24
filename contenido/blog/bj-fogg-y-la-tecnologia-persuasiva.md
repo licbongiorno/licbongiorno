@@ -35,6 +35,8 @@ Alguien que quiere hacer ejercicio y deja las zapatillas junto a la cama. Fogg d
 - **Una herramienta de doble filo.** Sirve para ayudar o para captar atención.
 - Más en [la psicología UX](/recursos/psicologia-ux-e-interaccion-humano-computadora/) y [los nudges](/recursos/los-nudges-y-sus-limites/).
 
+Sobre su método para crear hábitos, leé [los pequeños hábitos de BJ Fogg](/recursos/los-pequenos-habitos-de-bj-fogg/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la captología?

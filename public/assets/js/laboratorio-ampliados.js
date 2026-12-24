@@ -963,6 +963,27 @@
   {"t": "El estudio de Harvard empezó en 1938.", "r": "b", "e": "Con estudiantes de Harvard y jóvenes de Boston."},
   {"t": "Sullivan propuso que el primer amigo íntimo aparece en la adultez.", "r": "a", "e": "Aparece en la preadolescencia."}
   ]);
+  LAB.quiz("tus-habitos-mitos", [
+  {"t": "Casi todo lo que hacemos cada día lo decidimos de forma consciente.", "r": "a", "e": "Wood encontró que cerca del 43 % es habitual."},
+  {"t": "Los hábitos se disparan por señales del contexto.", "r": "b", "e": "Un lugar, una hora, una emoción."},
+  {"t": "Al repetir una conducta, el cerebro la agrupa en un bloque.", "r": "b", "e": "Lo mostró Ann Graybiel."},
+  {"t": "La dopamina responde al placer en sí.", "r": "a", "e": "Responde a la diferencia entre lo esperado y lo recibido."},
+  {"t": "William James llamó al hábito el gran volante de la sociedad.", "r": "b", "e": "En sus Principios de psicología, de 1890."}
+  ]);
+  LAB.quiz("crear-habito-mitos", [
+  {"t": "Un hábito se forma en 21 días.", "r": "a", "e": "Lally encontró un promedio de 66, con mucha variación."},
+  {"t": "Saltear un día arruina el hábito.", "r": "a", "e": "Lally encontró que no afecta de forma importante."},
+  {"t": "Los planes «si…, entonces…» ayudan a cumplir metas.", "r": "b", "e": "Gollwitzer y Sheeran, 2006."},
+  {"t": "Empezar con un hábito mínimo puede facilitar crearlo.", "r": "b", "e": "Es la propuesta de BJ Fogg."},
+  {"t": "Para crear un hábito alcanza con mucha motivación.", "r": "a", "e": "La motivación sube y baja; la facilidad y las señales ayudan más."}
+  ]);
+  LAB.quiz("dejar-habito-mitos", [
+  {"t": "La inversión de hábitos tiene evidencia para tics y conductas repetitivas.", "r": "b", "e": "La propusieron Azrin y Nunn en 1973."},
+  {"t": "Agregar pequeños obstáculos ayuda a dejar un hábito.", "r": "b", "e": "Wood lo llama fricción."},
+  {"t": "La idea de que la voluntad se agota está firmemente comprobada.", "r": "a", "e": "Réplicas grandes no encontraron el efecto."},
+  {"t": "Una recaída significa que fracasaste.", "r": "a", "e": "Marlatt propuso verla como información."},
+  {"t": "Las ganas de hacer algo suben y bajan como una ola.", "r": "b", "e": "Es la base de surfear el impulso."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

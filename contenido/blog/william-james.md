@@ -66,6 +66,8 @@ Sobre su alumna, a quien Harvard le negó el doctorado, leé [Mary Whiton Calkin
 
 Sobre quienes siguieron estudiando la experiencia religiosa, leé [los autores de la psicología de la religión](/recursos/autores-de-la-psicologia-de-la-religion/).
 
+Sobre su teoría del hábito, leé [William James y el hábito](/recursos/william-james-y-el-habito/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la corriente de la conciencia?

@@ -35,6 +35,8 @@ Una mujer que, después de un desliz, llama a su terapeuta en lugar de seguir co
 - **Un desliz no es una recaída.**
 - Más en [el craving y el surfeo del impulso](/recursos/el-craving-y-el-surfeo-del-impulso/) y en [la reducción de daños](/recursos/la-reduccion-de-danos/).
 
+Sobre cómo dejar un mal hábito, leé [cómo dejar un mal hábito](/recursos/como-dejar-un-mal-habito/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es el efecto de violación de la abstinencia?

@@ -1,0 +1,154 @@
+<!--{
+  "ruta": "/laboratorio-de-dejar-un-habito/",
+  "titulo": "Laboratorio de dejar un hábito: Azrin y Marlatt",
+  "descripcion": "Ejercicios de psicología de los hábitos: registrar un hábito, una respuesta que compite, agregar fricción y surfear el impulso.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Dejar un hábito",
+      "/laboratorio-de-dejar-un-habito/"
+    ]
+  ],
+  "antetitulo": "Psicología de los hábitos",
+  "h1": "Laboratorio de <em>dejar un hábito</em>",
+  "bajada": "Dejar un hábito es más difícil que empezar uno. Estos ejercicios toman a Azrin y Nunn, Wendy Wood y Alan Marlatt.",
+  "respuesta": "El laboratorio de dejar un hábito propone ejercicios inspirados en Azrin y Nunn, Wendy Wood y Alan Marlatt: registrar cuándo aparece el hábito, elegir una respuesta que compita, agregar fricción y practicar surfear el impulso.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de dejar un hábito",
+  "articulos": [
+    "autores-de-la-psicologia-de-los-habitos",
+    "como-dejar-un-mal-habito",
+    "roy-baumeister-y-el-agotamiento-del-yo",
+    "wendy-wood-y-los-habitos"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios te invitan a mirar tus hábitos sin culparte. Los hábitos no son falta de voluntad: son automatismos que se pueden cambiar.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Azrin y Nunn propusieron la inversión de hábitos. Wood mostró que cambiar el contexto ayuda más que la voluntad. Marlatt propuso surfear el impulso y ver las recaídas como información.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-de-los-habitos/">los autores de la psicología de los hábitos</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con curiosidad.</strong> Observá sin juzgarte.</li>
+        <li><strong>De a uno.</strong> Un hábito por vez.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#registro">Registrar el hábito</a>
+      <a href="#compite">Una respuesta que compite</a>
+      <a href="#friccion">Agregar fricción</a>
+      <a href="#ola">Surfear el impulso</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="registro" aria-labelledby="t-registro">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-registro">Registrar el hábito</h2>
+      <p class="lab-estacion__bajada">El primer paso de la inversión de hábitos es tomar conciencia.</p>
+      <form class="lab-tarjeta" data-lab-form="registro" data-lab-form-titulo="Registrar el hábito" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="re-cual">El hábito que quiero dejar</label><textarea class="lab-texto" id="re-cual" rows="1"></textarea></div>
+          <div><label for="re-cuando">Cuándo aparece y qué siento justo antes</label><textarea class="lab-texto" id="re-cuando" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/como-dejar-un-mal-habito/">cómo dejar un mal hábito</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="compite" aria-labelledby="t-compite">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-compite">Una respuesta que compite</h2>
+      <p class="lab-estacion__bajada">Hacer algo incompatible con el hábito cuando aparecen las ganas.</p>
+      <form class="lab-tarjeta" data-lab-form="compite" data-lab-form-titulo="Una respuesta que compite" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="co-alt">Qué podría hacer en lugar del hábito</label><textarea class="lab-texto" id="co-alt" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Por ejemplo, apretar los puños un minuto en vez de morderse las uñas.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="friccion" aria-labelledby="t-friccion">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-friccion">Agregar fricción</h2>
+      <p class="lab-estacion__bajada">Wood mostró que pequeños obstáculos cambian mucho la conducta.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="La fricción que podría agregar">
+          <label class="opcion"><input type="radio" name="hb-friccion" value="lejos" checked><span>Alejarlo</span></label>
+          <label class="opcion"><input type="radio" name="hb-friccion" value="sesion"><span>Cerrar sesión</span></label>
+          <label class="opcion"><input type="radio" name="hb-friccion" value="pasos"><span>Sumar pasos</span></label>
+          <label class="opcion"><input type="radio" name="hb-friccion" value="lugar"><span>Cambiar de lugar</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="lejos"><p>Ponerlo fuera de la vista.</p></div>
+        <div class="lab-panel" data-lab-panel="sesion"><p>En apps o redes.</p></div>
+        <div class="lab-panel" data-lab-panel="pasos"><p>Hacerlo más difícil.</p></div>
+        <div class="lab-panel" data-lab-panel="lugar"><p>Evitar el contexto.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="friccion" data-lab-form-titulo="Agregar fricción" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="fr-plan">Mi plan concreto</label><textarea class="lab-texto" id="fr-plan" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/wendy-wood-y-los-habitos/">Wendy Wood</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="ola" aria-labelledby="t-ola">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-ola">Surfear el impulso</h2>
+      <p class="lab-estacion__bajada">Marlatt propuso observar las ganas como una ola que sube y baja.</p>
+      <form class="lab-tarjeta" data-lab-form="ola" data-lab-form-titulo="Surfear el impulso" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ol-como">La próxima vez que aparezcan las ganas, las observo un minuto. Qué noté</label><textarea class="lab-texto" id="ol-como" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Si recaés, no empieces de cero: es información.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="dejar-habito-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si un hábito daña tu salud, como lastimarte la piel, arrancarte el pelo o consumir sin control, consultá con un profesional. Si estás en riesgo, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre psicología de los hábitos: el <a href="/laboratorio-de-tus-habitos/">laboratorio de tus hábitos</a>, el <a href="/laboratorio-de-crear-un-habito/">laboratorio de crear un hábito</a>. También está el <a href="/laboratorio-de-procrastinacion/">laboratorio de procrastinación</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Azrin, N. H. y Nunn, R. G. (1973). Habit-reversal.</li>
+        <li>Hagger, M. S. et al. (2016). A multilab preregistered replication of the ego-depletion effect.</li>
+        <li>Marlatt, G. A. y Gordon, J. R. (1985). <em>Relapse Prevention</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}
