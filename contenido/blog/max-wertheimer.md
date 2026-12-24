@@ -33,6 +33,8 @@ Ves tres personas paradas juntas en una fiesta y pensás «son un grupo», aunqu
 
 - **Describir no es explicar.** Las leyes describen bien la percepción, pero los mecanismos cerebrales que propusieron los gestaltistas no se confirmaron.
 
+Para otros autores, leé [los autores de la psicología de la percepción](/recursos/autores-de-la-psicologia-de-la-percepcion/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es el fenómeno phi?

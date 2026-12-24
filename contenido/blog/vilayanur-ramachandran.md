@@ -35,6 +35,8 @@ Una persona amputada siente que le pica un pie que ya no tiene. Ramachandran dir
 - **Evidencia mixta** sobre la caja de espejos: ayuda a algunas personas, no a todas.
 - **Algunas ideas especulativas,** como sus propuestas sobre las neuronas espejo.
 
+Sobre una de sus investigaciones, leé [la sinestesia](/recursos/la-sinestesia/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es el miembro fantasma?

@@ -32,6 +32,8 @@ En los años cincuenta, Stanley Stevens pidió a las personas que asignaran núm
 - Evaluar la audición y la visión.
 - Entender por qué un aumento de precio pequeño se nota más en un producto barato.
 
+Para otros autores, leé [los autores de la psicología de la percepción](/recursos/autores-de-la-psicologia-de-la-percepcion/).
+
 ## Preguntas frecuentes
 
 ### ¿La psicofísica sigue vigente?

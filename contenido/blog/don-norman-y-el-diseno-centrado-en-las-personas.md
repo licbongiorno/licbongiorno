@@ -34,6 +34,8 @@ Las puertas que no indican si hay que empujar o tirar se llaman, en honor a él,
 
 Algunos de sus principios se simplificaron en manuales de diseño. Él mismo revisó y amplió sus ideas en ediciones posteriores.
 
+Sobre el origen de las affordances, leé [James Gibson](/recursos/james-gibson-y-la-percepcion-ecologica/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es una affordance?

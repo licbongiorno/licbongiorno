@@ -1152,6 +1152,13 @@
   {"t": "Las terapias de conversión funcionan si la persona quiere cambiar.", "r": "a", "e": "No hay evidencia de que funcionen y causan daño."},
   {"t": "Wilkinson y Pickett relacionaron la desigualdad con más problemas de salud mental.", "r": "b", "e": "En Desigualdad, de 2009."}
   ]);
+  LAB.quiz("percepcion-mitos", [
+  {"t": "Vemos el mundo exactamente como es.", "r": "a", "e": "El cerebro construye una interpretación."},
+  {"t": "Helmholtz midió la velocidad del impulso nervioso.", "r": "b", "e": "En 1850."},
+  {"t": "Gibson acuñó el concepto de affordance.", "r": "b", "e": "Lo que el ambiente permite hacer."},
+  {"t": "El color está en los objetos.", "r": "a", "e": "Es una construcción del cerebro a partir de la luz."},
+  {"t": "La sinestesia es inventada por quienes dicen tenerla.", "r": "a", "e": "Sus asociaciones son estables y medibles."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},
