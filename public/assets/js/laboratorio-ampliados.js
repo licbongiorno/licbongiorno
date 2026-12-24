@@ -1243,6 +1243,13 @@
   {"t": "Está comprobado de forma sólida que los bebés prefieren a quien ayuda.", "r": "a", "e": "Una réplica grande de 2024 no lo confirmó."},
   {"t": "Explicar a un chico el daño que causó favorece la empatía.", "r": "b", "e": "Según Martin Hoffman."}
   ]);
+  LAB.quiz("animales-mitos", [
+  {"t": "Solo los humanos fabrican herramientas.", "r": "a", "e": "Goodall observó chimpancés que las fabrican."},
+  {"t": "Clever Hans resolvía cuentas matemáticas.", "r": "a", "e": "Leía señales involuntarias de las personas."},
+  {"t": "Los chimpancés se reconocen en el espejo.", "r": "b", "e": "Lo mostró Gallup."},
+  {"t": "Si un perro no se reconoce en el espejo, no tiene ninguna conciencia de sí.", "r": "a", "e": "Los perros se guían más por el olfato."},
+  {"t": "Las crías de ganso pueden seguir a una persona como si fuera su madre.", "r": "b", "e": "Es la impronta que describió Lorenz."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

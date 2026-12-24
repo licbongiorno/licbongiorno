@@ -47,6 +47,8 @@ Sobre los duelos que el entorno no reconoce, leé [Kenneth Doka](/recursos/kenne
 
 Para practicar, probá el [laboratorio de los animales compañeros](/laboratorio-de-los-animales-companeros/).
 
+Sobre los animales en la terapia, leé [la terapia asistida con animales](/recursos/la-terapia-asistida-con-animales/).
+
 ## Preguntas frecuentes
 
 ### ¿Es normal sentir tanto dolor por la muerte de una mascota?

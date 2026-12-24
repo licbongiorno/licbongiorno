@@ -34,6 +34,8 @@ Después de una discusión, alguien le alcanza un mate al otro sin decir nada. D
 
 - **Interpretar a los animales.** Algunos critican que atribuía estados humanos a los primates; él respondía que negarlos también es un sesgo.
 
+Para más autores, leé [los autores de la psicología animal](/recursos/autores-de-la-psicologia-animal/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la reconciliación en primates?

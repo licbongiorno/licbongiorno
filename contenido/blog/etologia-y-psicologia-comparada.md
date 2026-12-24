@@ -67,6 +67,8 @@ La etología explica por qué un bebé busca contacto y no solo comida, por qué
 
 Sobre Frans de Waal en profundidad, leé [su artículo](/recursos/frans-de-waal/); sobre la psicología evolucionista humana, [las corrientes de la psicología evolucionista](/recursos/corrientes-de-la-psicologia-evolucionista/).
 
+Para más autores, leé [los autores de la psicología animal](/recursos/autores-de-la-psicologia-animal/).
+
 ## Preguntas frecuentes
 
 ### ¿Sirve estudiar animales para entender a las personas?
