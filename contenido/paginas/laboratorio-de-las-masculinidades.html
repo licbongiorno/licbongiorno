@@ -1,0 +1,156 @@
+<!--{
+  "ruta": "/laboratorio-de-las-masculinidades/",
+  "titulo": "Laboratorio de las masculinidades y las normas de género",
+  "descripcion": "Ejercicios para pensar las normas de género: lo que aprendiste, las emociones sin palabras, pedir ayuda y el tipo de padre o figura que querés ser.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Masculinidades",
+      "/laboratorio-de-las-masculinidades/"
+    ]
+  ],
+  "antetitulo": "Psicología de las masculinidades",
+  "h1": "Laboratorio de las <em>masculinidades</em>",
+  "bajada": "Las normas de género se aprenden y se pueden revisar. Estos ejercicios toman a Connell, Levant, Eagly y Lamb.",
+  "respuesta": "El laboratorio de las masculinidades propone ejercicios inspirados en Raewyn Connell, Ronald Levant, Alice Eagly y Michael Lamb: revisar las normas que aprendiste, poner palabras a emociones vulnerables, pensar qué te cuesta para pedir ayuda y qué tipo de presencia querés tener en la vida de otros.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de las masculinidades",
+  "articulos": [
+    "autores-de-la-psicologia-de-las-masculinidades",
+    "raewyn-connell-y-las-masculinidades",
+    "ronald-levant-y-la-alexitimia-masculina",
+    "alice-eagly-y-la-teoria-del-rol-social",
+    "michael-lamb-y-el-papel-del-padre",
+    "la-salud-mental-de-los-varones"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios sirven para cualquier persona que quiera pensar las normas de género que aprendió.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Connell propuso que hay masculinidades diversas. Levant estudió la dificultad aprendida para expresar emociones. Eagly, los roles sociales. Lamb, el papel del padre.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-de-las-masculinidades/">los autores de la psicología de las masculinidades</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin juicio.</strong> Todos aprendimos normas.</li>
+        <li><strong>A tu ritmo.</strong> Podés volver cuando quieras.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#normas">Lo que aprendiste</a>
+      <a href="#emociones">Emociones sin palabras</a>
+      <a href="#ayuda">Pedir ayuda</a>
+      <a href="#presencia">Tu presencia</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="normas" aria-labelledby="t-normas">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-normas">Lo que aprendiste</h2>
+      <p class="lab-estacion__bajada">Connell mostró que las normas de género cambian con la cultura.</p>
+      <form class="lab-tarjeta" data-lab-form="normas" data-lab-form-titulo="Lo que aprendiste" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="no-frase">Una frase sobre cómo «debe ser» un varón o una mujer que escuché de chico</label><textarea class="lab-texto" id="no-frase" rows="1"></textarea></div>
+          <div><label for="no-hoy">Qué pienso hoy de esa frase</label><textarea class="lab-texto" id="no-hoy" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/raewyn-connell-y-las-masculinidades/">Raewyn Connell</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="emociones" aria-labelledby="t-emociones">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-emociones">Emociones sin palabras</h2>
+      <p class="lab-estacion__bajada">Levant describió cómo muchas emociones vulnerables se transforman en enojo.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="La emoción que más me cuesta mostrar">
+          <label class="opcion"><input type="radio" name="ma-emo" value="tristeza" checked><span>Tristeza</span></label>
+          <label class="opcion"><input type="radio" name="ma-emo" value="miedo"><span>Miedo</span></label>
+          <label class="opcion"><input type="radio" name="ma-emo" value="ternura"><span>Ternura</span></label>
+          <label class="opcion"><input type="radio" name="ma-emo" value="enojo"><span>Enojo</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="tristeza"><p>Llorar, sentirme abatido.</p></div>
+        <div class="lab-panel" data-lab-panel="miedo"><p>Mostrarme inseguro.</p></div>
+        <div class="lab-panel" data-lab-panel="ternura"><p>Mostrar cariño.</p></div>
+        <div class="lab-panel" data-lab-panel="enojo"><p>Me cuesta expresarlo.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="emociones" data-lab-form-titulo="Emociones sin palabras" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="em-como">Cómo suele salir esa emoción</label><textarea class="lab-texto" id="em-como" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/ronald-levant-y-la-alexitimia-masculina/">Ronald Levant</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="ayuda" aria-labelledby="t-ayuda">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-ayuda">Pedir ayuda</h2>
+      <p class="lab-estacion__bajada">Muchos varones piden menos ayuda por normas de autosuficiencia.</p>
+      <form class="lab-tarjeta" data-lab-form="ayuda" data-lab-form-titulo="Pedir ayuda" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ay-cost">Qué me cuesta de pedir ayuda y a quién podría pedírsela</label><textarea class="lab-texto" id="ay-cost" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/la-salud-mental-de-los-varones/">la salud mental de los varones</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="presencia" aria-labelledby="t-presencia">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-presencia">Tu presencia</h2>
+      <p class="lab-estacion__bajada">Lamb mostró que la interacción, la disponibilidad y la responsabilidad importan.</p>
+      <form class="lab-tarjeta" data-lab-form="presencia" data-lab-form-titulo="Tu presencia" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="pr-quien">Una persona en cuya vida quiero estar más presente, y cómo</label><textarea class="lab-texto" id="pr-quien" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/michael-lamb-y-el-papel-del-padre/">Michael Lamb</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="masculinidades-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si estás pasando un momento muy difícil o pensás en quitarte la vida, pedí ayuda: 135 o 0800-345-1435. Mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre masculinidades y género: . También está el <a href="/laboratorio-de-criar-con-calidez-y-limites/">laboratorio de criar con calidez y límites</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Connell, R. W. (1995). <em>Masculinidades</em>.</li>
+        <li>Levant, R. F. y Wong, Y. J. (2017). <em>The Psychology of Men and Masculinities</em>.</li>
+        <li>Lamb, M. E. (2010). <em>The Role of the Father in Child Development</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

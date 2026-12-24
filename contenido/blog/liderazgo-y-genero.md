@@ -34,6 +34,8 @@ Si una mujer líder es cálida, puede ser vista como poco firme; si es firme, co
 
 Los metaanálisis no encuentran grandes diferencias de eficacia entre varones y mujeres líderes. Algunos encuentran que las mujeres usan algo más el estilo [transformacional](/recursos/burns-y-bass-el-liderazgo-transformacional/).
 
+Sobre la teoría del rol social, leé [Alice Eagly](/recursos/alice-eagly-y-la-teoria-del-rol-social/).
+
 ## Preguntas frecuentes
 
 ### ¿Las mujeres lideran distinto?

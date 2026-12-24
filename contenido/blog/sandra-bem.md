@@ -33,6 +33,8 @@ Un chico que llora porque perdió el partido y al día siguiente juega con más 
 
 - **Revisó su propia idea.** Más tarde criticó la androginia porque seguía usando las categorías de masculino y femenino; propuso dejar de organizar todo según el género.
 
+Para otros autores, leé [los autores de la psicología de las masculinidades](/recursos/autores-de-la-psicologia-de-las-masculinidades/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la androginia psicológica?

@@ -1173,6 +1173,13 @@
   {"t": "Para Ross Greene, los chicos hacen bien si pueden.", "r": "b", "e": "Les faltan habilidades, no voluntad."},
   {"t": "En Argentina, la ley prohíbe el castigo corporal a los hijos.", "r": "b", "e": "Desde el Código Civil y Comercial de 2015."}
   ]);
+  LAB.quiz("masculinidades-mitos", [
+  {"t": "Connell propuso que hay una sola forma de ser varón.", "r": "a", "e": "Propuso masculinidades en plural."},
+  {"t": "La alexitimia masculina normativa es un trastorno.", "r": "a", "e": "Es un aprendizaje social."},
+  {"t": "Los bebés forman vínculos de apego con sus padres.", "r": "b", "e": "Lo mostró Michael Lamb."},
+  {"t": "Los varones consultan más que las mujeres por salud mental.", "r": "a", "e": "Consultan menos, aunque mueren más por suicidio."},
+  {"t": "Algunas diferencias de género se reducen en sociedades más igualitarias.", "r": "b", "e": "Según Eagly y Wood."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

@@ -43,6 +43,8 @@ Una madre nota que su pareja está distinta desde el nacimiento. Le propone habl
 
 Si los síntomas duran más de dos semanas o hay pensamientos de hacerse daño, pedí ayuda. Mirá la página de [ayuda urgente](/ayuda-urgente/).
 
+Sobre el papel del padre, leé [Michael Lamb](/recursos/michael-lamb-y-el-papel-del-padre/).
+
 ## Preguntas frecuentes
 
 ### ¿Los padres pueden tener depresión posparto?

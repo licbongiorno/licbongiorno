@@ -33,6 +33,8 @@ Una familia dice que «a las chicas no se les dan los números». Hyde mostrarí
 
 - **No niega toda diferencia.** Algunas son reales, pero suelen ser más chicas que las variaciones dentro de cada grupo.
 
+Para otros autores, leé [los autores de la psicología de las masculinidades](/recursos/autores-de-la-psicologia-de-las-masculinidades/).
+
 ## Preguntas frecuentes
 
 ### ¿Varones y mujeres son psicológicamente distintos?
