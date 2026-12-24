@@ -64,6 +64,8 @@ Sobre el juego de roles en la psicología rusa, leé [Daniil Elkonin](/recursos/
 
 Sobre el juego autónomo en la primera infancia, leé [Emmi Pikler](/recursos/emmi-pikler/) y [Maria Montessori](/recursos/maria-montessori/).
 
+Sobre el juego como terapia, leé [los autores de la terapia de juego](/recursos/autores-de-la-terapia-de-juego/).
+
 ## Preguntas frecuentes
 
 ### ¿Jugar es una pérdida de tiempo?

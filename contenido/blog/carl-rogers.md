@@ -67,6 +67,8 @@ En 1957 Rogers dijo que sus condiciones eran necesarias y suficientes, y esa afi
 
 También conviene no confundir aceptación incondicional con aprobar todo: se acepta a la persona, no necesariamente cada conducta. Y se lo ha criticado por un enfoque muy individualista, poco atento a los contextos sociales y culturales.
 
+Sobre su aplicación con chicos, leé [Virginia Axline](/recursos/virginia-axline-y-la-terapia-de-juego/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la terapia centrada en la persona?

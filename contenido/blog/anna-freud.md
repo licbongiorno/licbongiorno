@@ -62,6 +62,8 @@ Los mecanismos de defensa son una teoría clínica: su lista y su definición va
 
 Sobre las Controversias con el grupo kleiniano, leé [la escuela inglesa de psicoanálisis](/recursos/escuela-inglesa-de-psicoanalisis/).
 
+Para otros autores, leé [los autores de la terapia de juego](/recursos/autores-de-la-terapia-de-juego/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué dijo Anna Freud sobre los mecanismos de defensa?

@@ -1180,6 +1180,13 @@
   {"t": "Los varones consultan más que las mujeres por salud mental.", "r": "a", "e": "Consultan menos, aunque mueren más por suicidio."},
   {"t": "Algunas diferencias de género se reducen en sociedades más igualitarias.", "r": "b", "e": "Según Eagly y Wood."}
   ]);
+  LAB.quiz("terapia-juego-mitos", [
+  {"t": "En la terapia no directiva, el terapeuta no hace nada.", "r": "a", "e": "Está muy atento, refleja y sostiene."},
+  {"t": "Axline se inspiró en Carl Rogers.", "r": "b", "e": "Llevó la terapia centrada en el cliente al juego."},
+  {"t": "La caja de arena solo sirve para chicos.", "r": "a", "e": "También se usa con adultos."},
+  {"t": "En la terapia filial, los padres hacen sesiones de juego con sus hijos.", "r": "b", "e": "Guiados por un terapeuta."},
+  {"t": "La PCIT tiene mucha evidencia para problemas de conducta en chicos pequeños.", "r": "b", "e": "Es uno de los tratamientos más estudiados."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},
