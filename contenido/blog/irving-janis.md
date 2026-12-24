@@ -35,6 +35,8 @@ En una reunión de trabajo, nadie cuestiona el plan del jefe aunque varios ven p
 
 Sobre otros riesgos del liderazgo, leé [la paradoja del poder](/recursos/la-paradoja-del-poder/).
 
+Sobre cuándo la discusión en grupo ayuda, leé [Mercier y Sperber](/recursos/mercier-y-sperber-la-razon-argumentativa/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es el pensamiento grupal?

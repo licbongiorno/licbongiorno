@@ -35,6 +35,8 @@ Un jugador que atrapa una pelota manteniendo constante el ángulo de la mirada, 
 - **Un debate abierto.** Las dos miradas se complementan más de lo que parece.
 - Más en [Amos Tversky](/recursos/amos-tversky/).
 
+Para otros autores, leé [los autores de la psicología del razonamiento](/recursos/autores-de-la-psicologia-del-razonamiento/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la racionalidad ecológica?

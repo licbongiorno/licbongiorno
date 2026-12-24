@@ -61,6 +61,8 @@ Sobre la atención y su colaboradora Anne Treisman, leé [Anne Treisman](/recurs
 
 Sobre su estudio del dinero y la felicidad, leé [¿el dinero da la felicidad?](/recursos/el-dinero-y-la-felicidad/).
 
+Para otros autores, leé [los autores de la psicología del razonamiento](/recursos/autores-de-la-psicologia-del-razonamiento/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la aversión a las pérdidas?

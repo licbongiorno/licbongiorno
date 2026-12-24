@@ -33,6 +33,8 @@ Estás trabado con un problema, salís a caminar y de golpe ves la solución. No
 
 - **El insight no es magia.** Investigaciones posteriores mostraron que la experiencia previa con los objetos influye mucho.
 
+Sobre su alumno, leé [Karl Duncker y la fijeza funcional](/recursos/karl-duncker-y-la-fijeza-funcional/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es el aprendizaje por insight?

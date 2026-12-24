@@ -1159,6 +1159,13 @@
   {"t": "El color está en los objetos.", "r": "a", "e": "Es una construcción del cerebro a partir de la luz."},
   {"t": "La sinestesia es inventada por quienes dicen tenerla.", "r": "a", "e": "Sus asociaciones son estables y medibles."}
   ]);
+  LAB.quiz("razonamiento-mitos", [
+  {"t": "La mayoría de las personas resuelve bien la tarea abstracta de las cuatro cartas.", "r": "a", "e": "Menos del 10 % acierta."},
+  {"t": "Tendemos a buscar pruebas que confirman lo que creemos.", "r": "b", "e": "Es el sesgo de confirmación."},
+  {"t": "Las personas inteligentes no tienen sesgos.", "r": "a", "e": "Stanovich mostró que inteligencia y racionalidad son distintas."},
+  {"t": "Discutir en grupos diversos puede corregir errores de razonamiento.", "r": "b", "e": "Según Mercier y Sperber."},
+  {"t": "La fijeza funcional ayuda a ver usos nuevos de los objetos.", "r": "a", "e": "Los dificulta."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

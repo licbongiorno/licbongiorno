@@ -1,0 +1,155 @@
+<!--{
+  "ruta": "/laboratorio-del-razonamiento/",
+  "titulo": "Laboratorio del razonamiento: cómo pensás y te equivocás",
+  "descripcion": "Ejercicios de razonamiento: las cuatro cartas de Wason, imaginar alternativas, lo que querés creer y usos nuevos para objetos viejos.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Razonamiento",
+      "/laboratorio-del-razonamiento/"
+    ]
+  ],
+  "antetitulo": "Psicología del razonamiento",
+  "h1": "Laboratorio del <em>razonamiento</em>",
+  "bajada": "Pensar bien es difícil. Estos ejercicios toman a Wason, Johnson-Laird, Kunda y Duncker.",
+  "respuesta": "El laboratorio del razonamiento propone ejercicios inspirados en Peter Wason, Philip Johnson-Laird, Ziva Kunda y Karl Duncker: resolver la tarea de las cuatro cartas, imaginar alternativas antes de concluir, detectar el razonamiento motivado y buscar usos nuevos para objetos conocidos.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio del razonamiento",
+  "articulos": [
+    "autores-de-la-psicologia-del-razonamiento",
+    "peter-wason-y-el-sesgo-de-confirmacion",
+    "johnson-laird-y-los-modelos-mentales",
+    "ziva-kunda-y-el-razonamiento-motivado",
+    "karl-duncker-y-la-fijeza-funcional",
+    "mercier-y-sperber-la-razon-argumentativa"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios no evalúan tu inteligencia. Sirven para observar cómo pensás.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Wason mostró el sesgo de confirmación. Johnson-Laird, que razonamos imaginando posibilidades. Kunda, que nuestros deseos influyen en las conclusiones. Duncker, la fijeza funcional.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-del-razonamiento/">los autores de la psicología del razonamiento</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin examen.</strong> Equivocarse enseña.</li>
+        <li><strong>A tu ritmo.</strong> Podés volver cuando quieras.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#cartas">Las cuatro cartas</a>
+      <a href="#alternativas">Imaginar alternativas</a>
+      <a href="#motivado">Lo que querés creer</a>
+      <a href="#usos">Usos nuevos</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="cartas" aria-labelledby="t-cartas">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-cartas">Las cuatro cartas</h2>
+      <p class="lab-estacion__bajada">Cartas: E, K, 4 y 7. Regla: si hay vocal de un lado, hay número par del otro.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Para comprobar la regla, hay que dar vuelta">
+          <label class="opcion"><input type="radio" name="ra-car" value="e4" checked><span>La E y el 4</span></label>
+          <label class="opcion"><input type="radio" name="ra-car" value="e7"><span>La E y el 7</span></label>
+          <label class="opcion"><input type="radio" name="ra-car" value="e"><span>Solo la E</span></label>
+          <label class="opcion"><input type="radio" name="ra-car" value="todas"><span>Todas</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="e4"><p>La respuesta más común.</p></div>
+        <div class="lab-panel" data-lab-panel="e7"><p>La respuesta correcta.</p></div>
+        <div class="lab-panel" data-lab-panel="e"><p>Falta una.</p></div>
+        <div class="lab-panel" data-lab-panel="todas"><p>Sobran algunas.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="cartas" data-lab-form-titulo="Las cuatro cartas" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="ca-por">Por qué elegí esa respuesta</label><textarea class="lab-texto" id="ca-por" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">La respuesta correcta es la E y el 7. Más en <a href="/recursos/peter-wason-y-el-sesgo-de-confirmacion/">Peter Wason</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="alternativas" aria-labelledby="t-alternativas">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-alternativas">Imaginar alternativas</h2>
+      <p class="lab-estacion__bajada">Johnson-Laird mostró que fallamos cuando imaginamos un solo escenario.</p>
+      <form class="lab-tarjeta" data-lab-form="alternativas" data-lab-form-titulo="Imaginar alternativas" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="al-tres">Algo que me pasó y tres explicaciones posibles distintas de la primera que pensé</label><textarea class="lab-texto" id="al-tres" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/johnson-laird-y-los-modelos-mentales/">Johnson-Laird</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="motivado" aria-labelledby="t-motivado">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-motivado">Lo que querés creer</h2>
+      <p class="lab-estacion__bajada">Kunda mostró que nuestros deseos influyen en cómo evaluamos la evidencia.</p>
+      <form class="lab-tarjeta" data-lab-form="motivado" data-lab-form-titulo="Lo que querés creer" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="mo-que">Una creencia que me gustaría que fuera cierta, y qué evidencia me haría cambiar de opinión</label><textarea class="lab-texto" id="mo-que" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/ziva-kunda-y-el-razonamiento-motivado/">Ziva Kunda</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="usos" aria-labelledby="t-usos">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-usos">Usos nuevos</h2>
+      <p class="lab-estacion__bajada">Duncker mostró que nos cuesta usar objetos de formas nuevas.</p>
+      <form class="lab-tarjeta" data-lab-form="usos" data-lab-form-titulo="Usos nuevos" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="us-obj">Elegí un objeto común (una cuchara, un clip) y escribí cinco usos distintos del habitual</label><textarea class="lab-texto" id="us-obj" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/karl-duncker-y-la-fijeza-funcional/">Karl Duncker</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="razonamiento-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un consejo.</strong> Equivocarse en estos problemas es lo esperable. La mayoría de las personas se equivoca.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre razonamiento: . También está el <a href="/laboratorio-de-la-mente-y-los-numeros/">laboratorio de la mente y los números</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Wason, P. C. (1966). Reasoning.</li>
+        <li>Kunda, Z. (1990). The case for motivated reasoning.</li>
+        <li>Mercier, H. y Sperber, D. (2017). <em>The Enigma of Reason</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}
