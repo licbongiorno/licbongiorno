@@ -52,6 +52,8 @@ Si las emociones se construyen, ponerles palabras más precisas no es un detalle
 
 No es un modelo terapéutico ni prueba que una técnica funcione. Es un marco teórico, en discusión, para pensar la experiencia emocional.
 
+Sobre la teoría de las emociones básicas que discute, leé [Paul Ekman](/recursos/paul-ekman-y-las-emociones-basicas/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la teoría de la emoción construida?

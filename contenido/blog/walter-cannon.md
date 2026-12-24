@@ -33,6 +33,8 @@ Antes de una entrevista de trabajo, el estómago se cierra. Cannon diría que el
 
 - **Una respuesta incompleta.** Más tarde se describieron otras, como quedarse inmóvil o buscar a otros.
 
+Sobre la teoría que Cannon criticó, leé [la teoría de James-Lange](/recursos/la-teoria-de-james-lange/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la respuesta de lucha o huida?

@@ -837,6 +837,27 @@
   { t: "Estos ejercicios sirven para acercarse a la propia psique, no para diagnosticarla.", r: "b", e: "Y si una imagen te angustia, el laboratorio sugiere dejarla y volver a la respiración. Este trabajo, en la terapia junguiana, se acompaña con tiempo." },
   ]);
 
+  LAB.quiz("cuerpo-emocion-mitos", [
+  {"t": "Para James, sentimos la emoción a través de los cambios del cuerpo.", "r": "b", "e": "«Estamos tristes porque lloramos»."},
+  {"t": "Cannon criticó que los cambios corporales son lentos y parecidos en distintas emociones.", "r": "b", "e": "La crítica de Cannon y Bard."},
+  {"t": "Según Schachter y Singer, la activación sola alcanza para saber qué sentimos.", "r": "a", "e": "Hace falta una interpretación."},
+  {"t": "Está probado que se pueden detectar mentiras con solo mirar la cara.", "r": "a", "e": "La evidencia es débil."},
+  {"t": "Que las expresiones faciales sean universales es un tema que todavía se discute.", "r": "b", "e": "Barrett y otros lo cuestionan."}
+  ]);
+  LAB.quiz("evaluacion-emocional-mitos", [
+  {"t": "Plutchik propuso ocho emociones básicas en pares opuestos.", "r": "b", "e": "La rueda."},
+  {"t": "Para Frijda, cada emoción prepara para actuar de cierta manera.", "r": "b", "e": "La tendencia a la acción."},
+  {"t": "Las emociones surgen sin relación con lo que nos importa.", "r": "a", "e": "Surgen cuando algo toca nuestras preocupaciones."},
+  {"t": "Scherer propuso que evaluamos una situación en una secuencia rápida.", "r": "b", "e": "El modelo de procesos componentes."},
+  {"t": "Sentir ganas de hacer algo obliga a hacerlo.", "r": "a", "e": "Podemos elegir cómo actuar."}
+  ]);
+  LAB.quiz("estrategias-regulacion-mitos", [
+  {"t": "Gross describió cinco familias de estrategias de regulación.", "r": "b", "e": "Según el momento en que actúan."},
+  {"t": "Reevaluar es engañarse a uno mismo.", "r": "a", "e": "Es ampliar la mirada."},
+  {"t": "Suprimir siempre las emociones no tiene costos.", "r": "a", "e": "Se asocia con más costos."},
+  {"t": "Regular antes de una situación difícil puede costar menos que después.", "r": "b", "e": "Por ejemplo, prepararse."},
+  {"t": "Hay una estrategia que sirve para todo.", "r": "a", "e": "Depende del contexto."}
+  ]);
   LAB.quiz("memoria-de-trabajo-mitos", [
   {"t": "Agrupar información en unidades con sentido ayuda a recordar más.", "r": "b", "e": "El chunking de Miller."},
   {"t": "La memoria de trabajo tiene capacidad ilimitada.", "r": "a", "e": "Es limitada."},

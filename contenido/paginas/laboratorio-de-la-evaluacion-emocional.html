@@ -1,0 +1,156 @@
+<!--{
+  "ruta": "/laboratorio-de-la-evaluacion-emocional/",
+  "titulo": "Laboratorio de la evaluación emocional: Frijda y Scherer",
+  "descripcion": "Ejercicios de psicología de las emociones: tu rueda, lo que te importa, las preguntas rápidas y la tendencia a la acción.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Evaluación emocional",
+      "/laboratorio-de-la-evaluacion-emocional/"
+    ]
+  ],
+  "antetitulo": "Psicología de las emociones",
+  "h1": "Laboratorio de <em>la evaluación emocional</em>",
+  "bajada": "¿Qué significó para vos lo que pasó? Estos ejercicios toman a Robert Plutchik, Nico Frijda y Klaus Scherer.",
+  "respuesta": "El laboratorio de la evaluación emocional propone ejercicios inspirados en Robert Plutchik, Nico Frijda y Klaus Scherer: ubicar una emoción en la rueda, descubrir qué te importaba, revisar las evaluaciones rápidas y notar la tendencia a la acción.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de la evaluación emocional",
+  "articulos": [
+    "autores-de-la-psicologia-de-las-emociones",
+    "robert-plutchik-y-la-rueda-de-las-emociones",
+    "nico-frijda-y-las-leyes-de-la-emocion",
+    "klaus-scherer-y-la-evaluacion"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Ninguna emoción es mala. Estos ejercicios no buscan que dejes de sentir, sino que entiendas lo que sentís y elijas cómo responder.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Robert Plutchik ordenó las emociones en una rueda. Nico Frijda las definió como tendencias a la acción que surgen cuando algo toca lo que nos importa. Klaus Scherer describió las evaluaciones rápidas que las producen.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-de-las-emociones/">los autores de la psicología de las emociones</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con una situación real.</strong> Algo reciente que te haya movido.</li>
+        <li><strong>Sin juzgarte.</strong> Sentir no es hacer.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#rueda">Tu rueda</a>
+      <a href="#importa">Lo que te importa</a>
+      <a href="#preguntas">Las preguntas rápidas</a>
+      <a href="#accion">La tendencia a la acción</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="rueda" aria-labelledby="t-rueda">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-rueda">Tu rueda</h2>
+      <p class="lab-estacion__bajada">Plutchik propuso ocho emociones básicas y sus mezclas.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Emoción básica">
+          <label class="opcion"><input type="radio" name="em-rueda" value="alegria" checked><span>Alegría</span></label>
+          <label class="opcion"><input type="radio" name="em-rueda" value="confianza"><span>Confianza</span></label>
+          <label class="opcion"><input type="radio" name="em-rueda" value="miedo"><span>Miedo</span></label>
+          <label class="opcion"><input type="radio" name="em-rueda" value="sorpresa"><span>Sorpresa</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="alegria"><p>Y su opuesto, la tristeza.</p></div>
+        <div class="lab-panel" data-lab-panel="confianza"><p>Y su opuesto, el asco.</p></div>
+        <div class="lab-panel" data-lab-panel="miedo"><p>Y su opuesto, el enojo.</p></div>
+        <div class="lab-panel" data-lab-panel="sorpresa"><p>Y su opuesto, la anticipación.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="rueda" data-lab-form-titulo="Tu rueda" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="ru-mezcla">Una mezcla que sentí hace poco</label><textarea class="lab-texto" id="ru-mezcla" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/robert-plutchik-y-la-rueda-de-las-emociones/">Robert Plutchik</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="importa" aria-labelledby="t-importa">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-importa">Lo que te importa</h2>
+      <p class="lab-estacion__bajada">Frijda propuso que las emociones surgen cuando algo toca nuestras preocupaciones.</p>
+      <form class="lab-tarjeta" data-lab-form="importa" data-lab-form-titulo="Lo que te importa" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="im-sit">Una situación que me movió</label><textarea class="lab-texto" id="im-sit" rows="1"></textarea></div>
+          <div><label for="im-que">Qué me importaba ahí</label><textarea class="lab-texto" id="im-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/nico-frijda-y-las-leyes-de-la-emocion/">Nico Frijda</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="preguntas" aria-labelledby="t-preguntas">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-preguntas">Las preguntas rápidas</h2>
+      <p class="lab-estacion__bajada">Scherer describió evaluaciones como novedad, agrado, metas y afrontamiento.</p>
+      <form class="lab-tarjeta" data-lab-form="preguntas" data-lab-form-titulo="Las preguntas rápidas" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="pr-nuevo">¿Era nuevo o inesperado?</label><textarea class="lab-texto" id="pr-nuevo" rows="1"></textarea></div>
+          <div><label for="pr-metas">¿Ayudaba o impedía lo que quería?</label><textarea class="lab-texto" id="pr-metas" rows="1"></textarea></div>
+          <div><label for="pr-puedo">¿Sentía que podía manejarlo?</label><textarea class="lab-texto" id="pr-puedo" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/klaus-scherer-y-la-evaluacion/">Klaus Scherer</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="accion" aria-labelledby="t-accion">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-accion">La tendencia a la acción</h2>
+      <p class="lab-estacion__bajada">Cada emoción prepara para algo.</p>
+      <form class="lab-tarjeta" data-lab-form="accion" data-lab-form-titulo="La tendencia a la acción" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ac-ganas">Qué tuve ganas de hacer</label><textarea class="lab-texto" id="ac-ganas" rows="1"></textarea></div>
+          <div><label for="ac-hice">Qué hice</label><textarea class="lab-texto" id="ac-hice" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Sentir ganas no obliga a actuar.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="evaluacion-emocional-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si tus emociones te desbordan con frecuencia, si sentís que no podés con ellas o pensás en hacerte daño, buscá ayuda profesional. Si estás en riesgo, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre psicología de las emociones: el <a href="/laboratorio-del-cuerpo-de-la-emocion/">laboratorio del cuerpo de la emoción</a>, el <a href="/laboratorio-de-las-estrategias-de-regulacion/">laboratorio de las estrategias de regulación</a>. También está el <a href="/laboratorio-de-emociones/">laboratorio de emociones</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Plutchik, R. (1980). <em>Emotion: A Psychoevolutionary Synthesis</em>.</li>
+        <li>Frijda, N. H. (1986). <em>The Emotions</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

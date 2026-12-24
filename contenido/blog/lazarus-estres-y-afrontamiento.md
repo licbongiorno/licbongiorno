@@ -66,6 +66,8 @@ Si el estrés te acompaña hace mucho, te desborda o aparece junto con insomnio,
 
 Para otros autores del estrés y la salud, leé [los autores de la psicología de la salud](/recursos/autores-de-la-psicologia-de-la-salud/).
 
+Para otros autores de las emociones, leé [los autores de la psicología de las emociones](/recursos/autores-de-la-psicologia-de-las-emociones/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la evaluación primaria y la secundaria?

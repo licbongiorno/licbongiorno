@@ -1,0 +1,157 @@
+<!--{
+  "ruta": "/laboratorio-de-las-estrategias-de-regulacion/",
+  "titulo": "Laboratorio de las estrategias de regulación: Gross",
+  "descripcion": "Ejercicios de psicología de las emociones: las cinco estrategias de Gross, reevaluar, el costo de suprimir y elegir cuándo intervenir.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Estrategias de regulación",
+      "/laboratorio-de-las-estrategias-de-regulacion/"
+    ]
+  ],
+  "antetitulo": "Psicología de las emociones",
+  "h1": "Laboratorio de <em>las estrategias de regulación</em>",
+  "bajada": "¿Qué hacés con lo que sentís? Estos ejercicios toman el modelo de proceso de James Gross.",
+  "respuesta": "El laboratorio de las estrategias de regulación propone ejercicios inspirados en el modelo de proceso de James Gross: reconocer las cinco familias de estrategias, practicar la reevaluación, mirar el costo de suprimir y elegir en qué momento intervenir.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de las estrategias de regulación",
+  "articulos": [
+    "autores-de-la-psicologia-de-las-emociones",
+    "james-gross-y-la-regulacion-emocional",
+    "lazarus-estres-y-afrontamiento",
+    "lisa-feldman-barrett"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Ninguna emoción es mala. Estos ejercicios no buscan que dejes de sentir, sino que entiendas lo que sentís y elijas cómo responder.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>James Gross ordenó las estrategias de regulación emocional según el momento en que actúan. Lazarus mostró que el estrés depende de cómo evaluamos. Lisa Feldman Barrett propone que construimos nuestras emociones y podemos aprender a construirlas distinto.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-de-las-emociones/">los autores de la psicología de las emociones</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con una situación real.</strong> Algo reciente que te haya movido.</li>
+        <li><strong>Sin juzgarte.</strong> Sentir no es hacer.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#cinco">Las cinco estrategias</a>
+      <a href="#reevaluar">Reevaluar</a>
+      <a href="#suprimir">El costo de suprimir</a>
+      <a href="#cuando">Elegir cuándo</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="cinco" aria-labelledby="t-cinco">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-cinco">Las cinco estrategias</h2>
+      <p class="lab-estacion__bajada">Gross describió cinco momentos para regular una emoción.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="La que más uso">
+          <label class="opcion"><input type="radio" name="em-est" value="situacion" checked><span>Elegir la situación</span></label>
+          <label class="opcion"><input type="radio" name="em-est" value="modificar"><span>Modificar la situación</span></label>
+          <label class="opcion"><input type="radio" name="em-est" value="atencion"><span>Mover la atención</span></label>
+          <label class="opcion"><input type="radio" name="em-est" value="reevaluar"><span>Reevaluar</span></label>
+          <label class="opcion"><input type="radio" name="em-est" value="respuesta"><span>Modular la respuesta</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="situacion"><p>Evito o busco lugares.</p></div>
+        <div class="lab-panel" data-lab-panel="modificar"><p>Cambio algo de lo que pasa.</p></div>
+        <div class="lab-panel" data-lab-panel="atencion"><p>Pienso en otra cosa.</p></div>
+        <div class="lab-panel" data-lab-panel="reevaluar"><p>Lo pienso de otro modo.</p></div>
+        <div class="lab-panel" data-lab-panel="respuesta"><p>Aguanto o escondo.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="cinco" data-lab-form-titulo="Las cinco estrategias" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="ci-ej">Un ejemplo reciente</label><textarea class="lab-texto" id="ci-ej" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/james-gross-y-la-regulacion-emocional/">James Gross</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="reevaluar" aria-labelledby="t-reevaluar">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-reevaluar">Reevaluar</h2>
+      <p class="lab-estacion__bajada">Pensar la situación de otro modo cambia la emoción.</p>
+      <form class="lab-tarjeta" data-lab-form="reevaluar" data-lab-form-titulo="Reevaluar" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="re-pense">Lo que pensé en una situación difícil</label><textarea class="lab-texto" id="re-pense" rows="1"></textarea></div>
+          <div><label for="re-otra">Otra manera posible de verlo</label><textarea class="lab-texto" id="re-otra" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">No se trata de engañarse, sino de ampliar la mirada.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="suprimir" aria-labelledby="t-suprimir">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-suprimir">El costo de suprimir</h2>
+      <p class="lab-estacion__bajada">Gross encontró que suprimir se asocia con más costos.</p>
+      <form class="lab-tarjeta" data-lab-form="suprimir" data-lab-form-titulo="El costo de suprimir" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="su-que">Una emoción que suelo esconder</label><textarea class="lab-texto" id="su-que" rows="1"></textarea></div>
+          <div><label for="su-costo">Qué me cuesta esconderla</label><textarea class="lab-texto" id="su-costo" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">A veces suprimir es necesario; si es siempre, cuesta.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="cuando" aria-labelledby="t-cuando">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-cuando">Elegir cuándo</h2>
+      <p class="lab-estacion__bajada">Regular antes suele costar menos que regular después.</p>
+      <form class="lab-tarjeta" data-lab-form="cuando" data-lab-form-titulo="Elegir cuándo" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="cu-sit">Una situación que sé que me va a costar</label><textarea class="lab-texto" id="cu-sit" rows="1"></textarea></div>
+          <div><label for="cu-antes">Qué puedo hacer antes</label><textarea class="lab-texto" id="cu-antes" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/lazarus-estres-y-afrontamiento/">Lazarus</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="estrategias-regulacion-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si tus emociones te desbordan con frecuencia, si sentís que no podés con ellas o pensás en hacerte daño, buscá ayuda profesional. Si estás en riesgo, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre psicología de las emociones: el <a href="/laboratorio-del-cuerpo-de-la-emocion/">laboratorio del cuerpo de la emoción</a>, el <a href="/laboratorio-de-la-evaluacion-emocional/">laboratorio de la evaluación emocional</a>. También está el <a href="/laboratorio-de-emociones/">laboratorio de emociones</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Gross, J. J. (1998). The emerging field of emotion regulation.</li>
+        <li>Gross, J. J. (Ed.) (2014). <em>Handbook of Emotion Regulation</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

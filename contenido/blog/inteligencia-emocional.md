@@ -77,6 +77,8 @@ Con base junguiana se agrega algo más: una emoción desproporcionada suele indi
 - Una persona con mucha habilidad emocional puede usarla para manipular. El concepto no garantiza buena intención.
 - No es una virtud que se pueda exigir: cuando alguien atraviesa un duelo o una depresión, no está fallando en su inteligencia emocional.
 
+Sobre las estrategias para regular las emociones, leé [James Gross](/recursos/james-gross-y-la-regulacion-emocional/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la inteligencia emocional?
