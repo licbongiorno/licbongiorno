@@ -1,0 +1,155 @@
+<!--{
+  "ruta": "/laboratorio-de-las-mentes-diversas/",
+  "titulo": "Laboratorio de las mentes diversas",
+  "descripcion": "Ejercicios sobre neurodiversidad: tu forma de procesar el mundo, el costo de encajar, la doble empatía y las herramientas para el tiempo.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Mentes diversas",
+      "/laboratorio-de-las-mentes-diversas/"
+    ]
+  ],
+  "antetitulo": "Neurodiversidad y discapacidad",
+  "h1": "Laboratorio de las <em>mentes diversas</em>",
+  "bajada": "Cada mente procesa el mundo a su manera. Estos ejercicios toman ideas de Lorna Wing, Judy Singer, Damian Milton, Laura Hull y Russell Barkley.",
+  "respuesta": "El laboratorio de las mentes diversas propone ejercicios sobre la neurodiversidad: reconocer tu forma de procesar el mundo, pensar el costo de encajar, ponerte en el lugar de alguien que funciona distinto y probar herramientas externas para manejar el tiempo, como propone Russell Barkley. No diagnostica.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de las mentes diversas",
+  "articulos": [
+    "autores-de-la-neurodiversidad-y-la-discapacidad",
+    "lorna-wing-y-el-espectro-autista",
+    "judy-singer-y-la-neurodiversidad",
+    "el-enmascaramiento-en-el-autismo",
+    "simon-baron-cohen-y-la-teoria-de-la-mente",
+    "russell-barkley-y-el-tdah"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios no diagnostican. Sirven para pensar tu forma de funcionar y la de los demás, y las barreras del entorno.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Lorna Wing mostró que el autismo es un espectro. Judy Singer propuso la neurodiversidad. Laura Hull estudió el enmascaramiento. Damian Milton, la doble empatía. Russell Barkley, la ceguera al tiempo.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-neurodiversidad-y-la-discapacidad/">los autores de la neurodiversidad y la discapacidad</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin diagnóstico.</strong> Son ejercicios para pensar.</li>
+        <li><strong>A tu ritmo.</strong> Podés volver cuando quieras.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#forma">Tu forma de procesar</a>
+      <a href="#mascara">El costo de encajar</a>
+      <a href="#doble">La doble empatía</a>
+      <a href="#tiempo">Herramientas para el tiempo</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="forma" aria-labelledby="t-forma">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-forma">Tu forma de procesar</h2>
+      <p class="lab-estacion__bajada">Cada persona procesa estímulos, rutinas e interacciones a su manera.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Lo que más me cuesta en el día a día">
+          <label class="opcion"><input type="radio" name="nd-sens" value="ruido" checked><span>Ruidos y estímulos</span></label>
+          <label class="opcion"><input type="radio" name="nd-sens" value="cambios"><span>Los cambios</span></label>
+          <label class="opcion"><input type="radio" name="nd-sens" value="social"><span>Lo social</span></label>
+          <label class="opcion"><input type="radio" name="nd-sens" value="tiempo"><span>El tiempo</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="ruido"><p>Luces, sonidos, multitudes.</p></div>
+        <div class="lab-panel" data-lab-panel="cambios"><p>Que se altere lo previsto.</p></div>
+        <div class="lab-panel" data-lab-panel="social"><p>Charlas, códigos implícitos.</p></div>
+        <div class="lab-panel" data-lab-panel="tiempo"><p>Organizarme y llegar a tiempo.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="forma" data-lab-form-titulo="Tu forma de procesar" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="fo-ayuda">Qué me ayuda con eso</label><textarea class="lab-texto" id="fo-ayuda" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/judy-singer-y-la-neurodiversidad/">la neurodiversidad</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mascara" aria-labelledby="t-mascara">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-mascara">El costo de encajar</h2>
+      <p class="lab-estacion__bajada">Muchas personas ocultan rasgos para encajar, con un costo alto.</p>
+      <form class="lab-tarjeta" data-lab-form="mascara" data-lab-form-titulo="El costo de encajar" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ma-donde">Situaciones donde siento que actúo un personaje para encajar y cómo me dejan</label><textarea class="lab-texto" id="ma-donde" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/el-enmascaramiento-en-el-autismo/">el enmascaramiento</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="doble" aria-labelledby="t-doble">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-doble">La doble empatía</h2>
+      <p class="lab-estacion__bajada">Milton propuso que la incomprensión va en las dos direcciones.</p>
+      <form class="lab-tarjeta" data-lab-form="doble" data-lab-form-titulo="La doble empatía" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="do-otro">Alguien que funciona distinto que yo: qué me cuesta entender de esa persona y qué le costará entender de mí</label><textarea class="lab-texto" id="do-otro" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/simon-baron-cohen-y-la-teoria-de-la-mente/">la teoría de la mente y la doble empatía</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="tiempo" aria-labelledby="t-tiempo">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-tiempo">Herramientas para el tiempo</h2>
+      <p class="lab-estacion__bajada">Barkley propone poner la información afuera.</p>
+      <form class="lab-tarjeta" data-lab-form="tiempo" data-lab-form-titulo="Herramientas para el tiempo" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ti-herr">Una herramienta externa (alarma, lista, recordatorio visible) que voy a probar esta semana</label><textarea class="lab-texto" id="ti-herr" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/russell-barkley-y-el-tdah/">Russell Barkley</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="mentes-diversas-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si sospechás que sos autista o tenés TDAH, una evaluación profesional puede ayudarte a entenderte. Si estás pasando un momento muy difícil, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre neurodiversidad y discapacidad: el <a href="/laboratorio-de-la-discapacidad-y-el-entorno/">laboratorio de la discapacidad y el entorno</a>. También está el <a href="/laboratorio-de-la-atencion-en-juego/">laboratorio de la atención en juego</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Wing, L. y Gould, J. (1979). Severe impairments of social interaction.</li>
+        <li>Hull, L. et al. (2017). «Putting on my best normal».</li>
+        <li>Barkley, R. A. (2010). <em>Taking Charge of Adult ADHD</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

@@ -33,6 +33,8 @@ En 1998, el médico británico Andrew Wakefield publicó en *The Lancet* un estu
 
 Ninguna. Pero el mito tuvo consecuencias reales: bajó la vacunación y volvió el sarampión en varios países.
 
+Sobre la historia del autismo, leé [Kanner y Asperger](/recursos/kanner-y-asperger-la-historia-del-autismo/).
+
 ## Preguntas frecuentes
 
 ### ¿Por qué el mito persiste?

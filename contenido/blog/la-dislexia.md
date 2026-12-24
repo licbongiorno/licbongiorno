@@ -48,6 +48,8 @@ La investigadora Sally Shaywitz, de Yale, mostró con neuroimágenes diferencias
 - **Adaptaciones** en la escuela: más tiempo, evaluaciones orales, audiolibros.
 - **Cuidar la autoestima:** que el chico sepa que no es vago ni tonto.
 
+Para otros autores, leé [los autores de la neurodiversidad y la discapacidad](/recursos/autores-de-la-neurodiversidad-y-la-discapacidad/).
+
 ## Preguntas frecuentes
 
 ### ¿La dislexia se cura?

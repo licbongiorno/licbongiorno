@@ -35,6 +35,8 @@ Un perro se niega a pasar por un piso brillante. Grandin diría que mires lo que
 - **Una voz, no la voz.** No todas las personas autistas piensan en imágenes.
 - **Una posición discutida.** Trabajó para hacer menos cruel la industria de la carne, sin oponerse a ella, lo que genera críticas.
 
+Para conocer la historia del autismo y la neurodiversidad, leé [los autores de la neurodiversidad y la discapacidad](/recursos/autores-de-la-neurodiversidad-y-la-discapacidad/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué aportó al bienestar animal?

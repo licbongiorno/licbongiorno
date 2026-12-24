@@ -1103,6 +1103,20 @@
   {"t": "Las historias de superación de crisis pueden proteger.", "r": "b", "e": "Es el efecto Papageno."},
   {"t": "Quien habla de suicidio nunca lo hace.", "r": "a", "e": "Hay que tomarlo siempre en serio."}
   ]);
+  LAB.quiz("mentes-diversas-mitos", [
+  {"t": "El autismo lo causan madres frías.", "r": "a", "e": "Esa teoría fue refutada."},
+  {"t": "Lorna Wing propuso que el autismo es un espectro.", "r": "b", "e": "Con Judith Gould, en 1979."},
+  {"t": "Las personas autistas no sienten empatía.", "r": "a", "e": "Sienten empatía; a veces les cuesta leer señales."},
+  {"t": "El enmascaramiento puede causar agotamiento.", "r": "b", "e": "Se asocia con ansiedad y depresión."},
+  {"t": "Para Barkley, el TDAH es falta de voluntad.", "r": "a", "e": "Es una diferencia en la autorregulación."}
+  ]);
+  LAB.quiz("discapacidad-entorno-mitos", [
+  {"t": "El modelo social distingue la deficiencia de las barreras del entorno.", "r": "b", "e": "Lo propuso UPIAS y lo nombró Mike Oliver."},
+  {"t": "La Convención de la ONU no tiene validez en Argentina.", "r": "a", "e": "Tiene jerarquía constitucional desde 2014."},
+  {"t": "Goffman describió los hospitales psiquiátricos como instituciones totales.", "r": "b", "e": "En Internados, de 1961."},
+  {"t": "Para Vygotsky, las consecuencias sociales pesan más que la deficiencia.", "r": "b", "e": "El defecto secundario."},
+  {"t": "El diseño universal beneficia solo a las personas con discapacidad.", "r": "a", "e": "Facilita la vida de todas las personas."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

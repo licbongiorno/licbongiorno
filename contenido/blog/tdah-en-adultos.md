@@ -47,6 +47,8 @@ Si te reconocés en lo que leíste, el paso sensato es una consulta con un profe
 
 Sobre el debate por el diagnóstico en la infancia, leé [Beatriz Janin](/recursos/beatriz-janin/).
 
+Sobre el modelo de autorregulación, leé [Russell Barkley y el TDAH](/recursos/russell-barkley-y-el-tdah/).
+
 ## Para seguir
 
 - Armar rutinas que se sostengan: [el laboratorio de hábitos](/laboratorio-de-habitos/) y [el de aprendizaje y hábito](/laboratorio-de-aprendizaje-y-habito/).

@@ -78,6 +78,8 @@ Sobre otra idea de mediación en el aprendizaje, leé [Reuven Feuerstein](/recur
 
 Sobre la voz con la que pensamos, leé [el habla interna](/recursos/el-habla-interna/).
 
+Sobre sus ideas sobre la discapacidad, leé [Vygotsky y la defectología](/recursos/vygotsky-y-la-defectologia/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la zona de desarrollo próximo?
