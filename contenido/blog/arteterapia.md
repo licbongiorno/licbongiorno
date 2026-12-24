@@ -71,6 +71,8 @@ Si tenés pensamientos de hacerte daño, pedí ayuda ahora: llamá al 911 o al C
 
 Sobre la creatividad y los bloqueos al pintar, leé [Marion Milner](/recursos/marion-milner/).
 
+Sobre las fundadoras de la arteterapia, leé [Margaret Naumburg y Edith Kramer](/recursos/naumburg-y-kramer-las-fundadoras-de-la-arteterapia/).
+
 ## Preguntas frecuentes
 
 ### ¿Hace falta saber dibujar para hacer arteterapia?

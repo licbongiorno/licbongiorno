@@ -60,6 +60,8 @@ Saber qué partes del cerebro intervienen no explica por qué ese cuadro y no ot
 
 Una observación que la investigación vuelve interesante: el contexto (quién hizo una obra, dónde la vemos, qué nos contaron de ella) cambia lo que sentimos. Pero no hace falta un escáner para saber que el arte importa. Si una obra o una canción te acompaña en un momento difícil, eso es información valiosa sobre vos. Si el malestar persiste, el arte ayuda pero no reemplaza una consulta.
 
+Sobre los pioneros de la estética experimental, leé [los autores de la psicología del arte y la música](/recursos/autores-de-la-psicologia-del-arte-y-la-musica/).
+
 ## Preguntas frecuentes
 
 ### ¿Existe un «centro de la belleza» en el cerebro?

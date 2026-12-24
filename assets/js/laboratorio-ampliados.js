@@ -837,6 +837,27 @@
   { t: "Estos ejercicios sirven para acercarse a la propia psique, no para diagnosticarla.", r: "b", e: "Y si una imagen te angustia, el laboratorio sugiere dejarla y volver a la respiración. Este trabajo, en la terapia junguiana, se acompaña con tiempo." },
   ]);
 
+  LAB.quiz("mirada-estetica-mitos", [
+  {"t": "Fechner propuso estudiar la belleza preguntando a las personas qué les gusta.", "r": "b", "e": "La estética desde abajo."},
+  {"t": "Está comprobado que todos preferimos el rectángulo áureo.", "r": "a", "e": "Los estudios posteriores no lo confirmaron con claridad."},
+  {"t": "Según Berlyne, lo moderadamente complejo suele gustar más.", "r": "b", "e": "Una U invertida."},
+  {"t": "Arnheim sostuvo que ver ya es una forma de pensar.", "r": "b", "e": "El pensamiento visual."},
+  {"t": "Para Dissanayake, el arte es solo lo que está en los museos.", "r": "a", "e": "Es hacer especial lo cotidiano."}
+  ]);
+  LAB.quiz("escucha-musical-mitos", [
+  {"t": "Huron propuso que la emoción musical surge de las expectativas.", "r": "b", "e": "La teoría ITPRA."},
+  {"t": "La música solo emociona por su letra.", "r": "a", "e": "Juslin describió muchos mecanismos."},
+  {"t": "La emoción que la música expresa y la que sentimos son siempre la misma.", "r": "a", "e": "Pueden diferir."},
+  {"t": "Sloboda encontró que ciertos cambios musicales se asocian con escalofríos.", "r": "b", "e": "Como cambios armónicos inesperados."},
+  {"t": "Para algunas personas, la música triste puede alimentar la rumiación.", "r": "b", "e": "Conviene notarlo."}
+  ]);
+  LAB.quiz("expresion-artistica-mitos", [
+  {"t": "Para hacer arteterapia hay que saber dibujar.", "r": "a", "e": "Importa la expresión, no la técnica."},
+  {"t": "Kramer propuso que el proceso creativo en sí puede ser terapéutico.", "r": "b", "e": "El arte como terapia."},
+  {"t": "Prinzhorn reunió obras de pacientes psiquiátricos y las valoró como arte.", "r": "b", "e": "Unas 5000 obras."},
+  {"t": "Las recompensas siempre aumentan la creatividad.", "r": "a", "e": "Amabile mostró que a veces la reducen."},
+  {"t": "El sufrimiento es necesario para crear.", "r": "a", "e": "Es un mito romántico."}
+  ]);
   LAB.quiz("autoritarismo-grupo-mitos", [
   {"t": "Le Bon sostuvo que en la multitud la persona pierde su juicio.", "r": "b", "e": "Hoy se critica esa idea."},
   {"t": "La escala F de Adorno no tuvo críticas.", "r": "a", "e": "Tuvo problemas de medición."},

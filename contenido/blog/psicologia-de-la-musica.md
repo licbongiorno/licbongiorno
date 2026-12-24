@@ -61,6 +61,8 @@ La prensa lo convirtió en «Mozart vuelve más inteligentes a los bebés». En 
 
 Armar una lista para entrenar, usar la misma canción para cerrar un día difícil, tararear sin darte cuenta, llorar con una canción que te recuerda a alguien. Son prácticas comunes que la investigación empieza a explicar sin quitarles su misterio. Si la música te sirve para regularte, perfecto. Si hay un malestar que no cede, la música acompaña pero no reemplaza una consulta.
 
+Para los autores de este campo, de Huron a Sloboda, leé [los autores de la psicología del arte y la música](/recursos/autores-de-la-psicologia-del-arte-y-la-musica/).
+
 ## Preguntas frecuentes
 
 ### ¿Por qué se me pone la piel de gallina con algunas canciones?

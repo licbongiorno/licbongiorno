@@ -51,6 +51,8 @@ Preguntá por la formación del profesional, por los objetivos del trabajo y por
 
 La música puede traer recuerdos y emociones intensas, incluso dolorosas. Conviene que el espacio permita pausar y que quien conduce sepa acompañar. Si estás atravesando un sufrimiento que te desborda, consultá con un profesional de la salud mental. Ante riesgo para vos o para otros, llamá al 911 o al Centro de Asistencia al Suicida: 135 (CABA y GBA) o 0800-345-1435 (todo el país).
 
+Sobre cómo la música produce emociones, leé [Patrik Juslin](/recursos/patrik-juslin-y-las-emociones-musicales/).
+
 ## Para seguir
 
 Podés ubicar esta práctica en el [mapa de las psicoterapias corporales](/recursos/mapa-de-las-psicoterapias-corporales/), probar la expresión con [escritura expresiva](/recursos/escritura-expresiva/) o explorar el [laboratorio de regulación](/laboratorio-de-regulacion/). Los términos están en el [glosario de psicoterapia](/glosario-clinico/).

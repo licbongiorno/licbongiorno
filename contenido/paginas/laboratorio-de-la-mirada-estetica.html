@@ -1,0 +1,153 @@
+<!--{
+  "ruta": "/laboratorio-de-la-mirada-estetica/",
+  "titulo": "Laboratorio de la mirada estética: Berlyne y Arnheim",
+  "descripcion": "Ejercicios de psicología del arte: tus preferencias, el punto justo de complejidad, las fuerzas de una imagen y hacer especial lo cotidiano.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Mirada estética",
+      "/laboratorio-de-la-mirada-estetica/"
+    ]
+  ],
+  "antetitulo": "Psicología del arte y la música",
+  "h1": "Laboratorio de <em>la mirada estética</em>",
+  "bajada": "¿Qué te parece lindo y por qué? Estos ejercicios toman a Gustav Fechner, Daniel Berlyne, Rudolf Arnheim y Ellen Dissanayake.",
+  "respuesta": "El laboratorio de la mirada estética propone ejercicios inspirados en Gustav Fechner, Daniel Berlyne, Rudolf Arnheim y Ellen Dissanayake: registrar tus preferencias, buscar tu punto justo de complejidad, mirar las fuerzas de una imagen y hacer especial algo cotidiano.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de la mirada estética",
+  "articulos": [
+    "autores-de-la-psicologia-del-arte-y-la-musica",
+    "gustav-fechner-y-la-estetica-experimental",
+    "daniel-berlyne-y-la-curiosidad-estetica",
+    "rudolf-arnheim"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> No hace falta saber dibujar, tocar un instrumento ni saber de arte. Estos ejercicios son para mirar, escuchar y crear a tu manera. No reemplazan una arteterapia o una musicoterapia con un profesional.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Gustav Fechner empezó a preguntar a la gente qué le gustaba. Daniel Berlyne propuso que nos atrae lo moderadamente complejo. Rudolf Arnheim mostró que las imágenes tienen fuerzas. Ellen Dissanayake vio el arte en hacer especial lo cotidiano.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-del-arte-y-la-musica/">los autores de la psicología del arte y la música</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con algo cerca.</strong> Una canción, una imagen o papel y lápiz.</li>
+        <li><strong>Sin juicio.</strong> No hay obras buenas o malas acá.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#preferencias">Tus preferencias</a>
+      <a href="#complejidad">Tu punto justo</a>
+      <a href="#fuerzas">Las fuerzas de una imagen</a>
+      <a href="#especial">Hacer especial</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="preferencias" aria-labelledby="t-preferencias">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-preferencias">Tus preferencias</h2>
+      <p class="lab-estacion__bajada">Fechner propuso una estética desde abajo: preguntar qué gusta.</p>
+      <form class="lab-tarjeta" data-lab-form="preferencias" data-lab-form-titulo="Preferencias" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="pf-imagen">Una imagen, objeto o lugar que me parece hermoso</label><textarea class="lab-texto" id="pf-imagen" rows="1"></textarea></div>
+          <div><label for="pf-por">Qué tiene que me atrae</label><textarea class="lab-texto" id="pf-por" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/gustav-fechner-y-la-estetica-experimental/">Gustav Fechner</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="complejidad" aria-labelledby="t-complejidad">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-complejidad">Tu punto justo</h2>
+      <p class="lab-estacion__bajada">Berlyne propuso que nos gusta lo moderadamente complejo, y que el punto cambia con la experiencia.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Complejidad preferida">
+          <label class="opcion"><input type="radio" name="ar-cx" value="simple" checked><span>Simple</span></label>
+          <label class="opcion"><input type="radio" name="ar-cx" value="medio"><span>Intermedio</span></label>
+          <label class="opcion"><input type="radio" name="ar-cx" value="complejo"><span>Complejo</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="simple"><p>Me atrae lo ordenado y claro.</p></div>
+        <div class="lab-panel" data-lab-panel="medio"><p>Algo de orden y algo de sorpresa.</p></div>
+        <div class="lab-panel" data-lab-panel="complejo"><p>Me atrae lo intrincado y raro.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="complejidad" data-lab-form-titulo="Complejidad" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="cx-antes">Algo que antes me parecía raro y ahora disfruto</label><textarea class="lab-texto" id="cx-antes" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/daniel-berlyne-y-la-curiosidad-estetica/">Daniel Berlyne</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="fuerzas" aria-labelledby="t-fuerzas">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-fuerzas">Las fuerzas de una imagen</h2>
+      <p class="lab-estacion__bajada">Arnheim mostró que las formas parecen empujar, caer o equilibrarse.</p>
+      <form class="lab-tarjeta" data-lab-form="fuerzas" data-lab-form-titulo="Fuerzas" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="fz-mira">Mirá una foto o un cuadro: ¿dónde está el peso?</label><textarea class="lab-texto" id="fz-mira" rows="1"></textarea></div>
+          <div><label for="fz-mov">¿Qué parece moverse o querer moverse?</label><textarea class="lab-texto" id="fz-mov" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/rudolf-arnheim/">Rudolf Arnheim</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="especial" aria-labelledby="t-especial">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-especial">Hacer especial</h2>
+      <p class="lab-estacion__bajada">Dissanayake propuso que el arte es hacer especial lo cotidiano.</p>
+      <form class="lab-tarjeta" data-lab-form="especial" data-lab-form-titulo="Especial" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="es-algo">Algo cotidiano que podría hacer especial esta semana (una comida, una mesa, un mensaje)</label><textarea class="lab-texto" id="es-algo" rows="1"></textarea></div>
+          <div><label for="es-como">Cómo</label><textarea class="lab-texto" id="es-como" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/ellen-dissanayake-y-el-arte-como-hacer-especial/">Ellen Dissanayake</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="mirada-estetica-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> A veces una canción, una imagen o un dibujo despiertan recuerdos o emociones fuertes. Si te desborda, pará y buscá a alguien de confianza o a un profesional. Si estás en riesgo, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre psicología del arte y la música: el <a href="/laboratorio-de-la-escucha-musical/">laboratorio de la escucha musical</a>, el <a href="/laboratorio-de-la-expresion-artistica/">laboratorio de la expresión artística</a>. También está el <a href="/laboratorio-de-creatividad/">laboratorio de creatividad</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Berlyne, D. E. (1971). <em>Aesthetics and Psychobiology</em>.</li>
+        <li>Arnheim, R. (1954). <em>Art and Visual Perception</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

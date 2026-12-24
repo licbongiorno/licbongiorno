@@ -1,0 +1,156 @@
+<!--{
+  "ruta": "/laboratorio-de-la-escucha-musical/",
+  "titulo": "Laboratorio de la escucha musical: Huron y Juslin",
+  "descripcion": "Ejercicios de psicología de la música: el momento que esperás, por qué una canción te emociona, tu música cotidiana y la música triste.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Escucha musical",
+      "/laboratorio-de-la-escucha-musical/"
+    ]
+  ],
+  "antetitulo": "Psicología del arte y la música",
+  "h1": "Laboratorio de <em>la escucha musical</em>",
+  "bajada": "¿Por qué una canción te eriza la piel? Estos ejercicios toman a David Huron, Patrik Juslin, John Sloboda y la investigación sobre música triste.",
+  "respuesta": "El laboratorio de la escucha musical propone ejercicios inspirados en David Huron, Patrik Juslin, John Sloboda y la investigación sobre música triste: notar el momento que esperás en una canción, descubrir por qué te emociona, revisar tu música cotidiana y pensar cuándo la música triste te ayuda.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de la escucha musical",
+  "articulos": [
+    "autores-de-la-psicologia-del-arte-y-la-musica",
+    "david-huron-y-la-expectativa-musical",
+    "patrik-juslin-y-las-emociones-musicales",
+    "la-musica-triste-y-el-placer"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> No hace falta saber dibujar, tocar un instrumento ni saber de arte. Estos ejercicios son para mirar, escuchar y crear a tu manera. No reemplazan una arteterapia o una musicoterapia con un profesional.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>David Huron propuso que la emoción musical nace de las expectativas. Patrik Juslin describió distintos caminos por los que la música emociona. John Sloboda estudió los pasajes que dan escalofríos y la música en la vida diaria.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-del-arte-y-la-musica/">los autores de la psicología del arte y la música</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con algo cerca.</strong> Una canción, una imagen o papel y lápiz.</li>
+        <li><strong>Sin juicio.</strong> No hay obras buenas o malas acá.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#espera">El momento que esperás</a>
+      <a href="#porque">Por qué te emociona</a>
+      <a href="#cotidiana">Tu música cotidiana</a>
+      <a href="#triste">La música triste</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="espera" aria-labelledby="t-espera">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-espera">El momento que esperás</h2>
+      <p class="lab-estacion__bajada">Huron mostró que la música crea expectativas que cumple o rompe.</p>
+      <form class="lab-tarjeta" data-lab-form="espera" data-lab-form-titulo="Espera" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ep-cancion">Una canción con un momento que siempre espero</label><textarea class="lab-texto" id="ep-cancion" rows="1"></textarea></div>
+          <div><label for="ep-que">Qué siento justo antes y justo cuando llega</label><textarea class="lab-texto" id="ep-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/david-huron-y-la-expectativa-musical/">David Huron</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="porque" aria-labelledby="t-porque">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-porque">Por qué te emociona</h2>
+      <p class="lab-estacion__bajada">Juslin describió varios mecanismos.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Mecanismo de emoción musical">
+          <label class="opcion"><input type="radio" name="ar-mec" value="memoria" checked><span>Memoria</span></label>
+          <label class="opcion"><input type="radio" name="ar-mec" value="contagio"><span>Contagio</span></label>
+          <label class="opcion"><input type="radio" name="ar-mec" value="expectativa"><span>Expectativa</span></label>
+          <label class="opcion"><input type="radio" name="ar-mec" value="imagen"><span>Imágenes</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="memoria"><p>Me recuerda a alguien o algo.</p></div>
+        <div class="lab-panel" data-lab-panel="contagio"><p>La voz o el instrumento me contagian.</p></div>
+        <div class="lab-panel" data-lab-panel="expectativa"><p>Un cambio me sorprende.</p></div>
+        <div class="lab-panel" data-lab-panel="imagen"><p>Me hace imaginar escenas.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="porque" data-lab-form-titulo="Por qué" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="pq-cancion">Una canción que me emociona mucho</label><textarea class="lab-texto" id="pq-cancion" rows="1"></textarea></div>
+          <div><label for="pq-mec">Cuál de estos mecanismos creo que actúa</label><textarea class="lab-texto" id="pq-mec" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/patrik-juslin-y-las-emociones-musicales/">Patrik Juslin</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="cotidiana" aria-labelledby="t-cotidiana">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-cotidiana">Tu música cotidiana</h2>
+      <p class="lab-estacion__bajada">Sloboda estudió cómo usamos la música para regular el ánimo y acompañar tareas.</p>
+      <form class="lab-tarjeta" data-lab-form="cotidiana" data-lab-form-titulo="Cotidiana" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="co-usos">Para qué uso la música (concentrarme, moverme, calmarme)</label><textarea class="lab-texto" id="co-usos" rows="1"></textarea></div>
+          <div><label for="co-nueva">Un uso que podría probar</label><textarea class="lab-texto" id="co-nueva" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/john-sloboda/">John Sloboda</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="triste" aria-labelledby="t-triste">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-triste">La música triste</h2>
+      <p class="lab-estacion__bajada">Puede consolar o, a veces, alimentar la rumiación.</p>
+      <form class="lab-tarjeta" data-lab-form="triste" data-lab-form-titulo="Triste" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="tr-cuando">Cuándo escucho música triste</label><textarea class="lab-texto" id="tr-cuando" rows="1"></textarea></div>
+          <div><label for="tr-efecto">¿Me alivia o me hunde?</label><textarea class="lab-texto" id="tr-efecto" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/la-musica-triste-y-el-placer/">la música triste</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="escucha-musical-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> A veces una canción, una imagen o un dibujo despiertan recuerdos o emociones fuertes. Si te desborda, pará y buscá a alguien de confianza o a un profesional. Si estás en riesgo, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre psicología del arte y la música: el <a href="/laboratorio-de-la-mirada-estetica/">laboratorio de la mirada estética</a>, el <a href="/laboratorio-de-la-expresion-artistica/">laboratorio de la expresión artística</a>. También está el <a href="/laboratorio-de-creatividad/">laboratorio de creatividad</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Huron, D. (2006). <em>Sweet Anticipation</em>.</li>
+        <li>Juslin, P. N. (2019). <em>Musical Emotions Explained</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

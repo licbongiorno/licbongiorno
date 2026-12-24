@@ -1,0 +1,153 @@
+<!--{
+  "ruta": "/laboratorio-de-la-expresion-artistica/",
+  "titulo": "Laboratorio de la expresión artística: Kramer y Amabile",
+  "descripcion": "Ejercicios de psicología del arte: dibujar una emoción, mirar tu imagen, crear por placer y el impulso de configurar.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Expresión artística",
+      "/laboratorio-de-la-expresion-artistica/"
+    ]
+  ],
+  "antetitulo": "Psicología del arte y la música",
+  "h1": "Laboratorio de <em>la expresión artística</em>",
+  "bajada": "¿Qué pasa cuando creás algo sin buscar que sea lindo? Estos ejercicios toman a Hans Prinzhorn, Margaret Naumburg, Edith Kramer y Teresa Amabile.",
+  "respuesta": "El laboratorio de la expresión artística propone ejercicios inspirados en Hans Prinzhorn, Margaret Naumburg, Edith Kramer y Teresa Amabile: dibujar una emoción, mirar lo que dibujaste, crear por placer y no por premio, y darle forma a algo sin juzgarlo.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de la expresión artística",
+  "articulos": [
+    "autores-de-la-psicologia-del-arte-y-la-musica",
+    "hans-prinzhorn-y-el-arte-de-los-enfermos-mentales",
+    "naumburg-y-kramer-las-fundadoras-de-la-arteterapia",
+    "teresa-amabile-y-la-motivacion-creativa"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> No hace falta saber dibujar, tocar un instrumento ni saber de arte. Estos ejercicios son para mirar, escuchar y crear a tu manera. No reemplazan una arteterapia o una musicoterapia con un profesional.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Hans Prinzhorn valoró como arte las obras de pacientes internados. Margaret Naumburg y Edith Kramer fundaron la arteterapia. Teresa Amabile mostró que creamos mejor cuando lo hacemos por placer.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-del-arte-y-la-musica/">los autores de la psicología del arte y la música</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con algo cerca.</strong> Una canción, una imagen o papel y lápiz.</li>
+        <li><strong>Sin juicio.</strong> No hay obras buenas o malas acá.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#dibujar">Dibujar una emoción</a>
+      <a href="#mirar">Mirar lo que hiciste</a>
+      <a href="#placer">Crear por placer</a>
+      <a href="#configurar">El impulso de configurar</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="dibujar" aria-labelledby="t-dibujar">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-dibujar">Dibujar una emoción</h2>
+      <p class="lab-estacion__bajada">Kramer creía que crear ya transforma. Usá papel y lápiz, sin buscar que quede lindo.</p>
+      <form class="lab-tarjeta" data-lab-form="dibujar" data-lab-form-titulo="Dibujar" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="di-emo">La emoción que elegí</label><textarea class="lab-texto" id="di-emo" rows="1"></textarea></div>
+          <div><label for="di-forma">Qué formas y colores usé</label><textarea class="lab-texto" id="di-forma" rows="1"></textarea></div>
+          <div><label for="di-despues">Cómo me siento después</label><textarea class="lab-texto" id="di-despues" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/naumburg-y-kramer-las-fundadoras-de-la-arteterapia/">Naumburg y Kramer</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mirar" aria-labelledby="t-mirar">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-mirar">Mirar lo que hiciste</h2>
+      <p class="lab-estacion__bajada">Naumburg proponía explorar las imágenes como mensajes.</p>
+      <form class="lab-tarjeta" data-lab-form="mirar" data-lab-form-titulo="Mirar" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="mi-ve">Qué veo en mi dibujo</label><textarea class="lab-texto" id="mi-ve" rows="1"></textarea></div>
+          <div><label for="mi-recuerda">Qué me recuerda</label><textarea class="lab-texto" id="mi-recuerda" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">No hay interpretaciones correctas: lo importante es lo que te dice a vos.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="placer" aria-labelledby="t-placer">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-placer">Crear por placer</h2>
+      <p class="lab-estacion__bajada">Amabile mostró que la motivación intrínseca favorece la creatividad.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Motivación creativa">
+          <label class="opcion"><input type="radio" name="ar-mot" value="placer" checked><span>Por placer</span></label>
+          <label class="opcion"><input type="radio" name="ar-mot" value="premio"><span>Por premio</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="placer"><p>Lo hago porque me gusta.</p></div>
+        <div class="lab-panel" data-lab-panel="premio"><p>Lo hago por una nota, un pago o un «me gusta».</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="placer" data-lab-form-titulo="Placer" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="pl-algo">Algo que hacía por placer y ahora hago por obligación</label><textarea class="lab-texto" id="pl-algo" rows="1"></textarea></div>
+          <div><label for="pl-recuperar">Cómo podría recuperar el placer</label><textarea class="lab-texto" id="pl-recuperar" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/teresa-amabile-y-la-motivacion-creativa/">Teresa Amabile</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="configurar" aria-labelledby="t-configurar">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-configurar">El impulso de configurar</h2>
+      <p class="lab-estacion__bajada">Prinzhorn habló de una necesidad humana de dar forma.</p>
+      <form class="lab-tarjeta" data-lab-form="configurar" data-lab-form-titulo="Configurar" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="cf-forma">Algo que hago con las manos (cocinar, tejer, armar, escribir)</label><textarea class="lab-texto" id="cf-forma" rows="1"></textarea></div>
+          <div><label for="cf-tiempo">Cuándo me doy tiempo para eso</label><textarea class="lab-texto" id="cf-tiempo" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/hans-prinzhorn-y-el-arte-de-los-enfermos-mentales/">Hans Prinzhorn</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="expresion-artistica-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> A veces una canción, una imagen o un dibujo despiertan recuerdos o emociones fuertes. Si te desborda, pará y buscá a alguien de confianza o a un profesional. Si estás en riesgo, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre psicología del arte y la música: el <a href="/laboratorio-de-la-mirada-estetica/">laboratorio de la mirada estética</a>, el <a href="/laboratorio-de-la-escucha-musical/">laboratorio de la escucha musical</a>. También está el <a href="/laboratorio-de-creatividad/">laboratorio de creatividad</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Kramer, E. (1971). <em>Art as Therapy with Children</em>.</li>
+        <li>Amabile, T. M. (1996). <em>Creativity in Context</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

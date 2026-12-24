@@ -60,6 +60,8 @@ Pero los efectos son pequeños, y de ahí no se sigue que el sufrimiento haga cr
 
 La creatividad aparece al resolver un problema en el trabajo, al armar una comida con lo que hay, al inventar un juego con chicos. Algunas condiciones que la investigación vuelve plausibles: tiempo con tareas abiertas, pausas, interés genuino, un ambiente donde equivocarse no castigue y, muchas veces, mucho trabajo previo. Rara vez la idea llega de la nada: suele llegar a quien ya estuvo mucho tiempo pensando en el problema.
 
+Sobre la motivación y la creatividad, leé [Teresa Amabile](/recursos/teresa-amabile-y-la-motivacion-creativa/).
+
 ## Preguntas frecuentes
 
 ### ¿Se puede entrenar la creatividad?
