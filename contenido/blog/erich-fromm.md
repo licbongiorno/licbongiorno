@@ -67,6 +67,8 @@ Sobre quien retomó su idea del amor como práctica, leé [bell hooks](/recursos
 
 Sobre el estudio de la personalidad autoritaria, leé [Adorno y La personalidad autoritaria](/recursos/adorno-y-la-personalidad-autoritaria/).
 
+Sobre su libro más leído, leé [Erich Fromm y el arte de amar](/recursos/erich-fromm-y-el-arte-de-amar/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué dice Erich Fromm en El arte de amar?

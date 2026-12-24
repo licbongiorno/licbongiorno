@@ -57,6 +57,8 @@ Sobre una terapia que combina cambio y aceptación, leé [Jacobson y Christensen
 
 Sobre el deseo en las parejas largas, leé [Esther Perel](/recursos/esther-perel/).
 
+Sobre el amor romántico, leé [los autores de la psicología del amor](/recursos/autores-de-la-psicologia-del-amor/).
+
 ## Preguntas frecuentes
 
 ### ¿Hace falta que vayan los dos?

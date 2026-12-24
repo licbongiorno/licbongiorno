@@ -81,6 +81,8 @@ Sobre la investigación microanalítica madre-bebé, leé [Beatrice Beebe y Fran
 
 Sobre la sintonía afectiva y el mundo interpersonal del bebé, leé [Daniel Stern](/recursos/daniel-stern/).
 
+Sobre el apego en la pareja, leé [Hazan y Shaver: el amor como apego](/recursos/hazan-y-shaver-el-amor-como-apego/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es el apego en psicología?

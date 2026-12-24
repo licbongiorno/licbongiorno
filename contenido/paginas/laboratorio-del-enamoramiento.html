@@ -1,0 +1,155 @@
+<!--{
+  "ruta": "/laboratorio-del-enamoramiento/",
+  "titulo": "Laboratorio del enamoramiento: Tennov, Fisher y Aron",
+  "descripcion": "Ejercicios de psicología del amor: la limerencia, pasión y compañerismo, el cerebro enamorado y las preguntas de Aron para crear cercanía.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "El enamoramiento",
+      "/laboratorio-del-enamoramiento/"
+    ]
+  ],
+  "antetitulo": "Psicología del amor",
+  "h1": "Laboratorio del <em>enamoramiento</em>",
+  "bajada": "Enamorarse es intenso, a veces maravilloso y a veces angustiante. Estos ejercicios toman a Dorothy Tennov, Elaine Hatfield, Helen Fisher y Arthur Aron.",
+  "respuesta": "El laboratorio del enamoramiento propone ejercicios inspirados en Dorothy Tennov, Elaine Hatfield, Helen Fisher y Arthur Aron: reconocer la limerencia, distinguir pasión y compañerismo, entender la intensidad del cerebro enamorado y usar preguntas para acercarse.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio del enamoramiento",
+  "articulos": [
+    "autores-de-la-psicologia-del-amor",
+    "dorothy-tennov-y-la-limerencia",
+    "hatfield-y-el-amor-pasional-y-companero",
+    "helen-fisher-y-el-cerebro-enamorado",
+    "arthur-aron-y-las-36-preguntas"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios te invitan a pensar cómo amás, cómo te enamorás y cómo atravesás una pérdida. Sirven estés o no en pareja.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Tennov describió la limerencia. Hatfield distinguió el amor pasional del compañero. Fisher estudió el cerebro enamorado. Aron mostró que preguntas personales generan cercanía.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-del-amor/">los autores de la psicología del amor</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con honestidad.</strong> Nadie más lo lee.</li>
+        <li><strong>Sin juicio.</strong> Cada historia de amor es distinta.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#limerencia">La limerencia</a>
+      <a href="#pasion">Pasión y compañerismo</a>
+      <a href="#cerebro">El cerebro enamorado</a>
+      <a href="#preguntas">Preguntas para acercarse</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="limerencia" aria-labelledby="t-limerencia">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-limerencia">La limerencia</h2>
+      <p class="lab-estacion__bajada">Tennov describió la limerencia: no poder dejar de pensar en alguien.</p>
+      <form class="lab-tarjeta" data-lab-form="limerencia" data-lab-form-titulo="La limerencia" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="li-vez">Una vez que viví algo así</label><textarea class="lab-texto" id="li-vez" rows="1"></textarea></div>
+          <div><label for="li-incert">Qué papel jugaba la incertidumbre</label><textarea class="lab-texto" id="li-incert" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/dorothy-tennov-y-la-limerencia/">Dorothy Tennov</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="pasion" aria-labelledby="t-pasion">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-pasion">Pasión y compañerismo</h2>
+      <p class="lab-estacion__bajada">Hatfield distinguió el amor pasional del amor compañero.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="En mis relaciones suele pesar más">
+          <label class="opcion"><input type="radio" name="amo-tipo" value="pasion" checked><span>La pasión</span></label>
+          <label class="opcion"><input type="radio" name="amo-tipo" value="companero"><span>El compañerismo</span></label>
+          <label class="opcion"><input type="radio" name="amo-tipo" value="ambos"><span>Las dos</span></label>
+          <label class="opcion"><input type="radio" name="amo-tipo" value="ninguno"><span>No lo sé</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="pasion"><p>La intensidad del comienzo.</p></div>
+        <div class="lab-panel" data-lab-panel="companero"><p>La calma y la confianza.</p></div>
+        <div class="lab-panel" data-lab-panel="ambos"><p>Según el momento.</p></div>
+        <div class="lab-panel" data-lab-panel="ninguno"><p>Todavía no lo tengo claro.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="pasion" data-lab-form-titulo="Pasión y compañerismo" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="pa-busco">Qué busco hoy en el amor</label><textarea class="lab-texto" id="pa-busco" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/hatfield-y-el-amor-pasional-y-companero/">Elaine Hatfield</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="cerebro" aria-labelledby="t-cerebro">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-cerebro">El cerebro enamorado</h2>
+      <p class="lab-estacion__bajada">Fisher mostró que el enamoramiento activa el circuito de la motivación.</p>
+      <form class="lab-tarjeta" data-lab-form="cerebro" data-lab-form-titulo="El cerebro enamorado" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ce-hice">Algo que hice estando enamorado y que hoy me sorprende</label><textarea class="lab-texto" id="ce-hice" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/helen-fisher-y-el-cerebro-enamorado/">Helen Fisher</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="preguntas" aria-labelledby="t-preguntas">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-preguntas">Preguntas para acercarse</h2>
+      <p class="lab-estacion__bajada">Aron mostró que preguntas cada vez más personales generan cercanía.</p>
+      <form class="lab-tarjeta" data-lab-form="preguntas" data-lab-form-titulo="Preguntas para acercarse" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="pr-elegir">Tres preguntas que me gustaría hacerle a alguien cercano: por ejemplo, «¿qué sería un día perfecto para vos?»</label><textarea class="lab-texto" id="pr-elegir" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/arthur-aron-y-las-36-preguntas/">las 36 preguntas</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="enamoramiento-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si en tu relación hay control, miedo o violencia, eso no es amor: pedí ayuda. En Argentina, la Línea 144 atiende violencia de género. Si estás en riesgo, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre psicología del amor: el <a href="/laboratorio-de-tu-forma-de-amar/">laboratorio de tu forma de amar</a>, el <a href="/laboratorio-del-desamor/">laboratorio del desamor</a>. También está el <a href="/laboratorio-de-pareja/">laboratorio de pareja</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Tennov, D. (1979). <em>Love and Limerence</em>.</li>
+        <li>Aron, A. et al. (2005). Reward, motivation, and emotion systems associated with early-stage intense romantic love.</li>
+        <li>Aron, A. et al. (1997). The experimental generation of interpersonal closeness.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

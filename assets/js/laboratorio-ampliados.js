@@ -984,6 +984,27 @@
   {"t": "Una recaída significa que fracasaste.", "r": "a", "e": "Marlatt propuso verla como información."},
   {"t": "Las ganas de hacer algo suben y bajan como una ola.", "r": "b", "e": "Es la base de surfear el impulso."}
   ]);
+  LAB.quiz("forma-de-amar-mitos", [
+  {"t": "Sternberg propuso que el amor tiene intimidad, pasión y compromiso.", "r": "b", "e": "Es la teoría triangular, de 1986."},
+  {"t": "Hay una sola forma correcta de amar.", "r": "a", "e": "Lee describió seis estilos, que se combinan."},
+  {"t": "El estilo de apego en pareja no puede cambiar.", "r": "a", "e": "Puede cambiar con vínculos seguros y terapia."},
+  {"t": "Para Fromm, amarse a uno mismo es egoísmo.", "r": "a", "e": "Para Fromm, el egoísmo es falta de amor a uno mismo."},
+  {"t": "Hazan y Shaver publicaron su cuestionario del amor en un diario.", "r": "b", "e": "En un diario de Denver, en 1987."}
+  ]);
+  LAB.quiz("enamoramiento-mitos", [
+  {"t": "La incertidumbre intensifica la limerencia.", "r": "b", "e": "Lo observó Tennov."},
+  {"t": "El enamoramiento activa regiones del circuito de la motivación.", "r": "b", "e": "Lo mostraron Fisher, Aron y Brown."},
+  {"t": "La pasión intensa del comienzo nunca baja.", "r": "a", "e": "Suele bajar con los años, aunque en algunas parejas se mantiene."},
+  {"t": "Preguntas personales pueden generar cercanía entre desconocidos.", "r": "b", "e": "Las 36 preguntas de Aron."},
+  {"t": "Hacer actividades nuevas en pareja no influye en la satisfacción.", "r": "a", "e": "Aron encontró que la aumenta."}
+  ]);
+  LAB.quiz("desamor-mitos", [
+  {"t": "El rechazo amoroso activa regiones que participan en el dolor físico.", "r": "b", "e": "Kross y colegas, 2011."},
+  {"t": "Revisar las redes del ex ayuda a cerrar la historia.", "r": "a", "e": "Suele prolongar el dolor."},
+  {"t": "Después de una ruptura es común sentir menos claridad sobre quién es uno.", "r": "b", "e": "Lo encontraron Slotter y colegas."},
+  {"t": "La mayoría de las personas nunca se recupera de una ruptura importante.", "r": "a", "e": "La mayoría mejora con el tiempo."},
+  {"t": "Escribir sobre la ruptura ayuda a todos por igual.", "r": "a", "e": "Sbarra encontró que puede empeorar a quienes rumian."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

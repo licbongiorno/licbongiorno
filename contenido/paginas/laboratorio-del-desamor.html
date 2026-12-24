@@ -1,0 +1,153 @@
+<!--{
+  "ruta": "/laboratorio-del-desamor/",
+  "titulo": "Laboratorio del desamor: atravesar una ruptura",
+  "descripcion": "Ejercicios de psicología del amor: lo que perdiste, el contacto y las redes, cuidar el cuerpo y reconstruir quién sos después de una ruptura.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "El desamor",
+      "/laboratorio-del-desamor/"
+    ]
+  ],
+  "antetitulo": "Psicología del amor",
+  "h1": "Laboratorio del <em>desamor</em>",
+  "bajada": "Una ruptura duele en el cuerpo y desarma la identidad. Estos ejercicios ayudan a atravesarla con un poco más de cuidado.",
+  "respuesta": "El laboratorio del desamor propone ejercicios para atravesar una ruptura, inspirados en la investigación de Ethan Kross, Erica Slotter y David Sbarra: nombrar lo que perdiste, decidir qué hacer con el contacto y las redes, cuidar el cuerpo y reconstruir quién sos.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio del desamor",
+  "articulos": [
+    "autores-de-la-psicologia-del-amor",
+    "el-desamor-y-la-ruptura",
+    "helen-fisher-y-el-cerebro-enamorado"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios te invitan a pensar cómo amás, cómo te enamorás y cómo atravesás una pérdida. Sirven estés o no en pareja.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Kross mostró que el rechazo activa regiones ligadas al dolor físico. Slotter, que una ruptura desdibuja quiénes somos. La mayoría de las personas se recupera con el tiempo.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-del-amor/">los autores de la psicología del amor</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con honestidad.</strong> Nadie más lo lee.</li>
+        <li><strong>Sin juicio.</strong> Cada historia de amor es distinta.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#perdi">Lo que perdiste</a>
+      <a href="#contacto">El contacto y las redes</a>
+      <a href="#cuerpo">Cuidar el cuerpo</a>
+      <a href="#quien">Quién sos sin el otro</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="perdi" aria-labelledby="t-perdi">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-perdi">Lo que perdiste</h2>
+      <p class="lab-estacion__bajada">Una ruptura no es una sola pérdida: son muchas.</p>
+      <form class="lab-tarjeta" data-lab-form="perdi" data-lab-form-titulo="Lo que perdiste" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="pe-lista">Lo que perdí con esa relación: la persona, planes, rutinas, lugares</label><textarea class="lab-texto" id="pe-lista" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/el-desamor-y-la-ruptura/">el desamor</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="contacto" aria-labelledby="t-contacto">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-contacto">El contacto y las redes</h2>
+      <p class="lab-estacion__bajada">Revisar las redes del ex prolonga el dolor.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Con las redes de mi ex">
+          <label class="opcion"><input type="radio" name="amo-redes" value="reviso" checked><span>Las reviso seguido</span></label>
+          <label class="opcion"><input type="radio" name="amo-redes" value="aveces"><span>A veces</span></label>
+          <label class="opcion"><input type="radio" name="amo-redes" value="silencio"><span>Las silencié</span></label>
+          <label class="opcion"><input type="radio" name="amo-redes" value="nada"><span>No me afectan</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="reviso"><p>Me cuesta no mirar.</p></div>
+        <div class="lab-panel" data-lab-panel="aveces"><p>Cuando estoy mal.</p></div>
+        <div class="lab-panel" data-lab-panel="silencio"><p>Para no verlas.</p></div>
+        <div class="lab-panel" data-lab-panel="nada"><p>Ya pasó.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="contacto" data-lab-form-titulo="El contacto y las redes" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="co-plan">Qué decido hacer por un tiempo</label><textarea class="lab-texto" id="co-plan" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Fisher comparó el rechazo con la abstinencia.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="cuerpo" aria-labelledby="t-cuerpo">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-cuerpo">Cuidar el cuerpo</h2>
+      <p class="lab-estacion__bajada">El desamor afecta el sueño, el apetito y la energía.</p>
+      <form class="lab-tarjeta" data-lab-form="cuerpo" data-lab-form-titulo="Cuidar el cuerpo" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="cu-hoy">Algo que puedo hacer hoy por mi cuerpo</label><textarea class="lab-texto" id="cu-hoy" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Dormir, comer y moverse ayudan.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="quien" aria-labelledby="t-quien">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-quien">Quién sos sin el otro</h2>
+      <p class="lab-estacion__bajada">Slotter encontró que una ruptura reduce la claridad sobre quiénes somos.</p>
+      <form class="lab-tarjeta" data-lab-form="quien" data-lab-form-titulo="Quién sos sin el otro" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="qu-propio">Algo mío que había dejado y quiero recuperar</label><textarea class="lab-texto" id="qu-propio" rows="1"></textarea></div>
+          <div><label for="qu-nuevo">Algo nuevo que me gustaría probar</label><textarea class="lab-texto" id="qu-nuevo" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Si el malestar no baja con los meses, consultá.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="desamor-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si en tu relación hay control, miedo o violencia, eso no es amor: pedí ayuda. En Argentina, la Línea 144 atiende violencia de género. Si estás en riesgo, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre psicología del amor: el <a href="/laboratorio-de-tu-forma-de-amar/">laboratorio de tu forma de amar</a>, el <a href="/laboratorio-del-enamoramiento/">laboratorio del enamoramiento</a>. También está el <a href="/laboratorio-de-pareja/">laboratorio de pareja</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Kross, E. et al. (2011). Social rejection shares somatosensory representations with physical pain.</li>
+        <li>Slotter, E. B. et al. (2010). Who am I without you?</li>
+        <li>Fisher, H. E. et al. (2010). Reward, addiction, and emotion regulation systems associated with rejection in love.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

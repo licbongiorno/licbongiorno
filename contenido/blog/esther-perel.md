@@ -35,6 +35,8 @@ Alguien siente deseo por su pareja al verla dar una charla, segura y lejos. Pere
 - **Más ensayo que experimento.** Su evidencia es sobre todo clínica.
 - Más en [la terapia de pareja](/recursos/terapia-de-pareja/) y [el método Gottman](/recursos/el-metodo-gottman/).
 
+Sobre el amor romántico, leé [los autores de la psicología del amor](/recursos/autores-de-la-psicologia-del-amor/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué tensión describe Perel?

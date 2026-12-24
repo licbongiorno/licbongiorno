@@ -77,6 +77,8 @@ Un cuidado importante: si los celos de tu pareja se traducen en revisarte, prohi
 
 Sobre la mirada evolucionista de los celos y sus críticas, leé [David Buss](/recursos/david-buss/).
 
+Sobre el amor obsesivo, leé [Dorothy Tennov y la limerencia](/recursos/dorothy-tennov-y-la-limerencia/).
+
 ## Preguntas frecuentes
 
 ### ¿Es normal sentir celos?

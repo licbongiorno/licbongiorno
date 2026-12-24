@@ -1,0 +1,161 @@
+<!--{
+  "ruta": "/laboratorio-de-tu-forma-de-amar/",
+  "titulo": "Laboratorio de tu forma de amar: Sternberg, Lee y Fromm",
+  "descripcion": "Ejercicios de psicología del amor: tu triángulo según Sternberg, tu estilo de amor según Lee, tu apego en pareja y los cuatro elementos de Fromm.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Tu forma de amar",
+      "/laboratorio-de-tu-forma-de-amar/"
+    ]
+  ],
+  "antetitulo": "Psicología del amor",
+  "h1": "Laboratorio de <em>tu forma de amar</em>",
+  "bajada": "¿Cómo amás? Estos ejercicios toman a Robert Sternberg, John Alan Lee, Hazan y Shaver y Erich Fromm.",
+  "respuesta": "El laboratorio de tu forma de amar propone ejercicios inspirados en Robert Sternberg, John Alan Lee, Hazan y Shaver y Erich Fromm: dibujar tu triángulo del amor, reconocer tu estilo, mirar tu apego en pareja y revisar el cuidado, la responsabilidad, el respeto y el conocimiento.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de tu forma de amar",
+  "articulos": [
+    "autores-de-la-psicologia-del-amor",
+    "sternberg-y-la-teoria-triangular-del-amor",
+    "john-alan-lee-y-los-colores-del-amor",
+    "hazan-y-shaver-el-amor-como-apego",
+    "erich-fromm-y-el-arte-de-amar"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios te invitan a pensar cómo amás, cómo te enamorás y cómo atravesás una pérdida. Sirven estés o no en pareja.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Sternberg describió tres componentes del amor. Lee, seis estilos de amar. Hazan y Shaver, el amor como apego. Fromm, el amor como un arte que se aprende.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-del-amor/">los autores de la psicología del amor</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con honestidad.</strong> Nadie más lo lee.</li>
+        <li><strong>Sin juicio.</strong> Cada historia de amor es distinta.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#triangulo">Tu triángulo</a>
+      <a href="#estilo">Tu estilo de amor</a>
+      <a href="#apego">Tu apego en pareja</a>
+      <a href="#fromm">Los cuatro elementos</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="triangulo" aria-labelledby="t-triangulo">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-triangulo">Tu triángulo</h2>
+      <p class="lab-estacion__bajada">Sternberg propuso tres componentes: intimidad, pasión y compromiso.</p>
+      <form class="lab-tarjeta" data-lab-form="triangulo" data-lab-form-titulo="Tu triángulo" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="tr-fuerte">En mi relación actual o la última, el componente más fuerte</label><textarea class="lab-texto" id="tr-fuerte" rows="1"></textarea></div>
+          <div><label for="tr-debil">El más débil, y qué podría cuidarlo</label><textarea class="lab-texto" id="tr-debil" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/sternberg-y-la-teoria-triangular-del-amor/">la teoría triangular</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="estilo" aria-labelledby="t-estilo">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-estilo">Tu estilo de amor</h2>
+      <p class="lab-estacion__bajada">Lee describió seis estilos de amar.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="El que más reconozco en mí">
+          <label class="opcion"><input type="radio" name="amo-estilo" value="eros" checked><span>Eros</span></label>
+          <label class="opcion"><input type="radio" name="amo-estilo" value="storge"><span>Storge</span></label>
+          <label class="opcion"><input type="radio" name="amo-estilo" value="pragma"><span>Pragma</span></label>
+          <label class="opcion"><input type="radio" name="amo-estilo" value="mania"><span>Manía</span></label>
+          <label class="opcion"><input type="radio" name="amo-estilo" value="agape"><span>Ágape</span></label>
+          <label class="opcion"><input type="radio" name="amo-estilo" value="ludus"><span>Ludus</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="eros"><p>Pasión desde el comienzo.</p></div>
+        <div class="lab-panel" data-lab-panel="storge"><p>Amor que crece desde la amistad.</p></div>
+        <div class="lab-panel" data-lab-panel="pragma"><p>Buscar a alguien compatible.</p></div>
+        <div class="lab-panel" data-lab-panel="mania"><p>Celos y altibajos.</p></div>
+        <div class="lab-panel" data-lab-panel="agape"><p>Poner el bien del otro primero.</p></div>
+        <div class="lab-panel" data-lab-panel="ludus"><p>El amor como juego.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="estilo" data-lab-form-titulo="Tu estilo de amor" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="es-pareja">Si mi pareja (o la última) tenía el mismo estilo u otro</label><textarea class="lab-texto" id="es-pareja" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/john-alan-lee-y-los-colores-del-amor/">los colores del amor</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="apego" aria-labelledby="t-apego">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-apego">Tu apego en pareja</h2>
+      <p class="lab-estacion__bajada">Hazan y Shaver propusieron que amamos como aprendimos a apegarnos.</p>
+      <form class="lab-tarjeta" data-lab-form="apego" data-lab-form-titulo="Tu apego en pareja" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ap-miedo">Lo que más temo en una relación</label><textarea class="lab-texto" id="ap-miedo" rows="1"></textarea></div>
+          <div><label for="ap-necesito">Lo que más necesito para sentirme seguro</label><textarea class="lab-texto" id="ap-necesito" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/hazan-y-shaver-el-amor-como-apego/">Hazan y Shaver</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="fromm" aria-labelledby="t-fromm">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-fromm">Los cuatro elementos</h2>
+      <p class="lab-estacion__bajada">Fromm describió el cuidado, la responsabilidad, el respeto y el conocimiento.</p>
+      <form class="lab-tarjeta" data-lab-form="fromm" data-lab-form-titulo="Los cuatro elementos" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="fr-cual">Cuál de los cuatro me cuesta más dar</label><textarea class="lab-texto" id="fr-cual" rows="1"></textarea></div>
+          <div><label for="fr-gesto">Un gesto concreto para practicarlo</label><textarea class="lab-texto" id="fr-gesto" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/erich-fromm-y-el-arte-de-amar/">Erich Fromm</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="forma-de-amar-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si en tu relación hay control, miedo o violencia, eso no es amor: pedí ayuda. En Argentina, la Línea 144 atiende violencia de género. Si estás en riesgo, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre psicología del amor: el <a href="/laboratorio-del-enamoramiento/">laboratorio del enamoramiento</a>, el <a href="/laboratorio-del-desamor/">laboratorio del desamor</a>. También está el <a href="/laboratorio-de-pareja/">laboratorio de pareja</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Sternberg, R. J. (1986). A triangular theory of love.</li>
+        <li>Hazan, C. y Shaver, P. (1987). Romantic love conceptualized as an attachment process.</li>
+        <li>Fromm, E. (1956). <em>El arte de amar</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}
