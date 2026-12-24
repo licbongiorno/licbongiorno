@@ -35,6 +35,8 @@ Alguien que con los años empieza a disfrutar música más compleja. Berlyne dir
 - **El modelo no siempre se cumple.** Los expertos y los novatos tienen preferencias distintas.
 - Más en [la ley de Yerkes-Dodson](/recursos/la-ley-de-yerkes-dodson/).
 
+Sobre la curiosidad, el aburrimiento y el asombro, leé [los autores de la psicología de la curiosidad y el asombro](/recursos/autores-de-la-psicologia-de-la-curiosidad-y-el-asombro/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué propuso Berlyne sobre el placer estético?

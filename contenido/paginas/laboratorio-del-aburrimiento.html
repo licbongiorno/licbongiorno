@@ -1,0 +1,154 @@
+<!--{
+  "ruta": "/laboratorio-del-aburrimiento/",
+  "titulo": "Laboratorio del aburrimiento: Eastwood y Wilson",
+  "descripcion": "Ejercicios de psicología del aburrimiento: qué te aburre, el aburrimiento como señal, diez minutos a solas con tus pensamientos y la mente que divaga.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "El aburrimiento",
+      "/laboratorio-del-aburrimiento/"
+    ]
+  ],
+  "antetitulo": "Psicología de la curiosidad y el asombro",
+  "h1": "Laboratorio del <em>aburrimiento</em>",
+  "bajada": "El aburrimiento incomoda, pero también avisa. Estos ejercicios toman a Eastwood, Danckert, Timothy Wilson y la mente que divaga.",
+  "respuesta": "El laboratorio del aburrimiento propone ejercicios inspirados en John Eastwood, James Danckert, Timothy Wilson y Killingsworth y Gilbert: notar qué te aburre, escuchar qué señala el aburrimiento, quedarte diez minutos solo con tus pensamientos y observar hacia dónde va tu mente.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio del aburrimiento",
+  "articulos": [
+    "autores-de-la-psicologia-de-la-curiosidad-y-el-asombro",
+    "el-aburrimiento",
+    "el-aburrimiento-y-la-creatividad",
+    "la-mente-que-divaga"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios te invitan a mirar tres emociones cotidianas: la curiosidad, el aburrimiento y el asombro. Algunos se hacen en el momento y otros durante la semana.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Eastwood y Danckert propusieron que el aburrimiento es una señal. Timothy Wilson mostró cuánto cuesta estar a solas con los pensamientos. Y la mente que divaga puede alejarnos del presente o ayudarnos a crear.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-de-la-curiosidad-y-el-asombro/">los autores de la psicología de la curiosidad y el asombro</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con curiosidad.</strong> No hay respuestas correctas.</li>
+        <li><strong>A tu ritmo.</strong> Podés volver cuando quieras.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#aburre">Qué te aburre</a>
+      <a href="#senal">El aburrimiento como señal</a>
+      <a href="#solo">Diez minutos a solas</a>
+      <a href="#divaga">Hacia dónde va tu mente</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="aburre" aria-labelledby="t-aburre">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-aburre">Qué te aburre</h2>
+      <p class="lab-estacion__bajada">El aburrimiento aparece cuando lo que hacemos es muy fácil, muy difícil o no tiene sentido para nosotros.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Lo que más me aburre suele ser">
+          <label class="opcion"><input type="radio" name="cu-aburre" value="facil" checked><span>Demasiado fácil</span></label>
+          <label class="opcion"><input type="radio" name="cu-aburre" value="dificil"><span>Demasiado difícil</span></label>
+          <label class="opcion"><input type="radio" name="cu-aburre" value="sentido"><span>Sin sentido</span></label>
+          <label class="opcion"><input type="radio" name="cu-aburre" value="elegido"><span>No elegido</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="facil"><p>No me desafía.</p></div>
+        <div class="lab-panel" data-lab-panel="dificil"><p>No lo entiendo.</p></div>
+        <div class="lab-panel" data-lab-panel="sentido"><p>No sé para qué lo hago.</p></div>
+        <div class="lab-panel" data-lab-panel="elegido"><p>Me lo imponen.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="aburre" data-lab-form-titulo="Qué te aburre" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="ab-ejemplo">Un ejemplo</label><textarea class="lab-texto" id="ab-ejemplo" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/el-aburrimiento/">el aburrimiento</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="senal" aria-labelledby="t-senal">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-senal">El aburrimiento como señal</h2>
+      <p class="lab-estacion__bajada">Danckert y Eastwood compararon el aburrimiento con el dolor: avisa que algo tiene que cambiar.</p>
+      <form class="lab-tarjeta" data-lab-form="senal" data-lab-form-titulo="El aburrimiento como señal" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="se-falta">La última vez que me aburrí, qué me faltaba</label><textarea class="lab-texto" id="se-falta" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">¿Desafío, sentido, elección?</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="solo" aria-labelledby="t-solo">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-solo">Diez minutos a solas</h2>
+      <p class="lab-estacion__bajada">Wilson mostró que a muchas personas les cuesta estar a solas con sus pensamientos.</p>
+      <form class="lab-tarjeta" data-lab-form="solo" data-lab-form-titulo="Diez minutos a solas" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="so-como">Me quedé diez minutos sin celular, solo pensando. Cómo me fue</label><textarea class="lab-texto" id="so-como" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Si fue difícil, no estás solo: es muy común.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="divaga" aria-labelledby="t-divaga">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-divaga">Hacia dónde va tu mente</h2>
+      <p class="lab-estacion__bajada">Killingsworth y Gilbert encontraron que la mente divaga casi la mitad del tiempo.</p>
+      <form class="lab-tarjeta" data-lab-form="divaga" data-lab-form-titulo="Hacia dónde va tu mente" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="di-tema">Hacia dónde se fue mi mente hoy</label><textarea class="lab-texto" id="di-tema" rows="1"></textarea></div>
+          <div><label for="di-tipo">Si fue un ensueño creativo o una preocupación repetida</label><textarea class="lab-texto" id="di-tipo" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/la-mente-que-divaga/">la mente que divaga</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="aburrimiento-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si el aburrimiento se vuelve un vacío constante, sin ganas de nada, puede ser una señal de depresión. Hablalo con alguien de confianza o con un profesional. Si estás en riesgo, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre psicología de la curiosidad y el asombro: el <a href="/laboratorio-de-tu-curiosidad/">laboratorio de tu curiosidad</a>, el <a href="/laboratorio-del-asombro/">laboratorio del asombro</a>. También está el <a href="/laboratorio-de-naturaleza-y-psique/">laboratorio de naturaleza y psique</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Eastwood, J. D. et al. (2012). The unengaged mind.</li>
+        <li>Wilson, T. D. et al. (2014). Just think.</li>
+        <li>Killingsworth, M. A. y Gilbert, D. T. (2010). A wandering mind is an unhappy mind.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

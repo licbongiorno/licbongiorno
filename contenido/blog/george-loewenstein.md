@@ -35,6 +35,8 @@ Alguien que, enojado, manda un mensaje que tranquilo nunca habría enviado. Loew
 - **Implica planificar.** Decidir en frío cómo actuar en caliente.
 - Más en [Walter Mischel](/recursos/walter-mischel/).
 
+Sobre la curiosidad hoy, leé [por qué somos curiosos](/recursos/por-que-somos-curiosos/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la brecha de empatía frío-caliente?

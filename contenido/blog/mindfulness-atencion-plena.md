@@ -75,6 +75,8 @@ Todo esto no invalida la práctica: invita a usarla con criterio, sin esperar qu
 
 Para practicar, el [laboratorio de mindfulness](/laboratorio-de-mindfulness/), el [de meditación](/laboratorio-de-meditacion/) y el [de respiraciones](/laboratorio-de-respiraciones/). Para el vínculo con lo que nos rodea, el [laboratorio de interser](/laboratorio-de-interser/). Más en [pensamientos intrusivos](/recursos/pensamientos-intrusivos/), [terapia de aceptación y compromiso](/recursos/terapia-de-aceptacion-y-compromiso/) y [Mind and Life](/recursos/mind-and-life-y-la-neurociencia-de-la-meditacion/).
 
+Sobre la mente que divaga, leé [la mente que divaga](/recursos/la-mente-que-divaga/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es el mindfulness?

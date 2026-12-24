@@ -52,6 +52,8 @@ El sitio ya tiene artículos sobre [Walter Cannon](/recursos/walter-cannon/), [L
 - **No hay acuerdo** sobre cuántas emociones hay ni si son universales.
 - **Ninguna emoción es mala.** Todas cumplen funciones.
 
+Sobre la curiosidad, el aburrimiento y el asombro, leé [los autores de la psicología de la curiosidad y el asombro](/recursos/autores-de-la-psicologia-de-la-curiosidad-y-el-asombro/).
+
 ## Preguntas frecuentes
 
 ### ¿Las emociones son universales?

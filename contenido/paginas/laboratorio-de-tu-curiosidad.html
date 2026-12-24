@@ -1,0 +1,155 @@
+<!--{
+  "ruta": "/laboratorio-de-tu-curiosidad/",
+  "titulo": "Laboratorio de tu curiosidad: Kashdan, Kidd y Gruber",
+  "descripcion": "Ejercicios de psicología de la curiosidad: tu tipo de curiosidad, una pregunta que te intriga, aprender con curiosidad y preguntarle algo a alguien.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Tu curiosidad",
+      "/laboratorio-de-tu-curiosidad/"
+    ]
+  ],
+  "antetitulo": "Psicología de la curiosidad y el asombro",
+  "h1": "Laboratorio de <em>tu curiosidad</em>",
+  "bajada": "¿Qué te despierta curiosidad? Estos ejercicios toman a Todd Kashdan, Celeste Kidd y Matthias Gruber.",
+  "respuesta": "El laboratorio de tu curiosidad propone ejercicios inspirados en Todd Kashdan, Celeste Kidd, George Loewenstein y Matthias Gruber: reconocer tu tipo de curiosidad, encontrar una pregunta que te intriga, aprender algo empezando por preguntas y practicar la curiosidad con otras personas.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de tu curiosidad",
+  "articulos": [
+    "autores-de-la-psicologia-de-la-curiosidad-y-el-asombro",
+    "por-que-somos-curiosos",
+    "todd-kashdan-y-la-curiosidad",
+    "matthias-gruber-la-curiosidad-y-la-memoria"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios te invitan a mirar tres emociones cotidianas: la curiosidad, el aburrimiento y el asombro. Algunos se hacen en el momento y otros durante la semana.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>La curiosidad aparece cuando sabemos un poco pero no todo. Kashdan describió cinco formas de ser curioso. Gruber mostró que la curiosidad mejora la memoria.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-de-la-curiosidad-y-el-asombro/">los autores de la psicología de la curiosidad y el asombro</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con curiosidad.</strong> No hay respuestas correctas.</li>
+        <li><strong>A tu ritmo.</strong> Podés volver cuando quieras.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#tipo">Tu tipo de curiosidad</a>
+      <a href="#brecha">Una pregunta que te intriga</a>
+      <a href="#aprender">Aprender con preguntas</a>
+      <a href="#otro">Curiosidad por el otro</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="tipo" aria-labelledby="t-tipo">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-tipo">Tu tipo de curiosidad</h2>
+      <p class="lab-estacion__bajada">Kashdan describió cinco dimensiones de la curiosidad.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="La que más reconozco en mí">
+          <label class="opcion"><input type="radio" name="cu-tipo" value="explorar" checked><span>Explorar</span></label>
+          <label class="opcion"><input type="radio" name="cu-tipo" value="resolver"><span>Resolver</span></label>
+          <label class="opcion"><input type="radio" name="cu-tipo" value="social"><span>Social</span></label>
+          <label class="opcion"><input type="radio" name="cu-tipo" value="emocion"><span>Emociones fuertes</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="explorar"><p>Me gusta aprender cosas nuevas.</p></div>
+        <div class="lab-panel" data-lab-panel="resolver"><p>No puedo dejar una duda sin resolver.</p></div>
+        <div class="lab-panel" data-lab-panel="social"><p>Me interesa lo que piensan los demás.</p></div>
+        <div class="lab-panel" data-lab-panel="emocion"><p>Me atraen las experiencias intensas.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="tipo" data-lab-form-titulo="Tu tipo de curiosidad" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="ti-ejemplo">Un ejemplo reciente</label><textarea class="lab-texto" id="ti-ejemplo" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/todd-kashdan-y-la-curiosidad/">Todd Kashdan</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="brecha" aria-labelledby="t-brecha">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-brecha">Una pregunta que te intriga</h2>
+      <p class="lab-estacion__bajada">Loewenstein propuso que la curiosidad nace de una brecha entre lo que sabemos y lo que queremos saber.</p>
+      <form class="lab-tarjeta" data-lab-form="brecha" data-lab-form-titulo="Una pregunta que te intriga" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="br-pregunta">Una pregunta que me intriga desde hace tiempo</label><textarea class="lab-texto" id="br-pregunta" rows="1"></textarea></div>
+          <div><label for="br-se">Qué sé de eso y qué me falta saber</label><textarea class="lab-texto" id="br-se" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/por-que-somos-curiosos/">por qué somos curiosos</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="aprender" aria-labelledby="t-aprender">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-aprender">Aprender con preguntas</h2>
+      <p class="lab-estacion__bajada">Gruber mostró que en estado de curiosidad recordamos mejor.</p>
+      <form class="lab-tarjeta" data-lab-form="aprender" data-lab-form-titulo="Aprender con preguntas" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ap-tema">Un tema que tengo que aprender o estudiar</label><textarea class="lab-texto" id="ap-tema" rows="1"></textarea></div>
+          <div><label for="ap-preguntas">Tres preguntas sobre ese tema que me gustaría responder</label><textarea class="lab-texto" id="ap-preguntas" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/matthias-gruber-la-curiosidad-y-la-memoria/">Matthias Gruber</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="otro" aria-labelledby="t-otro">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-otro">Curiosidad por el otro</h2>
+      <p class="lab-estacion__bajada">La curiosidad social genera cercanía.</p>
+      <form class="lab-tarjeta" data-lab-form="otro" data-lab-form-titulo="Curiosidad por el otro" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ot-pregunta">Una pregunta que podría hacerle a alguien cercano y nunca le hice</label><textarea class="lab-texto" id="ot-pregunta" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Escuchar la respuesta con atención también es curiosidad.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="curiosidad-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si el aburrimiento se vuelve un vacío constante, sin ganas de nada, puede ser una señal de depresión. Hablalo con alguien de confianza o con un profesional. Si estás en riesgo, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre psicología de la curiosidad y el asombro: el <a href="/laboratorio-del-aburrimiento/">laboratorio del aburrimiento</a>, el <a href="/laboratorio-del-asombro/">laboratorio del asombro</a>. También está el <a href="/laboratorio-de-naturaleza-y-psique/">laboratorio de naturaleza y psique</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Loewenstein, G. (1994). The psychology of curiosity.</li>
+        <li>Kashdan, T. (2009). <em>Curious?</em></li>
+        <li>Gruber, M. J. et al. (2014). States of curiosity modulate hippocampus-dependent learning.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

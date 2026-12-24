@@ -36,6 +36,8 @@ Una discusión familiar sobre inmigración donde uno habla de compasión y otro 
 - **Su trabajo sobre pantallas y adolescentes** generó debate en la comunidad científica.
 - Más en [Kohlberg](/recursos/kohlberg-y-el-desarrollo-moral/).
 
+Sobre su teoría del asombro con Keltner, leé [Dacher Keltner y el asombro](/recursos/dacher-keltner-y-el-asombro/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué son los fundamentos morales?

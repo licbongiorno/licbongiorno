@@ -921,6 +921,27 @@
   {"t": "Elegir qué cuentas seguir puede influir en cómo te sentís.", "r": "b", "e": "Ver cuerpos diversos puede ayudar."},
   {"t": "Todas las imágenes que vemos en redes muestran cuerpos reales sin editar.", "r": "a", "e": "Muchas se eligen, iluminan y editan."}
   ]);
+  LAB.quiz("curiosidad-mitos", [
+  {"t": "Los bebés prefieren mirar lo que es totalmente nuevo e impredecible.", "r": "a", "e": "Kidd encontró que prefieren lo intermedio."},
+  {"t": "Saber un poco de algo puede despertar más curiosidad que no saber nada.", "r": "b", "e": "Es la brecha de información de Loewenstein."},
+  {"t": "La curiosidad mejora la memoria de lo que aprendemos en ese estado.", "r": "b", "e": "Lo mostró Matthias Gruber."},
+  {"t": "Hay una sola forma de ser curioso.", "r": "a", "e": "Kashdan describió cinco dimensiones."},
+  {"t": "La dopamina es la molécula del placer.", "r": "a", "e": "Es un neuromito: participa en la motivación y el aprendizaje."}
+  ]);
+  LAB.quiz("aburrimiento-mitos", [
+  {"t": "El aburrimiento funciona como una señal de que algo tiene que cambiar.", "r": "b", "e": "Lo propusieron Danckert y Eastwood."},
+  {"t": "A todos nos resulta fácil estar a solas con nuestros pensamientos.", "r": "a", "e": "Wilson mostró que a muchos les cuesta mucho."},
+  {"t": "La mente divaga casi la mitad del tiempo.", "r": "b", "e": "47 %, según Killingsworth y Gilbert."},
+  {"t": "Aburrirse siempre hace más creativo.", "r": "a", "e": "La evidencia es mixta."},
+  {"t": "Aburrimiento y apatía son lo mismo.", "r": "a", "e": "En el aburrimiento queremos hacer algo; en la apatía falta el deseo."}
+  ]);
+  LAB.quiz("asombro-mitos", [
+  {"t": "El asombro aparece ante algo inmenso que no entra en lo que sabemos.", "r": "b", "e": "Keltner y Haidt, 2003."},
+  {"t": "El asombro hace sentir el yo más grande e importante.", "r": "a", "e": "Lo hace sentir más pequeño."},
+  {"t": "Mirar árboles gigantes un minuto aumentó la ayuda a otros en un estudio.", "r": "b", "e": "Piff y colegas, 2015."},
+  {"t": "Para compartir la naturaleza con un chico hay que saber los nombres de todo.", "r": "a", "e": "Carson decía que sentir es más importante que saber."},
+  {"t": "Muchos astronautas describen un cambio de perspectiva al ver la Tierra.", "r": "b", "e": "Frank White lo llamó efecto perspectiva."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},
