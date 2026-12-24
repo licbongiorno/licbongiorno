@@ -1236,6 +1236,13 @@
   {"t": "En tareas monótonas, la vigilancia cae con el tiempo.", "r": "b", "e": "Lo mostró Mackworth."},
   {"t": "Hablar por celular con manos libres al manejar no afecta la atención.", "r": "a", "e": "La conversación consume atención."}
   ]);
+  LAB.quiz("moral-mitos", [
+  {"t": "La mayoría acepta tanto desviar el tranvía como empujar a alguien desde un puente.", "r": "a", "e": "Pocos aceptan empujar."},
+  {"t": "Los chicos de cuatro años distinguen reglas morales de convenciones.", "r": "b", "e": "Lo mostró Turiel."},
+  {"t": "Solo las personas malas justifican el daño.", "r": "a", "e": "Cualquiera puede usar mecanismos de desconexión moral."},
+  {"t": "Está comprobado de forma sólida que los bebés prefieren a quien ayuda.", "r": "a", "e": "Una réplica grande de 2024 no lo confirmó."},
+  {"t": "Explicar a un chico el daño que causó favorece la empatía.", "r": "b", "e": "Según Martin Hoffman."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

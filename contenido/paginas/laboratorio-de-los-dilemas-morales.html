@@ -1,0 +1,157 @@
+<!--{
+  "ruta": "/laboratorio-de-los-dilemas-morales/",
+  "titulo": "Laboratorio de los dilemas morales: intuición y razón",
+  "descripcion": "Ejercicios de psicología moral: el tranvía y la pasarela, moral o convención, tus justificaciones y una buena acción que no sea licencia.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Dilemas morales",
+      "/laboratorio-de-los-dilemas-morales/"
+    ]
+  ],
+  "antetitulo": "Psicología moral",
+  "h1": "Laboratorio de los <em>dilemas morales</em>",
+  "bajada": "¿La moral se razona o se siente? Estos ejercicios toman a Greene, Turiel, Bandura y Monin y Miller.",
+  "respuesta": "El laboratorio de los dilemas morales propone ejercicios inspirados en Joshua Greene, Elliot Turiel, Albert Bandura y Monin y Miller: responder al dilema del tranvía, distinguir normas morales de convenciones, detectar tus propias justificaciones y revisar la licencia moral.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de los dilemas morales",
+  "articulos": [
+    "autores-de-la-psicologia-moral",
+    "joshua-greene-y-el-dilema-del-tranvia",
+    "elliot-turiel-moral-y-convencion",
+    "la-desconexion-moral",
+    "la-licencia-moral",
+    "martin-hoffman-y-el-desarrollo-de-la-empatia"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> No hay respuestas correctas. Los dilemas sirven para observar cómo pensás y sentís.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Greene usó el dilema del tranvía. Turiel distinguió moral y convención. Bandura describió la desconexión moral. Monin y Miller, la licencia moral.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-moral/">los autores de la psicología moral</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin juicio.</strong> Nadie evalúa tus respuestas.</li>
+        <li><strong>A tu ritmo.</strong> Podés volver cuando quieras.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#tranvia">El tranvía y la pasarela</a>
+      <a href="#dominios">Moral o convención</a>
+      <a href="#justif">Tus justificaciones</a>
+      <a href="#licencia">Más allá de la licencia</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="tranvia" aria-labelledby="t-tranvia">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-tranvia">El tranvía y la pasarela</h2>
+      <p class="lab-estacion__bajada">Desviar un tranvía para salvar a cinco, aunque muera uno. Y empujar a alguien desde un puente para lograr lo mismo.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Mis respuestas fueron">
+          <label class="opcion"><input type="radio" name="mr-tra" value="ambos" checked><span>Sí en los dos</span></label>
+          <label class="opcion"><input type="radio" name="mr-tra" value="solo"><span>Sí al desvío, no al empujón</span></label>
+          <label class="opcion"><input type="radio" name="mr-tra" value="ninguno"><span>No en los dos</span></label>
+          <label class="opcion"><input type="radio" name="mr-tra" value="duda"><span>No sé</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="ambos"><p>Cuento las vidas.</p></div>
+        <div class="lab-panel" data-lab-panel="solo"><p>Como la mayoría.</p></div>
+        <div class="lab-panel" data-lab-panel="ninguno"><p>No intervengo.</p></div>
+        <div class="lab-panel" data-lab-panel="duda"><p>Me cuesta decidir.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="tranvia" data-lab-form-titulo="El tranvía y la pasarela" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="tr-por">Qué sentí en cada caso</label><textarea class="lab-texto" id="tr-por" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/joshua-greene-y-el-dilema-del-tranvia/">Joshua Greene</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="dominios" aria-labelledby="t-dominios">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-dominios">Moral o convención</h2>
+      <p class="lab-estacion__bajada">Turiel distinguió normas sobre el daño de acuerdos sociales.</p>
+      <form class="lab-tarjeta" data-lab-form="dominios" data-lab-form-titulo="Moral o convención" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="do-mor">Una regla que considero moral (valdría aunque nadie la impusiera)</label><textarea class="lab-texto" id="do-mor" rows="1"></textarea></div>
+          <div><label for="do-con">Una regla que considero una convención</label><textarea class="lab-texto" id="do-con" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/elliot-turiel-moral-y-convencion/">Elliot Turiel</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="justif" aria-labelledby="t-justif">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-justif">Tus justificaciones</h2>
+      <p class="lab-estacion__bajada">Bandura describió cómo justificamos el daño: «todos lo hacen», «no es para tanto».</p>
+      <form class="lab-tarjeta" data-lab-form="justif" data-lab-form-titulo="Tus justificaciones" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ju-frase">Una justificación que uso cuando hago algo que no me enorgullece</label><textarea class="lab-texto" id="ju-frase" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/la-desconexion-moral/">la desconexión moral</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="licencia" aria-labelledby="t-licencia">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-licencia">Más allá de la licencia</h2>
+      <p class="lab-estacion__bajada">Después de hacer algo bueno, a veces nos permitimos algo peor.</p>
+      <form class="lab-tarjeta" data-lab-form="licencia" data-lab-form-titulo="Más allá de la licencia" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="li-ej">Una vez en que una buena acción me «habilitó» algo menos bueno</label><textarea class="lab-texto" id="li-ej" rows="1"></textarea></div>
+          <div><label for="li-id">Qué tipo de persona quiero ser, más allá de los créditos</label><textarea class="lab-texto" id="li-id" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/la-licencia-moral/">la licencia moral</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="moral-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un consejo.</strong> Fijate tanto en lo que sentís como en lo que razonás.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre moral: . También está el <a href="/laboratorio-del-razonamiento/">laboratorio del razonamiento</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Greene, J. (2013). <em>Tribus morales</em>.</li>
+        <li>Turiel, E. (1983). <em>The Development of Social Knowledge</em>.</li>
+        <li>Bandura, A. (2016). <em>Moral Disengagement</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

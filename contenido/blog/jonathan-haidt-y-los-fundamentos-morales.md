@@ -38,6 +38,8 @@ Una discusión familiar sobre inmigración donde uno habla de compasión y otro 
 
 Sobre su teoría del asombro con Keltner, leé [Dacher Keltner y el asombro](/recursos/dacher-keltner-y-el-asombro/).
 
+Para más autores, leé [los autores de la psicología moral](/recursos/autores-de-la-psicologia-moral/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué son los fundamentos morales?

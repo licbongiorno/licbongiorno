@@ -79,6 +79,8 @@ Sobre la empatía como método clínico, leé [la psicología del self](/recurso
 
 Sobre las raíces de la empatía en otros primates, leé [Frans de Waal](/recursos/frans-de-waal/).
 
+Sobre su desarrollo en la infancia, leé [Martin Hoffman](/recursos/martin-hoffman-y-el-desarrollo-de-la-empatia/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la empatía?

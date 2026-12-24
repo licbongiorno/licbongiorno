@@ -66,6 +66,8 @@ Para otros autores del desarrollo, leé [la psicología del desarrollo a lo larg
 
 Sobre una mirada que pone la intuición antes que la razón, leé [Jonathan Haidt](/recursos/jonathan-haidt-y-los-fundamentos-morales/).
 
+Para más autores, leé [los autores de la psicología moral](/recursos/autores-de-la-psicologia-moral/).
+
 ## Preguntas frecuentes
 
 ### ¿Cuáles son los niveles de Kohlberg?

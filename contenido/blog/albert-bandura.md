@@ -67,6 +67,8 @@ Sobre la autoeficacia en el deporte, leé [los autores de la psicología del dep
 
 Sobre una aplicación en salud, leé [Kate Lorig y el autocuidado](/recursos/kate-lorig-y-el-autocuidado-de-la-enfermedad-cronica/).
 
+Sobre cómo justificamos el daño, leé [la desconexión moral](/recursos/la-desconexion-moral/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la autoeficacia según Bandura?
