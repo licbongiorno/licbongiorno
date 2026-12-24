@@ -69,6 +69,8 @@ Siempre que haya autolesión, aunque parezca leve u ocasional, corresponde una c
 
 Quien se lastima no necesita que lo «arreglen», sino que lo escuchen y lo acompañen a encontrar otras salidas. Y quien acompaña también se cansa y se asusta: no tenés que sostenerlo solo. Buscá apoyo para vos, en alguien de confianza o en un profesional. Si sos vos quien se hace daño, contarlo a una persona de confianza o a un profesional es un paso posible, aunque cueste. Podés empezar por una línea de ayuda.
 
+Para entender los modelos del riesgo suicida, leé [los autores de la suicidología](/recursos/autores-de-la-suicidologia/).
+
 ## Para seguir
 
 - [Prevención del suicidio](/recursos/prevencion-del-suicidio/)

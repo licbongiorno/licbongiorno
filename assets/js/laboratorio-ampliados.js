@@ -1096,6 +1096,13 @@
   {"t": "Los metaanálisis muestran que los varones son líderes mucho más eficaces.", "r": "a", "e": "No encuentran grandes diferencias."},
   {"t": "Hace falta un cargo para liderar.", "r": "a", "e": "Se puede influir desde cualquier lugar."}
   ]);
+  LAB.quiz("razones-para-vivir-mitos", [
+  {"t": "Preguntar a alguien si piensa en el suicidio le instala la idea.", "r": "a", "e": "Preguntar con respeto ayuda y no instala la idea."},
+  {"t": "Shneidman propuso que el suicidio busca terminar con un dolor que se vive como insoportable.", "r": "b", "e": "Lo llamó psychache."},
+  {"t": "Sentirse una carga suele ser una percepción del sufrimiento.", "r": "b", "e": "Quienes rodean a la persona casi siempre la necesitan."},
+  {"t": "Las historias de superación de crisis pueden proteger.", "r": "b", "e": "Es el efecto Papageno."},
+  {"t": "Quien habla de suicidio nunca lo hace.", "r": "a", "e": "Hay que tomarlo siempre en serio."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

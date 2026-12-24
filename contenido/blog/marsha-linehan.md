@@ -69,6 +69,8 @@ Tampoco es una terapia para todos. Hay personas a las que les sirve más otro ab
 
 Para otras terapias de esta familia y su evidencia, leé [las terapias de tercera generación](/recursos/terapias-de-tercera-generacion/).
 
+Sobre otro tratamiento del riesgo suicida, leé [David Jobes y el enfoque CAMS](/recursos/david-jobes-y-el-enfoque-cams/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la terapia dialéctica conductual?

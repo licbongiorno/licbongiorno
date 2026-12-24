@@ -83,6 +83,8 @@ Para los autores que estudiaron el duelo, leé [las corrientes de la psicotanato
 
 Sobre cómo vivimos el tiempo, leé [los autores de la psicología del tiempo](/recursos/autores-de-la-psicologia-del-tiempo/).
 
+Sobre el duelo por suicidio, leé [la posvención](/recursos/la-posvencion-acompanar-a-quienes-quedan/).
+
 ## Preguntas frecuentes
 
 ### ¿Cuánto dura un duelo?

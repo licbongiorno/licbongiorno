@@ -70,6 +70,8 @@ La Ley 27.130, Ley Nacional de Prevención del Suicidio, fue sancionada el 11 de
 
 Acompañar a alguien en este estado cansa y asusta. No tenés que resolverlo solo ni ser su terapeuta. Cuidarte también cuenta: hablar con alguien de confianza, apoyarte en un profesional y poner límites sobre lo que podés sostener. Si sos vos quien tiene pensamientos de morir, decírselo a una persona de confianza o llamar a una línea de ayuda es un paso válido y valiente. No hace falta estar «lo bastante mal» para llamar.
 
+Para entender los modelos que orientan la prevención, leé [los autores de la suicidología](/recursos/autores-de-la-suicidologia/).
+
 ## Para seguir
 
 - [Ayuda urgente](/ayuda-urgente/)
