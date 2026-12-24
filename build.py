@@ -4581,6 +4581,7 @@ def exp_construir(mapa, nombres):
 <p>La psicología aprendió mucho de lo que somos poniendo a prueba ideas con experimentos. Acá reunimos {n} experimentos famosos, organizados en {len(cats)} áreas. Cada uno explica qué se preguntaron, qué hicieron, qué encontraron, qué nos dice del comportamiento humano y cómo se ve en la vida cotidiana.</p>
 <p>Leelos con espíritu crítico. Varios de estos estudios no se pudieron repetir con los mismos resultados (lo que se conoce como <strong>crisis de replicación</strong>), otros se hicieron con muestras pequeñas, y algunos hoy serían inaceptables por razones éticas. En cada ficha hay una sección de <strong>límites, críticas y ética</strong> que conviene no saltear. Para entender por qué algunos resultados no se sostienen, leé <a href="/recursos/la-crisis-de-replicacion-en-psicologia/">la crisis de replicación en psicología</a>.</p>
 <p>Para ponerlos en práctica, probá el <a href="/laboratorio-de-que-harias-vos/">laboratorio de qué harías vos</a>, el <a href="/laboratorio-de-las-trampas-de-la-mente/">laboratorio de las trampas de la mente</a> y el <a href="/laboratorio-de-los-experimentos-cotidianos/">laboratorio de los experimentos cotidianos</a>.</p>
+<p>¿Querés probarlos vos? Mirá los <a href="/experimentos-de-psicologia/en-casa/">100 experimentos de psicología para hacer en casa</a>.</p>
 <p class="nota">Ir a: {nav}</p>
 </div>
 {"".join(bloques)}
@@ -4605,6 +4606,8 @@ def exp_construir(mapa, nombres):
             leer = ""
             if arts:
                 leer = "<h2 id=\"para-seguir-leyendo\">Para seguir leyendo</h2><ul>" + "".join(f'<li><a href="/recursos/{a}/">{esc(nombres.get(f"/recursos/{a}/", a.replace("-", " ").capitalize()))}</a></li>' for a in arts) + "</ul>"
+            _cx = casa_por_ref(e["id"])
+            casa_html = ("<h2 id=\"probalo-en-casa\">Probalo en casa</h2><ul>" + "".join(f'<li><a href="{CASA_RUTA}{x["id"]}/">{esc(x["titulo"])}</a></li>' for x in _cx) + "</ul>") if _cx else ""
             refs = "<h2 id=\"referencias\">Referencias</h2><ul class=\"referencias\">" + "".join(f"<li>{inline_md(x)}</li>" for x in e["refs"]) + "</ul>"
             vec = []
             if i > 0:
@@ -4630,6 +4633,7 @@ def exp_construir(mapa, nombres):
 <p>{inline_md(e["vida"])}</p>
 <h2 id="limites">Límites, críticas y ética</h2>
 <p>{inline_md(e["limites"])}</p>
+{casa_html}
 {leer}
 {refs}
 {nav_vec}
@@ -4645,6 +4649,106 @@ def exp_construir(mapa, nombres):
             escribir(r, pagina(meta, reemplazos(portada(meta) + cuerpo + f'<section class="seccion"><div class="contenedor contenedor--texto">{faq_html(faqe, "Preguntas frecuentes")}</div></section>', r), r))
             mapa.append((r, 0.6, "yearly"))
             nombres[r] = e["titulo"]
+
+
+
+# --------------------------------------------------------------------------- experimentos para hacer en casa
+CASA_RUTA = EXP_RUTA + "en-casa/"
+_casa_f = CONTENIDO / "experimentos-casa.json"
+CASA = json.loads(_casa_f.read_text(encoding="utf-8")) if _casa_f.exists() else None
+
+
+def casa_por_ref(exp_id):
+    if not CASA:
+        return []
+    return [x for x in CASA["experimentos"] if x.get("ref") == exp_id]
+
+
+def casa_construir(mapa, nombres):
+    if not CASA:
+        return
+    ruta = CASA_RUTA
+    cats = CASA["categorias"]
+    xs = CASA["experimentos"]
+    n = len(xs)
+    porcat = {c["id"]: [x for x in xs if x["cat"] == c["id"]] for c in cats}
+    nav = " · ".join(f'<a href="#{c["id"]}">{esc(c["nombre"])}</a>' for c in cats)
+    bloques = []
+    for c in cats:
+        tarj = "".join(f'''<article class="cult-tarjeta">
+  <h3><a href="{ruta}{x["id"]}/">{esc(x["titulo"])}</a></h3>
+  <p class="cult-autor">Necesitás: {esc(x["necesitas"])}</p>
+</article>''' for x in porcat[c["id"]])
+        bloques.append(f'''<h2 id="{c["id"]}">{esc(c["nombre"])}</h2>
+<p>{esc(c["desc"])}</p>
+<div class="cult-lista">{tarj}</div>''')
+    intro = f'''<section class="seccion"><div class="contenedor">
+<div class="contenedor--texto">
+<p>Muchos experimentos famosos de la psicología se pueden repetir en casa, con materiales simples, solo o con amigos y familia. Acá reunimos {n}, organizados en {len(cats)} áreas. Cada uno explica qué necesitás, cómo se hace, qué suele pasar y por qué.</p>
+<p>No son experimentos científicos: con pocas personas y sin controles, los resultados pueden variar. Sirven para ver con tus propios ojos cómo funciona la mente. Si querés conocer los estudios originales, mirá los <a href="{EXP_RUTA}">experimentos famosos de la psicología</a>.</p>
+<p><strong>Cuidados:</strong> hacelos con personas que estén de acuerdo, explicá el experimento al final si hubo alguna sorpresa, y con chicos y bebés, hacelo siempre como un juego, sin presionarlos ni juzgar sus respuestas.</p>
+<p class="nota">Ir a: {nav}</p>
+</div>
+{"".join(bloques)}
+</div></section>'''
+    faq = [{"pregunta": "¿Estos experimentos son científicos?", "respuesta": ["No del todo. Repiten la idea de estudios científicos, pero con pocas personas y sin controles. Sirven para entender y observar, no para sacar conclusiones firmes."]},
+           {"pregunta": "¿Se pueden hacer con chicos?", "respuesta": ["Algunos sí, como un juego y con el acuerdo de sus padres. Nunca hay que presionarlos, engañarlos de forma que los angustie ni juzgar lo que responden."]},
+           {"pregunta": "¿Y si a mí no me sale el efecto?", "respuesta": ["Es posible. Muchos efectos aparecen en promedio, no en todas las personas. Y algunos, como la lapicera en la boca, no se replicaron bien en estudios grandes."]}]
+    meta = {"titulo": f"{n} experimentos de psicología para hacer en casa",
+            "descripcion": f"{n} experimentos de psicología para probar en casa: ilusiones, memoria, atención, decisiones, emociones y desarrollo, con su explicación.",
+            "migas": [("Experimentos famosos de la psicología", EXP_RUTA), ("Para hacer en casa", ruta)], "tipo_pagina": "CollectionPage", "antetitulo": "Aprender",
+            "h1": f"{n} experimentos de psicología <em>para hacer en casa</em>", "faq_items": faq,
+            "bajada": "Ilusiones, trucos de memoria, sesgos y pequeños experimentos para hacer solo, con amigos o en familia, y entender cómo funciona la mente."}
+    escribir(ruta, pagina(meta, reemplazos(portada(meta) + intro + f'<section class="seccion"><div class="contenedor contenedor--texto">{faq_html(faq, "Preguntas frecuentes")}</div></section>', ruta), ruta))
+    mapa.append((ruta, 0.8, "monthly"))
+    nombres[ruta] = "Experimentos de psicología para hacer en casa"
+    expid = {e["id"]: e for e in (EXP["experimentos"] if EXP else [])}
+    nomcat = {c["id"]: c["nombre"] for c in cats}
+    for c in cats:
+        lista = porcat[c["id"]]
+        for i, x in enumerate(lista):
+            r = f'{ruta}{x["id"]}/'
+            pasos = "<ol>" + "".join(f"<li>{inline_md(p)}</li>" for p in x["pasos"]) + "</ol>"
+            orig = ""
+            if x.get("ref") in expid:
+                e = expid[x["ref"]]
+                orig = f'<h2 id="el-experimento-original">El experimento original</h2><p>Este experimento se basa en <a href="{EXP_RUTA}{e["id"]}/">{esc(e["titulo"])}</a> ({esc(e["fecha"])}), de {esc(e["autores"])}.</p>'
+            leer = ""
+            if x.get("art") and _exp_art_existe(x["art"]):
+                a = x["art"]
+                leer = f'<p>Para saber más, leé <a href="/recursos/{a}/">{esc(nombres.get(f"/recursos/{a}/", a.replace("-", " ").capitalize()))}</a>.</p>'
+            cuid = f'<aside class="destacado"><p><strong>Un cuidado.</strong> {inline_md(x["cuidado"])}</p></aside>' if x.get("cuidado") else ""
+            vec = []
+            if i > 0:
+                vec.append(f'<a href="{ruta}{lista[i-1]["id"]}/">← {esc(lista[i-1]["titulo"])}</a>')
+            if i < len(lista) - 1:
+                vec.append(f'<a href="{ruta}{lista[i+1]["id"]}/">{esc(lista[i+1]["titulo"])} →</a>')
+            nav_vec = f'<p class="nota">Más en {esc(c["nombre"])}: {" · ".join(vec)}</p>' if vec else ""
+            cuerpo = f'''<section class="seccion"><div class="contenedor contenedor--texto">
+<h2 id="que-necesitas">Qué necesitás</h2>
+<p>{inline_md(x["necesitas"])}</p>
+{cuid}
+<h2 id="como-se-hace">Cómo se hace</h2>
+{pasos}
+<h2 id="que-suele-pasar">Qué suele pasar</h2>
+<p>{inline_md(x["pasa"])}</p>
+<h2 id="por-que-pasa">Por qué pasa</h2>
+<p>{inline_md(x["porque"])}</p>
+{orig}
+{leer}
+<h2 id="referencia">Referencia</h2>
+<ul class="referencias"><li>{inline_md(x["fuente"])}</li></ul>
+{nav_vec}
+<p><a href="{ruta}">Ver los {n} experimentos para hacer en casa</a></p>
+</div></section>'''
+            faqe = [{"pregunta": "¿Qué muestra este experimento?", "respuesta": [x["porque"]]}]
+            meta = {"titulo": _cz_titulo(x["titulo"], ["{n}: experimento para hacer en casa", "{n}: probalo en casa", "{n}: experimento casero", "{n}"]),
+                    "descripcion": _cz_desc(x["pasa"] + " " + x["porque"], cola=" Experimentos de psicología para hacer en casa."),
+                    "migas": [("Experimentos famosos de la psicología", EXP_RUTA), ("Para hacer en casa", ruta), (x["titulo"], r)], "tipo_pagina": "WebPage",
+                    "antetitulo": "Experimentos para hacer en casa · " + nomcat[x["cat"]], "h1": esc(x["titulo"]), "bajada": "Necesitás: " + esc(x["necesitas"]), "faq_items": faqe}
+            escribir(r, pagina(meta, reemplazos(portada(meta) + cuerpo + f'<section class="seccion"><div class="contenedor contenedor--texto">{faq_html(faqe, "Preguntas frecuentes")}</div></section>', r), r))
+            mapa.append((r, 0.5, "yearly"))
+            nombres[r] = x["titulo"]
 
 
 def reemplazos(cuerpo, ruta):
@@ -4844,6 +4948,7 @@ def construir():
     em_construir(mapa, nombres)
     # Experimentos famosos de la psicología.
     exp_construir(mapa, nombres)
+    casa_construir(mapa, nombres)
 
     # Mi recorrido (todo en el navegador de cada persona).
     ruta = "/mi-recorrido/"

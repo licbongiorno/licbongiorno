@@ -1,0 +1,1482 @@
+{
+ "categorias": [
+  {
+   "id": "percepcion",
+   "nombre": "Percepción e ilusiones",
+   "desc": "Cómo el cerebro construye lo que vemos, y cómo se equivoca."
+  },
+  {
+   "id": "atencion",
+   "nombre": "Atención",
+   "desc": "Lo que vemos, lo que dejamos de ver y cuánto podemos hacer a la vez."
+  },
+  {
+   "id": "memoria",
+   "nombre": "Memoria",
+   "desc": "Cómo recordamos, olvidamos e inventamos recuerdos."
+  },
+  {
+   "id": "cuerpo",
+   "nombre": "Cuerpo y sentidos",
+   "desc": "El cuerpo que sentimos, el equilibrio, el gusto y el tiempo."
+  },
+  {
+   "id": "decisiones",
+   "nombre": "Decisiones y sesgos",
+   "desc": "Los atajos de la mente, puestos a prueba con amigos o familia."
+  },
+  {
+   "id": "social",
+   "nombre": "Con otras personas",
+   "desc": "Cómo nos influyen los demás y cómo los influimos."
+  },
+  {
+   "id": "emocion",
+   "nombre": "Emociones y bienestar",
+   "desc": "Pequeños experimentos para observar y cuidar el ánimo."
+  },
+  {
+   "id": "chicos",
+   "nombre": "Con chicos",
+   "desc": "Experimentos clásicos del desarrollo, para hacer con cuidado y como un juego."
+  },
+  {
+   "id": "habitos",
+   "nombre": "Hábitos y autoconocimiento",
+   "desc": "Experimentos sobre vos mismo, con registro de varios días."
+  }
+ ],
+ "experimentos": [
+  {
+   "id": "tu-punto-ciego",
+   "cat": "percepcion",
+   "titulo": "Encontrá tu punto ciego",
+   "necesitas": "Una hoja, una lapicera.",
+   "pasos": [
+    "Dibujá una cruz a la izquierda de la hoja y un punto negro unos 8 centímetros a la derecha.",
+    "Tapate el ojo izquierdo y mirá fijo la cruz con el ojo derecho.",
+    "Acercá y alejá la hoja despacio, sin dejar de mirar la cruz."
+   ],
+   "pasa": "A cierta distancia, el punto desaparece. Y en su lugar no ves un agujero: ves el blanco de la hoja.",
+   "porque": "Donde el nervio óptico sale del ojo no hay células que detecten luz. El cerebro «rellena» ese hueco con lo que hay alrededor, por eso nunca lo notamos.",
+   "fuente": "Descripto por Edme Mariotte en 1660."
+  },
+  {
+   "id": "la-bandera-fantasma",
+   "cat": "percepcion",
+   "titulo": "La bandera fantasma: postimágenes de color",
+   "necesitas": "Una imagen de una bandera con colores cambiados (por ejemplo, verde, negro y amarillo) y una pared o una hoja blanca.",
+   "pasos": [
+    "Mirá fijo el centro de la imagen durante 30 segundos, sin mover los ojos.",
+    "Pasá la mirada de golpe a la superficie blanca."
+   ],
+   "pasa": "Durante unos segundos aparece la bandera con sus colores «verdaderos», los opuestos a los que miraste.",
+   "porque": "Las células que detectan un color se cansan al mirarlo fijo, y por un rato domina su color opuesto. Es la teoría de los procesos oponentes, de Ewald Hering.",
+   "fuente": "Hering, E. (1878). *Zur Lehre vom Lichtsinne*."
+  },
+  {
+   "id": "las-lineas-mentirosas",
+   "cat": "percepcion",
+   "titulo": "Las líneas mentirosas de Müller-Lyer",
+   "necesitas": "Una hoja, una regla.",
+   "pasos": [
+    "Dibujá dos líneas del mismo largo, una arriba de la otra.",
+    "En los extremos de una, dibujá flechas hacia afuera (>—<); en la otra, hacia adentro (<—>).",
+    "Preguntá a alguien cuál es más larga y después medilas."
+   ],
+   "pasa": "La mayoría ve más larga la línea con las puntas hacia afuera, aunque las dos miden lo mismo. Saber que son iguales no hace desaparecer la ilusión.",
+   "porque": "El cerebro interpreta las puntas como señales de profundidad, como esquinas de una habitación o de un edificio, y corrige el tamaño. Algunos estudios encontraron que la ilusión varía entre culturas.",
+   "fuente": "Müller-Lyer, F. C. (1889).",
+   "ref": "muller-lyer-en-distintas-culturas"
+  },
+  {
+   "id": "las-vias-del-tren",
+   "cat": "percepcion",
+   "titulo": "Las vías del tren: la ilusión de Ponzo",
+   "necesitas": "Una hoja, una regla.",
+   "pasos": [
+    "Dibujá dos líneas que se junten hacia arriba, como vías de tren que se alejan.",
+    "Dibujá dos líneas horizontales iguales entre ellas: una cerca de la punta y otra abajo.",
+    "Preguntá cuál es más larga."
+   ],
+   "pasa": "La línea de arriba parece más larga.",
+   "porque": "El cerebro lee las líneas convergentes como profundidad. Lo que está «más lejos» y ocupa lo mismo en la retina tiene que ser más grande, y así lo vemos.",
+   "fuente": "Ponzo, M. (1911)."
+  },
+  {
+   "id": "el-agujero-en-la-mano",
+   "cat": "percepcion",
+   "titulo": "Un agujero en la mano",
+   "necesitas": "Una hoja enrollada como un tubo.",
+   "pasos": [
+    "Poné el tubo frente a tu ojo derecho y mirá algo lejano a través de él.",
+    "Con los dos ojos abiertos, poné la palma de la mano izquierda al costado del tubo, a mitad de camino."
+   ],
+   "pasa": "Parece que tenés un agujero en el medio de la mano.",
+   "porque": "Cada ojo envía una imagen distinta, y el cerebro las combina en una sola. Cuando no coinciden, arma una mezcla que no existe.",
+   "fuente": "Demostración clásica de la visión binocular."
+  },
+  {
+   "id": "la-salchicha-flotante",
+   "cat": "percepcion",
+   "titulo": "La salchicha flotante",
+   "necesitas": "Tus manos.",
+   "pasos": [
+    "Poné los dedos índices enfrentados, casi tocándose, a unos 30 centímetros de la cara.",
+    "Mirá algo lejano por detrás de los dedos, no los dedos."
+   ],
+   "pasa": "Aparece un pedacito de dedo flotando entre los dos, como una salchicha.",
+   "porque": "Al enfocar lejos, cada ojo ve los dedos en una posición distinta, y las imágenes se superponen en el medio.",
+   "fuente": "Demostración clásica de la visión binocular."
+  },
+  {
+   "id": "tu-ojo-dominante",
+   "cat": "percepcion",
+   "titulo": "¿Cuál es tu ojo dominante?",
+   "necesitas": "Tus manos y un objeto lejano.",
+   "pasos": [
+    "Formá un triángulo pequeño con los pulgares y los índices, con los brazos estirados.",
+    "Con los dos ojos abiertos, encuadrá un objeto lejano dentro del triángulo.",
+    "Cerrá un ojo y después el otro."
+   ],
+   "pasa": "Con un ojo el objeto sigue en el triángulo; con el otro, se corre. El que lo mantiene es tu ojo dominante.",
+   "porque": "Aunque usamos los dos ojos, el cerebro le da más peso a uno para ubicar objetos. No siempre coincide con la mano dominante.",
+   "fuente": "Método de Miles (1930)."
+  },
+  {
+   "id": "caras-en-todas-partes",
+   "cat": "percepcion",
+   "titulo": "Caras en todas partes",
+   "necesitas": "Una caminata o tu casa, y el celular para sacar fotos.",
+   "pasos": [
+    "Durante un día, buscá «caras» en objetos: enchufes, autos, casas, nubes, manchas.",
+    "Sacales fotos y mostráselas a otras personas."
+   ],
+   "pasa": "Vas a encontrar muchas más de las que esperabas, y casi todos ven las mismas.",
+   "porque": "El cerebro tiene regiones muy sensibles a las caras, y reacciona ante cualquier patrón con dos ojos y una boca. Se llama pareidolia, y es más útil confundir una sombra con una cara que pasar por alto una cara real.",
+   "fuente": "Liu, J. et al. (2014). Seeing Jesus in toast. *Cortex*, 53, 60-77."
+  },
+  {
+   "id": "la-ilusion-de-thatcher",
+   "cat": "percepcion",
+   "titulo": "La ilusión de Thatcher",
+   "necesitas": "Una foto de una cara impresa o en la computadora, y una tijera o un editor de imágenes.",
+   "pasos": [
+    "Recortá los ojos y la boca de la foto y pegalos al revés, dados vuelta.",
+    "Mirá la foto entera boca abajo: parece casi normal.",
+    "Ahora dala vuelta."
+   ],
+   "pasa": "Al derecho, la cara se ve monstruosa. Boca abajo, apenas se nota.",
+   "porque": "Reconocemos las caras como un todo, y ese procesamiento funciona mal cuando están invertidas. Por eso no notamos que los rasgos están cambiados.",
+   "fuente": "Thompson, P. (1980). Margaret Thatcher: a new illusion. *Perception*, 9(4), 483-484."
+  },
+  {
+   "id": "la-mascara-hueca",
+   "cat": "percepcion",
+   "titulo": "La máscara hueca",
+   "necesitas": "Una máscara de carnaval de plástico, y una luz.",
+   "pasos": [
+    "Iluminá la máscara desde abajo o el costado.",
+    "Mirá la parte de atrás, el hueco, desde unos dos metros. Si podés, cerrá un ojo.",
+    "Moveté despacio hacia los costados."
+   ],
+   "pasa": "El hueco parece una cara que sobresale, y da la impresión de que te sigue con la mirada.",
+   "porque": "El cerebro está tan acostumbrado a que las caras sean convexas que prefiere esa interpretación, aunque los indicios de profundidad digan otra cosa.",
+   "fuente": "Gregory, R. L. (1970). *The Intelligent Eye*. Weidenfeld & Nicolson."
+  },
+  {
+   "id": "la-cascada-que-sube",
+   "cat": "percepcion",
+   "titulo": "La cascada que sube",
+   "necesitas": "Un video de una cascada, o agua que cae de una canilla.",
+   "pasos": [
+    "Mirá fijo un punto del agua que cae durante un minuto.",
+    "Pasá la mirada de golpe a una pared, una roca o un objeto quieto."
+   ],
+   "pasa": "Por unos segundos, lo que está quieto parece moverse hacia arriba.",
+   "porque": "Las neuronas que detectan movimiento hacia abajo se cansan, y por un rato dominan las del sentido contrario. Es el efecto de movimiento consecutivo.",
+   "fuente": "Addams, R. (1834). An account of a peculiar optical phaenomenon."
+  },
+  {
+   "id": "el-gris-que-cambia",
+   "cat": "percepcion",
+   "titulo": "El gris que cambia",
+   "necesitas": "Dos cuadraditos de papel gris recortados del mismo papel, una hoja negra y una blanca.",
+   "pasos": [
+    "Poné un cuadrado gris sobre la hoja negra y otro sobre la blanca.",
+    "Compará cuál parece más claro."
+   ],
+   "pasa": "El gris sobre negro parece más claro que el gris sobre blanco, aunque son el mismo papel.",
+   "porque": "El cerebro no mide la luz de forma absoluta, sino en relación con lo que la rodea. Es el contraste simultáneo.",
+   "fuente": "Chevreul, M. E. (1839). *De la loi du contraste simultané des couleurs*."
+  },
+  {
+   "id": "ver-con-los-oidos",
+   "cat": "percepcion",
+   "titulo": "Ver con los oídos: el efecto McGurk",
+   "necesitas": "Un video del efecto McGurk (buscalo en internet).",
+   "pasos": [
+    "Miralo con los ojos abiertos y anotá qué sílaba escuchás.",
+    "Volvé a reproducirlo con los ojos cerrados."
+   ],
+   "pasa": "Con los ojos abiertos escuchás algo distinto, por ejemplo «da», aunque el audio dice «ba».",
+   "porque": "El cerebro combina lo que ve y lo que oye para entender el habla. Cuando no coinciden, arma una mezcla.",
+   "fuente": "McGurk, H. y MacDonald, J. (1976).",
+   "ref": "efecto-mcgurk"
+  },
+  {
+   "id": "el-efecto-stroop",
+   "cat": "atencion",
+   "titulo": "Decí el color, no la palabra",
+   "necesitas": "Hoja y lápices de colores, y un cronómetro.",
+   "pasos": [
+    "Escribí 20 nombres de colores, cada uno con tinta de otro color (por ejemplo, «verde» en rojo).",
+    "En otra hoja, dibujá 20 rectángulos de colores.",
+    "Medí cuánto tarda alguien en decir el color de la tinta en cada hoja."
+   ],
+   "pasa": "Con las palabras se tarda bastante más y aparecen errores.",
+   "porque": "Leer es tan automático que no podemos evitarlo, y la palabra interfiere con la tarea de nombrar el color.",
+   "fuente": "Stroop, J. R. (1935).",
+   "ref": "efecto-stroop"
+  },
+  {
+   "id": "contar-pases",
+   "cat": "atencion",
+   "titulo": "Contar pases: el gorila invisible",
+   "necesitas": "El video de Simons y Chabris (buscá «selective attention test»).",
+   "pasos": [
+    "Mostráselo a alguien que no lo conozca.",
+    "Pedile que cuente los pases del equipo de remera blanca.",
+    "Al final, preguntale si vio algo raro."
+   ],
+   "pasa": "Muchas personas no ven a una persona disfrazada de gorila que cruza la escena.",
+   "porque": "Cuando la atención está concentrada en una tarea, lo inesperado puede pasar delante de los ojos sin que lo veamos. Es la ceguera por falta de atención.",
+   "fuente": "Simons, D. J. y Chabris, C. F. (1999).",
+   "ref": "el-gorila-invisible"
+  },
+  {
+   "id": "busca-la-diferencia",
+   "cat": "atencion",
+   "titulo": "¿Qué cambió?",
+   "necesitas": "Dos fotos casi iguales (sacá una foto, cambiá algo de lugar y sacá otra igual).",
+   "pasos": [
+    "Mostrá las fotos alternadas en la pantalla, con una pantalla en negro de medio segundo entre ellas.",
+    "Pedile a alguien que encuentre la diferencia y medí cuánto tarda."
+   ],
+   "pasa": "Aunque el cambio sea grande, puede tardar mucho en verlo.",
+   "porque": "Sin la señal de movimiento que da un cambio directo, dependemos de la atención, y no guardamos tantos detalles como creemos. Es la ceguera al cambio.",
+   "fuente": "Rensink, R. A., O'Regan, J. K. y Clark, J. J. (1997). To see or not to see. *Psychological Science*, 8(5), 368-373.",
+   "ref": "la-puerta-de-simons-y-levin"
+  },
+  {
+   "id": "tu-nombre-en-el-ruido",
+   "cat": "atencion",
+   "titulo": "Tu nombre en medio del ruido",
+   "necesitas": "Una reunión o un lugar con varias conversaciones.",
+   "pasos": [
+    "Concentrate en una sola conversación.",
+    "Pedile a alguien que, en otra conversación cercana, diga tu nombre de vez en cuando, sin avisarte cuándo."
+   ],
+   "pasa": "Lo más probable es que escuches tu nombre aunque no estuvieras prestando atención a esa conversación.",
+   "porque": "El cerebro filtra lo que no atendemos, pero sigue procesando algunas cosas importantes, como el propio nombre.",
+   "fuente": "Moray, N. (1959).",
+   "ref": "efecto-coctel"
+  },
+  {
+   "id": "hacer-dos-cosas-a-la-vez",
+   "cat": "atencion",
+   "titulo": "Hacer dos cosas a la vez",
+   "necesitas": "Una hoja y un cronómetro.",
+   "pasos": [
+    "Medí cuánto tardás en escribir las letras de la A a la J y, aparte, los números del 1 al 10.",
+    "Ahora escribilos alternados: A, 1, B, 2, C, 3…",
+    "Compará los tiempos."
+   ],
+   "pasa": "Alternar suele tardar más que hacer las dos cosas por separado, y aparecen más errores.",
+   "porque": "Cambiar de una tarea a otra tiene un costo: la mente tiene que «reconfigurarse» en cada cambio. Hacer varias cosas a la vez suele ser, en realidad, cambiar rápido entre ellas.",
+   "fuente": "Jersild, A. T. (1927). Mental set and shift. *Archives of Psychology*, 89."
+  },
+  {
+   "id": "las-letras-que-no-vemos",
+   "cat": "atencion",
+   "titulo": "Las letras que no vemos",
+   "necesitas": "Esta frase: «El arte de leer es el de adivinar lo que se lee de forma veloz».",
+   "pasos": [
+    "Pedile a alguien que lea la frase una vez y cuente cuántas letras «e» tiene.",
+    "Después cuéntenlas juntos, despacio."
+   ],
+   "pasa": "Es común contar de menos, y las «e» que se pierden suelen estar en palabras cortas como «el», «de» y «se».",
+   "porque": "Al leer rápido, procesamos las palabras frecuentes como un todo y casi no miramos sus letras. Es el efecto de la letra perdida.",
+   "fuente": "Healy, A. F. (1976). Detection errors on the word *the*. *Journal of Experimental Psychology: Human Perception and Performance*, 2(2), 235-242."
+  },
+  {
+   "id": "palabras-desordenadas",
+   "cat": "atencion",
+   "titulo": "Plaarbas desdoreandas",
+   "necesitas": "Un texto corto escrito a mano o en la computadora.",
+   "pasos": [
+    "Reescribí un párrafo dejando la primera y la última letra de cada palabra en su lugar y mezclando las del medio.",
+    "Pedile a alguien que lo lea en voz alta."
+   ],
+   "pasa": "Se puede leer bastante bien, aunque más lento y con algunos tropiezos.",
+   "porque": "Leemos usando el contexto y la forma general de las palabras. El famoso texto que decía que «un estudio de Cambridge» lo demostró no tiene ese origen, y las palabras largas o mezcladas del todo se leen mucho peor.",
+   "fuente": "Rayner, K. et al. (2006). Raeding wrods with jubmled lettres. *Psychological Science*, 17(3), 192-193."
+  },
+  {
+   "id": "cuantas-veces-te-vas",
+   "cat": "atencion",
+   "titulo": "¿Cuántas veces se te va la mente?",
+   "necesitas": "Un lugar tranquilo, un cronómetro.",
+   "pasos": [
+    "Sentate y contá tus respiraciones del 1 al 10, y volvé a empezar.",
+    "Cada vez que te des cuenta de que te fuiste a otro pensamiento, hacé una marca en un papel.",
+    "Hacelo durante cinco minutos."
+   ],
+   "pasa": "Casi todas las personas se distraen muchas veces, aunque se lo propongan.",
+   "porque": "La mente divaga buena parte del tiempo. Darse cuenta y volver es, justamente, lo que se entrena en la meditación.",
+   "fuente": "Killingsworth, M. A. y Gilbert, D. T. (2010). A wandering mind is an unhappy mind. *Science*, 330(6006), 932.",
+   "art": "la-mente-que-divaga"
+  },
+  {
+   "id": "caminar-y-escribir",
+   "cat": "atencion",
+   "titulo": "Caminar y escribir un mensaje",
+   "necesitas": "Un pasillo largo sin obstáculos, cinta de papel y el celular.",
+   "pasos": [
+    "Marcá una línea recta en el piso con cinta.",
+    "Caminala a paso normal y medí el tiempo.",
+    "Repetilo escribiendo un mensaje en el celular y fijate cuánto te desviás."
+   ],
+   "pasa": "Con el celular, la mayoría camina más lento y se desvía de la línea.",
+   "porque": "Caminar parece automático, pero también usa atención. Al repartirla, empeoran las dos tareas.",
+   "fuente": "Schabrun, S. M. et al. (2014). Texting and walking. *PLoS ONE*, 9(1), e84312.",
+   "cuidado": "Hacelo solo en un lugar cerrado, sin escaleras ni tránsito."
+  },
+  {
+   "id": "la-palabra-que-no-estaba",
+   "cat": "memoria",
+   "titulo": "La palabra que no estaba",
+   "necesitas": "La lista: cama, descanso, despierto, cansado, sueño, almohada, bostezo, siesta, roncar, colchón, frazada, noche.",
+   "pasos": [
+    "Leele la lista a alguien, despacio.",
+    "Esperá un minuto y pedile que anote todas las palabras que recuerde."
+   ],
+   "pasa": "Muchas personas anotan «dormir», que no estaba en la lista, y con bastante seguridad.",
+   "porque": "La memoria guarda el sentido general y reconstruye los detalles. Así se crean recuerdos falsos sin que nadie engañe.",
+   "fuente": "Roediger, H. L. y McDermott, K. B. (1995).",
+   "ref": "las-listas-drm"
+  },
+  {
+   "id": "primeros-y-ultimos",
+   "cat": "memoria",
+   "titulo": "Primeros y últimos",
+   "necesitas": "Una lista de 15 palabras sin relación entre sí.",
+   "pasos": [
+    "Leele la lista a alguien, una palabra cada dos segundos.",
+    "Pedile que anote todas las que recuerde, en cualquier orden.",
+    "Marcá en qué lugar de la lista estaba cada una."
+   ],
+   "pasa": "Suelen recordarse más las primeras y las últimas que las del medio.",
+   "porque": "Las primeras se repasan más y pasan a la memoria de largo plazo; las últimas siguen frescas.",
+   "fuente": "Murdock, B. B. (1962).",
+   "ref": "la-curva-de-posicion-serial"
+  },
+  {
+   "id": "cuantos-numeros-recordas",
+   "cat": "memoria",
+   "titulo": "¿Cuántos números podés recordar?",
+   "necesitas": "Una lista de series de números de largo creciente (de 4 a 10 dígitos).",
+   "pasos": [
+    "Leele a alguien una serie de 4 números, uno por segundo, y pedile que la repita.",
+    "Si acierta, pasá a una de 5, y así sucesivamente.",
+    "Anotá el largo máximo que logra repetir."
+   ],
+   "pasa": "La mayoría de los adultos repite entre 5 y 9 números.",
+   "porque": "La memoria de corto plazo tiene una capacidad limitada. George Miller la llamó «el número mágico 7, más o menos 2». Hoy se cree que el límite real es más bajo, unos 4 elementos, si no se agrupan.",
+   "fuente": "Miller, G. A. (1956). The magical number seven, plus or minus two. *Psychological Review*, 63(2), 81-97.",
+   "art": "alan-baddeley-y-la-memoria-de-trabajo"
+  },
+  {
+   "id": "agrupar-para-recordar",
+   "cat": "memoria",
+   "titulo": "Agrupar para recordar",
+   "necesitas": "Esta serie de letras: FBIUSANASAONUBMW.",
+   "pasos": [
+    "Mostrale la serie a alguien durante diez segundos y pedile que la escriba.",
+    "A otra persona, mostrale la misma serie separada así: FBI USA NASA ONU BMW."
+   ],
+   "pasa": "La segunda persona recuerda muchas más letras.",
+   "porque": "Agrupamos la información en unidades con sentido, y cada grupo ocupa un solo lugar en la memoria. Es el agrupamiento (*chunking*).",
+   "fuente": "Miller, G. A. (1956)."
+  },
+  {
+   "id": "el-olvido-en-18-segundos",
+   "cat": "memoria",
+   "titulo": "El olvido en 18 segundos",
+   "necesitas": "Una hoja y un cronómetro.",
+   "pasos": [
+    "Decile a alguien tres letras, por ejemplo «K, T, R».",
+    "Inmediatamente, pedile que cuente de tres en tres hacia atrás desde 100, en voz alta, durante 18 segundos.",
+    "Después, que repita las letras."
+   ],
+   "pasa": "Muchas veces no puede recordarlas, aunque eran solo tres.",
+   "porque": "Si no podemos repasar algo, se borra de la memoria de corto plazo en segundos.",
+   "fuente": "Peterson, L. R. y Peterson, M. J. (1959).",
+   "ref": "el-olvido-en-segundos"
+  },
+  {
+   "id": "tu-curva-del-olvido",
+   "cat": "memoria",
+   "titulo": "Tu propia curva del olvido",
+   "necesitas": "Una lista de 15 sílabas sin sentido (como «dax», «bup», «kel») y una agenda.",
+   "pasos": [
+    "Estudiá la lista hasta poder repetirla entera.",
+    "Anotá cuántas recordás a los 20 minutos, a la hora, al día y a la semana.",
+    "Graficá los resultados."
+   ],
+   "pasa": "El olvido es muy rápido al principio y después se hace más lento.",
+   "porque": "Hermann Ebbinghaus descubrió esta curva haciendo el experimento consigo mismo. Repasar en intervalos cada vez más espaciados la aplana.",
+   "fuente": "Ebbinghaus, H. (1885).",
+   "ref": "curva-del-olvido"
+  },
+  {
+   "id": "cerrar-el-libro",
+   "cat": "memoria",
+   "titulo": "Cerrar el libro para aprender",
+   "necesitas": "Dos textos cortos de dificultad parecida.",
+   "pasos": [
+    "Leé el primer texto tres veces.",
+    "Leé el segundo una vez y después escribí de memoria todo lo que recuerdes.",
+    "Dos días después, escribí lo que recordás de cada uno."
+   ],
+   "pasa": "Probablemente recuerdes más del segundo, aunque lo leíste menos.",
+   "porque": "Tratar de recordar fortalece la memoria más que releer. Es el efecto del examen.",
+   "fuente": "Roediger, H. L. y Karpicke, J. D. (2006).",
+   "ref": "el-efecto-del-examen"
+  },
+  {
+   "id": "pensar-en-el-significado",
+   "cat": "memoria",
+   "titulo": "Pensar en el significado",
+   "necesitas": "Una lista de 20 palabras comunes.",
+   "pasos": [
+    "En las primeras 10, fijate solo si tienen la letra «a».",
+    "En las otras 10, pensá si te gustan o no.",
+    "Una hora después, sin mirar, anotá las que recuerdes."
+   ],
+   "pasa": "Seguramente recuerdes más palabras del segundo grupo.",
+   "porque": "Pensar en el significado procesa la información más profundamente que mirar su forma.",
+   "fuente": "Craik, F. I. M. y Tulving, E. (1975).",
+   "ref": "los-niveles-de-procesamiento"
+  },
+  {
+   "id": "en-la-punta-de-la-lengua",
+   "cat": "memoria",
+   "titulo": "En la punta de la lengua",
+   "necesitas": "Definiciones de palabras poco usadas (por ejemplo: «instrumento para medir la altura de los astros desde un barco»: sextante).",
+   "pasos": [
+    "Leéle las definiciones a alguien.",
+    "Cuando sienta que tiene la palabra en la punta de la lengua, preguntale con qué letra empieza y cuántas sílabas tiene.",
+    "Después decile la respuesta."
+   ],
+   "pasa": "Muchas veces acierta la primera letra o las sílabas, aunque no le salga la palabra.",
+   "porque": "El recuerdo no es todo o nada: podemos acceder a partes de una palabra sin tenerla entera.",
+   "fuente": "Brown, R. y McNeill, D. (1966).",
+   "ref": "la-punta-de-la-lengua"
+  },
+  {
+   "id": "el-palacio-de-la-memoria",
+   "cat": "memoria",
+   "titulo": "El palacio de la memoria",
+   "necesitas": "Una lista de 10 cosas para comprar y un recorrido que conozcas bien, como tu casa.",
+   "pasos": [
+    "Elegí 10 lugares en orden en tu casa: la puerta, el perchero, la mesa…",
+    "Imaginá cada cosa de la lista en un lugar, de forma exagerada o graciosa: un pan gigante bloqueando la puerta.",
+    "Al rato, recorré mentalmente la casa y anotá lo que encontrás."
+   ],
+   "pasa": "Es probable que recuerdes la lista entera, y en orden.",
+   "porque": "Es el método de los lugares, usado desde la Antigüedad. Aprovecha nuestra buena memoria espacial y para las imágenes llamativas.",
+   "fuente": "Yates, F. A. (1966). *The Art of Memory*. Routledge."
+  },
+  {
+   "id": "dibuja-una-moneda",
+   "cat": "memoria",
+   "titulo": "Dibujá una moneda de memoria",
+   "necesitas": "Una hoja y una moneda que uses seguido (guardala sin mirarla).",
+   "pasos": [
+    "Dibujá de memoria las dos caras de la moneda, con todo lo que tenga: figuras, números, palabras.",
+    "Después compará con la moneda real."
+   ],
+   "pasa": "Casi nadie la dibuja bien, aunque la haya tenido en la mano miles de veces.",
+   "porque": "No recordamos lo que vemos muchas veces, sino lo que necesitamos para usarlo. Para pagar, alcanza con reconocer el color y el tamaño.",
+   "fuente": "Nickerson, R. S. y Adams, M. J. (1979). Long-term memory for a common object. *Cognitive Psychology*, 11(3), 287-307."
+  },
+  {
+   "id": "estudiar-donde-vas-a-recordar",
+   "cat": "memoria",
+   "titulo": "Estudiar donde vas a recordar",
+   "necesitas": "Dos listas de palabras y dos lugares distintos de la casa.",
+   "pasos": [
+    "Aprendé una lista en la cocina y otra en el dormitorio.",
+    "Al día siguiente, tratá de recordar cada lista en el lugar donde la aprendiste y en el otro."
+   ],
+   "pasa": "Puede que recuerdes un poco mejor en el lugar donde aprendiste.",
+   "porque": "El contexto queda asociado al recuerdo y ayuda a recuperarlo. El efecto es más fuerte en lugares muy distintos, como bajo el agua y en tierra.",
+   "fuente": "Godden, D. R. y Baddeley, A. D. (1975).",
+   "ref": "buzos-de-godden-y-baddeley"
+  },
+  {
+   "id": "lo-que-quedo-pendiente",
+   "cat": "memoria",
+   "titulo": "Lo que quedó pendiente",
+   "necesitas": "Un cuaderno.",
+   "pasos": [
+    "Al final del día, anotá tres tareas que terminaste y tres que dejaste a medias.",
+    "Al día siguiente, sin mirar, escribí todo lo que recuerdes de cada una."
+   ],
+   "pasa": "Es posible que recuerdes con más detalle las pendientes.",
+   "porque": "Lo inconcluso queda activo en la mente. Bluma Zeigarnik lo observó en mozos que recordaban los pedidos sin pagar. El efecto no siempre se replicó.",
+   "fuente": "Zeigarnik, B. (1927).",
+   "ref": "efecto-zeigarnik"
+  },
+  {
+   "id": "el-telefono-descompuesto",
+   "cat": "memoria",
+   "titulo": "El teléfono descompuesto, versión científica",
+   "necesitas": "Un cuento corto con detalles raros y al menos cuatro personas.",
+   "pasos": [
+    "La primera persona lee el cuento y lo escribe de memoria.",
+    "La segunda lee esa versión y la escribe de memoria, y así sucesivamente.",
+    "Comparen la primera y la última versión."
+   ],
+   "pasa": "El cuento se acorta, pierde los detalles raros y se vuelve más parecido a lo que el grupo conoce.",
+   "porque": "Frederic Bartlett mostró que recordamos reconstruyendo, y que adaptamos lo extraño a nuestros esquemas.",
+   "fuente": "Bartlett, F. C. (1932).",
+   "ref": "la-guerra-de-los-fantasmas"
+  },
+  {
+   "id": "dos-versiones-de-una-reunion",
+   "cat": "memoria",
+   "titulo": "Dos versiones de la misma reunión",
+   "necesitas": "Una reunión familiar reciente y dos personas que estuvieron.",
+   "pasos": [
+    "Una semana después, pedile a cada una por separado que escriba qué pasó, quién dijo qué y qué se comió.",
+    "Comparen las versiones."
+   ],
+   "pasa": "Seguramente haya diferencias, y cada uno esté seguro de la suya.",
+   "porque": "Cada persona recuerda según lo que le importó y lo completa con lo que es esperable. Ninguna versión es una grabación.",
+   "fuente": "Neisser, U. (1981). John Dean's memory. *Cognition*, 9(1), 1-22.",
+   "art": "frederic-bartlett-y-la-memoria-reconstructiva"
+  },
+  {
+   "id": "la-mano-de-goma",
+   "cat": "cuerpo",
+   "titulo": "La mano de goma",
+   "necesitas": "Un guante de goma relleno con algodón o una mano de juguete, un cartón, una toalla y dos pinceles.",
+   "pasos": [
+    "La persona apoya una mano sobre la mesa, escondida detrás del cartón.",
+    "Poné la mano falsa a la vista, en una posición parecida, y tapá con la toalla el espacio entre la mano falsa y el brazo.",
+    "Acariciá con los pinceles la mano real y la falsa a la vez, en el mismo dedo, durante dos o tres minutos. La persona mira solo la mano falsa."
+   ],
+   "pasa": "Muchas personas sienten que la mano falsa es suya, y se sobresaltan si alguien la amenaza.",
+   "porque": "El cerebro construye la sensación de qué es nuestro cuerpo combinando lo que vemos y lo que sentimos.",
+   "fuente": "Botvinick, M. y Cohen, J. (1998).",
+   "ref": "la-mano-de-goma"
+  },
+  {
+   "id": "tocarse-la-nariz",
+   "cat": "cuerpo",
+   "titulo": "Tocarse la nariz con los ojos cerrados",
+   "necesitas": "Nada.",
+   "pasos": [
+    "Estirá un brazo hacia el costado.",
+    "Con los ojos cerrados, tocá la punta de tu nariz con el índice.",
+    "Probá también con la otra mano y más rápido."
+   ],
+   "pasa": "La mayoría lo logra sin ver.",
+   "porque": "La propiocepción, el sentido de la posición del cuerpo, nos dice dónde están nuestras partes sin mirarlas. Los médicos usan esta prueba para evaluar el cerebelo.",
+   "fuente": "Prueba clínica dedo-nariz."
+  },
+  {
+   "id": "la-ilusion-de-aristoteles",
+   "cat": "cuerpo",
+   "titulo": "Dos bolitas donde hay una",
+   "necesitas": "Una bolita o un garbanzo.",
+   "pasos": [
+    "Cruzá el dedo índice y el mayor.",
+    "Con los ojos cerrados, hacé rodar la bolita entre las puntas de los dos dedos cruzados."
+   ],
+   "pasa": "Parece que hay dos bolitas.",
+   "porque": "El cerebro interpreta las sensaciones según la posición habitual de los dedos. Con los dedos cruzados, los lados que se tocan normalmente nunca tocarían el mismo objeto.",
+   "fuente": "Descripta por Aristóteles en la *Metafísica*."
+  },
+  {
+   "id": "el-peso-que-engana",
+   "cat": "cuerpo",
+   "titulo": "El peso que engaña",
+   "necesitas": "Dos recipientes de distinto tamaño (una botella chica y una grande, por ejemplo) y arena o arroz.",
+   "pasos": [
+    "Llenalos hasta que pesen exactamente lo mismo, usando una balanza.",
+    "Pedile a alguien que los levante y diga cuál pesa más."
+   ],
+   "pasa": "Casi siempre dice que el chico pesa más.",
+   "porque": "El cerebro anticipa que lo grande pesa más y prepara más fuerza. Cuando lo grande resulta liviano, lo sentimos más liviano de lo que es.",
+   "fuente": "Charpentier, A. (1891). Ilusión tamaño-peso."
+  },
+  {
+   "id": "el-agua-tibia",
+   "cat": "cuerpo",
+   "titulo": "¿El agua está fría o caliente?",
+   "necesitas": "Tres recipientes: uno con agua fría, otro con agua tibia y otro con agua bien templada.",
+   "pasos": [
+    "Poné una mano en el agua fría y la otra en la templada durante un minuto.",
+    "Después poné las dos manos en el agua tibia."
+   ],
+   "pasa": "La misma agua se siente caliente en una mano y fría en la otra.",
+   "porque": "La piel no mide la temperatura absoluta, sino el cambio respecto de lo anterior. El filósofo John Locke usó este ejemplo.",
+   "fuente": "Locke, J. (1690). *Ensayo sobre el entendimiento humano*.",
+   "cuidado": "El agua templada tiene que ser agradable, no caliente. Probala antes con el codo."
+  },
+  {
+   "id": "las-cosquillas-propias",
+   "cat": "cuerpo",
+   "titulo": "¿Por qué no podemos hacernos cosquillas?",
+   "necesitas": "Una pluma o un pincel suave, y otra persona.",
+   "pasos": [
+    "Hacete cosquillas suaves en la palma de la mano.",
+    "Pedile a otra persona que te haga exactamente lo mismo."
+   ],
+   "pasa": "Las cosquillas de otro se sienten mucho más.",
+   "porque": "El cerebro predice las sensaciones que provocamos nosotros mismos y las atenúa. Así distingue lo que hacemos de lo que nos pasa.",
+   "fuente": "Blakemore, S. J., Wolpert, D. M. y Frith, C. D. (1998). Central cancellation of self-produced tickle sensation. *Nature Neuroscience*, 1(7), 635-640."
+  },
+  {
+   "id": "el-brazo-que-flota",
+   "cat": "cuerpo",
+   "titulo": "El brazo que flota",
+   "necesitas": "El marco de una puerta.",
+   "pasos": [
+    "Parate en el marco de la puerta, con los brazos estirados al costado.",
+    "Empujá con el dorso de las manos contra el marco, con fuerza, durante 30 a 60 segundos.",
+    "Salí del marco y relajá los brazos."
+   ],
+   "pasa": "Los brazos suben solos, como si flotaran.",
+   "porque": "Después de una contracción sostenida, el sistema nervioso sigue enviando una señal de activación por un rato. Se llama efecto Kohnstamm.",
+   "fuente": "Kohnstamm, O. (1915)."
+  },
+  {
+   "id": "comer-sin-olfato",
+   "cat": "cuerpo",
+   "titulo": "Comer sin olfato",
+   "necesitas": "Caramelos o gomitas de distintos sabores, con los ojos vendados.",
+   "pasos": [
+    "Tapate la nariz con los dedos y cerrá los ojos.",
+    "Que alguien te dé un caramelo y tratá de adivinar el sabor.",
+    "Después destapate la nariz sin dejar de masticar."
+   ],
+   "pasa": "Con la nariz tapada solo sentís dulce o ácido. Al destaparla, aparece de golpe el sabor a frutilla o a limón.",
+   "porque": "Gran parte de lo que llamamos sabor es olfato: los aromas suben desde la boca hacia la nariz.",
+   "fuente": "Rozin, P. (1982). «Taste-smell confusions». *Perception & Psychophysics*, 31(4), 397-401."
+  },
+  {
+   "id": "contar-tus-latidos",
+   "cat": "cuerpo",
+   "titulo": "¿Sentís tu corazón?",
+   "necesitas": "Un reloj o el celular con un pulsómetro, y alguien que te ayude.",
+   "pasos": [
+    "Sin tomarte el pulso, sentate tranquilo y contá los latidos que sentís durante 30 segundos.",
+    "Al mismo tiempo, que otra persona te tome el pulso o lo mida con un aparato.",
+    "Compará los números."
+   ],
+   "pasa": "Algunas personas aciertan bastante, y otras se equivocan mucho.",
+   "porque": "La interocepción, la capacidad de percibir el propio cuerpo, varía entre personas. Se relaciona con cómo vivimos las emociones, aunque este método tiene críticas.",
+   "fuente": "Schandry, R. (1981). Heart beat perception and emotional experience. *Psychophysiology*, 18(4), 483-488.",
+   "art": "interocepcion"
+  },
+  {
+   "id": "un-minuto-sin-reloj",
+   "cat": "cuerpo",
+   "titulo": "¿Cuánto dura un minuto?",
+   "necesitas": "Un cronómetro y otra persona.",
+   "pasos": [
+    "Con los ojos cerrados, decí «ya» y avisá cuando creas que pasó un minuto, sin contar.",
+    "Que la otra persona mida el tiempo real.",
+    "Repetilo después de hacer ejercicio o cuando estés aburrido."
+   ],
+   "pasa": "Muchas personas se equivocan por varios segundos, y la estimación cambia según el estado del cuerpo y el ánimo.",
+   "porque": "No tenemos un reloj interno exacto. La activación, la atención y las emociones estiran o achican el tiempo vivido.",
+   "fuente": "Wittmann, M. (2013). The inner sense of time. *Nature Reviews Neuroscience*, 14(3), 217-223.",
+   "art": "marc-wittmann-y-el-tiempo-sentido"
+  },
+  {
+   "id": "el-equilibrio-a-ciegas",
+   "cat": "cuerpo",
+   "titulo": "El equilibrio a ciegas",
+   "necesitas": "Un cronómetro y un lugar seguro.",
+   "pasos": [
+    "Parate en un pie y medí cuánto tiempo aguantás con los ojos abiertos.",
+    "Repetilo con los ojos cerrados."
+   ],
+   "pasa": "Con los ojos cerrados se aguanta mucho menos.",
+   "porque": "El equilibrio combina el oído interno, la propiocepción y la visión. Sin la vista, los otros sistemas tienen que hacer todo el trabajo.",
+   "fuente": "Romberg, M. H. (1846). Prueba clínica de Romberg.",
+   "cuidado": "Hacelo cerca de una pared o de otra persona."
+  },
+  {
+   "id": "la-regla-que-cae",
+   "cat": "cuerpo",
+   "titulo": "Atrapar la regla: tu tiempo de reacción",
+   "necesitas": "Una regla de 30 centímetros y otra persona.",
+   "pasos": [
+    "La otra persona sostiene la regla vertical, con el cero entre tu pulgar y tu índice, sin tocarla.",
+    "Sin avisarte, la suelta, y vos la atrapás lo antes posible.",
+    "Anotá los centímetros. Con la fórmula del tiempo de caída, unos 15 centímetros equivalen a unos 0,17 segundos."
+   ],
+   "pasa": "El tiempo suele estar entre 0,15 y 0,25 segundos, y empeora con el cansancio o las distracciones.",
+   "porque": "Entre ver y moverse hay un tiempo inevitable: la señal tiene que llegar al cerebro, procesarse y volver a los músculos.",
+   "fuente": "Donders, F. C. (1868). On the speed of mental processes."
+  },
+  {
+   "id": "el-numero-que-ancla",
+   "cat": "decisiones",
+   "titulo": "El número que ancla",
+   "necesitas": "Un grupo de amigos.",
+   "pasos": [
+    "A la mitad preguntales: «¿La cantidad de países de África es mayor o menor que 10? ¿Cuántos son?».",
+    "A la otra mitad: «¿Es mayor o menor que 70? ¿Cuántos son?».",
+    "Compará los promedios. (La respuesta es 54.)"
+   ],
+   "pasa": "El grupo del 70 suele dar números bastante más altos.",
+   "porque": "Un número cualquiera que escuchamos antes funciona como ancla, y ajustamos poco a partir de él.",
+   "fuente": "Tversky, A. y Kahneman, D. (1974).",
+   "ref": "la-ruleta-del-anclaje"
+  },
+  {
+   "id": "el-problema-de-linda",
+   "cat": "decisiones",
+   "titulo": "El problema de Linda",
+   "necesitas": "Papel y alguien a quien preguntarle.",
+   "pasos": [
+    "Contá: «Linda tiene 31 años, es soltera, directa y muy inteligente. Estudió filosofía y le preocupan la discriminación y la justicia social».",
+    "Preguntá qué es más probable: A) Linda es cajera de banco; B) Linda es cajera de banco y activista feminista."
+   ],
+   "pasa": "Muchas personas eligen la B, aunque es imposible que sea más probable que la A.",
+   "porque": "Juzgamos por cuánto se parece algo a un estereotipo, no por las probabilidades. Es la falacia de la conjunción.",
+   "fuente": "Tversky, A. y Kahneman, D. (1983).",
+   "ref": "el-problema-de-linda"
+  },
+  {
+   "id": "las-cuatro-tarjetas",
+   "cat": "decisiones",
+   "titulo": "Las cuatro tarjetas",
+   "necesitas": "Cuatro tarjetas: A, K, 4 y 7.",
+   "pasos": [
+    "Explicá que cada tarjeta tiene una letra de un lado y un número del otro.",
+    "La regla es: «si una tarjeta tiene una vocal, del otro lado tiene un número par».",
+    "Preguntá qué tarjetas hay que dar vuelta, como mínimo, para comprobar si la regla se cumple."
+   ],
+   "pasa": "Casi todos eligen la A y el 4. La respuesta correcta es la A y el 7.",
+   "porque": "Tendemos a buscar casos que confirmen una regla, no los que podrían refutarla. Con contenidos cotidianos, como edades y bebidas, la tarea se vuelve mucho más fácil.",
+   "fuente": "Wason, P. C. (1966).",
+   "ref": "las-tarjetas-de-wason"
+  },
+  {
+   "id": "ganar-o-perder-vidas",
+   "cat": "decisiones",
+   "titulo": "¿Salvar o perder vidas?",
+   "necesitas": "Dos grupos de personas.",
+   "pasos": [
+    "Contale a un grupo: «Una enfermedad amenaza a 600 personas. Con el plan A se salvan 200. Con el B, hay un tercio de probabilidad de salvar a todos y dos tercios de no salvar a nadie».",
+    "Al otro: «Con el plan A mueren 400. Con el B, hay un tercio de probabilidad de que no muera nadie y dos tercios de que mueran todos».",
+    "Preguntá qué plan eligen."
+   ],
+   "pasa": "En el primer grupo la mayoría elige A; en el segundo, B, aunque los planes son idénticos.",
+   "porque": "Ante ganancias evitamos el riesgo, y ante pérdidas lo buscamos. La forma de presentar la información, el marco, cambia la decisión.",
+   "fuente": "Tversky, A. y Kahneman, D. (1981).",
+   "ref": "la-enfermedad-asiatica"
+  },
+  {
+   "id": "las-palabras-terminadas-en-ando",
+   "cat": "decisiones",
+   "titulo": "¿Más palabras en «-ando» o con «n»?",
+   "necesitas": "Dos personas.",
+   "pasos": [
+    "Pedile a una que estime cuántas palabras de siete letras terminan en «-ando», como «jugando».",
+    "Pedile a la otra que estime cuántas palabras de siete letras tienen una «n» en el quinto lugar."
+   ],
+   "pasa": "Lo habitual es que la primera estimación sea más alta, aunque todas las palabras en «-ando» de siete letras tienen una «n» en el quinto lugar.",
+   "porque": "Estimamos la frecuencia por lo fácil que nos vienen ejemplos a la mente. Es la heurística de disponibilidad.",
+   "fuente": "Tversky, A. y Kahneman, D. (1973).",
+   "ref": "la-heuristica-de-disponibilidad"
+  },
+  {
+   "id": "el-bate-y-la-pelota",
+   "cat": "decisiones",
+   "titulo": "El bate y la pelota",
+   "necesitas": "Esta pregunta.",
+   "pasos": [
+    "Preguntá: «Un bate y una pelota cuestan 1,10 en total. El bate cuesta 1 más que la pelota. ¿Cuánto cuesta la pelota?».",
+    "Pedí la respuesta rápido."
+   ],
+   "pasa": "Casi todos dicen 0,10. Pero entonces el bate costaría 1,10 y el total 1,20. La respuesta correcta es 0,05.",
+   "porque": "La respuesta intuitiva aparece primero y suena bien. Para corregirla, hay que frenar y revisar, algo que no siempre hacemos. Es parte del test de reflexión cognitiva.",
+   "fuente": "Frederick, S. (2005). Cognitive reflection and decision making. *Journal of Economic Perspectives*, 19(4), 25-42.",
+   "art": "daniel-kahneman"
+  },
+  {
+   "id": "seguir-por-lo-invertido",
+   "cat": "decisiones",
+   "titulo": "Seguir por lo ya invertido",
+   "necesitas": "Un cuaderno.",
+   "pasos": [
+    "Anotá algo que seguís haciendo, pagando o sosteniendo.",
+    "Preguntate: si hoy empezara de cero, sin lo que ya invertí, ¿lo elegiría?",
+    "Compará la respuesta con lo que estás haciendo."
+   ],
+   "pasa": "Muchas veces aparece algo que sostenemos solo para no «desperdiciar» lo invertido.",
+   "porque": "Lo gastado no vuelve, pero igual pesa. Es la falacia del costo hundido.",
+   "fuente": "Arkes, H. R. y Blumer, C. (1985).",
+   "ref": "el-costo-hundido"
+  },
+  {
+   "id": "cuanto-vas-a-tardar",
+   "cat": "decisiones",
+   "titulo": "¿Cuánto vas a tardar?",
+   "necesitas": "Un cuaderno y un reloj.",
+   "pasos": [
+    "Durante una semana, antes de cada tarea anotá cuánto creés que vas a tardar.",
+    "Al terminar, anotá cuánto tardaste.",
+    "Calculá el promedio de la diferencia."
+   ],
+   "pasa": "Lo más probable es que subestimes los tiempos.",
+   "porque": "Al planificar, imaginamos el mejor escenario y olvidamos lo que nos pasó otras veces. Es la falacia de planificación.",
+   "fuente": "Buehler, R., Griffin, D. y Ross, M. (1994).",
+   "ref": "la-falacia-de-planificacion"
+  },
+  {
+   "id": "la-apuesta-de-la-moneda",
+   "cat": "decisiones",
+   "titulo": "¿Aceptarías esta apuesta?",
+   "necesitas": "Una moneda y varias personas.",
+   "pasos": [
+    "Preguntá: «Tiro una moneda. Si sale cara, ganás 120; si sale ceca, perdés 100. ¿Jugás?».",
+    "Si dicen que no, preguntá cuánto tendrían que ganar para aceptar."
+   ],
+   "pasa": "La mayoría la rechaza, aunque en promedio conviene. Muchos piden ganar el doble de lo que pueden perder.",
+   "porque": "Las pérdidas nos duelen más que lo que nos alegran ganancias del mismo tamaño. Es la aversión a la pérdida.",
+   "fuente": "Kahneman, D. y Tversky, A. (1979). Prospect theory. *Econometrica*, 47(2), 263-292.",
+   "art": "daniel-kahneman"
+  },
+  {
+   "id": "la-opcion-senuelo",
+   "cat": "decisiones",
+   "titulo": "La opción señuelo",
+   "necesitas": "Dos grupos de personas y un menú inventado.",
+   "pasos": [
+    "Al primer grupo ofrecele: café chico a 200 o grande a 400.",
+    "Al segundo: chico a 200, mediano a 380 o grande a 400.",
+    "Compará cuántos eligen el grande."
+   ],
+   "pasa": "Con el mediano en el menú, más personas eligen el grande.",
+   "porque": "El mediano casi nadie lo quiere, pero hace que el grande parezca una ganga. Elegimos comparando.",
+   "fuente": "Huber, J., Payne, J. W. y Puto, C. (1982).",
+   "ref": "el-efecto-senuelo"
+  },
+  {
+   "id": "lo-mio-vale-mas",
+   "cat": "decisiones",
+   "titulo": "Lo mío vale más",
+   "necesitas": "Varias tazas o lapiceras iguales y dos grupos de personas.",
+   "pasos": [
+    "A la mitad del grupo regalale una taza.",
+    "Preguntá a los que la tienen a cuánto la venderían, y a los que no, cuánto pagarían por ella."
+   ],
+   "pasa": "Los que la tienen suelen pedir bastante más de lo que los otros pagarían.",
+   "porque": "Valoramos más lo que ya es nuestro. Es el efecto dotación.",
+   "fuente": "Kahneman, D., Knetsch, J. L. y Thaler, R. H. (1990).",
+   "ref": "las-tazas-del-efecto-dotacion"
+  },
+  {
+   "id": "la-regla-2-4-6",
+   "cat": "decisiones",
+   "titulo": "Adiviná la regla: 2, 4, 6",
+   "necesitas": "Papel y alguien que piense que tiene que adivinar una regla.",
+   "pasos": [
+    "Decí: «Pensé una regla que cumple la serie 2, 4, 6. Proponé otras series de tres números y te digo si cumplen».",
+    "La regla secreta es: «tres números en orden creciente».",
+    "Dejá que proponga series hasta que crea saber la regla."
+   ],
+   "pasa": "La mayoría prueba series como 8, 10, 12 y anuncia «números pares que suben de a dos», sin probar series que podrían refutarlo, como 1, 5, 20.",
+   "porque": "Buscamos confirmar nuestras hipótesis en lugar de ponerlas a prueba. Es el sesgo de confirmación.",
+   "fuente": "Wason, P. C. (1960). On the failure to eliminate hypotheses. *Quarterly Journal of Experimental Psychology*, 12(3), 129-140."
+  },
+  {
+   "id": "el-horoscopo-para-todos",
+   "cat": "decisiones",
+   "titulo": "El horóscopo para todos",
+   "necesitas": "Una descripción de personalidad vaga y varias personas.",
+   "pasos": [
+    "Escribí un texto como: «A veces sos sociable y otras preferís estar solo. Tenés mucho potencial que no aprovechás. Sos autocrítico».",
+    "Dáselo a varias personas como si fuera personalizado, y pediles que puntúen de 0 a 5 cuánto las describe.",
+    "Después contales que todos recibieron el mismo."
+   ],
+   "pasa": "La mayoría puntúa alto.",
+   "porque": "Las descripciones vagas y positivas parecen hechas a medida. Es el efecto Forer, o efecto Barnum.",
+   "fuente": "Forer, B. R. (1949).",
+   "ref": "el-efecto-forer"
+  },
+  {
+   "id": "mirar-hacia-arriba",
+   "cat": "social",
+   "titulo": "Mirar hacia arriba en la calle",
+   "necesitas": "Una vereda transitada y uno o varios amigos.",
+   "pasos": [
+    "Parate en la vereda y mirá fijo hacia una ventana alta durante un minuto.",
+    "Repetilo con dos, tres o cinco amigos mirando lo mismo.",
+    "Otra persona, desde lejos, cuenta cuántos transeúntes miran hacia arriba o se detienen."
+   ],
+   "pasa": "Cuantas más personas miran hacia arriba, más transeúntes las imitan.",
+   "porque": "Usamos lo que hacen los demás como información sobre lo que pasa. Es la influencia social informativa.",
+   "fuente": "Milgram, S., Bickman, L. y Berkowitz, L. (1969). Note on the drawing power of crowds of different size. *Journal of Personality and Social Psychology*, 13(2), 79-82."
+  },
+  {
+   "id": "todos-piensan-como-yo",
+   "cat": "social",
+   "titulo": "Todos piensan como yo",
+   "necesitas": "Varias personas.",
+   "pasos": [
+    "Preguntales si estarían dispuestas a hacer algo, por ejemplo cantar en un karaoke.",
+    "Después preguntales qué porcentaje de la gente creen que diría lo mismo que ellas.",
+    "Compará las estimaciones de quienes dijeron que sí y quienes dijeron que no."
+   ],
+   "pasa": "Cada grupo cree que la mayoría coincide con él.",
+   "porque": "Tendemos a creer que nuestras opiniones y elecciones son más comunes de lo que son. Es el efecto de falso consenso.",
+   "fuente": "Ross, L., Greene, D. y House, P. (1977).",
+   "ref": "falso-consenso"
+  },
+  {
+   "id": "adivina-la-cancion",
+   "cat": "social",
+   "titulo": "Adiviná la canción",
+   "necesitas": "Dos personas y una mesa.",
+   "pasos": [
+    "Una persona elige una canción muy conocida, como el feliz cumpleaños, y la «toca» golpeando la mesa con los dedos, sin cantar.",
+    "Antes, estima qué probabilidad hay de que la otra la adivine.",
+    "La otra persona trata de adivinarla."
+   ],
+   "pasa": "Quien golpea suele creer que la adivinará la mitad de las veces. En el estudio original, se adivinó una de cada 40.",
+   "porque": "Quien golpea escucha la melodía en su cabeza y no puede imaginar lo que oye el otro: solo golpes. Es la maldición del conocimiento.",
+   "fuente": "Newton, E. L. (1990). *The Rocky Road from Actions to Intentions* (tesis doctoral). Stanford University."
+  },
+  {
+   "id": "el-espacio-personal",
+   "cat": "social",
+   "titulo": "El espacio personal",
+   "necesitas": "Una conversación con alguien de confianza que sepa del experimento, o observaciones en un lugar público.",
+   "pasos": [
+    "Mientras conversan, acercate de a poco, centímetro a centímetro.",
+    "Fijate a qué distancia la otra persona retrocede o se incomoda.",
+    "Comparen sensaciones."
+   ],
+   "pasa": "Hay un punto en que la cercanía se vuelve incómoda, y cambia según la relación y la cultura.",
+   "porque": "Edward Hall describió distancias íntima, personal, social y pública. Cada cultura las regula de forma distinta.",
+   "fuente": "Hall, E. T. (1966). *The Hidden Dimension*. Doubleday.",
+   "cuidado": "Hacelo solo con alguien que esté de acuerdo, y no invadas el espacio de desconocidos."
+  },
+  {
+   "id": "el-bostezo-contagioso",
+   "cat": "social",
+   "titulo": "El bostezo contagioso",
+   "necesitas": "Una reunión o una mesa con varias personas.",
+   "pasos": [
+    "Bostezá de forma visible, sin exagerar, varias veces durante una conversación.",
+    "Contá cuántas personas bostezan en los cinco minutos siguientes.",
+    "Compará con cinco minutos sin bostezos."
+   ],
+   "pasa": "Es probable que otros bostecen. Tal vez vos mismo bosteces leyendo esto.",
+   "porque": "El bostezo se contagia más entre personas cercanas. Se estudia su relación con la empatía, aunque los resultados son discutidos.",
+   "fuente": "Norscia, I. y Palagi, E. (2011). Yawn contagion and empathy in *Homo sapiens*. *PLoS ONE*, 6(12), e28472."
+  },
+  {
+   "id": "el-camaleon",
+   "cat": "social",
+   "titulo": "El camaleón",
+   "necesitas": "Una conversación con alguien.",
+   "pasos": [
+    "Observá durante una charla si sin querer copian gestos, posturas o palabras del otro.",
+    "En otra charla, copiá discretamente algunas posturas del otro y fijate si la conversación se siente más fluida."
+   ],
+   "pasa": "Imitar sin darnos cuenta es muy común. Algunas personas sienten más cercanía cuando son imitadas.",
+   "porque": "Chartrand y Bargh lo llamaron efecto camaleón. Algunos efectos de la imitación no se replicaron con facilidad.",
+   "fuente": "Chartrand, T. L. y Bargh, J. A. (1999). The chameleon effect. *Journal of Personality and Social Psychology*, 76(6), 893-910."
+  },
+  {
+   "id": "un-pequeno-si",
+   "cat": "social",
+   "titulo": "Un pequeño sí",
+   "necesitas": "Algo para lo que necesites ayuda real, y varias personas.",
+   "pasos": [
+    "A algunas personas, pediles primero un favor muy pequeño y, después, uno más grande.",
+    "A otras, pediles directamente el favor grande.",
+    "Compará cuántas aceptan."
+   ],
+   "pasa": "Quienes aceptaron el pequeño suelen aceptar más el grande.",
+   "porque": "Después de decir que sí, nos vemos como personas que ayudan y queremos ser coherentes. Es la técnica del pie en la puerta.",
+   "fuente": "Freedman, J. L. y Fraser, S. C. (1966).",
+   "ref": "pie-en-la-puerta",
+   "cuidado": "Usalo para pedidos honestos, nunca para manipular."
+  },
+  {
+   "id": "las-36-preguntas",
+   "cat": "social",
+   "titulo": "Las 36 preguntas",
+   "necesitas": "Las 36 preguntas de Arthur Aron (están en internet) y alguien de confianza.",
+   "pasos": [
+    "Respondan las preguntas por turnos, en orden, durante unos 45 minutos.",
+    "Al final, conversen sobre cómo se sienten."
+   ],
+   "pasa": "Suelen sentirse más cerca uno del otro.",
+   "porque": "Contar cosas cada vez más personales, de a poco y por turnos, genera cercanía.",
+   "fuente": "Aron, A. et al. (1997).",
+   "ref": "las-36-preguntas"
+  },
+  {
+   "id": "los-ojos-en-la-heladera",
+   "cat": "social",
+   "titulo": "Los ojos en la heladera",
+   "necesitas": "Un lugar donde se deje dinero por algo (por ejemplo, una alcancía para el café en el trabajo).",
+   "pasos": [
+    "Durante una semana, poné arriba de la alcancía una imagen de flores.",
+    "La semana siguiente, una imagen de un par de ojos.",
+    "Compará cuánto se recaudó por café consumido."
+   ],
+   "pasa": "En el estudio original, con los ojos se pagó casi tres veces más.",
+   "porque": "La sensación de ser observados aumenta la honestidad. El efecto de las imágenes de ojos fue menor en réplicas posteriores.",
+   "fuente": "Bateson, M., Nettle, D. y Roberts, G. (2006).",
+   "ref": "los-ojos-que-miran"
+  },
+  {
+   "id": "la-primera-impresion",
+   "cat": "social",
+   "titulo": "Una palabra cambia la impresión",
+   "necesitas": "Dos grupos de personas.",
+   "pasos": [
+    "Describile a un grupo a una persona como «inteligente, hábil, trabajadora, cálida, decidida, práctica y prudente».",
+    "Al otro, la misma lista con «fría» en lugar de «cálida».",
+    "Pedí que describan a esa persona."
+   ],
+   "pasa": "Con «fría», la imagen general es mucho más negativa, aunque solo cambió una palabra.",
+   "porque": "Algunos rasgos son centrales y organizan toda la impresión. Solomon Asch lo mostró en 1946.",
+   "fuente": "Asch, S. E. (1946).",
+   "ref": "calido-y-frio"
+  },
+  {
+   "id": "el-texto-de-un-famoso",
+   "cat": "social",
+   "titulo": "El texto de un famoso",
+   "necesitas": "Un texto breve y dos grupos de personas.",
+   "pasos": [
+    "A un grupo dale el texto atribuido a un autor famoso y respetado.",
+    "Al otro, el mismo texto atribuido a un estudiante.",
+    "Pediles que lo evalúen del 1 al 10."
+   ],
+   "pasa": "El texto del autor famoso suele recibir mejores puntajes.",
+   "porque": "El prestigio de la fuente tiñe la evaluación del contenido. Es una forma del efecto halo.",
+   "fuente": "Thorndike, E. L. (1920).",
+   "ref": "el-efecto-halo-de-thorndike"
+  },
+  {
+   "id": "la-respuesta-del-grupo",
+   "cat": "social",
+   "titulo": "La respuesta del grupo",
+   "necesitas": "Cuatro o cinco amigos que sepan del experimento, y una persona que no.",
+   "pasos": [
+    "Muestren dos líneas de largo claramente distinto y pregunten, en voz alta y por turnos, cuál es más larga.",
+    "En algunas rondas, los cómplices dan a propósito la respuesta equivocada. La persona no avisada contesta al final.",
+    "Al terminar, explicale todo."
+   ],
+   "pasa": "Es posible que la persona dude o se sume al grupo alguna vez.",
+   "porque": "La presión de un grupo unánime puede llevarnos a decir algo que sabemos que es falso.",
+   "fuente": "Asch, S. E. (1951).",
+   "ref": "conformidad-de-asch",
+   "cuidado": "Hacelo como un juego entre amigos y explicá el experimento al final. Si la persona se siente mal, paren."
+  },
+  {
+   "id": "el-cuento-que-viaja",
+   "cat": "social",
+   "titulo": "El rumor que viaja",
+   "necesitas": "Un grupo de amigos y un mensaje de chat.",
+   "pasos": [
+    "Enviale a una persona un mensaje de voz con una anécdota inventada y con detalles.",
+    "Pedile que se la cuente a otra con sus palabras, y así hasta cinco personas.",
+    "Compará el mensaje original con el último."
+   ],
+   "pasa": "La historia se acorta, se simplifica y algunos detalles se exageran.",
+   "porque": "Allport y Postman estudiaron los rumores y encontraron tres procesos: nivelación (se pierden detalles), acentuación (algunos se exageran) y asimilación (se adaptan a lo que el grupo espera).",
+   "fuente": "Allport, G. W. y Postman, L. (1947). *The Psychology of Rumor*. Holt."
+  },
+  {
+   "id": "tres-cosas-buenas",
+   "cat": "emocion",
+   "titulo": "Tres cosas buenas",
+   "necesitas": "Un cuaderno.",
+   "pasos": [
+    "Durante una semana, antes de dormir, anotá tres cosas buenas del día y por qué pasaron.",
+    "Antes y después de la semana, anotá del 1 al 10 cómo está tu ánimo."
+   ],
+   "pasa": "Muchas personas notan una pequeña mejora.",
+   "porque": "Prestar atención a lo bueno compensa nuestra tendencia a fijarnos más en lo negativo.",
+   "fuente": "Seligman, M. E. P. et al. (2005). Positive psychology progress. *American Psychologist*, 60(5), 410-421.",
+   "ref": "contar-bendiciones"
+  },
+  {
+   "id": "escribir-lo-dificil",
+   "cat": "emocion",
+   "titulo": "Escribir lo difícil",
+   "necesitas": "Un cuaderno y 20 minutos por día.",
+   "pasos": [
+    "Durante cuatro días seguidos, escribí sobre una experiencia difícil: lo que pasó y lo que sentiste.",
+    "No te preocupes por la ortografía. Nadie lo va a leer."
+   ],
+   "pasa": "Al principio puede ser angustiante, pero muchas personas se sienten mejor en las semanas siguientes.",
+   "porque": "Poner en palabras una experiencia ayuda a ordenarla y darle sentido.",
+   "fuente": "Pennebaker, J. W. y Beall, S. K. (1986).",
+   "ref": "escritura-expresiva",
+   "cuidado": "Si escribir te desborda o te angustia mucho, pará y buscá apoyo."
+  },
+  {
+   "id": "respirar-despacio",
+   "cat": "emocion",
+   "titulo": "Respirar despacio",
+   "necesitas": "Un cronómetro.",
+   "pasos": [
+    "Anotá del 1 al 10 qué tan tenso estás.",
+    "Respirá a unas 6 respiraciones por minuto: 4 segundos al inhalar y 6 al exhalar, durante 5 minutos.",
+    "Volvé a anotar."
+   ],
+   "pasa": "Muchas personas se sienten más tranquilas.",
+   "porque": "Exhalar despacio activa el sistema nervioso parasimpático, que baja la activación del cuerpo.",
+   "fuente": "Zaccaro, A. et al. (2018). How breath-control can change your life. *Frontiers in Human Neuroscience*, 12, 353."
+  },
+  {
+   "id": "ponerle-nombre",
+   "cat": "emocion",
+   "titulo": "Ponerle nombre a lo que sentís",
+   "necesitas": "Un cuaderno.",
+   "pasos": [
+    "Cuando sientas una emoción fuerte, frená y escribí: «Estoy sintiendo…», con la palabra más precisa que encuentres: enojo, frustración, decepción, envidia.",
+    "Fijate si la intensidad cambia."
+   ],
+   "pasa": "Nombrar la emoción suele bajar un poco su intensidad.",
+   "porque": "Poner en palabras lo que sentimos activa regiones que regulan la emoción. Se llama etiquetado afectivo.",
+   "fuente": "Lieberman, M. D. et al. (2007). Putting feelings into words. *Psychological Science*, 18(5), 421-428."
+  },
+  {
+   "id": "la-lapicera-en-la-boca",
+   "cat": "emocion",
+   "titulo": "La lapicera en la boca",
+   "necesitas": "Una lapicera y unas historietas.",
+   "pasos": [
+    "Leé unas historietas con una lapicera entre los dientes (te obliga a sonreír).",
+    "Leé otras con la lapicera entre los labios (te impide sonreír).",
+    "Puntuá qué tan graciosas te parecieron."
+   ],
+   "pasa": "El estudio original encontró que con la «sonrisa» las historietas parecían más graciosas. Tal vez a vos no te pase.",
+   "porque": "La idea es que la expresión de la cara influye en la emoción. Una réplica en 17 laboratorios no encontró el efecto, y otros estudios encontraron uno pequeño.",
+   "fuente": "Strack, F., Martin, L. L. y Stepper, S. (1988).",
+   "ref": "la-lapicera-en-la-boca"
+  },
+  {
+   "id": "la-carta-de-gratitud",
+   "cat": "emocion",
+   "titulo": "La carta de gratitud",
+   "necesitas": "Papel y alguien a quien nunca le agradeciste del todo.",
+   "pasos": [
+    "Escribí una carta a esa persona, contando qué hizo y cómo te cambió.",
+    "Si podés, leésela en persona.",
+    "Antes y después, anotá cómo está tu ánimo."
+   ],
+   "pasa": "Es uno de los ejercicios con efecto más fuerte en el corto plazo.",
+   "porque": "Expresar gratitud fortalece el vínculo y nos recuerda lo que recibimos de otros.",
+   "fuente": "Seligman, M. E. P. et al. (2005).",
+   "art": "robert-emmons"
+  },
+  {
+   "id": "gastar-en-otro",
+   "cat": "emocion",
+   "titulo": "Gastar en otro",
+   "necesitas": "Un poco de dinero, aunque sea poco.",
+   "pasos": [
+    "Un día, gastá ese dinero en vos.",
+    "Otro día, gastá lo mismo en alguien más, o donalo.",
+    "Al final de cada día, anotá cómo te sentís."
+   ],
+   "pasa": "Muchas personas se sienten mejor el día que gastaron en otro.",
+   "porque": "Gastar en los demás se asocia con más felicidad que gastar en uno mismo, en distintos países.",
+   "fuente": "Dunn, E. W., Aknin, L. B. y Norton, M. I. (2008).",
+   "ref": "gastar-en-otros"
+  },
+  {
+   "id": "caminar-entre-arboles",
+   "cat": "emocion",
+   "titulo": "Caminar entre árboles",
+   "necesitas": "Dos caminatas de 30 a 50 minutos.",
+   "pasos": [
+    "Hacé una caminata por una calle con tránsito y otra por un parque o un lugar con árboles.",
+    "Antes y después de cada una, anotá tu ánimo y cuánto rumiás.",
+    "Compará."
+   ],
+   "pasa": "Muchas personas rumian menos después de la caminata por la naturaleza.",
+   "porque": "Un estudio encontró menos rumiación y menos actividad en una región cerebral asociada a ella después de caminar en la naturaleza.",
+   "fuente": "Bratman, G. N. et al. (2015). Nature experience reduces rumination. *PNAS*, 112(28), 8567-8572.",
+   "art": "rachel-y-stephen-kaplan"
+  },
+  {
+   "id": "cuanto-te-va-a-alegrar",
+   "cat": "emocion",
+   "titulo": "¿Cuánto te va a alegrar?",
+   "necesitas": "Un cuaderno.",
+   "pasos": [
+    "Antes de algo que esperás (un viaje, una compra, un partido), anotá del 1 al 10 cuánto te va a alegrar y por cuántos días.",
+    "Después, anotá cuánto te alegró realmente y cuánto duró."
+   ],
+   "pasa": "Es probable que el efecto haya sido menor o más corto de lo que pensabas. Lo mismo suele pasar con lo malo.",
+   "porque": "Sobreestimamos la intensidad y la duración de nuestras emociones futuras. Es el sesgo de impacto.",
+   "fuente": "Wilson, T. D. y Gilbert, D. T. (2005).",
+   "ref": "el-sesgo-de-impacto"
+  },
+  {
+   "id": "hablarte-en-tercera-persona",
+   "cat": "emocion",
+   "titulo": "Hablarte en tercera persona",
+   "necesitas": "Un problema que te preocupe y un cuaderno.",
+   "pasos": [
+    "Escribí sobre el problema en primera persona: «Yo me siento…».",
+    "Ahora escribí sobre lo mismo usando tu nombre: «Juan se siente… ¿Qué puede hacer Juan?».",
+    "Compará cómo te sentís con cada versión."
+   ],
+   "pasa": "Muchas personas se sienten más tranquilas y piensan con más claridad en la segunda.",
+   "porque": "Hablarnos en tercera persona crea distancia y nos permite mirar el problema como si fuera de un amigo.",
+   "fuente": "Kross, E. et al. (2014). Self-talk as a regulatory mechanism. *Journal of Personality and Social Psychology*, 106(2), 304-324."
+  },
+  {
+   "id": "quince-minutos-a-solas",
+   "cat": "emocion",
+   "titulo": "Quince minutos a solas con tus pensamientos",
+   "necesitas": "Una habitación tranquila, sin celular, libros ni música.",
+   "pasos": [
+    "Sentate solo durante 15 minutos, sin hacer nada más que pensar.",
+    "Anotá después cómo te resultó, del 1 al 10."
+   ],
+   "pasa": "A muchas personas les resulta difícil o desagradable.",
+   "porque": "En un estudio, muchos participantes prefirieron darse pequeñas descargas eléctricas antes que quedarse sin hacer nada. Estar con nuestros pensamientos es una habilidad que se entrena.",
+   "fuente": "Wilson, T. D. et al. (2014). Just think. *Science*, 345(6192), 75-77.",
+   "art": "el-aburrimiento"
+  },
+  {
+   "id": "el-agua-en-el-vaso-alto",
+   "cat": "chicos",
+   "titulo": "El agua en el vaso alto",
+   "necesitas": "Dos vasos iguales, un vaso alto y angosto, agua, y un chico de entre 4 y 7 años.",
+   "pasos": [
+    "Llená los dos vasos iguales con la misma cantidad de agua y preguntale si hay lo mismo.",
+    "Delante del chico, pasá el agua de uno al vaso alto.",
+    "Preguntale si ahora hay la misma cantidad o si uno tiene más."
+   ],
+   "pasa": "Antes de los 6 o 7 años, muchos chicos dicen que el vaso alto tiene más.",
+   "porque": "Piaget propuso que los chicos pequeños se fijan en un solo aspecto, como la altura, y todavía no entienden que la cantidad se conserva.",
+   "fuente": "Piaget, J. (1952).",
+   "ref": "conservacion-de-piaget",
+   "cuidado": "Hacelo como un juego, sin corregirlo ni hacerlo sentir mal por la respuesta."
+  },
+  {
+   "id": "donde-va-a-buscar-sally",
+   "cat": "chicos",
+   "titulo": "¿Dónde va a buscar Sally?",
+   "necesitas": "Dos muñecos, una canasta, una caja, una bolita, y un chico de entre 3 y 5 años.",
+   "pasos": [
+    "Contale: «Sally guarda la bolita en la canasta y se va. Ana la pasa a la caja».",
+    "Preguntale: «Cuando Sally vuelva, ¿dónde va a buscar la bolita?»."
+   ],
+   "pasa": "Los chicos de 3 años suelen decir «en la caja». Hacia los 4 o 5, dicen «en la canasta».",
+   "porque": "Entender que otros pueden creer algo falso es parte de la teoría de la mente, que se desarrolla en esos años.",
+   "fuente": "Baron-Cohen, S., Leslie, A. M. y Frith, U. (1985).",
+   "ref": "sally-y-ana"
+  },
+  {
+   "id": "la-mancha-en-la-nariz",
+   "cat": "chicos",
+   "titulo": "La mancha en la nariz",
+   "necesitas": "Un poco de colorete o maquillaje, un espejo y un bebé de entre 15 y 24 meses.",
+   "pasos": [
+    "Mientras juegan, poné una pequeña marca en la nariz del bebé sin que lo note.",
+    "Ponelo frente al espejo y observá."
+   ],
+   "pasa": "Hacia los 18 meses, muchos bebés se tocan la nariz: reconocen que la imagen es suya.",
+   "porque": "El reconocimiento en el espejo se considera un signo temprano de conciencia de uno mismo.",
+   "fuente": "Amsterdam, B. (1972).",
+   "ref": "prueba-del-espejo",
+   "cuidado": "Usá un producto seguro para la piel del bebé."
+  },
+  {
+   "id": "esperar-por-dos-golosinas",
+   "cat": "chicos",
+   "titulo": "Esperar por dos golosinas",
+   "necesitas": "Golosinas, un chico de entre 4 y 6 años y un reloj.",
+   "pasos": [
+    "Ofrecele una golosina ahora, o dos si espera 10 minutos sin comerla.",
+    "Salí de la habitación o alejate un poco, y observá qué estrategias usa para esperar."
+   ],
+   "pasa": "Algunos comen la golosina enseguida y otros esperan cantando, tapándose los ojos o jugando.",
+   "porque": "Walter Mischel estudió la demora de la gratificación. Estudios posteriores mostraron que la confianza en el adulto y el contexto social influyen mucho.",
+   "fuente": "Mischel, W. y Ebbesen, E. B. (1970).",
+   "ref": "test-del-malvavisco",
+   "cuidado": "Cumplí siempre la promesa de las dos golosinas, y no lo uses para juzgar al chico."
+  },
+  {
+   "id": "el-juguete-escondido",
+   "cat": "chicos",
+   "titulo": "El juguete escondido",
+   "necesitas": "Un juguete, un paño y un bebé de entre 6 y 12 meses.",
+   "pasos": [
+    "Mostrale el juguete y, mientras mira, tapalo con el paño.",
+    "Observá si lo busca."
+   ],
+   "pasa": "Antes de los 8 meses, muchos bebés dejan de buscarlo, como si hubiera desaparecido. Después, levantan el paño.",
+   "porque": "Piaget lo llamó permanencia del objeto. Estudios posteriores mostraron que los bebés entienden más de lo que su búsqueda muestra.",
+   "fuente": "Piaget, J. (1937). *La construcción de lo real en el niño*.",
+   "ref": "la-violacion-de-expectativas"
+  },
+  {
+   "id": "sacar-la-lengua",
+   "cat": "chicos",
+   "titulo": "¿El bebé te imita?",
+   "necesitas": "Un bebé de pocas semanas y un momento en que esté tranquilo y despierto.",
+   "pasos": [
+    "Ponete a unos 25 centímetros de su cara.",
+    "Sacá la lengua lentamente varias veces y esperá.",
+    "Observá si hace algún gesto parecido."
+   ],
+   "pasa": "Algunos bebés parecen imitar, y otros no.",
+   "porque": "Meltzoff y Moore propusieron que los recién nacidos imitan. Un estudio grande de 2016 no encontró imitación, así que el tema sigue abierto.",
+   "fuente": "Meltzoff, A. N. y Moore, M. K. (1977).",
+   "ref": "imitacion-de-recien-nacidos"
+  },
+  {
+   "id": "la-cara-quieta",
+   "cat": "chicos",
+   "titulo": "Un instante de cara quieta",
+   "necesitas": "Un bebé de entre 3 y 9 meses y su madre, padre o cuidador.",
+   "pasos": [
+    "Mientras juegan cara a cara, el adulto se queda quieto, con la cara inexpresiva, durante unos 20 segundos como máximo.",
+    "Después vuelve a jugar con normalidad.",
+    "Otra persona observa las reacciones del bebé."
+   ],
+   "pasa": "El bebé suele intentar recuperar la interacción, sonríe, hace sonidos y, si no lo logra, se inquieta. Al volver el juego, se repara.",
+   "porque": "Los bebés esperan reciprocidad y la buscan activamente. Lo importante no es que nunca haya desencuentros, sino que se reparen.",
+   "fuente": "Tronick, E. et al. (1978).",
+   "ref": "rostro-inmovil",
+   "cuidado": "Que sean pocos segundos. Si el bebé se angustia, volvé a interactuar enseguida."
+  },
+  {
+   "id": "ayudar-sin-premio",
+   "cat": "chicos",
+   "titulo": "Ayudar sin premio",
+   "necesitas": "Un chico de entre 18 meses y 2 años, y algo para dejar caer.",
+   "pasos": [
+    "Mientras el chico está cerca, dejá caer algo «sin querer» y tratá de agarrarlo sin poder alcanzarlo.",
+    "No le pidas ayuda. Solo esperá y observá."
+   ],
+   "pasa": "Muchos chicos pequeños se acercan y lo alcanzan sin que nadie se lo pida.",
+   "porque": "Warneken y Tomasello mostraron que la tendencia a ayudar aparece muy temprano, antes de que se enseñe.",
+   "fuente": "Warneken, F. y Tomasello, M. (2006).",
+   "ref": "ninos-que-ayudan"
+  },
+  {
+   "id": "tu-curva-de-energia",
+   "cat": "habitos",
+   "titulo": "Tu curva de energía",
+   "necesitas": "Un cuaderno o una nota en el celular, durante una semana.",
+   "pasos": [
+    "Cada dos horas, anotá del 1 al 10 tu energía y tu concentración.",
+    "Al final de la semana, graficá el promedio por hora."
+   ],
+   "pasa": "Vas a ver momentos de más energía y bajones, que se repiten.",
+   "porque": "El ritmo circadiano regula la energía a lo largo del día. Algunas personas tienen su pico temprano y otras tarde: es el cronotipo.",
+   "fuente": "Roenneberg, T. (2012). *Internal Time*. Harvard University Press.",
+   "art": "psicologia-del-sueno"
+  },
+  {
+   "id": "tu-diario-de-sueno",
+   "cat": "habitos",
+   "titulo": "Tu diario de sueño",
+   "necesitas": "Un cuaderno, durante dos semanas.",
+   "pasos": [
+    "Cada mañana anotá a qué hora te acostaste, cuánto tardaste en dormirte, cuántas veces te despertaste y cómo te sentiste al levantarte.",
+    "Anotá también café, alcohol, ejercicio y pantallas del día anterior.",
+    "Al final, buscá patrones."
+   ],
+   "pasa": "Suelen aparecer relaciones, por ejemplo entre el café de la tarde y dormir peor.",
+   "porque": "Es la herramienta básica de la terapia cognitivo-conductual del insomnio.",
+   "fuente": "Carney, C. E. et al. (2012). The consensus sleep diary. *Sleep*, 35(2), 287-302.",
+   "art": "psicologia-del-sueno"
+  },
+  {
+   "id": "si-pasa-esto-hago-aquello",
+   "cat": "habitos",
+   "titulo": "Si pasa esto, hago aquello",
+   "necesitas": "Un hábito que quieras empezar y un cuaderno.",
+   "pasos": [
+    "Escribí un plan concreto: «Si son las 8 y termino de desayunar, salgo a caminar 10 minutos».",
+    "Durante dos semanas, anotá si lo cumpliste.",
+    "Compará con otra meta que tengas sin plan."
+   ],
+   "pasa": "Con el plan «si…, entonces…» es más probable que lo hagas.",
+   "porque": "Las intenciones de implementación conectan una situación con una acción, y la situación dispara la conducta casi en automático.",
+   "fuente": "Gollwitzer, P. M. (1999). Implementation intentions. *American Psychologist*, 54(7), 493-503.",
+   "art": "las-intenciones-de-implementacion"
+  },
+  {
+   "id": "tu-tiempo-de-pantalla",
+   "cat": "habitos",
+   "titulo": "¿Cuánto usás el celular?",
+   "necesitas": "El registro de uso del celular.",
+   "pasos": [
+    "Sin mirar, anotá cuántas horas creés que usás el celular por día y cuántas veces lo desbloqueás.",
+    "Después mirá el registro real de la semana."
+   ],
+   "pasa": "Muchas personas subestiman bastante su uso.",
+   "porque": "Las estimaciones de uso de pantallas suelen tener poca relación con el uso real, lo que complica muchas investigaciones sobre su efecto.",
+   "fuente": "Parry, D. A. et al. (2021). A systematic review and meta-analysis of discrepancies between logged and self-reported digital media use. *Nature Human Behaviour*, 5(11), 1535-1547."
+  },
+  {
+   "id": "que-estas-pensando-ahora",
+   "cat": "habitos",
+   "titulo": "¿Qué estás pensando ahora?",
+   "necesitas": "El celular con alarmas al azar (hay aplicaciones) y un cuaderno.",
+   "pasos": [
+    "Programá cinco alarmas al azar durante el día.",
+    "Cada vez que suene, anotá qué estabas pensando o sintiendo justo antes: en palabras, imágenes, sensaciones o nada claro.",
+    "Hacelo durante tres días."
+   ],
+   "pasa": "Muchas personas descubren que piensan de forma distinta a como creían: con menos palabras, más imágenes o más divagación.",
+   "porque": "Russell Hurlburt desarrolló este método de muestreo de experiencias para describir la vida interior con más precisión que preguntando en general.",
+   "fuente": "Hurlburt, R. T. y Heavey, C. L. (2006). *Exploring Inner Experience*. John Benjamins.",
+   "art": "el-habla-interna"
+  },
+  {
+   "id": "flechas-que-mienten",
+   "cat": "atencion",
+   "titulo": "Arriba y abajo",
+   "necesitas": "Una hoja grande.",
+   "pasos": [
+    "Escribí varias veces las palabras «ARRIBA» y «ABAJO» repartidas por la hoja: algunas en el lugar que dicen (ARRIBA en la parte de arriba) y otras en el lugar contrario.",
+    "Pedile a alguien que diga, lo más rápido posible, si cada palabra está en la mitad de arriba o de abajo de la hoja, sin leerla en voz alta."
+   ],
+   "pasa": "Tarda más y se equivoca más cuando la palabra dice lo contrario del lugar donde está.",
+   "porque": "Como en el efecto Stroop, leer es automático y la palabra interfiere con la respuesta. Muestra el conflicto entre un proceso automático y uno controlado.",
+   "fuente": "MacLeod, C. M. (1991). Half a century of research on the Stroop effect. *Psychological Bulletin*, 109(2), 163-203.",
+   "ref": "efecto-stroop"
+  }
+ ]
+}
