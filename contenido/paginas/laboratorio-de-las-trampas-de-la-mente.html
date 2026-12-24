@@ -1,0 +1,161 @@
+<!--{
+  "ruta": "/laboratorio-de-las-trampas-de-la-mente/",
+  "titulo": "Laboratorio de las trampas de la mente: sesgos clásicos",
+  "descripcion": "Ejercicios con experimentos famosos de la psicología: el problema de Linda, el anclaje, las tarjetas de Wason y el gorila invisible.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Trampas de la mente",
+      "/laboratorio-de-las-trampas-de-la-mente/"
+    ]
+  ],
+  "antetitulo": "Experimentos famosos de la psicología",
+  "h1": "Laboratorio de <em>las trampas de la mente</em>",
+  "bajada": "Nuestro juicio toma atajos. Estos ejercicios toman a Tversky y Kahneman, Wason y Simons y Chabris.",
+  "respuesta": "El laboratorio de las trampas de la mente propone ejercicios inspirados en experimentos clásicos sobre sesgos y atención: el problema de Linda, el anclaje, las tarjetas de Wason y el gorila invisible. Probás el problema, ves la respuesta y pensás dónde te pasa en la vida diaria.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de las trampas de la mente",
+  "articulos": [
+    "la-crisis-de-replicacion-en-psicologia",
+    "amos-tversky",
+    "daniel-kahneman",
+    "simons-y-chabris-el-gorila-invisible"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios toman experimentos famosos para que te preguntes qué harías vos y cómo funciona tu mente. No miden tu personalidad ni tu inteligencia: sirven para pensar.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Los atajos mentales nos ayudan a decidir rápido, pero a veces nos llevan a errores sistemáticos. Acá vas a resolver versiones de problemas clásicos antes de ver qué respondió la mayoría.</p>
+        <p>Para ver todos los experimentos, entrá a <a href="/experimentos-de-psicologia/">experimentos famosos de la psicología</a>. Para entender por qué algunos no se replicaron, leé <a href="/recursos/la-crisis-de-replicacion-en-psicologia/">la crisis de replicación en psicología</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con honestidad.</strong> Nadie más lo lee.</li>
+        <li><strong>Sin juicio.</strong> La mayoría de las personas haría lo mismo que vos.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#linda">El problema de Linda</a>
+      <a href="#ancla">El ancla</a>
+      <a href="#wason">Las tarjetas de Wason</a>
+      <a href="#gorila">El gorila invisible</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="linda" aria-labelledby="t-linda">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-linda">El problema de Linda</h2>
+      <p class="lab-estacion__bajada">Linda tiene 31 años, estudió filosofía y le preocupa la justicia social. ¿Qué es más probable?</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Tu respuesta">
+          <label class="opcion"><input type="radio" name="ex-linda" value="cajera" checked><span>Que sea cajera de banco</span></label>
+          <label class="opcion"><input type="radio" name="ex-linda" value="feminista"><span>Que sea cajera y feminista</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="cajera"><p>Es la respuesta correcta: una sola condición siempre es igual o más probable que dos juntas.</p></div>
+        <div class="lab-panel" data-lab-panel="feminista"><p>Es la respuesta más común, pero es un error: la falacia de la conjunción.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="linda" data-lab-form-titulo="El problema de Linda" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="li-donde">Una historia muy detallada que me creí porque «encajaba»</label><textarea class="lab-texto" id="li-donde" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/experimentos-de-psicologia/el-problema-de-linda/">el problema de Linda</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="ancla" aria-labelledby="t-ancla">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-ancla">El ancla</h2>
+      <p class="lab-estacion__bajada">Tversky y Kahneman mostraron que un número al azar cambia nuestras estimaciones.</p>
+      <form class="lab-tarjeta" data-lab-form="ancla" data-lab-form-titulo="El ancla" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="an-precio">Un precio «antes» o una primera oferta que me influyó</label><textarea class="lab-texto" id="an-precio" rows="1"></textarea></div>
+          <div><label for="an-propia">Cómo podría poner yo el primer número en una negociación</label><textarea class="lab-texto" id="an-propia" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/experimentos-de-psicologia/la-ruleta-del-anclaje/">la ruleta del anclaje</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="wason" aria-labelledby="t-wason">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-wason">Las tarjetas de Wason</h2>
+      <p class="lab-estacion__bajada">Hay cuatro tarjetas: E, K, 4 y 7. Regla: «si hay una vocal de un lado, hay un número par del otro». ¿Cuáles das vuelta para comprobarla?</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Tu respuesta">
+          <label class="opcion"><input type="radio" name="ex-wason" value="e4" checked><span>La E y el 4</span></label>
+          <label class="opcion"><input type="radio" name="ex-wason" value="e7"><span>La E y el 7</span></label>
+          <label class="opcion"><input type="radio" name="ex-wason" value="e"><span>Solo la E</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="e4"><p>La más común, pero el 4 no puede refutar la regla.</p></div>
+        <div class="lab-panel" data-lab-panel="e7"><p>Correcta: el 7 podría tener una vocal atrás y refutar la regla.</p></div>
+        <div class="lab-panel" data-lab-panel="e"><p>Falta el 7.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="wason" data-lab-form-titulo="Las tarjetas de Wason" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="wa-creo">Una creencia mía que nunca intenté poner a prueba</label><textarea class="lab-texto" id="wa-creo" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/experimentos-de-psicologia/las-tarjetas-de-wason/">las tarjetas de Wason</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="gorila" aria-labelledby="t-gorila">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-gorila">El gorila invisible</h2>
+      <p class="lab-estacion__bajada">La mitad de las personas no vio a un gorila que cruzaba una escena mientras contaban pases.</p>
+      <form class="lab-tarjeta" data-lab-form="gorila" data-lab-form-titulo="El gorila invisible" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="go-perdi">Algo evidente que no vi por estar concentrado en otra cosa</label><textarea class="lab-texto" id="go-perdi" rows="1"></textarea></div>
+          <div><label for="go-pantalla">Una situación en la que la pantalla me hace no ver lo que pasa alrededor</label><textarea class="lab-texto" id="go-pantalla" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/experimentos-de-psicologia/el-gorila-invisible/">el gorila invisible</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="trampas-mente-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Algunos experimentos tocan temas como la obediencia, el miedo o la exclusión. Si alguna situación te remueve algo difícil, podés dejar el ejercicio y hablarlo con alguien de confianza. Si estás en riesgo, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre experimentos famosos de la psicología: el <a href="/laboratorio-de-que-harias-vos/">laboratorio de qué harías vos</a>, el <a href="/laboratorio-de-los-experimentos-cotidianos/">laboratorio de los experimentos cotidianos</a>. También está el <a href="/laboratorio-de-la-atencion-selectiva/">laboratorio de la atención selectiva</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Tversky, A. y Kahneman, D. (1974). Judgment under uncertainty: heuristics and biases.</li>
+        <li>Kahneman, D. (2011). <em>Thinking, Fast and Slow</em>.</li>
+        <li>Simons, D. J. y Chabris, C. F. (1999). Gorillas in our midst.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

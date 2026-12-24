@@ -837,6 +837,27 @@
   { t: "Estos ejercicios sirven para acercarse a la propia psique, no para diagnosticarla.", r: "b", e: "Y si una imagen te angustia, el laboratorio sugiere dejarla y volver a la respiración. Este trabajo, en la terapia junguiana, se acompaña con tiempo." },
   ]);
 
+  LAB.quiz("que-harias-vos-mitos", [
+  {"t": "En el experimento de Asch, la mayoría de las respuestas siguieron al grupo.", "r": "a", "e": "Alrededor de un tercio; la mayoría fueron independientes."},
+  {"t": "Cuando un solo participante disentía del grupo, la conformidad caía mucho.", "r": "b", "e": "Un aliado alcanza para animarse."},
+  {"t": "En la versión más conocida de Milgram, el 65 % llegó a la descarga máxima.", "r": "b", "e": "26 de 40 participantes."},
+  {"t": "El experimento de la prisión de Stanford es una prueba científica sólida.", "r": "a", "e": "Los guardias recibieron indicaciones y hoy se lo considera una demostración."},
+  {"t": "Cuantos más testigos hay, más fácil es que alguien ayude.", "r": "a", "e": "Es al revés: la responsabilidad se diluye, aunque en la calle alguien suele intervenir."}
+  ]);
+  LAB.quiz("trampas-mente-mitos", [
+  {"t": "Es más probable que Linda sea cajera y feminista que solo cajera.", "r": "a", "e": "Dos condiciones juntas nunca son más probables que una sola."},
+  {"t": "Un número al azar puede cambiar nuestras estimaciones.", "r": "b", "e": "Es el efecto de anclaje."},
+  {"t": "En las tarjetas de Wason, la respuesta correcta es la E y el 7.", "r": "b", "e": "El 7 es el que puede refutar la regla."},
+  {"t": "En el video del gorila, casi todos lo ven.", "r": "a", "e": "Alrededor de la mitad no lo vio."},
+  {"t": "Tener muchas opciones siempre paraliza a las personas.", "r": "a", "e": "Un metaanálisis encontró que, en promedio, el efecto es casi nulo."}
+  ]);
+  LAB.quiz("experimentos-cotidianos-mitos", [
+  {"t": "Repartir el estudio en varias sesiones rinde más que concentrarlo.", "r": "b", "e": "Es el efecto de la práctica espaciada."},
+  {"t": "Premiar algo que a alguien ya le gusta siempre aumenta su interés.", "r": "a", "e": "Los premios esperados pueden apagar la motivación intrínseca."},
+  {"t": "Anotar lo que agradecemos tiene efectos enormes en todas las personas.", "r": "a", "e": "Los efectos promedio son pequeños, aunque a muchos les sirve."},
+  {"t": "Compartir de a poco cosas personales, por turnos, genera cercanía.", "r": "b", "e": "Lo mostró Arthur Aron con las 36 preguntas."},
+  {"t": "Sostener una lapicera con los dientes te hace sentir mucho más feliz.", "r": "a", "e": "Una réplica en 17 laboratorios no encontró el efecto."}
+  ]);
   LAB.quiz("funcion-consumo-mitos", [
   {"t": "Según Khantzian, las personas tienden a elegir sustancias que alivian sufrimientos específicos.", "r": "b", "e": "La automedicación."},
   {"t": "La adicción es solo falta de voluntad.", "r": "a", "e": "Cambia circuitos del cerebro."},

@@ -1,0 +1,156 @@
+<!--{
+  "ruta": "/laboratorio-de-los-experimentos-cotidianos/",
+  "titulo": "Laboratorio de los experimentos cotidianos",
+  "descripcion": "Experimentos famosos de la psicología para probar en tu vida: la curva del olvido, el premio que quita las ganas, la gratitud y las 36 preguntas.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Experimentos cotidianos",
+      "/laboratorio-de-los-experimentos-cotidianos/"
+    ]
+  ],
+  "antetitulo": "Experimentos famosos de la psicología",
+  "h1": "Laboratorio de <em>los experimentos cotidianos</em>",
+  "bajada": "Algunos experimentos se pueden probar en casa. Estos ejercicios toman a Ebbinghaus, Lepper, Emmons y McCullough, y Arthur Aron.",
+  "respuesta": "El laboratorio de los experimentos cotidianos propone probar en tu vida algunos hallazgos clásicos: repartir el estudio según la curva del olvido, cuidar el placer de lo que te gusta frente a los premios, anotar lo que agradecés y conversar con las 36 preguntas de Arthur Aron.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de los experimentos cotidianos",
+  "articulos": [
+    "la-crisis-de-replicacion-en-psicologia",
+    "robert-bjork-y-las-dificultades-deseables",
+    "deci-y-ryan-teoria-de-la-autodeterminacion",
+    "robert-emmons",
+    "el-metodo-gottman"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios toman experimentos famosos para que te preguntes qué harías vos y cómo funciona tu mente. No miden tu personalidad ni tu inteligencia: sirven para pensar.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>No hace falta un laboratorio para aprender de la psicología experimental. Acá vas a armar pequeños experimentos con vos mismo durante una semana y anotar qué pasó.</p>
+        <p>Para ver todos los experimentos, entrá a <a href="/experimentos-de-psicologia/">experimentos famosos de la psicología</a>. Para entender por qué algunos no se replicaron, leé <a href="/recursos/la-crisis-de-replicacion-en-psicologia/">la crisis de replicación en psicología</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con honestidad.</strong> Nadie más lo lee.</li>
+        <li><strong>Sin juicio.</strong> La mayoría de las personas haría lo mismo que vos.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#olvido">La curva del olvido</a>
+      <a href="#premio">El premio que quita las ganas</a>
+      <a href="#gratitud">Contar bendiciones</a>
+      <a href="#preguntas">Las 36 preguntas</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="olvido" aria-labelledby="t-olvido">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-olvido">La curva del olvido</h2>
+      <p class="lab-estacion__bajada">Ebbinghaus mostró que olvidamos rápido al principio y que repartir el estudio rinde más.</p>
+      <form class="lab-tarjeta" data-lab-form="olvido" data-lab-form-titulo="La curva del olvido" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ol-tema">Algo que quiero aprender o recordar</label><textarea class="lab-texto" id="ol-tema" rows="1"></textarea></div>
+          <div><label for="ol-plan">Cuándo lo repaso: hoy, mañana, en tres días y en una semana</label><textarea class="lab-texto" id="ol-plan" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/experimentos-de-psicologia/curva-del-olvido/">la curva del olvido</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="premio" aria-labelledby="t-premio">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-premio">El premio que quita las ganas</h2>
+      <p class="lab-estacion__bajada">Lepper y Deci mostraron que los premios esperados pueden apagar el gusto por algo que ya nos gustaba.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Algo que antes hacía por gusto y ahora hago por obligación o premio">
+          <label class="opcion"><input type="radio" name="ex-premio" value="trabajo" checked><span>Algo del trabajo</span></label>
+          <label class="opcion"><input type="radio" name="ex-premio" value="hobby"><span>Un hobby</span></label>
+          <label class="opcion"><input type="radio" name="ex-premio" value="redes"><span>Algo que comparto en redes</span></label>
+          <label class="opcion"><input type="radio" name="ex-premio" value="nada"><span>Nada por ahora</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="trabajo"><p>Que antes me entusiasmaba.</p></div>
+        <div class="lab-panel" data-lab-panel="hobby"><p>Que se volvió obligación.</p></div>
+        <div class="lab-panel" data-lab-panel="redes"><p>Y ahora depende de los likes.</p></div>
+        <div class="lab-panel" data-lab-panel="nada"><p>Igual vale cuidarlo.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="premio" data-lab-form-titulo="El premio que quita las ganas" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="pr-recuperar">Cómo podría volver a hacerlo solo por gusto</label><textarea class="lab-texto" id="pr-recuperar" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/experimentos-de-psicologia/marcadores-de-lepper/">los marcadores de Lepper</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="gratitud" aria-labelledby="t-gratitud">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-gratitud">Contar bendiciones</h2>
+      <p class="lab-estacion__bajada">Emmons y McCullough pidieron anotar cada semana cosas por las que uno se siente agradecido.</p>
+      <form class="lab-tarjeta" data-lab-form="gratitud" data-lab-form-titulo="Contar bendiciones" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="gr-tres">Tres cosas que agradezco de esta semana</label><textarea class="lab-texto" id="gr-tres" rows="3"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/experimentos-de-psicologia/contar-bendiciones/">contar bendiciones</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="preguntas" aria-labelledby="t-preguntas">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-preguntas">Las 36 preguntas</h2>
+      <p class="lab-estacion__bajada">Arthur Aron mostró que compartir de a poco cosas personales, por turnos, genera cercanía.</p>
+      <form class="lab-tarjeta" data-lab-form="preguntas" data-lab-form-titulo="Las 36 preguntas" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="pq-quien">Con quién me gustaría probar algunas preguntas</label><textarea class="lab-texto" id="pq-quien" rows="1"></textarea></div>
+          <div><label for="pq-pregunta">Una pregunta que nunca le hice a alguien cercano</label><textarea class="lab-texto" id="pq-pregunta" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/experimentos-de-psicologia/las-36-preguntas/">las 36 preguntas</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="experimentos-cotidianos-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Algunos experimentos tocan temas como la obediencia, el miedo o la exclusión. Si alguna situación te remueve algo difícil, podés dejar el ejercicio y hablarlo con alguien de confianza. Si estás en riesgo, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre experimentos famosos de la psicología: el <a href="/laboratorio-de-que-harias-vos/">laboratorio de qué harías vos</a>, el <a href="/laboratorio-de-las-trampas-de-la-mente/">laboratorio de las trampas de la mente</a>. También está el <a href="/laboratorio-de-la-atencion-selectiva/">laboratorio de la atención selectiva</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Ebbinghaus, H. (1885). <em>Über das Gedächtnis</em>.</li>
+        <li>Lepper, M. R., Greene, D. y Nisbett, R. E. (1973). Undermining children's intrinsic interest with extrinsic reward.</li>
+        <li>Aron, A. et al. (1997). The experimental generation of interpersonal closeness.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}
