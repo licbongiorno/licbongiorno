@@ -1,0 +1,154 @@
+<!--{
+  "ruta": "/laboratorio-de-la-vida-contemporanea/",
+  "titulo": "Laboratorio de la vida contemporánea",
+  "descripcion": "Ejercicios de filosofía y psicología: lo que te enseñaron como normal, los vínculos líquidos, discutir para entender y lo que dicen tus emociones.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Vida contemporánea",
+      "/laboratorio-de-la-vida-contemporanea/"
+    ]
+  ],
+  "antetitulo": "Filosofía contemporánea",
+  "h1": "Laboratorio de la <em>vida contemporánea</em>",
+  "bajada": "Poder, vínculos frágiles, diálogo y emociones. Estos ejercicios toman a Michel Foucault, Zygmunt Bauman, Jürgen Habermas y Martha Nussbaum.",
+  "respuesta": "El laboratorio de la vida contemporánea propone ejercicios inspirados en Michel Foucault, Zygmunt Bauman, Jürgen Habermas y Martha Nussbaum: revisar lo que te enseñaron como normal, mirar la fragilidad de tus vínculos, practicar una discusión para entender y leer lo que dicen tus emociones.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de la vida contemporánea",
+  "articulos": [
+    "filosofos-contemporaneos-y-la-psicologia",
+    "michel-foucault-la-locura-y-el-poder",
+    "zygmunt-bauman-y-la-modernidad-liquida",
+    "jurgen-habermas-y-el-dialogo",
+    "martha-nussbaum-y-las-emociones"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios no piden saber filosofía. Te invitan a pensar preguntas grandes con tu propia experiencia.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Foucault mostró que lo normal tiene historia. Bauman describió vínculos líquidos. Habermas propuso el diálogo para entenderse. Nussbaum, que las emociones piensan.</p>
+        <p>Para el marco general, leé <a href="/recursos/filosofos-contemporaneos-y-la-psicologia/">los filósofos contemporáneos y la psicología</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin respuestas correctas.</strong> Se trata de pensar.</li>
+        <li><strong>A tu ritmo.</strong> Podés volver cuando quieras.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#normal">Lo que te enseñaron como normal</a>
+      <a href="#liquido">Tus vínculos</a>
+      <a href="#dialogo">Discutir para entender</a>
+      <a href="#emocion">Lo que dice tu emoción</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="normal" aria-labelledby="t-normal">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-normal">Lo que te enseñaron como normal</h2>
+      <p class="lab-estacion__bajada">Foucault mostró que la idea de normalidad cambia con la historia.</p>
+      <form class="lab-tarjeta" data-lab-form="normal" data-lab-form-titulo="Lo que te enseñaron como normal" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="nor-que">Algo que me enseñaron como «normal» y hoy pongo en duda</label><textarea class="lab-texto" id="nor-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/michel-foucault-la-locura-y-el-poder/">Michel Foucault</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="liquido" aria-labelledby="t-liquido">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-liquido">Tus vínculos</h2>
+      <p class="lab-estacion__bajada">Bauman habló de vínculos que se conectan y desconectan con facilidad.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Mis vínculos hoy son, en general">
+          <label class="opcion"><input type="radio" name="fi-vin" value="solidos" checked><span>Sólidos</span></label>
+          <label class="opcion"><input type="radio" name="fi-vin" value="liquidos"><span>Líquidos</span></label>
+          <label class="opcion"><input type="radio" name="fi-vin" value="mezcla"><span>Una mezcla</span></label>
+          <label class="opcion"><input type="radio" name="fi-vin" value="pocos"><span>Pocos</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="solidos"><p>Duraderos y comprometidos.</p></div>
+        <div class="lab-panel" data-lab-panel="liquidos"><p>Cambiantes, con poco compromiso.</p></div>
+        <div class="lab-panel" data-lab-panel="mezcla"><p>Según la persona.</p></div>
+        <div class="lab-panel" data-lab-panel="pocos"><p>Me cuesta sostenerlos.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="liquido" data-lab-form-titulo="Tus vínculos" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="li-cuidar">Un vínculo que quiero cuidar más</label><textarea class="lab-texto" id="li-cuidar" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/zygmunt-bauman-y-la-modernidad-liquida/">Zygmunt Bauman</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="dialogo" aria-labelledby="t-dialogo">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-dialogo">Discutir para entender</h2>
+      <p class="lab-estacion__bajada">Habermas distinguió buscar el entendimiento de buscar ganar.</p>
+      <form class="lab-tarjeta" data-lab-form="dialogo" data-lab-form-titulo="Discutir para entender" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="di-cual">Una discusión reciente y qué habría cambiado si buscaba entender en lugar de ganar</label><textarea class="lab-texto" id="di-cual" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/jurgen-habermas-y-el-dialogo/">Jürgen Habermas</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="emocion" aria-labelledby="t-emocion">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-emocion">Lo que dice tu emoción</h2>
+      <p class="lab-estacion__bajada">Nussbaum sostuvo que las emociones muestran lo que valoramos.</p>
+      <form class="lab-tarjeta" data-lab-form="emocion" data-lab-form-titulo="Lo que dice tu emoción" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="em-cual">Una emoción fuerte reciente y qué me dice sobre lo que me importa</label><textarea class="lab-texto" id="em-cual" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/martha-nussbaum-y-las-emociones/">Martha Nussbaum</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="vida-contemporanea-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Algunas preguntas, como la identidad o el reconocimiento, pueden tocar temas sensibles. Si algo te angustia, tomate tu tiempo o buscá con quién conversarlo.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre filosofía contemporánea y psicología: el <a href="/laboratorio-de-la-mente-y-la-conciencia/">laboratorio de la mente y la conciencia</a>, el <a href="/laboratorio-del-reconocimiento-y-la-identidad/">laboratorio del reconocimiento y la identidad</a>. También está el <a href="/laboratorio-de-fenomenologia-y-daseinsanalisis/">laboratorio de fenomenología y daseinsanálisis</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Foucault, M. (1961). <em>Historia de la locura en la época clásica</em>.</li>
+        <li>Bauman, Z. (2000). <em>Modernidad líquida</em>.</li>
+        <li>Nussbaum, M. C. (2001). <em>Paisajes del pensamiento</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

@@ -55,6 +55,8 @@ Ejemplo ilustrativo: notás que opinás con firmeza algo que, mirado de cerca, r
 
 Las fechas, las obras y la historia del Instituto están bien documentadas. *La personalidad autoritaria* es un estudio empírico, con las limitaciones señaladas, y sus ideas generaron una línea de investigación que continúa con otros métodos. El resto de la producción de la Escuela es filosofía y teoría social: se discute, no se verifica como una hipótesis de laboratorio. Una crítica habitual es su pesimismo y cierto elitismo: suponen que la mayoría está engañada, algo difícil de sostener sin caer en el desprecio. Otra, que usan a Freud sin someterlo a la discusión empírica que él mismo reclama. Tampoco son un método de tratamiento.
 
+Sobre sus herederos, leé [Jürgen Habermas](/recursos/jurgen-habermas-y-el-dialogo/) y [Axel Honneth](/recursos/axel-honneth-y-el-reconocimiento/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la teoría crítica?

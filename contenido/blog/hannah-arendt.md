@@ -61,6 +61,8 @@ Para quienes trabajan con historias atravesadas por la violencia masiva, el art�
 
 Sobre la psicología del autoritarismo y las masas, leé [los autores de la psicología política](/recursos/autores-de-la-psicologia-politica/).
 
+Para otros pensadores contemporáneos, leé [los filósofos contemporáneos y la psicología](/recursos/filosofos-contemporaneos-y-la-psicologia/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la banalidad del mal?

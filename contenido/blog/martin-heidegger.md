@@ -71,6 +71,8 @@ Sobre el estudio psicológico de la muerte, leé [las corrientes de la psicotana
 
 Sobre un filósofo japonés que dialogó con su obra, leé [Tetsuro Watsuji](/recursos/tetsuro-watsuji/).
 
+Sobre su alumno, leé [Gadamer y la hermenéutica](/recursos/gadamer-y-la-hermeneutica/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es el Dasein?

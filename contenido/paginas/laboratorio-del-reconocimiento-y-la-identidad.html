@@ -1,0 +1,155 @@
+<!--{
+  "ruta": "/laboratorio-del-reconocimiento-y-la-identidad/",
+  "titulo": "Laboratorio del reconocimiento y la identidad",
+  "descripcion": "Ejercicios de filosofía y psicología: tu historia, las tres formas de reconocimiento, las normas que repetís y los lugares de tu imaginación.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Reconocimiento e identidad",
+      "/laboratorio-del-reconocimiento-y-la-identidad/"
+    ]
+  ],
+  "antetitulo": "Filosofía contemporánea",
+  "h1": "Laboratorio del <em>reconocimiento y la identidad</em>",
+  "bajada": "¿Quién sos y quién te reconoce? Estos ejercicios toman a Paul Ricoeur, Charles Taylor, Axel Honneth, Judith Butler, Gadamer y Bachelard.",
+  "respuesta": "El laboratorio del reconocimiento y la identidad propone ejercicios inspirados en Paul Ricoeur, Charles Taylor, Axel Honneth, Judith Butler y Gaston Bachelard: contar tu vida como una historia, revisar dónde te sentís reconocido, observar las normas que repetís y explorar los lugares de tu imaginación.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio del reconocimiento y la identidad",
+  "articulos": [
+    "filosofos-contemporaneos-y-la-psicologia",
+    "paul-ricoeur-y-la-identidad-narrativa",
+    "charles-taylor-y-las-fuentes-del-yo",
+    "axel-honneth-y-el-reconocimiento",
+    "judith-butler-y-el-genero",
+    "gaston-bachelard-y-la-imaginacion"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios no piden saber filosofía. Te invitan a pensar preguntas grandes con tu propia experiencia.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Ricoeur propuso que nos entendemos contando nuestra vida. Taylor y Honneth mostraron que necesitamos ser reconocidos. Butler pensó las normas que repetimos. Bachelard, la casa como imagen del alma.</p>
+        <p>Para el marco general, leé <a href="/recursos/filosofos-contemporaneos-y-la-psicologia/">los filósofos contemporáneos y la psicología</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin respuestas correctas.</strong> Se trata de pensar.</li>
+        <li><strong>A tu ritmo.</strong> Podés volver cuando quieras.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#relato">Tu historia</a>
+      <a href="#reconocer">Las tres formas de reconocimiento</a>
+      <a href="#normas">Las normas que repetís</a>
+      <a href="#casa">La casa de tu infancia</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="relato" aria-labelledby="t-relato">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-relato">Tu historia</h2>
+      <p class="lab-estacion__bajada">Ricoeur propuso la identidad narrativa.</p>
+      <form class="lab-tarjeta" data-lab-form="relato" data-lab-form-titulo="Tu historia" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="re-cap">Si mi vida fuera un libro, los títulos de sus capítulos</label><textarea class="lab-texto" id="re-cap" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/paul-ricoeur-y-la-identidad-narrativa/">Paul Ricoeur</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="reconocer" aria-labelledby="t-reconocer">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-reconocer">Las tres formas de reconocimiento</h2>
+      <p class="lab-estacion__bajada">Honneth distinguió el amor, el respeto y la valoración.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Lo que más me falta hoy">
+          <label class="opcion"><input type="radio" name="fi-rec" value="amor" checked><span>Amor</span></label>
+          <label class="opcion"><input type="radio" name="fi-rec" value="respeto"><span>Respeto</span></label>
+          <label class="opcion"><input type="radio" name="fi-rec" value="valoracion"><span>Valoración</span></label>
+          <label class="opcion"><input type="radio" name="fi-rec" value="ninguno"><span>Nada en especial</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="amor"><p>Sentirme querido.</p></div>
+        <div class="lab-panel" data-lab-panel="respeto"><p>Ser tratado como igual.</p></div>
+        <div class="lab-panel" data-lab-panel="valoracion"><p>Que se vea lo que aporto.</p></div>
+        <div class="lab-panel" data-lab-panel="ninguno"><p>Me siento reconocido.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="reconocer" data-lab-form-titulo="Las tres formas de reconocimiento" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="rc-donde">Dónde sí me siento reconocido</label><textarea class="lab-texto" id="rc-donde" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/axel-honneth-y-el-reconocimiento/">Axel Honneth</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="normas" aria-labelledby="t-normas">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-normas">Las normas que repetís</h2>
+      <p class="lab-estacion__bajada">Butler sostuvo que repetimos normas sin darnos cuenta.</p>
+      <form class="lab-tarjeta" data-lab-form="normas" data-lab-form-titulo="Las normas que repetís" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="no-cual">Una norma de cómo «hay que ser» que repito y me gustaría revisar</label><textarea class="lab-texto" id="no-cual" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/judith-butler-y-el-genero/">Judith Butler</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="casa" aria-labelledby="t-casa">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-casa">La casa de tu infancia</h2>
+      <p class="lab-estacion__bajada">Bachelard pensó la casa como imagen de la intimidad.</p>
+      <form class="lab-tarjeta" data-lab-form="casa" data-lab-form-titulo="La casa de tu infancia" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ca-rincon">Un rincón de la casa de mi infancia y lo que me hace sentir</label><textarea class="lab-texto" id="ca-rincon" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/gaston-bachelard-y-la-imaginacion/">Gaston Bachelard</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="reconocimiento-identidad-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Algunas preguntas, como la identidad o el reconocimiento, pueden tocar temas sensibles. Si algo te angustia, tomate tu tiempo o buscá con quién conversarlo.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre filosofía contemporánea y psicología: el <a href="/laboratorio-de-la-mente-y-la-conciencia/">laboratorio de la mente y la conciencia</a>, el <a href="/laboratorio-de-la-vida-contemporanea/">laboratorio de la vida contemporánea</a>. También está el <a href="/laboratorio-de-fenomenologia-y-daseinsanalisis/">laboratorio de fenomenología y daseinsanálisis</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Ricoeur, P. (1990). <em>Sí mismo como otro</em>.</li>
+        <li>Honneth, A. (1992). <em>La lucha por el reconocimiento</em>.</li>
+        <li>Bachelard, G. (1957). <em>La poética del espacio</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

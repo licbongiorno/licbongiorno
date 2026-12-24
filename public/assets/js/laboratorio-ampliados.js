@@ -1033,6 +1033,27 @@
   {"t": "Todos atravesamos el duelo en cinco etapas fijas.", "r": "a", "e": "El duelo no sigue un orden fijo."},
   {"t": "La memoria graba todo como una cámara.", "r": "a", "e": "La memoria reconstruye."}
   ]);
+  LAB.quiz("mente-conciencia-mitos", [
+  {"t": "Nagel preguntó qué se siente ser un murciélago.", "r": "b", "e": "En un artículo de 1974."},
+  {"t": "Dennett defendía que hay un lugar del cerebro donde se ve la película de la conciencia.", "r": "a", "e": "Criticó esa idea: el teatro cartesiano."},
+  {"t": "Chalmers llamó «problema difícil» a explicar por qué hay experiencia subjetiva.", "r": "b", "e": "Lo formuló en 1995."},
+  {"t": "Para Clark y Chalmers, una libreta puede funcionar como parte de la memoria.", "r": "b", "e": "El caso de Otto."},
+  {"t": "Todos los filósofos coinciden en qué es la conciencia.", "r": "a", "e": "Es uno de los debates más abiertos."}
+  ]);
+  LAB.quiz("reconocimiento-identidad-mitos", [
+  {"t": "Ricoeur propuso que nos entendemos contando nuestra vida como una historia.", "r": "b", "e": "La identidad narrativa."},
+  {"t": "Honneth distinguió tres formas de reconocimiento: amor, derecho y solidaridad.", "r": "b", "e": "En La lucha por el reconocimiento."},
+  {"t": "Taylor sostuvo que la identidad se forma sin ninguna relación con los otros.", "r": "a", "e": "Se forma en diálogo con otros significativos."},
+  {"t": "Para Gadamer, comprender exige eliminar todos nuestros prejuicios.", "r": "a", "e": "Comprendemos siempre desde ellos."},
+  {"t": "Bachelard escribió La poética del espacio.", "r": "b", "e": "En 1957."}
+  ]);
+  LAB.quiz("vida-contemporanea-mitos", [
+  {"t": "Foucault sostuvo que la forma de tratar la locura cambió con la historia.", "r": "b", "e": "En Historia de la locura."},
+  {"t": "Bauman llamó modernidad líquida a una época de vínculos sólidos y estables.", "r": "a", "e": "Lo contrario: frágiles y cambiantes."},
+  {"t": "Habermas distinguió la comunicación para entenderse de la acción estratégica.", "r": "b", "e": "En la Teoría de la acción comunicativa."},
+  {"t": "Para Nussbaum, las emociones son impulsos ciegos sin pensamiento.", "r": "a", "e": "Las consideraba juicios de valor."},
+  {"t": "Foucault trabajó en un hospital psiquiátrico.", "r": "b", "e": "Antes de escribir sobre la locura."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

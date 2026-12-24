@@ -58,6 +58,8 @@ En 1950, Alan Turing publicó «Computing Machinery and Intelligence», donde pr
 
 Cuando decís «tengo la cabeza hecha un lío» o «lo sentí en el cuerpo», estás tomando posición, sin saberlo, sobre la relación mente-cuerpo. Cuando te preguntás si tu perro «sabe» que lo querés, o si un asistente virtual «entiende» lo que le decís, estás usando la pregunta de Nagel y la de Searle. Y cuando alguien dice que «es solo química», aparece la discusión sobre qué explica una explicación.
 
+Para conocer a Nagel, Dennett, Chalmers y Clark, leé [los filósofos contemporáneos y la psicología](/recursos/filosofos-contemporaneos-y-la-psicologia/).
+
 ## Preguntas frecuentes
 
 ### ¿Se sabe cómo el cerebro produce la conciencia?

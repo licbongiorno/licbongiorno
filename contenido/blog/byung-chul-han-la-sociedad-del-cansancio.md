@@ -69,6 +69,8 @@ Sin tomar a Han como método, se pueden sacar algunas preguntas prácticas:
 
 Si el cansancio dura semanas, se acompaña de tristeza persistente, desesperanza o pérdida de interés, conviene consultar con un profesional: puede ser burnout, depresión u otra cosa, y se diferencian con una evaluación. Ante riesgo para vos o para otros, llamá al 911 o al Centro de Asistencia al Suicida: 135 (CABA y GBA) o 0800-345-1435 (todo el país).
 
+Sobre otro diagnóstico de la época, leé [Zygmunt Bauman y la modernidad líquida](/recursos/zygmunt-bauman-y-la-modernidad-liquida/).
+
 ## Para seguir
 
 El tema se cruza con [el burnout](/recursos/burnout/), la [autoexigencia y el perfeccionismo](/recursos/autoexigencia-y-perfeccionismo/) y la [simplicidad voluntaria](/recursos/simplicidad-voluntaria-y-minimalismo/). Podés probar los ejercicios del [laboratorio de burnout](/laboratorio-de-burnout/) o del [laboratorio de simplicidad](/laboratorio-de-simplicidad/). Para otra manera de nombrar el agotamiento y el malestar, desde la cultura coreana, mirá [han y hwa-byung](/recursos/han-y-hwa-byung/); es un concepto distinto, que no hay que confundir con su apellido. Los términos vecinos están en el [glosario de la psicología occidental](/glosario-de-la-psicologia-occidental/).
