@@ -75,6 +75,8 @@ Sobre el flujo en el deporte y otros autores, leé [los autores de la psicologí
 
 Sobre por qué el tiempo vuela cuando estamos absorbidos, leé [la paradoja de las vacaciones](/recursos/la-paradoja-de-las-vacaciones/).
 
+Sobre su alumno, leé [Keith Sawyer y la creatividad en grupo](/recursos/keith-sawyer-y-la-creatividad-en-grupo/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es el flujo según Csikszentmihalyi?

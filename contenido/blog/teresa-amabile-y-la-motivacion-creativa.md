@@ -35,6 +35,8 @@ Alguien que dibujaba por placer y dejó de disfrutarlo cuando empezó a hacerlo 
 - **No toda recompensa daña.** Depende de cómo se da.
 - Más en [la autodeterminación](/recursos/deci-y-ryan-teoria-de-la-autodeterminacion/) y [la psicología de la creatividad](/recursos/psicologia-de-la-creatividad/).
 
+Para más autores, leé [los autores de la psicología de la creatividad](/recursos/autores-de-la-psicologia-de-la-creatividad/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la motivación intrínseca?

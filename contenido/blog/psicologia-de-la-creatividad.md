@@ -62,6 +62,8 @@ La creatividad aparece al resolver un problema en el trabajo, al armar una comid
 
 Sobre la motivación y la creatividad, leé [Teresa Amabile](/recursos/teresa-amabile-y-la-motivacion-creativa/).
 
+Para más autores, leé [los autores de la psicología de la creatividad](/recursos/autores-de-la-psicologia-de-la-creatividad/).
+
 ## Preguntas frecuentes
 
 ### ¿Se puede entrenar la creatividad?

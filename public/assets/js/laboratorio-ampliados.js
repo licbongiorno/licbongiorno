@@ -1194,6 +1194,13 @@
   {"t": "Todas las personas responden igual a la hipnosis.", "r": "a", "e": "La sugestionabilidad varía mucho."},
   {"t": "La hipnosis puede reducir el dolor en procedimientos médicos.", "r": "b", "e": "Como complemento de otros tratamientos."}
   ]);
+  LAB.quiz("creatividad-mitos", [
+  {"t": "La creatividad es un don de pocas personas.", "r": "a", "e": "Todos somos creativos en algún nivel."},
+  {"t": "Quienes producen más obras maestras también producen más fracasos.", "r": "b", "e": "Según Simonton."},
+  {"t": "La creatividad es solo artística.", "r": "a", "e": "Aparece en muchos ámbitos."},
+  {"t": "Hacer una pausa con una tarea liviana puede ayudar a resolver un problema.", "r": "b", "e": "Es la incubación."},
+  {"t": "Las lluvias de ideas sin reglas siempre generan más ideas que las personas solas.", "r": "a", "e": "Muchos estudios muestran lo contrario."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},
