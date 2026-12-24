@@ -54,6 +54,8 @@ Cuando hay adolescentes en casa, prohibir de golpe suele generar conflicto sin r
 
 Si el uso de pantallas viene acompañado de tristeza persistente, aislamiento, pérdida del sueño durante semanas o pensamientos de hacerse daño, no alcanza con ajustar hábitos: conviene consultar con un profesional. Si hay riesgo inmediato, ver [/ayuda-urgente/](/ayuda-urgente/), llamar al 911 o al Centro de Asistencia al Suicida, 135 (CABA y GBA) o 0800-345-1435 (todo el país).
 
+Para el debate entre investigadores, leé [Orben y Przybylski](/recursos/orben-y-przybylski-el-tiempo-de-pantalla/) y [Jean Twenge](/recursos/jean-twenge-y-la-generacion-del-celular/).
+
 ## Para seguir
 
 - [Laboratorio de pantallas](/laboratorio-de-pantallas/)

@@ -73,6 +73,8 @@ A la vez, una parte de la gente decide **evitar las noticias**. El informe anual
 
 Si las noticias te generan insomnio, angustia que no cede, imágenes que vuelven, o si trabajás con material difícil y notás cambios en tu ánimo, vale la pena consultar. Si vos o alguien cercano tiene pensamientos de morir: Centro de Asistencia al Suicida, 135 (CABA y GBA) o 0800-345-1435; si hay riesgo inmediato, 911. Más en [ayuda urgente](/ayuda-urgente/). Sobre pantallas, ver [pantallas y redes sociales](/recursos/pantallas-y-redes-sociales/).
 
+Para los autores de este campo, leé [los autores de la psicología de los medios y la tecnología](/recursos/autores-de-la-psicologia-de-los-medios-y-la-tecnologia/).
+
 ## Preguntas frecuentes
 
 ### ¿Hablar de suicidio en los medios aumenta los casos?

@@ -1,0 +1,152 @@
+<!--{
+  "ruta": "/laboratorio-de-la-vida-en-linea/",
+  "titulo": "Laboratorio de la vida en línea: Suler, Fogg y el FOMO",
+  "descripcion": "Ejercicios de psicología digital: tu desinhibición, qué hacés con la pantalla, los disparadores de tu celular y el FOMO.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Vida en línea",
+      "/laboratorio-de-la-vida-en-linea/"
+    ]
+  ],
+  "antetitulo": "Psicología de los medios y la tecnología",
+  "h1": "Laboratorio de <em>la vida en línea</em>",
+  "bajada": "¿Qué te pasa cuando estás conectado? Estos ejercicios toman a John Suler, Orben y Przybylski, Jean Twenge, B. J. Fogg y el FOMO.",
+  "respuesta": "El laboratorio de la vida en línea propone ejercicios inspirados en John Suler, Orben y Przybylski, Jean Twenge, B. J. Fogg y la investigación sobre FOMO: notar tu desinhibición, mirar qué hacés con la pantalla, identificar disparadores y revisar el miedo a perderte algo.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de la vida en línea",
+  "articulos": [
+    "autores-de-la-psicologia-de-los-medios-y-la-tecnologia",
+    "john-suler-y-la-desinhibicion-online",
+    "orben-y-przybylski-el-tiempo-de-pantalla",
+    "bj-fogg-y-la-tecnologia-persuasiva"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios no buscan que dejes la tecnología ni te culpan por usarla. Sirven para mirar cómo la usás y cómo te hace sentir.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>John Suler describió la desinhibición online. Orben, Przybylski y Twenge debaten cuánto afectan las pantallas. B. J. Fogg explicó cómo la tecnología dispara conductas. El FOMO nombra el miedo a perderse algo.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-de-los-medios-y-la-tecnologia/">los autores de la psicología de los medios y la tecnología</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con el celular cerca.</strong> Algunos ejercicios te piden mirarlo.</li>
+        <li><strong>Sin culpa.</strong> Todos usamos pantallas.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#desinhibicion">Tu desinhibición</a>
+      <a href="#que">Qué hacés, no cuánto</a>
+      <a href="#disparadores">Tus disparadores</a>
+      <a href="#fomo">El miedo a perderte algo</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="desinhibicion" aria-labelledby="t-desinhibicion">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-desinhibicion">Tu desinhibición</h2>
+      <p class="lab-estacion__bajada">Suler distinguió la desinhibición benigna de la tóxica.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Desinhibición">
+          <label class="opcion"><input type="radio" name="md-des" value="benigna" checked><span>Benigna</span></label>
+          <label class="opcion"><input type="radio" name="md-des" value="toxica"><span>Tóxica</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="benigna"><p>Me animo a contar o pedir ayuda.</p></div>
+        <div class="lab-panel" data-lab-panel="toxica"><p>Digo cosas que en persona no diría.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="desinhibicion" data-lab-form-titulo="Desinhibición" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="di-vez">Una vez que en línea dije algo que cara a cara no habría dicho</label><textarea class="lab-texto" id="di-vez" rows="1"></textarea></div>
+          <div><label for="di-hoy">Cómo lo veo hoy</label><textarea class="lab-texto" id="di-hoy" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/john-suler-y-la-desinhibicion-online/">John Suler</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="que" aria-labelledby="t-que">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-que">Qué hacés, no cuánto</h2>
+      <p class="lab-estacion__bajada">Orben y Przybylski proponen mirar qué hacés con la pantalla, no solo el tiempo.</p>
+      <form class="lab-tarjeta" data-lab-form="que" data-lab-form-titulo="Qué" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="qu-bien">Un uso que me hace bien</label><textarea class="lab-texto" id="qu-bien" rows="1"></textarea></div>
+          <div><label for="qu-mal">Uno que me deja peor</label><textarea class="lab-texto" id="qu-mal" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/orben-y-przybylski-el-tiempo-de-pantalla/">Orben y Przybylski</a> y <a href="/recursos/jean-twenge-y-la-generacion-del-celular/">Jean Twenge</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="disparadores" aria-labelledby="t-disparadores">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-disparadores">Tus disparadores</h2>
+      <p class="lab-estacion__bajada">Fogg mostró que una conducta ocurre con motivación, capacidad y un disparador.</p>
+      <form class="lab-tarjeta" data-lab-form="disparadores" data-lab-form-titulo="Disparadores" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="dp-noti">Una notificación que siempre me hace abrir el celular</label><textarea class="lab-texto" id="dp-noti" rows="1"></textarea></div>
+          <div><label for="dp-quitar">Qué disparador podría quitar</label><textarea class="lab-texto" id="dp-quitar" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/bj-fogg-y-la-tecnologia-persuasiva/">B. J. Fogg</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="fomo" aria-labelledby="t-fomo">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-fomo">El miedo a perderte algo</h2>
+      <p class="lab-estacion__bajada">El FOMO se asocia con necesidades insatisfechas.</p>
+      <form class="lab-tarjeta" data-lab-form="fomo" data-lab-form-titulo="FOMO" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="fo-cuando">Cuándo siento FOMO</label><textarea class="lab-texto" id="fo-cuando" rows="1"></textarea></div>
+          <div><label for="fo-necesito">Qué necesidad hay detrás (compañía, reconocimiento)</label><textarea class="lab-texto" id="fo-necesito" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/el-fomo-y-la-nomofobia/">el FOMO y la nomofobia</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="vida-en-linea-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si sufrís acoso en línea, si el uso de pantallas te genera mucha angustia o si un chatbot es tu único apoyo en un momento difícil, buscá a una persona de confianza o a un profesional. Si estás en riesgo, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre psicología de los medios y la tecnología: el <a href="/laboratorio-del-medio-y-el-mensaje/">laboratorio del medio y el mensaje</a>, el <a href="/laboratorio-de-las-maquinas-que-hablan/">laboratorio de las máquinas que hablan</a>. También está el <a href="/laboratorio-de-pantallas/">laboratorio de pantallas</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Suler, J. (2004). The online disinhibition effect.</li>
+        <li>Orben, A. y Przybylski, A. K. (2019). The association between adolescent well-being and digital technology use.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

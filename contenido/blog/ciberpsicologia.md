@@ -72,6 +72,8 @@ Conviene consultar si el uso de pantallas o una situación de hostigamiento en l
 
 Si tenés pensamientos de hacerte daño, pedí ayuda ahora: llamá al 911, al Centro de Asistencia al Suicida (135 en CABA y GBA, o 0800-345-1435 en todo el país) o a la Línea de Salud Mental 0800-999-0091. Más teléfonos en [ayuda urgente](/ayuda-urgente/).
 
+Sobre la desinhibición online, leé [John Suler](/recursos/john-suler-y-la-desinhibicion-online/).
+
 ## Preguntas frecuentes
 
 ### ¿Por qué la gente es más agresiva en internet?

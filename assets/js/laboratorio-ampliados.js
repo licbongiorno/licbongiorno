@@ -837,6 +837,27 @@
   { t: "Estos ejercicios sirven para acercarse a la propia psique, no para diagnosticarla.", r: "b", e: "Y si una imagen te angustia, el laboratorio sugiere dejarla y volver a la respiración. Este trabajo, en la terapia junguiana, se acompaña con tiempo." },
   ]);
 
+  LAB.quiz("medio-mensaje-mitos", [
+  {"t": "McLuhan sostuvo que el medio es el mensaje.", "r": "b", "e": "La forma del medio cambia la experiencia."},
+  {"t": "Según Gerbner, mirar mucha televisión puede hacer que el mundo parezca más peligroso.", "r": "b", "e": "El síndrome del mundo malo."},
+  {"t": "Las relaciones parasociales son siempre patológicas.", "r": "a", "e": "Son comunes y pueden dar compañía."},
+  {"t": "El concepto de interacción parasocial nació con los influencers.", "r": "a", "e": "Horton y Wohl lo propusieron en 1956."},
+  {"t": "Los efectos de cultivo medidos fueron grandes y claros.", "r": "a", "e": "Fueron chicos y discutidos."}
+  ]);
+  LAB.quiz("maquinas-hablan-mitos", [
+  {"t": "Las personas suelen ser corteses con las computadoras.", "r": "b", "e": "Según Reeves y Nass."},
+  {"t": "ELIZA entendía lo que le decían.", "r": "a", "e": "Solo devolvía frases."},
+  {"t": "Weizenbaum se preocupó al ver que la gente le contaba intimidades a ELIZA.", "r": "b", "e": "El efecto ELIZA."},
+  {"t": "Un chatbot reemplaza a un terapeuta.", "r": "a", "e": "No: puede ayudar en algo, pero no reemplaza la terapia."},
+  {"t": "Turkle propone recuperar la conversación cara a cara.", "r": "b", "e": "En defensa de la conversación."}
+  ]);
+  LAB.quiz("vida-en-linea-mitos", [
+  {"t": "La desinhibición online puede ser benigna.", "r": "b", "e": "Como animarse a pedir ayuda."},
+  {"t": "Está probado que el tiempo de pantalla tiene efectos grandes en todos los adolescentes.", "r": "a", "e": "Los efectos promedio son chicos y se debaten."},
+  {"t": "Importa qué se hace con la pantalla, no solo cuánto.", "r": "b", "e": "Según Orben y Przybylski."},
+  {"t": "Según Fogg, una conducta necesita motivación, capacidad y un disparador.", "r": "b", "e": "El modelo de Fogg."},
+  {"t": "La nomofobia es un diagnóstico oficial.", "r": "a", "e": "No figura en los manuales."}
+  ]);
   LAB.quiz("transparencia-psiquica-mitos", [
   {"t": "Durante el embarazo, los recuerdos infantiles pueden aflorar con más facilidad.", "r": "b", "e": "La transparencia psíquica de Bydlowski."},
   {"t": "Quien sufrió en su infancia va a repetirlo sí o sí con sus hijos.", "r": "a", "e": "Recordar y elaborar el dolor protege."},

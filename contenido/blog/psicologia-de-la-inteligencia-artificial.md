@@ -80,6 +80,8 @@ La alianza terapéutica, es decir el vínculo con una persona real que se respon
 
 Si sentís tristeza, ansiedad o soledad que no ceden, o una conversación con un sistema te empeoró el ánimo, consultá con un profesional. Si tenés pensamientos de hacerte daño, pedí ayuda humana ahora: llamá al 911, al Centro de Asistencia al Suicida (135 en CABA y GBA, o 0800-345-1435 en todo el país) o a la Línea de Salud Mental 0800-999-0091. Más teléfonos en [ayuda urgente](/ayuda-urgente/).
 
+Sobre el primer chatbot y su advertencia, leé [Joseph Weizenbaum y ELIZA](/recursos/joseph-weizenbaum-y-eliza/).
+
 ## Preguntas frecuentes
 
 ### ¿Un chatbot puede reemplazar a un psicólogo?
