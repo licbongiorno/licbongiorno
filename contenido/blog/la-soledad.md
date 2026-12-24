@@ -70,6 +70,8 @@ Con un enfoque integrativo, se distingue qué tipo de soledad es: elegida o impu
 
 Sobre la soledad pensada desde el psicoanálisis lacaniano, leé [Jorge Alemán](/recursos/jorge-aleman/).
 
+Sobre la amistad, leé [los autores de la psicología de la amistad](/recursos/autores-de-la-psicologia-de-la-amistad/).
+
 ## Preguntas frecuentes
 
 ### ¿Es malo estar solo?

@@ -33,6 +33,8 @@ Después de mudarte de ciudad, algunos amigos se quedan en tu círculo íntimo y
 
 - **Un número discutido.** Un análisis de 2021 de Lindenfors y colegas encontró que los datos admiten rangos muy amplios.
 
+Sobre cómo se organizan las amistades, leé [los círculos de la amistad](/recursos/dunbar-y-los-circulos-de-la-amistad/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es el número de Dunbar?

@@ -64,6 +64,8 @@ Conviene separar planos. La terapia interpersonal tiene ensayos clínicos, pero 
 
 Sobre sus herederos en el psicoanálisis relacional, leé [los autores del psicoanálisis relacional](/recursos/autores-del-psicoanalisis-relacional/).
 
+Sobre su idea del amigo íntimo, leé [la amistad en la infancia y la adolescencia](/recursos/la-amistad-en-la-infancia-y-la-adolescencia/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la psiquiatría interpersonal de Sullivan?

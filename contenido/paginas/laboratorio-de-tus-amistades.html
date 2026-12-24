@@ -1,0 +1,156 @@
+<!--{
+  "ruta": "/laboratorio-de-tus-amistades/",
+  "titulo": "Laboratorio de tus amistades: Aristóteles y Dunbar",
+  "descripcion": "Ejercicios de psicología de la amistad: tus círculos según Dunbar, las tres amistades de Aristóteles, tus vínculos ambivalentes y cómo cambiaron tus amigos.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Tus amistades",
+      "/laboratorio-de-tus-amistades/"
+    ]
+  ],
+  "antetitulo": "Psicología de la amistad",
+  "h1": "Laboratorio de <em>tus amistades</em>",
+  "bajada": "¿Quiénes son tus amigos y qué te une a ellos? Estos ejercicios toman a Aristóteles, Robin Dunbar y Bert Uchino.",
+  "respuesta": "El laboratorio de tus amistades propone ejercicios inspirados en Aristóteles, Robin Dunbar y Bert Uchino: dibujar tus círculos de vínculos, reconocer qué te une a cada amigo, notar los vínculos ambivalentes y mirar cómo cambiaron tus amistades.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de tus amistades",
+  "articulos": [
+    "autores-de-la-psicologia-de-la-amistad",
+    "aristoteles-y-las-tres-amistades",
+    "dunbar-y-los-circulos-de-la-amistad",
+    "las-amistades-ambivalentes"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios te invitan a mirar tus amistades: quiénes están, cómo las cuidás y qué te dan. No hay una cantidad correcta de amigos.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Aristóteles distinguió tres clases de amistad. Dunbar describió los círculos en que se organizan nuestros vínculos. Uchino mostró que algunos amigos nos apoyan y nos lastiman a la vez.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-de-la-amistad/">los autores de la psicología de la amistad</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con honestidad.</strong> Nadie más lo lee.</li>
+        <li><strong>Sin juicio.</strong> Las amistades cambian con la vida.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#circulos">Tus círculos</a>
+      <a href="#tipo">Qué te une</a>
+      <a href="#ambivalente">Vínculos ambivalentes</a>
+      <a href="#cambio">Cómo cambiaron tus amigos</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="circulos" aria-labelledby="t-circulos">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-circulos">Tus círculos</h2>
+      <p class="lab-estacion__bajada">Dunbar describió un círculo íntimo de unas 5 personas y uno cercano de unas 15.</p>
+      <form class="lab-tarjeta" data-lab-form="circulos" data-lab-form-titulo="Tus círculos" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ci-cinco">Las personas a las que llamaría en una crisis</label><textarea class="lab-texto" id="ci-cinco" rows="1"></textarea></div>
+          <div><label for="ci-quince">Otras personas cercanas con las que comparto mucho</label><textarea class="lab-texto" id="ci-quince" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/dunbar-y-los-circulos-de-la-amistad/">los círculos de la amistad</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="tipo" aria-labelledby="t-tipo">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-tipo">Qué te une</h2>
+      <p class="lab-estacion__bajada">Aristóteles distinguió amistades de utilidad, de placer y de virtud.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Mi amistad más cercana se basa sobre todo en">
+          <label class="opcion"><input type="radio" name="am-tipo" value="util" checked><span>Utilidad</span></label>
+          <label class="opcion"><input type="radio" name="am-tipo" value="placer"><span>Placer</span></label>
+          <label class="opcion"><input type="radio" name="am-tipo" value="bien"><span>El bien del otro</span></label>
+          <label class="opcion"><input type="radio" name="am-tipo" value="mezcla"><span>Una mezcla</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="util"><p>Nos ayudamos.</p></div>
+        <div class="lab-panel" data-lab-panel="placer"><p>Disfrutamos juntos.</p></div>
+        <div class="lab-panel" data-lab-panel="bien"><p>Nos queremos por lo que somos.</p></div>
+        <div class="lab-panel" data-lab-panel="mezcla"><p>Empezó de una forma y cambió.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="tipo" data-lab-form-titulo="Qué te une" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="ti-ejemplo">Cómo empezó esa amistad</label><textarea class="lab-texto" id="ti-ejemplo" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/aristoteles-y-las-tres-amistades/">Aristóteles</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="ambivalente" aria-labelledby="t-ambivalente">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-ambivalente">Vínculos ambivalentes</h2>
+      <p class="lab-estacion__bajada">Algunos vínculos nos apoyan y nos lastiman a la vez.</p>
+      <form class="lab-tarjeta" data-lab-form="ambivalente" data-lab-form-titulo="Vínculos ambivalentes" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="am-quien">Una persona con la que me siento en guardia, aunque la quiero</label><textarea class="lab-texto" id="am-quien" rows="1"></textarea></div>
+          <div><label for="am-limite">Un límite que podría poner</label><textarea class="lab-texto" id="am-limite" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/las-amistades-ambivalentes/">las amistades ambivalentes</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="cambio" aria-labelledby="t-cambio">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-cambio">Cómo cambiaron tus amigos</h2>
+      <p class="lab-estacion__bajada">Las amistades cambian con las mudanzas, los trabajos y la pareja.</p>
+      <form class="lab-tarjeta" data-lab-form="cambio" data-lab-form-titulo="Cómo cambiaron tus amigos" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ca-antes">Un amigo importante de otra etapa de mi vida</label><textarea class="lab-texto" id="ca-antes" rows="1"></textarea></div>
+          <div><label for="ca-que">Qué pasó con esa amistad</label><textarea class="lab-texto" id="ca-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Muchas amistades pueden recuperarse.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="tus-amistades-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si sentís que no tenés a nadie y eso te pesa mucho, no estás solo en sentirlo. Hablalo con un profesional. Si estás en riesgo, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre psicología de la amistad: el <a href="/laboratorio-de-cultivar-la-amistad/">laboratorio de cultivar la amistad</a>, el <a href="/laboratorio-de-la-amistad-y-la-salud/">laboratorio de la amistad y la salud</a>. También está el <a href="/laboratorio-de-soledad-y-conexion/">laboratorio de soledad y conexión</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Aristóteles. <em>Ética a Nicómaco</em>, libros VIII y IX.</li>
+        <li>Dunbar, R. (2021). <em>Friends</em>.</li>
+        <li>Holt-Lunstad, J. et al. (2007). On the importance of relationship quality.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

@@ -1,0 +1,155 @@
+<!--{
+  "ruta": "/laboratorio-de-la-amistad-y-la-salud/",
+  "titulo": "Laboratorio de la amistad y la salud: Holt-Lunstad y Harvard",
+  "descripcion": "Ejercicios de psicología de la amistad: a quién llamarías a las tres de la mañana, tu fitness social, tus amigos de la infancia y dar apoyo.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "La amistad y la salud",
+      "/laboratorio-de-la-amistad-y-la-salud/"
+    ]
+  ],
+  "antetitulo": "Psicología de la amistad",
+  "h1": "Laboratorio de <em>la amistad y la salud</em>",
+  "bajada": "Los vínculos cuidan la salud tanto como el ejercicio. Estos ejercicios toman a Julianne Holt-Lunstad, el estudio de Harvard y Harry Stack Sullivan.",
+  "respuesta": "El laboratorio de la amistad y la salud propone ejercicios inspirados en Julianne Holt-Lunstad, el estudio de Harvard y Harry Stack Sullivan: pensar a quién llamarías en una crisis, revisar tu fitness social, recordar a tu amigo íntimo de la infancia y ofrecer apoyo a alguien.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de la amistad y la salud",
+  "articulos": [
+    "autores-de-la-psicologia-de-la-amistad",
+    "holt-lunstad-los-vinculos-y-la-salud",
+    "el-estudio-de-harvard-sobre-la-felicidad",
+    "la-amistad-en-la-infancia-y-la-adolescencia"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios te invitan a mirar tus amistades: quiénes están, cómo las cuidás y qué te dan. No hay una cantidad correcta de amigos.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Holt-Lunstad mostró que los vínculos fuertes se asocian con una vida más larga. El estudio de Harvard encontró que los vínculos cálidos predicen la salud en la vejez. Sullivan describió el primer amigo íntimo.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-de-la-amistad/">los autores de la psicología de la amistad</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con honestidad.</strong> Nadie más lo lee.</li>
+        <li><strong>Sin juicio.</strong> Las amistades cambian con la vida.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#tres">A las tres de la mañana</a>
+      <a href="#fitness">Tu fitness social</a>
+      <a href="#infancia">Tu amigo de la infancia</a>
+      <a href="#dar">Dar apoyo</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="tres" aria-labelledby="t-tres">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-tres">A las tres de la mañana</h2>
+      <p class="lab-estacion__bajada">Waldinger pregunta: ¿a quién podrías llamar a las tres de la mañana si estás en problemas?</p>
+      <form class="lab-tarjeta" data-lab-form="tres" data-lab-form-titulo="A las tres de la mañana" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="tr-quien">A quién llamaría</label><textarea class="lab-texto" id="tr-quien" rows="1"></textarea></div>
+          <div><label for="tr-yo">Quién me llamaría a mí</label><textarea class="lab-texto" id="tr-yo" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/el-estudio-de-harvard-sobre-la-felicidad/">el estudio de Harvard</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="fitness" aria-labelledby="t-fitness">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-fitness">Tu fitness social</h2>
+      <p class="lab-estacion__bajada">Waldinger y Schulz proponen revisar los vínculos con regularidad.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Este mes, mis vínculos estuvieron">
+          <label class="opcion"><input type="radio" name="am-fit" value="cuidados" checked><span>Cuidados</span></label>
+          <label class="opcion"><input type="radio" name="am-fit" value="descuidados"><span>Descuidados</span></label>
+          <label class="opcion"><input type="radio" name="am-fit" value="conflicto"><span>Con conflicto</span></label>
+          <label class="opcion"><input type="radio" name="am-fit" value="nuevos"><span>Con novedades</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="cuidados"><p>Vi a quienes quiero.</p></div>
+        <div class="lab-panel" data-lab-panel="descuidados"><p>Estuve muy ocupado.</p></div>
+        <div class="lab-panel" data-lab-panel="conflicto"><p>Hubo tensiones.</p></div>
+        <div class="lab-panel" data-lab-panel="nuevos"><p>Conocí gente.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="fitness" data-lab-form-titulo="Tu fitness social" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="fi-cambio">Un vínculo que quiero fortalecer este mes</label><textarea class="lab-texto" id="fi-cambio" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/holt-lunstad-los-vinculos-y-la-salud/">Julianne Holt-Lunstad</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="infancia" aria-labelledby="t-infancia">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-infancia">Tu amigo de la infancia</h2>
+      <p class="lab-estacion__bajada">Sullivan propuso que el primer amigo íntimo enseña a preocuparse por el otro.</p>
+      <form class="lab-tarjeta" data-lab-form="infancia" data-lab-form-titulo="Tu amigo de la infancia" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="in-quien">Mi primer amigo íntimo y qué aprendí con él</label><textarea class="lab-texto" id="in-quien" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/la-amistad-en-la-infancia-y-la-adolescencia/">la amistad en la infancia</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="dar" aria-labelledby="t-dar">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-dar">Dar apoyo</h2>
+      <p class="lab-estacion__bajada">Los vínculos se sostienen dando y recibiendo.</p>
+      <form class="lab-tarjeta" data-lab-form="dar" data-lab-form-titulo="Dar apoyo" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="da-quien">Alguien que podría necesitar mi apoyo ahora</label><textarea class="lab-texto" id="da-quien" rows="1"></textarea></div>
+          <div><label for="da-como">Cómo podría acompañarlo</label><textarea class="lab-texto" id="da-como" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Dar apoyo también hace bien a quien lo da.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="amistad-salud-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si sentís que no tenés a nadie y eso te pesa mucho, no estás solo en sentirlo. Hablalo con un profesional. Si estás en riesgo, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre psicología de la amistad: el <a href="/laboratorio-de-tus-amistades/">laboratorio de tus amistades</a>, el <a href="/laboratorio-de-cultivar-la-amistad/">laboratorio de cultivar la amistad</a>. También está el <a href="/laboratorio-de-soledad-y-conexion/">laboratorio de soledad y conexión</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Holt-Lunstad, J. et al. (2010). Social relationships and mortality risk.</li>
+        <li>Waldinger, R. y Schulz, M. (2023). <em>The Good Life</em>.</li>
+        <li>Sullivan, H. S. (1953). <em>The Interpersonal Theory of Psychiatry</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

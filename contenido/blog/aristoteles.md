@@ -66,6 +66,8 @@ La catarsis merece una advertencia. Aristóteles hablaba del efecto de la traged
 
 Su *De anima* tampoco es psicología experimental, y varias ideas suyas, como su defensa de la esclavitud o su visión de las mujeres, son inaceptables hoy. Aristóteles es una fuente de preguntas, no un manual de tratamiento.
 
+Sobre su teoría de la amistad, leé [Aristóteles y las tres amistades](/recursos/aristoteles-y-las-tres-amistades/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la catarsis para Aristóteles?

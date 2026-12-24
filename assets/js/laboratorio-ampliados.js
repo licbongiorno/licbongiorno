@@ -942,6 +942,27 @@
   {"t": "Para compartir la naturaleza con un chico hay que saber los nombres de todo.", "r": "a", "e": "Carson decía que sentir es más importante que saber."},
   {"t": "Muchos astronautas describen un cambio de perspectiva al ver la Tierra.", "r": "b", "e": "Frank White lo llamó efecto perspectiva."}
   ]);
+  LAB.quiz("tus-amistades-mitos", [
+  {"t": "Según Dunbar, la mayoría tiene unas 5 personas en su círculo íntimo.", "r": "b", "e": "Seguido por unos 15 cercanos y 150 significativos."},
+  {"t": "Para Aristóteles, todas las amistades son igual de duraderas.", "r": "a", "e": "Las de utilidad y placer suelen terminar antes."},
+  {"t": "Las redes sociales amplían mucho los círculos cercanos.", "r": "a", "e": "Según Dunbar, los círculos cercanos casi no cambian."},
+  {"t": "Empezar una relación de pareja suele costar algunos vínculos cercanos.", "r": "b", "e": "En promedio, unos dos."},
+  {"t": "Un amigo ambivalente puede estresar más que uno claramente negativo.", "r": "b", "e": "Lo encontraron Uchino y Holt-Lunstad."}
+  ]);
+  LAB.quiz("cultivar-amistad-mitos", [
+  {"t": "Hacer un amigo cercano lleva unas pocas horas.", "r": "a", "e": "Hall estimó más de 200 horas."},
+  {"t": "Todo el tiempo compartido acerca por igual.", "r": "a", "e": "El tiempo libre y las charlas cuentan más que el de trabajo."},
+  {"t": "Solemos subestimar cuánto les gustamos a los demás.", "r": "b", "e": "Es el liking gap."},
+  {"t": "Un mensaje inesperado se valora más de lo que pensamos.", "r": "b", "e": "Liu y colegas lo mostraron."},
+  {"t": "Si un amigo no escribe, es porque no le importamos.", "r": "a", "e": "Puede estar dudando, como nosotros."}
+  ]);
+  LAB.quiz("amistad-salud-mitos", [
+  {"t": "Los vínculos fuertes se asocian con más probabilidad de supervivencia.", "r": "b", "e": "Un 50 % más, según Holt-Lunstad."},
+  {"t": "El colesterol a los 50 años predice la salud a los 80 mejor que los vínculos.", "r": "a", "e": "El estudio de Harvard encontró lo contrario."},
+  {"t": "Vivir en conflicto constante puede ser peor que estar solo.", "r": "b", "e": "Según el estudio de Harvard."},
+  {"t": "El estudio de Harvard empezó en 1938.", "r": "b", "e": "Con estudiantes de Harvard y jóvenes de Boston."},
+  {"t": "Sullivan propuso que el primer amigo íntimo aparece en la adultez.", "r": "a", "e": "Aparece en la preadolescencia."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

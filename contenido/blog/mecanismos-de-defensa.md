@@ -78,6 +78,8 @@ Sobre el humor como defensa, leé [el humor como defensa madura](/recursos/el-hu
 
 Sobre cómo nos engañamos a nosotros mismos, leé [el autoengaño](/recursos/el-autoengano/).
 
+Sobre el estudio de Vaillant, leé [el estudio de Harvard sobre la felicidad](/recursos/el-estudio-de-harvard-sobre-la-felicidad/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué son los mecanismos de defensa?
