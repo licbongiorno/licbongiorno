@@ -69,6 +69,8 @@ El método supone una relación en la que ambos están a salvo. Si hay miedo, co
 
 Sobre otra mirada del deseo en la pareja, leé [Esther Perel](/recursos/esther-perel/).
 
+Sobre sus estudios con padres e hijos, leé [Gottman y la educación emocional de los hijos](/recursos/gottman-y-la-educacion-emocional-de-los-hijos/).
+
 ## Para seguir
 
 Ubicalo en el [mapa de la psicología](/recursos/mapa-de-la-psicologia/) y buscá los términos en el [glosario de psicoterapia](/glosario-clinico/). Para mirar el vínculo desde otros lados, leé [patrones que se repiten en los vínculos](/recursos/patrones-que-se-repiten-en-los-vinculos/), [infidelidad](/recursos/infidelidad/) y [el enojo](/recursos/el-enojo/).

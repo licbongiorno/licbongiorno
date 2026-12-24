@@ -35,6 +35,8 @@ Una familia hace una reunión semanal: cada uno agradece algo y se resuelve un p
 - **Evidencia limitada.** Hay estudios con resultados favorables en escuelas, pero pocos ensayos rigurosos.
 - **Una marca.** Hoy existe una red de capacitaciones con su nombre.
 
+Para otros autores, leé [los autores de la psicología de la crianza](/recursos/autores-de-la-psicologia-de-la-crianza/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la disciplina positiva?

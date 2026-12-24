@@ -1,0 +1,157 @@
+<!--{
+  "ruta": "/laboratorio-de-criar-con-calidez-y-limites/",
+  "titulo": "Laboratorio de criar con calidez y límites",
+  "descripcion": "Ejercicios de crianza: tu estilo según Baumrind, hablar para que escuchen, acompañar una emoción y resolver un problema juntos.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Calidez y límites",
+      "/laboratorio-de-criar-con-calidez-y-limites/"
+    ]
+  ],
+  "antetitulo": "Psicología de la crianza",
+  "h1": "Laboratorio de <em>criar con calidez y límites</em>",
+  "bajada": "Calidez y límites claros. Estos ejercicios toman a Baumrind, Ginott, Faber y Mazlish, Gottman y Ross Greene.",
+  "respuesta": "El laboratorio de criar con calidez y límites propone ejercicios inspirados en Diana Baumrind, Haim Ginott, Faber y Mazlish, John Gottman y Ross Greene: reconocer tu estilo de crianza, transformar una frase que culpa, acompañar una emoción de tu hijo y resolver un problema con él.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de criar con calidez y límites",
+  "articulos": [
+    "autores-de-la-psicologia-de-la-crianza",
+    "diana-baumrind-y-los-estilos-de-crianza",
+    "faber-y-mazlish-como-hablar-para-que-los-ninos-escuchen",
+    "gottman-y-la-educacion-emocional-de-los-hijos",
+    "ross-greene-y-los-ninos-explosivos",
+    "el-castigo-fisico-y-sus-efectos"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> No hay padres perfectos. Estos ejercicios sirven para pensar, no para juzgarte.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Baumrind describió estilos de crianza. Ginott, Faber y Mazlish enseñaron a comunicarse. Gottman propuso acompañar las emociones. Greene, resolver los problemas con los chicos.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-de-la-crianza/">los autores de la psicología de la crianza</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin juicio.</strong> Todos nos equivocamos.</li>
+        <li><strong>A tu ritmo.</strong> Podés volver cuando quieras.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#estilo">Tu estilo</a>
+      <a href="#frase">Hablar para que escuchen</a>
+      <a href="#emocion">Acompañar una emoción</a>
+      <a href="#planb">Resolver juntos</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="estilo" aria-labelledby="t-estilo">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-estilo">Tu estilo</h2>
+      <p class="lab-estacion__bajada">Baumrind combinó calidez y exigencia.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="En mi crianza, me sale más">
+          <label class="opcion"><input type="radio" name="cr-est" value="dem" checked><span>Calidez y límites</span></label>
+          <label class="opcion"><input type="radio" name="cr-est" value="aut"><span>Mucho límite</span></label>
+          <label class="opcion"><input type="radio" name="cr-est" value="perm"><span>Mucha calidez</span></label>
+          <label class="opcion"><input type="radio" name="cr-est" value="cans"><span>Estoy agotado</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="dem"><p>Explico y sostengo.</p></div>
+        <div class="lab-panel" data-lab-panel="aut"><p>Me cuesta la calidez.</p></div>
+        <div class="lab-panel" data-lab-panel="perm"><p>Me cuesta poner límites.</p></div>
+        <div class="lab-panel" data-lab-panel="cans"><p>Me cuesta ambas cosas.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="estilo" data-lab-form-titulo="Tu estilo" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="es-sumar">Qué me gustaría sumar</label><textarea class="lab-texto" id="es-sumar" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/diana-baumrind-y-los-estilos-de-crianza/">Diana Baumrind</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="frase" aria-labelledby="t-frase">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-frase">Hablar para que escuchen</h2>
+      <p class="lab-estacion__bajada">Faber y Mazlish proponen describir en lugar de culpar.</p>
+      <form class="lab-tarjeta" data-lab-form="frase" data-lab-form-titulo="Hablar para que escuchen" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="fr-vieja">Una frase que suelo decir y que culpa</label><textarea class="lab-texto" id="fr-vieja" rows="1"></textarea></div>
+          <div><label for="fr-nueva">Cómo la diría describiendo</label><textarea class="lab-texto" id="fr-nueva" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/faber-y-mazlish-como-hablar-para-que-los-ninos-escuchen/">Faber y Mazlish</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="emocion" aria-labelledby="t-emocion">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-emocion">Acompañar una emoción</h2>
+      <p class="lab-estacion__bajada">Gottman propuso nombrar la emoción y poner límites a la conducta.</p>
+      <form class="lab-tarjeta" data-lab-form="emocion" data-lab-form-titulo="Acompañar una emoción" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="em-sit">Una situación reciente en que mi hijo estaba muy enojado o triste, y qué le diría hoy</label><textarea class="lab-texto" id="em-sit" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/gottman-y-la-educacion-emocional-de-los-hijos/">Gottman</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="planb" aria-labelledby="t-planb">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-planb">Resolver juntos</h2>
+      <p class="lab-estacion__bajada">Greene propone el plan B: empatía, definir el problema e invitar a buscar soluciones.</p>
+      <form class="lab-tarjeta" data-lab-form="planb" data-lab-form-titulo="Resolver juntos" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="pb-prob">Un problema que se repite y genera peleas</label><textarea class="lab-texto" id="pb-prob" rows="1"></textarea></div>
+          <div><label for="pb-preg">Cómo le preguntaría a mi hijo qué le pasa con eso</label><textarea class="lab-texto" id="pb-preg" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/ross-greene-y-los-ninos-explosivos/">Ross Greene</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="crianza-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si sentís que la crianza te desborda o temés lastimar a tu hijo, pedí ayuda. Mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre crianza: . También está el <a href="/laboratorio-de-crianza/">laboratorio de crianza</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Baumrind, D. (1966). Effects of authoritative parental control on child behavior.</li>
+        <li>Faber, A. y Mazlish, E. (1980). <em>Cómo hablar para que sus hijos le escuchen</em>.</li>
+        <li>Greene, R. W. (1998). <em>El niño explosivo</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

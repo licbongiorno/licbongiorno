@@ -1166,6 +1166,13 @@
   {"t": "Discutir en grupos diversos puede corregir errores de razonamiento.", "r": "b", "e": "Según Mercier y Sperber."},
   {"t": "La fijeza funcional ayuda a ver usos nuevos de los objetos.", "r": "a", "e": "Los dificulta."}
   ]);
+  LAB.quiz("crianza-mitos", [
+  {"t": "El estilo democrático es lo mismo que el permisivo.", "r": "a", "e": "El democrático pone límites firmes y los explica."},
+  {"t": "Un chirlo a tiempo mejora la conducta a largo plazo.", "r": "a", "e": "Los metaanálisis no lo encuentran y muestran riesgos."},
+  {"t": "Ginott proponía aceptar los sentimientos y limitar las conductas.", "r": "b", "e": "Todos los sentimientos están permitidos; no todas las conductas."},
+  {"t": "Para Ross Greene, los chicos hacen bien si pueden.", "r": "b", "e": "Les faltan habilidades, no voluntad."},
+  {"t": "En Argentina, la ley prohíbe el castigo corporal a los hijos.", "r": "b", "e": "Desde el Código Civil y Comercial de 2015."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

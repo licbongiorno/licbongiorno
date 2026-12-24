@@ -35,6 +35,8 @@ Un chico olvida el abrigo y pasa frío en el recreo. Dreikurs propondría no res
 - **Ideas muy usadas y poco estudiadas** con métodos experimentales.
 - **No todo es una meta.** Algunas conductas tienen causas médicas o del desarrollo.
 
+Para otros autores, leé [los autores de la psicología de la crianza](/recursos/autores-de-la-psicologia-de-la-crianza/).
+
 ## Preguntas frecuentes
 
 ### ¿Cuáles son las metas del mal comportamiento?
