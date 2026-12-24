@@ -67,6 +67,8 @@ El genograma se volvió una herramienta de uso general en consultas de familia, 
 - **Cortar no siempre es patológico.** En situaciones de abuso o violencia, tomar distancia puede ser necesario y sano. El concepto de corte emocional describe un modo de manejar la ansiedad, no condena toda ruptura.
 - **Es una teoría extensa y exigente.** Aplicarla bien requiere formación.
 
+Sobre la diferenciación en la pareja, leé [David Schnarch](/recursos/david-schnarch-y-la-diferenciacion-en-la-pareja/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la diferenciación del self según Bowen?

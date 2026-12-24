@@ -48,6 +48,8 @@ Cada miembro de la pareja tiene su propio triángulo. Cuando son muy distintos, 
 
 Es un modelo muy usado para pensar el amor, pero no todos los estudios encontraron tres componentes claramente separados.
 
+Para más autores, leé [los autores de la psicología de la pareja](/recursos/autores-de-la-psicologia-de-la-pareja/).
+
 ## Preguntas frecuentes
 
 ### ¿El amor consumado existe?

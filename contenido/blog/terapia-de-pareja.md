@@ -59,6 +59,8 @@ Sobre el deseo en las parejas largas, leé [Esther Perel](/recursos/esther-perel
 
 Sobre el amor romántico, leé [los autores de la psicología del amor](/recursos/autores-de-la-psicologia-del-amor/).
 
+Para más autores, leé [los autores de la psicología de la pareja](/recursos/autores-de-la-psicologia-de-la-pareja/).
+
 ## Preguntas frecuentes
 
 ### ¿Hace falta que vayan los dos?

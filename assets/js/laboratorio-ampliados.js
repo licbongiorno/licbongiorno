@@ -1215,6 +1215,13 @@
   {"t": "Preguntar a un adolescente por el suicidio puede inducirlo.", "r": "a", "e": "Preguntar de forma directa y cuidadosa ayuda."},
   {"t": "Muchos trastornos mentales empiezan antes de los 25 años.", "r": "b", "e": "Alrededor de tres cuartas partes."}
   ]);
+  LAB.quiz("pareja-mitos", [
+  {"t": "Las personas se quedan en una relación solo si están satisfechas.", "r": "a", "e": "También influyen las alternativas y la inversión."},
+  {"t": "El estrés externo puede volver más críticos a los miembros de una pareja.", "r": "b", "e": "Lo mostraron Karney y Bradbury."},
+  {"t": "Cómo respondemos a las buenas noticias del otro importa para la relación.", "r": "b", "e": "Según Shelly Gable."},
+  {"t": "Está comprobado que cada persona tiene un único lenguaje del amor.", "r": "a", "e": "La evidencia no lo confirma."},
+  {"t": "Diferenciarse en la pareja es volverse distante.", "r": "a", "e": "Es poder estar cerca sin perderse."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},
