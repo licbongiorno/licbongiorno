@@ -1187,6 +1187,13 @@
   {"t": "En la terapia filial, los padres hacen sesiones de juego con sus hijos.", "r": "b", "e": "Guiados por un terapeuta."},
   {"t": "La PCIT tiene mucha evidencia para problemas de conducta en chicos pequeños.", "r": "b", "e": "Es uno de los tratamientos más estudiados."}
   ]);
+  LAB.quiz("hipnosis-mitos", [
+  {"t": "Bajo hipnosis, una persona puede ser obligada a hacer cualquier cosa.", "r": "a", "e": "La persona mantiene el control."},
+  {"t": "La hipnosis es una forma de dormir.", "r": "a", "e": "La persona está despierta, con la atención concentrada."},
+  {"t": "La comisión de 1784 concluyó que el magnetismo animal no existía.", "r": "b", "e": "Atribuyó los efectos a la imaginación."},
+  {"t": "Todas las personas responden igual a la hipnosis.", "r": "a", "e": "La sugestionabilidad varía mucho."},
+  {"t": "La hipnosis puede reducir el dolor en procedimientos médicos.", "r": "b", "e": "Como complemento de otros tratamientos."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

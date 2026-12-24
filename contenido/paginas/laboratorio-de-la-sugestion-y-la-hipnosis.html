@@ -1,0 +1,155 @@
+<!--{
+  "ruta": "/laboratorio-de-la-sugestion-y-la-hipnosis/",
+  "titulo": "Laboratorio de la sugestión y la hipnosis",
+  "descripcion": "Ejercicios para explorar la sugestión: los brazos que se mueven solos, la absorción, el poder de la expectativa y un lugar seguro imaginado.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Sugestión e hipnosis",
+      "/laboratorio-de-la-sugestion-y-la-hipnosis/"
+    ]
+  ],
+  "antetitulo": "Hipnosis",
+  "h1": "Laboratorio de la <em>sugestión y la hipnosis</em>",
+  "bajada": "La atención y la expectativa cambian la experiencia. Estos ejercicios toman a Braid, Hilgard y Kirsch.",
+  "respuesta": "El laboratorio de la sugestión y la hipnosis propone ejercicios inspirados en James Braid, Ernest Hilgard e Irving Kirsch: probar sugestiones simples, como los brazos que se acercan, observar tu capacidad de absorción, notar el efecto de la expectativa y practicar una imagen de lugar seguro.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de la sugestión y la hipnosis",
+  "articulos": [
+    "autores-de-la-hipnosis",
+    "james-braid-y-el-nombre-de-la-hipnosis",
+    "ernest-hilgard-y-el-observador-oculto",
+    "irving-kirsch-y-la-expectativa",
+    "la-sugestionabilidad-hipnotica",
+    "la-hipnosis-y-el-dolor"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios exploran la atención y la sugestión. No son hipnosis clínica ni la reemplazan.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Braid explicó la hipnosis por la atención concentrada. Hilgard midió la sugestionabilidad. Kirsch mostró el papel de la expectativa.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-hipnosis/">los autores de la hipnosis</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Vos tenés el control.</strong> Podés parar cuando quieras.</li>
+        <li><strong>A tu ritmo.</strong> Podés volver cuando quieras.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#brazos">Los brazos que se acercan</a>
+      <a href="#absorcion">Tu absorción</a>
+      <a href="#expectativa">El poder de la expectativa</a>
+      <a href="#lugar">Un lugar seguro</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="brazos" aria-labelledby="t-brazos">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-brazos">Los brazos que se acercan</h2>
+      <p class="lab-estacion__bajada">Una sugestión clásica de las escalas: extendé los brazos, palmas enfrentadas, e imaginá que un imán las atrae.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Después de un minuto, mis manos">
+          <label class="opcion"><input type="radio" name="hi-bra" value="mucho" checked><span>Se acercaron mucho</span></label>
+          <label class="opcion"><input type="radio" name="hi-bra" value="algo"><span>Se acercaron un poco</span></label>
+          <label class="opcion"><input type="radio" name="hi-bra" value="nada"><span>No se movieron</span></label>
+          <label class="opcion"><input type="radio" name="hi-bra" value="forz"><span>Las moví yo</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="mucho"><p>Sin esfuerzo voluntario.</p></div>
+        <div class="lab-panel" data-lab-panel="algo"><p>Algo de movimiento.</p></div>
+        <div class="lab-panel" data-lab-panel="nada"><p>Nada.</p></div>
+        <div class="lab-panel" data-lab-panel="forz"><p>Me di cuenta de que las movía.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="brazos" data-lab-form-titulo="Los brazos que se acercan" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="br-sent">Qué sentí</label><textarea class="lab-texto" id="br-sent" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/la-sugestionabilidad-hipnotica/">la sugestionabilidad hipnótica</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="absorcion" aria-labelledby="t-absorcion">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-absorcion">Tu absorción</h2>
+      <p class="lab-estacion__bajada">La sugestionabilidad se relaciona con la tendencia a sumergirse en experiencias.</p>
+      <form class="lab-tarjeta" data-lab-form="absorcion" data-lab-form-titulo="Tu absorción" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ab-cuando">Una situación en que me sumergí tanto que perdí la noción del tiempo</label><textarea class="lab-texto" id="ab-cuando" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/la-sugestionabilidad-hipnotica/">la absorción</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="expectativa" aria-labelledby="t-expectativa">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-expectativa">El poder de la expectativa</h2>
+      <p class="lab-estacion__bajada">Kirsch mostró que lo que esperamos sentir influye en lo que sentimos.</p>
+      <form class="lab-tarjeta" data-lab-form="expectativa" data-lab-form-titulo="El poder de la expectativa" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ex-ej">Una vez en que lo que esperaba cambió lo que sentí (un remedio, una comida, un lugar)</label><textarea class="lab-texto" id="ex-ej" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/irving-kirsch-y-la-expectativa/">Irving Kirsch</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="lugar" aria-labelledby="t-lugar">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-lugar">Un lugar seguro</h2>
+      <p class="lab-estacion__bajada">La hipnosis clínica usa imágenes para calmar. Cerrá los ojos e imaginá un lugar donde te sentís en calma.</p>
+      <form class="lab-tarjeta" data-lab-form="lugar" data-lab-form-titulo="Un lugar seguro" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="lu-desc">Cómo es ese lugar: qué ves, oís, sentís</label><textarea class="lab-texto" id="lu-desc" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/la-hipnosis-y-el-dolor/">la hipnosis y el dolor</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="hipnosis-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si en algún momento te sentís incómodo, abrí los ojos y detenete. La hipnosis clínica debe hacerla un profesional formado.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre hipnosis: . También está el <a href="/laboratorio-de-dolor-cronico/">laboratorio de dolor crónico</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Braid, J. (1843). <em>Neurypnology</em>.</li>
+        <li>Hilgard, E. R. (1977). <em>Divided Consciousness</em>.</li>
+        <li>Lynn, S. J. y Kirsch, I. (2006). <em>Essentials of Clinical Hypnosis</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

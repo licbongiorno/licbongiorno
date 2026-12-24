@@ -37,6 +37,8 @@ Una persona siente alivio apenas toma un analgésico, antes de que haga efecto. 
 - **No justifica tratamientos sin evidencia.** Muchas terapias alternativas funcionan por placebo, no por lo que dicen.
 - **La relación con el profesional** forma parte del efecto.
 
+Sobre la expectativa, leé [Irving Kirsch](/recursos/irving-kirsch-y-la-expectativa/) y [Franz Mesmer](/recursos/franz-mesmer-y-el-magnetismo-animal/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es el efecto placebo?

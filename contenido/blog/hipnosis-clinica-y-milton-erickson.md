@@ -79,6 +79,8 @@ Si vas a probar hipnosis para un problema de salud, contale a quien te trata, y 
 
 Tiene respaldo, con las limitaciones dichas, como complemento para el dolor y para el síndrome de intestino irritable. No tiene respaldo la hipnosis como recuperadora de recuerdos fieles, ni como cura general, ni la idea de que la técnica de Erickson sea por sí sola superior. Este tema se ubica dentro de la práctica clínica actual; podés orientarte con el [mapa de la psicología](/recursos/mapa-de-la-psicologia/) y el [glosario clínico](/glosario-clinico/).
 
+Para la historia y la evidencia, leé [los autores de la hipnosis](/recursos/autores-de-la-hipnosis/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la hipnosis clínica?

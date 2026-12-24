@@ -33,6 +33,8 @@ Viene del magnetismo animal de Franz Mesmer en el siglo XVIII y de los espectác
 
 La hipnosis produce cambios reales en la experiencia y en la actividad cerebral, y puede ser útil en terapia. Lo que es un mito es el control de la voluntad.
 
+Para la historia y la evidencia, leé [los autores de la hipnosis](/recursos/autores-de-la-hipnosis/).
+
 ## Preguntas frecuentes
 
 ### ¿Cualquiera puede ser hipnotizado?
