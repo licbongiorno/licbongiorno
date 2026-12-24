@@ -37,6 +37,8 @@ Alguien con deudas olvida un turno médico. No es descuido: la preocupación le 
 
 Sobre cómo las deudas pesan en la salud mental, leé [las deudas y la salud mental](/recursos/las-deudas-y-la-salud-mental/).
 
+Sobre la desigualdad y la salud, leé [Wilkinson y Pickett](/recursos/wilkinson-y-pickett-la-desigualdad-y-la-salud/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la visión de túnel?

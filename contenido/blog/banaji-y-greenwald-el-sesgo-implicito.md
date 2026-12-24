@@ -34,6 +34,8 @@ Alguien está convencido de no tener prejuicios, pero en una entrevista de traba
 - **Fiabilidad modesta.** El mismo individuo puede obtener resultados distintos en días distintos.
 - **No es un diagnóstico.** No sirve para decir si una persona es prejuiciosa.
 
+Sobre la discriminación cotidiana, leé [Derald Wing Sue y las microagresiones](/recursos/derald-wing-sue-y-las-microagresiones/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es el test de asociación implícita?

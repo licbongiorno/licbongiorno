@@ -72,6 +72,8 @@ Sobre quienes abrieron el camino, leé [Evelyn Hooker](/recursos/evelyn-hooker/)
 
 Sobre las familias con madres lesbianas o padres gays, leé [Susan Golombok y las familias modernas](/recursos/susan-golombok-y-las-familias-modernas/).
 
+Sobre el estigma y la salud mental, leé [Ilan Meyer y el estrés de minoría](/recursos/ilan-meyer-y-el-estres-de-minoria/) y [las terapias de conversión y su daño](/recursos/las-terapias-de-conversion-y-su-dano/).
+
 ## Para seguir
 
 Lecturas: Ley 26.618 de matrimonio igualitario (2010). Ley 26.743 de identidad de género (sancionada el 9 de mayo de 2012). Organización Mundial de la Salud, Clasificación Internacional de Enfermedades, 11.ª revisión (CIE-11, aprobada en 2019).

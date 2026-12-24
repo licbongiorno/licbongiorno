@@ -1,0 +1,155 @@
+<!--{
+  "ruta": "/laboratorio-de-la-discriminacion-cotidiana/",
+  "titulo": "Laboratorio de la discriminación cotidiana",
+  "descripcion": "Ejercicios sobre discriminación: lo que aprendiste de chico, las microagresiones, el estrés de esconderse y cómo ser apoyo para alguien.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Discriminación cotidiana",
+      "/laboratorio-de-la-discriminacion-cotidiana/"
+    ]
+  ],
+  "antetitulo": "Psicología de la discriminación",
+  "h1": "Laboratorio de la <em>discriminación cotidiana</em>",
+  "bajada": "La discriminación también está en lo pequeño. Estos ejercicios toman a los Clark, Ilan Meyer, Caitlin Ryan y Derald Wing Sue.",
+  "respuesta": "El laboratorio de la discriminación cotidiana propone ejercicios inspirados en Kenneth y Mamie Clark, Ilan Meyer, Caitlin Ryan y Derald Wing Sue: revisar los mensajes que aprendiste de chico, reconocer microagresiones, pensar el costo de esconderse y practicar cómo ser apoyo.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de la discriminación cotidiana",
+  "articulos": [
+    "autores-de-la-psicologia-de-la-discriminacion",
+    "kenneth-y-mamie-clark",
+    "ilan-meyer-y-el-estres-de-minoria",
+    "caitlin-ryan-y-la-aceptacion-familiar",
+    "derald-wing-sue-y-las-microagresiones",
+    "wilkinson-y-pickett-la-desigualdad-y-la-salud"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios invitan a mirar la discriminación desde los dos lados: la que vivimos y la que podemos ejercer sin darnos cuenta.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Los Clark mostraron que los chicos aprenden muy temprano los mensajes sobre su grupo. Meyer, el costo del estigma. Ryan, el poder de la aceptación. Sue, las microagresiones.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-de-la-discriminacion/">los autores de la psicología de la discriminación</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin juicio.</strong> Todos tenemos sesgos.</li>
+        <li><strong>A tu ritmo.</strong> Podés volver cuando quieras.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#aprendido">Lo que aprendiste de chico</a>
+      <a href="#micro">Las microagresiones</a>
+      <a href="#esconder">El costo de esconderse</a>
+      <a href="#apoyo">Ser apoyo</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="aprendido" aria-labelledby="t-aprendido">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-aprendido">Lo que aprendiste de chico</h2>
+      <p class="lab-estacion__bajada">Los Clark mostraron que los mensajes sociales se absorben muy temprano.</p>
+      <form class="lab-tarjeta" data-lab-form="aprendido" data-lab-form-titulo="Lo que aprendiste de chico" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ap-msj">Un mensaje sobre algún grupo que escuché de chico y hoy pongo en duda</label><textarea class="lab-texto" id="ap-msj" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/kenneth-y-mamie-clark/">Kenneth y Mamie Clark</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="micro" aria-labelledby="t-micro">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-micro">Las microagresiones</h2>
+      <p class="lab-estacion__bajada">Sue describió comentarios cotidianos que transmiten desprecio.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Con las microagresiones, me pasa más que">
+          <label class="opcion"><input type="radio" name="di-mic" value="recibo" checked><span>Las recibo</span></label>
+          <label class="opcion"><input type="radio" name="di-mic" value="hago"><span>Quizás las hago</span></label>
+          <label class="opcion"><input type="radio" name="di-mic" value="ambas"><span>Las dos cosas</span></label>
+          <label class="opcion"><input type="radio" name="di-mic" value="nose"><span>No sé</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="recibo"><p>Me dicen cosas que me lastiman.</p></div>
+        <div class="lab-panel" data-lab-panel="hago"><p>Sin darme cuenta.</p></div>
+        <div class="lab-panel" data-lab-panel="ambas"><p>Según el contexto.</p></div>
+        <div class="lab-panel" data-lab-panel="nose"><p>Nunca lo pensé.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="micro" data-lab-form-titulo="Las microagresiones" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="mi-ej">Un ejemplo</label><textarea class="lab-texto" id="mi-ej" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/derald-wing-sue-y-las-microagresiones/">Derald Wing Sue</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="esconder" aria-labelledby="t-esconder">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-esconder">El costo de esconderse</h2>
+      <p class="lab-estacion__bajada">Meyer mostró que ocultar la identidad es un estresor.</p>
+      <form class="lab-tarjeta" data-lab-form="esconder" data-lab-form-titulo="El costo de esconderse" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="es-que">Algo de mí que alguna vez escondí por miedo al rechazo y cómo me afectó</label><textarea class="lab-texto" id="es-que" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/ilan-meyer-y-el-estres-de-minoria/">Ilan Meyer</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="apoyo" aria-labelledby="t-apoyo">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-apoyo">Ser apoyo</h2>
+      <p class="lab-estacion__bajada">Ryan mostró que pequeños gestos de aceptación protegen.</p>
+      <form class="lab-tarjeta" data-lab-form="apoyo" data-lab-form-titulo="Ser apoyo" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="apo-gesto">Un gesto concreto de apoyo que podría tener con alguien que es discriminado</label><textarea class="lab-texto" id="apo-gesto" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/caitlin-ryan-y-la-aceptacion-familiar/">Caitlin Ryan</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="discriminacion-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Recordar situaciones de discriminación puede doler. Si algo te moviliza mucho, buscá apoyo. Si estás en riesgo, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre discriminación y desigualdad: . También está el <a href="/laboratorio-de-las-familias-de-hoy/">laboratorio de las familias de hoy</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Clark, K. B. y Clark, M. P. (1947). Racial identification and preference in Negro children.</li>
+        <li>Meyer, I. H. (2003). Prejudice, social stress, and mental health.</li>
+        <li>Sue, D. W. et al. (2007). Racial microaggressions in everyday life.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

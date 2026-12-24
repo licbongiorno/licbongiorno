@@ -33,6 +33,8 @@ Una chica en una clase de matemática llena de varones duda antes de responder, 
 
 - **La replicación.** Metaanálisis y replicaciones grandes encontraron efectos más pequeños y variables que los primeros estudios. El fenómeno se sigue debatiendo.
 
+Para otros autores, leé [los autores de la psicología de la discriminación](/recursos/autores-de-la-psicologia-de-la-discriminacion/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la amenaza del estereotipo?

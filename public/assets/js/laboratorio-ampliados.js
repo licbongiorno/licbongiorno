@@ -1145,6 +1145,13 @@
   {"t": "Conviene que el nuevo adulto se encargue de la disciplina desde el principio.", "r": "a", "e": "Ayuda que primero construya un vínculo."},
   {"t": "La mayoría de los chicos se adapta bien con el tiempo después del divorcio.", "r": "b", "e": "Según los estudios de Hetherington."}
   ]);
+  LAB.quiz("discriminacion-mitos", [
+  {"t": "El trabajo de los Clark fue citado en el fallo que terminó con la segregación escolar en Estados Unidos.", "r": "b", "e": "Brown contra la Junta de Educación, 1954."},
+  {"t": "El mayor malestar de las personas LGBTIQ+ se debe a su orientación.", "r": "a", "e": "Meyer lo explica por el estigma y la discriminación."},
+  {"t": "La aceptación familiar protege la salud mental de los jóvenes LGBTIQ+.", "r": "b", "e": "Según los estudios de Caitlin Ryan."},
+  {"t": "Las terapias de conversión funcionan si la persona quiere cambiar.", "r": "a", "e": "No hay evidencia de que funcionen y causan daño."},
+  {"t": "Wilkinson y Pickett relacionaron la desigualdad con más problemas de salud mental.", "r": "b", "e": "En Desigualdad, de 2009."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

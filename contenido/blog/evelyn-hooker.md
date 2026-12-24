@@ -35,6 +35,8 @@ Hoy, la psicología afirma que la orientación sexual no es un trastorno. Hooker
 - **Una muestra chica,** pero con un diseño cuidadoso.
 - Más en [la diversidad sexual](/recursos/diversidad-sexual-e-identidad-de-genero/).
 
+Para otros autores, leé [los autores de la psicología de la discriminación](/recursos/autores-de-la-psicologia-de-la-discriminacion/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué mostró Evelyn Hooker?
