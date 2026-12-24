@@ -1229,6 +1229,13 @@
   {"t": "Al recordar algo, el recuerdo puede modificarse.", "r": "b", "e": "Es la reconsolidación."},
   {"t": "Hay un solo sistema de memoria en el cerebro.", "r": "a", "e": "Hay varios, según Squire."}
   ]);
+  LAB.quiz("atencion-mitos", [
+  {"t": "Podemos hacer dos tareas exigentes a la vez sin perder rendimiento.", "r": "a", "e": "En general alternamos, con costo."},
+  {"t": "Podemos mover la atención sin mover los ojos.", "r": "b", "e": "Lo mostró Posner."},
+  {"t": "Siempre notaríamos si cambia la persona con la que hablamos.", "r": "a", "e": "Cerca de la mitad no lo notó en el experimento de la puerta."},
+  {"t": "En tareas monótonas, la vigilancia cae con el tiempo.", "r": "b", "e": "Lo mostró Mackworth."},
+  {"t": "Hablar por celular con manos libres al manejar no afecta la atención.", "r": "a", "e": "La conversación consume atención."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

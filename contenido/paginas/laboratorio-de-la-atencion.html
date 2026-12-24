@@ -1,0 +1,156 @@
+<!--{
+  "ruta": "/laboratorio-de-la-atencion/",
+  "titulo": "Laboratorio de la atención: el foco y la distracción",
+  "descripcion": "Ejercicios de atención: tu fiesta de cóctel, un Stroop casero, tu mapa de multitarea y un plan para cuidar la atención en el día.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Atención",
+      "/laboratorio-de-la-atencion/"
+    ]
+  ],
+  "antetitulo": "Psicología de la atención",
+  "h1": "Laboratorio de la <em>atención</em>",
+  "bajada": "La atención es un foco. Estos ejercicios toman a Cherry, Stroop, Mackworth y la investigación sobre multitarea.",
+  "respuesta": "El laboratorio de la atención propone ejercicios inspirados en Colin Cherry, John Ridley Stroop, Norman Mackworth y la investigación sobre multitarea: notar qué captás de lo que no atendés, probar un efecto Stroop casero, revisar tu multitarea y planificar pausas.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de la atención",
+  "articulos": [
+    "autores-de-la-psicologia-de-la-atencion",
+    "colin-cherry-y-la-fiesta-de-coctel",
+    "el-efecto-stroop",
+    "norman-mackworth-y-la-vigilancia",
+    "la-multitarea-que-dice-la-evidencia",
+    "la-ceguera-al-cambio"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios no diagnostican dificultades de atención.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Cherry estudió la atención auditiva. Stroop, la interferencia de la lectura. Mackworth, cómo cae la vigilancia. La investigación sobre multitarea muestra el costo de alternar.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-de-la-atencion/">los autores de la psicología de la atención</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin examen.</strong> Distraerse es humano.</li>
+        <li><strong>A tu ritmo.</strong> Podés volver cuando quieras.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#coctel">Tu fiesta de cóctel</a>
+      <a href="#stroop">Un Stroop casero</a>
+      <a href="#multi">Tu multitarea</a>
+      <a href="#pausas">Cuidar la atención</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="coctel" aria-labelledby="t-coctel">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-coctel">Tu fiesta de cóctel</h2>
+      <p class="lab-estacion__bajada">Cherry estudió cómo seguimos una voz entre muchas.</p>
+      <form class="lab-tarjeta" data-lab-form="coctel" data-lab-form-titulo="Tu fiesta de cóctel" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="co-not">La última vez que, sin prestar atención, escuché mi nombre o algo importante en medio del ruido</label><textarea class="lab-texto" id="co-not" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/colin-cherry-y-la-fiesta-de-coctel/">Colin Cherry</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="stroop" aria-labelledby="t-stroop">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-stroop">Un Stroop casero</h2>
+      <p class="lab-estacion__bajada">Escribí en un papel nombres de colores con lápices de otro color y nombrá el color de la tinta lo más rápido que puedas.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Me resultó">
+          <label class="opcion"><input type="radio" name="at-str" value="facil" checked><span>Fácil</span></label>
+          <label class="opcion"><input type="radio" name="at-str" value="lento"><span>Más lento</span></label>
+          <label class="opcion"><input type="radio" name="at-str" value="dif"><span>Difícil</span></label>
+          <label class="opcion"><input type="radio" name="at-str" value="muy"><span>Muy difícil</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="facil"><p>Casi sin errores.</p></div>
+        <div class="lab-panel" data-lab-panel="lento"><p>Tuve que frenar.</p></div>
+        <div class="lab-panel" data-lab-panel="dif"><p>Me equivoqué varias veces.</p></div>
+        <div class="lab-panel" data-lab-panel="muy"><p>Leía la palabra sin querer.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="stroop" data-lab-form-titulo="Un Stroop casero" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="st-not">Qué noté</label><textarea class="lab-texto" id="st-not" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/el-efecto-stroop/">el efecto Stroop</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="multi" aria-labelledby="t-multi">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-multi">Tu multitarea</h2>
+      <p class="lab-estacion__bajada">Alternar tareas tiene un costo de tiempo y errores.</p>
+      <form class="lab-tarjeta" data-lab-form="multi" data-lab-form-titulo="Tu multitarea" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="mu-cuando">En qué momentos hago varias cosas a la vez</label><textarea class="lab-texto" id="mu-cuando" rows="1"></textarea></div>
+          <div><label for="mu-una">Una tarea que voy a hacer sin interrupciones</label><textarea class="lab-texto" id="mu-una" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/la-multitarea-que-dice-la-evidencia/">la multitarea</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="pausas" aria-labelledby="t-pausas">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-pausas">Cuidar la atención</h2>
+      <p class="lab-estacion__bajada">Mackworth mostró que la vigilancia cae tras unos 30 minutos en tareas monótonas.</p>
+      <form class="lab-tarjeta" data-lab-form="pausas" data-lab-form-titulo="Cuidar la atención" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="pa-plan">Cuándo y cómo voy a hacer pausas en mi día</label><textarea class="lab-texto" id="pa-plan" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/norman-mackworth-y-la-vigilancia/">Norman Mackworth</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="atencion-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si las dificultades de atención afectan mucho tu vida diaria, consultá con un profesional.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre atención: . También está el <a href="/laboratorio-de-la-memoria-cotidiana/">laboratorio de la memoria cotidiana</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Cherry, E. C. (1953). Some experiments on the recognition of speech.</li>
+        <li>Stroop, J. R. (1935). Studies of interference in serial verbal reactions.</li>
+        <li>Posner, M. I. y Petersen, S. E. (1990). The attention system of the human brain.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

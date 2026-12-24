@@ -44,6 +44,8 @@ Un conductor dice: «Lo miré y no lo vi». Puede ser cierto.
 - **No todos fallan.** Depende de la tarea y de la persona.
 - Más en [Anne Treisman](/recursos/anne-treisman-y-la-integracion-de-rasgos/).
 
+Sobre un fenómeno pariente, leé [la ceguera al cambio](/recursos/la-ceguera-al-cambio/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la ceguera por falta de atención?

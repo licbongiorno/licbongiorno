@@ -35,6 +35,8 @@ Alguien que estudia con música y no recuerda la letra de ninguna canción. Broa
 - **El filtro no es total.** Treisman propuso un filtro atenuador.
 - Más en [Anne Treisman](/recursos/anne-treisman-y-la-integracion-de-rasgos/).
 
+Para más autores, leé [los autores de la psicología de la atención](/recursos/autores-de-la-psicologia-de-la-atencion/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es el modelo del filtro?

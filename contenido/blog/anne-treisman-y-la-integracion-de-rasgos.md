@@ -35,6 +35,8 @@ Alguien que ve pasar un auto y después jura que era azul con rayas, cuando era 
 - **La teoría se revisó** con modelos más recientes.
 - Más en [Donald Broadbent](/recursos/donald-broadbent-y-el-filtro-atencional/).
 
+Para más autores, leé [los autores de la psicología de la atención](/recursos/autores-de-la-psicologia-de-la-atencion/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la integración de rasgos?
