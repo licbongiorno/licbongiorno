@@ -1,0 +1,154 @@
+<!--{
+  "ruta": "/laboratorio-del-ritmo-del-sueno/",
+  "titulo": "Laboratorio del ritmo del sueño: Borbély y Dement",
+  "descripcion": "Ejercicios de psicología del sueño: tu reloj interno, la presión de sueño, tu deuda de sueño y el sueño adolescente.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Ritmo del sueño",
+      "/laboratorio-del-ritmo-del-sueno/"
+    ]
+  ],
+  "antetitulo": "Psicología del sueño",
+  "h1": "Laboratorio <em>del ritmo del sueño</em>",
+  "bajada": "¿Sos de la mañana o de la noche? Estos ejercicios toman a Alexander Borbély, William Dement y Mary Carskadon.",
+  "respuesta": "El laboratorio del ritmo del sueño propone ejercicios inspirados en Alexander Borbély, William Dement y Mary Carskadon: conocer tu reloj interno, observar la presión de sueño, calcular tu deuda de sueño y pensar el sueño en la adolescencia.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio del ritmo del sueño",
+  "articulos": [
+    "autores-de-la-psicologia-del-sueno",
+    "alexander-borbely-y-los-dos-procesos",
+    "william-dement",
+    "mary-carskadon-y-el-sueno-adolescente"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios no diagnostican trastornos del sueño. Sirven para observar cómo dormís y qué soñás.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Alexander Borbély explicó el sueño con dos procesos: la presión que se acumula y el reloj interno. William Dement mostró que el sueño perdido se acumula como deuda. Mary Carskadon descubrió que en la adolescencia el reloj se atrasa.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-del-sueno/">los autores de la psicología del sueño</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con una libreta cerca de la cama.</strong> Algunos ejercicios lo piden.</li>
+        <li><strong>Durante varios días.</strong> El sueño cambia de noche a noche.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#reloj">Tu reloj interno</a>
+      <a href="#presion">La presión de sueño</a>
+      <a href="#deuda">Tu deuda de sueño</a>
+      <a href="#adolescente">El sueño adolescente</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="reloj" aria-labelledby="t-reloj">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-reloj">Tu reloj interno</h2>
+      <p class="lab-estacion__bajada">El proceso C marca momentos de más y menos alerta.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Cuándo tenés más energía">
+          <label class="opcion"><input type="radio" name="su-crono" value="manana" checked><span>A la mañana</span></label>
+          <label class="opcion"><input type="radio" name="su-crono" value="tarde"><span>A la tarde</span></label>
+          <label class="opcion"><input type="radio" name="su-crono" value="noche"><span>A la noche</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="manana"><p>Me despierto con energía.</p></div>
+        <div class="lab-panel" data-lab-panel="tarde"><p>Mi mejor momento es después del mediodía.</p></div>
+        <div class="lab-panel" data-lab-panel="noche"><p>Me activo cuando oscurece.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="reloj" data-lab-form-titulo="Tu reloj interno" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="re-libre">A qué hora me dormiría y me despertaría sin obligaciones</label><textarea class="lab-texto" id="re-libre" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/alexander-borbely-y-los-dos-procesos/">Alexander Borbély</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="presion" aria-labelledby="t-presion">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-presion">La presión de sueño</h2>
+      <p class="lab-estacion__bajada">El proceso S crece mientras estás despierto.</p>
+      <form class="lab-tarjeta" data-lab-form="presion" data-lab-form-titulo="La presión de sueño" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="pr-siesta">Cuándo y cuánto duermo siesta</label><textarea class="lab-texto" id="pr-siesta" rows="1"></textarea></div>
+          <div><label for="pr-efecto">Cómo afecta mi sueño de noche</label><textarea class="lab-texto" id="pr-efecto" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Una siesta corta y temprana suele no afectar.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="deuda" aria-labelledby="t-deuda">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-deuda">Tu deuda de sueño</h2>
+      <p class="lab-estacion__bajada">Dement mostró que el sueño perdido se acumula.</p>
+      <form class="lab-tarjeta" data-lab-form="deuda" data-lab-form-titulo="Tu deuda de sueño" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="de-semana">Cuántas horas duermo en la semana</label><textarea class="lab-texto" id="de-semana" rows="1"></textarea></div>
+          <div><label for="de-finde">Cuántas el fin de semana</label><textarea class="lab-texto" id="de-finde" rows="1"></textarea></div>
+          <div><label for="de-dif">Qué diferencia hay</label><textarea class="lab-texto" id="de-dif" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/william-dement/">William Dement</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="adolescente" aria-labelledby="t-adolescente">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-adolescente">El sueño adolescente</h2>
+      <p class="lab-estacion__bajada">Carskadon mostró que en la pubertad el reloj se atrasa.</p>
+      <form class="lab-tarjeta" data-lab-form="adolescente" data-lab-form-titulo="El sueño adolescente" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ad-recuerdo">Cómo dormía en mi adolescencia, o cómo duerme un adolescente cercano</label><textarea class="lab-texto" id="ad-recuerdo" rows="1"></textarea></div>
+          <div><label for="ad-mirar">Qué cambia si lo pienso como biología y no como pereza</label><textarea class="lab-texto" id="ad-mirar" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/mary-carskadon-y-el-sueno-adolescente/">Mary Carskadon</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="ritmo-sueno-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si roncás fuerte con pausas en la respiración, te dormís sin querer durante el día, actuás tus sueños o tenés pesadillas que vienen de un trauma, consultá con un profesional. Si estás en riesgo, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre psicología del sueño: el <a href="/laboratorio-de-la-noche-que-suena/">laboratorio de la noche que sueña</a>, el <a href="/laboratorio-de-las-pesadillas-y-los-suenos-lucidos/">laboratorio de las pesadillas y los sueños lúcidos</a>. También está el <a href="/laboratorio-de-insomnio/">laboratorio de insomnio</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Borbély, A. A. (1982). A two process model of sleep regulation.</li>
+        <li>Dement, W. C. (1999). <em>The Promise of Sleep</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

@@ -1,0 +1,153 @@
+<!--{
+  "ruta": "/laboratorio-de-la-noche-que-suena/",
+  "titulo": "Laboratorio de la noche que sueña: el REM y los sueños",
+  "descripcion": "Ejercicios de psicología del sueño: un diario de sueños, el sueño absurdo, lo que procesás de noche y tus sueños de peligro.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Noche que sueña",
+      "/laboratorio-de-la-noche-que-suena/"
+    ]
+  ],
+  "antetitulo": "Psicología del sueño",
+  "h1": "Laboratorio de <em>la noche que sueña</em>",
+  "bajada": "¿Qué hace tu cerebro mientras dormís? Estos ejercicios toman a Aserinsky y Kleitman, Michel Jouvet, Allan Hobson y Rosalind Cartwright.",
+  "respuesta": "El laboratorio de la noche que sueña propone ejercicios inspirados en Aserinsky y Kleitman, Michel Jouvet, Allan Hobson y Rosalind Cartwright: llevar un diario de sueños, mirar un sueño absurdo, relacionar sueños con emociones del día y notar qué te preocupa de noche.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de la noche que sueña",
+  "articulos": [
+    "autores-de-la-psicologia-del-sueno",
+    "aserinsky-y-kleitman-el-descubrimiento-del-rem",
+    "michel-jouvet-y-el-sueno-paradojico",
+    "allan-hobson-y-la-activacion-sintesis",
+    "rosalind-cartwright-y-los-suenos-en-la-depresion"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios no diagnostican trastornos del sueño. Sirven para observar cómo dormís y qué soñás.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Aserinsky y Kleitman descubrieron el sueño REM. Michel Jouvet mostró que en ese momento el cerebro está activo y el cuerpo, quieto. Allan Hobson propuso que los sueños son el cerebro armando historias. Rosalind Cartwright encontró que los sueños ayudan a procesar emociones.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-del-sueno/">los autores de la psicología del sueño</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con una libreta cerca de la cama.</strong> Algunos ejercicios lo piden.</li>
+        <li><strong>Durante varios días.</strong> El sueño cambia de noche a noche.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#diario">Un diario de sueños</a>
+      <a href="#absurdo">El sueño absurdo</a>
+      <a href="#emocion">Lo que procesás de noche</a>
+      <a href="#cuerpo">El cuerpo quieto</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="diario" aria-labelledby="t-diario">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-diario">Un diario de sueños</h2>
+      <p class="lab-estacion__bajada">Recordamos más los sueños si los anotamos al despertar.</p>
+      <form class="lab-tarjeta" data-lab-form="diario" data-lab-form-titulo="Un diario de sueños" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="di-sueno">Lo que recuerdo de mi último sueño</label><textarea class="lab-texto" id="di-sueno" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/aserinsky-y-kleitman-el-descubrimiento-del-rem/">Aserinsky y Kleitman</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="absurdo" aria-labelledby="t-absurdo">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-absurdo">El sueño absurdo</h2>
+      <p class="lab-estacion__bajada">Hobson propuso que el cerebro arma historias con señales sin orden.</p>
+      <form class="lab-tarjeta" data-lab-form="absurdo" data-lab-form-titulo="El sueño absurdo" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ab-raro">Un detalle absurdo de un sueño</label><textarea class="lab-texto" id="ab-raro" rows="1"></textarea></div>
+          <div><label for="ab-mira">¿Le busco sentido o lo dejo pasar?</label><textarea class="lab-texto" id="ab-mira" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/allan-hobson-y-la-activacion-sintesis/">Allan Hobson</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="emocion" aria-labelledby="t-emocion">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-emocion">Lo que procesás de noche</h2>
+      <p class="lab-estacion__bajada">Cartwright encontró que los sueños se relacionan con lo que nos preocupa.</p>
+      <form class="lab-tarjeta" data-lab-form="emocion" data-lab-form-titulo="Lo que procesás de noche" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="em-dia">Algo que me preocupó durante el día</label><textarea class="lab-texto" id="em-dia" rows="1"></textarea></div>
+          <div><label for="em-sueno">¿Apareció de algún modo en un sueño?</label><textarea class="lab-texto" id="em-sueno" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/rosalind-cartwright-y-los-suenos-en-la-depresion/">Rosalind Cartwright</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="cuerpo" aria-labelledby="t-cuerpo">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-cuerpo">El cuerpo quieto</h2>
+      <p class="lab-estacion__bajada">Jouvet mostró que en el REM el cuerpo se paraliza.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Alguna vez">
+          <label class="opcion"><input type="radio" name="su-cuerpo" value="paralisis" checked><span>Me desperté sin poder moverme</span></label>
+          <label class="opcion"><input type="radio" name="su-cuerpo" value="hablar"><span>Hablé o me moví dormido</span></label>
+          <label class="opcion"><input type="radio" name="su-cuerpo" value="nada"><span>No me pasó</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="paralisis"><p>Parálisis del sueño.</p></div>
+        <div class="lab-panel" data-lab-panel="hablar"><p>Me lo contaron.</p></div>
+        <div class="lab-panel" data-lab-panel="nada"><p>Que yo sepa.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="cuerpo" data-lab-form-titulo="El cuerpo quieto" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="cu-nota">Qué sentí o qué me contaron</label><textarea class="lab-texto" id="cu-nota" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Si actuás tus sueños con frecuencia, consultá con un médico. Más en <a href="/recursos/michel-jouvet-y-el-sueno-paradojico/">Michel Jouvet</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="noche-suena-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si roncás fuerte con pausas en la respiración, te dormís sin querer durante el día, actuás tus sueños o tenés pesadillas que vienen de un trauma, consultá con un profesional. Si estás en riesgo, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre psicología del sueño: el <a href="/laboratorio-del-ritmo-del-sueno/">laboratorio del ritmo del sueño</a>, el <a href="/laboratorio-de-las-pesadillas-y-los-suenos-lucidos/">laboratorio de las pesadillas y los sueños lúcidos</a>. También está el <a href="/laboratorio-de-insomnio/">laboratorio de insomnio</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Aserinsky, E. y Kleitman, N. (1953). Regularly occurring periods of eye motility.</li>
+        <li>Hobson, J. A. (2002). <em>Dreaming</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

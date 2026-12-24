@@ -837,6 +837,27 @@
   { t: "Estos ejercicios sirven para acercarse a la propia psique, no para diagnosticarla.", r: "b", e: "Y si una imagen te angustia, el laboratorio sugiere dejarla y volver a la respiración. Este trabajo, en la terapia junguiana, se acompaña con tiempo." },
   ]);
 
+  LAB.quiz("ritmo-sueno-mitos", [
+  {"t": "Según Borbély, el sueño se regula por la presión de sueño y por un reloj interno.", "r": "b", "e": "El modelo de dos procesos."},
+  {"t": "Una siesta larga a la tarde no afecta el sueño nocturno.", "r": "a", "e": "Puede gastar la presión de sueño."},
+  {"t": "El sueño perdido en la semana se recupera del todo durmiendo más el domingo.", "r": "a", "e": "La deuda no se paga del todo."},
+  {"t": "Los adolescentes se duermen tarde solo por pereza.", "r": "a", "e": "Su reloj biológico se atrasa."},
+  {"t": "Dement fundó el primer centro de trastornos del sueño.", "r": "b", "e": "En Stanford, en 1970."}
+  ]);
+  LAB.quiz("noche-suena-mitos", [
+  {"t": "El sueño REM se descubrió en 1953.", "r": "b", "e": "Aserinsky y Kleitman."},
+  {"t": "Solo se sueña en el sueño REM.", "r": "a", "e": "También fuera del REM, aunque menos vívido."},
+  {"t": "Durante el REM el cuerpo está casi paralizado.", "r": "b", "e": "Jouvet lo mostró."},
+  {"t": "Hobson propuso que los sueños esconden deseos disfrazados.", "r": "a", "e": "Eso era Freud; Hobson lo discutió."},
+  {"t": "Cartwright encontró relación entre los sueños y la recuperación emocional.", "r": "b", "e": "En personas que se divorciaban."}
+  ]);
+  LAB.quiz("pesadillas-lucidos-mitos", [
+  {"t": "Soñar que nos persiguen es muy común.", "r": "b", "e": "Revonsuo lo explicó como simulación."},
+  {"t": "Las pesadillas frecuentes no tienen tratamiento.", "r": "a", "e": "La terapia de ensayo en imaginación ayuda."},
+  {"t": "En la terapia de ensayo en imaginación, la nueva versión tiene que tener un final feliz.", "r": "a", "e": "Puede cambiarse como la persona quiera."},
+  {"t": "Los sueños lúcidos fueron demostrados en laboratorio.", "r": "b", "e": "Con señales de los ojos."},
+  {"t": "Si una pesadilla viene de un trauma, conviene trabajarla con un profesional.", "r": "b", "e": "Recordar puede angustiar."}
+  ]);
   LAB.quiz("cuerpo-emocion-mitos", [
   {"t": "Para James, sentimos la emoción a través de los cambios del cuerpo.", "r": "b", "e": "«Estamos tristes porque lloramos»."},
   {"t": "Cannon criticó que los cambios corporales son lentos y parecidos en distintas emociones.", "r": "b", "e": "La crítica de Cannon y Bard."},

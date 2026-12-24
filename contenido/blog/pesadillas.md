@@ -73,6 +73,8 @@ Cuando las pesadillas aparecen después de un hecho traumático, el trabajo se o
 
 El estudio de Krakow y colaboradores (2001) fue con mujeres sobrevivientes de agresión sexual con pesadillas crónicas; los resultados fueron alentadores, pero es una población específica y no alcanza para generalizar a todos los casos. Desde entonces, se ha investigado la técnica en otras poblaciones, y hoy se la considera una de las intervenciones con mejor respaldo para pesadillas, aunque no funciona igual en todas las personas. En cambio, la lectura simbólica de las pesadillas es una teoría clínica, no un hecho medido: sirve cuando hace sentido para la persona, no como verdad objetiva. Por último, ciertos medicamentos y algunas condiciones médicas pueden provocar pesadillas, por lo que conviene consultarlo con el médico antes de atribuirlo todo a lo emocional. No se debe suspender ninguna medicación por cuenta propia.
 
+Sobre una técnica para cambiar pesadillas frecuentes, leé [la terapia de ensayo en imaginación](/recursos/la-terapia-de-ensayo-en-imaginacion/).
+
 ## Preguntas frecuentes
 
 ### ¿Por qué tengo pesadillas todas las noches?

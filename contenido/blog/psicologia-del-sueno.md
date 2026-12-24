@@ -64,6 +64,8 @@ Dormir poco una noche y estar más irritable al día siguiente es el más conoci
 
 Conviene consultar si el mal dormir dura más de unas semanas y afecta tu día, si hay ronquidos fuertes con pausas o somnolencia al manejar, si aparecen tristeza o angustia persistentes, o si dependés de pastillas para dormir. La puerta de entrada puede ser el médico clínico o el de cabecera; un psicólogo con formación en TCC-I y, según el caso, un especialista en medicina del sueño. Un tratamiento serio no promete que vayas a dormir como a los veinte años: apunta a mejorar el sueño y cómo te sentís de día.
 
+Para los investigadores del sueño, leé [los autores de la psicología del sueño](/recursos/autores-de-la-psicologia-del-sueno/).
+
 ## Preguntas frecuentes
 
 ### ¿Cuántas horas hay que dormir?

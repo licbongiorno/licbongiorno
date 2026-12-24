@@ -69,6 +69,8 @@ Con enfoque integrativo, se combinan las herramientas de la **TCC-I** (horarios,
 
 Podés ver también [estrés crónico y cuerpo](/recursos/estres-cronico-y-cuerpo/) y [respiración y emociones](/recursos/respiracion-y-emociones/).
 
+Sobre por qué una siesta larga dificulta dormir de noche, leé [Alexander Borbély y los dos procesos](/recursos/alexander-borbely-y-los-dos-procesos/).
+
 ## Preguntas frecuentes
 
 ### ¿Por qué me despierto a las tres de la mañana?

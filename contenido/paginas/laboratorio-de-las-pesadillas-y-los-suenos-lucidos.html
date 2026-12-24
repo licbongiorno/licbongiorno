@@ -1,0 +1,155 @@
+<!--{
+  "ruta": "/laboratorio-de-las-pesadillas-y-los-suenos-lucidos/",
+  "titulo": "Laboratorio de las pesadillas y los sueños lúcidos",
+  "descripcion": "Ejercicios de psicología del sueño: tus sueños de peligro, reescribir una pesadilla, ensayarla y preguntarte si estás soñando.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Pesadillas y sueños lúcidos",
+      "/laboratorio-de-las-pesadillas-y-los-suenos-lucidos/"
+    ]
+  ],
+  "antetitulo": "Psicología del sueño",
+  "h1": "Laboratorio de <em>las pesadillas y los sueños lúcidos</em>",
+  "bajada": "¿Se puede cambiar una pesadilla? Estos ejercicios toman a Antti Revonsuo, la terapia de ensayo en imaginación y Stephen LaBerge.",
+  "respuesta": "El laboratorio de las pesadillas y los sueños lúcidos propone ejercicios inspirados en Antti Revonsuo, la terapia de ensayo en imaginación y Stephen LaBerge: reconocer tus sueños de peligro, reescribir una pesadilla, ensayar la nueva versión y practicar la pregunta de si estás soñando.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de las pesadillas y los sueños lúcidos",
+  "articulos": [
+    "autores-de-la-psicologia-del-sueno",
+    "antti-revonsuo-y-la-simulacion-de-amenazas",
+    "la-terapia-de-ensayo-en-imaginacion",
+    "stephen-laberge-y-los-suenos-lucidos"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios no diagnostican trastornos del sueño. Sirven para observar cómo dormís y qué soñás.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Antti Revonsuo propuso que soñamos para ensayar peligros. La terapia de ensayo en imaginación ayuda a cambiar pesadillas frecuentes. Stephen LaBerge demostró que se puede saber que uno sueña mientras sueña.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-del-sueno/">los autores de la psicología del sueño</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con una libreta cerca de la cama.</strong> Algunos ejercicios lo piden.</li>
+        <li><strong>Durante varios días.</strong> El sueño cambia de noche a noche.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#peligro">Tus sueños de peligro</a>
+      <a href="#reescribir">Reescribir una pesadilla</a>
+      <a href="#ensayar">Ensayar la nueva versión</a>
+      <a href="#lucido">¿Estoy soñando?</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="peligro" aria-labelledby="t-peligro">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-peligro">Tus sueños de peligro</h2>
+      <p class="lab-estacion__bajada">Revonsuo propuso que los sueños simulan amenazas.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="El que más se repite">
+          <label class="opcion"><input type="radio" name="su-peligro" value="persecucion" checked><span>Persecución</span></label>
+          <label class="opcion"><input type="radio" name="su-peligro" value="caida"><span>Caída</span></label>
+          <label class="opcion"><input type="radio" name="su-peligro" value="examen"><span>Examen o llegar tarde</span></label>
+          <label class="opcion"><input type="radio" name="su-peligro" value="otro"><span>Otro</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="persecucion"><p>Alguien me persigue.</p></div>
+        <div class="lab-panel" data-lab-panel="caida"><p>Me caigo.</p></div>
+        <div class="lab-panel" data-lab-panel="examen"><p>No llego o no sé.</p></div>
+        <div class="lab-panel" data-lab-panel="otro"><p>Algo distinto.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="peligro" data-lab-form-titulo="Tus sueños de peligro" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="pe-ensayo">Qué estaría ensayando ese sueño</label><textarea class="lab-texto" id="pe-ensayo" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/antti-revonsuo-y-la-simulacion-de-amenazas/">Antti Revonsuo</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="reescribir" aria-labelledby="t-reescribir">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-reescribir">Reescribir una pesadilla</h2>
+      <p class="lab-estacion__bajada">La terapia de ensayo en imaginación propone cambiar el sueño despierto.</p>
+      <form class="lab-tarjeta" data-lab-form="reescribir" data-lab-form-titulo="Reescribir una pesadilla" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="rs-elegir">Una pesadilla leve que se repite (no una ligada a un trauma)</label><textarea class="lab-texto" id="rs-elegir" rows="1"></textarea></div>
+          <div><label for="rs-nueva">Cómo la cambiaría</label><textarea class="lab-texto" id="rs-nueva" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Si la pesadilla viene de un trauma, hacelo con un profesional. Más en <a href="/recursos/la-terapia-de-ensayo-en-imaginacion/">la terapia de ensayo en imaginación</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="ensayar" aria-labelledby="t-ensayar">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-ensayar">Ensayar la nueva versión</h2>
+      <p class="lab-estacion__bajada">La técnica pide repasar el sueño nuevo unos minutos al día.</p>
+      <form class="lab-tarjeta" data-lab-form="ensayar" data-lab-form-titulo="Ensayar la nueva versión" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="en-dias">Cuántos días lo voy a ensayar</label><textarea class="lab-texto" id="en-dias" rows="1"></textarea></div>
+          <div><label for="en-cambio">Qué noté después</label><textarea class="lab-texto" id="en-cambio" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Probá durante dos semanas.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="lucido" aria-labelledby="t-lucido">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-lucido">¿Estoy soñando?</h2>
+      <p class="lab-estacion__bajada">LaBerge propuso preguntarse varias veces al día si uno está soñando.</p>
+      <form class="lab-tarjeta" data-lab-form="lucido" data-lab-form-titulo="¿Estoy soñando?" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="lu-pregunta">Cuándo me lo voy a preguntar (por ejemplo, al cruzar una puerta)</label><textarea class="lab-texto" id="lu-pregunta" rows="1"></textarea></div>
+          <div><label for="lu-paso">¿Me pasó alguna vez saber que soñaba?</label><textarea class="lab-texto" id="lu-paso" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/stephen-laberge-y-los-suenos-lucidos/">Stephen LaBerge</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="pesadillas-lucidos-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si roncás fuerte con pausas en la respiración, te dormís sin querer durante el día, actuás tus sueños o tenés pesadillas que vienen de un trauma, consultá con un profesional. Si estás en riesgo, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre psicología del sueño: el <a href="/laboratorio-del-ritmo-del-sueno/">laboratorio del ritmo del sueño</a>, el <a href="/laboratorio-de-la-noche-que-suena/">laboratorio de la noche que sueña</a>. También está el <a href="/laboratorio-de-insomnio/">laboratorio de insomnio</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Revonsuo, A. (2000). The reinterpretation of dreams.</li>
+        <li>LaBerge, S. (1985). <em>Lucid Dreaming</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

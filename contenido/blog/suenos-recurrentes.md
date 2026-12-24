@@ -70,6 +70,8 @@ La idea de que un sueño recurrente señala un conflicto sin reconocer es una hi
 
 Por eso conviene mantener la humildad: el sueño recurrente es una pista, no una sentencia. Y cuando acompaña insomnio, angustia intensa o recuerdos de una situación traumática, vale la pena consultar sin esperar a entenderlo del todo; sobre el sueño, mirá también [insomnio](/recursos/insomnio/).
 
+Sobre por qué soñamos tanto con persecuciones, leé [Antti Revonsuo](/recursos/antti-revonsuo-y-la-simulacion-de-amenazas/).
+
 ## Preguntas frecuentes
 
 ### ¿Por qué tengo siempre el mismo sueño?
