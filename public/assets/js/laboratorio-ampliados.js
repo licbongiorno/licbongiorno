@@ -1250,6 +1250,13 @@
   {"t": "Si un perro no se reconoce en el espejo, no tiene ninguna conciencia de sí.", "r": "a", "e": "Los perros se guían más por el olfato."},
   {"t": "Las crías de ganso pueden seguir a una persona como si fuera su madre.", "r": "b", "e": "Es la impronta que describió Lorenz."}
   ]);
+  LAB.quiz("alimentacion-mitos", [
+  {"t": "Obligar a un chico a comer verduras hace que le gusten más.", "r": "a", "e": "Birch mostró que la presión reduce el gusto."},
+  {"t": "La restricción alimentaria intensa puede generar obsesión por la comida.", "r": "b", "e": "Lo mostró el experimento de Minnesota."},
+  {"t": "Usar el postre como premio enseña a valorar la verdura.", "r": "a", "e": "Enseña que la verdura es un castigo."},
+  {"t": "Comer por emociones siempre es un trastorno.", "r": "a", "e": "Es común; preocupa si es la única herramienta."},
+  {"t": "La terapia cognitivo-conductual mejorada tiene evidencia para la bulimia.", "r": "b", "e": "Es uno de los tratamientos con más respaldo."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

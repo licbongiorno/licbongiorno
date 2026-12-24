@@ -59,6 +59,8 @@ Conviene consultar si sentís que perdés el control al comer, si hay atracones 
 
 Sobre la imagen corporal positiva, leé [Tracy Tylka](/recursos/tracy-tylka-y-la-imagen-corporal-positiva/).
 
+Sobre comer por emociones, leé [la alimentación emocional](/recursos/la-alimentacion-emocional/).
+
 ## Para seguir
 
 Para entender mejor las señales del cuerpo, podés leer sobre [interocepción](/recursos/interocepcion/); para el marco general, [psiconutrición](/recursos/psiconutricion/).

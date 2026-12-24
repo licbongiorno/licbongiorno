@@ -88,6 +88,8 @@ Conviene consultar con el pediatra, y de ahí con el equipo que corresponda (nut
 
 Consultar a tiempo no es exagerar. Y nada de esto es culpa de quien cocina: la crianza influye, pero no explica sola por qué un niño come como come.
 
+Sobre cómo se forman los gustos, leé [Leann Birch](/recursos/leann-birch-y-los-gustos-infantiles/).
+
 ## Para seguir
 
 Ubicá este campo en el [mapa de la psicología](/recursos/mapa-de-la-psicologia/) y buscá los términos en el [glosario clínico](/glosario-clinico/). Para mirar áreas vecinas: [psiconutrición](/recursos/psiconutricion/) y [neurogastronomía](/recursos/neurogastronomia/).

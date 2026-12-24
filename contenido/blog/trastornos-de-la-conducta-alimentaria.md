@@ -64,6 +64,8 @@ Sobre el tratamiento cognitivo-conductual, leé [Christopher Fairburn](/recursos
 
 Sobre cómo vemos nuestro cuerpo, leé [los autores de la psicología de la imagen corporal](/recursos/autores-de-la-psicologia-de-la-imagen-corporal/).
 
+Para más autores, leé [los autores de la psicología de la alimentación](/recursos/autores-de-la-psicologia-de-la-alimentacion/).
+
 ## Para seguir
 
 - [Autoexigencia y perfeccionismo](/recursos/autoexigencia-y-perfeccionismo/)

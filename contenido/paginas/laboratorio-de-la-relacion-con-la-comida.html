@@ -1,0 +1,155 @@
+<!--{
+  "ruta": "/laboratorio-de-la-relacion-con-la-comida/",
+  "titulo": "Laboratorio de la relación con la comida",
+  "descripcion": "Ejercicios sobre la comida: tu historia de gustos, lo que te da asco, comer con emociones y una comida con atención, sin culpa ni dietas.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Relación con la comida",
+      "/laboratorio-de-la-relacion-con-la-comida/"
+    ]
+  ],
+  "antetitulo": "Psicología de la alimentación",
+  "h1": "Laboratorio de la <em>relación con la comida</em>",
+  "bajada": "Comer es más que nutrirse. Estos ejercicios toman a Birch, Rozin, la alimentación emocional y la alimentación consciente.",
+  "respuesta": "El laboratorio de la relación con la comida propone ejercicios inspirados en Leann Birch, Paul Rozin y la investigación sobre alimentación emocional: recordar cómo se formaron tus gustos, explorar el asco, notar cuándo comés por emociones y probar una comida con atención.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de la relación con la comida",
+  "articulos": [
+    "autores-de-la-psicologia-de-la-alimentacion",
+    "leann-birch-y-los-gustos-infantiles",
+    "paul-rozin-y-la-psicologia-del-asco",
+    "la-alimentacion-emocional",
+    "ancel-keys-y-el-experimento-de-minnesota",
+    "hilde-bruch-y-los-trastornos-alimentarios"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios no son un plan de alimentación ni reemplazan un tratamiento.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Birch estudió cómo se forman los gustos. Rozin, el asco. La alimentación emocional muestra el vínculo entre comida y emociones. Keys, los efectos de la restricción.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-de-la-alimentacion/">los autores de la psicología de la alimentación</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin culpa.</strong> No se trata de comer «bien» o «mal».</li>
+        <li><strong>A tu ritmo.</strong> Podés volver cuando quieras.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#gustos">Tu historia de gustos</a>
+      <a href="#asco">Lo que te da asco</a>
+      <a href="#emocion">Comer con emociones</a>
+      <a href="#atencion">Una comida con atención</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="gustos" aria-labelledby="t-gustos">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-gustos">Tu historia de gustos</h2>
+      <p class="lab-estacion__bajada">Birch mostró que la exposición repetida y el clima familiar forman los gustos.</p>
+      <form class="lab-tarjeta" data-lab-form="gustos" data-lab-form-titulo="Tu historia de gustos" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="gu-ant">Un alimento que no me gustaba de chico y hoy sí (o al revés), y qué cambió</label><textarea class="lab-texto" id="gu-ant" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/leann-birch-y-los-gustos-infantiles/">Leann Birch</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="asco" aria-labelledby="t-asco">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-asco">Lo que te da asco</h2>
+      <p class="lab-estacion__bajada">Rozin mostró que el asco depende mucho de la cultura.</p>
+      <form class="lab-tarjeta" data-lab-form="asco" data-lab-form-titulo="Lo que te da asco" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="as-que">Un alimento que me da asco y que en otras culturas se come</label><textarea class="lab-texto" id="as-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/paul-rozin-y-la-psicologia-del-asco/">Paul Rozin</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="emocion" aria-labelledby="t-emocion">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-emocion">Comer con emociones</h2>
+      <p class="lab-estacion__bajada">Comer por emociones es común. Preocupa si es la única herramienta.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Suelo comer sin hambre cuando estoy">
+          <label class="opcion"><input type="radio" name="al-emo" value="estres" checked><span>Estresado</span></label>
+          <label class="opcion"><input type="radio" name="al-emo" value="triste"><span>Triste</span></label>
+          <label class="opcion"><input type="radio" name="al-emo" value="aburrido"><span>Aburrido</span></label>
+          <label class="opcion"><input type="radio" name="al-emo" value="feliz"><span>Contento</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="estres"><p>Ansioso, apurado.</p></div>
+        <div class="lab-panel" data-lab-panel="triste"><p>Solo o bajoneado.</p></div>
+        <div class="lab-panel" data-lab-panel="aburrido"><p>Sin nada que hacer.</p></div>
+        <div class="lab-panel" data-lab-panel="feliz"><p>Celebrando.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="emocion" data-lab-form-titulo="Comer con emociones" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="em-otra">Otra cosa que podría hacer en esos momentos</label><textarea class="lab-texto" id="em-otra" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/la-alimentacion-emocional/">la alimentación emocional</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="atencion" aria-labelledby="t-atencion">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-atencion">Una comida con atención</h2>
+      <p class="lab-estacion__bajada">Comer sin pantallas, notando sabores, texturas y señales de saciedad.</p>
+      <form class="lab-tarjeta" data-lab-form="atencion" data-lab-form-titulo="Una comida con atención" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="at-not">Qué noté al comer con atención</label><textarea class="lab-texto" id="at-not" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/alimentacion-intuitiva-y-comer-consciente/">la alimentación intuitiva</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="alimentacion-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si tenés atracones, restringís mucho lo que comés o el peso domina tu vida, consultá con un equipo especializado. Mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre alimentación: . También está el <a href="/laboratorio-de-la-mente-animal/">laboratorio de la mente animal</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Keys, A. et al. (1950). <em>The Biology of Human Starvation</em>.</li>
+        <li>Rozin, P. y Fallon, A. E. (1987). A perspective on disgust.</li>
+        <li>Birch, L. L. (1999). Development of food preferences.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}
