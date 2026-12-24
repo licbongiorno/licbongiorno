@@ -1,0 +1,153 @@
+<!--{
+  "ruta": "/laboratorio-del-posparto/",
+  "titulo": "Laboratorio del posparto: señales, parto y apoyo",
+  "descripcion": "Ejercicios de psicología perinatal: cómo estás, el relato de tu parto, cómo está tu pareja y tu plan de alarma.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Posparto",
+      "/laboratorio-del-posparto/"
+    ]
+  ],
+  "antetitulo": "Psicología perinatal",
+  "h1": "Laboratorio <em>del posparto</em>",
+  "bajada": "¿Cómo estás vos, no el bebé? Estos ejercicios toman la investigación sobre depresión posparto, el parto traumático, los padres y la psicosis posparto.",
+  "respuesta": "El laboratorio del posparto propone ejercicios basados en la investigación sobre depresión posparto en madres y padres, el parto traumático y la psicosis posparto: registrar cómo estás, poner palabras a tu parto, mirar cómo está tu pareja y armar un plan de alarma.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio del posparto",
+  "articulos": [
+    "autores-de-la-psicologia-perinatal",
+    "la-depresion-posparto-en-los-padres",
+    "el-parto-traumatico",
+    "la-psicosis-posparto"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios son para madres, padres y personas gestantes, durante el embarazo o con un bebé, y también para quienes los acompañan. No reemplazan la atención de salud ni la psicoterapia.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>El posparto puede traer tristeza, ansiedad o recuerdos difíciles del parto, en madres y también en padres. La mayoría de estos malestares tiene tratamiento. Algunos, como la psicosis posparto, son urgencias.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-perinatal/">los autores de la psicología perinatal</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>A tu ritmo.</strong> En los ratos que el bebé te deje.</li>
+        <li><strong>Sin culpa.</strong> No hay madres ni padres perfectos.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#como">Cómo estás vos</a>
+      <a href="#parto">El relato de tu parto</a>
+      <a href="#pareja">Cómo está tu pareja</a>
+      <a href="#alarma">Tu plan de alarma</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="como" aria-labelledby="t-como">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-como">Cómo estás vos</h2>
+      <p class="lab-estacion__bajada">La tristeza de los primeros días es frecuente; si dura más de dos semanas, conviene consultar.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Cómo estás">
+          <label class="opcion"><input type="radio" name="pe-est" value="bien" checked><span>Bien</span></label>
+          <label class="opcion"><input type="radio" name="pe-est" value="triste"><span>Triste a ratos</span></label>
+          <label class="opcion"><input type="radio" name="pe-est" value="mal"><span>Mal hace semanas</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="bien"><p>Cansado, pero bien.</p></div>
+        <div class="lab-panel" data-lab-panel="triste"><p>Lloro, pero se pasa.</p></div>
+        <div class="lab-panel" data-lab-panel="mal"><p>Tristeza, ansiedad o vacío que no se va.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="como" data-lab-form-titulo="Cómo" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="co-semana">Cómo estuve esta semana</label><textarea class="lab-texto" id="co-semana" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Podés hacer la <a href="/escala-de-depresion-perinatal-edimburgo/">escala de Edimburgo</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="parto" aria-labelledby="t-parto">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-parto">El relato de tu parto</h2>
+      <p class="lab-estacion__bajada">Poner palabras a lo que pasó puede ayudar. Si te angustia mucho, pará.</p>
+      <form class="lab-tarjeta" data-lab-form="parto" data-lab-form-titulo="Parto" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="pa-paso">Cómo fue, en pocas líneas</label><textarea class="lab-texto" id="pa-paso" rows="2"></textarea></div>
+          <div><label for="pa-trato">Cómo me sentí tratada o tratado</label><textarea class="lab-texto" id="pa-trato" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/el-parto-traumatico/">el parto traumático</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="pareja" aria-labelledby="t-pareja">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-pareja">Cómo está tu pareja</h2>
+      <p class="lab-estacion__bajada">Alrededor de uno de cada diez padres sufre depresión perinatal, muchas veces como irritabilidad o aislamiento.</p>
+      <form class="lab-tarjeta" data-lab-form="pareja" data-lab-form-titulo="Pareja" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="pj-noto">Qué noto en mi pareja</label><textarea class="lab-texto" id="pj-noto" rows="1"></textarea></div>
+          <div><label for="pj-hablar">Cómo podríamos hablarlo</label><textarea class="lab-texto" id="pj-hablar" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/la-depresion-posparto-en-los-padres/">la depresión posparto en los padres</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="alarma" aria-labelledby="t-alarma">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-alarma">Tu plan de alarma</h2>
+      <p class="lab-estacion__bajada">La psicosis posparto es poco frecuente pero urgente. Conviene saber qué hacer.</p>
+      <form class="lab-tarjeta" data-lab-form="alarma" data-lab-form-titulo="Alarma" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="al-senales">Señales que me harían pedir ayuda urgente (no dormir, ideas extrañas, voces, pensar en hacer daño)</label><textarea class="lab-texto" id="al-senales" rows="1"></textarea></div>
+          <div><label for="al-quien">A quién llamaría y adónde iría</label><textarea class="lab-texto" id="al-quien" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/la-psicosis-posparto/">la psicosis posparto</a> y en <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="posparto-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si después del parto no dormís aunque el bebé duerma, tenés ideas extrañas, escuchás voces o pensás en hacerte daño o hacerle daño al bebé, es una urgencia: buscá atención médica ya. Mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>. Si la tristeza dura más de dos semanas, consultá.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre psicología perinatal: el <a href="/laboratorio-de-la-transparencia-psiquica/">laboratorio de la transparencia psíquica</a>, el <a href="/laboratorio-del-dialogo-con-el-bebe/">laboratorio del diálogo con el bebé</a>. También están el <a href="/laboratorio-de-crianza/">laboratorio de crianza</a> y la <a href="/escala-de-depresion-perinatal-edimburgo/">escala de Edimburgo</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Paulson, J. F. y Bazemore, S. D. (2010). Prenatal and postpartum depression in fathers.</li>
+        <li>Jones, I. y colegas (2014). Bipolar disorder, affective psychosis, and schizophrenia in pregnancy and the post-partum period.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

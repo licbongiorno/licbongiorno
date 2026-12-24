@@ -33,6 +33,8 @@ Contás algo que te emociona y tu amigo, sin decir nada, se inclina hacia adelan
 
 - **Una investigación influyente.** Sus etapas del self son un modelo teórico, apoyado en la observación pero discutido en sus detalles.
 
+Sobre otros autores que estudiaron al bebé y sus padres, leé [los autores de la psicología perinatal](/recursos/autores-de-la-psicologia-perinatal/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la sintonía afectiva?

@@ -67,6 +67,8 @@ Consultá si la tristeza, la ansiedad o la irritabilidad duran más de dos seman
 
 Si aparecen pensamientos de hacerte daño o de dañar al bebé, o ideas extrañas, confusión o alucinaciones, pedí ayuda ahora: llamá al 911 o al 107 (emergencias médicas), o acudí a una guardia. También podés comunicarte con el Centro de Asistencia al Suicida (135 en CABA y GBA, o 0800-345-1435 en todo el país) y con la Línea de Salud Mental 0800-999-0091. Si sufrís violencia, la línea 144 atiende en todo el país. Más recursos en [ayuda urgente](/ayuda-urgente/).
 
+Para los autores de este campo, de Fraiberg a Slade, leé [los autores de la psicología perinatal](/recursos/autores-de-la-psicologia-perinatal/).
+
 ## Para seguir
 
 Ubicalo en el [mapa de la psicología](/recursos/mapa-de-la-psicologia/) y mirá el [glosario clínico](/glosario-clinico/). Para áreas vecinas: [psicología de la salud](/recursos/psicologia-de-la-salud/) y [psicología forense y jurídica](/recursos/psicologia-forense-y-juridica/).

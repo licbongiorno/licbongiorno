@@ -837,6 +837,27 @@
   { t: "Estos ejercicios sirven para acercarse a la propia psique, no para diagnosticarla.", r: "b", e: "Y si una imagen te angustia, el laboratorio sugiere dejarla y volver a la respiración. Este trabajo, en la terapia junguiana, se acompaña con tiempo." },
   ]);
 
+  LAB.quiz("transparencia-psiquica-mitos", [
+  {"t": "Durante el embarazo, los recuerdos infantiles pueden aflorar con más facilidad.", "r": "b", "e": "La transparencia psíquica de Bydlowski."},
+  {"t": "Quien sufrió en su infancia va a repetirlo sí o sí con sus hijos.", "r": "a", "e": "Recordar y elaborar el dolor protege."},
+  {"t": "El bebé imaginado y el bebé real suelen ser distintos.", "r": "b", "e": "Según Lebovici."},
+  {"t": "Extrañar la vida anterior significa no querer al bebé.", "r": "a", "e": "La ambivalencia es frecuente."},
+  {"t": "La palabra matrescencia la acuñó Dana Raphael.", "r": "b", "e": "En 1973."}
+  ]);
+  LAB.quiz("dialogo-bebe-mitos", [
+  {"t": "El recién nacido no responde a nada en sus primeras semanas.", "r": "a", "e": "Brazelton mostró que ya responde."},
+  {"t": "En el experimento del rostro inmóvil, el bebé intenta recuperar el contacto.", "r": "b", "e": "Y se angustia si no lo logra."},
+  {"t": "Un buen vínculo no tiene desencuentros.", "r": "a", "e": "Tronick mostró que son normales; importa la reparación."},
+  {"t": "Pensar qué siente el bebé se asocia con un apego más seguro.", "r": "b", "e": "La función reflexiva de Slade."},
+  {"t": "La depresión posparto es culpa de la madre.", "r": "a", "e": "Es un problema de salud que necesita apoyo."}
+  ]);
+  LAB.quiz("posparto-mitos", [
+  {"t": "Los padres varones también pueden tener depresión perinatal.", "r": "b", "e": "Alrededor del 10 %."},
+  {"t": "Si el bebé está bien, el parto no puede haber sido traumático.", "r": "a", "e": "Importa cómo se vivió."},
+  {"t": "La psicosis posparto es una urgencia médica.", "r": "b", "e": "Requiere atención inmediata."},
+  {"t": "La tristeza de los primeros días después del parto es frecuente.", "r": "b", "e": "Si dura más de dos semanas, conviene consultar."},
+  {"t": "La psicosis posparto no tiene tratamiento.", "r": "a", "e": "Con tratamiento, la mayoría se recupera."}
+  ]);
   LAB.quiz("mirada-estetica-mitos", [
   {"t": "Fechner propuso estudiar la belleza preguntando a las personas qué les gusta.", "r": "b", "e": "La estética desde abajo."},
   {"t": "Está comprobado que todos preferimos el rectángulo áureo.", "r": "a", "e": "Los estudios posteriores no lo confirmaron con claridad."},

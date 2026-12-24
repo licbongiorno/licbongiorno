@@ -50,6 +50,8 @@ Para ubicar a Winnicott entre las demás escuelas, mirá [qué es el psicoanáli
 
 Para el grupo independiente al que perteneció, leé [la escuela inglesa de psicoanálisis](/recursos/escuela-inglesa-de-psicoanalisis/).
 
+Sobre cómo la infancia de los padres se hace presente con el bebé, leé [Selma Fraiberg](/recursos/selma-fraiberg-y-los-fantasmas-en-la-habitacion/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la madre suficientemente buena?

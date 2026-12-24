@@ -61,6 +61,8 @@ Nadie puede decirte cómo tenés que sentirte ni cuánto tiempo tenés para sent
 
 Sobre las pérdidas que el entorno no reconoce, leé [Kenneth Doka](/recursos/kenneth-doka/).
 
+Sobre otros autores y temas del período perinatal, leé [los autores de la psicología perinatal](/recursos/autores-de-la-psicologia-perinatal/).
+
 ## Para seguir
 
 Lecturas: Doka, K. J. (1989), concepto de duelo no reconocido. Kersting, A. y Wagner, B. (2012), «Complicated grief after perinatal loss», *Dialogues in Clinical Neuroscience*, 14(2), 187–194.

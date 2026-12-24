@@ -65,6 +65,8 @@ Sobre cómo se reproduce la división del cuidado, leé [Nancy Chodorow](/recurs
 
 Sobre la idea de que los humanos evolucionamos criando con ayuda, leé [Sarah Blaffer Hrdy](/recursos/sarah-blaffer-hrdy/).
 
+Sobre el pasaje de convertirse en madre, leé [la matrescencia](/recursos/dana-raphael-y-la-matrescencia/).
+
 ## Preguntas frecuentes
 
 ### ¿Es normal no disfrutar todo el tiempo de la maternidad o la paternidad?
