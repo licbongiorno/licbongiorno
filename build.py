@@ -617,6 +617,7 @@ NAV = [
         ("Atlas del cerebro y la mente", "/atlas/cerebro-y-mente/", "Anatomía, redes, emociones y neurotransmisores"),
         ("Atlas de las emociones", "/atlas/emociones/", "Rueda, cuerpo y palabras del mundo"),
         ("Psicología y otras disciplinas", "/psicologia-y-otras-disciplinas/", "Salud, espacios, comida, tecnología, arte y más"),
+        ("Experimentos famosos", "/experimentos-de-psicologia/", "Más de 100 experimentos que explican el comportamiento"),
         ("En la cultura", "/en-la-cultura/", "Películas, series, libros y música para pensar"),
         ("Línea de tiempo de la psicología", "/linea-de-tiempo-de-la-psicologia/", "De la filosofía antigua a la inteligencia artificial"),
         ("Glosario junguiano", "/glosario-junguiano/", "Sombra, arquetipos, individuación…"),
@@ -4462,6 +4463,111 @@ def render_articulo(a):
 
 
 # --------------------------------------------------------------------------- render de páginas
+
+# --------------------------------------------------------------------------- experimentos famosos
+EXP_RUTA = "/experimentos-de-psicologia/"
+_exp_f = CONTENIDO / "experimentos.json"
+EXP = json.loads(_exp_f.read_text(encoding="utf-8")) if _exp_f.exists() else None
+
+
+def _exp_art_existe(s):
+    return (CONTENIDO / "blog" / f"{s}.md").exists()
+
+
+def exp_construir(mapa, nombres):
+    if not EXP:
+        return
+    ruta = EXP_RUTA
+    cats = EXP["categorias"]
+    exps = EXP["experimentos"]
+    porcat = {c["id"]: [e for e in exps if e["cat"] == c["id"]] for c in cats}
+    for c in cats:
+        porcat[c["id"]].sort(key=lambda e: e["anio"])
+    nomcat = {c["id"]: c["nombre"] for c in cats}
+    n = len(exps)
+    # Portada de la sección
+    nav = " · ".join(f'<a href="#{c["id"]}">{esc(c["nombre"])}</a>' for c in cats)
+    bloques = []
+    for c in cats:
+        tarj = "".join(f'''<article class="cult-tarjeta">
+  <p class="cult-tipo">{esc(e["fecha"])}</p>
+  <h3><a href="{ruta}{e["id"]}/">{esc(e["titulo"])}</a></h3>
+  <p class="cult-autor">{esc(e["autores"])}</p>
+  <p>{esc(e["pregunta"])}</p>
+</article>''' for e in porcat[c["id"]])
+        bloques.append(f'''<h2 id="{c["id"]}">{esc(c["nombre"])}</h2>
+<p>{esc(c["desc"])}</p>
+<div class="cult-lista">{tarj}</div>''')
+    intro = f'''<section class="seccion"><div class="contenedor">
+<div class="contenedor--texto">
+<p>La psicología aprendió mucho de lo que somos poniendo a prueba ideas con experimentos. Acá reunimos {n} experimentos famosos, organizados en {len(cats)} áreas. Cada uno explica qué se preguntaron, qué hicieron, qué encontraron, qué nos dice del comportamiento humano y cómo se ve en la vida cotidiana.</p>
+<p>Leelos con espíritu crítico. Varios de estos estudios no se pudieron repetir con los mismos resultados (lo que se conoce como <strong>crisis de replicación</strong>), otros se hicieron con muestras pequeñas, y algunos hoy serían inaceptables por razones éticas. En cada ficha hay una sección de <strong>límites, críticas y ética</strong> que conviene no saltear.</p>
+<p class="nota">Ir a: {nav}</p>
+</div>
+{"".join(bloques)}
+</div></section>'''
+    faq = [{"pregunta": "¿Estos experimentos siguen siendo válidos?", "respuesta": ["Algunos se replicaron cientos de veces, como el efecto Stroop o el anclaje. Otros no se pudieron repetir o fueron muy criticados, como la prisión de Stanford, el estudio de Rosenhan o el agotamiento del yo. Cada ficha indica sus límites."]},
+           {"pregunta": "¿Por qué hoy no se harían algunos de estos experimentos?", "respuesta": ["Desde los años setenta existen comités de ética que exigen consentimiento informado, evitar daños y permitir abandonar el estudio. Experimentos como el del pequeño Albert, los monos de Harlow o el «estudio monstruo» no cumplirían esas reglas."]},
+           {"pregunta": "¿Un experimento alcanza para explicar cómo somos?", "respuesta": ["No. Un experimento muestra lo que pasó con ciertas personas, en cierta situación y en cierta época. La confianza aumenta cuando muchos estudios, con distintos métodos y en distintas culturas, apuntan en la misma dirección."]}]
+    meta = {"titulo": f"Experimentos famosos de la psicología: {n} estudios clave",
+            "descripcion": f"{n} experimentos famosos de la psicología explicados: qué hicieron, qué encontraron, qué dicen del comportamiento humano y sus críticas.",
+            "migas": [("Experimentos famosos de la psicología", ruta)], "tipo_pagina": "CollectionPage", "antetitulo": "Aprender",
+            "h1": "Experimentos famosos de la <em>psicología</em>", "faq_items": faq,
+            "bajada": f"{n} experimentos que ayudan a entender por qué pensamos, sentimos y actuamos como lo hacemos. Con sus hallazgos, sus límites y sus dilemas éticos."}
+    escribir(ruta, pagina(meta, reemplazos(portada(meta) + intro + f'<section class="seccion"><div class="contenedor contenedor--texto">{faq_html(faq, "Preguntas frecuentes")}</div></section>', ruta), ruta))
+    mapa.append((ruta, 0.8, "monthly"))
+    nombres[ruta] = "Experimentos famosos de la psicología"
+    # Fichas
+    for c in cats:
+        lista = porcat[c["id"]]
+        for i, e in enumerate(lista):
+            r = f'{ruta}{e["id"]}/'
+            arts = [a for a in e.get("art", []) if _exp_art_existe(a)]
+            leer = ""
+            if arts:
+                leer = "<h2 id=\"para-seguir-leyendo\">Para seguir leyendo</h2><ul>" + "".join(f'<li><a href="/recursos/{a}/">{esc(nombres.get(f"/recursos/{a}/", a.replace("-", " ").capitalize()))}</a></li>' for a in arts) + "</ul>"
+            refs = "<h2 id=\"referencias\">Referencias</h2><ul class=\"referencias\">" + "".join(f"<li>{inline_md(x)}</li>" for x in e["refs"]) + "</ul>"
+            vec = []
+            if i > 0:
+                vec.append(f'<a href="{ruta}{lista[i-1]["id"]}/">← {esc(lista[i-1]["titulo"])}</a>')
+            if i < len(lista) - 1:
+                vec.append(f'<a href="{ruta}{lista[i+1]["id"]}/">{esc(lista[i+1]["titulo"])} →</a>')
+            nav_vec = f'<p class="nota">Más en {esc(c["nombre"])}: {" · ".join(vec)}</p>' if vec else ""
+            cuerpo = f'''<section class="seccion"><div class="contenedor contenedor--texto">
+<ul class="nota">
+<li><strong>Año:</strong> {esc(e["fecha"])}</li>
+<li><strong>Quiénes:</strong> {esc(e["autores"])}</li>
+<li><strong>Área:</strong> <a href="{ruta}#{c["id"]}">{esc(c["nombre"])}</a></li>
+</ul>
+<h2 id="la-pregunta">La pregunta</h2>
+<p>{inline_md(e["pregunta"])}</p>
+<h2 id="que-hicieron">Qué hicieron</h2>
+<p>{inline_md(e["hicieron"])}</p>
+<h2 id="que-encontraron">Qué encontraron</h2>
+<p>{inline_md(e["encontraron"])}</p>
+<h2 id="que-nos-dice">Qué nos dice del comportamiento humano</h2>
+<p>{inline_md(e["explica"])}</p>
+<h2 id="en-la-vida-cotidiana">En la vida cotidiana</h2>
+<p>{inline_md(e["vida"])}</p>
+<h2 id="limites">Límites, críticas y ética</h2>
+<p>{inline_md(e["limites"])}</p>
+{leer}
+{refs}
+{nav_vec}
+<p><a href="{ruta}">Ver los {n} experimentos famosos de la psicología</a></p>
+</div></section>'''
+            oracion1 = re.split(r"(?<=[.!?])\s+", e["encontraron"])[0]
+            faqe = [{"pregunta": f"¿Qué demostró {e['titulo'][0].lower() + e['titulo'][1:]}?", "respuesta": [e["explica"]]},
+                    {"pregunta": "¿Qué críticas o límites tiene?", "respuesta": [e["limites"]]}]
+            meta = {"titulo": _cz_titulo(e["titulo"], ["{n}: qué mostró y qué nos enseña", "{n}: qué mostró", "{n} (" + e["fecha"] + ")", "{n}: experimento de psicología", "{n}"]),
+                    "descripcion": _cz_desc(e["pregunta"] + " " + oracion1, cola=" Experimentos famosos de la psicología."),
+                    "migas": [("Experimentos famosos de la psicología", ruta), (e["titulo"], r)], "tipo_pagina": "WebPage",
+                    "antetitulo": "Experimentos de psicología · " + nomcat[e["cat"]], "h1": esc(e["titulo"]), "bajada": esc(e["pregunta"]), "faq_items": faqe}
+            escribir(r, pagina(meta, reemplazos(portada(meta) + cuerpo + f'<section class="seccion"><div class="contenedor contenedor--texto">{faq_html(faqe, "Preguntas frecuentes")}</div></section>', r), r))
+            mapa.append((r, 0.6, "yearly"))
+            nombres[r] = e["titulo"]
+
+
 def reemplazos(cuerpo, ruta):
     parciales = {
         "motivos": lambda: bloque_motivos(),
@@ -4657,6 +4763,8 @@ def construir():
     cz_construir(mapa, nombres)
     # Atlas de las emociones.
     em_construir(mapa, nombres)
+    # Experimentos famosos de la psicología.
+    exp_construir(mapa, nombres)
 
     # Mi recorrido (todo en el navegador de cada persona).
     ruta = "/mi-recorrido/"
