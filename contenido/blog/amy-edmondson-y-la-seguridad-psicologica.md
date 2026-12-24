@@ -35,6 +35,8 @@ Una residente de medicina ve un error en una indicación pero no dice nada por m
 - **No es ser amables.** Es poder discrepar.
 - **Depende de quien lidera.** Pero se construye entre todos.
 
+Para otros autores, leé [los autores de la psicología del liderazgo](/recursos/autores-de-la-psicologia-del-liderazgo/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la seguridad psicológica?

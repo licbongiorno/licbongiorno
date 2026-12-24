@@ -1075,6 +1075,27 @@
   {"t": "El estudio ACE encuestó a más de 17.000 adultos.", "r": "b", "e": "Entre 1995 y 1997."},
   {"t": "Un puntaje ACE alto determina el destino de una persona.", "r": "a", "e": "Indica riesgo, no destino."}
   ]);
+  LAB.quiz("estilo-liderazgo-mitos", [
+  {"t": "En el estudio de Lewin, con el líder autoritario el trabajo seguía igual cuando el líder salía.", "r": "a", "e": "Se detenía; con el democrático seguía."},
+  {"t": "Fiedler propuso que el mejor estilo depende de la situación.", "r": "b", "e": "Es la teoría de la contingencia."},
+  {"t": "El liderazgo situacional propone tratar igual a todas las personas.", "r": "a", "e": "Propone adaptarse a cada una en cada tarea."},
+  {"t": "Burns distinguió el liderazgo transaccional del transformacional.", "r": "b", "e": "En 1978."},
+  {"t": "Para liderar bien hay que ser carismático.", "r": "a", "e": "La consideración individual no requiere carisma."}
+  ]);
+  LAB.quiz("poder-trampas-mitos", [
+  {"t": "Keltner encontró que el poder puede reducir la empatía.", "r": "b", "e": "Es la paradoja del poder."},
+  {"t": "A todas las personas el poder las cambia de la misma manera.", "r": "a", "e": "Quienes tienen valores prosociales lo usan más para ayudar."},
+  {"t": "Lipman-Blumen estudió por qué seguimos a líderes tóxicos.", "r": "b", "e": "En 2005."},
+  {"t": "Un jefe exigente siempre es tóxico.", "r": "a", "e": "Exigir con respeto no es humillar."},
+  {"t": "La supervisión abusiva se asocia con más estrés y agotamiento.", "r": "b", "e": "Según los estudios de Tepper."}
+  ]);
+  LAB.quiz("liderar-sin-cargo-mitos", [
+  {"t": "Greenleaf propuso que el líder es primero un servidor.", "r": "b", "e": "En 1970."},
+  {"t": "Para Kellerman, los seguidores no tienen influencia sobre los líderes.", "r": "a", "e": "Pueden sostenerlos o frenarlos."},
+  {"t": "El acantilado de cristal describe mujeres que llegan a cargos altos en momentos de crisis.", "r": "b", "e": "Lo describieron Ryan y Haslam."},
+  {"t": "Los metaanálisis muestran que los varones son líderes mucho más eficaces.", "r": "a", "e": "No encuentran grandes diferencias."},
+  {"t": "Hace falta un cargo para liderar.", "r": "a", "e": "Se puede influir desde cualquier lugar."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

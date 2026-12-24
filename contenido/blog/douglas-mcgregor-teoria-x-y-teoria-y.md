@@ -35,6 +35,8 @@ Una empresa que permite trabajar desde casa y mide resultados en lugar de horas.
 - **Dos extremos.** La realidad suele estar en el medio.
 - **Pocos datos.** Fue más una propuesta que una teoría probada. Más en [Abraham Maslow](/recursos/abraham-maslow/).
 
+Para otros autores, leé [los autores de la psicología del liderazgo](/recursos/autores-de-la-psicologia-del-liderazgo/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la teoría X?

@@ -61,6 +61,8 @@ Para otros autores de la psicología social, leé [las corrientes de la psicolog
 
 Sobre la cultura de las organizaciones, leé [Edgar Schein](/recursos/edgar-schein-y-la-cultura-organizacional/).
 
+Sobre su experimento con estilos de liderazgo, leé [los estilos de liderazgo de Lewin](/recursos/los-estilos-de-liderazgo-de-lewin/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué significa B = f(P, E)?

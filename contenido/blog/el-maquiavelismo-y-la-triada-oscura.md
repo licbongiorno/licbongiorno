@@ -41,6 +41,8 @@ Más tarde se sumó el sadismo, formando la tétrada oscura.
 
 Estos rasgos se miden en grados, no como «tenerlos o no tenerlos». Todos podemos manipular a veces. Las escalas se basan en autoinforme, y se discute si el maquiavelismo es realmente distinto de la psicopatía.
 
+Sobre la tríada oscura en los jefes, leé [el liderazgo tóxico](/recursos/el-liderazgo-toxico/).
+
 ## Preguntas frecuentes
 
 ### ¿Tener rasgos maquiavélicos es un trastorno?

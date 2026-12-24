@@ -1,0 +1,152 @@
+<!--{
+  "ruta": "/laboratorio-del-poder-y-sus-trampas/",
+  "titulo": "Laboratorio del poder y sus trampas",
+  "descripcion": "Ejercicios de psicología del poder: cuándo te sentiste con poder, la empatía que se pierde, los líderes tóxicos y por qué los seguimos.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "El poder y sus trampas",
+      "/laboratorio-del-poder-y-sus-trampas/"
+    ]
+  ],
+  "antetitulo": "Psicología del liderazgo",
+  "h1": "Laboratorio del <em>poder y sus trampas</em>",
+  "bajada": "El poder puede quitarnos lo que nos llevó a él. Estos ejercicios toman a Dacher Keltner y Jean Lipman-Blumen.",
+  "respuesta": "El laboratorio del poder y sus trampas propone ejercicios inspirados en la paradoja del poder de Dacher Keltner y los líderes tóxicos de Jean Lipman-Blumen: recordar cuándo te sentiste con poder, revisar si perdiste empatía, reconocer señales de liderazgo tóxico y pensar por qué a veces seguimos a quien nos daña.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio del poder y sus trampas",
+  "articulos": [
+    "autores-de-la-psicologia-del-liderazgo",
+    "la-paradoja-del-poder",
+    "el-liderazgo-toxico"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> No hace falta tener un cargo. Se lidera en el trabajo, la familia, un club o un grupo de amigos.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Keltner mostró que el poder puede reducir la empatía. Lipman-Blumen estudió por qué seguimos a líderes que nos dañan.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-del-liderazgo/">los autores de la psicología del liderazgo</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin respuestas correctas.</strong> Se trata de observarte.</li>
+        <li><strong>A tu ritmo.</strong> Podés volver cuando quieras.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#poder">Cuando tuviste poder</a>
+      <a href="#empatia">La empatía que se pierde</a>
+      <a href="#toxico">Señales</a>
+      <a href="#seguir">Por qué seguimos</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="poder" aria-labelledby="t-poder">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-poder">Cuando tuviste poder</h2>
+      <p class="lab-estacion__bajada">Sentir poder cambia cómo miramos a los otros.</p>
+      <form class="lab-tarjeta" data-lab-form="poder" data-lab-form-titulo="Cuando tuviste poder" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="po-cuando">Una situación en la que tuve poder sobre otros y cómo me comporté</label><textarea class="lab-texto" id="po-cuando" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/la-paradoja-del-poder/">la paradoja del poder</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="empatia" aria-labelledby="t-empatia">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-empatia">La empatía que se pierde</h2>
+      <p class="lab-estacion__bajada">El poder reduce la atención a lo que sienten los demás.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Con poder, me pasa que">
+          <label class="opcion"><input type="radio" name="li-emp" value="menos" checked><span>Escucho menos</span></label>
+          <label class="opcion"><input type="radio" name="li-emp" value="igual"><span>No cambio</span></label>
+          <label class="opcion"><input type="radio" name="li-emp" value="mas"><span>Escucho más</span></label>
+          <label class="opcion"><input type="radio" name="li-emp" value="nose"><span>No lo sé</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="menos"><p>Me apuro a decidir.</p></div>
+        <div class="lab-panel" data-lab-panel="igual"><p>Me mantengo atento.</p></div>
+        <div class="lab-panel" data-lab-panel="mas"><p>Siento más responsabilidad.</p></div>
+        <div class="lab-panel" data-lab-panel="nose"><p>Nunca lo observé.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="empatia" data-lab-form-titulo="La empatía que se pierde" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="em-cuidar">Qué me ayudaría a no perder empatía</label><textarea class="lab-texto" id="em-cuidar" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Rodearte de gente que te diga que no ayuda.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="toxico" aria-labelledby="t-toxico">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-toxico">Señales</h2>
+      <p class="lab-estacion__bajada">El liderazgo tóxico daña de forma duradera.</p>
+      <form class="lab-tarjeta" data-lab-form="toxico" data-lab-form-titulo="Señales" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="to-senal">Una señal de liderazgo tóxico que vi o viví</label><textarea class="lab-texto" id="to-senal" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/el-liderazgo-toxico/">el liderazgo tóxico</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="seguir" aria-labelledby="t-seguir">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-seguir">Por qué seguimos</h2>
+      <p class="lab-estacion__bajada">Lipman-Blumen propuso que buscamos seguridad y certezas en los líderes.</p>
+      <form class="lab-tarjeta" data-lab-form="seguir" data-lab-form-titulo="Por qué seguimos" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="se-nec">Qué necesidad mía podría llevarme a seguir a alguien que no me hace bien</label><textarea class="lab-texto" id="se-nec" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Reconocerlo protege.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="poder-trampas-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si estás viviendo maltrato en tu trabajo y te afecta mucho, buscá apoyo. Si estás en riesgo, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre psicología del liderazgo: el <a href="/laboratorio-de-tu-estilo-de-liderazgo/">laboratorio de tu estilo de liderazgo</a>, el <a href="/laboratorio-de-liderar-sin-cargo/">laboratorio de liderar sin cargo</a>. También está el <a href="/laboratorio-del-equipo-y-la-cultura/">laboratorio del equipo y la cultura</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Keltner, D. (2016). <em>The Power Paradox</em>.</li>
+        <li>Lipman-Blumen, J. (2005). <em>The Allure of Toxic Leaders</em>.</li>
+        <li>Tepper, B. J. (2000). Consequences of abusive supervision.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

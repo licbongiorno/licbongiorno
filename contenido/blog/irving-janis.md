@@ -33,6 +33,8 @@ En una reunión de trabajo, nadie cuestiona el plan del jefe aunque varios ven p
 
 - **Evidencia mixta.** Los estudios experimentales confirmaron solo una parte del modelo; sigue siendo más útil como advertencia que como teoría precisa.
 
+Sobre otros riesgos del liderazgo, leé [la paradoja del poder](/recursos/la-paradoja-del-poder/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es el pensamiento grupal?
