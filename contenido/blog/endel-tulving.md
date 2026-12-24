@@ -35,6 +35,8 @@ Volvés a tu escuela y, de golpe, recordás cosas que creías olvidadas. Tulving
 - **Una distinción útil,** aunque los dos sistemas interactúan.
 - Más en [la memoria](/recursos/la-memoria/).
 
+Para otros autores de la memoria y la atención, leé [los autores de la psicología cognitiva](/recursos/autores-de-la-psicologia-cognitiva/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la memoria episódica?

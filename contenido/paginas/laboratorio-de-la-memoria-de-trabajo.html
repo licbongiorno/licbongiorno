@@ -1,0 +1,152 @@
+<!--{
+  "ruta": "/laboratorio-de-la-memoria-de-trabajo/",
+  "titulo": "Laboratorio de la memoria de trabajo: Miller y Baddeley",
+  "descripcion": "Ejercicios de psicología cognitiva: agrupar para recordar, tu espacio mental, la sobrecarga y procesar con sentido.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Memoria de trabajo",
+      "/laboratorio-de-la-memoria-de-trabajo/"
+    ]
+  ],
+  "antetitulo": "Psicología cognitiva",
+  "h1": "Laboratorio de <em>la memoria de trabajo</em>",
+  "bajada": "¿Cuántas cosas podés sostener a la vez? Estos ejercicios toman a George Miller, Alan Baddeley y Craik y Lockhart.",
+  "respuesta": "El laboratorio de la memoria de trabajo propone ejercicios inspirados en George Miller, Alan Baddeley y Craik y Lockhart: agrupar información para recordarla, notar tu espacio mental, reconocer la sobrecarga y procesar con significado.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de la memoria de trabajo",
+  "articulos": [
+    "autores-de-la-psicologia-cognitiva",
+    "george-miller-y-el-numero-siete",
+    "alan-baddeley-y-la-memoria-de-trabajo",
+    "craik-y-lockhart-los-niveles-de-procesamiento"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios no son tests ni evaluaciones de tu memoria o tu atención. Sirven para observar cómo funciona tu mente en la vida diaria.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>George Miller propuso que la memoria inmediata tiene límites. Alan Baddeley describió la memoria de trabajo, el espacio donde sostenemos y manipulamos información. Craik y Lockhart mostraron que recordamos mejor lo que procesamos con sentido.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-cognitiva/">los autores de la psicología cognitiva</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con papel y lápiz.</strong> Algunos ejercicios lo piden.</li>
+        <li><strong>Sin comparar.</strong> Cada mente es distinta.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#agrupar">Agrupar para recordar</a>
+      <a href="#espacio">Tu espacio mental</a>
+      <a href="#descargar">Descargar la mente</a>
+      <a href="#sentido">Procesar con sentido</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="agrupar" aria-labelledby="t-agrupar">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-agrupar">Agrupar para recordar</h2>
+      <p class="lab-estacion__bajada">Miller mostró que agrupar en unidades con sentido amplía la memoria.</p>
+      <form class="lab-tarjeta" data-lab-form="agrupar" data-lab-form-titulo="Agrupar para recordar" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ag-dato">Un dato largo que tengo que recordar (un número, una lista)</label><textarea class="lab-texto" id="ag-dato" rows="1"></textarea></div>
+          <div><label for="ag-grupos">Cómo lo agruparía</label><textarea class="lab-texto" id="ag-grupos" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/george-miller-y-el-numero-siete/">George Miller</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="espacio" aria-labelledby="t-espacio">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-espacio">Tu espacio mental</h2>
+      <p class="lab-estacion__bajada">Baddeley describió un sistema de capacidad limitada.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Qué te sobrecarga">
+          <label class="opcion"><input type="radio" name="cg-mt" value="palabras" checked><span>Palabras</span></label>
+          <label class="opcion"><input type="radio" name="cg-mt" value="imagenes"><span>Imágenes</span></label>
+          <label class="opcion"><input type="radio" name="cg-mt" value="tareas"><span>Tareas</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="palabras"><p>Instrucciones, nombres, números.</p></div>
+        <div class="lab-panel" data-lab-panel="imagenes"><p>Mapas, lugares, formas.</p></div>
+        <div class="lab-panel" data-lab-panel="tareas"><p>Hacer dos cosas a la vez.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="espacio" data-lab-form-titulo="Tu espacio mental" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="es-cuando">Cuándo siento que se me llena la cabeza</label><textarea class="lab-texto" id="es-cuando" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/alan-baddeley-y-la-memoria-de-trabajo/">Alan Baddeley</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="descargar" aria-labelledby="t-descargar">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-descargar">Descargar la mente</h2>
+      <p class="lab-estacion__bajada">Anotar libera la memoria de trabajo.</p>
+      <form class="lab-tarjeta" data-lab-form="descargar" data-lab-form-titulo="Descargar la mente" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="de-lista">Tres cosas que tengo en la cabeza y podría anotar</label><textarea class="lab-texto" id="de-lista" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Una lista en papel ayuda.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="sentido" aria-labelledby="t-sentido">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-sentido">Procesar con sentido</h2>
+      <p class="lab-estacion__bajada">Craik y Lockhart mostraron que el significado ayuda a recordar.</p>
+      <form class="lab-tarjeta" data-lab-form="sentido" data-lab-form-titulo="Procesar con sentido" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="se-tema">Algo que estoy aprendiendo</label><textarea class="lab-texto" id="se-tema" rows="1"></textarea></div>
+          <div><label for="se-relacion">Con qué lo puedo relacionar</label><textarea class="lab-texto" id="se-relacion" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/craik-y-lockhart-los-niveles-de-procesamiento/">Craik y Lockhart</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="memoria-de-trabajo-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si notás olvidos que te preocupan, que avanzan o que afectan tu vida diaria, consultá con un médico o un neuropsicólogo. Si estás en riesgo, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre psicología cognitiva: el <a href="/laboratorio-de-la-atencion-selectiva/">laboratorio de la atención selectiva</a>, el <a href="/laboratorio-del-recuerdo-que-se-reconstruye/">laboratorio del recuerdo que se reconstruye</a>. También está el <a href="/laboratorio-de-aprender-a-aprender/">laboratorio de aprender a aprender</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Miller, G. A. (1956). The magical number seven.</li>
+        <li>Baddeley, A. (2007). <em>Working Memory, Thought, and Action</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

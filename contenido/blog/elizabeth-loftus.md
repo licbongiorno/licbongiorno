@@ -35,6 +35,8 @@ Alguien recuerda con claridad una fiesta de la infancia, pero en realidad lo vio
 - **No significa que los recuerdos de abuso sean falsos.** La mayoría de las personas que sufrieron abuso lo recuerdan. Loftus criticó ciertas técnicas sugestivas, no a las víctimas.
 - **Polémicas.** Su papel como perita de la defensa en casos de abuso sexual, como el de Harvey Weinstein en 2020, fue muy criticado.
 
+Sobre quien mostró primero que recordar es reconstruir, leé [Frederic Bartlett](/recursos/frederic-bartlett-y-la-memoria-reconstructiva/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es el efecto de la información engañosa?

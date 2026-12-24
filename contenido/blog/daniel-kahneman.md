@@ -57,6 +57,8 @@ Sobre los estudios que no resistieron la replicación, leé [la crisis de replic
 
 Sobre su compañero de trabajo, leé [Amos Tversky](/recursos/amos-tversky/); sobre quien llevó sus ideas a la economía, [Richard Thaler](/recursos/richard-thaler/).
 
+Sobre la atención y su colaboradora Anne Treisman, leé [Anne Treisman](/recursos/anne-treisman-y-la-integracion-de-rasgos/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la aversión a las pérdidas?

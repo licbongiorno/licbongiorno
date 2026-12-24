@@ -837,6 +837,27 @@
   { t: "Estos ejercicios sirven para acercarse a la propia psique, no para diagnosticarla.", r: "b", e: "Y si una imagen te angustia, el laboratorio sugiere dejarla y volver a la respiración. Este trabajo, en la terapia junguiana, se acompaña con tiempo." },
   ]);
 
+  LAB.quiz("memoria-de-trabajo-mitos", [
+  {"t": "Agrupar información en unidades con sentido ayuda a recordar más.", "r": "b", "e": "El chunking de Miller."},
+  {"t": "La memoria de trabajo tiene capacidad ilimitada.", "r": "a", "e": "Es limitada."},
+  {"t": "Estudios recientes sugieren que el límite real es menor que siete.", "r": "b", "e": "Cowan propuso unas cuatro unidades."},
+  {"t": "Repetir una palabra sin pensar en ella es la mejor forma de recordarla.", "r": "a", "e": "El procesamiento con significado rinde más."},
+  {"t": "Anotar lo pendiente puede liberar la memoria de trabajo.", "r": "b", "e": "Descarga la mente."}
+  ]);
+  LAB.quiz("atencion-selectiva-mitos", [
+  {"t": "Podemos escuchar nuestro nombre en otra conversación aunque no la estemos siguiendo.", "r": "b", "e": "El efecto cóctel."},
+  {"t": "Si algo está frente a nuestros ojos, siempre lo vemos.", "r": "a", "e": "La ceguera por falta de atención."},
+  {"t": "Encontrar un objeto por una combinación de rasgos suele costar más que por un rasgo único.", "r": "b", "e": "Según Treisman."},
+  {"t": "Hablar por celular no afecta lo que vemos al manejar.", "r": "a", "e": "Reduce lo que percibimos."},
+  {"t": "Hacer varias tareas a la vez no tiene costo.", "r": "a", "e": "La atención es limitada."}
+  ]);
+  LAB.quiz("recuerdo-reconstruido-mitos", [
+  {"t": "La memoria funciona como una grabación exacta.", "r": "a", "e": "Recordar es reconstruir."},
+  {"t": "Bartlett mostró que los relatos se adaptan a la cultura de quien recuerda.", "r": "b", "e": "La guerra de los fantasmas."},
+  {"t": "Si estoy muy seguro de un recuerdo, entonces es exacto.", "r": "a", "e": "Neisser mostró que la seguridad no garantiza precisión."},
+  {"t": "Dos personas pueden recordar el mismo hecho de forma distinta.", "r": "b", "e": "Y las dos pueden estar seguras."},
+  {"t": "Las preguntas pueden modificar un recuerdo.", "r": "b", "e": "Según Loftus."}
+  ]);
   LAB.quiz("medio-mensaje-mitos", [
   {"t": "McLuhan sostuvo que el medio es el mensaje.", "r": "b", "e": "La forma del medio cambia la experiencia."},
   {"t": "Según Gerbner, mirar mucha televisión puede hacer que el mundo parezca más peligroso.", "r": "b", "e": "El síndrome del mundo malo."},
