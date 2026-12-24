@@ -1257,6 +1257,13 @@
   {"t": "Comer por emociones siempre es un trastorno.", "r": "a", "e": "Es común; preocupa si es la única herramienta."},
   {"t": "La terapia cognitivo-conductual mejorada tiene evidencia para la bulimia.", "r": "b", "e": "Es uno de los tratamientos con más respaldo."}
   ]);
+  LAB.quiz("autoestima-mitos", [
+  {"t": "Una autoestima alta causa por sí sola el éxito.", "r": "a", "e": "Los estudios no lo confirman."},
+  {"t": "La autoestima suele bajar cuando percibimos rechazo.", "r": "b", "e": "Según la teoría del sociómetro."},
+  {"t": "Las personas siempre prefieren que las vean mejor de lo que se ven.", "r": "a", "e": "Swann mostró que buscamos confirmar cómo nos vemos."},
+  {"t": "Sobreestimamos cuánto notan los demás nuestros errores.", "r": "b", "e": "Es el efecto foco."},
+  {"t": "Hacer depender la autoestima de las notas protege del estrés.", "r": "a", "e": "Crocker mostró que aumenta el malestar ante el fracaso."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

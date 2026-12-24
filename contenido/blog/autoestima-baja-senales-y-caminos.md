@@ -85,6 +85,8 @@ La autoestima baja no es un defecto de carácter ni una culpa. Si se asocia con 
 
 Sobre una mirada clásica del sentimiento de inferioridad, leé [la inferioridad y la compensación según Adler](/recursos/inferioridad-y-compensacion/).
 
+Para más autores, leé [los autores de la psicología de la autoestima](/recursos/autores-de-la-psicologia-de-la-autoestima/).
+
 ## Preguntas frecuentes
 
 ### ¿La autoestima baja es una enfermedad?

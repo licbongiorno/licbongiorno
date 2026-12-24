@@ -42,6 +42,8 @@ Investigaciones posteriores encontraron que estos rasgos no desaparecen del todo
 
 En *The Hurried Child* (1981) advirtió que presionar a los chicos para crecer rápido, con exigencias académicas y adultas, les genera estrés.
 
+Sobre un fenómeno parecido en adultos, leé [el efecto foco](/recursos/el-efecto-foco/).
+
 ## Preguntas frecuentes
 
 ### ¿Las redes sociales amplifican la audiencia imaginaria?

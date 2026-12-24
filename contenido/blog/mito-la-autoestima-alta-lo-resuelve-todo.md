@@ -33,6 +33,8 @@ En 1986, el estado de California creó una comisión para promover la autoestima
 
 Sentirse con valor es importante para el bienestar. Pero ayuda más construirlo con logros reales, vínculos y [autocompasión](/recursos/kristin-neff/) que con elogios.
 
+Para más autores, leé [los autores de la psicología de la autoestima](/recursos/autores-de-la-psicologia-de-la-autoestima/).
+
 ## Preguntas frecuentes
 
 ### ¿Entonces no hay que elogiar a los chicos?

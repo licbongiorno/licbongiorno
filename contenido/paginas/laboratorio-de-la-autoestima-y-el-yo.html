@@ -1,0 +1,156 @@
+<!--{
+  "ruta": "/laboratorio-de-la-autoestima-y-el-yo/",
+  "titulo": "Laboratorio de la autoestima y el yo",
+  "descripcion": "Ejercicios sobre la autoestima: tu yo ideal y tu yo debido, de qué depende tu valor, el sociómetro y el efecto foco.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Autoestima y yo",
+      "/laboratorio-de-la-autoestima-y-el-yo/"
+    ]
+  ],
+  "antetitulo": "Psicología de la autoestima",
+  "h1": "Laboratorio de la <em>autoestima y el yo</em>",
+  "bajada": "La autoestima es más que quererse. Estos ejercicios toman a Higgins, Crocker, Leary y Gilovich.",
+  "respuesta": "El laboratorio de la autoestima y el yo propone ejercicios inspirados en Tory Higgins, Jennifer Crocker, Mark Leary y Thomas Gilovich: comparar tu yo real con el ideal y el debido, ver de qué hacés depender tu valor, observar cómo te afecta el rechazo y relativizar cuánto te miran.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de la autoestima y el yo",
+  "articulos": [
+    "autores-de-la-psicologia-de-la-autoestima",
+    "tory-higgins-y-la-discrepancia-del-yo",
+    "jennifer-crocker-y-las-contingencias-de-la-autoestima",
+    "mark-leary-y-el-sociometro",
+    "el-efecto-foco",
+    "william-swann-y-la-autoverificacion"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios no miden tu valor como persona. Sirven para pensar cómo te tratás.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Higgins describió el yo real, ideal y debido. Crocker, las contingencias de la autoestima. Leary, el sociómetro. Gilovich, el efecto foco.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-de-la-autoestima/">los autores de la psicología de la autoestima</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin juicio.</strong> Todos dudamos de nosotros.</li>
+        <li><strong>A tu ritmo.</strong> Podés volver cuando quieras.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#yoes">Tus tres yoes</a>
+      <a href="#contin">De qué depende tu valor</a>
+      <a href="#socio">El sociómetro</a>
+      <a href="#foco">El efecto foco</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="yoes" aria-labelledby="t-yoes">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-yoes">Tus tres yoes</h2>
+      <p class="lab-estacion__bajada">Higgins: la distancia con el yo ideal entristece; con el yo debido, angustia.</p>
+      <form class="lab-tarjeta" data-lab-form="yoes" data-lab-form-titulo="Tus tres yoes" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="yo-ideal">Algo de mi yo ideal (lo que deseo ser)</label><textarea class="lab-texto" id="yo-ideal" rows="1"></textarea></div>
+          <div><label for="yo-deb">Algo de mi yo debido (lo que siento que debería ser) y de quién viene</label><textarea class="lab-texto" id="yo-deb" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/tory-higgins-y-la-discrepancia-del-yo/">Tory Higgins</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="contin" aria-labelledby="t-contin">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-contin">De qué depende tu valor</h2>
+      <p class="lab-estacion__bajada">Crocker estudió en qué apoyamos la autoestima.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Mi autoestima depende sobre todo de">
+          <label class="opcion"><input type="radio" name="se-con" value="rend" checked><span>El rendimiento</span></label>
+          <label class="opcion"><input type="radio" name="se-con" value="apar"><span>La apariencia</span></label>
+          <label class="opcion"><input type="radio" name="se-con" value="apro"><span>La aprobación</span></label>
+          <label class="opcion"><input type="radio" name="se-con" value="virt"><span>Ser buena persona</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="rend"><p>Notas, trabajo, logros.</p></div>
+        <div class="lab-panel" data-lab-panel="apar"><p>Cómo me veo.</p></div>
+        <div class="lab-panel" data-lab-panel="apro"><p>Lo que piensan los demás.</p></div>
+        <div class="lab-panel" data-lab-panel="virt"><p>Mis valores.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="contin" data-lab-form-titulo="De qué depende tu valor" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="co-cost">Qué costo tiene eso para mí</label><textarea class="lab-texto" id="co-cost" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/jennifer-crocker-y-las-contingencias-de-la-autoestima/">Jennifer Crocker</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="socio" aria-labelledby="t-socio">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-socio">El sociómetro</h2>
+      <p class="lab-estacion__bajada">Leary propuso que la autoestima baja ante el rechazo.</p>
+      <form class="lab-tarjeta" data-lab-form="socio" data-lab-form-titulo="El sociómetro" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="so-sit">Una situación reciente en que me sentí rechazado y cómo afectó cómo me veía</label><textarea class="lab-texto" id="so-sit" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/mark-leary-y-el-sociometro/">Mark Leary</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="foco" aria-labelledby="t-foco">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-foco">El efecto foco</h2>
+      <p class="lab-estacion__bajada">Gilovich mostró que nos miran menos de lo que creemos.</p>
+      <form class="lab-tarjeta" data-lab-form="foco" data-lab-form-titulo="El efecto foco" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="fo-err">Un error que creí que todos notaron. Si lo hubiera hecho otro, ¿lo recordaría?</label><textarea class="lab-texto" id="fo-err" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/el-efecto-foco/">el efecto foco</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="autoestima-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si te sentís sin valor la mayor parte del tiempo, consultá con un profesional. Mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre autoestima: . También está el <a href="/laboratorio-de-los-dilemas-morales/">laboratorio de los dilemas morales</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Rosenberg, M. (1965). <em>Society and the Adolescent Self-Image</em>.</li>
+        <li>Higgins, E. T. (1987). Self-discrepancy.</li>
+        <li>Crocker, J. y Park, L. E. (2004). The costly pursuit of self-esteem.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}
