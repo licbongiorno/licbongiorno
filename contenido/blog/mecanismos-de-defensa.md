@@ -74,6 +74,8 @@ La técnica clásica es señalar la defensa en el momento en que aparece, con ta
 - **Teoría psicoanalítica:** que sean inconscientes y que su acción pueda inferirse desde afuera es una hipótesis clínica; no todas las corrientes la aceptan.
 - Ponerle nombre a las defensas de otros es tentador y a menudo injusto. Sirve más para entenderse que para acusar. Para ubicar el tema, mirá [qué es el psicoanálisis](/recursos/que-es-el-psicoanalisis/) y a [Anna Freud](/recursos/anna-freud/).
 
+Sobre el humor como defensa, leé [el humor como defensa madura](/recursos/el-humor-como-defensa-madura/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué son los mecanismos de defensa?

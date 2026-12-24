@@ -837,6 +837,27 @@
   { t: "Estos ejercicios sirven para acercarse a la propia psique, no para diagnosticarla.", r: "b", e: "Y si una imagen te angustia, el laboratorio sugiere dejarla y volver a la respiración. Este trabajo, en la terapia junguiana, se acompaña con tiempo." },
   ]);
 
+  LAB.quiz("nos-hace-reir-mitos", [
+  {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
+  {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},
+  {"t": "Para reír hace falta sentir mucha compasión por el que se cae.", "r": "a", "e": "Bergson hablaba de una anestesia momentánea del corazón."},
+  {"t": "Koestler propuso que el chiste y el descubrimiento científico tienen algo en común.", "r": "b", "e": "Los dos unen marcos que no se tocaban."},
+  {"t": "Según McGraw, todo lo que rompe una norma es gracioso.", "r": "a", "e": "Tiene que ser, a la vez, benigno."}
+  ]);
+  LAB.quiz("estilos-humor-mitos", [
+  {"t": "Todo sentido del humor es bueno para la salud mental.", "r": "a", "e": "Los estilos agresivo y autodescalificador se asocian con malestar."},
+  {"t": "Rod Martin distinguió cuatro estilos de humor.", "r": "b", "e": "Afiliativo, de automejora, agresivo y autodescalificador."},
+  {"t": "La gelotofobia es el miedo a que se rían de uno.", "r": "b", "e": "La estudiaron Ruch y Proyer."},
+  {"t": "Para Vaillant, el humor es una defensa inmadura.", "r": "a", "e": "Lo ubicó entre las defensas maduras."},
+  {"t": "La terapia provocativa sirve para cualquier persona en cualquier momento.", "r": "a", "e": "Puede doler en personas frágiles o con historia de burlas."}
+  ]);
+  LAB.quiz("risa-compartida-mitos", [
+  {"t": "La mayoría de las veces nos reímos por chistes.", "r": "a", "e": "Provine encontró que casi siempre reímos en conversación, por frases comunes."},
+  {"t": "Es mucho más probable reír acompañado que solo.", "r": "b", "e": "Unas 30 veces más, según Provine."},
+  {"t": "Las ratas emiten chillidos ultrasónicos cuando les hacen cosquillas.", "r": "b", "e": "Lo descubrieron Panksepp y Burgdorf."},
+  {"t": "Está probado que la risa cura enfermedades.", "r": "a", "e": "Puede aliviar el dolor por un rato, pero no hay evidencia de que cure."},
+  {"t": "En el yoga de la risa se ríe sin necesidad de chistes.", "r": "b", "e": "La risa simulada se vuelve real por contagio."}
+  ]);
   LAB.quiz("que-harias-vos-mitos", [
   {"t": "En el experimento de Asch, la mayoría de las respuestas siguieron al grupo.", "r": "a", "e": "Alrededor de un tercio; la mayoría fueron independientes."},
   {"t": "Cuando un solo participante disentía del grupo, la conformidad caía mucho.", "r": "b", "e": "Un aliado alcanza para animarse."},

@@ -79,6 +79,8 @@ Una pista práctica: un buen chiste suele dejar a todos adentro de la risa, y un
 
 Si te reís de todo para no sentir, si el humor de tu entorno te hiere y no podés decirlo, o si ser el gracioso es el único modo que encontraste de que te quieran, conversarlo con un profesional puede ayudar. Es un tema para explorar con otro, sin apuro y sin vergüenza.
 
+Para conocer a los autores que estudiaron el humor, leé [los autores de la psicología del humor](/recursos/autores-de-la-psicologia-del-humor/).
+
 ## Preguntas frecuentes
 
 ### ¿Reírse es bueno para la salud?

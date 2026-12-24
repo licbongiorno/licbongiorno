@@ -66,6 +66,8 @@ Otros límites:
 
 Para otros autores que estudiaron la mente desde la evolución, leé [las corrientes de la psicología evolucionista](/recursos/corrientes-de-la-psicologia-evolucionista/).
 
+Sobre sus estudios de la risa, leé [las ratas que ríen](/recursos/panksepp-y-las-ratas-que-rien/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la neurociencia afectiva?

@@ -69,6 +69,8 @@ Sobre otros autores de Viena y Europa central, leé [la psicología de Europa ce
 
 Sobre la escuela en la que Frankl se formó de joven, leé [la psicología adleriana después de Adler](/recursos/psicologia-adleriana-despues-de-adler/).
 
+Sobre el humor en su obra, leé [el humor como defensa madura](/recursos/el-humor-como-defensa-madura/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué le pasó a Viktor Frankl en los campos de concentración?

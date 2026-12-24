@@ -52,6 +52,8 @@ Para un panorama del psicoanálisis después de Freud, con sus escuelas y lo que
 
 Sobre la relectura de Lacan y sus continuadores, leé [el psicoanálisis lacaniano después de Lacan](/recursos/el-psicoanalisis-lacaniano/).
 
+Sobre su teoría del humor, leé [Freud y el chiste](/recursos/freud-y-el-chiste/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es el psicoanálisis?
