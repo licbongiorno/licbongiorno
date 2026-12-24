@@ -72,6 +72,8 @@ Sobre su antecesor, que formuló la ley del efecto, leé [Edward Thorndike](/rec
 
 Sobre la crítica de Chomsky a su teoría del lenguaje, leé [Chomsky y la gramática universal](/recursos/chomsky-y-la-gramatica-universal/).
 
+Para más autores, leé [los autores de la psicología del aprendizaje](/recursos/autores-de-la-psicologia-del-aprendizaje/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es el condicionamiento operante?

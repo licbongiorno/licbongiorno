@@ -1264,6 +1264,13 @@
   {"t": "Sobreestimamos cuánto notan los demás nuestros errores.", "r": "b", "e": "Es el efecto foco."},
   {"t": "Hacer depender la autoestima de las notas protege del estrés.", "r": "a", "e": "Crocker mostró que aumenta el malestar ante el fracaso."}
   ]);
+  LAB.quiz("aprendizaje-mitos", [
+  {"t": "Solo aprendemos cuando recibimos un premio.", "r": "a", "e": "Tolman mostró el aprendizaje latente."},
+  {"t": "Una sola experiencia puede generar rechazo duradero a un sabor.", "r": "b", "e": "Es el efecto Garcia."},
+  {"t": "Cuando un miedo se extingue, se borra para siempre.", "r": "a", "e": "Puede volver con el contexto o el tiempo."},
+  {"t": "Aprendemos más cuando algo nos sorprende.", "r": "b", "e": "Según Rescorla y Wagner."},
+  {"t": "Cualquier estímulo se asocia con cualquier consecuencia con la misma facilidad.", "r": "a", "e": "Hay preparación biológica."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

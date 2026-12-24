@@ -74,6 +74,8 @@ Pávlov también propuso que el lenguaje funciona como un «segundo sistema de s
 
 Sobre dos fisiólogos que fueron más allá del reflejo, leé [Piotr Anojin](/recursos/piotr-anojin/) y [Nikolái Bernstein](/recursos/nikolai-bernstein/).
 
+Para más autores, leé [los autores de la psicología del aprendizaje](/recursos/autores-de-la-psicologia-del-aprendizaje/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es el condicionamiento clásico?

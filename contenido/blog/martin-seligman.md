@@ -69,6 +69,8 @@ Para ubicar a Seligman entre los demás autores de la psicología positiva, leé
 
 Sobre el uso de la indefensión aprendida para entender la violencia en la pareja, leé [Lenore Walker](/recursos/lenore-walker/).
 
+Sobre la revisión de 2016, leé [la indefensión aprendida](/recursos/la-indefension-aprendida/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la indefensión aprendida?
