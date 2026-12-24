@@ -64,6 +64,8 @@ Sobre la tradición kleiniana británica, leé [la escuela inglesa de psicoanál
 
 Sobre su trabajo con la adolescencia, leé [Mauricio Knobel](/recursos/mauricio-knobel/).
 
+Para otros autores, leé [los autores de la psicología de la adolescencia](/recursos/autores-de-la-psicologia-de-la-adolescencia/).
+
 ## Preguntas frecuentes
 
 ### ¿Cuáles son los tres duelos de la adolescencia?

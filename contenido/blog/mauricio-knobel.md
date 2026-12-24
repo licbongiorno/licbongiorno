@@ -32,6 +32,8 @@ Una hija adolescente, que antes era muy cariñosa, ahora critica todo lo que hac
 
 - **Normal no significa sin riesgo.** Algunas conductas —aislamiento prolongado, ideas de muerte, consumo problemático— requieren consulta. Más en [padres de adolescentes](/recursos/padres-de-adolescentes/).
 
+Para otros autores, leé [los autores de la psicología de la adolescencia](/recursos/autores-de-la-psicologia-de-la-adolescencia/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es el síndrome de la adolescencia normal?

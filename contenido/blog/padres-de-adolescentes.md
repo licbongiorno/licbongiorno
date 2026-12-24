@@ -85,6 +85,8 @@ Si preocupa una posible depresión, ver [depresión: señales y tratamiento](/re
 
 Sobre la etapa que sigue, leé [la adultez emergente](/recursos/jeffrey-arnett-y-la-adultez-emergente/).
 
+Para entender la etapa, leé [los autores de la psicología de la adolescencia](/recursos/autores-de-la-psicologia-de-la-adolescencia/).
+
 ## Preguntas frecuentes
 
 ### ¿Es normal que mi hijo adolescente no quiera hablar conmigo?

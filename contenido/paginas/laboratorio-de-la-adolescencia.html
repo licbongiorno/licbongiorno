@@ -1,0 +1,156 @@
+<!--{
+  "ruta": "/laboratorio-de-la-adolescencia/",
+  "titulo": "Laboratorio de la adolescencia: crecer, separarse y elegir",
+  "descripcion": "Ejercicios sobre la adolescencia: la audiencia imaginaria, los riesgos con amigos, separarse de los padres y los adultos de confianza.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Adolescencia",
+      "/laboratorio-de-la-adolescencia/"
+    ]
+  ],
+  "antetitulo": "Psicología de la adolescencia",
+  "h1": "Laboratorio de la <em>adolescencia</em>",
+  "bajada": "Una etapa de cambios y oportunidades. Estos ejercicios toman a Elkind, Steinberg, Blos y Blakemore.",
+  "respuesta": "El laboratorio de la adolescencia propone ejercicios inspirados en David Elkind, Laurence Steinberg, Peter Blos y Sarah-Jayne Blakemore: revisar la sensación de que todos te miran, pensar los riesgos con amigos, explorar cómo cambia el vínculo con los padres y reconocer adultos de confianza.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de la adolescencia",
+  "articulos": [
+    "autores-de-la-psicologia-de-la-adolescencia",
+    "david-elkind-y-la-audiencia-imaginaria",
+    "laurence-steinberg-y-el-riesgo-adolescente",
+    "peter-blos-y-la-segunda-individuacion",
+    "sarah-jayne-blakemore-y-el-cerebro-adolescente",
+    "la-salud-mental-en-la-adolescencia"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios sirven para adolescentes y para los adultos que los acompañan.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Elkind describió la audiencia imaginaria. Steinberg, el efecto de los pares en el riesgo. Blos, la separación de los padres. Blakemore, el cerebro social.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-de-la-adolescencia/">los autores de la psicología de la adolescencia</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin juicio.</strong> Lo que escribas es tuyo.</li>
+        <li><strong>A tu ritmo.</strong> Podés volver cuando quieras.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#audiencia">Todos me miran</a>
+      <a href="#pares">Con amigos</a>
+      <a href="#separarse">Separarse sin romper</a>
+      <a href="#adultos">Adultos de confianza</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="audiencia" aria-labelledby="t-audiencia">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-audiencia">Todos me miran</h2>
+      <p class="lab-estacion__bajada">Elkind llamó audiencia imaginaria a la sensación de estar en un escenario.</p>
+      <form class="lab-tarjeta" data-lab-form="audiencia" data-lab-form-titulo="Todos me miran" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="au-sit">Una situación en que sentí que todos me miraban</label><textarea class="lab-texto" id="au-sit" rows="1"></textarea></div>
+          <div><label for="au-real">Qué tan probable es que realmente lo notaran</label><textarea class="lab-texto" id="au-real" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/david-elkind-y-la-audiencia-imaginaria/">David Elkind</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="pares" aria-labelledby="t-pares">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-pares">Con amigos</h2>
+      <p class="lab-estacion__bajada">Steinberg mostró que con pares mirando se toman más riesgos.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Con amigos, suelo">
+          <label class="opcion"><input type="radio" name="ad-par" value="mas" checked><span>Animarme a más</span></label>
+          <label class="opcion"><input type="radio" name="ad-par" value="igual"><span>Hacer lo mismo</span></label>
+          <label class="opcion"><input type="radio" name="ad-par" value="menos"><span>Retraerme</span></label>
+          <label class="opcion"><input type="radio" name="ad-par" value="depende"><span>Depende del grupo</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="mas"><p>Para bien y para mal.</p></div>
+        <div class="lab-panel" data-lab-panel="igual"><p>No cambia mucho.</p></div>
+        <div class="lab-panel" data-lab-panel="menos"><p>Me cuido más.</p></div>
+        <div class="lab-panel" data-lab-panel="depende"><p>Según con quién.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="pares" data-lab-form-titulo="Con amigos" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="pa-ej">Un ejemplo</label><textarea class="lab-texto" id="pa-ej" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/laurence-steinberg-y-el-riesgo-adolescente/">Laurence Steinberg</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="separarse" aria-labelledby="t-separarse">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-separarse">Separarse sin romper</h2>
+      <p class="lab-estacion__bajada">Blos describió la adolescencia como una segunda individuación.</p>
+      <form class="lab-tarjeta" data-lab-form="separarse" data-lab-form-titulo="Separarse sin romper" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="se-cam">Algo que cambió en mi vínculo con mis padres (o con mis hijos adolescentes)</label><textarea class="lab-texto" id="se-cam" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/peter-blos-y-la-segunda-individuacion/">Peter Blos</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="adultos" aria-labelledby="t-adultos">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-adultos">Adultos de confianza</h2>
+      <p class="lab-estacion__bajada">Tener al menos un adulto de confianza protege la salud mental.</p>
+      <form class="lab-tarjeta" data-lab-form="adultos" data-lab-form-titulo="Adultos de confianza" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ad-quien">Quiénes son o fueron mis adultos de confianza, y qué hacían</label><textarea class="lab-texto" id="ad-quien" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/la-salud-mental-en-la-adolescencia/">la salud mental en la adolescencia</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="adolescencia-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si estás pasando un momento muy difícil o pensás en lastimarte, pedí ayuda: 135 o 0800-345-1435. Mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre adolescencia: . También está el <a href="/laboratorio-de-criar-con-calidez-y-limites/">laboratorio de criar con calidez y límites</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Elkind, D. (1967). Egocentrism in adolescence.</li>
+        <li>Steinberg, L. (2014). <em>Age of Opportunity</em>.</li>
+        <li>Blakemore, S.-J. (2018). <em>Inventing Ourselves</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

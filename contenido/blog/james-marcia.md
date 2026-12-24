@@ -35,6 +35,8 @@ Alguien que a los cuarenta se pregunta si eligió su profesión o la heredó. Ma
 
 - **No es una escalera.** Las personas pueden pasar de un estado a otro en distintas áreas de su vida.
 
+Para otros autores, leé [los autores de la psicología de la adolescencia](/recursos/autores-de-la-psicologia-de-la-adolescencia/).
+
 ## Preguntas frecuentes
 
 ### ¿Cuáles son los estados de identidad?

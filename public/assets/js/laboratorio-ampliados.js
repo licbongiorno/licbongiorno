@@ -1208,6 +1208,13 @@
   {"t": "Premiar algo que ya nos gusta puede reducir el interés.", "r": "b", "e": "Es el efecto de sobrejustificación."},
   {"t": "Atribuir un fracaso a la falta de capacidad ayuda a volver a intentarlo.", "r": "a", "e": "Ayuda más atribuirlo a algo cambiante y controlable."}
   ]);
+  LAB.quiz("adolescencia-mitos", [
+  {"t": "Todos los adolescentes atraviesan una crisis intensa.", "r": "a", "e": "Muchos atraviesan la etapa sin grandes conflictos."},
+  {"t": "El cerebro sigue madurando hasta pasados los veinte años.", "r": "b", "e": "Sobre todo la corteza prefrontal."},
+  {"t": "Los adolescentes toman más riesgos cuando los miran sus pares.", "r": "b", "e": "Lo mostró Steinberg."},
+  {"t": "Preguntar a un adolescente por el suicidio puede inducirlo.", "r": "a", "e": "Preguntar de forma directa y cuidadosa ayuda."},
+  {"t": "Muchos trastornos mentales empiezan antes de los 25 años.", "r": "b", "e": "Alrededor de tres cuartas partes."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},
