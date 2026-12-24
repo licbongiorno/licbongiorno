@@ -1,0 +1,155 @@
+<!--{
+  "ruta": "/laboratorio-de-la-prevencion-de-recaidas/",
+  "titulo": "Laboratorio de la prevención de recaídas: Marlatt",
+  "descripcion": "Ejercicios de psicología de las adicciones: tus situaciones de riesgo, surfear el impulso, después de un desliz y tus premios.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Prevención de recaídas",
+      "/laboratorio-de-la-prevencion-de-recaidas/"
+    ]
+  ],
+  "antetitulo": "Psicología de las adicciones",
+  "h1": "Laboratorio de <em>la prevención de recaídas</em>",
+  "bajada": "¿Qué hacés cuando aparecen las ganas? Estos ejercicios toman a Alan Marlatt, el surfeo del impulso y el manejo de contingencias.",
+  "respuesta": "El laboratorio de la prevención de recaídas propone ejercicios inspirados en Alan Marlatt, el surfeo del impulso y el manejo de contingencias: identificar tus situaciones de riesgo, practicar el surfeo del impulso, pensar qué hacer después de un desliz y armar tus propios premios.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de la prevención de recaídas",
+  "articulos": [
+    "autores-de-la-psicologia-de-las-adicciones",
+    "alan-marlatt-y-la-prevencion-de-recaidas",
+    "el-craving-y-el-surfeo-del-impulso",
+    "el-manejo-de-contingencias"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios sirven para cualquier consumo o conducta que te preocupe: alcohol, tabaco, otras sustancias, apuestas o pantallas. No diagnostican ni reemplazan un tratamiento.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Alan Marlatt creó la prevención de recaídas: anticipar situaciones de riesgo y aprender a afrontarlas. El surfeo del impulso enseña a dejar pasar el deseo. El manejo de contingencias premia cada paso.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-de-las-adicciones/">los autores de la psicología de las adicciones</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con honestidad.</strong> Nadie más lo lee.</li>
+        <li><strong>Sin culpa.</strong> Una recaída no es un fracaso.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#riesgo">Tus situaciones de riesgo</a>
+      <a href="#ola">Surfear el impulso</a>
+      <a href="#desliz">Después de un desliz</a>
+      <a href="#premios">Tus premios</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="riesgo" aria-labelledby="t-riesgo">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-riesgo">Tus situaciones de riesgo</h2>
+      <p class="lab-estacion__bajada">Marlatt propuso identificar situaciones de alto riesgo.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="La más difícil">
+          <label class="opcion"><input type="radio" name="ad-riesgo" value="emocion" checked><span>Emociones</span></label>
+          <label class="opcion"><input type="radio" name="ad-riesgo" value="gente"><span>Personas</span></label>
+          <label class="opcion"><input type="radio" name="ad-riesgo" value="lugar"><span>Lugares</span></label>
+          <label class="opcion"><input type="radio" name="ad-riesgo" value="festejo"><span>Festejos</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="emocion"><p>Estrés, tristeza, enojo.</p></div>
+        <div class="lab-panel" data-lab-panel="gente"><p>Con quienes consumía.</p></div>
+        <div class="lab-panel" data-lab-panel="lugar"><p>Donde consumía.</p></div>
+        <div class="lab-panel" data-lab-panel="festejo"><p>Cuando todo está bien.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="riesgo" data-lab-form-titulo="Tus situaciones de riesgo" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="ri-plan">Qué puedo hacer en esa situación</label><textarea class="lab-texto" id="ri-plan" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/alan-marlatt-y-la-prevencion-de-recaidas/">Alan Marlatt</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="ola" aria-labelledby="t-ola">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-ola">Surfear el impulso</h2>
+      <p class="lab-estacion__bajada">El deseo sube, llega a un pico y baja.</p>
+      <form class="lab-tarjeta" data-lab-form="ola" data-lab-form-titulo="Surfear el impulso" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ol-donde">La próxima vez que tenga ganas: dónde lo siento en el cuerpo</label><textarea class="lab-texto" id="ol-donde" rows="1"></textarea></div>
+          <div><label for="ol-duro">Cuánto duró la ola</label><textarea class="lab-texto" id="ol-duro" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/el-craving-y-el-surfeo-del-impulso/">el craving y el surfeo del impulso</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="desliz" aria-labelledby="t-desliz">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-desliz">Después de un desliz</h2>
+      <p class="lab-estacion__bajada">Marlatt describió el efecto de violación de la abstinencia.</p>
+      <form class="lab-tarjeta" data-lab-form="desliz" data-lab-form-titulo="Después de un desliz" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="de-pienso">Qué me digo después de un desliz</label><textarea class="lab-texto" id="de-pienso" rows="1"></textarea></div>
+          <div><label for="de-otro">Qué me diría alguien que me quiere</label><textarea class="lab-texto" id="de-otro" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Un desliz no es una recaída.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="premios" aria-labelledby="t-premios">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-premios">Tus premios</h2>
+      <p class="lab-estacion__bajada">El manejo de contingencias premia la abstinencia.</p>
+      <form class="lab-tarjeta" data-lab-form="premios" data-lab-form-titulo="Tus premios" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="pr-cada">Un premio por cada semana sin consumir</label><textarea class="lab-texto" id="pr-cada" rows="1"></textarea></div>
+          <div><label for="pr-ahorro">Qué haría con el dinero ahorrado</label><textarea class="lab-texto" id="pr-ahorro" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/el-manejo-de-contingencias/">el manejo de contingencias</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="prevencion-recaidas-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si dejás de golpe el alcohol, las benzodiacepinas u otras sustancias después de un consumo intenso, puede ser peligroso: hacelo con supervisión médica. Ante una sobredosis o si estás en riesgo, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre psicología de las adicciones: el <a href="/laboratorio-de-la-funcion-del-consumo/">laboratorio de la función del consumo</a>, el <a href="/laboratorio-de-los-caminos-de-salida/">laboratorio de los caminos de salida</a>. También está el <a href="/laboratorio-de-alcohol-y-consumos/">laboratorio de alcohol y consumos</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Marlatt, G. A. y Gordon, J. R. (Eds.) (1985). <em>Relapse Prevention</em>.</li>
+        <li>Bowen, S., Chawla, N. y Marlatt, G. A. (2011). <em>Mindfulness-Based Relapse Prevention</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

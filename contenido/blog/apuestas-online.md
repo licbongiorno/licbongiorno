@@ -65,6 +65,8 @@ Si sos vos quien apuesta, ayuda anotar cuánto jugás y gastás, decidir un lím
 
 Dejar de apostar de golpe, solo y sin apoyo, suele ser difícil, y las deudas pueden sumar angustia. Si el malestar es grande o aparecen pensamientos de hacerte daño, no esperes: llamá al 911 o al Centro de Asistencia al Suicida, 135 (CABA y GBA) o 0800-345-1435 (todo el país). Para consumos problemáticos, incluido el juego, la línea 141 de SEDRONAR atiende con profesionales las 24 horas. Más teléfonos en [ayuda urgente](/ayuda-urgente/).
 
+Sobre el deseo intenso de volver a apostar, leé [el craving y el surfeo del impulso](/recursos/el-craving-y-el-surfeo-del-impulso/).
+
 ## Para seguir
 
 - [Laboratorio de apuestas y juego](/laboratorio-de-apuestas-y-juego/)

@@ -35,6 +35,8 @@ En lugar de decir «tenés que hacer ejercicio», alguien pregunta: «¿Qué te 
 - **No es manipular.** El método se basa en el respeto por la autonomía.
 - **No funciona igual para todo.** Los efectos varían según el problema.
 
+Para otros autores de las adicciones, leé [los autores de la psicología de las adicciones](/recursos/autores-de-la-psicologia-de-las-adicciones/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la entrevista motivacional?

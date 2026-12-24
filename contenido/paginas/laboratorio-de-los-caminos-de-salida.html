@@ -1,0 +1,154 @@
+<!--{
+  "ruta": "/laboratorio-de-los-caminos-de-salida/",
+  "titulo": "Laboratorio de los caminos de salida: grupos y reducción",
+  "descripcion": "Ejercicios de psicología de las adicciones: cómo pensás tu consumo, tu meta, la ayuda mutua y un primer paso.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Caminos de salida",
+      "/laboratorio-de-los-caminos-de-salida/"
+    ]
+  ],
+  "antetitulo": "Psicología de las adicciones",
+  "h1": "Laboratorio de <em>los caminos de salida</em>",
+  "bajada": "¿Hay una sola manera de salir? Estos ejercicios toman a Jellinek, los doce pasos y la reducción de daños.",
+  "respuesta": "El laboratorio de los caminos de salida propone ejercicios inspirados en Jellinek, los doce pasos y la reducción de daños: revisar cómo pensás tu consumo, elegir tu meta, pensar en la ayuda mutua y dar un primer paso.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de los caminos de salida",
+  "articulos": [
+    "autores-de-la-psicologia-de-las-adicciones",
+    "jellinek-y-el-alcoholismo-como-enfermedad",
+    "los-doce-pasos-y-los-grupos-de-ayuda-mutua",
+    "la-reduccion-de-danos"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios sirven para cualquier consumo o conducta que te preocupe: alcohol, tabaco, otras sustancias, apuestas o pantallas. No diagnostican ni reemplazan un tratamiento.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>E. M. Jellinek ayudó a pensar el alcoholismo como enfermedad y no como vicio. Los grupos de doce pasos ofrecen apoyo entre pares. La reducción de daños busca que el consumo dañe menos.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-de-las-adicciones/">los autores de la psicología de las adicciones</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con honestidad.</strong> Nadie más lo lee.</li>
+        <li><strong>Sin culpa.</strong> Una recaída no es un fracaso.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#pensar">Cómo pensás tu consumo</a>
+      <a href="#meta">Tu meta</a>
+      <a href="#mutua">La ayuda mutua</a>
+      <a href="#primer">Un primer paso</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="pensar" aria-labelledby="t-pensar">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-pensar">Cómo pensás tu consumo</h2>
+      <p class="lab-estacion__bajada">Jellinek ayudó a dejar atrás la mirada moral.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Cómo lo mirás">
+          <label class="opcion"><input type="radio" name="ad-mirada" value="vicio" checked><span>Vicio</span></label>
+          <label class="opcion"><input type="radio" name="ad-mirada" value="enfermedad"><span>Enfermedad</span></label>
+          <label class="opcion"><input type="radio" name="ad-mirada" value="habito"><span>Hábito</span></label>
+          <label class="opcion"><input type="radio" name="ad-mirada" value="alivio"><span>Alivio</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="vicio"><p>Falta de voluntad.</p></div>
+        <div class="lab-panel" data-lab-panel="enfermedad"><p>Algo que necesita tratamiento.</p></div>
+        <div class="lab-panel" data-lab-panel="habito"><p>Algo aprendido.</p></div>
+        <div class="lab-panel" data-lab-panel="alivio"><p>Una forma de soportar algo.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="pensar" data-lab-form-titulo="Cómo pensás tu consumo" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="pe-cambia">Qué cambia según cómo lo pienso</label><textarea class="lab-texto" id="pe-cambia" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/jellinek-y-el-alcoholismo-como-enfermedad/">Jellinek</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="meta" aria-labelledby="t-meta">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-meta">Tu meta</h2>
+      <p class="lab-estacion__bajada">La abstinencia es una meta posible; la reducción de daños es otra.</p>
+      <form class="lab-tarjeta" data-lab-form="meta" data-lab-form-titulo="Tu meta" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="me-hoy">Qué meta me propongo hoy (dejar, reducir, cuidarme más)</label><textarea class="lab-texto" id="me-hoy" rows="1"></textarea></div>
+          <div><label for="me-paso">Un cambio concreto para esta semana</label><textarea class="lab-texto" id="me-paso" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/la-reduccion-de-danos/">la reducción de daños</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mutua" aria-labelledby="t-mutua">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-mutua">La ayuda mutua</h2>
+      <p class="lab-estacion__bajada">Los grupos de doce pasos ofrecen apoyo entre pares.</p>
+      <form class="lab-tarjeta" data-lab-form="mutua" data-lab-form-titulo="La ayuda mutua" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="mu-quien">Alguien que pasó por algo parecido y podría escucharme</label><textarea class="lab-texto" id="mu-quien" rows="1"></textarea></div>
+          <div><label for="mu-grupo">¿Iría a un grupo? Qué me frena</label><textarea class="lab-texto" id="mu-grupo" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/los-doce-pasos-y-los-grupos-de-ayuda-mutua/">los doce pasos</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="primer" aria-labelledby="t-primer">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-primer">Un primer paso</h2>
+      <p class="lab-estacion__bajada">Salir suele llevar varios intentos.</p>
+      <form class="lab-tarjeta" data-lab-form="primer" data-lab-form-titulo="Un primer paso" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="pr-paso">Un primer paso que puedo dar hoy (pedir un turno, contarle a alguien)</label><textarea class="lab-texto" id="pr-paso" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Si ya consumís mucho, no dejes de golpe sin supervisión médica.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="caminos-salida-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si dejás de golpe el alcohol, las benzodiacepinas u otras sustancias después de un consumo intenso, puede ser peligroso: hacelo con supervisión médica. Ante una sobredosis o si estás en riesgo, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre psicología de las adicciones: el <a href="/laboratorio-de-la-funcion-del-consumo/">laboratorio de la función del consumo</a>, el <a href="/laboratorio-de-la-prevencion-de-recaidas/">laboratorio de la prevención de recaídas</a>. También está el <a href="/laboratorio-de-alcohol-y-consumos/">laboratorio de alcohol y consumos</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Jellinek, E. M. (1960). <em>The Disease Concept of Alcoholism</em>.</li>
+        <li>Kelly, J. F., Humphreys, K. y Ferri, M. (2020). Alcoholics Anonymous and other 12-step programs.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

@@ -36,6 +36,8 @@ Alguien que todavía no quiere dejar el alcohol no necesita un plan de acción, 
 - **Críticas.** Robert West (2005) sostuvo que las etapas son arbitrarias y que la evidencia es débil.
 - **Una idea útil igual:** no todos están listos para el mismo paso.
 
+Sobre cómo afrontar una recaída, leé [Alan Marlatt y la prevención de recaídas](/recursos/alan-marlatt-y-la-prevencion-de-recaidas/).
+
 ## Preguntas frecuentes
 
 ### ¿Cuáles son las etapas del cambio?

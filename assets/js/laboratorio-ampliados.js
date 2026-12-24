@@ -837,6 +837,27 @@
   { t: "Estos ejercicios sirven para acercarse a la propia psique, no para diagnosticarla.", r: "b", e: "Y si una imagen te angustia, el laboratorio sugiere dejarla y volver a la respiración. Este trabajo, en la terapia junguiana, se acompaña con tiempo." },
   ]);
 
+  LAB.quiz("funcion-consumo-mitos", [
+  {"t": "Según Khantzian, las personas tienden a elegir sustancias que alivian sufrimientos específicos.", "r": "b", "e": "La automedicación."},
+  {"t": "La adicción es solo falta de voluntad.", "r": "a", "e": "Cambia circuitos del cerebro."},
+  {"t": "En el parque de las ratas, las ratas aisladas tomaban más morfina.", "r": "b", "e": "Según Alexander."},
+  {"t": "El parque de las ratas prueba que la adicción es solo falta de conexión.", "r": "a", "e": "Tiene límites y no se replicó con claridad."},
+  {"t": "El alivio que da una sustancia suele ser de corta duración.", "r": "b", "e": "Y trae nuevos problemas."}
+  ]);
+  LAB.quiz("prevencion-recaidas-mitos", [
+  {"t": "Un desliz significa que todo el esfuerzo fracasó.", "r": "a", "e": "Un desliz no es una recaída."},
+  {"t": "El deseo de consumir suele subir, llegar a un pico y bajar.", "r": "b", "e": "Como una ola."},
+  {"t": "Marlatt propuso identificar las situaciones de alto riesgo.", "r": "b", "e": "La prevención de recaídas."},
+  {"t": "El manejo de contingencias tiene poca evidencia.", "r": "a", "e": "Es de los más eficaces para estimulantes."},
+  {"t": "La culpa tras un desliz puede empujar a consumir más.", "r": "b", "e": "El efecto de violación de la abstinencia."}
+  ]);
+  LAB.quiz("caminos-salida-mitos", [
+  {"t": "Jellinek propuso pensar el alcoholismo como enfermedad.", "r": "b", "e": "En 1960."},
+  {"t": "Hay una sola manera de salir de una adicción.", "r": "a", "e": "Hay varios caminos."},
+  {"t": "La revisión Cochrane de 2020 encontró que los doce pasos ayudan a sostener la abstinencia.", "r": "b", "e": "Kelly y colegas."},
+  {"t": "La reducción de daños exige dejar de consumir para recibir ayuda.", "r": "a", "e": "No exige la abstinencia."},
+  {"t": "Dejar de golpe el alcohol después de un consumo intenso puede ser peligroso.", "r": "b", "e": "Conviene supervisión médica."}
+  ]);
   LAB.quiz("reloj-social-mitos", [
   {"t": "Cada sociedad tiene expectativas sobre la edad adecuada para cada evento.", "r": "b", "e": "El reloj social de Neugarten."},
   {"t": "Los eventos fuera de tiempo suelen ser más estresantes.", "r": "b", "e": "Según Neugarten."},

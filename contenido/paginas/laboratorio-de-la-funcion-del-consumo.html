@@ -1,0 +1,154 @@
+<!--{
+  "ruta": "/laboratorio-de-la-funcion-del-consumo/",
+  "titulo": "Laboratorio de la función del consumo: Khantzian",
+  "descripcion": "Ejercicios de psicología de las adicciones: qué alivia el consumo, tu parque de las ratas, el cerebro que pide y otras formas de alivio.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Función del consumo",
+      "/laboratorio-de-la-funcion-del-consumo/"
+    ]
+  ],
+  "antetitulo": "Psicología de las adicciones",
+  "h1": "Laboratorio de <em>la función del consumo</em>",
+  "bajada": "¿Para qué consumís? Estos ejercicios toman a Edward Khantzian, Bruce Alexander y Nora Volkow.",
+  "respuesta": "El laboratorio de la función del consumo propone ejercicios inspirados en Edward Khantzian, Bruce Alexander y Nora Volkow: descubrir qué alivia el consumo, mirar tu entorno y tus vínculos, entender lo que pasa en el cerebro y buscar otras formas de alivio.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de la función del consumo",
+  "articulos": [
+    "autores-de-la-psicologia-de-las-adicciones",
+    "edward-khantzian-y-la-automedicacion",
+    "bruce-alexander-y-el-parque-de-las-ratas",
+    "nora-volkow-y-el-cerebro-adicto"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios sirven para cualquier consumo o conducta que te preocupe: alcohol, tabaco, otras sustancias, apuestas o pantallas. No diagnostican ni reemplazan un tratamiento.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Edward Khantzian propuso que las sustancias alivian sufrimientos específicos. Bruce Alexander mostró, con ratas, que el aislamiento favorece el consumo. Nora Volkow estudió cómo la adicción cambia el cerebro.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-de-las-adicciones/">los autores de la psicología de las adicciones</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con honestidad.</strong> Nadie más lo lee.</li>
+        <li><strong>Sin culpa.</strong> Una recaída no es un fracaso.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#alivia">Qué alivia</a>
+      <a href="#parque">Tu parque de las ratas</a>
+      <a href="#cerebro">El cerebro que pide</a>
+      <a href="#otro">Otro alivio</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="alivia" aria-labelledby="t-alivia">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-alivia">Qué alivia</h2>
+      <p class="lab-estacion__bajada">Khantzian propuso la hipótesis de la automedicación.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Lo que más alivia el consumo">
+          <label class="opcion"><input type="radio" name="ad-alivio" value="angustia" checked><span>Angustia</span></label>
+          <label class="opcion"><input type="radio" name="ad-alivio" value="tristeza"><span>Tristeza o vacío</span></label>
+          <label class="opcion"><input type="radio" name="ad-alivio" value="enojo"><span>Enojo</span></label>
+          <label class="opcion"><input type="radio" name="ad-alivio" value="aburrimiento"><span>Aburrimiento o soledad</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="angustia"><p>Me calma.</p></div>
+        <div class="lab-panel" data-lab-panel="tristeza"><p>Me levanta.</p></div>
+        <div class="lab-panel" data-lab-panel="enojo"><p>Me baja la furia.</p></div>
+        <div class="lab-panel" data-lab-panel="aburrimiento"><p>Me acompaña.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="alivia" data-lab-form-titulo="Qué alivia" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="al-cuando">Cuándo lo noto</label><textarea class="lab-texto" id="al-cuando" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/edward-khantzian-y-la-automedicacion/">Edward Khantzian</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="parque" aria-labelledby="t-parque">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-parque">Tu parque de las ratas</h2>
+      <p class="lab-estacion__bajada">Alexander mostró que el ambiente influye.</p>
+      <form class="lab-tarjeta" data-lab-form="parque" data-lab-form-titulo="Tu parque de las ratas" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="pa-solo">Cuándo consumo más: solo o acompañado</label><textarea class="lab-texto" id="pa-solo" rows="1"></textarea></div>
+          <div><label for="pa-conexion">Qué vínculos o actividades me hacen bien</label><textarea class="lab-texto" id="pa-conexion" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/bruce-alexander-y-el-parque-de-las-ratas/">Bruce Alexander</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="cerebro" aria-labelledby="t-cerebro">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-cerebro">El cerebro que pide</h2>
+      <p class="lab-estacion__bajada">Volkow mostró que la adicción cambia los circuitos del control.</p>
+      <form class="lab-tarjeta" data-lab-form="cerebro" data-lab-form-titulo="El cerebro que pide" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ce-promesa">Una vez que prometí no consumir y lo hice igual</label><textarea class="lab-texto" id="ce-promesa" rows="1"></textarea></div>
+          <div><label for="ce-mirar">Qué cambia si lo miro como algo del cerebro y no solo de voluntad</label><textarea class="lab-texto" id="ce-mirar" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/nora-volkow-y-el-cerebro-adicto/">Nora Volkow</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="otro" aria-labelledby="t-otro">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-otro">Otro alivio</h2>
+      <p class="lab-estacion__bajada">Si el consumo alivia algo, conviene buscar otras formas de aliviarlo.</p>
+      <form class="lab-tarjeta" data-lab-form="otro" data-lab-form-titulo="Otro alivio" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ot-lista">Dos cosas que podrían aliviar lo mismo</label><textarea class="lab-texto" id="ot-lista" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Hablar con alguien es una de ellas.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="funcion-consumo-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si dejás de golpe el alcohol, las benzodiacepinas u otras sustancias después de un consumo intenso, puede ser peligroso: hacelo con supervisión médica. Ante una sobredosis o si estás en riesgo, mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre psicología de las adicciones: el <a href="/laboratorio-de-la-prevencion-de-recaidas/">laboratorio de la prevención de recaídas</a>, el <a href="/laboratorio-de-los-caminos-de-salida/">laboratorio de los caminos de salida</a>. También está el <a href="/laboratorio-de-alcohol-y-consumos/">laboratorio de alcohol y consumos</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Khantzian, E. J. (1985). The self-medication hypothesis of addictive disorders.</li>
+        <li>Alexander, B. K. (2008). <em>The Globalization of Addiction</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}
