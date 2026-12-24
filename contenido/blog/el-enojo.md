@@ -68,6 +68,8 @@ Con un enfoque integrativo, se trabaja primero la regulación: reconocer las se�
 - Si el enojo es frecuente, intenso y viene con consumo de alcohol u otras sustancias, conviene consultar.
 - Si hay violencia, la prioridad es la seguridad de todos; mirá [violencia en la pareja](/recursos/violencia-en-la-pareja/) y [Ayuda urgente](/ayuda-urgente/).
 
+Sobre la idea de descargar la ira, leé [el mito de que descargar la ira la calma](/recursos/mito-descargar-la-ira-la-calma/).
+
 ## Preguntas frecuentes
 
 ### ¿Está mal enojarse?

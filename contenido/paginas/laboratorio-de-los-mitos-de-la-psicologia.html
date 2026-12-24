@@ -1,0 +1,154 @@
+<!--{
+  "ruta": "/laboratorio-de-los-mitos-de-la-psicologia/",
+  "titulo": "Laboratorio de los mitos de la psicología",
+  "descripcion": "Ejercicios para revisar mitos de la psicología: lo que creías, de dónde lo aprendiste, cómo ponerlo a prueba y qué mito te gustaría desarmar.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Mitos de la psicología",
+      "/laboratorio-de-los-mitos-de-la-psicologia/"
+    ]
+  ],
+  "antetitulo": "Mitos de la psicología",
+  "h1": "Laboratorio de los <em>mitos de la psicología</em>",
+  "bajada": "Los opuestos se atraen, la ira se descarga, la luna llena altera la conducta. Este laboratorio te ayuda a revisar lo que creías.",
+  "respuesta": "El laboratorio de los mitos de la psicología propone ejercicios para revisar creencias populares sobre la mente: reconocer cuáles creías, rastrear de dónde las aprendiste, pensar cómo ponerlas a prueba y elegir un mito para conversar con otros.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de los mitos de la psicología",
+  "articulos": [
+    "mitos-de-la-psicologia",
+    "mito-los-opuestos-se-atraen",
+    "mito-descargar-la-ira-la-calma",
+    "mito-las-cinco-etapas-del-duelo",
+    "mito-la-memoria-funciona-como-una-camara"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Este laboratorio te invita a revisar ideas que quizás diste por ciertas. Equivocarse con un mito es muy común: les pasa también a profesionales.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Muchas ideas sobre la mente circulan como verdades, pero no resisten la investigación. Revisarlas ayuda a pensar con más cuidado.</p>
+        <p>Para el marco general, leé <a href="/recursos/mitos-de-la-psicologia/">los mitos de la psicología</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Con curiosidad.</strong> No es un examen.</li>
+        <li><strong>Con preguntas.</strong> ¿De dónde viene lo que creo?</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#creia">Lo que creías</a>
+      <a href="#origen">De dónde lo aprendiste</a>
+      <a href="#prueba">Cómo ponerlo a prueba</a>
+      <a href="#conversar">Un mito para conversar</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="creia" aria-labelledby="t-creia">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-creia">Lo que creías</h2>
+      <p class="lab-estacion__bajada">Elegí el mito que más creías antes de leer.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="El mito que más creía">
+          <label class="opcion"><input type="radio" name="mi-cual" value="opuestos" checked><span>Los opuestos se atraen</span></label>
+          <label class="opcion"><input type="radio" name="mi-cual" value="ira"><span>Descargar la ira</span></label>
+          <label class="opcion"><input type="radio" name="mi-cual" value="duelo"><span>Las cinco etapas</span></label>
+          <label class="opcion"><input type="radio" name="mi-cual" value="memoria"><span>La memoria como cámara</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="opuestos"><p>El amor de los contrarios.</p></div>
+        <div class="lab-panel" data-lab-panel="ira"><p>Pegarle al almohadón.</p></div>
+        <div class="lab-panel" data-lab-panel="duelo"><p>El duelo en orden.</p></div>
+        <div class="lab-panel" data-lab-panel="memoria"><p>Recordar tal cual.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="creia" data-lab-form-titulo="Lo que creías" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="cr-ahora">Qué pienso ahora</label><textarea class="lab-texto" id="cr-ahora" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/mitos-de-la-psicologia/">los mitos de la psicología</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="origen" aria-labelledby="t-origen">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-origen">De dónde lo aprendiste</h2>
+      <p class="lab-estacion__bajada">Los mitos se transmiten por la familia, la escuela, los medios y las redes.</p>
+      <form class="lab-tarjeta" data-lab-form="origen" data-lab-form-titulo="De dónde lo aprendiste" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="or-donde">Dónde escuché o aprendí ese mito por primera vez</label><textarea class="lab-texto" id="or-donde" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Repetir algo muchas veces lo hace parecer cierto.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="prueba" aria-labelledby="t-prueba">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-prueba">Cómo ponerlo a prueba</h2>
+      <p class="lab-estacion__bajada">Una buena pregunta es: ¿qué tendría que pasar si fuera falso?</p>
+      <form class="lab-tarjeta" data-lab-form="prueba" data-lab-form-titulo="Cómo ponerlo a prueba" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="pr-como">Cómo podría poner a prueba una creencia mía sobre la gente</label><textarea class="lab-texto" id="pr-como" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Mirá los <a href="/experimentos-de-psicologia/en-casa/">experimentos para hacer en casa</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="conversar" aria-labelledby="t-conversar">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-conversar">Un mito para conversar</h2>
+      <p class="lab-estacion__bajada">Revisar un mito con otros, sin burlarse, ayuda a pensar.</p>
+      <form class="lab-tarjeta" data-lab-form="conversar" data-lab-form-titulo="Un mito para conversar" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="co-con">Con quién me gustaría conversar sobre un mito y cuál</label><textarea class="lab-texto" id="co-con" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/mito-la-enfermedad-mental-y-la-violencia/">el mito de la enfermedad mental y la violencia</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="mitos-psicologia-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Revisar un mito no es burlarse de quien lo cree. Si un tema te toca de cerca, como el duelo o la salud mental, y te moviliza, buscá apoyo.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre los mitos de la psicología: . También está el <a href="/experimentos-de-psicologia/en-casa/">los experimentos para hacer en casa</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Lilienfeld, S. O. et al. (2010). <em>50 Great Myths of Popular Psychology</em>.</li>
+        <li>Bushman, B. J. (2002). Does venting anger feed or extinguish the flame?</li>
+        <li>Bond, C. F. y DePaulo, B. M. (2006). Accuracy of deception judgments.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

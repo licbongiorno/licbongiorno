@@ -72,6 +72,8 @@ Un detalle práctico: no hace falta «creer» en la teoría de Jung para benefic
 
 También conviene no tomar los sueños como profecías ni como diagnósticos. Y si las pesadillas son frecuentes o aparecen después de una situación traumática, es otro tema, que se aborda en [pesadillas](/recursos/pesadillas/) y en [sueños recurrentes](/recursos/suenos-recurrentes/).
 
+Sobre los diccionarios de sueños, leé [el mito de que cada sueño tiene un significado fijo](/recursos/mito-los-diccionarios-de-suenos/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué diferencia hay entre Freud y Jung sobre los sueños?

@@ -54,6 +54,8 @@ Porque el mito vende atajos. Detrás del «10 %» suele venir un producto: una t
 
 Para ver cómo se reparten las funciones entre regiones sin caer en el localizacionismo, podés recorrer el [atlas del cerebro y la mente](/atlas/cerebro-y-mente/), por ejemplo las fichas del [lóbulo frontal](/atlas/cerebro-y-mente/lobulo-frontal/) o del [hipocampo](/atlas/cerebro-y-mente/hipocampo/). Si querés poner a prueba lo que sabés, probá el juego [Mito o verdad del cerebro](/juego-mito-o-verdad-del-cerebro/). Y en la serie siguen [el mito de los hemisferios](/recursos/neuromito-cerebro-izquierdo-y-cerebro-derecho/), [el cerebro reptiliano](/recursos/neuromito-el-cerebro-reptiliano/), [la dopamina como placer](/recursos/neuromito-la-dopamina-es-el-placer/), [los estilos de aprendizaje](/recursos/neuromito-estilos-de-aprendizaje/) y [la madurez a los 25](/recursos/neuromito-el-cerebro-madura-a-los-25/).
 
+Para otros mitos, leé [los mitos de la psicología](/recursos/mitos-de-la-psicologia/).
+
 ## Preguntas frecuentes
 
 ### ¿De verdad usamos todo el cerebro?

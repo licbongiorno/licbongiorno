@@ -37,6 +37,8 @@ Ves un titular: «Un estudio demuestra que…». Después de la crisis, conviene
 - **No todo se derrumbó.** Muchos hallazgos sí se replicaron, como el efecto de anclaje o el efecto Stroop.
 - **No es solo de la psicología.** Problemas parecidos aparecieron en medicina, economía y biología.
 
+Para ideas populares sin respaldo, leé [los mitos de la psicología](/recursos/mitos-de-la-psicologia/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la crisis de replicación?

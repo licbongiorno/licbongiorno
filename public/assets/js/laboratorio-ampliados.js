@@ -1026,6 +1026,13 @@
   {"t": "Completarle las palabras a quien tartamudea lo ayuda.", "r": "a", "e": "Es mejor esperar con calma."},
   {"t": "Muchos chicos que tartamudean de chicos dejan de hacerlo.", "r": "b", "e": "La mayoría, en los primeros años."}
   ]);
+  LAB.quiz("mitos-psicologia-mitos", [
+  {"t": "Las parejas tienden a parecerse en valores e intereses.", "r": "b", "e": "La semejanza predice la atracción."},
+  {"t": "Golpear un almohadón calma la ira.", "r": "a", "e": "Suele aumentarla, según Bushman."},
+  {"t": "Las personas detectan mentiras apenas un poco mejor que el azar.", "r": "b", "e": "Alrededor de un 54 %."},
+  {"t": "Todos atravesamos el duelo en cinco etapas fijas.", "r": "a", "e": "El duelo no sigue un orden fijo."},
+  {"t": "La memoria graba todo como una cámara.", "r": "a", "e": "La memoria reconstruye."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},
