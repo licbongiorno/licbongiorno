@@ -1,0 +1,155 @@
+<!--{
+  "ruta": "/laboratorio-de-la-confianza/",
+  "titulo": "Laboratorio de la confianza: en quién y cuánto confiás",
+  "descripcion": "Ejercicios sobre la confianza: tu punto de partida, el juego de la confianza, la billetera perdida y cómo reparar una confianza rota.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Confianza",
+      "/laboratorio-de-la-confianza/"
+    ]
+  ],
+  "antetitulo": "Psicología de la confianza",
+  "h1": "Laboratorio de la <em>confianza</em>",
+  "bajada": "¿Confiar es ingenuo? Estos ejercicios toman a Rotter, Berg, Cohn y Kim.",
+  "respuesta": "El laboratorio de la confianza propone ejercicios inspirados en Julian Rotter, Joyce Berg, Alain Cohn y Peter Kim: revisar tu punto de partida para confiar, jugar mentalmente al juego de la confianza, pensar en la billetera perdida y reflexionar sobre cómo reparar una confianza rota.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de la confianza",
+  "articulos": [
+    "autores-de-la-psicologia-de-la-confianza",
+    "julian-rotter-y-la-confianza-interpersonal",
+    "el-juego-de-la-confianza",
+    "las-billeteras-perdidas",
+    "como-se-repara-la-confianza",
+    "la-confianza-y-el-bienestar"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios te invitan a pensar en quién confiás, cuánto y qué pasó cuando la confianza se rompió.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Rotter mostró que confiar no es ser crédulo. Berg diseñó el juego de la confianza. Cohn, el experimento de las billeteras. Kim estudió cómo se repara la confianza.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-de-la-confianza/">los autores de la psicología de la confianza</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin juicio.</strong> Confiar o desconfiar tiene sus razones.</li>
+        <li><strong>A tu ritmo.</strong> Podés volver cuando quieras.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#partida">Tu punto de partida</a>
+      <a href="#juego">El juego de la confianza</a>
+      <a href="#billetera">La billetera perdida</a>
+      <a href="#reparar">Reparar la confianza</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="partida" aria-labelledby="t-partida">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-partida">Tu punto de partida</h2>
+      <p class="lab-estacion__bajada">Rotter: quienes confían más no son más crédulos.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Con alguien nuevo, mi punto de partida es">
+          <label class="opcion"><input type="radio" name="cf-par" value="confio" checked><span>Confiar</span></label>
+          <label class="opcion"><input type="radio" name="cf-par" value="espero"><span>Esperar</span></label>
+          <label class="opcion"><input type="radio" name="cf-par" value="desconfio"><span>Desconfiar</span></label>
+          <label class="opcion"><input type="radio" name="cf-par" value="depende"><span>Depende</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="confio"><p>Doy el beneficio de la duda.</p></div>
+        <div class="lab-panel" data-lab-panel="espero"><p>Observo primero.</p></div>
+        <div class="lab-panel" data-lab-panel="desconfio"><p>Que me demuestren.</p></div>
+        <div class="lab-panel" data-lab-panel="depende"><p>Según el contexto.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="partida" data-lab-form-titulo="Tu punto de partida" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="pa-que">De dónde creo que viene mi forma de confiar</label><textarea class="lab-texto" id="pa-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/julian-rotter-y-la-confianza-interpersonal/">Julian Rotter</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="juego" aria-labelledby="t-juego">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-juego">El juego de la confianza</h2>
+      <p class="lab-estacion__bajada">Berg: la mayoría envía algo a un desconocido.</p>
+      <form class="lab-tarjeta" data-lab-form="juego" data-lab-form-titulo="El juego de la confianza" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ju-que">Si tuviera 10.000 pesos, cuánto le enviaría a un desconocido sabiendo que se triplica, y por qué</label><textarea class="lab-texto" id="ju-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/el-juego-de-la-confianza/">el juego de la confianza</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="billetera" aria-labelledby="t-billetera">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-billetera">La billetera perdida</h2>
+      <p class="lab-estacion__bajada">Cohn: la mayoría devuelve billeteras, más si tienen dinero.</p>
+      <form class="lab-tarjeta" data-lab-form="billetera" data-lab-form-titulo="La billetera perdida" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="bi-que">Qué probabilidad creo que hay de que me devuelvan una billetera perdida en mi barrio</label><textarea class="lab-texto" id="bi-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/las-billeteras-perdidas/">las billeteras perdidas</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="reparar" aria-labelledby="t-reparar">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-reparar">Reparar la confianza</h2>
+      <p class="lab-estacion__bajada">Kim: las fallas de integridad pesan más que las de competencia.</p>
+      <form class="lab-tarjeta" data-lab-form="reparar" data-lab-form-titulo="Reparar la confianza" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="re-que">Una confianza que se rompió en mi vida, si fue de competencia o de integridad, y qué hizo falta para repararla</label><textarea class="lab-texto" id="re-que" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/como-se-repara-la-confianza/">cómo se repara la confianza</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="confianza-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si una traición te dejó mucho dolor o desconfianza que te aísla, hablarlo con alguien puede ayudar. Si sufrís violencia en un vínculo, podés llamar al 144.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre confianza: . También está el <a href="/laboratorio-de-los-secretos/">laboratorio de los secretos</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Rotter, J. B. (1980). Interpersonal trust, trustworthiness, and gullibility.</li>
+        <li>Berg, J. et al. (1995). Trust, reciprocity, and social history.</li>
+        <li>Cohn, A. et al. (2019). Civic honesty around the globe.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

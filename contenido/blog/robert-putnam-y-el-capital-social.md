@@ -35,6 +35,8 @@ Un barrio donde los vecinos se conocen y se cuidan los chicos entre todos tiene 
 - **Críticas.** Algunos señalan que la participación cambió de forma, no desapareció.
 - **El capital vínculo puede excluir** a quienes no pertenecen.
 
+Para profundizar, leé [los autores de la psicología de la confianza](/recursos/autores-de-la-psicologia-de-la-confianza/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es el capital social?

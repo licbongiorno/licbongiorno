@@ -45,6 +45,8 @@ Hay tres laboratorios: el [laboratorio de tus mentiras cotidianas](/laboratorio-
 
 Sobre lo que dicen y no dicen los gestos, leé [los autores de la comunicación no verbal](/recursos/autores-de-la-comunicacion-no-verbal/).
 
+Sobre la otra cara de la mentira, leé [los autores de la psicología de la confianza](/recursos/autores-de-la-psicologia-de-la-confianza/).
+
 ## Preguntas frecuentes
 
 ### ¿Mentir es siempre malo?
