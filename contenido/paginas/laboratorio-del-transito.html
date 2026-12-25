@@ -1,0 +1,155 @@
+<!--{
+  "ruta": "/laboratorio-del-transito/",
+  "titulo": "Laboratorio del tránsito: tu mente al volante",
+  "descripcion": "Ejercicios sobre tu conducta en el tránsito: cómo te evaluás como conductor, qué te enoja, cuándo manejás cansado y qué te da miedo.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Tránsito",
+      "/laboratorio-del-transito/"
+    ]
+  ],
+  "antetitulo": "Psicología del tránsito",
+  "h1": "Laboratorio del <em>tránsito</em>",
+  "bajada": "Casi todos creemos manejar mejor que el promedio. Estos ejercicios toman a Svenson, Deffenbacher, Strayer y Williamson.",
+  "respuesta": "El laboratorio del tránsito propone ejercicios inspirados en Ola Svenson, Jerry Deffenbacher, David Strayer y Ann Williamson: evaluarte como conductor, reconocer qué te enoja, revisar tu uso del celular y notar cuándo manejás cansado.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio del tránsito",
+  "articulos": [
+    "autores-de-la-psicologia-del-transito",
+    "ola-svenson-y-los-conductores-por-encima-del-promedio",
+    "la-furia-al-volante",
+    "david-strayer-y-el-celular-al-volante",
+    "manejar-con-sueno",
+    "el-miedo-a-manejar"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios sirven si manejás, si viajás como acompañante o si caminás la ciudad. Nunca los hagas mientras manejás.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Svenson encontró que casi todos nos creemos mejores que el promedio. Deffenbacher estudió el enojo al volante. Strayer, el celular. Williamson y Feyer, el sueño.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-del-transito/">los autores de la psicología del tránsito</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin juicio.</strong> Todos cometemos errores al volante.</li>
+        <li><strong>A tu ritmo.</strong> Podés volver cuando quieras.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#promedio">¿Mejor que el promedio?</a>
+      <a href="#enojo">Lo que te enoja</a>
+      <a href="#celular">Tu celular al volante</a>
+      <a href="#sueno">Manejar cansado</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="promedio" aria-labelledby="t-promedio">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-promedio">¿Mejor que el promedio?</h2>
+      <p class="lab-estacion__bajada">Svenson: la mayoría se cree mejor conductor que los demás.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Comparado con los demás, manejo">
+          <label class="opcion"><input type="radio" name="tr-pro" value="mejor" checked><span>Mejor</span></label>
+          <label class="opcion"><input type="radio" name="tr-pro" value="igual"><span>Igual</span></label>
+          <label class="opcion"><input type="radio" name="tr-pro" value="peor"><span>Peor</span></label>
+          <label class="opcion"><input type="radio" name="tr-pro" value="nomanejo"><span>No manejo</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="mejor"><p>Me siento hábil.</p></div>
+        <div class="lab-panel" data-lab-panel="igual"><p>Como la mayoría.</p></div>
+        <div class="lab-panel" data-lab-panel="peor"><p>Me siento inseguro.</p></div>
+        <div class="lab-panel" data-lab-panel="nomanejo"><p>Soy peatón o acompañante.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="promedio" data-lab-form-titulo="¿Mejor que el promedio?" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="pr-que">Un error que cometí al manejar o al cruzar, aunque me crea cuidadoso</label><textarea class="lab-texto" id="pr-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/ola-svenson-y-los-conductores-por-encima-del-promedio/">Ola Svenson</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="enojo" aria-labelledby="t-enojo">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-enojo">Lo que te enoja</h2>
+      <p class="lab-estacion__bajada">Deffenbacher: el anonimato del auto favorece el enojo.</p>
+      <form class="lab-tarjeta" data-lab-form="enojo" data-lab-form-titulo="Lo que te enoja" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="en-que">Qué situaciones del tránsito me enojan y qué otra explicación podría tener la conducta del otro</label><textarea class="lab-texto" id="en-que" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/la-furia-al-volante/">la furia al volante</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="celular" aria-labelledby="t-celular">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-celular">Tu celular al volante</h2>
+      <p class="lab-estacion__bajada">Strayer: la conversación distrae aunque uses manos libres.</p>
+      <form class="lab-tarjeta" data-lab-form="celular" data-lab-form-titulo="Tu celular al volante" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ce-que">Qué hago con el celular cuando manejo o cruzo la calle, y qué podría cambiar</label><textarea class="lab-texto" id="ce-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/david-strayer-y-el-celular-al-volante/">el celular al volante</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="sueno" aria-labelledby="t-sueno">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-sueno">Manejar cansado</h2>
+      <p class="lab-estacion__bajada">Williamson y Feyer: muchas horas despierto afectan como el alcohol.</p>
+      <form class="lab-tarjeta" data-lab-form="sueno" data-lab-form-titulo="Manejar cansado" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="su-que">Cuándo manejé o viajé con mucho sueño, y qué señales noté</label><textarea class="lab-texto" id="su-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/manejar-con-sueno/">manejar con sueño</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="transito-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si después de un accidente tenés recuerdos intrusivos, pesadillas o evitás viajar, buscar apoyo profesional puede ayudar.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre tránsito: . También está el <a href="/laboratorio-del-clima-y-los-ritmos/">laboratorio del clima y los ritmos</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Svenson, O. (1981). Are we all less risky and more skillful than our fellow drivers?</li>
+        <li>Strayer, D. L. et al. (2006). A comparison of the cell phone driver and the drunk driver.</li>
+        <li>Deffenbacher, J. L. et al. (1994). Development of a driving anger scale.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

@@ -41,6 +41,8 @@ Strayer y Jason Watson encontraron que alrededor del 2,5 % de las personas puede
 - Silenciar notificaciones.
 - Reservar bloques de tiempo sin interrupciones.
 
+Sobre la distracción al manejar, leé [David Strayer y el celular al volante](/recursos/david-strayer-y-el-celular-al-volante/).
+
 ## Preguntas frecuentes
 
 ### ¿Las mujeres hacen mejor la multitarea?

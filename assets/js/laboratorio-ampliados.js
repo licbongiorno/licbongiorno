@@ -1593,6 +1593,13 @@
   {"t": "Los días más calurosos se asocian con más violencia.", "r": "b", "e": "Lo estudió Craig Anderson."},
   {"t": "El reloj biológico funciona aunque no veamos la luz del sol.", "r": "b", "e": "Lo mostró Siffre en la cueva."}
   ]);
+  LAB.quiz("transito-mitos", [
+  {"t": "La mayoría de los conductores se cree mejor que el promedio.", "r": "b", "e": "Lo encontró Svenson."},
+  {"t": "Con manos libres, hablar por teléfono no distrae.", "r": "a", "e": "Strayer encontró que la conversación distrae."},
+  {"t": "Muchas horas sin dormir pueden afectar tanto como el alcohol.", "r": "b", "e": "Lo mostraron Williamson y Feyer."},
+  {"t": "Tocar bocina descarga el enojo y calma.", "r": "a", "e": "Expresarlo agresivamente suele aumentarlo."},
+  {"t": "Los peatones cruzan menos en rojo si otros están esperando.", "r": "b", "e": "Lo observó Rosenbloom."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

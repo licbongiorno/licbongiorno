@@ -68,6 +68,8 @@ Lo que mejor funciona a nivel social son medidas estructurales: licencias gradua
 
 Conviene consultar si manejar te genera miedo intenso o evitación (por ejemplo, después de un choque; ver [estrés postraumático](/recursos/estres-postraumatico/)), si el enojo al volante te desborda, o si el consumo de alcohol u otras sustancias te preocupa. Si hubo un siniestro con heridos, la prioridad es la atención médica y llamar al 911 o al 107; más teléfonos en [ayuda urgente](/ayuda-urgente/).
 
+Para profundizar, leé [los autores de la psicología del tránsito](/recursos/autores-de-la-psicologia-del-transito/).
+
 ## Preguntas frecuentes
 
 ### ¿Hablar por manos libres es seguro?
