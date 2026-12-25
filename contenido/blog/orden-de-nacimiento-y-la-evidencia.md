@@ -37,6 +37,8 @@ Una madre dice que su hija del medio «es así por ser la del medio». La eviden
 
 - **Lo que importa es la familia concreta.** Cómo se vive el lugar entre hermanos sigue siendo un tema útil en la terapia.
 
+Para más sobre hermanos, leé [los autores de la psicología de los hermanos](/recursos/autores-de-la-psicologia-de-los-hermanos/).
+
 ## Preguntas frecuentes
 
 ### ¿El orden de nacimiento define la personalidad?

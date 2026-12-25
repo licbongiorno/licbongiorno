@@ -29,6 +29,8 @@ En el sitio ya hay artículos sobre [Rudolf Dreikurs](/recursos/rudolf-dreikurs/
 
 Probá el [laboratorio de criar con calidez y límites](/laboratorio-de-criar-con-calidez-y-limites/).
 
+Sobre el vínculo entre hermanos, leé [los autores de la psicología de los hermanos](/recursos/autores-de-la-psicologia-de-los-hermanos/).
+
 ## Preguntas frecuentes
 
 ### ¿Hay una forma correcta de criar?

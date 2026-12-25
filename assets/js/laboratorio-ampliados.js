@@ -1446,6 +1446,13 @@
   {"t": "La ludopatía está reconocida como una adicción.", "r": "b", "e": "El DSM-5 la incluyó en 2013."},
   {"t": "Saber mucho de fútbol asegura ganar en las apuestas deportivas.", "r": "a", "e": "El azar y las cuotas hacen que la casa gane a largo plazo."}
   ]);
+  LAB.quiz("hermanos-mitos", [
+  {"t": "Los hijos únicos son, en general, más egoístas que los demás.", "r": "a", "e": "Falbo y Polit no encontraron eso."},
+  {"t": "La percepción de trato desigual de los padres alimenta la rivalidad.", "r": "b", "e": "Lo muestran varios estudios."},
+  {"t": "Los hermanos se parecen sobre todo porque comparten la misma casa.", "r": "a", "e": "El ambiente no compartido pesa más."},
+  {"t": "Los chicos aprenden a entender a otros en la relación con sus hermanos.", "r": "b", "e": "Lo mostró Judy Dunn."},
+  {"t": "En la vejez, muchos hermanos se acercan y se apoyan.", "r": "b", "e": "Lo encontró Victor Cicirelli."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},
