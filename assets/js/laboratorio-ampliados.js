@@ -1460,6 +1460,13 @@
   {"t": "Las separaciones después de los 50 aumentaron en las últimas décadas.", "r": "b", "e": "Es el divorcio gris."},
   {"t": "El derecho argentino reconoce la figura del progenitor afín.", "r": "b", "e": "Desde el Código Civil y Comercial de 2015."}
   ]);
+  LAB.quiz("lectura-mitos", [
+  {"t": "El cerebro tiene un circuito innato para leer.", "r": "a", "e": "Cada cerebro debe construirlo."},
+  {"t": "Leer un fragmento de literatura aumenta la empatía al instante.", "r": "a", "e": "Las réplicas no lo confirmaron."},
+  {"t": "Para textos informativos, el papel tiene una pequeña ventaja en comprensión.", "r": "b", "e": "Según el metaanálisis de Delgado y colegas."},
+  {"t": "Releer es la mejor forma de estudiar.", "r": "a", "e": "Intentar recordar sin mirar funciona mejor."},
+  {"t": "Leerles a los bebés tiene sentido aunque no entiendan las palabras.", "r": "b", "e": "Aporta vínculo, voz y lenguaje."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

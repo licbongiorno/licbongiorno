@@ -67,6 +67,8 @@ Releer un libro de la infancia en una época difícil, subrayar una frase y mand
 
 Si la tristeza, la ansiedad o la falta de ganas llevan semanas, interfieren con tu vida o sentís que un libro no alcanza, conviene consultar a un psicólogo o a un médico. Si tenés pensamientos de hacerte daño, pedí ayuda ahora: llamá al 911 o al Centro de Asistencia al Suicida (135 en CABA y GBA, o 0800-345-1435 en todo el país). Más teléfonos en [ayuda urgente](/ayuda-urgente/).
 
+Para más sobre la lectura, leé [los autores de la psicología de la lectura](/recursos/autores-de-la-psicologia-de-la-lectura/).
+
 ## Preguntas frecuentes
 
 ### ¿Un libro de autoayuda puede reemplazar a la terapia?

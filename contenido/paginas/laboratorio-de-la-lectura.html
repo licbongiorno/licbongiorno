@@ -1,0 +1,155 @@
+<!--{
+  "ruta": "/laboratorio-de-la-lectura/",
+  "titulo": "Laboratorio de la lectura: cómo leés",
+  "descripcion": "Ejercicios sobre la lectura: tu historia como lector, papel o pantalla, la ilusión de comprender y leer con otros.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Lectura",
+      "/laboratorio-de-la-lectura/"
+    ]
+  ],
+  "antetitulo": "Psicología de la lectura",
+  "h1": "Laboratorio de la <em>lectura</em>",
+  "bajada": "Leer es una construcción del cerebro. Estos ejercicios toman a Wolf, Delgado, Karpicke y Whitehurst.",
+  "respuesta": "El laboratorio de la lectura propone ejercicios inspirados en Maryanne Wolf, Pablo Delgado, Jeffrey Karpicke y Grover Whitehurst: recordar tu historia como lector, comparar cómo leés en papel y en pantalla, detectar la ilusión de comprender y pensar cómo compartir la lectura.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de la lectura",
+  "articulos": [
+    "autores-de-la-psicologia-de-la-lectura",
+    "maryanne-wolf-y-la-lectura-profunda",
+    "papel-o-pantalla",
+    "la-ilusion-de-comprender-lo-que-leemos",
+    "leer-en-voz-alta-a-los-chicos",
+    "la-lectura-dialogica"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios invitan a observar cómo leés, en papel y en pantalla, y cómo compartís la lectura.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Wolf defiende la lectura profunda. Delgado encontró una pequeña ventaja del papel. Karpicke, que recordar enseña más que releer. Whitehurst propuso conversar mientras se lee.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-de-la-lectura/">los autores de la psicología de la lectura</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin juicio.</strong> Cada uno lee a su manera.</li>
+        <li><strong>A tu ritmo.</strong> Podés volver cuando quieras.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#historia">Tu historia como lector</a>
+      <a href="#soporte">Papel o pantalla</a>
+      <a href="#ilusion">La ilusión de comprender</a>
+      <a href="#compartir">Leer con otros</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="historia" aria-labelledby="t-historia">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-historia">Tu historia como lector</h2>
+      <p class="lab-estacion__bajada">Wolf: cada cerebro construye su propio circuito lector.</p>
+      <form class="lab-tarjeta" data-lab-form="historia" data-lab-form-titulo="Tu historia como lector" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="hi-que">Un libro que me marcó, y quién me acercó a la lectura</label><textarea class="lab-texto" id="hi-que" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/maryanne-wolf-y-la-lectura-profunda/">Maryanne Wolf</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="soporte" aria-labelledby="t-soporte">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-soporte">Papel o pantalla</h2>
+      <p class="lab-estacion__bajada">Delgado encontró una pequeña ventaja del papel en textos informativos.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Para textos importantes, leo sobre todo en">
+          <label class="opcion"><input type="radio" name="le-sop" value="papel" checked><span>Papel</span></label>
+          <label class="opcion"><input type="radio" name="le-sop" value="pantalla"><span>Pantalla</span></label>
+          <label class="opcion"><input type="radio" name="le-sop" value="lector"><span>Lector electrónico</span></label>
+          <label class="opcion"><input type="radio" name="le-sop" value="mixto"><span>Mixto</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="papel"><p>Impreso.</p></div>
+        <div class="lab-panel" data-lab-panel="pantalla"><p>Celular o compu.</p></div>
+        <div class="lab-panel" data-lab-panel="lector"><p>Tinta electrónica.</p></div>
+        <div class="lab-panel" data-lab-panel="mixto"><p>Depende.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="soporte" data-lab-form-titulo="Papel o pantalla" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="so-dif">Qué diferencia noto en mi atención</label><textarea class="lab-texto" id="so-dif" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/papel-o-pantalla/">papel o pantalla</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="ilusion" aria-labelledby="t-ilusion">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-ilusion">La ilusión de comprender</h2>
+      <p class="lab-estacion__bajada">Karpicke: recordar sin mirar enseña más que releer.</p>
+      <form class="lab-tarjeta" data-lab-form="ilusion" data-lab-form-titulo="La ilusión de comprender" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="il-que">Lo que recuerdo, sin mirar, del último texto importante que leí</label><textarea class="lab-texto" id="il-que" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/la-ilusion-de-comprender-lo-que-leemos/">la ilusión de comprender</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="compartir" aria-labelledby="t-compartir">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-compartir">Leer con otros</h2>
+      <p class="lab-estacion__bajada">Leer en voz alta y conversar sobre lo leído une y enseña.</p>
+      <form class="lab-tarjeta" data-lab-form="compartir" data-lab-form-titulo="Leer con otros" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="co-que">Con quién podría compartir una lectura esta semana, y cuál</label><textarea class="lab-texto" id="co-que" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/leer-en-voz-alta-a-los-chicos/">leer en voz alta</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="lectura-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si un chico tiene dificultades persistentes para leer, consultá con un profesional: puede tratarse de dislexia u otra dificultad.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre lectura: . También está el <a href="/laboratorio-de-la-atencion/">laboratorio de la atención</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Wolf, M. (2018). <em>Reader, Come Home</em>.</li>
+        <li>Delgado, P. et al. (2018). Don't throw away your printed books.</li>
+        <li>Karpicke, J. D. y Roediger, H. L. (2008). The critical importance of retrieval for learning.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

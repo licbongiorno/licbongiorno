@@ -50,6 +50,8 @@ Dehaene trabajó sobre todo en ciencia básica y educación, pero tiene consecue
 
 Para otros autores de la psicología educativa, leé [los autores de la psicología educativa](/recursos/autores-de-la-psicologia-educativa/).
 
+Para más sobre la lectura, leé [los autores de la psicología de la lectura](/recursos/autores-de-la-psicologia-de-la-lectura/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es el espacio de trabajo neuronal global?
