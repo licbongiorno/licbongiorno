@@ -1,0 +1,155 @@
+<!--{
+  "ruta": "/laboratorio-de-las-lenguas/",
+  "titulo": "Laboratorio de las lenguas: quién sos en cada idioma",
+  "descripcion": "Ejercicios sobre vivir en más de una lengua: quién sos en cada idioma, las palabras que pesan, decidir en otra lengua y la lengua de tu familia.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Lenguas",
+      "/laboratorio-de-las-lenguas/"
+    ]
+  ],
+  "antetitulo": "Psicología de vivir en otra lengua",
+  "h1": "Laboratorio de las <em>lenguas</em>",
+  "bajada": "¿Sos otra persona en otro idioma? Estos ejercicios toman a Ramírez-Esparza, Pavlenko, Keysar y Wong Fillmore.",
+  "respuesta": "El laboratorio de las lenguas propone ejercicios inspirados en Nairán Ramírez-Esparza, Aneta Pavlenko, Boaz Keysar y Lily Wong Fillmore: observar quién sos en cada idioma, reconocer las palabras que pesan, decidir en otra lengua y pensar la lengua de tu familia.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de las lenguas",
+  "articulos": [
+    "autores-de-la-psicologia-de-vivir-en-otra-lengua",
+    "otra-lengua-otra-personalidad",
+    "la-lengua-materna-y-las-emociones",
+    "el-efecto-de-la-lengua-extranjera",
+    "la-lengua-de-herencia",
+    "hacer-terapia-en-otra-lengua"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios sirven si hablás más de una lengua, o si en tu familia se habló otra.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Ramírez-Esparza encontró que la personalidad se expresa distinto en cada lengua. Pavlenko, que la lengua materna pesa más. Keysar, que decidimos distinto en otra lengua. Wong Fillmore estudió la pérdida de la lengua familiar.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-de-vivir-en-otra-lengua/">los autores de la psicología de vivir en otra lengua</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin juicio.</strong> Todas las lenguas valen.</li>
+        <li><strong>A tu ritmo.</strong> Podés volver cuando quieras.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#quien">Quién sos en cada idioma</a>
+      <a href="#pesan">Las palabras que pesan</a>
+      <a href="#decidir">Decidir en otra lengua</a>
+      <a href="#familia">La lengua de tu familia</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="quien" aria-labelledby="t-quien">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-quien">Quién sos en cada idioma</h2>
+      <p class="lab-estacion__bajada">Ramírez-Esparza: cada lengua activa normas de su cultura.</p>
+      <form class="lab-tarjeta" data-lab-form="quien" data-lab-form-titulo="Quién sos en cada idioma" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="qu-que">Cómo me siento y me comporto en cada lengua que hablo</label><textarea class="lab-texto" id="qu-que" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/otra-lengua-otra-personalidad/">otra lengua, otra personalidad</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="pesan" aria-labelledby="t-pesan">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-pesan">Las palabras que pesan</h2>
+      <p class="lab-estacion__bajada">Pavlenko: la lengua materna carga más emoción.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Un «te quiero» me sale más fácil">
+          <label class="opcion"><input type="radio" name="le-pes" value="materna" checked><span>En mi lengua materna</span></label>
+          <label class="opcion"><input type="radio" name="le-pes" value="otra"><span>En otra lengua</span></label>
+          <label class="opcion"><input type="radio" name="le-pes" value="igual"><span>Igual en ambas</span></label>
+          <label class="opcion"><input type="radio" name="le-pes" value="ninguna"><span>En ninguna</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="materna"><p>Me sale natural.</p></div>
+        <div class="lab-panel" data-lab-panel="otra"><p>Me da menos pudor.</p></div>
+        <div class="lab-panel" data-lab-panel="igual"><p>No noto diferencia.</p></div>
+        <div class="lab-panel" data-lab-panel="ninguna"><p>Me cuesta decirlo.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="pesan" data-lab-form-titulo="Las palabras que pesan" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="pa-que">Una palabra de mi infancia que no tiene traducción</label><textarea class="lab-texto" id="pa-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/la-lengua-materna-y-las-emociones/">la lengua materna</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="decidir" aria-labelledby="t-decidir">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-decidir">Decidir en otra lengua</h2>
+      <p class="lab-estacion__bajada">Keysar: en otra lengua decidimos con menos sesgos.</p>
+      <form class="lab-tarjeta" data-lab-form="decidir" data-lab-form-titulo="Decidir en otra lengua" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="de-que">Una decisión que pensaría distinto si la planteara en otro idioma</label><textarea class="lab-texto" id="de-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/el-efecto-de-la-lengua-extranjera/">el efecto de la lengua extranjera</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="familia" aria-labelledby="t-familia">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-familia">La lengua de tu familia</h2>
+      <p class="lab-estacion__bajada">Wong Fillmore: perder la lengua familiar distancia a las generaciones.</p>
+      <form class="lab-tarjeta" data-lab-form="familia" data-lab-form-titulo="La lengua de tu familia" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="fa-que">Qué lenguas se hablaron en mi familia y cuáles se perdieron</label><textarea class="lab-texto" id="fa-que" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/la-lengua-de-herencia/">la lengua de herencia</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="lenguas-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si la migración o la distancia con tu lengua y tu familia te generan mucho malestar, buscar apoyo puede ayudar.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre lenguas: . También está el <a href="/laboratorio-de-los-nombres/">laboratorio de los nombres</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Keysar, B. et al. (2012). The foreign-language effect.</li>
+        <li>Ramírez-Esparza, N. et al. (2006). Do bilinguals have two personalities?</li>
+        <li>Pavlenko, A. (2005). <em>Emotions and Multilingualism</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

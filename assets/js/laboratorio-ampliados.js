@@ -1572,6 +1572,13 @@
   {"t": "El beso romántico en la boca aparece en todas las culturas.", "r": "a", "e": "Jankowiak no lo encontró en la mayoría."},
   {"t": "El efecto de sonreír sobre el ánimo es enorme.", "r": "a", "e": "Existe, pero es pequeño."}
   ]);
+  LAB.quiz("lenguas-mitos", [
+  {"t": "Al decidir en una lengua extranjera, mostramos menos algunos sesgos.", "r": "b", "e": "Es el efecto de la lengua extranjera."},
+  {"t": "Las malas palabras en la lengua materna suelen generar más activación emocional.", "r": "b", "e": "Lo midió Catherine Harris."},
+  {"t": "Decir malas palabras nunca ayuda con el dolor.", "r": "a", "e": "Stephens encontró que aumentaban la tolerancia."},
+  {"t": "Hablar la lengua familiar en casa retrasa a los chicos en la escuela.", "r": "a", "e": "Pueden aprender ambas."},
+  {"t": "Los bilingües pueden expresar rasgos distintos según la lengua.", "r": "b", "e": "Es el cambio de marco cultural."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

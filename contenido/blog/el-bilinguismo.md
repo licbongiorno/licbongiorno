@@ -37,6 +37,8 @@ Estudios grandes posteriores, como los de Kenneth Paap y colegas, no encontraron
 - Hablar dos lenguas tiene beneficios culturales, sociales y laborales.
 - Muchas personas sienten que expresan emociones de forma distinta en cada lengua.
 
+Para profundizar, leé [los autores de la psicología de vivir en otra lengua](/recursos/autores-de-la-psicologia-de-vivir-en-otra-lengua/).
+
 ## Preguntas frecuentes
 
 ### ¿Conviene que cada padre hable una lengua?

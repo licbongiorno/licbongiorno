@@ -38,6 +38,8 @@ El sitio ya tiene artículos sobre [Lev Vygotsky](/recursos/lev-vygotsky/), [Mic
 
 Hay tres laboratorios: el [laboratorio del lenguaje y el pensamiento](/laboratorio-del-lenguaje-y-el-pensamiento/), el [laboratorio de cómo aprendemos a hablar](/laboratorio-de-como-aprendemos-a-hablar/) y el [laboratorio de las dificultades del lenguaje](/laboratorio-de-las-dificultades-del-lenguaje/).
 
+Sobre vivir en más de una lengua, leé [los autores de la psicología de vivir en otra lengua](/recursos/autores-de-la-psicologia-de-vivir-en-otra-lengua/).
+
 ## Preguntas frecuentes
 
 ### ¿El lenguaje es innato o aprendido?
