@@ -1,0 +1,155 @@
+<!--{
+  "ruta": "/laboratorio-de-los-gestos/",
+  "titulo": "Laboratorio de los gestos: sonreír, bostezar, abrazar",
+  "descripcion": "Pequeños experimentos con gestos cotidianos: tu sonrisa en el espejo, el contagio del bostezo, las cosquillas y los abrazos de tu semana.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Gestos",
+      "/laboratorio-de-los-gestos/"
+    ]
+  ],
+  "antetitulo": "Psicología de los gestos cotidianos",
+  "h1": "Laboratorio de los <em>gestos</em>",
+  "bajada": "Gestos de todos los días esconden historias científicas. Estos ejercicios toman a Duchenne, Provine, Blakemore y Cohen.",
+  "respuesta": "El laboratorio de los gestos propone pequeños experimentos inspirados en Guillaume Duchenne, Robert Provine, Sarah-Jayne Blakemore y Sheldon Cohen: observar tu sonrisa, probar el contagio del bostezo, intentar hacerte cosquillas y registrar los abrazos de tu semana.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de los gestos",
+  "articulos": [
+    "autores-de-la-psicologia-de-los-gestos-cotidianos",
+    "la-sonrisa-de-duchenne",
+    "el-bostezo-contagioso",
+    "por-que-no-podemos-hacernos-cosquillas",
+    "los-abrazos-y-el-estres",
+    "la-hipotesis-del-feedback-facial"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Algunos de estos ejercicios son pequeños experimentos que podés hacer ahora mismo.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Duchenne descubrió que la sonrisa auténtica llega a los ojos. Provine, que el bostezo se contagia. Blakemore, por qué no podemos hacernos cosquillas. Cohen, que los abrazos protegen.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-de-los-gestos-cotidianos/">los autores de la psicología de los gestos cotidianos</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin juicio.</strong> Cada cuerpo tiene sus gustos.</li>
+        <li><strong>A tu ritmo.</strong> Podés volver cuando quieras.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#sonrisa">Tu sonrisa en el espejo</a>
+      <a href="#bostezo">El contagio del bostezo</a>
+      <a href="#cosquillas">Intentá hacerte cosquillas</a>
+      <a href="#abrazos">Los abrazos de tu semana</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="sonrisa" aria-labelledby="t-sonrisa">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-sonrisa">Tu sonrisa en el espejo</h2>
+      <p class="lab-estacion__bajada">Duchenne: la sonrisa auténtica involucra los ojos.</p>
+      <form class="lab-tarjeta" data-lab-form="sonrisa" data-lab-form-titulo="Tu sonrisa en el espejo" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="so-que">Qué noto al comparar mi sonrisa social con una sonrisa al recordar algo lindo</label><textarea class="lab-texto" id="so-que" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/la-sonrisa-de-duchenne/">la sonrisa de Duchenne</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="bostezo" aria-labelledby="t-bostezo">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-bostezo">El contagio del bostezo</h2>
+      <p class="lab-estacion__bajada">Provine: leer sobre bostezos puede hacerte bostezar.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Mientras leía sobre bostezos">
+          <label class="opcion"><input type="radio" name="ge-bos" value="bostece" checked><span>Bostecé</span></label>
+          <label class="opcion"><input type="radio" name="ge-bos" value="ganas"><span>Tuve ganas</span></label>
+          <label class="opcion"><input type="radio" name="ge-bos" value="nada"><span>Nada</span></label>
+          <label class="opcion"><input type="radio" name="ge-bos" value="noseh"><span>No me fijé</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="bostece"><p>Me contagié.</p></div>
+        <div class="lab-panel" data-lab-panel="ganas"><p>Casi.</p></div>
+        <div class="lab-panel" data-lab-panel="nada"><p>No me pasó.</p></div>
+        <div class="lab-panel" data-lab-panel="noseh"><p>No lo noté.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="bostezo" data-lab-form-titulo="El contagio del bostezo" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="bo-con">Con quién me contagio más los bostezos</label><textarea class="lab-texto" id="bo-con" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/el-bostezo-contagioso/">el bostezo contagioso</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="cosquillas" aria-labelledby="t-cosquillas">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-cosquillas">Intentá hacerte cosquillas</h2>
+      <p class="lab-estacion__bajada">Blakemore: el cerebro predice y atenúa lo que hacemos nosotros.</p>
+      <form class="lab-tarjeta" data-lab-form="cosquillas" data-lab-form-titulo="Intentá hacerte cosquillas" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="co-que">Qué sentí al intentarlo, y qué me dice sobre cómo predice el cerebro</label><textarea class="lab-texto" id="co-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/por-que-no-podemos-hacernos-cosquillas/">las cosquillas</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="abrazos" aria-labelledby="t-abrazos">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-abrazos">Los abrazos de tu semana</h2>
+      <p class="lab-estacion__bajada">Cohen: los abrazos amortiguaron el estrés.</p>
+      <form class="lab-tarjeta" data-lab-form="abrazos" data-lab-form-titulo="Los abrazos de tu semana" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ab-que">Cuántos abrazos di y recibí esta semana, y a quién me gustaría abrazar más</label><textarea class="lab-texto" id="ab-que" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/los-abrazos-y-el-estres/">los abrazos y el estrés</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="gestos-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> El contacto físico siempre requiere consentimiento. Si un abrazo, un beso o las cosquillas no te gustan, tenés derecho a decir que no.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre gestos: . También está el <a href="/laboratorio-de-los-sentidos/">laboratorio de los sentidos</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Ekman, P. et al. (1990). The Duchenne smile.</li>
+        <li>Blakemore, S.-J. et al. (1998). Central cancellation of self-produced tickle sensation.</li>
+        <li>Cohen, S. et al. (2015). Does hugging provide stress-buffering social support?</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

@@ -29,6 +29,8 @@ En el sitio ya hay artículos sobre [Paul Ekman](/recursos/paul-ekman-y-las-emoc
 
 Probá el [laboratorio de la comunicación no verbal](/laboratorio-de-la-comunicacion-no-verbal/).
 
+Sobre sonrisas, bostezos y abrazos, leé [los autores de la psicología de los gestos cotidianos](/recursos/autores-de-la-psicologia-de-los-gestos-cotidianos/).
+
 ## Preguntas frecuentes
 
 ### ¿Se puede saber si alguien miente por sus gestos?

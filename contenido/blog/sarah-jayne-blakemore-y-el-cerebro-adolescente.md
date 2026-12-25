@@ -40,6 +40,8 @@ En experimentos con un juego de pases de pelota en computadora, ser excluido afe
 - Los horarios, la escuela y las políticas deberían tener en cuenta estos cambios.
 - La salud mental en esta etapa es clave: muchos trastornos comienzan ahí.
 
+Sobre su estudio de las cosquillas, leé [por qué no podemos hacernos cosquillas](/recursos/por-que-no-podemos-hacernos-cosquillas/).
+
 ## Preguntas frecuentes
 
 ### ¿Los adolescentes son «inmaduros»?

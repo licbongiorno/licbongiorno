@@ -37,6 +37,8 @@ Sus estudios fueron sobre todo observacionales, en contextos estadounidenses, y 
 
 Sobre su estudio de las lágrimas, leé [las lágrimas como señal](/recursos/las-lagrimas-como-senal/).
 
+Sobre sus estudios del bostezo, leé [el bostezo contagioso](/recursos/el-bostezo-contagioso/).
+
 ## Preguntas frecuentes
 
 ### ¿Por qué nos reímos si nadie dijo nada gracioso?

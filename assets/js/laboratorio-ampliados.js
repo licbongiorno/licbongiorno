@@ -1565,6 +1565,13 @@
   {"t": "Los secretos familiares no afectan a quienes no los conocen.", "r": "a", "e": "Suelen percibir que algo no se dice."},
   {"t": "El secreto profesional en terapia tiene excepciones cuando hay riesgo.", "r": "b", "e": "Por ejemplo, riesgo inminente para la vida."}
   ]);
+  LAB.quiz("gestos-mitos", [
+  {"t": "La sonrisa auténtica suele involucrar los músculos alrededor de los ojos.", "r": "b", "e": "Lo observó Duchenne."},
+  {"t": "No contagiarse el bostezo indica falta de empatía.", "r": "a", "e": "La relación con la empatía es débil."},
+  {"t": "No podemos hacernos cosquillas porque el cerebro predice la sensación.", "r": "b", "e": "Lo mostró Blakemore."},
+  {"t": "El beso romántico en la boca aparece en todas las culturas.", "r": "a", "e": "Jankowiak no lo encontró en la mayoría."},
+  {"t": "El efecto de sonreír sobre el ánimo es enorme.", "r": "a", "e": "Existe, pero es pequeño."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},
