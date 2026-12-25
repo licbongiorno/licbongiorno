@@ -1,0 +1,155 @@
+<!--{
+  "ruta": "/laboratorio-de-la-segunda-oportunidad/",
+  "titulo": "Laboratorio de la segunda oportunidad",
+  "descripcion": "Ejercicios sobre el castigo y el cambio: lo que creés sobre la cárcel, un relato de redención, lo que necesita quien sale y los hijos que esperan.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Segunda oportunidad",
+      "/laboratorio-de-la-segunda-oportunidad/"
+    ]
+  ],
+  "antetitulo": "Psicología penitenciaria",
+  "h1": "Laboratorio de la <em>segunda oportunidad</em>",
+  "bajada": "¿Qué ayuda a cambiar? Estos ejercicios toman a Haney, Maruna, Ward y Murray.",
+  "respuesta": "El laboratorio de la segunda oportunidad propone ejercicios inspirados en Craig Haney, Shadd Maruna, Tony Ward y Joseph Murray: revisar lo que creés sobre la cárcel, pensar un relato de redención, imaginar lo que necesita quien sale y ponerse en el lugar de los hijos.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de la segunda oportunidad",
+  "articulos": [
+    "autores-de-la-psicologia-penitenciaria",
+    "la-prisionizacion",
+    "el-desistimiento-y-las-buenas-vidas",
+    "los-hijos-de-personas-presas",
+    "el-estudio-de-la-carcel-de-la-bbc",
+    "la-salud-mental-en-las-carceles"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios sirven para pensar el castigo, el cambio y las segundas oportunidades, tengas o no experiencia cercana con la cárcel.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Haney describió lo que el encierro hace a la mente. Maruna, cómo las personas dejan de delinquir. Ward, que el cambio necesita una vida buena posible. Murray, lo que viven los hijos.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-penitenciaria/">los autores de la psicología penitenciaria</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin juicio.</strong> Cada historia es compleja.</li>
+        <li><strong>A tu ritmo.</strong> Podés volver cuando quieras.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#creencias">Lo que creés</a>
+      <a href="#redencion">Un relato de redención</a>
+      <a href="#salir">Lo que necesita quien sale</a>
+      <a href="#hijos">Los hijos que esperan</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="creencias" aria-labelledby="t-creencias">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-creencias">Lo que creés</h2>
+      <p class="lab-estacion__bajada">Muchas ideas sobre la cárcel se basan en películas y noticias.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Para mí, la cárcel sirve principalmente para">
+          <label class="opcion"><input type="radio" name="ca-cre" value="castigo" checked><span>Castigar</span></label>
+          <label class="opcion"><input type="radio" name="ca-cre" value="proteger"><span>Proteger</span></label>
+          <label class="opcion"><input type="radio" name="ca-cre" value="rehabilitar"><span>Rehabilitar</span></label>
+          <label class="opcion"><input type="radio" name="ca-cre" value="nose"><span>No sé</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="castigo"><p>Que paguen.</p></div>
+        <div class="lab-panel" data-lab-panel="proteger"><p>Separar a quien daña.</p></div>
+        <div class="lab-panel" data-lab-panel="rehabilitar"><p>Que cambien.</p></div>
+        <div class="lab-panel" data-lab-panel="nose"><p>Tengo dudas.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="creencias" data-lab-form-titulo="Lo que creés" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="cr-por">Por qué lo pienso así</label><textarea class="lab-texto" id="cr-por" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/la-prisionizacion/">la prisionización</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="redencion" aria-labelledby="t-redencion">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-redencion">Un relato de redención</h2>
+      <p class="lab-estacion__bajada">Maruna: quienes desisten construyen una historia de cambio.</p>
+      <form class="lab-tarjeta" data-lab-form="redencion" data-lab-form-titulo="Un relato de redención" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="re-que">Un error que cometí y cómo cambié después (no hace falta que sea un delito)</label><textarea class="lab-texto" id="re-que" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/el-desistimiento-y-las-buenas-vidas/">el desistimiento</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="salir" aria-labelledby="t-salir">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-salir">Lo que necesita quien sale</h2>
+      <p class="lab-estacion__bajada">Ward: el cambio necesita trabajo, vínculos y sentido.</p>
+      <form class="lab-tarjeta" data-lab-form="salir" data-lab-form-titulo="Lo que necesita quien sale" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="sa-que">Tres cosas que necesitaría alguien que sale de la cárcel para no volver</label><textarea class="lab-texto" id="sa-que" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/el-desistimiento-y-las-buenas-vidas/">las buenas vidas</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="hijos" aria-labelledby="t-hijos">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-hijos">Los hijos que esperan</h2>
+      <p class="lab-estacion__bajada">Murray: los hijos de personas presas también pagan.</p>
+      <form class="lab-tarjeta" data-lab-form="hijos" data-lab-form-titulo="Los hijos que esperan" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="hi-que">Qué le diría a un chico cuyo padre o madre está preso</label><textarea class="lab-texto" id="hi-que" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/los-hijos-de-personas-presas/">los hijos de personas presas</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="carcel-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si tenés un familiar preso y estás atravesando un momento difícil, buscá apoyo. Ante una emergencia, llamá al 135 o al 0800-345-1435, o al 911. Mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre carcel: . También está el <a href="/laboratorio-de-las-multitudes/">laboratorio de las multitudes</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Haney, C. (2006). <em>Reforming Punishment</em>.</li>
+        <li>Maruna, S. (2001). <em>Making Good</em>.</li>
+        <li>Reicher, S. y Haslam, S. A. (2006). Rethinking the psychology of tyranny.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

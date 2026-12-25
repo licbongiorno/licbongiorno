@@ -34,6 +34,8 @@ Un joven con bajo riesgo recibe un programa intensivo junto a personas de alto r
 
 - **Críticas.** El modelo del buen vivir, de Tony Ward, sostiene que el RNR se centra demasiado en el riesgo y poco en las metas de la persona.
 
+Sobre el desistimiento y el modelo de las buenas vidas, leé [el desistimiento y las buenas vidas](/recursos/el-desistimiento-y-las-buenas-vidas/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es el modelo RNR?

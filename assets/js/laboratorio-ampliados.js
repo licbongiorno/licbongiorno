@@ -1488,6 +1488,13 @@
   {"t": "Las caras con lágrimas despiertan más ganas de ayudar.", "r": "b", "e": "Funcionan como señal social."},
   {"t": "No poder llorar en un duelo significa no querer a la persona.", "r": "a", "e": "Cada uno expresa el dolor de forma distinta."}
   ]);
+  LAB.quiz("carcel-mitos", [
+  {"t": "El confinamiento solitario prolongado no tiene efectos psicológicos serios.", "r": "a", "e": "Causa daños graves; la ONU lo limita."},
+  {"t": "Los trastornos mentales son mucho más frecuentes en las cárceles.", "r": "b", "e": "Lo mostraron las revisiones de Fazel."},
+  {"t": "En el estudio de la BBC, los guardias se volvieron tiránicos de forma automática.", "r": "a", "e": "Dudaban del rol; los prisioneros se organizaron."},
+  {"t": "Mantener el contacto con un padre preso puede proteger a los chicos.", "r": "b", "e": "Cuando es seguro, suele ayudar."},
+  {"t": "Quienes dejan de delinquir suelen construir un relato de redención.", "r": "b", "e": "Lo encontró Shadd Maruna."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

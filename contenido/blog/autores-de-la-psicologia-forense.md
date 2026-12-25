@@ -53,6 +53,8 @@ El sitio ya tiene un artículo general sobre [la psicología forense y jurídica
 - **No se trata de desconfiar de las víctimas.** La mayoría de las personas que sufrieron un delito lo recuerdan; el problema son ciertos métodos de entrevista e interrogatorio.
 - **La psicología forense no es la de las series.** Los perfiles criminales tienen mucha menos base de lo que muestran la televisión y el cine.
 
+Sobre la cárcel y la reinserción, leé [los autores de la psicología penitenciaria](/recursos/autores-de-la-psicologia-penitenciaria/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué estudia la psicología forense?

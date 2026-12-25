@@ -80,6 +80,8 @@ Sobre la revisión de otros estudios famosos, leé [la crisis de replicación](/
 
 Para otros estudios sobre psicología y justicia, leé [los autores de la psicología forense](/recursos/autores-de-la-psicologia-forense/).
 
+Sobre la réplica de 2002, leé [el estudio de la cárcel de la BBC](/recursos/el-estudio-de-la-carcel-de-la-bbc/).
+
 ## Preguntas frecuentes
 
 ### ¿Quién dirigió el experimento?
