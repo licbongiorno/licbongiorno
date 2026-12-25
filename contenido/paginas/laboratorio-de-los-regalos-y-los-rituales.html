@@ -1,0 +1,155 @@
+<!--{
+  "ruta": "/laboratorio-de-los-regalos-y-los-rituales/",
+  "titulo": "Laboratorio de los regalos y los rituales",
+  "descripcion": "Ejercicios sobre regalos y rituales: un regalo que te marcó, tu próximo regalo, un ritual para una pérdida y los rituales de tu familia.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Regalos y rituales",
+      "/laboratorio-de-los-regalos-y-los-rituales/"
+    ]
+  ],
+  "antetitulo": "Psicología de los regalos y los rituales",
+  "h1": "Laboratorio de los <em>regalos y los rituales</em>",
+  "bajada": "Regalamos para vincularnos y hacemos rituales para atravesar momentos. Estos ejercicios toman a Mauss, Gino, Norton y Fiese.",
+  "respuesta": "El laboratorio de los regalos y los rituales propone ejercicios inspirados en Marcel Mauss, Francesca Gino, Michael Norton y Barbara Fiese: recordar un regalo que te marcó, pensar tu próximo regalo, crear un ritual para una pérdida y revisar los rituales de tu familia.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de los regalos y los rituales",
+  "articulos": [
+    "autores-de-la-psicologia-de-los-regalos-y-los-rituales",
+    "marcel-mauss-y-el-don",
+    "los-regalos-que-agradecemos-de-verdad",
+    "los-rituales-y-el-duelo",
+    "los-rituales-antes-de-un-desafio",
+    "los-rituales-familiares"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios invitan a mirar los regalos y rituales de tu vida, y a crear alguno nuevo.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Mauss mostró que el don crea vínculos. Gino, que valoramos lo que pedimos. Norton, que los rituales alivian el duelo. Fiese, que los rituales familiares dan pertenencia.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-de-los-regalos-y-los-rituales/">los autores de la psicología de los regalos y los rituales</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin juicio.</strong> Cada familia tiene sus rituales.</li>
+        <li><strong>A tu ritmo.</strong> Podés volver cuando quieras.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#marco">Un regalo que te marcó</a>
+      <a href="#proximo">Tu próximo regalo</a>
+      <a href="#perdida">Un ritual para una pérdida</a>
+      <a href="#familia">Los rituales de tu familia</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="marco" aria-labelledby="t-marco">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-marco">Un regalo que te marcó</h2>
+      <p class="lab-estacion__bajada">Mauss: los regalos son relaciones, no solo objetos.</p>
+      <form class="lab-tarjeta" data-lab-form="marco" data-lab-form-titulo="Un regalo que te marcó" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ma-que">Un regalo que me marcó, quién me lo dio y qué significó</label><textarea class="lab-texto" id="ma-que" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/marcel-mauss-y-el-don/">Mauss y el don</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="proximo" aria-labelledby="t-proximo">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-proximo">Tu próximo regalo</h2>
+      <p class="lab-estacion__bajada">Gino y Flynn: quien recibe valora más lo que pidió.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Cuando regalo, suelo buscar">
+          <label class="opcion"><input type="radio" name="re-est" value="sorpresa" checked><span>Sorprender</span></label>
+          <label class="opcion"><input type="radio" name="re-est" value="pedido"><span>Lo pedido</span></label>
+          <label class="opcion"><input type="radio" name="re-est" value="util"><span>Algo útil</span></label>
+          <label class="opcion"><input type="radio" name="re-est" value="experiencia"><span>Una experiencia</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="sorpresa"><p>Algo original.</p></div>
+        <div class="lab-panel" data-lab-panel="pedido"><p>Lo que me dijeron.</p></div>
+        <div class="lab-panel" data-lab-panel="util"><p>Que lo use.</p></div>
+        <div class="lab-panel" data-lab-panel="experiencia"><p>Algo para vivir.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="proximo" data-lab-form-titulo="Tu próximo regalo" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="pr-que">Qué le regalaría a alguien cercano, pensando en lo que realmente quiere</label><textarea class="lab-texto" id="pr-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/los-regalos-que-agradecemos-de-verdad/">los regalos que agradecemos</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="perdida" aria-labelledby="t-perdida">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-perdida">Un ritual para una pérdida</h2>
+      <p class="lab-estacion__bajada">Norton y Gino: los rituales devuelven sensación de control.</p>
+      <form class="lab-tarjeta" data-lab-form="perdida" data-lab-form-titulo="Un ritual para una pérdida" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="pe-que">Un ritual sencillo que podría hacer por alguien o algo que perdí</label><textarea class="lab-texto" id="pe-que" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/los-rituales-y-el-duelo/">los rituales y el duelo</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="familia" aria-labelledby="t-familia">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-familia">Los rituales de tu familia</h2>
+      <p class="lab-estacion__bajada">Fiese: los rituales dan identidad y pertenencia.</p>
+      <form class="lab-tarjeta" data-lab-form="familia" data-lab-form-titulo="Los rituales de tu familia" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="fa-que">Un ritual de mi familia que quiero conservar, y uno nuevo que podría crear</label><textarea class="lab-texto" id="fa-que" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/los-rituales-familiares/">los rituales familiares</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="rituales-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si un ritual se volvió una obligación que no podés dejar sin mucha angustia, consultá con un profesional.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre rituales: . También está el <a href="/laboratorio-de-la-supersticion/">laboratorio de la superstición</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Mauss, M. (1925). <em>Ensayo sobre el don</em>.</li>
+        <li>Norton, M. I. y Gino, F. (2014). Rituals alleviate grieving.</li>
+        <li>Fiese, B. H. et al. (2002). A review of 50 years of research on family routines and rituals.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

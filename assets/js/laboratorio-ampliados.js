@@ -1537,6 +1537,13 @@
   {"t": "Hablarle a un bebé con tono agudo y cantado lo ayuda a aprender.", "r": "b", "e": "Es el habla dirigida al bebé."},
   {"t": "Escuchar voces siempre indica un trastorno grave.", "r": "a", "e": "Muchas personas las escuchan sin un trastorno."}
   ]);
+  LAB.quiz("rituales-mitos", [
+  {"t": "Quien recibe un regalo suele valorar mucho el precio.", "r": "a", "e": "Flynn y Adams encontraron que lo valora menos de lo que cree quien regala."},
+  {"t": "Los regalos de experiencias pueden acercar más que los objetos.", "r": "b", "e": "Lo encontraron Chan y Mogilner."},
+  {"t": "Los rituales solo funcionan si se cree en algo sobrenatural.", "r": "a", "e": "Funcionan aun sin creencias religiosas."},
+  {"t": "Un ritual breve antes de un desafío puede reducir la ansiedad.", "r": "b", "e": "Lo mostró Alison Wood Brooks."},
+  {"t": "Según Mauss, el don implica dar, recibir y devolver.", "r": "b", "e": "Es la triple obligación del don."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

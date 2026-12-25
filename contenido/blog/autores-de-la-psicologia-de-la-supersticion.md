@@ -29,6 +29,8 @@ En el sitio ya hay artículos sobre [B. F. Skinner](/recursos/b-f-skinner/), [Pa
 
 Probá el [laboratorio de la superstición](/laboratorio-de-la-supersticion/).
 
+Sobre los rituales sin superstición, leé [los rituales antes de un desafío](/recursos/los-rituales-antes-de-un-desafio/).
+
 ## Preguntas frecuentes
 
 ### ¿Ser supersticioso es malo?

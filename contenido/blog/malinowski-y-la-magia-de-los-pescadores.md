@@ -42,6 +42,8 @@ La magia aparece donde el conocimiento práctico no alcanza. No reemplaza a la t
 
 Las cábalas pueden ser una forma de manejar la ansiedad. Más en [la ilusión de control](/recursos/ellen-langer-y-la-ilusion-de-control/).
 
+Sobre el intercambio y el don, leé [Marcel Mauss y el don](/recursos/marcel-mauss-y-el-don/).
+
 ## Preguntas frecuentes
 
 ### ¿La magia es lo opuesto de la ciencia?
