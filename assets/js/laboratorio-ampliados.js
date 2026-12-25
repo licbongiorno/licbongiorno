@@ -1481,6 +1481,13 @@
   {"t": "Conocer la historia familiar se asocia con más resiliencia en los chicos.", "r": "b", "e": "Según Duke y Fivush."},
   {"t": "Los abuelos involucrados pueden proteger a los nietos en familias con dificultades.", "r": "b", "e": "Lo encontraron los estudios de Oxford."}
   ]);
+  LAB.quiz("llanto-mitos", [
+  {"t": "Muchos animales derraman lágrimas de emoción como los humanos.", "r": "a", "e": "Las lágrimas emocionales parecen exclusivas de los humanos."},
+  {"t": "Llorar alivia más cuando alguien nos acompaña.", "r": "b", "e": "Lo encontraron Bylsma y colegas."},
+  {"t": "Alzar a un bebé que llora lo malcría.", "r": "a", "e": "Responder al llanto da seguridad."},
+  {"t": "Las caras con lágrimas despiertan más ganas de ayudar.", "r": "b", "e": "Funcionan como señal social."},
+  {"t": "No poder llorar en un duelo significa no querer a la persona.", "r": "a", "e": "Cada uno expresa el dolor de forma distinta."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

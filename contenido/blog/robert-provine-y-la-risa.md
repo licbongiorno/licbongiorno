@@ -35,6 +35,8 @@ En una cena, reís de cosas que, contadas después, no son tan graciosas. Lo que
 
 Sus estudios fueron sobre todo observacionales, en contextos estadounidenses, y las cifras exactas dependen de cómo se defina un episodio de risa. Aun así, la idea de la risa como señal social fue confirmada por investigaciones posteriores, como las de Sophie Scott.
 
+Sobre su estudio de las lágrimas, leé [las lágrimas como señal](/recursos/las-lagrimas-como-senal/).
+
 ## Preguntas frecuentes
 
 ### ¿Por qué nos reímos si nadie dijo nada gracioso?

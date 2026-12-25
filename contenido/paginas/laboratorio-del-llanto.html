@@ -1,0 +1,155 @@
+<!--{
+  "ruta": "/laboratorio-del-llanto/",
+  "titulo": "Laboratorio del llanto: tu relación con las lágrimas",
+  "descripcion": "Ejercicios sobre el llanto: lo que aprendiste sobre llorar, la última vez que lloraste, quién te acompaña y cuando las lágrimas no salen.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Llanto",
+      "/laboratorio-del-llanto/"
+    ]
+  ],
+  "antetitulo": "Psicología del llanto",
+  "h1": "Laboratorio del <em>llanto</em>",
+  "bajada": "Somos la única especie que llora de emoción. Estos ejercicios toman a Vingerhoets, Bylsma, Provine y Levant.",
+  "respuesta": "El laboratorio del llanto propone ejercicios inspirados en Ad Vingerhoets, Lauren Bylsma, Robert Provine y Ronald Levant: revisar lo que aprendiste sobre llorar, recordar la última vez que lloraste, reconocer quién te acompaña y pensar qué pasa cuando las lágrimas no salen.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio del llanto",
+  "articulos": [
+    "autores-de-la-psicologia-del-llanto",
+    "ad-vingerhoets-y-las-lagrimas",
+    "llorar-alivia",
+    "las-lagrimas-como-senal",
+    "cuando-no-se-puede-llorar",
+    "los-varones-y-el-llanto"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios invitan a mirar tu relación con el llanto, sin juzgar si llorás mucho o poco.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Vingerhoets propuso que las lágrimas sirven para vincularnos. Bylsma, que llorar alivia sobre todo con compañía. Provine, que las lágrimas son una señal. Levant, que muchos varones aprendieron a no llorar.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-del-llanto/">los autores de la psicología del llanto</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin juicio.</strong> Llorar es humano.</li>
+        <li><strong>A tu ritmo.</strong> Podés volver cuando quieras.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#aprendiste">Lo que aprendiste</a>
+      <a href="#ultima">La última vez</a>
+      <a href="#compania">Quién te acompaña</a>
+      <a href="#nosalen">Cuando no salen</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="aprendiste" aria-labelledby="t-aprendiste">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-aprendiste">Lo que aprendiste</h2>
+      <p class="lab-estacion__bajada">Muchas familias transmiten normas sobre llorar.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="En mi familia, llorar era">
+          <label class="opcion"><input type="radio" name="ll-apr" value="permitido" checked><span>Permitido</span></label>
+          <label class="opcion"><input type="radio" name="ll-apr" value="prohibido"><span>Mal visto</span></label>
+          <label class="opcion"><input type="radio" name="ll-apr" value="depende"><span>Depende</span></label>
+          <label class="opcion"><input type="radio" name="ll-apr" value="noseh"><span>No se hablaba</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="permitido"><p>Se podía llorar.</p></div>
+        <div class="lab-panel" data-lab-panel="prohibido"><p>Había que contenerse.</p></div>
+        <div class="lab-panel" data-lab-panel="depende"><p>Según quién.</p></div>
+        <div class="lab-panel" data-lab-panel="noseh"><p>No había lugar.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="aprendiste" data-lab-form-titulo="Lo que aprendiste" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="ap-fra">Una frase que escuchaba sobre el llanto</label><textarea class="lab-texto" id="ap-fra" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/los-varones-y-el-llanto/">los varones y el llanto</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="ultima" aria-labelledby="t-ultima">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-ultima">La última vez</h2>
+      <p class="lab-estacion__bajada">Bylsma: llorar alivia más cuando la situación se entiende o se resuelve.</p>
+      <form class="lab-tarjeta" data-lab-form="ultima" data-lab-form-titulo="La última vez" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ul-que">La última vez que lloré, qué lo provocó y cómo me sentí después</label><textarea class="lab-texto" id="ul-que" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/llorar-alivia/">si llorar alivia</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="compania" aria-labelledby="t-compania">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-compania">Quién te acompaña</h2>
+      <p class="lab-estacion__bajada">Las lágrimas piden apoyo, y el apoyo hace que llorar alivie.</p>
+      <form class="lab-tarjeta" data-lab-form="compania" data-lab-form-titulo="Quién te acompaña" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="co-que">Con quién puedo llorar sin sentir vergüenza</label><textarea class="lab-texto" id="co-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/las-lagrimas-como-senal/">las lágrimas como señal</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="nosalen" aria-labelledby="t-nosalen">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-nosalen">Cuando no salen</h2>
+      <p class="lab-estacion__bajada">No poder llorar no significa no sentir.</p>
+      <form class="lab-tarjeta" data-lab-form="nosalen" data-lab-form-titulo="Cuando no salen" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="no-que">Una situación en la que quise llorar y no pude, y qué sentía</label><textarea class="lab-texto" id="no-que" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/cuando-no-se-puede-llorar/">cuando no se puede llorar</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="llanto-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si llorás muy seguido y te sentís sin salida, o pensás en hacerte daño, llamá al 135 o al 0800-345-1435, o al 911. Mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre llanto: . También está el <a href="/laboratorio-de-tus-estilos-de-humor/">laboratorio de tus estilos de humor</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Vingerhoets, A. (2013). <em>Why Only Humans Weep</em>.</li>
+        <li>Bylsma, L. M. et al. (2008). When is crying cathartic?</li>
+        <li>Provine, R. R. et al. (2009). Tearing: breakthrough in human emotional signaling.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

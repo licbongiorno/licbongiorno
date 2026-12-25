@@ -36,6 +36,8 @@ Levant propuso que muchos varones la aprenden: desde chicos se les enseña a no 
 
 Levant propuso un programa en pasos: aprender un vocabulario emocional, notar las sensaciones del cuerpo, registrar situaciones y practicar ponerlas en palabras.
 
+Sobre el llanto en los varones, leé [los varones y el llanto](/recursos/los-varones-y-el-llanto/).
+
 ## Preguntas frecuentes
 
 ### ¿Es un trastorno?
