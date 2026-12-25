@@ -1,7 +1,7 @@
 ---
 titulo: Los autores de la psicología de la lectura
 titulo_seo: Autores de la psicología de la lectura
-descripcion: La mente que lee: Maryanne Wolf y la lectura profunda, el reciclaje neuronal, ficción y empatía, papel o pantalla, leer a los chicos y la ilusión de comprender.
+descripcion: La mente que lee: Maryanne Wolf y la lectura profunda, ficción y empatía, papel o pantalla, leer a los chicos, lectura dialógica y la ilusión de comprender.
 resumen: Leer no es natural: el cerebro tuvo que aprenderlo. Estos autores estudiaron qué pasa cuando leemos y qué cambia con las pantallas.
 categoria: Psicología contemporánea
 palabras_clave: psicología de la lectura, Maryanne Wolf, lectura profunda, Stanislas Dehaene, reciclaje neuronal, ficción y empatía, Kidd y Castano, papel o pantalla, lectura en voz alta, lectura dialógica
