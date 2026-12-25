@@ -72,6 +72,8 @@ Para otros autores del desarrollo, de Montessori a Baltes, leé [la psicología 
 
 Sobre un discípulo que llevó sus ideas a la educación especial, leé [Reuven Feuerstein](/recursos/reuven-feuerstein/).
 
+Sobre lo que mostraron investigaciones posteriores, leé [los autores de la mente del bebé](/recursos/autores-de-la-mente-del-bebe/).
+
 ## Preguntas frecuentes
 
 ### ¿Cuáles son las etapas del desarrollo de Piaget?

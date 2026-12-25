@@ -1285,6 +1285,13 @@
   {"t": "La empatía es un rasgo fijo que no se puede cultivar.", "r": "a", "e": "Zaki muestra que se puede elegir y entrenar."},
   {"t": "Premiar a los chicos por ayudar aumenta su ayuda espontánea después.", "r": "a", "e": "Warneken encontró lo contrario."}
   ]);
+  LAB.quiz("bebe-mitos", [
+  {"t": "Los recién nacidos no ven casi nada y no distinguen formas.", "r": "a", "e": "Fantz mostró que prefieren caras y patrones."},
+  {"t": "Los bebés miran más tiempo lo que les resulta inesperado.", "r": "b", "e": "Es la base del método de violación de expectativas."},
+  {"t": "Los bebés nacen con miedo a las alturas.", "r": "a", "e": "El miedo se desarrolla con el gateo."},
+  {"t": "Los bebés usan la cara de los adultos para decidir si algo es seguro.", "r": "b", "e": "Es la referencia social."},
+  {"t": "Los juguetes electrónicos son necesarios para el desarrollo del bebé.", "r": "a", "e": "Lo más valioso es la interacción y la exploración."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

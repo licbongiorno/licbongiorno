@@ -33,6 +33,8 @@ Hablarle a un bebé cara a cara, aunque sea de cosas simples, le da más que cua
 
 Algunos resultados vienen de muestras pequeñas. La idea de que las pantallas no enseñan se refiere a bebés muy chicos y a ciertos aprendizajes, no a todas las edades.
 
+Para más autores, leé [los autores de la mente del bebé](/recursos/autores-de-la-mente-del-bebe/).
+
 ## Preguntas frecuentes
 
 ### ¿Los bebés pueden aprender un idioma por video?

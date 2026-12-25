@@ -30,6 +30,8 @@ Un estudio de réplica con muchos laboratorios y más de mil bebés, publicado e
 
 [Michael Tomasello](/recursos/michael-tomasello/) mostró que niños de un año y medio ayudan espontáneamente a adultos que no alcanzan un objeto.
 
+Para más autores, leé [los autores de la mente del bebé](/recursos/autores-de-la-mente-del-bebe/).
+
 ## Preguntas frecuentes
 
 ### ¿Los bebés son buenos por naturaleza?
