@@ -34,6 +34,8 @@ Llamar a un amigo o sumarse a una actividad en grupo no es un lujo: es parte de 
 
 Los estudios son observacionales: muestran asociaciones fuertes, pero es difícil separar del todo causa y efecto. Las comparaciones con el tabaco se difundieron mucho y conviene tomarlas como orientativas.
 
+Para más autores, leé [los autores de la psicología de la soledad](/recursos/autores-de-la-psicologia-de-la-soledad/).
+
 ## Preguntas frecuentes
 
 ### ¿La soledad afecta la salud?

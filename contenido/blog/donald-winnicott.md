@@ -52,6 +52,8 @@ Para el grupo independiente al que perteneció, leé [la escuela inglesa de psic
 
 Sobre cómo la infancia de los padres se hace presente con el bebé, leé [Selma Fraiberg](/recursos/selma-fraiberg-y-los-fantasmas-en-la-habitacion/).
 
+Sobre uno de sus artículos más citados, leé [la capacidad de estar solo](/recursos/winnicott-y-la-capacidad-de-estar-solo/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la madre suficientemente buena?

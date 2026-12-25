@@ -72,6 +72,8 @@ Sobre la soledad pensada desde el psicoanálisis lacaniano, leé [Jorge Alemán]
 
 Sobre la amistad, leé [los autores de la psicología de la amistad](/recursos/autores-de-la-psicologia-de-la-amistad/).
 
+Para más autores, leé [los autores de la psicología de la soledad](/recursos/autores-de-la-psicologia-de-la-soledad/).
+
 ## Preguntas frecuentes
 
 ### ¿Es malo estar solo?

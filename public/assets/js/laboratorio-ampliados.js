@@ -1292,6 +1292,13 @@
   {"t": "Los bebés usan la cara de los adultos para decidir si algo es seguro.", "r": "b", "e": "Es la referencia social."},
   {"t": "Los juguetes electrónicos son necesarios para el desarrollo del bebé.", "r": "a", "e": "Lo más valioso es la interacción y la exploración."}
   ]);
+  LAB.quiz("soledad-mitos", [
+  {"t": "Estar solo y sentirse solo son lo mismo.", "r": "a", "e": "Se puede estar solo y en paz, o acompañado y sentirse solo."},
+  {"t": "La soledad es solo un problema de las personas mayores.", "r": "a", "e": "Muchas encuestas muestran que los jóvenes la reportan mucho."},
+  {"t": "La soledad crónica se asocia con problemas de salud.", "r": "b", "e": "Lo mostraron Cacioppo y Holt-Lunstad."},
+  {"t": "Tener amigos alcanza para no extrañar a una pareja.", "r": "a", "e": "Weiss mostró que las dos soledades no se reemplazan."},
+  {"t": "Pasar un rato a solas por elección puede dar calma.", "r": "b", "e": "Según los estudios de Nguyen."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

@@ -1,0 +1,155 @@
+<!--{
+  "ruta": "/laboratorio-de-la-soledad/",
+  "titulo": "Laboratorio de la soledad: estar solo y sentirse solo",
+  "descripcion": "Ejercicios sobre la soledad: qué tipo de soledad sentís, el círculo de la soledad, un paso pequeño hacia otros y tu soledad elegida.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Soledad",
+      "/laboratorio-de-la-soledad/"
+    ]
+  ],
+  "antetitulo": "Psicología de la soledad",
+  "h1": "Laboratorio de la <em>soledad</em>",
+  "bajada": "Sentirse solo no es lo mismo que estar solo. Estos ejercicios toman a Weiss, Cacioppo, Winnicott y Storr.",
+  "respuesta": "El laboratorio de la soledad propone ejercicios inspirados en Robert Weiss, John Cacioppo, Donald Winnicott y Anthony Storr: distinguir la soledad emocional de la social, revisar las expectativas de rechazo, dar un paso pequeño hacia otros y cuidar la soledad elegida.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de la soledad",
+  "articulos": [
+    "autores-de-la-psicologia-de-la-soledad",
+    "robert-weiss-soledad-emocional-y-social",
+    "john-cacioppo-y-la-soledad",
+    "winnicott-y-la-capacidad-de-estar-solo",
+    "la-soledad-elegida",
+    "la-soledad-en-los-jovenes"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Sentirse solo es humano. Estos ejercicios sirven para entender tu soledad, no para juzgarla.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Weiss distinguió dos soledades. Cacioppo mostró cómo la soledad nos vuelve más atentos al rechazo. Winnicott y Storr defendieron el valor de estar solo.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-de-la-soledad/">los autores de la psicología de la soledad</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin juicio.</strong> Todos nos sentimos solos a veces.</li>
+        <li><strong>A tu ritmo.</strong> Podés volver cuando quieras.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#tipo">Qué soledad sentís</a>
+      <a href="#circulo">El círculo de la soledad</a>
+      <a href="#paso">Un paso pequeño</a>
+      <a href="#elegida">Tu soledad elegida</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="tipo" aria-labelledby="t-tipo">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-tipo">Qué soledad sentís</h2>
+      <p class="lab-estacion__bajada">Weiss distinguió la soledad emocional, por falta de alguien íntimo, de la social, por falta de grupo.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Hoy siento más">
+          <label class="opcion"><input type="radio" name="so-tip" value="emoc" checked><span>Soledad emocional</span></label>
+          <label class="opcion"><input type="radio" name="so-tip" value="soc"><span>Soledad social</span></label>
+          <label class="opcion"><input type="radio" name="so-tip" value="ambas"><span>Las dos</span></label>
+          <label class="opcion"><input type="radio" name="so-tip" value="ninguna"><span>Ninguna</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="emoc"><p>Me falta alguien cercano.</p></div>
+        <div class="lab-panel" data-lab-panel="soc"><p>Me falta un grupo.</p></div>
+        <div class="lab-panel" data-lab-panel="ambas"><p>Un poco de cada una.</p></div>
+        <div class="lab-panel" data-lab-panel="ninguna"><p>Me siento acompañado.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="tipo" data-lab-form-titulo="Qué soledad sentís" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="ti-not">Qué me falta en concreto</label><textarea class="lab-texto" id="ti-not" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/robert-weiss-soledad-emocional-y-social/">Robert Weiss</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="circulo" aria-labelledby="t-circulo">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-circulo">El círculo de la soledad</h2>
+      <p class="lab-estacion__bajada">Cacioppo mostró que la soledad nos hace ver rechazo donde quizás no lo hay.</p>
+      <form class="lab-tarjeta" data-lab-form="circulo" data-lab-form-titulo="El círculo de la soledad" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ci-sit">Una situación en que interpreté rechazo, y otra explicación posible</label><textarea class="lab-texto" id="ci-sit" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/john-cacioppo-y-la-soledad/">John Cacioppo</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="paso" aria-labelledby="t-paso">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-paso">Un paso pequeño</h2>
+      <p class="lab-estacion__bajada">Para salir de la soledad sirven los pasos pequeños.</p>
+      <form class="lab-tarjeta" data-lab-form="paso" data-lab-form-titulo="Un paso pequeño" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="pa-que">Un contacto o actividad que puedo intentar esta semana</label><textarea class="lab-texto" id="pa-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/la-soledad-en-los-jovenes/">la soledad en los jóvenes</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="elegida" aria-labelledby="t-elegida">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-elegida">Tu soledad elegida</h2>
+      <p class="lab-estacion__bajada">Winnicott y Storr defendieron la capacidad de estar solo.</p>
+      <form class="lab-tarjeta" data-lab-form="elegida" data-lab-form-titulo="Tu soledad elegida" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="el-que">Un momento a solas que disfruto o quiero darme</label><textarea class="lab-texto" id="el-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/la-soledad-elegida/">la soledad elegida</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="soledad-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si la soledad viene con tristeza profunda o pensamientos de no querer vivir, pedí ayuda. Mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre soledad: . También está el <a href="/laboratorio-de-la-ayuda-y-la-bondad/">laboratorio de la ayuda y la bondad</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Cacioppo, J. T. y Patrick, W. (2008). <em>Loneliness</em>.</li>
+        <li>Weiss, R. S. (1973). <em>Loneliness</em>.</li>
+        <li>Storr, A. (1988). <em>Solitude</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}
