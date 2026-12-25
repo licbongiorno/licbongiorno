@@ -1,0 +1,155 @@
+<!--{
+  "ruta": "/laboratorio-de-la-supersticion/",
+  "titulo": "Laboratorio de la superstición y las cábalas",
+  "descripcion": "Ejercicios sobre la superstición: tus cábalas, cuándo aparecen, la ilusión de control y los objetos con «algo» de alguien.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Superstición",
+      "/laboratorio-de-la-supersticion/"
+    ]
+  ],
+  "antetitulo": "Psicología de la superstición",
+  "h1": "Laboratorio de la <em>superstición</em>",
+  "bajada": "La superstición es una forma humana de manejar la incertidumbre. Estos ejercicios toman a Skinner, Malinowski, Langer y Rozin.",
+  "respuesta": "El laboratorio de la superstición propone ejercicios inspirados en B. F. Skinner, Bronisław Malinowski, Ellen Langer y Paul Rozin: identificar tus cábalas, ver cuándo aparecen, reconocer la ilusión de control y pensar los objetos que guardan algo de alguien.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de la superstición",
+  "articulos": [
+    "autores-de-la-psicologia-de-la-supersticion",
+    "las-palomas-supersticiosas-de-skinner",
+    "malinowski-y-la-magia-de-los-pescadores",
+    "ellen-langer-y-la-ilusion-de-control",
+    "paul-rozin-y-la-magia-simpatica",
+    "los-amuletos-de-la-suerte"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios no buscan que abandones tus cábalas, sino que las mires con curiosidad.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Skinner vio rituales en palomas. Malinowski, que la magia aparece ante la incertidumbre. Langer describió la ilusión de control. Rozin, la magia simpática en adultos.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-de-la-supersticion/">los autores de la psicología de la superstición</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin juicio.</strong> Todos tenemos alguna cábala.</li>
+        <li><strong>A tu ritmo.</strong> Podés volver cuando quieras.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#cabalas">Tus cábalas</a>
+      <a href="#cuando">Cuándo aparecen</a>
+      <a href="#control">La ilusión de control</a>
+      <a href="#objetos">Objetos con «algo»</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="cabalas" aria-labelledby="t-cabalas">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-cabalas">Tus cábalas</h2>
+      <p class="lab-estacion__bajada">Skinner explicó las cábalas como coincidencias reforzadas.</p>
+      <form class="lab-tarjeta" data-lab-form="cabalas" data-lab-form-titulo="Tus cábalas" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ca-que">Una cábala o superstición mía y de dónde viene</label><textarea class="lab-texto" id="ca-que" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/las-palomas-supersticiosas-de-skinner/">las palomas de Skinner</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="cuando" aria-labelledby="t-cuando">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-cuando">Cuándo aparecen</h2>
+      <p class="lab-estacion__bajada">Malinowski observó la magia en el mar abierto, no en la laguna.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Mis cábalas aparecen sobre todo">
+          <label class="opcion"><input type="radio" name="su-cua" value="examen" checked><span>En exámenes</span></label>
+          <label class="opcion"><input type="radio" name="su-cua" value="deporte"><span>En el deporte</span></label>
+          <label class="opcion"><input type="radio" name="su-cua" value="salud"><span>Con la salud</span></label>
+          <label class="opcion"><input type="radio" name="su-cua" value="viajes"><span>En viajes</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="examen"><p>Evaluaciones.</p></div>
+        <div class="lab-panel" data-lab-panel="deporte"><p>Partidos.</p></div>
+        <div class="lab-panel" data-lab-panel="salud"><p>Míos o de otros.</p></div>
+        <div class="lab-panel" data-lab-panel="viajes"><p>O trámites.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="cuando" data-lab-form-titulo="Cuándo aparecen" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="cu-que">Qué incertidumbre hay en esas situaciones</label><textarea class="lab-texto" id="cu-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/malinowski-y-la-magia-de-los-pescadores/">Malinowski</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="control" aria-labelledby="t-control">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-control">La ilusión de control</h2>
+      <p class="lab-estacion__bajada">Langer mostró que creemos influir en el azar.</p>
+      <form class="lab-tarjeta" data-lab-form="control" data-lab-form-titulo="La ilusión de control" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="co-ej">Algo que depende del azar y siento que controlo</label><textarea class="lab-texto" id="co-ej" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/ellen-langer-y-la-ilusion-de-control/">la ilusión de control</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="objetos" aria-labelledby="t-objetos">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-objetos">Objetos con «algo»</h2>
+      <p class="lab-estacion__bajada">Rozin mostró la ley del contagio en adultos.</p>
+      <form class="lab-tarjeta" data-lab-form="objetos" data-lab-form-titulo="Objetos con «algo»" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ob-que">Un objeto que guardo porque tiene «algo» de alguien</label><textarea class="lab-texto" id="ob-que" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/paul-rozin-y-la-magia-simpatica/">la magia simpática</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="supersticion-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si sentís que tenés que hacer rituales para evitar algo malo y eso te genera mucha angustia o tiempo, consultá con un profesional.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre superstición: . También está el <a href="/laboratorio-de-la-magia/">laboratorio de la magia</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Skinner, B. F. (1948). «Superstition» in the pigeon.</li>
+        <li>Langer, E. J. (1975). The illusion of control.</li>
+        <li>Vyse, S. A. (2014). <em>Believing in Magic</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

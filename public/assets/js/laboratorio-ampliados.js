@@ -1432,6 +1432,13 @@
   {"t": "Houdini usó la magia para desenmascarar a médiums.", "r": "b", "e": "Lo hizo en los años veinte."},
   {"t": "Alguien ganó el premio de un millón de James Randi.", "r": "a", "e": "Nadie lo ganó."}
   ]);
+  LAB.quiz("supersticion-mitos", [
+  {"t": "Solo las personas sin educación son supersticiosas.", "r": "a", "e": "Rozin mostró pensamiento mágico en universitarios."},
+  {"t": "Las supersticiones aumentan en situaciones de incertidumbre.", "r": "b", "e": "Lo observó Malinowski."},
+  {"t": "Está comprobado que los amuletos mejoran el rendimiento.", "r": "a", "e": "Las réplicas no lo confirmaron."},
+  {"t": "Elegir uno mismo el número de lotería aumenta la sensación de que se puede ganar.", "r": "b", "e": "Es la ilusión de control."},
+  {"t": "Los chicos no distinguen fantasía y realidad hasta la adolescencia.", "r": "a", "e": "Lo distinguen mucho antes."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

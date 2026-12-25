@@ -74,6 +74,8 @@ Sobre la crítica de Chomsky a su teoría del lenguaje, leé [Chomsky y la gram�
 
 Para más autores, leé [los autores de la psicología del aprendizaje](/recursos/autores-de-la-psicologia-del-aprendizaje/).
 
+Sobre su estudio de la superstición, leé [las palomas supersticiosas de Skinner](/recursos/las-palomas-supersticiosas-de-skinner/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es el condicionamiento operante?

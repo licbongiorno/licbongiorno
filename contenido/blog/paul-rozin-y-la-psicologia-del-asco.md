@@ -37,6 +37,8 @@ Como comemos de todo, tenemos que equilibrar la curiosidad por lo nuevo con el m
 
 Ningún otro animal busca el ardor del ají. Rozin lo explicó como un «masoquismo benigno»: disfrutar de una sensación que el cuerpo vive como amenaza, sabiendo que no hay peligro.
 
+Sobre el pensamiento mágico, leé [Paul Rozin y la magia simpática](/recursos/paul-rozin-y-la-magia-simpatica/).
+
 ## Preguntas frecuentes
 
 ### ¿El asco es universal?
