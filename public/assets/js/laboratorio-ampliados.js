@@ -1313,6 +1313,13 @@
   {"t": "Cuando un tema nos importa, nos guiamos más por los argumentos.", "r": "b", "e": "Es la ruta central de Petty y Cacioppo."},
   {"t": "Aprender técnicas de manipulación nos hace más fáciles de manipular.", "r": "a", "e": "La inoculación muestra lo contrario."}
   ]);
+  LAB.quiz("no-verbal-mitos", [
+  {"t": "El 93 % de la comunicación es no verbal.", "r": "a", "e": "Mehrabian aclaró que su estudio no dice eso."},
+  {"t": "Quien miente evita mirar a los ojos.", "r": "a", "e": "No hay evidencia confiable de eso."},
+  {"t": "Las distancias de conversación cambian según la cultura.", "r": "b", "e": "Lo mostró Edward Hall."},
+  {"t": "Con pocos segundos de video podemos formar impresiones que coinciden con otros juicios.", "r": "b", "e": "Son las rebanadas finas de Ambady."},
+  {"t": "Dos minutos de pose de poder cambian las hormonas.", "r": "a", "e": "Las réplicas no lo confirmaron."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

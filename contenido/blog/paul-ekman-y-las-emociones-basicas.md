@@ -36,6 +36,8 @@ Alguien que entiende el enojo de un turista de otro país solo por su cara. Ekma
 - **Detectar mentiras por la cara** tiene poca evidencia.
 - Más en [Lisa Feldman Barrett](/recursos/lisa-feldman-barrett/).
 
+Para más autores, leé [los autores de la comunicación no verbal](/recursos/autores-de-la-comunicacion-no-verbal/).
+
 ## Preguntas frecuentes
 
 ### ¿Cuáles son las emociones básicas según Ekman?

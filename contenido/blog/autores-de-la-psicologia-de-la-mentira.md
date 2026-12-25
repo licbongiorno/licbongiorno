@@ -43,6 +43,8 @@ El sitio ya tiene un artículo sobre [lo que dice la evidencia para detectar men
 
 Hay tres laboratorios: el [laboratorio de tus mentiras cotidianas](/laboratorio-de-tus-mentiras-cotidianas/), el [laboratorio del engaño y la manipulación](/laboratorio-del-engano-y-la-manipulacion/) y el [laboratorio de los secretos y el autoengaño](/laboratorio-de-los-secretos-y-el-autoengano/).
 
+Sobre lo que dicen y no dicen los gestos, leé [los autores de la comunicación no verbal](/recursos/autores-de-la-comunicacion-no-verbal/).
+
 ## Preguntas frecuentes
 
 ### ¿Mentir es siempre malo?
