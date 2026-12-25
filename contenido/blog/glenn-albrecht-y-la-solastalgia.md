@@ -34,6 +34,8 @@ Una persona ve cómo talan el bosque que había frente a su casa desde que era c
 - **Un concepto, no un diagnóstico.** Ayuda a nombrar una experiencia.
 - Más en [el duelo ecológico](/recursos/duelo-ecologico/).
 
+Sobre el vínculo con los lugares, leé [el apego al lugar](/recursos/el-apego-al-lugar/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la solastalgia?

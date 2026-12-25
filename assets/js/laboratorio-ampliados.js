@@ -1516,6 +1516,13 @@
   {"t": "Podemos detectar nuestro nombre en un mensaje que no estamos atendiendo.", "r": "b", "e": "Lo encontró Moray en 1959."},
   {"t": "Un apodo es inofensivo si quien lo dice no tiene mala intención.", "r": "a", "e": "Importa cómo lo vive quien lo recibe."}
   ]);
+  LAB.quiz("lugar-mitos", [
+  {"t": "La palabra nostalgia nació para describir a soldados lejos de casa.", "r": "b", "e": "La acuñó Johannes Hofer en 1688."},
+  {"t": "Las mudanzas en la infancia afectan igual a todos los chicos.", "r": "a", "e": "Oishi encontró efectos sobre todo en introvertidos."},
+  {"t": "La confianza entre vecinos puede asociarse con menos violencia.", "r": "b", "e": "Es la eficacia colectiva de Sampson."},
+  {"t": "Densidad y hacinamiento son lo mismo.", "r": "a", "e": "El hacinamiento es la experiencia subjetiva de falta de espacio."},
+  {"t": "Perder un lugar querido puede vivirse como un duelo.", "r": "b", "e": "El apego al lugar lo explica."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

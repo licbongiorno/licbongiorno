@@ -1,0 +1,155 @@
+<!--{
+  "ruta": "/laboratorio-del-lugar/",
+  "titulo": "Laboratorio del lugar: los espacios de tu vida",
+  "descripcion": "Ejercicios sobre los lugares: un sitio que es parte tuya, lo que extrañás, tus mudanzas y qué hace hogar a tu casa.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Lugar",
+      "/laboratorio-del-lugar/"
+    ]
+  ],
+  "antetitulo": "Psicología del lugar",
+  "h1": "Laboratorio del <em>lugar</em>",
+  "bajada": "Hay lugares que sentimos parte nuestra. Estos ejercicios toman a Scannell, Hofer, Oishi y Bachelard.",
+  "respuesta": "El laboratorio del lugar propone ejercicios inspirados en Leila Scannell, Johannes Hofer, Shigehiro Oishi y Gaston Bachelard: reconocer un lugar que es parte tuya, nombrar lo que extrañás, recorrer tus mudanzas y pensar qué hace hogar a tu casa.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio del lugar",
+  "articulos": [
+    "autores-de-la-psicologia-del-lugar",
+    "el-apego-al-lugar",
+    "la-nostalgia-del-hogar",
+    "las-mudanzas-en-la-infancia",
+    "el-hogar-como-refugio",
+    "el-barrio-y-la-eficacia-colectiva"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios invitan a recorrer los lugares de tu vida: los que te formaron, los que extrañás y el que habitás hoy.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Scannell y Gifford describieron el apego al lugar. Hofer nombró la nostalgia. Oishi estudió las mudanzas en la infancia. Bachelard escribió sobre la casa como refugio.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-del-lugar/">los autores de la psicología del lugar y el hogar</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin juicio.</strong> Cada casa tiene su historia.</li>
+        <li><strong>A tu ritmo.</strong> Podés volver cuando quieras.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#sitio">Un lugar que es parte tuya</a>
+      <a href="#extranas">Lo que extrañás</a>
+      <a href="#mudanzas">Tus mudanzas</a>
+      <a href="#hogar">Qué hace hogar a tu casa</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="sitio" aria-labelledby="t-sitio">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-sitio">Un lugar que es parte tuya</h2>
+      <p class="lab-estacion__bajada">Scannell y Gifford: el apego al lugar une persona, proceso y espacio.</p>
+      <form class="lab-tarjeta" data-lab-form="sitio" data-lab-form-titulo="Un lugar que es parte tuya" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="si-que">Un lugar que siento parte mía, y qué recuerdos guarda</label><textarea class="lab-texto" id="si-que" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/el-apego-al-lugar/">el apego al lugar</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="extranas" aria-labelledby="t-extranas">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-extranas">Lo que extrañás</h2>
+      <p class="lab-estacion__bajada">La nostalgia del hogar se parece a un duelo.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Hoy extraño sobre todo">
+          <label class="opcion"><input type="radio" name="lu-ext" value="personas" checked><span>Personas</span></label>
+          <label class="opcion"><input type="radio" name="lu-ext" value="lugar"><span>El lugar</span></label>
+          <label class="opcion"><input type="radio" name="lu-ext" value="rutinas"><span>Rutinas</span></label>
+          <label class="opcion"><input type="radio" name="lu-ext" value="nada"><span>Nada en especial</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="personas"><p>Quienes estaban.</p></div>
+        <div class="lab-panel" data-lab-panel="lugar"><p>Sus calles, su paisaje.</p></div>
+        <div class="lab-panel" data-lab-panel="rutinas"><p>Cómo vivía.</p></div>
+        <div class="lab-panel" data-lab-panel="nada"><p>Estoy bien donde estoy.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="extranas" data-lab-form-titulo="Lo que extrañás" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="ex-que">Qué me ayudaría con eso</label><textarea class="lab-texto" id="ex-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/la-nostalgia-del-hogar/">la nostalgia del hogar</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mudanzas" aria-labelledby="t-mudanzas">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-mudanzas">Tus mudanzas</h2>
+      <p class="lab-estacion__bajada">Oishi: las mudanzas afectan distinto según la personalidad.</p>
+      <form class="lab-tarjeta" data-lab-form="mudanzas" data-lab-form-titulo="Tus mudanzas" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="mu-que">Las mudanzas que viví y qué me dejó cada una</label><textarea class="lab-texto" id="mu-que" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/las-mudanzas-en-la-infancia/">las mudanzas en la infancia</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="hogar" aria-labelledby="t-hogar">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-hogar">Qué hace hogar a tu casa</h2>
+      <p class="lab-estacion__bajada">Seguridad, control, identidad y vínculos.</p>
+      <form class="lab-tarjeta" data-lab-form="hogar" data-lab-form-titulo="Qué hace hogar a tu casa" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ho-que">Un cambio pequeño que haría que mi casa se sienta más hogar</label><textarea class="lab-texto" id="ho-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/el-hogar-como-refugio/">el hogar como refugio</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="lugar-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si tu hogar no es un lugar seguro, pedí ayuda: línea 144 (violencia de género), 102 (chicos y adolescentes) o 911. Mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre lugar: . También está el <a href="/laboratorio-de-los-objetos/">laboratorio de los objetos</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Scannell, L. y Gifford, R. (2010). Defining place attachment.</li>
+        <li>Oishi, S. y Schimmack, U. (2010). Residential mobility, well-being, and mortality.</li>
+        <li>Sampson, R. J. et al. (1997). Neighborhoods and violent crime.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

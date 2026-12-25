@@ -74,6 +74,8 @@ Sobre el estrés extremo de la migración, leé [el síndrome de Ulises](/recurs
 
 Para más autores, leé [los autores de la psicología de la migración](/recursos/autores-de-la-psicologia-de-la-migracion/).
 
+Sobre extrañar el hogar, leé [la nostalgia del hogar](/recursos/la-nostalgia-del-hogar/).
+
 ## Preguntas frecuentes
 
 ### ¿Es normal sentirse triste después de emigrar aunque haya sido mi decisión?
