@@ -39,6 +39,8 @@ Sobre cómo las deudas pesan en la salud mental, leé [las deudas y la salud men
 
 Sobre la desigualdad y la salud, leé [Wilkinson y Pickett](/recursos/wilkinson-y-pickett-la-desigualdad-y-la-salud/).
 
+Para más autores, leé [los autores de la psicología de la pobreza](/recursos/autores-de-la-psicologia-de-la-pobreza/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la visión de túnel?

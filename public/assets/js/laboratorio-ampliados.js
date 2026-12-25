@@ -1348,6 +1348,13 @@
   {"t": "Está comprobado que solo el 15 % de los soldados disparaba en la Segunda Guerra.", "r": "a", "e": "Los datos de Marshall fueron cuestionados."},
   {"t": "El apoyo social después del trauma protege del estrés postraumático.", "r": "b", "e": "Es uno de los factores más fuertes."}
   ]);
+  LAB.quiz("pobreza-mitos", [
+  {"t": "Las personas pobres gastan las transferencias de dinero en vicios.", "r": "a", "e": "Los estudios no encuentran aumentos importantes en ese gasto."},
+  {"t": "La pobreza infantil implica varios riesgos al mismo tiempo.", "r": "b", "e": "Lo mostró Gary Evans."},
+  {"t": "Las diferencias asociadas a la pobreza en el desarrollo son fijas e irreversibles.", "r": "a", "e": "Reflejan el ambiente y pueden cambiar."},
+  {"t": "La aporofobia es el rechazo a las personas pobres.", "r": "b", "e": "La palabra la acuñó Adela Cortina."},
+  {"t": "La relación entre pobreza y depresión va en ambos sentidos.", "r": "b", "e": "Según la revisión de Ridley y colegas."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

@@ -1,0 +1,155 @@
+<!--{
+  "ruta": "/laboratorio-de-la-pobreza-y-la-desigualdad/",
+  "titulo": "Laboratorio de la pobreza y la desigualdad",
+  "descripcion": "Ejercicios para pensar la pobreza: cómo la explicás, la aporofobia cotidiana, la carga de la escasez y lo que se puede hacer.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Pobreza",
+      "/laboratorio-de-la-pobreza-y-la-desigualdad/"
+    ]
+  ],
+  "antetitulo": "Psicología de la pobreza",
+  "h1": "Laboratorio de la <em>pobreza y la desigualdad</em>",
+  "bajada": "La pobreza afecta la mente y cómo miramos a otros. Estos ejercicios toman a Kraus, Cortina, Mullainathan y Evans.",
+  "respuesta": "El laboratorio de la pobreza y la desigualdad propone ejercicios inspirados en Michael Kraus, Adela Cortina, Mullainathan y Shafir y Gary Evans: revisar cómo explicás la pobreza, notar gestos de rechazo al pobre, reconocer la carga mental de la escasez y pensar acciones posibles.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de la pobreza y la desigualdad",
+  "articulos": [
+    "autores-de-la-psicologia-de-la-pobreza",
+    "la-clase-social-y-la-mente",
+    "adela-cortina-y-la-aporofobia",
+    "gary-evans-y-el-estres-de-la-pobreza-infantil",
+    "las-transferencias-de-dinero-y-la-salud-mental",
+    "oscar-lewis-y-la-cultura-de-la-pobreza"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios invitan a revisar cómo miramos la pobreza, la propia y la ajena, sin culpa.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Kraus estudió cómo la clase social influye en las explicaciones. Cortina nombró la aporofobia. Mullainathan y Shafir, la carga de la escasez. Evans, el estrés acumulado.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-de-la-pobreza/">los autores de la psicología de la pobreza</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin juicio.</strong> Nadie elige dónde nace.</li>
+        <li><strong>A tu ritmo.</strong> Podés volver cuando quieras.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#explicar">Cómo explicás la pobreza</a>
+      <a href="#aporofobia">La aporofobia cotidiana</a>
+      <a href="#escasez">La carga de la escasez</a>
+      <a href="#hacer">Lo que se puede hacer</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="explicar" aria-labelledby="t-explicar">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-explicar">Cómo explicás la pobreza</h2>
+      <p class="lab-estacion__bajada">Kraus encontró que explicamos los hechos por el contexto o por las personas según nuestra clase.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Creo que la pobreza se explica sobre todo por">
+          <label class="opcion"><input type="radio" name="po-exp" value="esfuerzo" checked><span>El esfuerzo personal</span></label>
+          <label class="opcion"><input type="radio" name="po-exp" value="contexto"><span>El contexto</span></label>
+          <label class="opcion"><input type="radio" name="po-exp" value="ambos"><span>Ambos</span></label>
+          <label class="opcion"><input type="radio" name="po-exp" value="nose"><span>No sé</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="esfuerzo"><p>Decisiones individuales.</p></div>
+        <div class="lab-panel" data-lab-panel="contexto"><p>Oportunidades y condiciones.</p></div>
+        <div class="lab-panel" data-lab-panel="ambos"><p>Una combinación.</p></div>
+        <div class="lab-panel" data-lab-panel="nose"><p>Lo estoy pensando.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="explicar" data-lab-form-titulo="Cómo explicás la pobreza" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="ex-por">Qué experiencias me llevaron a pensar así</label><textarea class="lab-texto" id="ex-por" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/la-clase-social-y-la-mente/">la clase social</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="aporofobia" aria-labelledby="t-aporofobia">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-aporofobia">La aporofobia cotidiana</h2>
+      <p class="lab-estacion__bajada">Cortina describió el rechazo al pobre en gestos pequeños.</p>
+      <form class="lab-tarjeta" data-lab-form="aporofobia" data-lab-form-titulo="La aporofobia cotidiana" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ap-ej">Un gesto o comentario de rechazo al pobre que noté, en mí o en otros</label><textarea class="lab-texto" id="ap-ej" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/adela-cortina-y-la-aporofobia/">Adela Cortina</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="escasez" aria-labelledby="t-escasez">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-escasez">La carga de la escasez</h2>
+      <p class="lab-estacion__bajada">Mullainathan y Shafir mostraron que la escasez ocupa la mente.</p>
+      <form class="lab-tarjeta" data-lab-form="escasez" data-lab-form-titulo="La carga de la escasez" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="es-que">Un momento en que la falta de algo (dinero, tiempo) me ocupó la cabeza</label><textarea class="lab-texto" id="es-que" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/mullainathan-y-shafir-la-escasez/">la escasez</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="hacer" aria-labelledby="t-hacer">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-hacer">Lo que se puede hacer</h2>
+      <p class="lab-estacion__bajada">Las transferencias y los apoyos mejoran el bienestar.</p>
+      <form class="lab-tarjeta" data-lab-form="hacer" data-lab-form-titulo="Lo que se puede hacer" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ha-que">Algo que puedo hacer o apoyar para reducir la pobreza a mi alrededor</label><textarea class="lab-texto" id="ha-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/las-transferencias-de-dinero-y-la-salud-mental/">las transferencias de dinero</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="pobreza-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si la falta de dinero te genera angustia intensa, buscá apoyo. Mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre pobreza: . También está el <a href="/laboratorio-de-la-ciudad/">laboratorio de la ciudad</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Cortina, A. (2017). <em>Aporofobia, el rechazo al pobre</em>.</li>
+        <li>Ridley, M. et al. (2020). Poverty, depression, and anxiety.</li>
+        <li>Evans, G. W. y Schamberg, M. A. (2009). Childhood poverty, chronic stress, and adult working memory.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

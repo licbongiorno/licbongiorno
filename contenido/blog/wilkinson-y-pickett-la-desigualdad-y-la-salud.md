@@ -35,6 +35,8 @@ Algunos economistas cuestionaron la selección de países y señalaron que la re
 
 Muestra que el malestar no es solo individual: también tiene causas sociales. Dialoga con los estudios sobre [la escasez](/recursos/mullainathan-y-shafir-la-escasez/).
 
+Para más autores, leé [los autores de la psicología de la pobreza](/recursos/autores-de-la-psicologia-de-la-pobreza/).
+
 ## Preguntas frecuentes
 
 ### ¿La desigualdad afecta también a los ricos?
