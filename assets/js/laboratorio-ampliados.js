@@ -1327,6 +1327,13 @@
   {"t": "Los chicos de cuatro años entienden que la publicidad busca convencerlos.", "r": "a", "e": "Eso suele aparecer hacia los siete u ocho años."},
   {"t": "Los mensajes subliminales en el cine hicieron vender más gaseosas.", "r": "a", "e": "Esa historia fue inventada."}
   ]);
+  LAB.quiz("videojuegos-mitos", [
+  {"t": "Los videojuegos violentos son una causa probada de la violencia criminal.", "r": "a", "e": "La evidencia no lo respalda."},
+  {"t": "Los juegos de acción pueden mejorar algunas capacidades de atención visual.", "r": "b", "e": "Lo mostraron Green y Bavelier."},
+  {"t": "Jugar muchas horas ya es un trastorno.", "r": "a", "e": "La OMS mira la pérdida de control y el daño."},
+  {"t": "Agregar puntos y medallas siempre aumenta la motivación.", "r": "a", "e": "Puede reducir el interés propio."},
+  {"t": "Hay videojuegos que se prueban en ensayos clínicos como tratamientos.", "r": "b", "e": "Como SPARX o EndeavorRx."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

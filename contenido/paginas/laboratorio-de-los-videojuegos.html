@@ -1,0 +1,155 @@
+<!--{
+  "ruta": "/laboratorio-de-los-videojuegos/",
+  "titulo": "Laboratorio de los videojuegos: jugar con conciencia",
+  "descripcion": "Ejercicios sobre los videojuegos: qué tipo de jugador sos, qué te da el juego, señales de alerta y un acuerdo familiar sobre el juego.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Videojuegos",
+      "/laboratorio-de-los-videojuegos/"
+    ]
+  ],
+  "antetitulo": "Psicología de los videojuegos",
+  "h1": "Laboratorio de los <em>videojuegos</em>",
+  "bajada": "Jugar puede ser valioso o volverse un problema. Estos ejercicios toman a Bartle, Deci y Ryan y la OMS.",
+  "respuesta": "El laboratorio de los videojuegos propone ejercicios inspirados en Richard Bartle, la teoría de la autodeterminación y los criterios de la OMS: reconocer qué tipo de jugador sos, ver qué necesidades cubre el juego, revisar señales de alerta y armar un acuerdo familiar.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de los videojuegos",
+  "articulos": [
+    "autores-de-la-psicologia-de-los-videojuegos",
+    "richard-bartle-y-los-tipos-de-jugadores",
+    "el-trastorno-por-videojuegos",
+    "la-gamificacion",
+    "daphne-bavelier-y-los-videojuegos-de-accion",
+    "los-videojuegos-y-la-violencia"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios sirven para jugadores y para familias. No buscan culpar a los juegos.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Bartle describió tipos de jugadores. La teoría de la autodeterminación explica qué nos da el juego. La OMS definió cuándo jugar se vuelve un trastorno.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-de-los-videojuegos/">los autores de la psicología de los videojuegos</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin juicio.</strong> Jugar es valioso.</li>
+        <li><strong>A tu ritmo.</strong> Podés volver cuando quieras.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#tipo">Qué tipo de jugador sos</a>
+      <a href="#necesidad">Qué te da el juego</a>
+      <a href="#alerta">Señales de alerta</a>
+      <a href="#acuerdo">Un acuerdo familiar</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="tipo" aria-labelledby="t-tipo">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-tipo">Qué tipo de jugador sos</h2>
+      <p class="lab-estacion__bajada">Bartle propuso cuatro tipos de jugadores.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Lo que más disfruto en un juego es">
+          <label class="opcion"><input type="radio" name="vj-tip" value="logro" checked><span>Lograr y ganar</span></label>
+          <label class="opcion"><input type="radio" name="vj-tip" value="explorar"><span>Explorar</span></label>
+          <label class="opcion"><input type="radio" name="vj-tip" value="social"><span>Estar con otros</span></label>
+          <label class="opcion"><input type="radio" name="vj-tip" value="competir"><span>Competir</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="logro"><p>Niveles y medallas.</p></div>
+        <div class="lab-panel" data-lab-panel="explorar"><p>Descubrir el mundo.</p></div>
+        <div class="lab-panel" data-lab-panel="social"><p>Conversar y cooperar.</p></div>
+        <div class="lab-panel" data-lab-panel="competir"><p>Ganarle a otros.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="tipo" data-lab-form-titulo="Qué tipo de jugador sos" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="ti-ej">Un juego que me gusta por eso</label><textarea class="lab-texto" id="ti-ej" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/richard-bartle-y-los-tipos-de-jugadores/">Richard Bartle</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="necesidad" aria-labelledby="t-necesidad">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-necesidad">Qué te da el juego</h2>
+      <p class="lab-estacion__bajada">Según la teoría de la autodeterminación, los juegos cubren necesidades de competencia, autonomía y conexión.</p>
+      <form class="lab-tarjeta" data-lab-form="necesidad" data-lab-form-titulo="Qué te da el juego" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ne-que">Qué necesidad me cubre el juego, y si podría cubrirla también en otro lado</label><textarea class="lab-texto" id="ne-que" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/la-gamificacion/">la gamificación</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="alerta" aria-labelledby="t-alerta">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-alerta">Señales de alerta</h2>
+      <p class="lab-estacion__bajada">La OMS mira la pérdida de control, la prioridad y el daño, no solo las horas.</p>
+      <form class="lab-tarjeta" data-lab-form="alerta" data-lab-form-titulo="Señales de alerta" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="al-que">Algo que el juego desplazó últimamente (sueño, estudio, vínculos)</label><textarea class="lab-texto" id="al-que" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/el-trastorno-por-videojuegos/">el trastorno por videojuegos</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="acuerdo" aria-labelledby="t-acuerdo">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-acuerdo">Un acuerdo familiar</h2>
+      <p class="lab-estacion__bajada">Acordar funciona mejor que prohibir.</p>
+      <form class="lab-tarjeta" data-lab-form="acuerdo" data-lab-form-titulo="Un acuerdo familiar" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ac-que">Un acuerdo posible sobre cuándo, dónde y cuánto jugar</label><textarea class="lab-texto" id="ac-que" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/el-trastorno-por-videojuegos/">el trastorno por videojuegos</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="videojuegos-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si el juego desplaza el sueño, la escuela o los vínculos durante meses, conviene consultar con un profesional.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre videojuegos: . También está el <a href="/laboratorio-de-la-motivacion/">laboratorio de la motivación</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Granic, I. et al. (2014). The benefits of playing video games.</li>
+        <li>Przybylski, A. K. y Weinstein, N. (2019). Violent video game engagement.</li>
+        <li>Bartle, R. (1996). Hearts, clubs, diamonds, spades.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

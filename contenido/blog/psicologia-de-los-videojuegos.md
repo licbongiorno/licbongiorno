@@ -68,6 +68,8 @@ Más útil que contar horas es mirar qué lugar ocupa el juego: ¿se juega por g
 
 Conviene consultar si el juego desplaza el sueño, los estudios, el trabajo o los vínculos y no se logra reducir, si hay irritabilidad intensa al cortar, si se juega para escapar de un malestar que no se sabe manejar, o si aparecen gastos fuera de control. A menudo hay otra cosa detrás (ansiedad, depresión, TDAH, soledad) que merece atención.
 
+Para más autores, leé [los autores de la psicología de los videojuegos](/recursos/autores-de-la-psicologia-de-los-videojuegos/).
+
 ## Preguntas frecuentes
 
 ### ¿Los videojuegos violentos vuelven violentos a los chicos?
