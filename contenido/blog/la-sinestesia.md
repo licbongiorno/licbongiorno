@@ -35,6 +35,8 @@ Se propone que hay más conexiones o menos inhibición entre áreas cercanas, co
 
 Se ha descrito en artistas y escritores, como Vladimir Nabokov. Algunos estudios encuentran que es más frecuente en personas creativas.
 
+Para más sobre los sentidos, leé [los autores de la psicología de los sentidos](/recursos/autores-de-la-psicologia-de-los-sentidos/).
+
 ## Preguntas frecuentes
 
 ### ¿Es un trastorno?

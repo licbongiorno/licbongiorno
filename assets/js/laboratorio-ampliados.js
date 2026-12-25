@@ -1404,6 +1404,13 @@
   {"t": "Vivir cerca de alguien no influye en hacerse amigos.", "r": "a", "e": "La proximidad influye mucho."},
   {"t": "Suponemos que las personas atractivas son más sociables.", "r": "b", "e": "Es el estereotipo «lo bello es bueno»."}
   ]);
+  LAB.quiz("sentidos-mitos", [
+  {"t": "Tenemos solo cinco sentidos.", "r": "a", "e": "También están la propiocepción, el equilibrio y la interocepción."},
+  {"t": "Los recuerdos evocados por olores suelen ser muy emotivos.", "r": "b", "e": "Lo mostró Rachel Herz."},
+  {"t": "Todos percibimos el amargo con la misma intensidad.", "r": "a", "e": "Bartoshuk describió a los supercatadores."},
+  {"t": "La piel tiene fibras que responden especialmente a las caricias lentas.", "r": "b", "e": "Son las fibras C táctiles."},
+  {"t": "Perder el olfato no afecta el ánimo.", "r": "a", "e": "Se asocia con síntomas depresivos."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

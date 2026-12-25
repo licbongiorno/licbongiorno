@@ -1,0 +1,155 @@
+<!--{
+  "ruta": "/laboratorio-de-los-sentidos/",
+  "titulo": "Laboratorio de los sentidos olvidados",
+  "descripcion": "Ejercicios para el olfato, el gusto, el tacto y la propiocepción: un olor de tu infancia, tus sabores, el contacto que calma y sentir tu cuerpo.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Sentidos",
+      "/laboratorio-de-los-sentidos/"
+    ]
+  ],
+  "antetitulo": "Psicología de los sentidos",
+  "h1": "Laboratorio de los <em>sentidos olvidados</em>",
+  "bajada": "Olfato, gusto, tacto y propiocepción también moldean la mente. Estos ejercicios toman a Herz, Proust, Bartoshuk y McGlone.",
+  "respuesta": "El laboratorio de los sentidos olvidados propone ejercicios inspirados en Rachel Herz, Marcel Proust, Linda Bartoshuk y Francis McGlone: recordar un olor de tu infancia, explorar tus gustos, reconocer el contacto que te calma y sentir tu cuerpo con los ojos cerrados.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de los sentidos",
+  "articulos": [
+    "autores-de-la-psicologia-de-los-sentidos",
+    "el-efecto-proust",
+    "rachel-herz-y-el-olfato",
+    "linda-bartoshuk-y-los-supercatadores",
+    "el-tacto-afectivo",
+    "la-propiocepcion-el-sentido-del-cuerpo"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios invitan a prestar atención a sentidos que solemos pasar por alto.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Proust describió los recuerdos que despierta un sabor. Herz estudió el olfato y la emoción. Bartoshuk, las diferencias en el gusto. McGlone, el tacto afectivo.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-de-los-sentidos/">los autores de la psicología de los sentidos</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin juicio.</strong> Cada uno percibe distinto.</li>
+        <li><strong>A tu ritmo.</strong> Podés volver cuando quieras.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#olor">Un olor de tu infancia</a>
+      <a href="#sabor">Tus sabores</a>
+      <a href="#contacto">El contacto que calma</a>
+      <a href="#cuerpo">Sentir tu cuerpo</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="olor" aria-labelledby="t-olor">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-olor">Un olor de tu infancia</h2>
+      <p class="lab-estacion__bajada">El efecto Proust: los olores despiertan recuerdos antiguos y emotivos.</p>
+      <form class="lab-tarjeta" data-lab-form="olor" data-lab-form-titulo="Un olor de tu infancia" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ol-que">Un olor que me lleva a la infancia, y qué recuerdo aparece</label><textarea class="lab-texto" id="ol-que" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/el-efecto-proust/">el efecto Proust</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="sabor" aria-labelledby="t-sabor">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-sabor">Tus sabores</h2>
+      <p class="lab-estacion__bajada">Bartoshuk mostró que no todos sentimos los mismos sabores.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Con los sabores amargos (café, rúcula, pomelo), me pasa que">
+          <label class="opcion"><input type="radio" name="se-sab" value="encanta" checked><span>Me encantan</span></label>
+          <label class="opcion"><input type="radio" name="se-sab" value="tolero"><span>Los tolero</span></label>
+          <label class="opcion"><input type="radio" name="se-sab" value="cuestan"><span>Me cuestan</span></label>
+          <label class="opcion"><input type="radio" name="se-sab" value="odio"><span>Los odio</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="encanta"><p>Los disfruto.</p></div>
+        <div class="lab-panel" data-lab-panel="tolero"><p>Sin problema.</p></div>
+        <div class="lab-panel" data-lab-panel="cuestan"><p>Los siento fuertes.</p></div>
+        <div class="lab-panel" data-lab-panel="odio"><p>Son insoportables.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="sabor" data-lab-form-titulo="Tus sabores" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="sa-que">Un sabor que me gusta y a otros no, o al revés</label><textarea class="lab-texto" id="sa-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/linda-bartoshuk-y-los-supercatadores/">los supercatadores</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="contacto" aria-labelledby="t-contacto">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-contacto">El contacto que calma</h2>
+      <p class="lab-estacion__bajada">Las fibras C táctiles responden a las caricias lentas.</p>
+      <form class="lab-tarjeta" data-lab-form="contacto" data-lab-form-titulo="El contacto que calma" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="co-que">Un tipo de contacto que me calma (abrazo, mascota, manta) y cuándo lo busco</label><textarea class="lab-texto" id="co-que" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/el-tacto-afectivo/">el tacto afectivo</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="cuerpo" aria-labelledby="t-cuerpo">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-cuerpo">Sentir tu cuerpo</h2>
+      <p class="lab-estacion__bajada">La propiocepción nos dice dónde está el cuerpo sin mirarlo.</p>
+      <form class="lab-tarjeta" data-lab-form="cuerpo" data-lab-form-titulo="Sentir tu cuerpo" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="cu-que">Con los ojos cerrados, qué noto de la posición de mis manos, pies y espalda</label><textarea class="lab-texto" id="cu-que" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/la-propiocepcion-el-sentido-del-cuerpo/">la propiocepción</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="sentidos-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si perdiste el olfato o el gusto de forma repentina, consultá con un médico.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre sentidos: . También está el <a href="/laboratorio-de-la-relacion-con-la-comida/">laboratorio de la relación con la comida</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Herz, R. (2007). <em>The Scent of Desire</em>.</li>
+        <li>Chu, S. y Downes, J. J. (2000). Long live Proust.</li>
+        <li>Löken, L. S. et al. (2009). Coding of pleasant touch by unmyelinated afferents in humans.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

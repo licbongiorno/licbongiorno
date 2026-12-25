@@ -50,6 +50,8 @@ Notar más no siempre es mejor. En el pánico, la atención ansiosa a las sensac
 
 Una lectura prudente, entonces, es que la interocepción es una puerta de entrada útil para pensar cómo se relacionan cuerpo y emoción, y no un recurso que se deba maximizar. Se trata más de tener una relación flexible con las señales internas, que permita registrarlas sin quedar atrapado en ellas, que de sentir todo con más intensidad.
 
+Sobre otros sentidos del cuerpo, leé [los autores de la psicología de los sentidos](/recursos/autores-de-la-psicologia-de-los-sentidos/).
+
 ## Para seguir
 
 Para ver dónde entra el cuerpo en la psicoterapia, [el mapa de las psicoterapias corporales](/recursos/mapa-de-las-psicoterapias-corporales/) ofrece un recorrido, y [el laboratorio de terapias corporales](/laboratorio-de-terapias-corporales/) permite seguir explorando.
