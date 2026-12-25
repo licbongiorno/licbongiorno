@@ -44,6 +44,8 @@ Una explicación es esta misma: con los años, la vida se llena de rutinas y dej
 
 Si sentís que el año se te fue sin darte cuenta, probá cambiar algo cada semana: un camino distinto, un lugar nuevo, una actividad diferente. Eso deja marcas en la memoria.
 
+Sobre el descanso y el ocio, leé [los autores de la psicología del tiempo libre](/recursos/autores-de-la-psicologia-del-tiempo-libre/).
+
 ## Preguntas frecuentes
 
 ### ¿Por qué el tiempo vuela cuando lo pasamos bien?

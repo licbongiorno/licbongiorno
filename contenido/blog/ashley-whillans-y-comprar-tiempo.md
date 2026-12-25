@@ -34,6 +34,8 @@ Si podés, pagar para que te lleven las compras a casa y usar esa hora para cami
 
 Comprar tiempo requiere tener dinero, y no siempre es posible. Además, delegar tareas puede implicar trabajo mal pago de otras personas. La investigación muestra asociaciones y efectos modestos.
 
+Sobre cómo usar el tiempo libre, leé [los autores de la psicología del tiempo libre](/recursos/autores-de-la-psicologia-del-tiempo-libre/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la pobreza de tiempo?

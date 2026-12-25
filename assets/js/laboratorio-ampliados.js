@@ -1551,6 +1551,13 @@
   {"t": "La envidia puede motivarnos a mejorar.", "r": "b", "e": "Es la envidia benigna."},
   {"t": "La humildad intelectual se asocia con evaluar mejor la evidencia.", "r": "b", "e": "Lo encontró Mark Leary."}
   ]);
+  LAB.quiz("ocio-mitos", [
+  {"t": "Tener un hobby se asocia con más bienestar en personas mayores.", "r": "b", "e": "Lo encontraron Mak y colegas en 16 países."},
+  {"t": "Creer que el ocio es pérdida de tiempo no afecta el disfrute.", "r": "a", "e": "Tonietto encontró que lo reduce."},
+  {"t": "Dejar de pensar en el trabajo fuera de horario ayuda a recuperarse.", "r": "b", "e": "Es la desconexión psicológica."},
+  {"t": "Mirar televisión suele generar muchas experiencias de flujo.", "r": "a", "e": "Csikszentmihalyi encontró pocas."},
+  {"t": "El ocio serio implica perseverancia, habilidades e identidad.", "r": "b", "e": "Así lo describió Stebbins."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

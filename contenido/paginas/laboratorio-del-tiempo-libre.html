@@ -1,0 +1,155 @@
+<!--{
+  "ruta": "/laboratorio-del-tiempo-libre/",
+  "titulo": "Laboratorio del tiempo libre: ocio sin culpa",
+  "descripcion": "Ejercicios sobre el tiempo libre: tu semana de ocio, un hobby para retomar, tu ritual de desconexión y la culpa por descansar.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Tiempo libre",
+      "/laboratorio-del-tiempo-libre/"
+    ]
+  ],
+  "antetitulo": "Psicología del tiempo libre",
+  "h1": "Laboratorio del <em>tiempo libre</em>",
+  "bajada": "El ocio no es tiempo perdido. Estos ejercicios toman a Stebbins, Mak, Sonnentag y Tonietto.",
+  "respuesta": "El laboratorio del tiempo libre propone ejercicios inspirados en Robert Stebbins, Karen Mak, Sabine Sonnentag y Gabriela Tonietto: revisar tu semana de ocio, recuperar un hobby, crear un ritual de desconexión y enfrentar la culpa por descansar.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio del tiempo libre",
+  "articulos": [
+    "autores-de-la-psicologia-del-tiempo-libre",
+    "robert-stebbins-y-el-ocio-serio",
+    "los-hobbies-y-la-salud",
+    "desconectar-del-trabajo",
+    "la-culpa-por-descansar",
+    "el-ocio-pasivo-y-el-activo"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios invitan a mirar cómo usás tu tiempo libre, sin culpa y sin exigencias.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Stebbins describió el ocio serio. Mak encontró que los hobbies se asocian con bienestar. Sonnentag, que desconectar del trabajo recupera. Tonietto, que la culpa arruina el descanso.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-del-tiempo-libre/">los autores de la psicología del tiempo libre</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin juicio.</strong> Descansar también vale.</li>
+        <li><strong>A tu ritmo.</strong> Podés volver cuando quieras.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#semana">Tu semana de ocio</a>
+      <a href="#hobby">Un hobby para retomar</a>
+      <a href="#desconexion">Tu ritual de desconexión</a>
+      <a href="#culpa">La culpa por descansar</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="semana" aria-labelledby="t-semana">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-semana">Tu semana de ocio</h2>
+      <p class="lab-estacion__bajada">Pasivo y activo: los dos tienen lugar.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Mi tiempo libre se va sobre todo en">
+          <label class="opcion"><input type="radio" name="ti-tip" value="pantallas" checked><span>Pantallas</span></label>
+          <label class="opcion"><input type="radio" name="ti-tip" value="gente"><span>Gente</span></label>
+          <label class="opcion"><input type="radio" name="ti-tip" value="hobby"><span>Un hobby</span></label>
+          <label class="opcion"><input type="radio" name="ti-tip" value="nada"><span>Casi nada</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="pantallas"><p>Series y redes.</p></div>
+        <div class="lab-panel" data-lab-panel="gente"><p>Encuentros.</p></div>
+        <div class="lab-panel" data-lab-panel="hobby"><p>Algo que cultivo.</p></div>
+        <div class="lab-panel" data-lab-panel="nada"><p>No tengo tiempo libre.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="semana" data-lab-form-titulo="Tu semana de ocio" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="se-que">Cómo me siento después de mi ocio más frecuente</label><textarea class="lab-texto" id="se-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/el-ocio-pasivo-y-el-activo/">el ocio pasivo y el activo</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="hobby" aria-labelledby="t-hobby">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-hobby">Un hobby para retomar</h2>
+      <p class="lab-estacion__bajada">Mak: los hobbies se asocian con bienestar.</p>
+      <form class="lab-tarjeta" data-lab-form="hobby" data-lab-form-titulo="Un hobby para retomar" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ho-que">Un hobby que dejé o que me gustaría empezar, y un primer paso</label><textarea class="lab-texto" id="ho-que" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/los-hobbies-y-la-salud/">los hobbies y la salud</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="desconexion" aria-labelledby="t-desconexion">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-desconexion">Tu ritual de desconexión</h2>
+      <p class="lab-estacion__bajada">Sonnentag: dejar de pensar en el trabajo ayuda a recuperarse.</p>
+      <form class="lab-tarjeta" data-lab-form="desconexion" data-lab-form-titulo="Tu ritual de desconexión" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="de-que">Un gesto que podría marcar el fin de mi jornada</label><textarea class="lab-texto" id="de-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/desconectar-del-trabajo/">desconectar del trabajo</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="culpa" aria-labelledby="t-culpa">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-culpa">La culpa por descansar</h2>
+      <p class="lab-estacion__bajada">Tonietto: ver el ocio como pérdida de tiempo reduce el disfrute.</p>
+      <form class="lab-tarjeta" data-lab-form="culpa" data-lab-form-titulo="La culpa por descansar" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="cu-que">Qué me dice la voz de la culpa cuando descanso, y qué le respondería</label><textarea class="lab-texto" id="cu-que" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/la-culpa-por-descansar/">la culpa por descansar</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="ocio-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si ya nada te da placer y te cuesta disfrutar de cualquier actividad desde hace semanas, consultá con un profesional.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre ocio: . También está el <a href="/laboratorio-de-la-espera/">laboratorio de la espera</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Stebbins, R. A. (2007). <em>Serious Leisure</em>.</li>
+        <li>Mak, H. W. et al. (2023). Hobby engagement and mental wellbeing.</li>
+        <li>Tonietto, G. N. et al. (2021). Viewing leisure as wasteful undermines enjoyment.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}
