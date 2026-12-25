@@ -74,6 +74,8 @@ Sin prometer resultados, algunas pruebas pequeñas y reversibles:
 
 Si juntar o descartar objetos se vuelve incontrolable, o si la restricción se mezcla con culpa intensa, ansiedad o ideas sobre el propio valor, consultá con un profesional. Ante riesgo para vos o para otros, llamá al 911 o al Centro de Asistencia al Suicida: 135 (CABA y GBA) o 0800-345-1435 (todo el país).
 
+Sobre nuestra relación con las cosas, leé [los autores de la psicología de los objetos](/recursos/autores-de-la-psicologia-de-los-objetos/).
+
 ## Para seguir
 
 Esta corriente forma parte de las ideas contemporáneas sobre cómo vivir. Para ubicarla, mirá el [glosario de la psicología occidental](/glosario-de-la-psicologia-occidental/) y [dónde nació la psicología](/recursos/donde-nacio-la-psicologia/). Para otra mirada sobre el sentido, la [psicología positiva](/recursos/mapa-de-la-psicologia-positiva/).

@@ -34,6 +34,8 @@ Una persona que trabaja horas extra para comprar cosas que casi no usa puede pre
 
 Los estudios son en su mayoría correlacionales: no siempre se sabe si el materialismo causa malestar o si el malestar lleva al materialismo. Buscar estabilidad económica no es materialismo: lo que daña es ponerlo en el centro.
 
+Sobre nuestra relación con las cosas, leé [los autores de la psicología de los objetos](/recursos/autores-de-la-psicologia-de-los-objetos/).
+
 ## Preguntas frecuentes
 
 ### ¿Querer dinero es malo?

@@ -1467,6 +1467,13 @@
   {"t": "Releer es la mejor forma de estudiar.", "r": "a", "e": "Intentar recordar sin mirar funciona mejor."},
   {"t": "Leerles a los bebés tiene sentido aunque no entiendan las palabras.", "r": "b", "e": "Aporta vínculo, voz y lenguaje."}
   ]);
+  LAB.quiz("objetos-mitos", [
+  {"t": "Guardar muchas cosas siempre es un trastorno.", "r": "a", "e": "Solo cuando genera malestar intenso y espacios inutilizables."},
+  {"t": "Valoramos más un objeto cuando ya es nuestro.", "r": "b", "e": "Es el efecto dotación."},
+  {"t": "Coleccionar suele ser una actividad saludable.", "r": "b", "e": "Da placer, conocimiento y vínculos."},
+  {"t": "Hay que ordenar las cosas de un ser querido que murió lo antes posible.", "r": "a", "e": "No hay un tiempo correcto."},
+  {"t": "El trastorno por acumulación se trata con limpiezas forzadas.", "r": "a", "e": "Suelen fracasar; se trata con terapia específica."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},
