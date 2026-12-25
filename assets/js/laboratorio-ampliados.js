@@ -1530,6 +1530,13 @@
   {"t": "La paciencia es un rasgo fijo que no se puede cambiar.", "r": "a", "e": "Schnitker mostró que se puede entrenar."},
   {"t": "Buscar síntomas en internet suele calmar la ansiedad durante la espera.", "r": "a", "e": "Suele aumentarla."}
   ]);
+  LAB.quiz("voz-mitos", [
+  {"t": "El cerebro tiene áreas que responden especialmente a la voz humana.", "r": "b", "e": "Las describió Pascal Belin."},
+  {"t": "Un mensaje de texto calma tanto como escuchar la voz de un ser querido.", "r": "a", "e": "En el estudio de Seltzer, los mensajes no bajaron el cortisol."},
+  {"t": "Llamar a un amigo suele ser mucho más incómodo de lo que esperamos.", "r": "a", "e": "Kumar y Epley encontraron que no es más incómodo."},
+  {"t": "Hablarle a un bebé con tono agudo y cantado lo ayuda a aprender.", "r": "b", "e": "Es el habla dirigida al bebé."},
+  {"t": "Escuchar voces siempre indica un trastorno grave.", "r": "a", "e": "Muchas personas las escuchan sin un trastorno."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

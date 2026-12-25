@@ -71,6 +71,8 @@ Si tenés ronquera o la voz alterada por más de unas semanas, la primera consul
 
 Si pensás en hacerte daño, pedí ayuda ahora: llamá al 911, al Centro de Asistencia al Suicida (135 en CABA y GBA, o 0800-345-1435 en todo el país) o a la Línea de Salud Mental 0800-999-0091. Más teléfonos en [ayuda urgente](/ayuda-urgente/).
 
+Para profundizar, leé [los autores de la psicología de la voz](/recursos/autores-de-la-psicologia-de-la-voz/).
+
 ## Para seguir
 
 Ubicá este campo en el [mapa de la psicología](/recursos/mapa-de-la-psicologia/) y buscá los términos en el [glosario clínico](/glosario-clinico/). Para temas vecinos: [psicología de la música](/recursos/psicologia-de-la-musica/), [psicolingüística](/recursos/psicolinguistica/) y [ansiedad social](/recursos/ansiedad-social/).

@@ -1,0 +1,155 @@
+<!--{
+  "ruta": "/laboratorio-de-la-voz/",
+  "titulo": "Laboratorio de la voz: las voces que te acompañan",
+  "descripcion": "Ejercicios sobre la voz: una voz que te calma, la llamada que venís postergando, escuchar al que piensa distinto y tu propia voz.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Voz",
+      "/laboratorio-de-la-voz/"
+    ]
+  ],
+  "antetitulo": "Psicología de la voz",
+  "h1": "Laboratorio de la <em>voz</em>",
+  "bajada": "Una voz querida calma; una llamada acerca. Estos ejercicios toman a Seltzer, Kumar, Epley y Schroeder.",
+  "respuesta": "El laboratorio de la voz propone ejercicios inspirados en Leslie Seltzer, Amit Kumar, Nicholas Epley y Juliana Schroeder: recordar una voz que te calma, hacer la llamada que venís postergando, escuchar al que piensa distinto y observar tu propia voz.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de la voz",
+  "articulos": [
+    "autores-de-la-psicologia-de-la-voz",
+    "la-voz-de-mama-y-el-estres",
+    "llamar-en-vez-de-escribir",
+    "la-voz-humaniza",
+    "pascal-belin-y-el-cerebro-de-la-voz",
+    "escuchar-voces-el-movimiento-de-romme"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios invitan a prestar atención a las voces de tu vida: las que te calman, las que extrañás y la tuya.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Seltzer mostró que una voz querida calma el estrés. Kumar y Epley, que llamar acerca más que escribir. Schroeder, que escuchar al otro lo humaniza.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-de-la-voz/">los autores de la psicología de la voz</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin juicio.</strong> Cada voz es única.</li>
+        <li><strong>A tu ritmo.</strong> Podés volver cuando quieras.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#calma">Una voz que te calma</a>
+      <a href="#llamada">La llamada pendiente</a>
+      <a href="#distinto">Escuchar al que piensa distinto</a>
+      <a href="#propia">Tu propia voz</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="calma" aria-labelledby="t-calma">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-calma">Una voz que te calma</h2>
+      <p class="lab-estacion__bajada">Seltzer: escuchar una voz querida baja el estrés.</p>
+      <form class="lab-tarjeta" data-lab-form="calma" data-lab-form-titulo="Una voz que te calma" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ca-quien">De quién es la voz que me calma, y qué me dice</label><textarea class="lab-texto" id="ca-quien" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/la-voz-de-mama-y-el-estres/">la voz de mamá y el estrés</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="llamada" aria-labelledby="t-llamada">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-llamada">La llamada pendiente</h2>
+      <p class="lab-estacion__bajada">Kumar y Epley: llamar es menos incómodo de lo que creemos.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Con la gente que quiero, me comunico sobre todo">
+          <label class="opcion"><input type="radio" name="vo-com" value="escribo" checked><span>Escribiendo</span></label>
+          <label class="opcion"><input type="radio" name="vo-com" value="llamo"><span>Llamando</span></label>
+          <label class="opcion"><input type="radio" name="vo-com" value="veo"><span>En persona</span></label>
+          <label class="opcion"><input type="radio" name="vo-com" value="poco"><span>Poco</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="escribo"><p>Mensajes y audios.</p></div>
+        <div class="lab-panel" data-lab-panel="llamo"><p>Prefiero la voz.</p></div>
+        <div class="lab-panel" data-lab-panel="veo"><p>Nos vemos.</p></div>
+        <div class="lab-panel" data-lab-panel="poco"><p>Me cuesta comunicarme.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="llamada" data-lab-form-titulo="La llamada pendiente" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="ll-quien">A quién podría llamar esta semana en vez de escribirle</label><textarea class="lab-texto" id="ll-quien" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/llamar-en-vez-de-escribir/">llamar en vez de escribir</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="distinto" aria-labelledby="t-distinto">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-distinto">Escuchar al que piensa distinto</h2>
+      <p class="lab-estacion__bajada">Schroeder: escuchar humaniza más que leer.</p>
+      <form class="lab-tarjeta" data-lab-form="distinto" data-lab-form-titulo="Escuchar al que piensa distinto" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="di-que">Un tema en el que podría escuchar, no leer, a alguien que piensa distinto</label><textarea class="lab-texto" id="di-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/la-voz-humaniza/">la voz humaniza</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="propia" aria-labelledby="t-propia">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-propia">Tu propia voz</h2>
+      <p class="lab-estacion__bajada">La voz expresa identidad y emoción.</p>
+      <form class="lab-tarjeta" data-lab-form="propia" data-lab-form-titulo="Tu propia voz" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="pr-que">Cómo es mi voz, qué me gusta y qué no, y qué dice de mí</label><textarea class="lab-texto" id="pr-que" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/pascal-belin-y-el-cerebro-de-la-voz/">el cerebro de la voz</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="voz-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si escuchás voces que te generan miedo o malestar, consultá con un profesional. Ante una emergencia, llamá al 135 o al 0800-345-1435, o al 911. Mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre voz: . También está el <a href="/laboratorio-de-los-sentidos/">laboratorio de los sentidos</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Belin, P. et al. (2000). Voice-selective areas in human auditory cortex.</li>
+        <li>Seltzer, L. J. et al. (2010). Social vocalizations can release oxytocin in humans.</li>
+        <li>Kumar, A. y Epley, N. (2021). It is surprisingly nice to hear you.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}
