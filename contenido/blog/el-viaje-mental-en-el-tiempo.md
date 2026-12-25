@@ -40,6 +40,8 @@ Schacter y Addis propusieron la hipótesis de la simulación episódica construc
 
 Antes de una entrevista de trabajo, imaginarte entrando, saludando y respondiendo es usar el viaje mental en el tiempo para prepararte.
 
+Sobre uno de sus investigadores, leé [Michael Corballis](/recursos/michael-corballis-y-la-evolucion-de-la-lateralidad/).
+
 ## Preguntas frecuentes
 
 ### ¿Por qué la memoria es imperfecta?

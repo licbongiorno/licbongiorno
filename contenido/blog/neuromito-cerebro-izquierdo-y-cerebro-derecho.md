@@ -49,6 +49,8 @@ Porque etiquetar a una persona («vos sos de cerebro derecho») puede limitar lo
 
 Para ver cómo se organizan las funciones sin etiquetas, recorré el [atlas del cerebro y la mente](/atlas/cerebro-y-mente/), con fichas como la del [lóbulo parietal posterior](/atlas/cerebro-y-mente/parietal-posterior/). Podés probarte con el juego [Mito o verdad del cerebro](/juego-mito-o-verdad-del-cerebro/). Otras notas de la serie: [el 10 % del cerebro](/recursos/neuromito-usamos-el-10-por-ciento-del-cerebro/), [el cerebro reptiliano](/recursos/neuromito-el-cerebro-reptiliano/), [la dopamina como placer](/recursos/neuromito-la-dopamina-es-el-placer/), [los estilos de aprendizaje](/recursos/neuromito-estilos-de-aprendizaje/) y [la madurez a los 25](/recursos/neuromito-el-cerebro-madura-a-los-25/). Sobre cómo se piensa la [inteligencia](/recursos/que-es-la-inteligencia/), también hay una nota.
 
+Sobre la lateralidad real, leé [los autores de la psicología de la lateralidad](/recursos/autores-de-la-psicologia-de-la-lateralidad/).
+
 ## Preguntas frecuentes
 
 ### ¿Hay personas de cerebro izquierdo y de cerebro derecho?

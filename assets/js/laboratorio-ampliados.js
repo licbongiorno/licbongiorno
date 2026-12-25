@@ -1579,6 +1579,13 @@
   {"t": "Hablar la lengua familiar en casa retrasa a los chicos en la escuela.", "r": "a", "e": "Pueden aprender ambas."},
   {"t": "Los bilingües pueden expresar rasgos distintos según la lengua.", "r": "b", "e": "Es el cambio de marco cultural."}
   ]);
+  LAB.quiz("lateralidad-mitos", [
+  {"t": "Alrededor del 10 % de las personas es zurda.", "r": "b", "e": "Según el metaanálisis de Papadatou-Pastou."},
+  {"t": "Los zurdos son más creativos e inteligentes.", "r": "a", "e": "No hay evidencia sólida."},
+  {"t": "Existe un único gen que determina ser zurdo.", "r": "a", "e": "Influyen muchos genes, el ambiente y el azar."},
+  {"t": "Hay más zurdos en deportes de enfrentamiento directo.", "r": "b", "e": "Por la ventaja de ser pocos."},
+  {"t": "La mayoría de las madres sostiene al bebé del lado izquierdo.", "r": "b", "e": "Lo observó Lee Salk."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

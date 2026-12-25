@@ -1,0 +1,155 @@
+<!--{
+  "ruta": "/laboratorio-de-la-lateralidad/",
+  "titulo": "Laboratorio de la lateralidad: tu lado dominante",
+  "descripcion": "Pequeñas pruebas sobre la lateralidad: tu mano, tu pie y tu ojo dominantes, la historia zurda de tu familia y cómo sostenés a un bebé.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Lateralidad",
+      "/laboratorio-de-la-lateralidad/"
+    ]
+  ],
+  "antetitulo": "Psicología de la lateralidad",
+  "h1": "Laboratorio de la <em>lateralidad</em>",
+  "bajada": "Uno de cada diez somos zurdos. Estos ejercicios toman a Papadatou-Pastou, McManus, Faurie y Salk.",
+  "respuesta": "El laboratorio de la lateralidad propone pequeñas pruebas inspiradas en Marietta Papadatou-Pastou, Chris McManus, Charlotte Faurie y Lee Salk: descubrir tu mano, pie y ojo dominantes, rastrear la historia zurda de tu familia y observar cómo sostenés a un bebé.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de la lateralidad",
+  "articulos": [
+    "autores-de-la-psicologia-de-la-lateralidad",
+    "cuantos-zurdos-hay",
+    "por-que-existen-los-zurdos",
+    "obligar-a-escribir-con-la-derecha",
+    "el-lado-de-la-cuna",
+    "los-zurdos-en-el-deporte"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Algunos ejercicios son pequeñas pruebas que podés hacer con tu cuerpo ahora mismo.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Papadatou-Pastou estimó cuántos zurdos hay. McManus estudió sus causas. Faurie y Raymond, la ventaja zurda en el combate. Salk, el lado de la cuna.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-de-la-lateralidad/">los autores de la psicología de la lateralidad</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin juicio.</strong> Ningún lado es mejor.</li>
+        <li><strong>A tu ritmo.</strong> Podés volver cuando quieras.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#dominante">Tu lado dominante</a>
+      <a href="#familia">La historia zurda de tu familia</a>
+      <a href="#corregido">Zurdos corregidos</a>
+      <a href="#cuna">El lado de la cuna</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="dominante" aria-labelledby="t-dominante">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-dominante">Tu lado dominante</h2>
+      <p class="lab-estacion__bajada">La lateralidad no es solo de la mano: también del pie y del ojo.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Escribo con">
+          <label class="opcion"><input type="radio" name="la-mano" value="derecha" checked><span>La derecha</span></label>
+          <label class="opcion"><input type="radio" name="la-mano" value="izquierda"><span>La izquierda</span></label>
+          <label class="opcion"><input type="radio" name="la-mano" value="ambas"><span>Ambas</span></label>
+          <label class="opcion"><input type="radio" name="la-mano" value="cambiado"><span>La derecha, pero soy zurdo</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="derecha"><p>Soy diestro.</p></div>
+        <div class="lab-panel" data-lab-panel="izquierda"><p>Soy zurdo.</p></div>
+        <div class="lab-panel" data-lab-panel="ambas"><p>Me arreglo con las dos.</p></div>
+        <div class="lab-panel" data-lab-panel="cambiado"><p>Me hicieron cambiar.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="dominante" data-lab-form-titulo="Tu lado dominante" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="do-pie">Con qué pie pateo y con qué ojo miro por un agujero</label><textarea class="lab-texto" id="do-pie" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/cuantos-zurdos-hay/">cuántos zurdos hay</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="familia" aria-labelledby="t-familia">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-familia">La historia zurda de tu familia</h2>
+      <p class="lab-estacion__bajada">McManus: los genes influyen, pero no determinan.</p>
+      <form class="lab-tarjeta" data-lab-form="familia" data-lab-form-titulo="La historia zurda de tu familia" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="fa-que">Quiénes son zurdos en mi familia, y si alguno fue obligado a cambiar</label><textarea class="lab-texto" id="fa-que" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/por-que-existen-los-zurdos/">por qué existen los zurdos</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="corregido" aria-labelledby="t-corregido">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-corregido">Zurdos corregidos</h2>
+      <p class="lab-estacion__bajada">Muchos chicos fueron obligados a usar la derecha.</p>
+      <form class="lab-tarjeta" data-lab-form="corregido" data-lab-form-titulo="Zurdos corregidos" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="co-que">Qué sé o recuerdo de esa práctica en la escuela</label><textarea class="lab-texto" id="co-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/obligar-a-escribir-con-la-derecha/">obligar a escribir con la derecha</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="cuna" aria-labelledby="t-cuna">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-cuna">El lado de la cuna</h2>
+      <p class="lab-estacion__bajada">Salk: la mayoría sostiene al bebé a la izquierda.</p>
+      <form class="lab-tarjeta" data-lab-form="cuna" data-lab-form-titulo="El lado de la cuna" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="cu-que">Al imaginar o recordar sostener a un bebé, de qué lado lo pongo</label><textarea class="lab-texto" id="cu-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/el-lado-de-la-cuna/">el lado de la cuna</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="lateralidad-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si fuiste obligado a cambiar de mano y eso te dejó malestar, hablarlo puede ayudar.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre lateralidad: . También está el <a href="/laboratorio-de-los-gestos/">laboratorio de los gestos</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Papadatou-Pastou, M. et al. (2020). Human handedness: a meta-analysis.</li>
+        <li>McManus, C. (2002). <em>Right Hand, Left Hand</em>.</li>
+        <li>Faurie, C. y Raymond, M. (2005). Handedness, homicide and negative frequency-dependent selection.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}
