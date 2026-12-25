@@ -1,0 +1,155 @@
+<!--{
+  "ruta": "/laboratorio-de-los-nombres/",
+  "titulo": "Laboratorio de los nombres: cómo te llamás",
+  "descripcion": "Ejercicios sobre tu nombre: su historia, tus letras preferidas, tus apodos y lo que pensás cuando alguien te nombra.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Nombres",
+      "/laboratorio-de-los-nombres/"
+    ]
+  ],
+  "antetitulo": "Psicología de los nombres",
+  "h1": "Laboratorio de los <em>nombres</em>",
+  "bajada": "Tu nombre te acompaña toda la vida. Estos ejercicios toman a Nuttin, Zwebner, Moray y los estudios sobre apodos.",
+  "respuesta": "El laboratorio de los nombres propone ejercicios inspirados en Jozef Nuttin, Yonat Zwebner, Neville Moray y los estudios sobre apodos: recordar la historia de tu nombre, observar tus letras preferidas, pensar tus apodos y lo que sentís cuando alguien te nombra.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de los nombres",
+  "articulos": [
+    "autores-de-la-psicologia-de-los-nombres",
+    "el-efecto-de-la-letra-del-nombre",
+    "la-cara-y-el-nombre",
+    "oir-el-propio-nombre",
+    "los-apodos-y-los-sobrenombres",
+    "los-nombres-y-la-discriminacion"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios invitan a pensar tu nombre, tus apodos y lo que despiertan en vos y en los demás.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Nuttin descubrió que preferimos nuestras letras. Zwebner, que la cara podría parecerse al nombre. Moray, que oímos nuestro nombre en el ruido. Y los apodos pueden unir o lastimar.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-de-los-nombres/">los autores de la psicología de los nombres</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin juicio.</strong> Todos los nombres valen.</li>
+        <li><strong>A tu ritmo.</strong> Podés volver cuando quieras.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#historia">La historia de tu nombre</a>
+      <a href="#letras">Tus letras</a>
+      <a href="#apodos">Tus apodos</a>
+      <a href="#cara">¿Tenés cara de tu nombre?</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="historia" aria-labelledby="t-historia">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-historia">La historia de tu nombre</h2>
+      <p class="lab-estacion__bajada">Todo nombre tiene una historia familiar.</p>
+      <form class="lab-tarjeta" data-lab-form="historia" data-lab-form-titulo="La historia de tu nombre" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="hi-que">Quién eligió mi nombre, por qué, y qué siento con él</label><textarea class="lab-texto" id="hi-que" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/conocer-la-historia-familiar/">la historia familiar</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="letras" aria-labelledby="t-letras">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-letras">Tus letras</h2>
+      <p class="lab-estacion__bajada">Nuttin: preferimos las letras de nuestro nombre.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Si elijo mi letra favorita, es">
+          <label class="opcion"><input type="radio" name="no-let" value="inicial" checked><span>Mi inicial</span></label>
+          <label class="opcion"><input type="radio" name="no-let" value="otra-mia"><span>Otra de mi nombre</span></label>
+          <label class="opcion"><input type="radio" name="no-let" value="ajena"><span>Una ajena</span></label>
+          <label class="opcion"><input type="radio" name="no-let" value="ninguna"><span>Ninguna</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="inicial"><p>La primera de mi nombre.</p></div>
+        <div class="lab-panel" data-lab-panel="otra-mia"><p>Está en mi nombre.</p></div>
+        <div class="lab-panel" data-lab-panel="ajena"><p>No está en mi nombre.</p></div>
+        <div class="lab-panel" data-lab-panel="ninguna"><p>No tengo preferencia.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="letras" data-lab-form-titulo="Tus letras" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="le-obs">Qué observo al probarlo</label><textarea class="lab-texto" id="le-obs" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/el-efecto-de-la-letra-del-nombre/">el efecto de la letra del nombre</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="apodos" aria-labelledby="t-apodos">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-apodos">Tus apodos</h2>
+      <p class="lab-estacion__bajada">Los apodos pueden ser cariño o burla.</p>
+      <form class="lab-tarjeta" data-lab-form="apodos" data-lab-form-titulo="Tus apodos" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ap-que">Mis apodos a lo largo de la vida, y cómo los viví</label><textarea class="lab-texto" id="ap-que" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/los-apodos-y-los-sobrenombres/">los apodos</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="cara" aria-labelledby="t-cara">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-cara">¿Tenés cara de tu nombre?</h2>
+      <p class="lab-estacion__bajada">Zwebner: los nombres tienen estereotipos asociados.</p>
+      <form class="lab-tarjeta" data-lab-form="cara" data-lab-form-titulo="¿Tenés cara de tu nombre?" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ca-que">Qué estereotipos creo que tiene mi nombre, y si me representan</label><textarea class="lab-texto" id="ca-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/la-cara-y-el-nombre/">la cara y el nombre</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="nombres-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si un apodo o una burla sobre tu nombre te hizo daño, hablarlo puede ayudar. Nadie tiene derecho a ridiculizarte.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre nombres: . También está el <a href="/laboratorio-de-los-sentidos/">laboratorio de los sentidos</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Nuttin, J. M. (1985). The name letter effect.</li>
+        <li>Simonsohn, U. (2011). Spurious? Name similarity effects.</li>
+        <li>Bertrand, M. y Mullainathan, S. (2004). Are Emily and Greg more employable?</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

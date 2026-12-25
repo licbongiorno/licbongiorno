@@ -1509,6 +1509,13 @@
   {"t": "En una disculpa, reconocer la responsabilidad es clave.", "r": "b", "e": "Fue el componente más valorado."},
   {"t": "Si perdonás a alguien, tenés que volver a la relación.", "r": "a", "e": "Perdonar no es reconciliarse."}
   ]);
+  LAB.quiz("nombres-mitos", [
+  {"t": "Las personas tienden a preferir las letras de su propio nombre.", "r": "b", "e": "Es el efecto de la letra del nombre."},
+  {"t": "Está demostrado que el nombre determina la profesión.", "r": "a", "e": "Simonsohn mostró que esos efectos eran dudosos."},
+  {"t": "Currículums iguales con distinto nombre pueden recibir distinta respuesta.", "r": "b", "e": "Lo mostraron Bertrand y Mullainathan."},
+  {"t": "Podemos detectar nuestro nombre en un mensaje que no estamos atendiendo.", "r": "b", "e": "Lo encontró Moray en 1959."},
+  {"t": "Un apodo es inofensivo si quien lo dice no tiene mala intención.", "r": "a", "e": "Importa cómo lo vive quien lo recibe."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

@@ -29,6 +29,8 @@ En el sitio ya hay artículos sobre [Evelyn Hooker](/recursos/evelyn-hooker/), [
 
 Para practicar, probá el [laboratorio de la discriminación cotidiana](/laboratorio-de-la-discriminacion-cotidiana/).
 
+Sobre la discriminación por el nombre, leé [los nombres y la discriminación](/recursos/los-nombres-y-la-discriminacion/).
+
 ## Preguntas frecuentes
 
 ### ¿La discriminación afecta la salud?
