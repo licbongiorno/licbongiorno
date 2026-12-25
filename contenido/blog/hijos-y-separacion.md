@@ -63,6 +63,8 @@ Si hay violencia, la seguridad va primero, antes que cualquier consejo sobre coo
 
 Conviene también consultar si un chico muestra cambios que se sostienen en el tiempo: tristeza persistente, retraimiento, caída marcada en el colegio o conductas que preocupan. Y cuidarte vos: acompañar bien a los hijos requiere que los adultos tengan sus propios apoyos.
 
+Para más autores, leé [los autores de la psicología del divorcio](/recursos/autores-de-la-psicologia-del-divorcio/).
+
 ## Para seguir
 
 - [Laboratorio separarse sin perderse](/laboratorio-separarse-sin-perderse/)

@@ -41,6 +41,8 @@ La psicóloga Patricia Papernow describió un proceso que puede llevar de cuatro
 - Mantener tiempos a solas entre cada progenitor y sus hijos.
 - Paciencia: los vínculos no se imponen.
 
+Para más autores, leé [los autores de la psicología del divorcio](/recursos/autores-de-la-psicologia-del-divorcio/).
+
 ## Preguntas frecuentes
 
 ### ¿Cómo debería llamar el chico al nuevo adulto?

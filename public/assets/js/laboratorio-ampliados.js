@@ -1453,6 +1453,13 @@
   {"t": "Los chicos aprenden a entender a otros en la relación con sus hermanos.", "r": "b", "e": "Lo mostró Judy Dunn."},
   {"t": "En la vejez, muchos hermanos se acercan y se apoyan.", "r": "b", "e": "Lo encontró Victor Cicirelli."}
   ]);
+  LAB.quiz("divorcio-mitos", [
+  {"t": "El divorcio siempre deja a los chicos con problemas graves.", "r": "a", "e": "Hetherington encontró que la mayoría se adapta bien."},
+  {"t": "El conflicto intenso entre los padres daña más que la separación en sí.", "r": "b", "e": "Lo mostraron Emery y Amato."},
+  {"t": "Para un buen divorcio hay que ser amigos de la ex pareja.", "r": "a", "e": "Alcanza con colaborar en la crianza."},
+  {"t": "Las separaciones después de los 50 aumentaron en las últimas décadas.", "r": "b", "e": "Es el divorcio gris."},
+  {"t": "El derecho argentino reconoce la figura del progenitor afín.", "r": "b", "e": "Desde el Código Civil y Comercial de 2015."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},
