@@ -35,6 +35,8 @@ Un hombre que empieza una carrera universitaria a los 60. Neugarten diría que d
 - **Los relojes cambiaron mucho** desde sus estudios.
 - Más en [Paul Baltes](/recursos/paul-baltes/).
 
+Sobre sus estudios con abuelos, leé [los estilos de ser abuelo](/recursos/los-estilos-de-ser-abuelo/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es el reloj social?

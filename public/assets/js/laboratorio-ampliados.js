@@ -1474,6 +1474,13 @@
   {"t": "Hay que ordenar las cosas de un ser querido que murió lo antes posible.", "r": "a", "e": "No hay un tiempo correcto."},
   {"t": "El trastorno por acumulación se trata con limpiezas forzadas.", "r": "a", "e": "Suelen fracasar; se trata con terapia específica."}
   ]);
+  LAB.quiz("abuelos-mitos", [
+  {"t": "Cuidar nietos todos los días siempre mejora la salud de los abuelos.", "r": "a", "e": "En exceso se asoció con peor rendimiento cognitivo."},
+  {"t": "Las abuelas pudieron haber ayudado a la supervivencia de los nietos en la evolución.", "r": "b", "e": "Es la hipótesis de la abuela."},
+  {"t": "Hay una sola manera correcta de ser abuelo.", "r": "a", "e": "Neugarten describió varios estilos."},
+  {"t": "Conocer la historia familiar se asocia con más resiliencia en los chicos.", "r": "b", "e": "Según Duke y Fivush."},
+  {"t": "Los abuelos involucrados pueden proteger a los nietos en familias con dificultades.", "r": "b", "e": "Lo encontraron los estudios de Oxford."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

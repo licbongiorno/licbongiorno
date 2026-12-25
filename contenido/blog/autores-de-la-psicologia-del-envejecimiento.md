@@ -50,6 +50,8 @@ El sitio ya tiene artículos sobre [la psicogerontología](/recursos/psicogeront
 - **No hay una sola vejez.** Depende de la salud, el dinero y los vínculos.
 - **Envejecer bien no es un deber.** La enfermedad no es un fracaso.
 
+Sobre los abuelos y los nietos, leé [los autores de la psicología de los abuelos](/recursos/autores-de-la-psicologia-de-los-abuelos/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es el edadismo?

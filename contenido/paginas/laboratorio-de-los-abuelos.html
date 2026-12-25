@@ -1,0 +1,155 @@
+<!--{
+  "ruta": "/laboratorio-de-los-abuelos/",
+  "titulo": "Laboratorio de los abuelos y los nietos",
+  "descripcion": "Ejercicios sobre abuelos y nietos: tu estilo o el de tus abuelos, las historias familiares, el refugio que ofrecen y la dosis justa de cuidado.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Abuelos",
+      "/laboratorio-de-los-abuelos/"
+    ]
+  ],
+  "antetitulo": "Psicología de los abuelos",
+  "h1": "Laboratorio de los <em>abuelos</em>",
+  "bajada": "Los abuelos cuidan, cuentan y transmiten. Estos ejercicios toman a Neugarten, Fivush, Buchanan y Hilbrand.",
+  "respuesta": "El laboratorio de los abuelos propone ejercicios inspirados en Bernice Neugarten, Robyn Fivush, Ann Buchanan y Sonja Hilbrand: reconocer estilos de ser abuelo, recuperar historias familiares, valorar el refugio que ofrecen los abuelos y pensar la dosis justa de cuidado.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de los abuelos",
+  "articulos": [
+    "autores-de-la-psicologia-de-los-abuelos",
+    "los-estilos-de-ser-abuelo",
+    "conocer-la-historia-familiar",
+    "los-abuelos-y-el-bienestar-de-los-nietos",
+    "cuidar-nietos-y-la-salud-de-los-abuelos",
+    "la-hipotesis-de-la-abuela"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios sirven para abuelos, para nietos y para padres que piensan el lugar de los abuelos.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Neugarten describió estilos de ser abuelo. Fivush, el valor de la historia familiar. Buchanan, el refugio de los abuelos para los nietos. Hilbrand, que cuidar con moderación hace bien.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-de-los-abuelos/">los autores de la psicología de los abuelos</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin juicio.</strong> Cada familia es distinta.</li>
+        <li><strong>A tu ritmo.</strong> Podés volver cuando quieras.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#estilo">El estilo</a>
+      <a href="#historias">Las historias familiares</a>
+      <a href="#refugio">El refugio</a>
+      <a href="#dosis">La dosis justa</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="estilo" aria-labelledby="t-estilo">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-estilo">El estilo</h2>
+      <p class="lab-estacion__bajada">Neugarten describió cinco estilos de ser abuelo.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="El estilo que más reconozco (en mí o en mis abuelos) es">
+          <label class="opcion"><input type="radio" name="ab-est" value="formal" checked><span>Formal</span></label>
+          <label class="opcion"><input type="radio" name="ab-est" value="diversion"><span>Diversión</span></label>
+          <label class="opcion"><input type="radio" name="ab-est" value="sustituto"><span>Padre sustituto</span></label>
+          <label class="opcion"><input type="radio" name="ab-est" value="sabiduria"><span>Sabiduría</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="formal"><p>Respeta el rol de los padres.</p></div>
+        <div class="lab-panel" data-lab-panel="diversion"><p>Compañero de juego.</p></div>
+        <div class="lab-panel" data-lab-panel="sustituto"><p>Cuida todos los días.</p></div>
+        <div class="lab-panel" data-lab-panel="sabiduria"><p>Transmite historias y valores.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="estilo" data-lab-form-titulo="El estilo" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="es-rec">Un recuerdo que lo muestra</label><textarea class="lab-texto" id="es-rec" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/los-estilos-de-ser-abuelo/">los estilos de ser abuelo</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="historias" aria-labelledby="t-historias">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-historias">Las historias familiares</h2>
+      <p class="lab-estacion__bajada">Fivush: conocer la historia familiar se asocia con bienestar.</p>
+      <form class="lab-tarjeta" data-lab-form="historias" data-lab-form-titulo="Las historias familiares" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="hi-que">Una historia de mi familia que me contaron mis abuelos, o que quiero contar</label><textarea class="lab-texto" id="hi-que" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/conocer-la-historia-familiar/">la historia familiar</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="refugio" aria-labelledby="t-refugio">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-refugio">El refugio</h2>
+      <p class="lab-estacion__bajada">Los abuelos pueden ser figuras de apego y refugio.</p>
+      <form class="lab-tarjeta" data-lab-form="refugio" data-lab-form-titulo="El refugio" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="re-que">Un momento en que un abuelo o abuela fue un refugio para mí (o yo para mi nieto)</label><textarea class="lab-texto" id="re-que" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/los-abuelos-y-el-bienestar-de-los-nietos/">los abuelos y el bienestar</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="dosis" aria-labelledby="t-dosis">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-dosis">La dosis justa</h2>
+      <p class="lab-estacion__bajada">Cuidar con moderación se asocia con salud; en exceso, con agotamiento.</p>
+      <form class="lab-tarjeta" data-lab-form="dosis" data-lab-form-titulo="La dosis justa" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="do-que">Cómo es hoy el cuidado de los nietos en mi familia, y qué ajustaría</label><textarea class="lab-texto" id="do-que" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/cuidar-nietos-y-la-salud-de-los-abuelos/">cuidar nietos y la salud</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="abuelos-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si cuidar a tus nietos te está agotando, es válido pedir ayuda y poner límites.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre abuelos: . También está el <a href="/laboratorio-de-las-generaciones-y-el-ciclo-vital/">laboratorio de las generaciones</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Neugarten, B. L. y Weinstein, K. K. (1964). The changing American grandparent.</li>
+        <li>Hawkes, K. et al. (1998). Grandmothering, menopause, and the evolution of human life histories.</li>
+        <li>Hilbrand, S. et al. (2017). Caregiving within and beyond the family.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}
