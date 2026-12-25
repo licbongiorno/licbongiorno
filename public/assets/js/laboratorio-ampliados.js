@@ -1271,6 +1271,13 @@
   {"t": "Aprendemos más cuando algo nos sorprende.", "r": "b", "e": "Según Rescorla y Wagner."},
   {"t": "Cualquier estímulo se asocia con cualquier consecuencia con la misma facilidad.", "r": "a", "e": "Hay preparación biológica."}
   ]);
+  LAB.quiz("migracion-mitos", [
+  {"t": "Todas las personas que migran pasan por las mismas etapas de adaptación.", "r": "a", "e": "Los estudios muestran trayectorias muy distintas."},
+  {"t": "Volver al país de origen puede ser difícil.", "r": "b", "e": "Es el choque cultural inverso."},
+  {"t": "Conviene que los hijos de inmigrantes dejen el idioma de sus padres.", "r": "a", "e": "Mantenerlo es un recurso."},
+  {"t": "Lo que pasa después de llegar influye mucho en la salud mental de las personas refugiadas.", "r": "b", "e": "Son los estresores posmigratorios."},
+  {"t": "Muchos inmigrantes recién llegados tienen mejor salud que la población local.", "r": "b", "e": "Es la paradoja del inmigrante."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

@@ -33,6 +33,8 @@ Un hombre se jubila y en pocos meses pierde contacto con casi todos sus compañe
 
 - **Un mapa, no un diagnóstico.** La red social no explica todo, pero suele olvidarse en terapia.
 
+Sobre las familias migrantes, leé [Celia Falicov](/recursos/celia-falicov-y-las-familias-migrantes/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la red social personal según Sluzki?

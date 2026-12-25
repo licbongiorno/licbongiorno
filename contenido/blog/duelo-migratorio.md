@@ -72,6 +72,8 @@ Sobre los modelos del duelo, leé [las corrientes de la psicotanatología](/recu
 
 Sobre el estrés extremo de la migración, leé [el síndrome de Ulises](/recursos/joseba-achotegui-y-el-sindrome-de-ulises/); sobre las estrategias de aculturación, [John Berry](/recursos/john-berry-y-la-aculturacion/).
 
+Para más autores, leé [los autores de la psicología de la migración](/recursos/autores-de-la-psicologia-de-la-migracion/).
+
 ## Preguntas frecuentes
 
 ### ¿Es normal sentirse triste después de emigrar aunque haya sido mi decisión?

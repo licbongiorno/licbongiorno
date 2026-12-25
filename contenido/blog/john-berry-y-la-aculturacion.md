@@ -36,6 +36,8 @@ Un adolescente migrante habla con su abuela en su lengua y con sus amigos en la 
 - **No siempre se elige.** La discriminación de la sociedad receptora puede empujar a la separación o la marginación.
 - Más en [el duelo migratorio](/recursos/duelo-migratorio/).
 
+Para más autores, leé [los autores de la psicología de la migración](/recursos/autores-de-la-psicologia-de-la-migracion/).
+
 ## Preguntas frecuentes
 
 ### ¿Cuáles son las estrategias de aculturación?

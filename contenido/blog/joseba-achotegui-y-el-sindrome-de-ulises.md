@@ -34,6 +34,8 @@ Una mujer migrante dice que «se le olvida todo» y le duele el cuerpo. Achotegu
 - **Riesgo de etiquetar.** El propio autor advierte contra convertir el sufrimiento social en diagnóstico.
 - Más en [el duelo migratorio](/recursos/duelo-migratorio/).
 
+Para más autores, leé [los autores de la psicología de la migración](/recursos/autores-de-la-psicologia-de-la-migracion/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es el síndrome de Ulises?

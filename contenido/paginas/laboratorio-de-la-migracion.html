@@ -1,0 +1,156 @@
+<!--{
+  "ruta": "/laboratorio-de-la-migracion/",
+  "titulo": "Laboratorio de la migración: partir, llegar y volver",
+  "descripcion": "Ejercicios sobre la migración: tu curva de adaptación, lo que extrañás, tus dos culturas y los vínculos a distancia.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Migración",
+      "/laboratorio-de-la-migracion/"
+    ]
+  ],
+  "antetitulo": "Psicología de la migración",
+  "h1": "Laboratorio de la <em>migración</em>",
+  "bajada": "Migrar implica pérdidas y recursos. Estos ejercicios toman a Oberg, Grinberg, Berry y Falicov.",
+  "respuesta": "El laboratorio de la migración propone ejercicios inspirados en Kalervo Oberg, León y Rebeca Grinberg, John Berry y Celia Falicov: reconocer tu propia curva de adaptación, nombrar lo que extrañás, pensar cómo combinás tus dos culturas y cuidar los vínculos a distancia.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de la migración",
+  "articulos": [
+    "autores-de-la-psicologia-de-la-migracion",
+    "kalervo-oberg-y-el-choque-cultural",
+    "celia-falicov-y-las-familias-migrantes",
+    "los-hijos-de-inmigrantes",
+    "el-retorno-y-el-choque-cultural-inverso",
+    "la-salud-mental-de-las-personas-refugiadas"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios sirven para quienes migraron, volvieron, o tienen familia en otro país.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Oberg describió el choque cultural. Grinberg y Achotegui, los duelos de la migración. Berry, las formas de combinar culturas. Falicov, los vínculos familiares a distancia.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-de-la-migracion/">los autores de la psicología de la migración</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin juicio.</strong> Cada migración es única.</li>
+        <li><strong>A tu ritmo.</strong> Podés volver cuando quieras.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#curva">Tu curva de adaptación</a>
+      <a href="#extranar">Lo que extrañás</a>
+      <a href="#culturas">Tus dos culturas</a>
+      <a href="#distancia">Los vínculos a distancia</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="curva" aria-labelledby="t-curva">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-curva">Tu curva de adaptación</h2>
+      <p class="lab-estacion__bajada">Oberg describió etapas: luna de miel, crisis, recuperación y adaptación.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Hoy estoy más en">
+          <label class="opcion"><input type="radio" name="mi-eta" value="luna" checked><span>La luna de miel</span></label>
+          <label class="opcion"><input type="radio" name="mi-eta" value="crisis"><span>La crisis</span></label>
+          <label class="opcion"><input type="radio" name="mi-eta" value="recup"><span>La recuperación</span></label>
+          <label class="opcion"><input type="radio" name="mi-eta" value="adapt"><span>La adaptación</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="luna"><p>Todo es nuevo.</p></div>
+        <div class="lab-panel" data-lab-panel="crisis"><p>Cuesta mucho.</p></div>
+        <div class="lab-panel" data-lab-panel="recup"><p>Voy aprendiendo.</p></div>
+        <div class="lab-panel" data-lab-panel="adapt"><p>Me siento parte.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="curva" data-lab-form-titulo="Tu curva de adaptación" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="cu-not">Qué me ayudó o me ayudaría</label><textarea class="lab-texto" id="cu-not" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/kalervo-oberg-y-el-choque-cultural/">Kalervo Oberg</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="extranar" aria-labelledby="t-extranar">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-extranar">Lo que extrañás</h2>
+      <p class="lab-estacion__bajada">Grinberg y Achotegui describieron los duelos de la migración: la familia, la lengua, la tierra, la cultura.</p>
+      <form class="lab-tarjeta" data-lab-form="extranar" data-lab-form-titulo="Lo que extrañás" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ex-que">Tres cosas que extraño (o que extrañaría si me fuera)</label><textarea class="lab-texto" id="ex-que" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/duelo-migratorio/">el duelo migratorio</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="culturas" aria-labelledby="t-culturas">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-culturas">Tus dos culturas</h2>
+      <p class="lab-estacion__bajada">Berry mostró que integrar ambas culturas suele ser lo más saludable.</p>
+      <form class="lab-tarjeta" data-lab-form="culturas" data-lab-form-titulo="Tus dos culturas" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="cu-orig">Algo de mi cultura de origen que quiero conservar</label><textarea class="lab-texto" id="cu-orig" rows="1"></textarea></div>
+          <div><label for="cu-nueva">Algo de la cultura nueva que incorporé</label><textarea class="lab-texto" id="cu-nueva" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/john-berry-y-la-aculturacion/">John Berry</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="distancia" aria-labelledby="t-distancia">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-distancia">Los vínculos a distancia</h2>
+      <p class="lab-estacion__bajada">Falicov estudió cómo las familias sostienen los vínculos a la distancia.</p>
+      <form class="lab-tarjeta" data-lab-form="distancia" data-lab-form-titulo="Los vínculos a distancia" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="di-quien">Una persona lejana con la que quiero cuidar el vínculo, y cómo</label><textarea class="lab-texto" id="di-quien" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/celia-falicov-y-las-familias-migrantes/">Celia Falicov</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="migracion-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si la migración te desborda o viviste situaciones de violencia, buscá ayuda profesional. Mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre migración: . También está el <a href="/laboratorio-de-la-autoestima-y-el-yo/">laboratorio de la autoestima y el yo</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Grinberg, L. y Grinberg, R. (1984). <em>Psicoanálisis de la migración y del exilio</em>.</li>
+        <li>Falicov, C. J. (1998). <em>Latino Families in Therapy</em>.</li>
+        <li>Portes, A. y Rumbaut, R. G. (2001). <em>Legacies</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}
