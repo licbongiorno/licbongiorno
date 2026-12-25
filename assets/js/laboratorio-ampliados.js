@@ -1383,6 +1383,13 @@
   {"t": "Compartir emociones en un festejo puede aumentar el bienestar.", "r": "b", "e": "Lo muestran los estudios sobre efervescencia colectiva."},
   {"t": "Tratar a toda una multitud como peligrosa puede hacer escalar el conflicto.", "r": "b", "e": "Según Stott y Reicher."}
   ]);
+  LAB.quiz("rumor-mitos", [
+  {"t": "Al pasar de boca en boca, un rumor tiende a adaptarse a los prejuicios del grupo.", "r": "b", "e": "Lo mostraron Allport y Postman."},
+  {"t": "Todo chisme es dañino.", "r": "a", "e": "También puede proteger la cooperación."},
+  {"t": "Las noticias falsas se difundieron en Twitter más rápido que las verdaderas.", "r": "b", "e": "Según Vosoughi y colegas."},
+  {"t": "Lo que nos entristece se comparte más que lo que nos indigna.", "r": "a", "e": "Se comparte más lo que genera alta activación."},
+  {"t": "Los rumores crecen cuando falta información clara.", "r": "b", "e": "Según DiFonzo y Bordia."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

@@ -35,6 +35,8 @@ Después de mudarte de ciudad, algunos amigos se quedan en tu círculo íntimo y
 
 Sobre cómo se organizan las amistades, leé [los círculos de la amistad](/recursos/dunbar-y-los-circulos-de-la-amistad/).
 
+Sobre su teoría del chisme, leé [para qué sirve el chisme](/recursos/para-que-sirve-el-chisme/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es el número de Dunbar?

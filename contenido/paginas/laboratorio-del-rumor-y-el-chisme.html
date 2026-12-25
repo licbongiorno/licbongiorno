@@ -1,0 +1,155 @@
+<!--{
+  "ruta": "/laboratorio-del-rumor-y-el-chisme/",
+  "titulo": "Laboratorio del rumor y el chisme",
+  "descripcion": "Ejercicios sobre rumores y chismes: el teléfono descompuesto, para qué chismeás, lo que compartís sin verificar y una leyenda que creíste.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Rumor y chisme",
+      "/laboratorio-del-rumor-y-el-chisme/"
+    ]
+  ],
+  "antetitulo": "Rumor y chisme",
+  "h1": "Laboratorio del <em>rumor y el chisme</em>",
+  "bajada": "El chisme tiene funciones y riesgos. Estos ejercicios toman a Allport y Postman, Dunbar, Feinberg y Berger.",
+  "respuesta": "El laboratorio del rumor y el chisme propone ejercicios inspirados en Allport y Postman, Robin Dunbar, Matthew Feinberg y Jonah Berger: observar cómo se deforma una historia, pensar para qué chismeás, revisar lo que compartís y recordar una leyenda que creíste.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio del rumor y el chisme",
+  "articulos": [
+    "autores-de-la-psicologia-del-rumor-y-el-chisme",
+    "allport-y-postman-la-psicologia-del-rumor",
+    "para-que-sirve-el-chisme",
+    "el-chisme-y-la-reputacion",
+    "por-que-algo-se-vuelve-viral",
+    "las-leyendas-urbanas"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios no buscan que dejes de hablar de otros, sino que lo hagas con más conciencia.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Allport y Postman mostraron cómo se deforman los rumores. Dunbar, para qué sirve el chisme. Feinberg, su papel en la reputación. Berger, por qué compartimos.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-del-rumor-y-el-chisme/">los autores de la psicología del rumor y el chisme</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin juicio.</strong> Todos chismeamos.</li>
+        <li><strong>A tu ritmo.</strong> Podés volver cuando quieras.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#telefono">El teléfono descompuesto</a>
+      <a href="#para">Para qué chismeás</a>
+      <a href="#compartir">Lo que compartís</a>
+      <a href="#leyenda">Una leyenda que creíste</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="telefono" aria-labelledby="t-telefono">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-telefono">El teléfono descompuesto</h2>
+      <p class="lab-estacion__bajada">Allport y Postman mostraron que los rumores se acortan, exageran y adaptan.</p>
+      <form class="lab-tarjeta" data-lab-form="telefono" data-lab-form-titulo="El teléfono descompuesto" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="te-ej">Una historia que escuché que, al verificar, había cambiado mucho</label><textarea class="lab-texto" id="te-ej" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/allport-y-postman-la-psicologia-del-rumor/">Allport y Postman</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="para" aria-labelledby="t-para">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-para">Para qué chismeás</h2>
+      <p class="lab-estacion__bajada">Dunbar propuso funciones: informar, aprender normas, unir.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Cuando hablo de otros, lo hago sobre todo para">
+          <label class="opcion"><input type="radio" name="ru-par" value="info" checked><span>Informarme</span></label>
+          <label class="opcion"><input type="radio" name="ru-par" value="unir"><span>Conectar</span></label>
+          <label class="opcion"><input type="radio" name="ru-par" value="advertir"><span>Advertir</span></label>
+          <label class="opcion"><input type="radio" name="ru-par" value="entretener"><span>Entretenerme</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="info"><p>Saber qué pasa.</p></div>
+        <div class="lab-panel" data-lab-panel="unir"><p>Compartir con alguien.</p></div>
+        <div class="lab-panel" data-lab-panel="advertir"><p>Proteger a otros.</p></div>
+        <div class="lab-panel" data-lab-panel="entretener"><p>Pasar el rato.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="para" data-lab-form-titulo="Para qué chismeás" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="pa-not">Un límite que quiero ponerme</label><textarea class="lab-texto" id="pa-not" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/para-que-sirve-el-chisme/">el chisme</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="compartir" aria-labelledby="t-compartir">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-compartir">Lo que compartís</h2>
+      <p class="lab-estacion__bajada">Berger mostró que compartimos lo que nos emociona intensamente.</p>
+      <form class="lab-tarjeta" data-lab-form="compartir" data-lab-form-titulo="Lo que compartís" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="co-ej">Algo que compartí por enojo o asombro sin verificar</label><textarea class="lab-texto" id="co-ej" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/por-que-algo-se-vuelve-viral/">la viralidad</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="leyenda" aria-labelledby="t-leyenda">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-leyenda">Una leyenda que creíste</h2>
+      <p class="lab-estacion__bajada">Las leyendas urbanas apelan a miedos y emociones.</p>
+      <form class="lab-tarjeta" data-lab-form="leyenda" data-lab-form-titulo="Una leyenda que creíste" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="le-que">Una leyenda urbana que creí, y qué miedo tocaba</label><textarea class="lab-texto" id="le-que" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/las-leyendas-urbanas/">las leyendas urbanas</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="rumor-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si sos blanco de rumores que te dañan, buscá apoyo en personas de confianza.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre rumor y chisme: . También está el <a href="/laboratorio-de-la-persuasion/">laboratorio de la persuasión</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Allport, G. W. y Postman, L. (1947). <em>The Psychology of Rumor</em>.</li>
+        <li>Dunbar, R. (1996). <em>Grooming, Gossip and the Evolution of Language</em>.</li>
+        <li>Vosoughi, S. et al. (2018). The spread of true and false news online.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

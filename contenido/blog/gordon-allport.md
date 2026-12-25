@@ -42,6 +42,8 @@ Sobre quien cuestionó el poder de los rasgos, leé [Walter Mischel](/recursos/w
 
 Sobre la religión como búsqueda, leé [Daniel Batson](/recursos/daniel-batson-y-el-buen-samaritano/).
 
+Sobre su estudio del rumor, leé [Allport y Postman](/recursos/allport-y-postman-la-psicologia-del-rumor/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la autonomía funcional de los motivos?
