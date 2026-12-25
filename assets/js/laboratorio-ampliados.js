@@ -1369,6 +1369,13 @@
   {"t": "Si un sistema automático funcionó bien mucho tiempo, conviene dejar de vigilarlo.", "r": "a", "e": "Es la complacencia que describió Parasuraman."},
   {"t": "Turing propuso evaluar si una máquina puede pasar por humana en una conversación.", "r": "b", "e": "Es el juego de la imitación."}
   ]);
+  LAB.quiz("extremos-mitos", [
+  {"t": "Los ambientes extremos solo tienen efectos negativos.", "r": "a", "e": "También pueden fortalecer y unir."},
+  {"t": "Sin estímulos, la mente puede generar alucinaciones.", "r": "b", "e": "Lo mostraron los estudios de McGill."},
+  {"t": "En Mars-500 todos los tripulantes reaccionaron igual.", "r": "a", "e": "Las respuestas fueron muy distintas."},
+  {"t": "La información clara reduce el malestar en las cuarentenas.", "r": "b", "e": "Según la revisión de Brooks."},
+  {"t": "En la expedición de Shackleton murieron la mayoría de los hombres.", "r": "a", "e": "Todos sobrevivieron."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

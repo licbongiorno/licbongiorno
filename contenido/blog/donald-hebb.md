@@ -52,6 +52,8 @@ También pide cautela. «Reprogramar el cerebro» es una expresión de marketing
 
 Sobre su maestro, que buscó el engrama, leé [Karl Lashley](/recursos/karl-lashley/).
 
+Sobre los estudios de su equipo, leé [la privación sensorial](/recursos/la-privacion-sensorial/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué dice la regla de Hebb?

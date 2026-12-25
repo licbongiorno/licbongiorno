@@ -38,6 +38,8 @@ Algunos estudios usaron realidad virtual para simular la experiencia, con efecto
 
 Los testimonios vienen de pocas personas, muy seleccionadas y entrenadas. No todos los astronautas describen la experiencia igual.
 
+Para más sobre la mente en ambientes extremos, leé [los autores de la psicología de los ambientes extremos](/recursos/autores-de-la-psicologia-de-los-ambientes-extremos/).
+
 ## Preguntas frecuentes
 
 ### ¿Todos los astronautas lo sienten?
