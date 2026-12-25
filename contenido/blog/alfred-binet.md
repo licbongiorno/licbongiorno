@@ -36,6 +36,8 @@ Una escuela usa un test para decidir qué chicos reciben apoyo extra. Binet apro
 
 Sobre quién adaptó su test, leé [Lewis Terman](/recursos/lewis-terman-y-los-superdotados/).
 
+Sobre su estudio de los magos, leé [Binet y los prestidigitadores](/recursos/binet-y-los-prestidigitadores/).
+
 ## Preguntas frecuentes
 
 ### ¿Para qué creó Binet su test?

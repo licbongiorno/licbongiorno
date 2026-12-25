@@ -1425,6 +1425,13 @@
   {"t": "La desnutrición antes de nacer puede dejar efectos durante décadas.", "r": "b", "e": "Lo mostró el invierno del hambre holandés."},
   {"t": "El autocontrol en la infancia se asoció con la salud adulta en el estudio Dunedin.", "r": "b", "e": "Según Moffitt y colegas."}
   ]);
+  LAB.quiz("magia-mitos", [
+  {"t": "La magia funciona sobre todo porque las manos son más rápidas que el ojo.", "r": "a", "e": "Binet mostró que importa más la atención."},
+  {"t": "Podemos mirar directamente un truco y no verlo.", "r": "b", "e": "Lo mostró Gustav Kuhn."},
+  {"t": "Si siento que elegí libremente, nadie influyó en mi elección.", "r": "a", "e": "El forzaje muestra lo contrario."},
+  {"t": "Houdini usó la magia para desenmascarar a médiums.", "r": "b", "e": "Lo hizo en los años veinte."},
+  {"t": "Alguien ganó el premio de un millón de James Randi.", "r": "a", "e": "Nadie lo ganó."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

@@ -36,6 +36,8 @@ Es pariente cercana de la ceguera por falta de atención del [gorila invisible](
 - Al manejar: un peatón que aparece tras un parpadeo de atención.
 - En el cine: los errores de continuidad pasan inadvertidos.
 
+Sobre cómo la usan los magos, leé [los autores de la psicología de la magia](/recursos/autores-de-la-psicologia-de-la-magia/).
+
 ## Preguntas frecuentes
 
 ### ¿Es un problema de la vista?
