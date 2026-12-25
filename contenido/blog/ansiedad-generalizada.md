@@ -58,6 +58,8 @@ Si la preocupación te acompaña casi todos los días, te quita el sueño o te l
 
 Sobre por qué la ansiedad se dispara de más, leé [Randolph Nesse](/recursos/randolph-nesse-y-la-medicina-evolucionista/).
 
+Sobre la intolerancia a la incertidumbre, leé [la intolerancia a la incertidumbre](/recursos/la-intolerancia-a-la-incertidumbre/).
+
 ## Preguntas frecuentes
 
 ### ¿Preocuparse mucho es lo mismo que tener ansiedad generalizada?

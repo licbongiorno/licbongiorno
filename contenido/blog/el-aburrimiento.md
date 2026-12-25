@@ -40,6 +40,8 @@ Algunas personas se aburren más que otras. En 1986, Richard Farmer y Norman Sun
 - **Buscar algo con sentido**, no solo una distracción rápida.
 - **Tolerarlo un poco** antes de llenar el vacío con el celular.
 
+Sobre el tiempo de espera, leé [los autores de la psicología de la espera](/recursos/autores-de-la-psicologia-de-la-espera/).
+
 ## Preguntas frecuentes
 
 ### ¿Aburrirse es bueno para los chicos?

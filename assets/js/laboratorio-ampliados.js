@@ -1523,6 +1523,13 @@
   {"t": "Densidad y hacinamiento son lo mismo.", "r": "a", "e": "El hacinamiento es la experiencia subjetiva de falta de espacio."},
   {"t": "Perder un lugar querido puede vivirse como un duelo.", "r": "b", "e": "El apego al lugar lo explica."}
   ]);
+  LAB.quiz("espera-mitos", [
+  {"t": "El tiempo vacío parece más largo que el ocupado.", "r": "b", "e": "Es el primer principio de Maister."},
+  {"t": "Prepararse para lo peor alivia el golpe si la noticia es mala.", "r": "a", "e": "Sweeny encontró que no amortigua y aumenta el malestar."},
+  {"t": "La intolerancia a la incertidumbre se relaciona con la ansiedad generalizada.", "r": "b", "e": "Lo propusieron Dugas y Ladouceur."},
+  {"t": "La paciencia es un rasgo fijo que no se puede cambiar.", "r": "a", "e": "Schnitker mostró que se puede entrenar."},
+  {"t": "Buscar síntomas en internet suele calmar la ansiedad durante la espera.", "r": "a", "e": "Suele aumentarla."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},
