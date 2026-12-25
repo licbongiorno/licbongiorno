@@ -57,6 +57,8 @@ Es una idea que además dialoga con otros clásicos de la época. Festinger comp
 
 Sobre su discípulo, que desarrolló la disonancia cognitiva, leé [Elliot Aronson](/recursos/elliot-aronson/).
 
+Sobre su estudio de la amistad entre vecinos, leé [la proximidad y la atracción](/recursos/la-proximidad-y-la-atraccion/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la disonancia cognitiva?

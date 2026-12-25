@@ -1397,6 +1397,13 @@
   {"t": "Los chicos con altas capacidades siempre tienen buenas notas.", "r": "a", "e": "Pueden aburrirse y tener bajo rendimiento."},
   {"t": "Los test de CI miden la creatividad y la sabiduría.", "r": "a", "e": "No miden esas capacidades."}
   ]);
+  LAB.quiz("atraccion-mitos", [
+  {"t": "Los opuestos se atraen más que los parecidos.", "r": "a", "e": "La evidencia apoya más la similitud."},
+  {"t": "En un primer encuentro, el atractivo físico pesa mucho.", "r": "b", "e": "Lo mostró el baile de Walster."},
+  {"t": "Las caras promediadas por computadora suelen parecer atractivas.", "r": "b", "e": "Lo mostró Langlois."},
+  {"t": "Vivir cerca de alguien no influye en hacerse amigos.", "r": "a", "e": "La proximidad influye mucho."},
+  {"t": "Suponemos que las personas atractivas son más sociables.", "r": "b", "e": "Es el estereotipo «lo bello es bueno»."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

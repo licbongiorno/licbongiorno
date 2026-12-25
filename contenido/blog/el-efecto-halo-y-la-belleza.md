@@ -41,6 +41,8 @@ En 2000, Judith Langlois y colegas reunieron cientos de estudios. Encontraron qu
 - **Evaluar con criterios claros**, por ejemplo en entrevistas de trabajo.
 - **Recordar que la apariencia dice poco** de cómo es una persona.
 
+Para más autores, leé [los autores de la psicología de la atracción](/recursos/autores-de-la-psicologia-de-la-atraccion/).
+
 ## Preguntas frecuentes
 
 ### ¿El efecto halo también funciona al revés?
