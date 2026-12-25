@@ -1,0 +1,156 @@
+<!--{
+  "ruta": "/laboratorio-de-emergencias-y-desastres/",
+  "titulo": "Laboratorio de emergencias y desastres",
+  "descripcion": "Ejercicios sobre crisis: tu trayectoria ante una pérdida, practicar los primeros auxilios psicológicos, tu plan de emergencia y lo que aprendiste.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Emergencias",
+      "/laboratorio-de-emergencias-y-desastres/"
+    ]
+  ],
+  "antetitulo": "Psicología de emergencias",
+  "h1": "Laboratorio de <em>emergencias y desastres</em>",
+  "bajada": "Saber cómo reaccionamos ayuda a acompañar. Estos ejercicios toman a Bonanno, Hobfoll, Masten y Tedeschi.",
+  "respuesta": "El laboratorio de emergencias y desastres propone ejercicios inspirados en George Bonanno, Stevan Hobfoll, Ann Masten y Tedeschi y Calhoun: reconocer tu propia trayectoria ante una crisis, practicar los primeros auxilios psicológicos, armar un plan familiar y reflexionar sobre lo aprendido.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de emergencias y desastres",
+  "articulos": [
+    "autores-de-la-psicologia-de-emergencias",
+    "george-bonanno-y-la-resiliencia-ante-la-perdida",
+    "los-primeros-auxilios-psicologicos",
+    "los-chicos-despues-de-un-desastre",
+    "tedeschi-y-calhoun-el-crecimiento-postraumatico",
+    "el-mito-del-panico-colectivo"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios sirven para prepararte y para pensar crisis pasadas. Si recordar te desborda, pará.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Bonanno mostró que la resiliencia es lo más común. Hobfoll describió los principios de los primeros auxilios psicológicos. Masten, lo que protege a los chicos. Tedeschi y Calhoun, el crecimiento después de una crisis.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-de-emergencias/">los autores de la psicología de emergencias</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin juicio.</strong> Cada uno reacciona distinto.</li>
+        <li><strong>A tu ritmo.</strong> Podés volver cuando quieras.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#trayectoria">Tu trayectoria</a>
+      <a href="#pap">Practicar los primeros auxilios</a>
+      <a href="#plan">Tu plan de emergencia</a>
+      <a href="#crecer">Lo que aprendiste</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="trayectoria" aria-labelledby="t-trayectoria">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-trayectoria">Tu trayectoria</h2>
+      <p class="lab-estacion__bajada">Bonanno describió distintas formas de reaccionar a una crisis.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Ante una crisis que viví, mi reacción se pareció a">
+          <label class="opcion"><input type="radio" name="em-tra" value="res" checked><span>Resiliencia</span></label>
+          <label class="opcion"><input type="radio" name="em-tra" value="rec"><span>Recuperación</span></label>
+          <label class="opcion"><input type="radio" name="em-tra" value="cro"><span>Malestar persistente</span></label>
+          <label class="opcion"><input type="radio" name="em-tra" value="dem"><span>Reacción demorada</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="res"><p>Malestar breve, seguí funcionando.</p></div>
+        <div class="lab-panel" data-lab-panel="rec"><p>Me costó, pero mejoré.</p></div>
+        <div class="lab-panel" data-lab-panel="cro"><p>Todavía me afecta.</p></div>
+        <div class="lab-panel" data-lab-panel="dem"><p>Me afectó después.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="trayectoria" data-lab-form-titulo="Tu trayectoria" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="tr-ayu">Qué me ayudó</label><textarea class="lab-texto" id="tr-ayu" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/george-bonanno-y-la-resiliencia-ante-la-perdida/">George Bonanno</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="pap" aria-labelledby="t-pap">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-pap">Practicar los primeros auxilios</h2>
+      <p class="lab-estacion__bajada">Seguridad, calma, conexión, autoeficacia y esperanza.</p>
+      <form class="lab-tarjeta" data-lab-form="pap" data-lab-form-titulo="Practicar los primeros auxilios" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="pa-frase">Una frase que le diría a alguien recién golpeado por una crisis</label><textarea class="lab-texto" id="pa-frase" rows="1"></textarea></div>
+          <div><label for="pa-evit">Una frase que conviene evitar</label><textarea class="lab-texto" id="pa-evit" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/los-primeros-auxilios-psicologicos/">los primeros auxilios psicológicos</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="plan" aria-labelledby="t-plan">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-plan">Tu plan de emergencia</h2>
+      <p class="lab-estacion__bajada">Saber qué hacer reduce el desconcierto. Más protege si incluye a los chicos.</p>
+      <form class="lab-tarjeta" data-lab-form="plan" data-lab-form-titulo="Tu plan de emergencia" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="pl-que">A quién llamo, dónde nos encontramos y qué llevo</label><textarea class="lab-texto" id="pl-que" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/los-chicos-despues-de-un-desastre/">los chicos después de un desastre</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="crecer" aria-labelledby="t-crecer">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-crecer">Lo que aprendiste</h2>
+      <p class="lab-estacion__bajada">Tedeschi y Calhoun describieron cambios que algunas personas perciben tras una crisis.</p>
+      <form class="lab-tarjeta" data-lab-form="crecer" data-lab-form-titulo="Lo que aprendiste" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="cr-que">Algo que cambió en mí después de una situación difícil</label><textarea class="lab-texto" id="cr-que" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/tedeschi-y-calhoun-el-crecimiento-postraumatico/">el crecimiento postraumático</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="emergencias-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si viviste un hecho traumático y los síntomas no ceden, consultá con un profesional. Mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre emergencias: . También está el <a href="/laboratorio-de-la-ayuda-y-la-bondad/">laboratorio de la ayuda y la bondad</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Bonanno, G. A. (2021). <em>The End of Trauma</em>.</li>
+        <li>Hobfoll, S. E. et al. (2007). Five essential elements.</li>
+        <li>OMS (2011). <em>Primera ayuda psicológica</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

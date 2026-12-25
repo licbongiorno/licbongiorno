@@ -76,6 +76,8 @@ Es esperable sentir miedo, insomnio, imágenes que vuelven, irritabilidad o tris
 
 Si estás en peligro o ante una emergencia, llamá al 911 o, por urgencias de salud, al 107. Si pensás en hacerte daño, comunicate con el Centro de Asistencia al Suicida (135 desde CABA y GBA, o 0800-345-1435 desde todo el país) o con la Línea de Salud Mental 0800-999-0091. Más teléfonos en [ayuda urgente](/ayuda-urgente/).
 
+Para más autores, leé [los autores de la psicología de emergencias](/recursos/autores-de-la-psicologia-de-emergencias/).
+
 ## Preguntas frecuentes
 
 ### ¿Es mejor que cuenten todo lo que pasó apenas ocurre?

@@ -57,6 +57,8 @@ Antes y durante un tratamiento ayudan las cosas simples: mantener rutinas de sue
 
 Si hace más de un mes que los síntomas siguen y te afectan el sueño, el trabajo o los vínculos, consultá con un profesional con formación en trauma. Si tenés recuerdos que te desbordan, consumís alcohol u otras sustancias para soportarlos o aparecen pensamientos de hacerte daño, mirá [ayuda urgente](/ayuda-urgente/) o llamá al Centro de Asistencia al Suicida, 135 (CABA y GBA) o 0800-345-1435 (todo el país).
 
+Sobre lo que pasa después de un desastre, leé [los autores de la psicología de emergencias](/recursos/autores-de-la-psicologia-de-emergencias/).
+
 ## Preguntas frecuentes
 
 ### ¿Cuánto tiempo después de un trauma puede aparecer el estrés postraumático?

@@ -1299,6 +1299,13 @@
   {"t": "Tener amigos alcanza para no extrañar a una pareja.", "r": "a", "e": "Weiss mostró que las dos soledades no se reemplazan."},
   {"t": "Pasar un rato a solas por elección puede dar calma.", "r": "b", "e": "Según los estudios de Nguyen."}
   ]);
+  LAB.quiz("emergencias-mitos", [
+  {"t": "Después de un desastre, la mayoría de las personas queda traumatizada.", "r": "a", "e": "La resiliencia es la respuesta más común."},
+  {"t": "Conviene hacer contar el trauma a todos enseguida.", "r": "a", "e": "El debriefing no previene y puede perjudicar."},
+  {"t": "En los desastres, las personas suelen ayudarse entre sí.", "r": "b", "e": "Lo mostraron Quarantelli y Drury."},
+  {"t": "Para los chicos, lo más protector son adultos que los contengan.", "r": "b", "e": "Según Masten y otros."},
+  {"t": "Ofrecer seguridad, calma y conexión es parte de los primeros auxilios psicológicos.", "r": "b", "e": "Son los principios de Hobfoll."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},
