@@ -1502,6 +1502,13 @@
   {"t": "A quienes les gusta el terror suelen disfrutar más con un miedo extremo.", "r": "a", "e": "El disfrute era mayor con miedo intermedio."},
   {"t": "Perderse en una historia puede cambiar nuestras creencias.", "r": "b", "e": "Es el transporte narrativo."}
   ]);
+  LAB.quiz("perdon-mitos", [
+  {"t": "Perdonar significa olvidar lo que pasó.", "r": "a", "e": "Se puede perdonar y recordar."},
+  {"t": "Pensar en una ofensa con rencor puede aumentar la frecuencia cardíaca.", "r": "b", "e": "Lo encontró Witvliet."},
+  {"t": "Vengarse suele hacernos sentir mucho mejor.", "r": "a", "e": "En el estudio de Carlsmith, quienes castigaron se sintieron peor."},
+  {"t": "En una disculpa, reconocer la responsabilidad es clave.", "r": "b", "e": "Fue el componente más valorado."},
+  {"t": "Si perdonás a alguien, tenés que volver a la relación.", "r": "a", "e": "Perdonar no es reconciliarse."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

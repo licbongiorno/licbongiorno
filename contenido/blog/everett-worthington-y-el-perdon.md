@@ -36,6 +36,8 @@ Una mujer que decide no vengarse de un socio que la estafó, aunque todavía sie
 - **En situaciones de violencia,** la prioridad es la seguridad.
 - Más en [el laboratorio del perdón](/laboratorio-del-perdon/).
 
+Para profundizar, leé [los autores de la psicología del perdón](/recursos/autores-de-la-psicologia-del-perdon/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es el modelo REACH?

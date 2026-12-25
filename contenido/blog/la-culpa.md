@@ -75,6 +75,8 @@ Sobre la culpa persecutoria y la depresiva, leé [León Grinberg](/recursos/leon
 
 Sobre una emoción cercana, leé [los autores de la psicología del arrepentimiento](/recursos/autores-de-la-psicologia-del-arrepentimiento/).
 
+Sobre cómo perdonarse, leé [perdonarse a uno mismo](/recursos/perdonarse-a-uno-mismo/).
+
 ## Preguntas frecuentes
 
 ### ¿Es normal sentir culpa por todo?
