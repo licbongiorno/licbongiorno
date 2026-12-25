@@ -32,6 +32,8 @@ Es una creencia muy antigua: la palabra «lunático» viene de luna. Algunos cre
 
 Algunos estudios encontraron que con luna llena se duerme un poco menos, quizás por la luz. Y el mito sí tiene un efecto: si esperamos una noche agitada, prestamos más atención a lo raro.
 
+Sobre lo que sí muestran los estudios del clima y los ritmos, leé [los autores de la psicología del clima y los ritmos](/recursos/autores-de-la-psicologia-del-clima-y-los-ritmos/).
+
 ## Preguntas frecuentes
 
 ### ¿Por qué tanta gente lo cree?

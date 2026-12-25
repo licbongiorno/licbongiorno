@@ -54,6 +54,8 @@ El sitio ya tiene artículos sobre [la psicología del sueño](/recursos/psicolo
 - **No hay acuerdo** sobre para qué soñamos.
 - **Dormir mal de vez en cuando es común.** El insomnio persistente tiene tratamiento.
 
+Sobre el reloj biológico y los cronotipos, leé [los autores de la psicología del clima y los ritmos](/recursos/autores-de-la-psicologia-del-clima-y-los-ritmos/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es el sueño REM?

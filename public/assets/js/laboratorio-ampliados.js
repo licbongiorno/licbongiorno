@@ -1586,6 +1586,13 @@
   {"t": "Hay más zurdos en deportes de enfrentamiento directo.", "r": "b", "e": "Por la ventaja de ser pocos."},
   {"t": "La mayoría de las madres sostiene al bebé del lado izquierdo.", "r": "b", "e": "Lo observó Lee Salk."}
   ]);
+  LAB.quiz("ritmos-mitos", [
+  {"t": "El clima afecta el ánimo de todas las personas por igual.", "r": "a", "e": "Varía mucho entre personas."},
+  {"t": "La terapia de luz mostró eficacia en la depresión estacional.", "r": "b", "e": "En estudios controlados."},
+  {"t": "Ser búho es una forma de pereza.", "r": "a", "e": "Es un cronotipo con base biológica."},
+  {"t": "Los días más calurosos se asocian con más violencia.", "r": "b", "e": "Lo estudió Craig Anderson."},
+  {"t": "El reloj biológico funciona aunque no veamos la luz del sol.", "r": "b", "e": "Lo mostró Siffre en la cueva."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

@@ -1,0 +1,155 @@
+<!--{
+  "ruta": "/laboratorio-del-clima-y-los-ritmos/",
+  "titulo": "Laboratorio del clima y los ritmos: tu reloj interno",
+  "descripcion": "Ejercicios para conocer tu reloj interno: tu cronotipo, tu jet lag social, cómo te afecta el clima y qué te pasa cuando llega el invierno.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Clima y ritmos",
+      "/laboratorio-del-clima-y-los-ritmos/"
+    ]
+  ],
+  "antetitulo": "Psicología del clima y los ritmos",
+  "h1": "Laboratorio del <em>clima y los ritmos</em>",
+  "bajada": "¿Sos de mañana o de noche? ¿Te afecta el clima? Estos ejercicios toman a Roenneberg, Denissen, Rosenthal y Anderson.",
+  "respuesta": "El laboratorio del clima y los ritmos propone ejercicios inspirados en Till Roenneberg, Jaap Denissen, Norman Rosenthal y Craig Anderson: descubrir tu cronotipo, medir tu jet lag social, observar cómo te afecta el clima y registrar tu invierno.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio del clima y los ritmos",
+  "articulos": [
+    "autores-de-la-psicologia-del-clima-y-los-ritmos",
+    "los-cronotipos-y-el-jet-lag-social",
+    "el-reloj-biologico",
+    "el-clima-y-el-animo",
+    "norman-rosenthal-y-la-depresion-estacional",
+    "el-calor-y-la-agresion"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios te invitan a observar cómo te afectan el clima, la luz y los horarios durante algunos días.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Roenneberg estudió los cronotipos y el jet lag social. Denissen, el efecto del clima en el ánimo. Rosenthal describió la depresión estacional. Anderson estudió el calor y la agresión.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-del-clima-y-los-ritmos/">los autores de la psicología del clima y los ritmos</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin juicio.</strong> Cada reloj es distinto.</li>
+        <li><strong>A tu ritmo.</strong> Podés volver cuando quieras.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#cronotipo">Tu cronotipo</a>
+      <a href="#jetlag">Tu jet lag social</a>
+      <a href="#clima">El clima y tu ánimo</a>
+      <a href="#invierno">Tu invierno</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="cronotipo" aria-labelledby="t-cronotipo">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-cronotipo">Tu cronotipo</h2>
+      <p class="lab-estacion__bajada">Roenneberg: hay alondras, búhos y muchos en el medio.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Si pudiera elegir, me despertaría">
+          <label class="opcion"><input type="radio" name="cl-cro" value="temprano" checked><span>Muy temprano</span></label>
+          <label class="opcion"><input type="radio" name="cl-cro" value="medio"><span>A media mañana</span></label>
+          <label class="opcion"><input type="radio" name="cl-cro" value="tarde"><span>Tarde</span></label>
+          <label class="opcion"><input type="radio" name="cl-cro" value="nose"><span>No sé</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="temprano"><p>Soy alondra.</p></div>
+        <div class="lab-panel" data-lab-panel="medio"><p>Estoy en el medio.</p></div>
+        <div class="lab-panel" data-lab-panel="tarde"><p>Soy búho.</p></div>
+        <div class="lab-panel" data-lab-panel="nose"><p>Nunca pude elegir.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="cronotipo" data-lab-form-titulo="Tu cronotipo" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="cr-que">En qué horario del día me siento con más energía</label><textarea class="lab-texto" id="cr-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/los-cronotipos-y-el-jet-lag-social/">los cronotipos</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="jetlag" aria-labelledby="t-jetlag">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-jetlag">Tu jet lag social</h2>
+      <p class="lab-estacion__bajada">La diferencia entre tus horarios de semana y de fin de semana.</p>
+      <form class="lab-tarjeta" data-lab-form="jetlag" data-lab-form-titulo="Tu jet lag social" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="jl-que">A qué hora me levanto en la semana y a qué hora el fin de semana</label><textarea class="lab-texto" id="jl-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/el-reloj-biologico/">el reloj biológico</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="clima" aria-labelledby="t-clima">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-clima">El clima y tu ánimo</h2>
+      <p class="lab-estacion__bajada">Denissen: el efecto promedio es pequeño, pero varía entre personas.</p>
+      <form class="lab-tarjeta" data-lab-form="clima" data-lab-form-titulo="El clima y tu ánimo" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="cl-que">Durante una semana, cómo estuvo el clima y cómo estuve yo</label><textarea class="lab-texto" id="cl-que" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/el-clima-y-el-animo/">el clima y el ánimo</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="invierno" aria-labelledby="t-invierno">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-invierno">Tu invierno</h2>
+      <p class="lab-estacion__bajada">Rosenthal: algunas personas sienten un bajón fuerte cada invierno.</p>
+      <form class="lab-tarjeta" data-lab-form="invierno" data-lab-form-titulo="Tu invierno" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="in-que">Qué cambia en mí cuando llegan los días cortos, y qué me ayuda</label><textarea class="lab-texto" id="in-que" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/norman-rosenthal-y-la-depresion-estacional/">la depresión estacional</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="ritmos-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si cada invierno tu ánimo baja mucho o tenés problemas de sueño persistentes, consultá con un profesional. Ante una crisis, buscá <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre ritmos: . También está el <a href="/laboratorio-de-la-lateralidad/">laboratorio de la lateralidad</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Roenneberg, T. (2012). <em>Internal Time</em>.</li>
+        <li>Rosenthal, N. E. et al. (1984). Seasonal affective disorder.</li>
+        <li>Denissen, J. J. A. et al. (2008). The effects of weather on daily mood.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}
