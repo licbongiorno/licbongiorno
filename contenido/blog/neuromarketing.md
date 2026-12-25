@@ -62,6 +62,8 @@ En términos de eficacia, no hay evidencia de que existan técnicas capaces de s
 
 Cuando un informe, una nota o una empresa diga que «el cerebro demostró» algo sobre una marca, preguntate: ¿cuántas personas?, ¿qué se midió exactamente?, ¿está publicado y revisado por pares?, ¿qué otra explicación cabe? Es el mismo criterio que sirve para los [neuromitos](/recursos/neuromito-la-dopamina-es-el-placer/) en general.
 
+Para más autores, leé [los autores de la psicología del consumo](/recursos/autores-de-la-psicologia-del-consumo/).
+
 ## Preguntas frecuentes
 
 ### ¿El neuromarketing puede hacer que compre algo que no quiero?

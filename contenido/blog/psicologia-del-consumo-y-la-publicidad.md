@@ -69,6 +69,8 @@ Si comprar se volvió una forma de calmarte que te trae problemas económicos o 
 
 Sobre el dinero y el bienestar, leé [los autores de la psicología del dinero](/recursos/autores-de-la-psicologia-del-dinero/).
 
+Para más autores, leé [los autores de la psicología del consumo](/recursos/autores-de-la-psicologia-del-consumo/).
+
 ## Preguntas frecuentes
 
 ### ¿La publicidad subliminal funciona?

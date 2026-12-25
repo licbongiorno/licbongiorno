@@ -1320,6 +1320,13 @@
   {"t": "Con pocos segundos de video podemos formar impresiones que coinciden con otros juicios.", "r": "b", "e": "Son las rebanadas finas de Ambady."},
   {"t": "Dos minutos de pose de poder cambian las hormonas.", "r": "a", "e": "Las réplicas no lo confirmaron."}
   ]);
+  LAB.quiz("consumo-mitos", [
+  {"t": "Siempre conviene tener la mayor cantidad posible de opciones.", "r": "a", "e": "Schwartz mostró que el exceso puede generar insatisfacción, aunque el efecto varía."},
+  {"t": "Valoramos más lo que armamos nosotros mismos.", "r": "b", "e": "Es el efecto IKEA."},
+  {"t": "Una opción que nadie elige puede cambiar lo que elegimos.", "r": "b", "e": "Es el efecto señuelo."},
+  {"t": "Los chicos de cuatro años entienden que la publicidad busca convencerlos.", "r": "a", "e": "Eso suele aparecer hacia los siete u ocho años."},
+  {"t": "Los mensajes subliminales en el cine hicieron vender más gaseosas.", "r": "a", "e": "Esa historia fue inventada."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

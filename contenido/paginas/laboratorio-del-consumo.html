@@ -1,0 +1,155 @@
+<!--{
+  "ruta": "/laboratorio-del-consumo/",
+  "titulo": "Laboratorio del consumo: por qué compramos",
+  "descripcion": "Ejercicios sobre el consumo: el motivo oculto de una compra, si sos maximizador o satisfactor, detectar el señuelo y lo que armaste vos.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Consumo",
+      "/laboratorio-del-consumo/"
+    ]
+  ],
+  "antetitulo": "Psicología del consumo",
+  "h1": "Laboratorio del <em>consumo</em>",
+  "bajada": "Comprar no es solo una decisión racional. Estos ejercicios toman a Dichter, Schwartz, Huber y Norton.",
+  "respuesta": "El laboratorio del consumo propone ejercicios inspirados en Ernest Dichter, Barry Schwartz, el efecto señuelo de Huber y el efecto IKEA de Norton: descubrir el motivo emocional de una compra, ver si buscás lo mejor o lo suficiente, detectar opciones señuelo y notar el valor de lo que hacés vos.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio del consumo",
+  "articulos": [
+    "autores-de-la-psicologia-del-consumo",
+    "ernest-dichter-y-la-investigacion-motivacional",
+    "barry-schwartz-y-la-paradoja-de-la-eleccion",
+    "el-efecto-senuelo",
+    "el-efecto-ikea",
+    "la-publicidad-dirigida-a-los-chicos"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios no buscan que dejes de comprar, sino que elijas con más conciencia.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Dichter buscó los motivos ocultos de las compras. Schwartz describió la paradoja de la elección. Huber, el efecto señuelo. Norton, el efecto IKEA.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-del-consumo/">los autores de la psicología del consumo</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin juicio.</strong> Todos compramos por emoción a veces.</li>
+        <li><strong>A tu ritmo.</strong> Podés volver cuando quieras.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#motivo">El motivo oculto</a>
+      <a href="#maximizar">Maximizador o satisfactor</a>
+      <a href="#senuelo">Detectar el señuelo</a>
+      <a href="#ikea">Lo que armaste vos</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="motivo" aria-labelledby="t-motivo">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-motivo">El motivo oculto</h2>
+      <p class="lab-estacion__bajada">Dichter buscaba la emoción detrás de cada compra.</p>
+      <form class="lab-tarjeta" data-lab-form="motivo" data-lab-form-titulo="El motivo oculto" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="mo-com">Una compra reciente y la emoción que pudo haber detrás</label><textarea class="lab-texto" id="mo-com" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/ernest-dichter-y-la-investigacion-motivacional/">Ernest Dichter</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="maximizar" aria-labelledby="t-maximizar">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-maximizar">Maximizador o satisfactor</h2>
+      <p class="lab-estacion__bajada">Schwartz distinguió a quien busca lo mejor de quien busca lo suficiente.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Cuando compro algo importante, suelo">
+          <label class="opcion"><input type="radio" name="co-max" value="max" checked><span>Comparar todo</span></label>
+          <label class="opcion"><input type="radio" name="co-max" value="sat"><span>Elegir lo suficiente</span></label>
+          <label class="opcion"><input type="radio" name="co-max" value="mix"><span>Depende</span></label>
+          <label class="opcion"><input type="radio" name="co-max" value="evito"><span>Postergar</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="max"><p>Buscar la mejor opción.</p></div>
+        <div class="lab-panel" data-lab-panel="sat"><p>Si cumple, listo.</p></div>
+        <div class="lab-panel" data-lab-panel="mix"><p>De qué sea.</p></div>
+        <div class="lab-panel" data-lab-panel="evito"><p>Me cuesta decidir.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="maximizar" data-lab-form-titulo="Maximizador o satisfactor" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="ma-not">Cómo me siento después de elegir</label><textarea class="lab-texto" id="ma-not" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/barry-schwartz-y-la-paradoja-de-la-eleccion/">Barry Schwartz</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="senuelo" aria-labelledby="t-senuelo">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-senuelo">Detectar el señuelo</h2>
+      <p class="lab-estacion__bajada">Una opción que nadie elige puede empujarnos hacia otra.</p>
+      <form class="lab-tarjeta" data-lab-form="senuelo" data-lab-form-titulo="Detectar el señuelo" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="se-ej">Una oferta con tres opciones donde una parecía puesta para que eligiera otra</label><textarea class="lab-texto" id="se-ej" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/el-efecto-senuelo/">el efecto señuelo</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="ikea" aria-labelledby="t-ikea">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-ikea">Lo que armaste vos</h2>
+      <p class="lab-estacion__bajada">Valoramos más lo que hacemos con nuestras manos.</p>
+      <form class="lab-tarjeta" data-lab-form="ikea" data-lab-form-titulo="Lo que armaste vos" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ik-que">Algo que hice yo y valoro más de lo que valdría en una tienda</label><textarea class="lab-texto" id="ik-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/el-efecto-ikea/">el efecto IKEA</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="consumo-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si comprar te genera deudas o no podés frenar, consultá con un profesional.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre consumo: . También está el <a href="/laboratorio-de-la-persuasion/">laboratorio de la persuasión</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Schwartz, B. (2004). <em>The Paradox of Choice</em>.</li>
+        <li>Norton, M. I., Mochon, D. y Ariely, D. (2012). The IKEA effect.</li>
+        <li>Packard, V. (1957). <em>The Hidden Persuaders</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

@@ -33,6 +33,8 @@ En 1957, el publicista James Vicary dijo que había proyectado durante una pelí
 
 Percibimos y procesamos cosas sin darnos cuenta. Pero la publicidad que más nos influye es la que vemos muy bien, repetida muchas veces.
 
+Sobre quien difundió esta historia, leé [Vance Packard](/recursos/vance-packard-y-los-persuasores-ocultos/).
+
 ## Preguntas frecuentes
 
 ### ¿Están prohibidos los mensajes subliminales?
