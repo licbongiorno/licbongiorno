@@ -81,6 +81,8 @@ Sobre las raíces de la empatía en otros primates, leé [Frans de Waal](/recurs
 
 Sobre su desarrollo en la infancia, leé [Martin Hoffman](/recursos/martin-hoffman-y-el-desarrollo-de-la-empatia/).
 
+Para más autores, leé [los autores de la psicología de la conducta prosocial](/recursos/autores-de-la-psicologia-de-la-conducta-prosocial/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la empatía?

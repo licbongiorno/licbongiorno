@@ -1278,6 +1278,13 @@
   {"t": "Lo que pasa después de llegar influye mucho en la salud mental de las personas refugiadas.", "r": "b", "e": "Son los estresores posmigratorios."},
   {"t": "Muchos inmigrantes recién llegados tienen mejor salud que la población local.", "r": "b", "e": "Es la paradoja del inmigrante."}
   ]);
+  LAB.quiz("prosocial-mitos", [
+  {"t": "En el caso Kitty Genovese, 38 vecinos vieron todo y nadie hizo nada.", "r": "a", "e": "La historia se exageró: algunos llamaron y una vecina la ayudó."},
+  {"t": "Chicos de 18 meses ayudan espontáneamente a adultos desconocidos.", "r": "b", "e": "Lo mostraron Warneken y Tomasello."},
+  {"t": "En conflictos reales grabados, casi siempre alguien interviene.", "r": "b", "e": "Según Philpot y colegas."},
+  {"t": "La empatía es un rasgo fijo que no se puede cultivar.", "r": "a", "e": "Zaki muestra que se puede elegir y entrenar."},
+  {"t": "Premiar a los chicos por ayudar aumenta su ayuda espontánea después.", "r": "a", "e": "Warneken encontró lo contrario."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

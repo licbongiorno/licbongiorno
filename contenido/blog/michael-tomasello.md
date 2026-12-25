@@ -36,6 +36,8 @@ Un bebé señala un avión y te mira. Si vos mirás y decís «¡un avión!», s
 
 Sobre su debate con Chomsky, leé [Chomsky y la gramática universal](/recursos/chomsky-y-la-gramatica-universal/).
 
+Sobre la ayuda en chicos pequeños, leé [Felix Warneken](/recursos/felix-warneken-y-la-ayuda-temprana/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la intención compartida?

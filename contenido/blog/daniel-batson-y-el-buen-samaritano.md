@@ -35,6 +35,8 @@ Alguien muy comprometido con causas solidarias que, apurado por llegar al trabaj
 - **Una muestra chica,** pero muy citada.
 - Más en [Darley y Latané](/recursos/darley-y-latane-el-efecto-espectador/) y [Gordon Allport](/recursos/gordon-allport/).
 
+Para más autores, leé [los autores de la psicología de la conducta prosocial](/recursos/autores-de-la-psicologia-de-la-conducta-prosocial/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué mostró el experimento del buen samaritano?

@@ -34,6 +34,8 @@ Una persona se desmaya en el subte y todos miran a los demás. Si alguien dice �
 - **El caso Genovese fue exagerado.** No hubo 38 testigos que vieron todo sin hacer nada; algunos llamaron a la policía.
 - **En la vida real se ayuda más.** Un estudio con grabaciones de cámaras de seguridad en tres países encontró que en nueve de cada diez conflictos al menos un testigo intervino.
 
+Sobre la historia real del caso, leé [la verdad sobre Kitty Genovese](/recursos/la-verdad-sobre-kitty-genovese/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es el efecto espectador?

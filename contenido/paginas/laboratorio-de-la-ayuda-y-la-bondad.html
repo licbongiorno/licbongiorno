@@ -1,0 +1,156 @@
+<!--{
+  "ruta": "/laboratorio-de-la-ayuda-y-la-bondad/",
+  "titulo": "Laboratorio de la ayuda y la bondad",
+  "descripcion": "Ejercicios sobre la conducta prosocial: tu círculo de preocupación, cuándo intervenís, un acto de bondad planificado y la cadena de bondad.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Ayuda y bondad",
+      "/laboratorio-de-la-ayuda-y-la-bondad/"
+    ]
+  ],
+  "antetitulo": "Psicología de la conducta prosocial",
+  "h1": "Laboratorio de la <em>ayuda y la bondad</em>",
+  "bajada": "También ayudamos y cooperamos. Estos ejercicios toman a los Oliner, Darley y Latané, Lyubomirsky y Fowler y Christakis.",
+  "respuesta": "El laboratorio de la ayuda y la bondad propone ejercicios inspirados en Samuel y Pearl Oliner, Darley y Latané, Sonja Lyubomirsky y Fowler y Christakis: revisar a quién incluís en tu círculo de preocupación, pensar cuándo intervenís, planificar actos de bondad y notar cadenas de cooperación.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de la ayuda y la bondad",
+  "articulos": [
+    "autores-de-la-psicologia-de-la-conducta-prosocial",
+    "samuel-y-pearl-oliner-los-rescatadores",
+    "la-verdad-sobre-kitty-genovese",
+    "jamil-zaki-y-la-empatia-como-eleccion",
+    "el-voluntariado-y-el-bienestar",
+    "la-bondad-contagiosa"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios invitan a observar cuándo ayudás y cuándo no, sin culpa.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Los Oliner estudiaron la extensividad de los rescatadores. La historia real de Kitty Genovese muestra que alguien suele ayudar. Zaki, que la empatía se elige. Fowler y Christakis, que la bondad se contagia.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-de-la-conducta-prosocial/">los autores de la psicología de la conducta prosocial</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin juicio.</strong> Nadie ayuda siempre.</li>
+        <li><strong>A tu ritmo.</strong> Podés volver cuando quieras.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#circulo">Tu círculo de preocupación</a>
+      <a href="#intervenir">Cuándo intervenís</a>
+      <a href="#acto">Un acto de bondad</a>
+      <a href="#cadena">La cadena de bondad</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="circulo" aria-labelledby="t-circulo">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-circulo">Tu círculo de preocupación</h2>
+      <p class="lab-estacion__bajada">Los Oliner encontraron que los rescatadores incluían a personas de otros grupos.</p>
+      <form class="lab-tarjeta" data-lab-form="circulo" data-lab-form-titulo="Tu círculo de preocupación" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ci-quien">Un grupo de personas que me cuesta incluir en mi preocupación, y por qué</label><textarea class="lab-texto" id="ci-quien" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/samuel-y-pearl-oliner-los-rescatadores/">los Oliner</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="intervenir" aria-labelledby="t-intervenir">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-intervenir">Cuándo intervenís</h2>
+      <p class="lab-estacion__bajada">Cuando hay muchos testigos, cada uno se siente menos responsable. Pero alguien suele ayudar.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Ante alguien que necesita ayuda en la calle, suelo">
+          <label class="opcion"><input type="radio" name="pr-int" value="ayudo" checked><span>Ayudar</span></label>
+          <label class="opcion"><input type="radio" name="pr-int" value="espero"><span>Esperar a ver</span></label>
+          <label class="opcion"><input type="radio" name="pr-int" value="sigo"><span>Seguir de largo</span></label>
+          <label class="opcion"><input type="radio" name="pr-int" value="depende"><span>Depende</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="ayudo"><p>Me acerco.</p></div>
+        <div class="lab-panel" data-lab-panel="espero"><p>Si otro ayuda.</p></div>
+        <div class="lab-panel" data-lab-panel="sigo"><p>Por apuro o miedo.</p></div>
+        <div class="lab-panel" data-lab-panel="depende"><p>De la situación.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="intervenir" data-lab-form-titulo="Cuándo intervenís" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="in-que">Qué me haría intervenir más</label><textarea class="lab-texto" id="in-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/la-verdad-sobre-kitty-genovese/">Kitty Genovese</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="acto" aria-labelledby="t-acto">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-acto">Un acto de bondad</h2>
+      <p class="lab-estacion__bajada">Lyubomirsky mostró que planificar actos de bondad aumenta el bienestar.</p>
+      <form class="lab-tarjeta" data-lab-form="acto" data-lab-form-titulo="Un acto de bondad" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ac-plan">Un acto de bondad que voy a hacer esta semana</label><textarea class="lab-texto" id="ac-plan" rows="1"></textarea></div>
+          <div><label for="ac-desp">Cómo me sentí después</label><textarea class="lab-texto" id="ac-desp" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/sonja-lyubomirsky/">Sonja Lyubomirsky</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="cadena" aria-labelledby="t-cadena">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-cadena">La cadena de bondad</h2>
+      <p class="lab-estacion__bajada">Fowler y Christakis mostraron que la cooperación se contagia.</p>
+      <form class="lab-tarjeta" data-lab-form="cadena" data-lab-form-titulo="La cadena de bondad" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ca-rec">Un acto de bondad que recibí y que me llevó a ayudar a otro</label><textarea class="lab-texto" id="ca-rec" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/la-bondad-contagiosa/">la bondad contagiosa</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="prosocial-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Ayudar hace bien, pero no a costa de tu salud. Si sentís que ayudar te agota, también es importante cuidarte.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre ayuda y bondad: . También está el <a href="/laboratorio-de-los-dilemas-morales/">laboratorio de los dilemas morales</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Oliner, S. P. y Oliner, P. M. (1988). <em>The Altruistic Personality</em>.</li>
+        <li>Zaki, J. (2019). <em>The War for Kindness</em>.</li>
+        <li>Fowler, J. H. y Christakis, N. A. (2010). Cooperative behavior cascades.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}
