@@ -34,6 +34,8 @@ Dos compañeros de trabajo se conocen hace años y nunca hablaron de nada person
 - **Mostrarse no es contar todo.** Jourard hablaba de una autorrevelación adecuada: a la persona correcta, en el momento correcto.
 - **Cultura y género.** Sus estudios mostraron diferencias según el género y la cultura que hoy se discuten.
 
+Sobre contar secretos, leé [contar un secreto alivia](/recursos/contar-un-secreto-alivia/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la autorrevelación?

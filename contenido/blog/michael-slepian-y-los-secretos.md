@@ -33,6 +33,8 @@ Una persona que guarda hace años algo que le da vergüenza puede sentir alivio 
 
 Los estudios se basan en lo que las personas informan sobre sí mismas. No todos los secretos conviene contarlos a cualquiera: elegir con quién y cómo importa, sobre todo si contar implica riesgos.
 
+Para profundizar, leé [los autores de la psicología de los secretos](/recursos/autores-de-la-psicologia-de-los-secretos/).
+
 ## Preguntas frecuentes
 
 ### ¿Guardar secretos hace daño?

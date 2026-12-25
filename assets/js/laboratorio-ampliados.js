@@ -1558,6 +1558,13 @@
   {"t": "Mirar televisión suele generar muchas experiencias de flujo.", "r": "a", "e": "Csikszentmihalyi encontró pocas."},
   {"t": "El ocio serio implica perseverancia, habilidades e identidad.", "r": "b", "e": "Así lo describió Stebbins."}
   ]);
+  LAB.quiz("secretos-mitos", [
+  {"t": "Lo que más pesa de un secreto es pensar en él a solas.", "r": "b", "e": "Lo encontró Michael Slepian."},
+  {"t": "Privacidad y secreto son lo mismo.", "r": "a", "e": "La privacidad no implica engañar."},
+  {"t": "Enseñar a los chicos a distinguir sorpresas de secretos malos los protege.", "r": "b", "e": "Es parte de la prevención del abuso."},
+  {"t": "Los secretos familiares no afectan a quienes no los conocen.", "r": "a", "e": "Suelen percibir que algo no se dice."},
+  {"t": "El secreto profesional en terapia tiene excepciones cuando hay riesgo.", "r": "b", "e": "Por ejemplo, riesgo inminente para la vida."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},
