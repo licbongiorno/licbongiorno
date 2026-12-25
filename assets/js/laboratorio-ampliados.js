@@ -1411,6 +1411,13 @@
   {"t": "La piel tiene fibras que responden especialmente a las caricias lentas.", "r": "b", "e": "Son las fibras C táctiles."},
   {"t": "Perder el olfato no afecta el ánimo.", "r": "a", "e": "Se asocia con síntomas depresivos."}
   ]);
+  LAB.quiz("arrepentimiento-mitos", [
+  {"t": "A largo plazo, solemos arrepentirnos más de lo que no hicimos.", "r": "b", "e": "Lo encontraron Gilovich y Medvec."},
+  {"t": "Los medallistas de plata parecen siempre más felices que los de bronce.", "r": "a", "e": "El estudio de 1992 encontró lo contrario."},
+  {"t": "El pensamiento contrafáctico puede ayudar a prepararnos para el futuro.", "r": "b", "e": "Es la propuesta de Neal Roese."},
+  {"t": "Perder algo «por poco» suele doler más.", "r": "b", "e": "Es la heurística de simulación."},
+  {"t": "Los cinco arrepentimientos de Bronnie Ware vienen de un estudio científico grande.", "r": "a", "e": "Son un testimonio personal."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

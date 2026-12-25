@@ -35,6 +35,8 @@ Después de ver noticias de un accidente aéreo, alguien cree que volar es más 
 - **No reemplaza a Kahneman.** Su trabajo fue compartido. Más en [Daniel Kahneman](/recursos/daniel-kahneman/).
 - **Críticas.** Gigerenzer discutió la interpretación de los sesgos.
 
+Sobre la heurística de simulación, leé [Kahneman y Tversky: la heurística de simulación](/recursos/kahneman-y-tversky-la-heuristica-de-simulacion/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es una heurística?
