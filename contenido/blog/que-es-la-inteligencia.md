@@ -72,6 +72,8 @@ Para explorar otras facetas podés pasar por el [laboratorio de inteligencias m�
 
 Sobre la historia de su medición, leé [Alfred Binet](/recursos/alfred-binet/), [Charles Spearman](/recursos/charles-spearman/) y [el efecto Flynn](/recursos/james-flynn/).
 
+Para más autores, leé [los autores de la psicología de la inteligencia](/recursos/autores-de-la-psicologia-de-la-inteligencia/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la inteligencia según la psicología?

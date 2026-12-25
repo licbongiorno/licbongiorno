@@ -34,6 +34,8 @@ Una escuela usa un test para decidir qué chicos reciben apoyo extra. Binet apro
 
 - **Un uso desviado.** En Estados Unidos se usaron sus tests para clasificar inmigrantes y justificar esterilizaciones, contra su intención.
 
+Sobre quién adaptó su test, leé [Lewis Terman](/recursos/lewis-terman-y-los-superdotados/).
+
 ## Preguntas frecuentes
 
 ### ¿Para qué creó Binet su test?

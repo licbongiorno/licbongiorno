@@ -1390,6 +1390,13 @@
   {"t": "Lo que nos entristece se comparte más que lo que nos indigna.", "r": "a", "e": "Se comparte más lo que genera alta activación."},
   {"t": "Los rumores crecen cuando falta información clara.", "r": "b", "e": "Según DiFonzo y Bordia."}
   ]);
+  LAB.quiz("inteligencia-mitos", [
+  {"t": "Los chicos del estudio de Terman se volvieron casi todos genios eminentes.", "r": "a", "e": "A la mayoría le fue bien, pero pocos fueron eminentes."},
+  {"t": "El CI de desviación compara a una persona con otras de su edad.", "r": "b", "e": "Fue la propuesta de Wechsler."},
+  {"t": "La inteligencia de los 11 años se relaciona con la de los 77.", "r": "b", "e": "Lo mostró Deary con el censo escocés."},
+  {"t": "Los chicos con altas capacidades siempre tienen buenas notas.", "r": "a", "e": "Pueden aburrirse y tener bajo rendimiento."},
+  {"t": "Los test de CI miden la creatividad y la sabiduría.", "r": "a", "e": "No miden esas capacidades."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},
