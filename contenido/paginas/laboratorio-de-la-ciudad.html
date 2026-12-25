@@ -1,0 +1,155 @@
+<!--{
+  "ruta": "/laboratorio-de-la-ciudad/",
+  "titulo": "Laboratorio de la ciudad: tu barrio y tu mente",
+  "descripcion": "Ejercicios sobre la vida urbana: tu extraño familiar, un espacio que nadie cuida, el mapa de ruido de tu día y un refugio en la ciudad.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Ciudad",
+      "/laboratorio-de-la-ciudad/"
+    ]
+  ],
+  "antetitulo": "Psicología de la ciudad",
+  "h1": "Laboratorio de la <em>ciudad</em>",
+  "bajada": "La ciudad moldea cómo vivimos. Estos ejercicios toman a Milgram, Newman, Cohen y Faris y Dunham.",
+  "respuesta": "El laboratorio de la ciudad propone ejercicios inspirados en Stanley Milgram, Oscar Newman, Sheldon Cohen y la investigación sobre ciudad y salud mental: reconocer a tus extraños familiares, observar espacios descuidados, mapear el ruido de tu día y encontrar refugios urbanos.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de la ciudad",
+  "articulos": [
+    "autores-de-la-psicologia-de-la-ciudad",
+    "milgram-y-la-sobrecarga-urbana",
+    "oscar-newman-y-el-espacio-defendible",
+    "el-ruido-y-la-salud-mental",
+    "la-ciudad-y-la-salud-mental",
+    "la-teoria-de-las-ventanas-rotas"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios invitan a mirar tu barrio y tu ciudad con otros ojos.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Milgram describió la sobrecarga y el extraño familiar. Newman, el espacio defendible. Cohen estudió el ruido. Faris y Dunham, la ciudad y la salud mental.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-de-la-ciudad/">los autores de la psicología de la ciudad</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin juicio.</strong> Cada ciudad tiene lo suyo.</li>
+        <li><strong>A tu ritmo.</strong> Podés volver cuando quieras.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#extrano">Tu extraño familiar</a>
+      <a href="#espacio">Un espacio que nadie cuida</a>
+      <a href="#ruido">El mapa de ruido de tu día</a>
+      <a href="#refugio">Un refugio en la ciudad</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="extrano" aria-labelledby="t-extrano">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-extrano">Tu extraño familiar</h2>
+      <p class="lab-estacion__bajada">Milgram describió a personas que vemos siempre pero nunca saludamos.</p>
+      <form class="lab-tarjeta" data-lab-form="extrano" data-lab-form-titulo="Tu extraño familiar" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ex-quien">Alguien que veo seguido y nunca saludé. ¿Podría saludarlo?</label><textarea class="lab-texto" id="ex-quien" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/milgram-y-la-sobrecarga-urbana/">Milgram y la sobrecarga</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="espacio" aria-labelledby="t-espacio">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-espacio">Un espacio que nadie cuida</h2>
+      <p class="lab-estacion__bajada">Newman mostró que los espacios que nadie siente propios se deterioran.</p>
+      <form class="lab-tarjeta" data-lab-form="espacio" data-lab-form-titulo="Un espacio que nadie cuida" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="es-que">Un lugar de mi barrio que nadie cuida, y qué lo haría más propio</label><textarea class="lab-texto" id="es-que" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/oscar-newman-y-el-espacio-defendible/">Oscar Newman</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="ruido" aria-labelledby="t-ruido">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-ruido">El mapa de ruido de tu día</h2>
+      <p class="lab-estacion__bajada">El ruido afecta aunque nos acostumbremos.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="El ruido que más me afecta es">
+          <label class="opcion"><input type="radio" name="ci-rui" value="transito" checked><span>El tránsito</span></label>
+          <label class="opcion"><input type="radio" name="ci-rui" value="vecinos"><span>Los vecinos</span></label>
+          <label class="opcion"><input type="radio" name="ci-rui" value="trabajo"><span>El del trabajo</span></label>
+          <label class="opcion"><input type="radio" name="ci-rui" value="ninguno"><span>Ninguno</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="transito"><p>Autos, colectivos.</p></div>
+        <div class="lab-panel" data-lab-panel="vecinos"><p>Música, obras.</p></div>
+        <div class="lab-panel" data-lab-panel="trabajo"><p>Oficinas, máquinas.</p></div>
+        <div class="lab-panel" data-lab-panel="ninguno"><p>Vivo tranquilo.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="ruido" data-lab-form-titulo="El mapa de ruido de tu día" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="ru-que">Qué puedo hacer para reducirlo</label><textarea class="lab-texto" id="ru-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/el-ruido-y-la-salud-mental/">el ruido</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="refugio" aria-labelledby="t-refugio">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-refugio">Un refugio en la ciudad</h2>
+      <p class="lab-estacion__bajada">Los espacios verdes y tranquilos protegen la salud mental.</p>
+      <form class="lab-tarjeta" data-lab-form="refugio" data-lab-form-titulo="Un refugio en la ciudad" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="re-que">Un lugar de la ciudad donde me siento en calma</label><textarea class="lab-texto" id="re-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/la-ciudad-y-la-salud-mental/">la ciudad y la salud mental</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="ciudad-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si el ruido o el entorno te impiden dormir o te generan mucho malestar, consultá con un profesional.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre ciudad: . También está el <a href="/laboratorio-de-la-soledad/">laboratorio de la soledad</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Milgram, S. (1970). The experience of living in cities.</li>
+        <li>Newman, O. (1972). <em>Defensible Space</em>.</li>
+        <li>Faris, R. E. L. y Dunham, H. W. (1939). <em>Mental Disorders in Urban Areas</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

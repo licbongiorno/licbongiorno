@@ -71,6 +71,8 @@ Y una advertencia final: que muchas personas hayan obedecido no significa que se
 
 Para otros autores de la psicología social, leé [las corrientes de la psicología social](/recursos/corrientes-de-la-psicologia-social/).
 
+Sobre su estudio de la vida urbana, leé [Milgram y la sobrecarga urbana](/recursos/milgram-y-la-sobrecarga-urbana/).
+
 ## Preguntas frecuentes
 
 ### ¿Las descargas eran reales?

@@ -59,6 +59,8 @@ Un espacio mejor pensado puede ayudar, pero no reemplaza el tratamiento. Si la t
 
 Para otros cruces, leé [la psicología y otras ciencias](/recursos/la-psicologia-y-otras-ciencias/).
 
+Para más autores, leé [los autores de la psicología de la ciudad](/recursos/autores-de-la-psicologia-de-la-ciudad/).
+
 ## Preguntas frecuentes
 
 ### ¿La neuroarquitectura demuestra que un edificio puede curar?

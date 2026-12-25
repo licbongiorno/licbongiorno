@@ -1334,6 +1334,13 @@
   {"t": "Agregar puntos y medallas siempre aumenta la motivación.", "r": "a", "e": "Puede reducir el interés propio."},
   {"t": "Hay videojuegos que se prueban en ensayos clínicos como tratamientos.", "r": "b", "e": "Como SPARX o EndeavorRx."}
   ]);
+  LAB.quiz("ciudad-mitos", [
+  {"t": "El Universo 25 demuestra que la humanidad colapsará por superpoblación.", "r": "a", "e": "Los humanos tienen culturas y recursos que cambian la ecuación."},
+  {"t": "Aunque nos acostumbremos al ruido, el cuerpo sigue reaccionando.", "r": "b", "e": "Lo muestran los estudios sobre el sueño."},
+  {"t": "La política de tolerancia cero explica por completo la baja del delito en Nueva York.", "r": "a", "e": "El delito también bajó en ciudades sin esa política."},
+  {"t": "Crecer en la ciudad se asocia con más riesgo de psicosis.", "r": "b", "e": "Lo muestran varios metaanálisis."},
+  {"t": "Los espacios que nadie siente propios tienden a deteriorarse más.", "r": "b", "e": "Es la idea del espacio defendible."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

@@ -64,6 +64,8 @@ Hay mucho que leer con cuidado en esos datos. Son asociaciones; no sabemos con c
 
 Si sentís que la soledad, el cansancio o la ansiedad de vivir en la ciudad se vuelven constantes, afectan el sueño o el trabajo, o hace tiempo que no tenés con quién hablar, consultar puede ayudar. No hace falta mudarse para sentirse mejor, ni la ciudad es culpable de todo. Si tenés pensamientos de hacerte daño, pedí ayuda ahora: [ayuda urgente](/ayuda-urgente/).
 
+Para más autores, leé [los autores de la psicología de la ciudad](/recursos/autores-de-la-psicologia-de-la-ciudad/).
+
 ## Para seguir leyendo
 
 - Simmel, G. (1903). «Die Großstädte und das Geistesleben» («Las grandes urbes y la vida del espíritu»).
