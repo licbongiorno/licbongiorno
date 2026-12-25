@@ -1,0 +1,155 @@
+<!--{
+  "ruta": "/laboratorio-del-cine/",
+  "titulo": "Laboratorio del cine: las historias que te atrapan",
+  "descripcion": "Ejercicios sobre el cine: la película que te transportó, tu relación con el miedo, la película triste que volverías a ver y los spoilers.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Cine",
+      "/laboratorio-del-cine/"
+    ]
+  ],
+  "antetitulo": "Psicología del cine",
+  "h1": "Laboratorio del <em>cine</em>",
+  "bajada": "Sabemos que es ficción y aun así nos conmueve. Estos ejercicios toman a Green, Scrivner, Oliver y Leavitt.",
+  "respuesta": "El laboratorio del cine propone ejercicios inspirados en Melanie Green, Coltan Scrivner, Mary Beth Oliver y Jonathan Leavitt: recordar una película que te transportó, revisar tu relación con el miedo, pensar en una película triste que volverías a ver y tu postura sobre los spoilers.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio del cine",
+  "articulos": [
+    "autores-de-la-psicologia-del-cine",
+    "el-transporte-narrativo",
+    "el-placer-del-miedo",
+    "por-que-disfrutamos-las-peliculas-tristes",
+    "los-spoilers-arruinan-las-historias",
+    "el-efecto-kuleshov"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Tené a mano una película o una serie que te haya marcado. Estos ejercicios usan tus propias experiencias como espectador.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Green llamó transporte a perderse en una historia. Scrivner estudió el placer del miedo. Oliver, por qué apreciamos lo triste. Leavitt, que los spoilers no siempre arruinan.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-del-cine/">los autores de la psicología del cine</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin juicio.</strong> Todos los gustos valen.</li>
+        <li><strong>A tu ritmo.</strong> Podés volver cuando quieras.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#transporte">La película que te transportó</a>
+      <a href="#miedo">Tu relación con el miedo</a>
+      <a href="#triste">La película triste</a>
+      <a href="#spoiler">Los spoilers</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="transporte" aria-labelledby="t-transporte">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-transporte">La película que te transportó</h2>
+      <p class="lab-estacion__bajada">Green y Brock: el transporte puede cambiar nuestras creencias.</p>
+      <form class="lab-tarjeta" data-lab-form="transporte" data-lab-form-titulo="La película que te transportó" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="tr-cual">Una película o serie en la que me perdí, y qué me dejó pensando</label><textarea class="lab-texto" id="tr-cual" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/el-transporte-narrativo/">el transporte narrativo</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="miedo" aria-labelledby="t-miedo">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-miedo">Tu relación con el miedo</h2>
+      <p class="lab-estacion__bajada">Scrivner: el disfrute del terror es mayor con un miedo intermedio.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Con las películas de terror, yo">
+          <label class="opcion"><input type="radio" name="ci-mie" value="ama" checked><span>Las disfruto</span></label>
+          <label class="opcion"><input type="radio" name="ci-mie" value="aveces"><span>A veces</span></label>
+          <label class="opcion"><input type="radio" name="ci-mie" value="sufro"><span>Sufro</span></label>
+          <label class="opcion"><input type="radio" name="ci-mie" value="evito"><span>Las evito</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="ama"><p>Me encanta asustarme.</p></div>
+        <div class="lab-panel" data-lab-panel="aveces"><p>Depende del día.</p></div>
+        <div class="lab-panel" data-lab-panel="sufro"><p>Lo paso mal.</p></div>
+        <div class="lab-panel" data-lab-panel="evito"><p>No son para mí.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="miedo" data-lab-form-titulo="Tu relación con el miedo" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="mi-por">Qué creo que busco (o evito) en ellas</label><textarea class="lab-texto" id="mi-por" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/el-placer-del-miedo/">el placer del miedo</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="triste" aria-labelledby="t-triste">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-triste">La película triste</h2>
+      <p class="lab-estacion__bajada">Oliver: las películas tristes dan sentido y reflexión.</p>
+      <form class="lab-tarjeta" data-lab-form="triste" data-lab-form-titulo="La película triste" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="tri-cual">Una película triste que volvería a ver, y qué me hace pensar</label><textarea class="lab-texto" id="tri-cual" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/por-que-disfrutamos-las-peliculas-tristes/">las películas tristes</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="spoiler" aria-labelledby="t-spoiler">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-spoiler">Los spoilers</h2>
+      <p class="lab-estacion__bajada">Leavitt y Christenfeld: a veces saber el final aumenta el disfrute.</p>
+      <form class="lab-tarjeta" data-lab-form="spoiler" data-lab-form-titulo="Los spoilers" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="sp-que">Una historia que disfruté igual (o más) conociendo el final</label><textarea class="lab-texto" id="sp-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/los-spoilers-arruinan-las-historias/">los spoilers</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="cine-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si alguna historia te removió algo doloroso que no se va, hablarlo con alguien de confianza o con un profesional puede ayudar.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre cine: . También está el <a href="/laboratorio-de-la-lectura/">laboratorio de la lectura</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Green, M. C. y Brock, T. C. (2000). The role of transportation.</li>
+        <li>Hasson, U. et al. (2008). Neurocinematics.</li>
+        <li>Leavitt, J. D. y Christenfeld, N. (2011). Story spoilers don’t spoil stories.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

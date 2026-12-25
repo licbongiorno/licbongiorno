@@ -34,6 +34,8 @@ Dos personas ven el mismo choque y cuentan historias distintas. Münsterberg dir
 - **Una recepción hostil.** El jurista John Henry Wigmore lo criticó en 1909 por exagerar.
 - **Una figura discutida,** también por su defensa de Alemania antes de la Primera Guerra Mundial.
 
+Sobre la psicología del cine hoy, leé [los autores de la psicología del cine](/recursos/autores-de-la-psicologia-del-cine/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué dijo Münsterberg sobre los testigos?

@@ -1495,6 +1495,13 @@
   {"t": "Mantener el contacto con un padre preso puede proteger a los chicos.", "r": "b", "e": "Cuando es seguro, suele ayudar."},
   {"t": "Quienes dejan de delinquir suelen construir un relato de redención.", "r": "b", "e": "Lo encontró Shadd Maruna."}
   ]);
+  LAB.quiz("cine-mitos", [
+  {"t": "Los spoilers siempre arruinan el disfrute de una historia.", "r": "a", "e": "En un estudio, los cuentos con spoiler se disfrutaron más."},
+  {"t": "Al ver la misma película, los cerebros del público pueden sincronizarse.", "r": "b", "e": "Lo encontró Uri Hasson."},
+  {"t": "El contexto puede cambiar cómo interpretamos una misma cara.", "r": "b", "e": "Es el efecto Kuleshov."},
+  {"t": "A quienes les gusta el terror suelen disfrutar más con un miedo extremo.", "r": "a", "e": "El disfrute era mayor con miedo intermedio."},
+  {"t": "Perderse en una historia puede cambiar nuestras creencias.", "r": "b", "e": "Es el transporte narrativo."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

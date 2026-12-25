@@ -38,6 +38,8 @@ En 2016, Maria Panero y colegas repitieron los experimentos con más participant
 
 La ficción permite vivir otras vidas, nombrar emociones y pensar dilemas. Más en [la biblioterapia](/recursos/biblioterapia/).
 
+Sobre la inmersión en historias, leé [el transporte narrativo](/recursos/el-transporte-narrativo/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué tipo de lectura ayuda más?

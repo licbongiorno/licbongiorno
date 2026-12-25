@@ -62,6 +62,8 @@ Si querés explorar obras que cruzan estos temas, hay un espacio en [En la cultu
 
 Si una película o una serie te dejó removido durante días, o te trajo recuerdos que no podés acomodar, conversarlo con un profesional puede ayudar. Si estás atravesando un momento muy difícil y pensás en hacerte daño, mirá [ayuda urgente](/ayuda-urgente/) o llamá al Centro de Asistencia al Suicida, 135 (CABA y GBA) o 0800-345-1435 (todo el país).
 
+Para profundizar, leé [los autores de la psicología del cine](/recursos/autores-de-la-psicologia-del-cine/).
+
 ## Preguntas frecuentes
 
 ### ¿Ver películas puede ser una terapia?
