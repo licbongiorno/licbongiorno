@@ -63,6 +63,8 @@ Cuánto pueden predecir los puntajes poligénicos, cómo separar genes de ambien
 
 Que en tu familia haya depresión aumenta algo la probabilidad, pero no es una sentencia, y no se «hereda el trauma» de forma automática. Los antecedentes sirven para estar atento y consultar a tiempo. Si te preocupa un riesgo familiar, hablalo con un profesional de salud mental o con un genetista, y no te guíes por test comerciales de «genes de la felicidad» o «de la personalidad», que no tienen respaldo.
 
+Para más autores, leé [los autores de la genética conductual](/recursos/autores-de-la-genetica-conductual/).
+
 ## Preguntas frecuentes
 
 ### ¿Hay un gen de la depresión o de la ansiedad?

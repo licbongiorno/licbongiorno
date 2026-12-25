@@ -34,6 +34,8 @@ Dos hermanas criadas juntas: una tuvo una maestra que la marcó, la otra no. Plo
 - **Heredabilidad no es destino.** Describe poblaciones, no personas, y cambia según el ambiente.
 - **Críticas.** Muchos cuestionan el uso de puntajes poligénicos en educación por su baja predicción individual y sus riesgos éticos.
 
+Para más autores, leé [los autores de la genética conductual](/recursos/autores-de-la-genetica-conductual/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la heredabilidad?

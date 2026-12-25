@@ -1,0 +1,155 @@
+<!--{
+  "ruta": "/laboratorio-de-genes-y-ambiente/",
+  "titulo": "Laboratorio de genes y ambiente",
+  "descripcion": "Ejercicios sobre herencia y ambiente: lo que heredaste de tu familia, lo que cambió el ambiente, los mitos del gen y tu margen de cambio.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Genes y ambiente",
+      "/laboratorio-de-genes-y-ambiente/"
+    ]
+  ],
+  "antetitulo": "Genética conductual",
+  "h1": "Laboratorio de <em>genes y ambiente</em>",
+  "bajada": "Los genes no son destino. Estos ejercicios toman a Bouchard, Turkheimer, Moffitt y Plomin.",
+  "respuesta": "El laboratorio de genes y ambiente propone ejercicios inspirados en Thomas Bouchard, Eric Turkheimer, Terrie Moffitt y Robert Plomin: reconocer lo que heredaste de tu familia, ver cómo el ambiente lo moldeó, revisar mitos sobre los genes y pensar tu margen de cambio.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de genes y ambiente",
+  "articulos": [
+    "autores-de-la-genetica-conductual",
+    "bouchard-y-los-gemelos-de-minnesota",
+    "que-significa-la-heredabilidad",
+    "el-estudio-dunedin",
+    "los-puntajes-poligenicos",
+    "el-invierno-del-hambre-holandes"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios no evalúan tus genes. Invitan a pensar cómo se combinan herencia y ambiente en tu historia.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Bouchard estudió gemelos criados por separado. Turkheimer mostró que la heredabilidad depende del ambiente. Moffitt siguió a una generación desde la infancia. Plomin, que muchos genes tienen efectos pequeños.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-genetica-conductual/">los autores de la genética conductual</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin juicio.</strong> Nadie elige sus genes ni su infancia.</li>
+        <li><strong>A tu ritmo.</strong> Podés volver cuando quieras.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#herencia">Lo que heredaste</a>
+      <a href="#ambiente">Lo que cambió el ambiente</a>
+      <a href="#mitos">Los mitos del gen</a>
+      <a href="#cambio">Tu margen de cambio</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="herencia" aria-labelledby="t-herencia">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-herencia">Lo que heredaste</h2>
+      <p class="lab-estacion__bajada">Los gemelos de Minnesota se parecían en mucho más que la cara.</p>
+      <form class="lab-tarjeta" data-lab-form="herencia" data-lab-form-titulo="Lo que heredaste" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="he-que">Un rasgo o gusto que comparto con mi familia y no sé si es herencia o costumbre</label><textarea class="lab-texto" id="he-que" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/bouchard-y-los-gemelos-de-minnesota/">los gemelos de Minnesota</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="ambiente" aria-labelledby="t-ambiente">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-ambiente">Lo que cambió el ambiente</h2>
+      <p class="lab-estacion__bajada">Turkheimer mostró que el ambiente cambia cuánto pesan los genes.</p>
+      <form class="lab-tarjeta" data-lab-form="ambiente" data-lab-form-titulo="Lo que cambió el ambiente" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="am-que">Algo de mi ambiente (escuela, barrio, una persona) que cambió mi camino</label><textarea class="lab-texto" id="am-que" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/que-significa-la-heredabilidad/">la heredabilidad</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-mitos">Los mitos del gen</h2>
+      <p class="lab-estacion__bajada">No hay un gen de la depresión ni de la inteligencia.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Cuando escucho «es genético», pienso que">
+          <label class="opcion"><input type="radio" name="ge-mit" value="fijo" checked><span>No se puede cambiar</span></label>
+          <label class="opcion"><input type="radio" name="ge-mit" value="prob"><span>Es una probabilidad</span></label>
+          <label class="opcion"><input type="radio" name="ge-mit" value="nose"><span>No sé</span></label>
+          <label class="opcion"><input type="radio" name="ge-mit" value="excusa"><span>Es una excusa</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="fijo"><p>Es destino.</p></div>
+        <div class="lab-panel" data-lab-panel="prob"><p>Influye, no determina.</p></div>
+        <div class="lab-panel" data-lab-panel="nose"><p>Me confunde.</p></div>
+        <div class="lab-panel" data-lab-panel="excusa"><p>Se usa para justificar.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="mitos" data-lab-form-titulo="Los mitos del gen" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="mi-que">Una frase sobre la herencia que escuché en mi familia</label><textarea class="lab-texto" id="mi-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/los-puntajes-poligenicos/">los puntajes poligénicos</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="cambio" aria-labelledby="t-cambio">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-cambio">Tu margen de cambio</h2>
+      <p class="lab-estacion__bajada">El estudio Dunedin mostró que la infancia influye, pero muchas personas cambian.</p>
+      <form class="lab-tarjeta" data-lab-form="cambio" data-lab-form-titulo="Tu margen de cambio" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ca-que">Algo que cambié de mí, aunque «venía de familia»</label><textarea class="lab-texto" id="ca-que" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/el-estudio-dunedin/">el estudio Dunedin</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="genes-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si te preocupa una enfermedad con componente hereditario, consultá con un profesional de la salud.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre genes y ambiente: . También está el <a href="/laboratorio-de-la-inteligencia-y-la-herencia/">laboratorio de inteligencia y herencia</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Bouchard, T. J. et al. (1990). Sources of human psychological differences.</li>
+        <li>Turkheimer, E. et al. (2003). Socioeconomic status modifies heritability of IQ in young children.</li>
+        <li>Plomin, R. (2018). <em>Blueprint</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

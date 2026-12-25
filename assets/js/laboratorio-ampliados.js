@@ -1418,6 +1418,13 @@
   {"t": "Perder algo «por poco» suele doler más.", "r": "b", "e": "Es la heurística de simulación."},
   {"t": "Los cinco arrepentimientos de Bronnie Ware vienen de un estudio científico grande.", "r": "a", "e": "Son un testimonio personal."}
   ]);
+  LAB.quiz("genes-mitos", [
+  {"t": "Si un rasgo es muy heredable, no se puede cambiar.", "r": "a", "e": "La altura es heredable y aumentó con la nutrición."},
+  {"t": "La heredabilidad describe diferencias en una población, no en una persona.", "r": "b", "e": "Es una medida de poblaciones."},
+  {"t": "Hay un único gen que causa la depresión.", "r": "a", "e": "Intervienen miles de variantes con efectos pequeños, y el ambiente."},
+  {"t": "La desnutrición antes de nacer puede dejar efectos durante décadas.", "r": "b", "e": "Lo mostró el invierno del hambre holandés."},
+  {"t": "El autocontrol en la infancia se asoció con la salud adulta en el estudio Dunedin.", "r": "b", "e": "Según Moffitt y colegas."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},
