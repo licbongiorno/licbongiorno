@@ -1362,6 +1362,13 @@
   {"t": "Los animales también juegan.", "r": "b", "e": "Por eso Huizinga dice que el juego es anterior a la cultura."},
   {"t": "Está probado que la falta de juego libre causa la ansiedad infantil.", "r": "a", "e": "Gray lo propone como hipótesis; los datos son correlacionales."}
   ]);
+  LAB.quiz("ia-mitos", [
+  {"t": "Después de ver equivocarse a un algoritmo, solemos desconfiar de él aunque sea más preciso que una persona.", "r": "b", "e": "Es la aversión a los algoritmos."},
+  {"t": "Un chatbot puede reemplazar por completo a un psicólogo.", "r": "a", "e": "Puede complementar, no reemplazar."},
+  {"t": "Las personas solas tienden más a atribuir mente a las máquinas.", "r": "b", "e": "Según Epley y colegas."},
+  {"t": "Si un sistema automático funcionó bien mucho tiempo, conviene dejar de vigilarlo.", "r": "a", "e": "Es la complacencia que describió Parasuraman."},
+  {"t": "Turing propuso evaluar si una máquina puede pasar por humana en una conversación.", "r": "b", "e": "Es el juego de la imitación."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

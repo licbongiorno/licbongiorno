@@ -36,6 +36,8 @@ Alguien que le cuenta sus problemas a un chatbot y siente alivio. Weizenbaum ped
 - **Los chatbots no reemplazan la terapia.** Si estás en riesgo, mirá la página de [ayuda urgente](/ayuda-urgente/).
 - Más en [la inteligencia artificial](/recursos/psicologia-de-la-inteligencia-artificial/).
 
+Para más autores, leé [los autores de la psicología de la inteligencia artificial](/recursos/autores-de-la-psicologia-de-la-inteligencia-artificial/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué era ELIZA?

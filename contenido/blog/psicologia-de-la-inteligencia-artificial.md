@@ -84,6 +84,8 @@ Sobre el primer chatbot y su advertencia, leé [Joseph Weizenbaum y ELIZA](/recu
 
 Sobre la historia de la mente como computadora, leé [la ciencia cognitiva](/recursos/la-ciencia-cognitiva/).
 
+Para más autores, leé [los autores de la psicología de la inteligencia artificial](/recursos/autores-de-la-psicologia-de-la-inteligencia-artificial/).
+
 ## Preguntas frecuentes
 
 ### ¿Un chatbot puede reemplazar a un psicólogo?

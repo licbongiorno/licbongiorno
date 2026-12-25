@@ -1,0 +1,155 @@
+<!--{
+  "ruta": "/laboratorio-de-la-mente-y-la-ia/",
+  "titulo": "Laboratorio de la mente y la IA",
+  "descripcion": "Ejercicios sobre tu relación con la inteligencia artificial: cuánto confiás, cuándo verificás, qué le atribuís y qué lugar ocupa en tus vínculos.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Mente e IA",
+      "/laboratorio-de-la-mente-y-la-ia/"
+    ]
+  ],
+  "antetitulo": "Psicología de la inteligencia artificial",
+  "h1": "Laboratorio de la <em>mente y la IA</em>",
+  "bajada": "Nos relacionamos con máquinas que parecen pensar. Estos ejercicios toman a Dietvorst, Parasuraman, Epley y Turkle.",
+  "respuesta": "El laboratorio de la mente y la IA propone ejercicios inspirados en Berkeley Dietvorst, Raja Parasuraman, Nicholas Epley y Sherry Turkle: revisar cuánto confiás en las máquinas, cuándo verificás lo que dicen, qué cualidades humanas les atribuís y qué lugar ocupan en tus vínculos.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de la mente y la IA",
+  "articulos": [
+    "autores-de-la-psicologia-de-la-inteligencia-artificial",
+    "la-aversion-a-los-algoritmos",
+    "el-sesgo-de-automatizacion",
+    "por-que-atribuimos-mente-a-las-maquinas",
+    "los-companeros-de-ia-y-los-vinculos",
+    "los-chatbots-terapeuticos-que-dice-la-evidencia"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios sirven para observar tu relación con la tecnología, no para juzgarla.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Dietvorst describió la aversión a los algoritmos. Parasuraman, el exceso de confianza. Epley, por qué vemos mente en las máquinas. Turkle, la compañía sin exigencias.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-de-la-inteligencia-artificial/">los autores de la psicología de la inteligencia artificial</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin juicio.</strong> Todos usamos tecnología.</li>
+        <li><strong>A tu ritmo.</strong> Podés volver cuando quieras.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#confianza">Cuánto confiás</a>
+      <a href="#verificar">Cuándo verificar</a>
+      <a href="#mente">Qué le atribuís</a>
+      <a href="#vinculos">Su lugar en tus vínculos</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="confianza" aria-labelledby="t-confianza">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-confianza">Cuánto confiás</h2>
+      <p class="lab-estacion__bajada">A veces desconfiamos de más y a veces confiamos de más.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Cuando una IA me da una respuesta, suelo">
+          <label class="opcion"><input type="radio" name="ia-con" value="creo" checked><span>Creerla</span></label>
+          <label class="opcion"><input type="radio" name="ia-con" value="verifico"><span>Verificarla</span></label>
+          <label class="opcion"><input type="radio" name="ia-con" value="desconfio"><span>Desconfiar</span></label>
+          <label class="opcion"><input type="radio" name="ia-con" value="depende"><span>Depende</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="creo"><p>Si suena bien.</p></div>
+        <div class="lab-panel" data-lab-panel="verifico"><p>Busco otra fuente.</p></div>
+        <div class="lab-panel" data-lab-panel="desconfio"><p>Prefiero lo humano.</p></div>
+        <div class="lab-panel" data-lab-panel="depende"><p>Del tema.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="confianza" data-lab-form-titulo="Cuánto confiás" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="co-ej">Una vez que una máquina me equivocó o acertó</label><textarea class="lab-texto" id="co-ej" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/el-sesgo-de-automatizacion/">el sesgo de automatización</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="verificar" aria-labelledby="t-verificar">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-verificar">Cuándo verificar</h2>
+      <p class="lab-estacion__bajada">El sesgo de automatización nos hace seguir a la máquina sin pensar.</p>
+      <form class="lab-tarjeta" data-lab-form="verificar" data-lab-form-titulo="Cuándo verificar" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ve-que">Un tipo de decisión en la que siempre voy a verificar lo que diga una IA</label><textarea class="lab-texto" id="ve-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/la-aversion-a-los-algoritmos/">la aversión a los algoritmos</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mente" aria-labelledby="t-mente">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-mente">Qué le atribuís</h2>
+      <p class="lab-estacion__bajada">Epley mostró que atribuimos mente a lo que conversa.</p>
+      <form class="lab-tarjeta" data-lab-form="mente" data-lab-form-titulo="Qué le atribuís" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="me-que">Algo humano que siento o atribuyo a una máquina que uso</label><textarea class="lab-texto" id="me-que" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/por-que-atribuimos-mente-a-las-maquinas/">el antropomorfismo</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="vinculos" aria-labelledby="t-vinculos">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-vinculos">Su lugar en tus vínculos</h2>
+      <p class="lab-estacion__bajada">Turkle advirtió sobre la compañía sin exigencias.</p>
+      <form class="lab-tarjeta" data-lab-form="vinculos" data-lab-form-titulo="Su lugar en tus vínculos" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="vi-que">Qué busco cuando converso con una IA, y si podría encontrarlo también en una persona</label><textarea class="lab-texto" id="vi-que" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/los-companeros-de-ia-y-los-vinculos/">los compañeros de IA</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="ia-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si estás en crisis, no recurras a un chatbot: llamá al 135 o al 0800-345-1435, o al 911. Mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre inteligencia artificial: . También está el <a href="/laboratorio-de-la-persuasion/">laboratorio de la persuasión</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Dietvorst, B. J. et al. (2015). Algorithm aversion.</li>
+        <li>Epley, N. et al. (2007). On seeing human.</li>
+        <li>Turkle, S. (2011). <em>Alone Together</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}
