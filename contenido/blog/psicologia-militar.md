@@ -70,6 +70,8 @@ Si viviste una guerra o una situación de combate, o convivís con alguien que s
 
 Si tenés pensamientos de hacerte daño, pedí ayuda ahora: llamá al 911, al Centro de Asistencia al Suicida (135 en CABA y GBA, o 0800-345-1435 en todo el país) o a la Línea de Salud Mental 0800-999-0091. Más teléfonos en [ayuda urgente](/ayuda-urgente/).
 
+Para más autores, leé [los autores de la psicología de la guerra](/recursos/autores-de-la-psicologia-de-la-guerra/).
+
 ## Para seguir
 
 Ubicá este campo en el [mapa de la psicología](/recursos/mapa-de-la-psicologia/) y buscá los términos en el [glosario clínico](/glosario-clinico/). Áreas vecinas: [psicología de emergencias y desastres](/recursos/psicologia-de-emergencias-y-desastres/) y [El cuerpo lleva la cuenta](/recursos/el-cuerpo-lleva-la-cuenta/).

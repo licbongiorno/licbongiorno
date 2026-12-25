@@ -1,0 +1,155 @@
+<!--{
+  "ruta": "/laboratorio-de-la-guerra-y-el-regreso/",
+  "titulo": "Laboratorio de la guerra y el regreso",
+  "descripcion": "Ejercicios para pensar el trauma de guerra y otras experiencias extremas: la herida moral, el regreso, el apoyo y la memoria.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Guerra y regreso",
+      "/laboratorio-de-la-guerra-y-el-regreso/"
+    ]
+  ],
+  "antetitulo": "Psicología de la guerra",
+  "h1": "Laboratorio de la <em>guerra y el regreso</em>",
+  "bajada": "La guerra deja huellas. Estos ejercicios toman a Rivers, Shay, Junger y la experiencia de los veteranos.",
+  "respuesta": "El laboratorio de la guerra y el regreso propone ejercicios inspirados en W. H. R. Rivers, Jonathan Shay, Sebastian Junger y los veteranos de Malvinas: reconocer cargas morales, pensar el regreso a la vida cotidiana, identificar apoyos y cuidar la memoria.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de la guerra y el regreso",
+  "articulos": [
+    "autores-de-la-psicologia-de-la-guerra",
+    "jonathan-shay-y-el-dano-moral",
+    "el-regreso-a-casa-despues-de-la-guerra",
+    "w-h-r-rivers-y-el-shell-shock",
+    "los-veteranos-de-malvinas",
+    "vietnam-y-el-reconocimiento-del-estres-postraumatico"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios sirven para veteranos, sus familias y quienes quieran entender. Si algo te desborda, pará.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Rivers escuchó a los soldados. Shay describió el daño moral. Junger, la dificultad de volver. Los veteranos de Malvinas, la importancia del reconocimiento.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-de-la-guerra/">los autores de la psicología de la guerra</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin juicio.</strong> Cada experiencia es única.</li>
+        <li><strong>A tu ritmo.</strong> Podés volver cuando quieras.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#carga">Una carga moral</a>
+      <a href="#regreso">El regreso</a>
+      <a href="#apoyo">Tus apoyos</a>
+      <a href="#memoria">La memoria</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="carga" aria-labelledby="t-carga">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-carga">Una carga moral</h2>
+      <p class="lab-estacion__bajada">Shay describió el daño moral: la herida de traicionar los propios valores. Vale también fuera de la guerra.</p>
+      <form class="lab-tarjeta" data-lab-form="carga" data-lab-form-titulo="Una carga moral" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ca-que">Algo que hice o vi que todavía me pesa, y qué necesitaría para repararlo</label><textarea class="lab-texto" id="ca-que" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/jonathan-shay-y-el-dano-moral/">Jonathan Shay</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="regreso" aria-labelledby="t-regreso">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-regreso">El regreso</h2>
+      <p class="lab-estacion__bajada">Volver de una experiencia extrema es difícil.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Lo que más cuesta al volver es">
+          <label class="opcion"><input type="radio" name="gu-reg" value="alerta" checked><span>Bajar la alerta</span></label>
+          <label class="opcion"><input type="radio" name="gu-reg" value="contar"><span>Contar</span></label>
+          <label class="opcion"><input type="radio" name="gu-reg" value="rol"><span>Encontrar un rol</span></label>
+          <label class="opcion"><input type="radio" name="gu-reg" value="familia"><span>La familia</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="alerta"><p>Seguir tenso.</p></div>
+        <div class="lab-panel" data-lab-panel="contar"><p>No me entienden.</p></div>
+        <div class="lab-panel" data-lab-panel="rol"><p>Falta propósito.</p></div>
+        <div class="lab-panel" data-lab-panel="familia"><p>Todo cambió.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="regreso" data-lab-form-titulo="El regreso" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="re-ayu">Qué me ayudaría</label><textarea class="lab-texto" id="re-ayu" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/el-regreso-a-casa-despues-de-la-guerra/">el regreso a casa</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="apoyo" aria-labelledby="t-apoyo">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-apoyo">Tus apoyos</h2>
+      <p class="lab-estacion__bajada">El apoyo social es uno de los factores que más protege.</p>
+      <form class="lab-tarjeta" data-lab-form="apoyo" data-lab-form-titulo="Tus apoyos" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ap-quien">Dos personas o grupos con quienes puedo hablar</label><textarea class="lab-texto" id="ap-quien" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/el-regreso-a-casa-despues-de-la-guerra/">el regreso a casa</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="memoria" aria-labelledby="t-memoria">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-memoria">La memoria</h2>
+      <p class="lab-estacion__bajada">El reconocimiento ayuda a sanar.</p>
+      <form class="lab-tarjeta" data-lab-form="memoria" data-lab-form-titulo="La memoria" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="me-que">Qué me gustaría que se recuerde de lo que viví o de lo que vivió alguien cercano</label><textarea class="lab-texto" id="me-que" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/los-veteranos-de-malvinas/">los veteranos de Malvinas</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="guerra-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si estás en riesgo, llamá al 135 o al 0800-345-1435, o al 911 en una emergencia. Mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre guerra: . También está el <a href="/laboratorio-de-emergencias-y-desastres/">laboratorio de emergencias y desastres</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Shay, J. (1994). <em>Achilles in Vietnam</em>.</li>
+        <li>Herman, J. L. (1992). <em>Trauma and Recovery</em>.</li>
+        <li>Junger, S. (2016). <em>Tribe</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

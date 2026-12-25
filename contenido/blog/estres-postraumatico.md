@@ -59,6 +59,8 @@ Si hace más de un mes que los síntomas siguen y te afectan el sueño, el traba
 
 Sobre lo que pasa después de un desastre, leé [los autores de la psicología de emergencias](/recursos/autores-de-la-psicologia-de-emergencias/).
 
+Sobre la historia del diagnóstico, leé [Vietnam y el reconocimiento del estrés postraumático](/recursos/vietnam-y-el-reconocimiento-del-estres-postraumatico/).
+
 ## Preguntas frecuentes
 
 ### ¿Cuánto tiempo después de un trauma puede aparecer el estrés postraumático?

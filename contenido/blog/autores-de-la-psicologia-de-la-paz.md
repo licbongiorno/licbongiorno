@@ -51,6 +51,8 @@ El sitio ya tiene artículos sobre [la psicología de la paz y los conflictos](/
 - **No todo conflicto es malo.** Puede ser una oportunidad de cambio.
 - **Paz no es silencio.** Sin justicia, la paz es frágil.
 
+Sobre las huellas de la guerra, leé [los autores de la psicología de la guerra](/recursos/autores-de-la-psicologia-de-la-guerra/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué estudia la psicología de la paz?

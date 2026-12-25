@@ -1341,6 +1341,13 @@
   {"t": "Crecer en la ciudad se asocia con más riesgo de psicosis.", "r": "b", "e": "Lo muestran varios metaanálisis."},
   {"t": "Los espacios que nadie siente propios tienden a deteriorarse más.", "r": "b", "e": "Es la idea del espacio defendible."}
   ]);
+  LAB.quiz("guerra-mitos", [
+  {"t": "El trauma de guerra es una muestra de cobardía.", "r": "a", "e": "Rivers y la psiquiatría posterior mostraron que es una reacción a experiencias extremas."},
+  {"t": "El estrés postraumático se incluyó en el DSM en 1980, en parte por la lucha de veteranos de Vietnam.", "r": "b", "e": "Así fue."},
+  {"t": "El daño moral se centra en la culpa y la traición más que en el miedo.", "r": "b", "e": "Según Shay y Litz."},
+  {"t": "Está comprobado que solo el 15 % de los soldados disparaba en la Segunda Guerra.", "r": "a", "e": "Los datos de Marshall fueron cuestionados."},
+  {"t": "El apoyo social después del trauma protege del estrés postraumático.", "r": "b", "e": "Es uno de los factores más fuertes."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},
