@@ -1355,6 +1355,13 @@
   {"t": "La aporofobia es el rechazo a las personas pobres.", "r": "b", "e": "La palabra la acuñó Adela Cortina."},
   {"t": "La relación entre pobreza y depresión va en ambos sentidos.", "r": "b", "e": "Según la revisión de Ridley y colegas."}
   ]);
+  LAB.quiz("juego-mitos", [
+  {"t": "Jugar es una pérdida de tiempo para los adultos.", "r": "a", "e": "El juego se asocia con bienestar y creatividad."},
+  {"t": "El juego brusco casi siempre termina en peleas reales.", "r": "a", "e": "Pellegrini encontró que en la mayoría de los casos no."},
+  {"t": "En el juego simbólico, los chicos aprenden a separar el significado del objeto.", "r": "b", "e": "Según Vygotsky."},
+  {"t": "Los animales también juegan.", "r": "b", "e": "Por eso Huizinga dice que el juego es anterior a la cultura."},
+  {"t": "Está probado que la falta de juego libre causa la ansiedad infantil.", "r": "a", "e": "Gray lo propone como hipótesis; los datos son correlacionales."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

@@ -1,0 +1,155 @@
+<!--{
+  "ruta": "/laboratorio-del-juego/",
+  "titulo": "Laboratorio del juego: volver a jugar",
+  "descripcion": "Ejercicios para recuperar el juego: tu historia de juego, tu tipo de juego favorito, un rato de juego libre y observar el juego de los chicos.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Juego",
+      "/laboratorio-del-juego/"
+    ]
+  ],
+  "antetitulo": "Psicología del juego",
+  "h1": "Laboratorio del <em>juego</em>",
+  "bajada": "Jugar no es una pérdida de tiempo. Estos ejercicios toman a Brown, Caillois, Gray y Vygotsky.",
+  "respuesta": "El laboratorio del juego propone ejercicios inspirados en Stuart Brown, Roger Caillois, Peter Gray y Lev Vygotsky: recordar tu historia de juego, identificar qué tipo de juego preferís, darte un rato de juego libre y observar cómo juegan los chicos.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio del juego",
+  "articulos": [
+    "autores-de-la-psicologia-del-juego",
+    "stuart-brown-y-el-juego-en-los-adultos",
+    "roger-caillois-y-los-tipos-de-juego",
+    "peter-gray-y-el-juego-libre",
+    "vygotsky-y-el-juego-simbolico",
+    "el-juego-brusco"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios son para recuperar el juego, a cualquier edad.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Brown propone recuperar la historia de juego. Caillois clasificó los juegos. Gray defiende el juego libre. Vygotsky vio en el juego una zona de desarrollo.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-del-juego/">los autores de la psicología del juego</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin examen.</strong> No hay forma correcta de jugar.</li>
+        <li><strong>A tu ritmo.</strong> Podés volver cuando quieras.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#historia">Tu historia de juego</a>
+      <a href="#tipo">Tu tipo de juego</a>
+      <a href="#libre">Un rato de juego libre</a>
+      <a href="#chicos">Observar el juego de los chicos</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="historia" aria-labelledby="t-historia">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-historia">Tu historia de juego</h2>
+      <p class="lab-estacion__bajada">Brown propone recordar a qué jugabas de chico.</p>
+      <form class="lab-tarjeta" data-lab-form="historia" data-lab-form-titulo="Tu historia de juego" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="hi-que">A qué jugaba de chico y qué sentía</label><textarea class="lab-texto" id="hi-que" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/stuart-brown-y-el-juego-en-los-adultos/">Stuart Brown</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="tipo" aria-labelledby="t-tipo">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-tipo">Tu tipo de juego</h2>
+      <p class="lab-estacion__bajada">Caillois distinguió competencia, azar, simulacro y vértigo.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="El juego que más disfruto es de">
+          <label class="opcion"><input type="radio" name="ju-tip" value="agon" checked><span>Competencia</span></label>
+          <label class="opcion"><input type="radio" name="ju-tip" value="alea"><span>Azar</span></label>
+          <label class="opcion"><input type="radio" name="ju-tip" value="mimicry"><span>Simulacro</span></label>
+          <label class="opcion"><input type="radio" name="ju-tip" value="ilinx"><span>Vértigo</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="agon"><p>Ganar con habilidad.</p></div>
+        <div class="lab-panel" data-lab-panel="alea"><p>Probar suerte.</p></div>
+        <div class="lab-panel" data-lab-panel="mimicry"><p>Ser otro, actuar.</p></div>
+        <div class="lab-panel" data-lab-panel="ilinx"><p>Sentir velocidad o mareo.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="tipo" data-lab-form-titulo="Tu tipo de juego" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="ti-ej">Un ejemplo</label><textarea class="lab-texto" id="ti-ej" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/roger-caillois-y-los-tipos-de-juego/">Roger Caillois</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="libre" aria-labelledby="t-libre">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-libre">Un rato de juego libre</h2>
+      <p class="lab-estacion__bajada">Gray defiende el juego sin objetivo ni supervisión.</p>
+      <form class="lab-tarjeta" data-lab-form="libre" data-lab-form-titulo="Un rato de juego libre" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="li-que">Algo que voy a hacer esta semana solo por placer, sin objetivo</label><textarea class="lab-texto" id="li-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/peter-gray-y-el-juego-libre/">Peter Gray</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="chicos" aria-labelledby="t-chicos">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-chicos">Observar el juego de los chicos</h2>
+      <p class="lab-estacion__bajada">Vygotsky mostró que en el juego simbólico los chicos ensayan ser más grandes.</p>
+      <form class="lab-tarjeta" data-lab-form="chicos" data-lab-form-titulo="Observar el juego de los chicos" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ch-obs">Un juego de chicos que observé y qué podrían estar aprendiendo</label><textarea class="lab-texto" id="ch-obs" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/vygotsky-y-el-juego-simbolico/">Vygotsky y el juego</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="juego-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si notás que ya nada te da placer, puede ser señal de depresión. Consultá con un profesional.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre juego: . También está el <a href="/laboratorio-de-los-videojuegos/">laboratorio de los videojuegos</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Huizinga, J. (1938). <em>Homo ludens</em>.</li>
+        <li>Caillois, R. (1958). <em>Los juegos y los hombres</em>.</li>
+        <li>Gray, P. (2013). <em>Free to Learn</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

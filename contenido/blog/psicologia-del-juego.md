@@ -66,6 +66,8 @@ Sobre el juego autónomo en la primera infancia, leé [Emmi Pikler](/recursos/em
 
 Sobre el juego como terapia, leé [los autores de la terapia de juego](/recursos/autores-de-la-terapia-de-juego/).
 
+Para más autores, leé [los autores de la psicología del juego](/recursos/autores-de-la-psicologia-del-juego/).
+
 ## Preguntas frecuentes
 
 ### ¿Jugar es una pérdida de tiempo?

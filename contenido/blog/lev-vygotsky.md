@@ -80,6 +80,8 @@ Sobre la voz con la que pensamos, leé [el habla interna](/recursos/el-habla-int
 
 Sobre sus ideas sobre la discapacidad, leé [Vygotsky y la defectología](/recursos/vygotsky-y-la-defectologia/).
 
+Sobre sus ideas acerca del juego, leé [Vygotsky y el juego simbólico](/recursos/vygotsky-y-el-juego-simbolico/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la zona de desarrollo próximo?

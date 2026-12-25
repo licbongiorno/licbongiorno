@@ -33,6 +33,8 @@ Los juegos de lucha entre hermanos, las cosquillas y las persecuciones con risas
 
 Llamar «risa» a esos chillidos es una interpretación; otros investigadores prefieren hablar de vocalizaciones asociadas a estados positivos. Los estudios implicaron manipular animales de laboratorio, aunque de forma placentera para ellos.
 
+Sobre el juego de lucha en chicos, leé [el juego brusco](/recursos/el-juego-brusco/).
+
 ## Preguntas frecuentes
 
 ### ¿Las ratas se ríen de verdad?
