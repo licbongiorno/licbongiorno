@@ -1544,6 +1544,13 @@
   {"t": "Un ritual breve antes de un desafío puede reducir la ansiedad.", "r": "b", "e": "Lo mostró Alison Wood Brooks."},
   {"t": "Según Mauss, el don implica dar, recibir y devolver.", "r": "b", "e": "Es la triple obligación del don."}
   ]);
+  LAB.quiz("orgullo-mitos", [
+  {"t": "Todo orgullo es negativo.", "r": "a", "e": "Tracy distinguió el orgullo auténtico, que es sano, del arrogante."},
+  {"t": "Atletas ciegos de nacimiento hacen el gesto de victoria al ganar.", "r": "b", "e": "Lo encontraron Tracy y Matsumoto."},
+  {"t": "Ser humilde es tener baja autoestima.", "r": "a", "e": "La humildad es una visión realista, no menospreciarse."},
+  {"t": "La envidia puede motivarnos a mejorar.", "r": "b", "e": "Es la envidia benigna."},
+  {"t": "La humildad intelectual se asocia con evaluar mejor la evidencia.", "r": "b", "e": "Lo encontró Mark Leary."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

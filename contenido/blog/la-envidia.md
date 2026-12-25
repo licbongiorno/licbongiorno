@@ -54,6 +54,8 @@ La envidia puntual es parte de la vida. Si te ocupa mucho espacio mental, te lle
 
 Sobre la teoría kleiniana explicada con claridad, leé [Hanna Segal](/recursos/hanna-segal/).
 
+Sobre los dos tipos de envidia, leé [la envidia benigna y la maligna](/recursos/la-envidia-benigna-y-la-maligna/).
+
 ## Preguntas frecuentes
 
 ### ¿Sentir envidia me hace una mala persona?

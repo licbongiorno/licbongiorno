@@ -39,6 +39,8 @@ Con [Roy Baumeister](/recursos/roy-baumeister-y-el-agotamiento-del-yo/) escribi�
 - Intentar subir la autoestima sin trabajar los vínculos sería como manipular el indicador sin cargar combustible.
 - La baja autoestima crónica puede reflejar experiencias repetidas de rechazo.
 
+Sobre sus estudios de la humildad, leé [la humildad intelectual](/recursos/la-humildad-intelectual/).
+
 ## Preguntas frecuentes
 
 ### ¿Entonces depende de los demás?

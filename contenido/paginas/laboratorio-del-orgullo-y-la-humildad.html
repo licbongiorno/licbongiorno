@@ -1,0 +1,155 @@
+<!--{
+  "ruta": "/laboratorio-del-orgullo-y-la-humildad/",
+  "titulo": "Laboratorio del orgullo y la humildad",
+  "descripcion": "Ejercicios sobre el orgullo, la humildad y la admiración: un logro propio, una opinión que podría cambiar, alguien que admirás y tu envidia.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Orgullo y humildad",
+      "/laboratorio-del-orgullo-y-la-humildad/"
+    ]
+  ],
+  "antetitulo": "Psicología del orgullo y la humildad",
+  "h1": "Laboratorio del <em>orgullo y la humildad</em>",
+  "bajada": "Orgullo sano, humildad sin menosprecio. Estos ejercicios toman a Tracy, Leary, Haidt y van de Ven.",
+  "respuesta": "El laboratorio del orgullo y la humildad propone ejercicios inspirados en Jessica Tracy, Mark Leary, Jonathan Haidt y Niels van de Ven: reconocer un logro con orgullo auténtico, revisar una opinión que podrías cambiar, nombrar a alguien que admirás y transformar la envidia.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio del orgullo y la humildad",
+  "articulos": [
+    "autores-de-la-psicologia-del-orgullo-y-la-humildad",
+    "jessica-tracy-y-los-dos-orgullos",
+    "la-humildad-intelectual",
+    "la-elevacion-la-emocion-ante-la-bondad",
+    "la-envidia-benigna-y-la-maligna",
+    "la-humildad-que-no-es-baja-autoestima"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios invitan a mirar tus logros, tus errores y lo que sentís frente a los demás, sin juzgarte.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Tracy distinguió el orgullo auténtico del arrogante. Leary estudió la humildad intelectual. Haidt, la elevación ante la bondad. Van de Ven, la envidia que motiva.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-del-orgullo-y-la-humildad/">los autores de la psicología del orgullo y la humildad</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin juicio.</strong> Todas las emociones son humanas.</li>
+        <li><strong>A tu ritmo.</strong> Podés volver cuando quieras.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#logro">Un logro propio</a>
+      <a href="#opinion">Una opinión que podría cambiar</a>
+      <a href="#admiro">Alguien que admirás</a>
+      <a href="#envidia">Tu envidia</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="logro" aria-labelledby="t-logro">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-logro">Un logro propio</h2>
+      <p class="lab-estacion__bajada">Tracy: el orgullo auténtico se basa en el esfuerzo.</p>
+      <form class="lab-tarjeta" data-lab-form="logro" data-lab-form-titulo="Un logro propio" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="lo-que">Un logro del que estoy orgulloso y el esfuerzo que me llevó</label><textarea class="lab-texto" id="lo-que" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/jessica-tracy-y-los-dos-orgullos/">los dos orgullos</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="opinion" aria-labelledby="t-opinion">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-opinion">Una opinión que podría cambiar</h2>
+      <p class="lab-estacion__bajada">Leary: la humildad intelectual mejora el juicio.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Cuando descubro que estaba equivocado, yo">
+          <label class="opcion"><input type="radio" name="or-cam" value="reconozco" checked><span>Lo reconozco</span></label>
+          <label class="opcion"><input type="radio" name="or-cam" value="cuesta"><span>Me cuesta</span></label>
+          <label class="opcion"><input type="radio" name="or-cam" value="defiendo"><span>Me defiendo</span></label>
+          <label class="opcion"><input type="radio" name="or-cam" value="evito"><span>Lo evito</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="reconozco"><p>Sin problema.</p></div>
+        <div class="lab-panel" data-lab-panel="cuesta"><p>Pero lo acepto.</p></div>
+        <div class="lab-panel" data-lab-panel="defiendo"><p>Busco tener razón.</p></div>
+        <div class="lab-panel" data-lab-panel="evito"><p>Cambio de tema.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="opinion" data-lab-form-titulo="Una opinión que podría cambiar" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="op-que">Una opinión mía que podría estar equivocada, y qué me haría cambiarla</label><textarea class="lab-texto" id="op-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/la-humildad-intelectual/">la humildad intelectual</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="admiro" aria-labelledby="t-admiro">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-admiro">Alguien que admirás</h2>
+      <p class="lab-estacion__bajada">Haidt: la elevación nos da ganas de ser mejores.</p>
+      <form class="lab-tarjeta" data-lab-form="admiro" data-lab-form-titulo="Alguien que admirás" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ad-quien">Alguien cuya bondad o coraje me inspira, y qué me gustaría tomar de esa persona</label><textarea class="lab-texto" id="ad-quien" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/la-elevacion-la-emocion-ante-la-bondad/">la elevación</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="envidia" aria-labelledby="t-envidia">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-envidia">Tu envidia</h2>
+      <p class="lab-estacion__bajada">Van de Ven: la envidia benigna motiva a mejorar.</p>
+      <form class="lab-tarjeta" data-lab-form="envidia" data-lab-form-titulo="Tu envidia" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="en-que">Algo que envidio, qué me dice de lo que deseo y un paso para acercarme</label><textarea class="lab-texto" id="en-que" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/la-envidia-benigna-y-la-maligna/">la envidia benigna</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="orgullo-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si sentís que nunca hacés nada bien o que no merecés reconocimiento, hablarlo con un profesional puede ayudar.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre orgullo: . También está el <a href="/laboratorio-del-perdon/">laboratorio del perdón</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Tracy, J. L. (2016). <em>Take Pride</em>.</li>
+        <li>Leary, M. R. et al. (2017). Cognitive and interpersonal features of intellectual humility.</li>
+        <li>Van de Ven, N. et al. (2009). Leveling up and down.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}
