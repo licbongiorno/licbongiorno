@@ -36,6 +36,8 @@ Las tragedias en multitudes suelen deberse más a la densidad de gente, la falta
 
 Si se cree que la gente entra en pánico, se oculta información. La investigación sugiere que es mejor informar con claridad.
 
+Para más autores, leé [los autores de la psicología de las multitudes](/recursos/autores-de-la-psicologia-de-las-multitudes/).
+
 ## Preguntas frecuentes
 
 ### ¿Nadie entra en pánico?

@@ -35,6 +35,8 @@ Una protesta que empieza pacífica y termina con incidentes. Le Bon hablaría de
 - **Ideas elitistas y prejuiciosas.** Despreciaba a las masas, las mujeres y otros pueblos.
 - **Hoy se lo critica.** Más en [la identidad social](/recursos/tajfel-y-la-identidad-social/).
 
+Sobre la revisión moderna de sus ideas, leé [los autores de la psicología de las multitudes](/recursos/autores-de-la-psicologia-de-las-multitudes/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué decía Le Bon de las masas?

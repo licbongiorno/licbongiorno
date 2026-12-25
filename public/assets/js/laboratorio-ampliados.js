@@ -1376,6 +1376,13 @@
   {"t": "La información clara reduce el malestar en las cuarentenas.", "r": "b", "e": "Según la revisión de Brooks."},
   {"t": "En la expedición de Shackleton murieron la mayoría de los hombres.", "r": "a", "e": "Todos sobrevivieron."}
   ]);
+  LAB.quiz("multitudes-mitos", [
+  {"t": "En la multitud, las personas pierden la razón y actúan sin lógica.", "r": "a", "e": "Reicher mostró que actúan según una identidad compartida."},
+  {"t": "El anonimato refuerza las normas del grupo, sean agresivas o solidarias.", "r": "b", "e": "Según el metaanálisis de Postmes y Spears."},
+  {"t": "En Hillsborough, la tragedia fue causada por hinchas violentos.", "r": "a", "e": "Las investigaciones mostraron fallas policiales y del estadio."},
+  {"t": "Compartir emociones en un festejo puede aumentar el bienestar.", "r": "b", "e": "Lo muestran los estudios sobre efervescencia colectiva."},
+  {"t": "Tratar a toda una multitud como peligrosa puede hacer escalar el conflicto.", "r": "b", "e": "Según Stott y Reicher."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

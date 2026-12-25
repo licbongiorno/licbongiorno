@@ -1,0 +1,155 @@
+<!--{
+  "ruta": "/laboratorio-de-las-multitudes/",
+  "titulo": "Laboratorio de las multitudes: el yo en el grupo",
+  "descripcion": "Ejercicios sobre las multitudes: un momento de efervescencia, la identidad que adoptaste, el anonimato y cómo miramos a las masas.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Multitudes",
+      "/laboratorio-de-las-multitudes/"
+    ]
+  ],
+  "antetitulo": "Psicología de las multitudes",
+  "h1": "Laboratorio de las <em>multitudes</em>",
+  "bajada": "En la multitud no perdemos la razón: cambiamos de identidad. Estos ejercicios toman a Durkheim, Reicher, Postmes y Canetti.",
+  "respuesta": "El laboratorio de las multitudes propone ejercicios inspirados en Émile Durkheim, Stephen Reicher, Tom Postmes y Elias Canetti: recordar un momento de efervescencia colectiva, reconocer la identidad que adoptás en un grupo, pensar el efecto del anonimato y revisar cómo juzgamos a las masas.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de las multitudes",
+  "articulos": [
+    "autores-de-la-psicologia-de-las-multitudes",
+    "durkheim-y-la-efervescencia-colectiva",
+    "stephen-reicher-y-la-identidad-en-las-multitudes",
+    "la-desindividuacion",
+    "hillsborough-y-el-mito-de-la-multitud-culpable",
+    "elias-canetti-masa-y-poder"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios invitan a recordar experiencias en multitudes, buenas y malas.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Durkheim describió la efervescencia colectiva. Reicher, la identidad compartida. Postmes, que el anonimato refuerza las normas del grupo. Canetti, el contacto en la masa.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-de-las-multitudes/">los autores de la psicología de las multitudes</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin juicio.</strong> Todos fuimos parte de alguna multitud.</li>
+        <li><strong>A tu ritmo.</strong> Podés volver cuando quieras.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#efervescencia">Un momento de efervescencia</a>
+      <a href="#identidad">La identidad que adoptaste</a>
+      <a href="#anonimato">El anonimato</a>
+      <a href="#mirada">Cómo miramos a las masas</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="efervescencia" aria-labelledby="t-efervescencia">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-efervescencia">Un momento de efervescencia</h2>
+      <p class="lab-estacion__bajada">Durkheim describió la energía de las emociones compartidas.</p>
+      <form class="lab-tarjeta" data-lab-form="efervescencia" data-lab-form-titulo="Un momento de efervescencia" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ef-que">Un recital, partido, festejo o marcha en que sentí esa energía, y qué sentí</label><textarea class="lab-texto" id="ef-que" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/durkheim-y-la-efervescencia-colectiva/">la efervescencia colectiva</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="identidad" aria-labelledby="t-identidad">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-identidad">La identidad que adoptaste</h2>
+      <p class="lab-estacion__bajada">Reicher mostró que en la multitud actuamos según una identidad compartida.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="En una multitud, suelo sentirme">
+          <label class="opcion"><input type="radio" name="mu-ide" value="parte" checked><span>Parte del grupo</span></label>
+          <label class="opcion"><input type="radio" name="mu-ide" value="observador"><span>Observador</span></label>
+          <label class="opcion"><input type="radio" name="mu-ide" value="incomodo"><span>Incómodo</span></label>
+          <label class="opcion"><input type="radio" name="mu-ide" value="depende"><span>Depende</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="parte"><p>Unido a los demás.</p></div>
+        <div class="lab-panel" data-lab-panel="observador"><p>Un poco afuera.</p></div>
+        <div class="lab-panel" data-lab-panel="incomodo"><p>Me cuesta.</p></div>
+        <div class="lab-panel" data-lab-panel="depende"><p>Del grupo.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="identidad" data-lab-form-titulo="La identidad que adoptaste" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="id-que">Qué hice en una multitud que no haría solo</label><textarea class="lab-texto" id="id-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/stephen-reicher-y-la-identidad-en-las-multitudes/">Stephen Reicher</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="anonimato" aria-labelledby="t-anonimato">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-anonimato">El anonimato</h2>
+      <p class="lab-estacion__bajada">Postmes mostró que el anonimato refuerza las normas del grupo.</p>
+      <form class="lab-tarjeta" data-lab-form="anonimato" data-lab-form-titulo="El anonimato" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="an-que">Algo que hice o vi hacer en internet amparado en el anonimato</label><textarea class="lab-texto" id="an-que" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/la-desindividuacion/">la desindividuación</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mirada" aria-labelledby="t-mirada">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-mirada">Cómo miramos a las masas</h2>
+      <p class="lab-estacion__bajada">Hillsborough muestra lo fácil que es culpar a la multitud.</p>
+      <form class="lab-tarjeta" data-lab-form="mirada" data-lab-form-titulo="Cómo miramos a las masas" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="mi-que">Una vez que culpé a una multitud y quizás había otras causas</label><textarea class="lab-texto" id="mi-que" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/hillsborough-y-el-mito-de-la-multitud-culpable/">Hillsborough</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="multitudes-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si viviste una situación traumática en una multitud y te sigue afectando, consultá con un profesional.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre multitudes: . También está el <a href="/laboratorio-de-la-persuasion/">laboratorio de la persuasión</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Reicher, S. D. (1984). The St. Pauls riot.</li>
+        <li>Postmes, T. y Spears, R. (1998). Deindividuation and antinormative behavior.</li>
+        <li>Canetti, E. (1960). <em>Masa y poder</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}
