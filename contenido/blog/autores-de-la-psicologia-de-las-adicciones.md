@@ -53,6 +53,8 @@ El sitio ya tiene artículos sobre [la entrevista motivacional](/recursos/miller
 - **Una recaída no es un fracaso.** Es frecuente en el camino.
 - Si dejás de golpe el alcohol, las benzodiacepinas u otras sustancias después de un consumo intenso, puede ser peligroso: hacelo con supervisión médica.
 
+Sobre una adicción sin sustancias, leé [los autores de la psicología del juego de azar](/recursos/autores-de-la-psicologia-del-juego-de-azar/).
+
 ## Preguntas frecuentes
 
 ### ¿La adicción es una enfermedad?

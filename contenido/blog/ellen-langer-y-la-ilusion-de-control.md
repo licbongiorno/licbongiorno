@@ -42,6 +42,8 @@ Quienes habían elegido su billete pedían mucho más dinero por él.
 - Puede dar ánimo y motivación.
 - Puede llevar a apostar más de la cuenta. Más en [las adicciones](/recursos/autores-de-la-psicologia-de-las-adicciones/).
 
+Sobre su papel en las apuestas, leé [los autores de la psicología del juego de azar](/recursos/autores-de-la-psicologia-del-juego-de-azar/).
+
 ## Preguntas frecuentes
 
 ### ¿Por qué tiramos los dados más fuerte para sacar un número alto?

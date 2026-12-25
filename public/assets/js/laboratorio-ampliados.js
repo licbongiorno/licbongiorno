@@ -1439,6 +1439,13 @@
   {"t": "Elegir uno mismo el número de lotería aumenta la sensación de que se puede ganar.", "r": "b", "e": "Es la ilusión de control."},
   {"t": "Los chicos no distinguen fantasía y realidad hasta la adolescencia.", "r": "a", "e": "Lo distinguen mucho antes."}
   ]);
+  LAB.quiz("azar-mitos", [
+  {"t": "Si la ruleta salió negro muchas veces, el rojo se vuelve más probable.", "r": "a", "e": "Es la falacia del jugador: cada tirada es independiente."},
+  {"t": "Los premios impredecibles enganchan más que los premios seguros.", "r": "b", "e": "Es el refuerzo intermitente de razón variable."},
+  {"t": "Un casi acierto indica que voy a ganar pronto.", "r": "a", "e": "Es un resultado perdedor, sin relación con el siguiente."},
+  {"t": "La ludopatía está reconocida como una adicción.", "r": "b", "e": "El DSM-5 la incluyó en 2013."},
+  {"t": "Saber mucho de fútbol asegura ganar en las apuestas deportivas.", "r": "a", "e": "El azar y las cuotas hacen que la casa gane a largo plazo."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

@@ -1,0 +1,155 @@
+<!--{
+  "ruta": "/laboratorio-del-juego-de-azar/",
+  "titulo": "Laboratorio del juego de azar y las apuestas",
+  "descripcion": "Ejercicios sobre las apuestas: tu relación con el juego, el casi acierto, la falacia del jugador, los límites y cómo hablar con adolescentes.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Juego de azar",
+      "/laboratorio-del-juego-de-azar/"
+    ]
+  ],
+  "antetitulo": "Psicología del juego de azar",
+  "h1": "Laboratorio del <em>juego de azar</em>",
+  "bajada": "Las apuestas aprovechan mecanismos de la mente. Estos ejercicios toman a Skinner, Clark, Tversky y Schüll.",
+  "respuesta": "El laboratorio del juego de azar propone ejercicios inspirados en B. F. Skinner, Luke Clark, Amos Tversky y Natasha Dow Schüll: revisar tu relación con las apuestas, reconocer el casi acierto y la falacia del jugador, poner límites y pensar cómo hablar del tema con adolescentes.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio del juego de azar",
+  "articulos": [
+    "autores-de-la-psicologia-del-juego-de-azar",
+    "el-refuerzo-intermitente-y-las-tragamonedas",
+    "el-casi-acierto",
+    "la-falacia-del-jugador",
+    "la-ludopatia-una-adiccion-sin-sustancias",
+    "las-apuestas-online-en-adolescentes"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Este laboratorio no diagnostica ludopatía. Sirve para revisar tu relación con las apuestas.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Skinner mostró la fuerza del refuerzo intermitente. Clark, el efecto del casi acierto. Tversky y Kahneman, la falacia del jugador. Schüll, cómo se diseñan las máquinas para que no pares.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-del-juego-de-azar/">los autores de la psicología del juego de azar</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin juicio.</strong> El diseño de los juegos busca engancharnos.</li>
+        <li><strong>A tu ritmo.</strong> Podés volver cuando quieras.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#relacion">Tu relación con el juego</a>
+      <a href="#casi">El casi acierto</a>
+      <a href="#falacia">La falacia del jugador</a>
+      <a href="#limites">Tus límites y los adolescentes</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="relacion" aria-labelledby="t-relacion">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-relacion">Tu relación con el juego</h2>
+      <p class="lab-estacion__bajada">El trastorno por juego incluye apostar para recuperar y mentir.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Mi relación con las apuestas es">
+          <label class="opcion"><input type="radio" name="az-rel" value="nunca" checked><span>No apuesto</span></label>
+          <label class="opcion"><input type="radio" name="az-rel" value="ocasional"><span>Ocasional</span></label>
+          <label class="opcion"><input type="radio" name="az-rel" value="frecuente"><span>Frecuente</span></label>
+          <label class="opcion"><input type="radio" name="az-rel" value="problema"><span>Me preocupa</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="nunca"><p>O casi nunca.</p></div>
+        <div class="lab-panel" data-lab-panel="ocasional"><p>Con límites claros.</p></div>
+        <div class="lab-panel" data-lab-panel="frecuente"><p>Más de lo que quisiera.</p></div>
+        <div class="lab-panel" data-lab-panel="problema"><p>Siento que perdí el control.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="relacion" data-lab-form-titulo="Tu relación con el juego" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="re-que">Qué me lleva a apostar</label><textarea class="lab-texto" id="re-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/la-ludopatia-una-adiccion-sin-sustancias/">la ludopatía</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="casi" aria-labelledby="t-casi">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-casi">El casi acierto</h2>
+      <p class="lab-estacion__bajada">Perder por poco aumenta las ganas de seguir.</p>
+      <form class="lab-tarjeta" data-lab-form="casi" data-lab-form-titulo="El casi acierto" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ca-ej">Una vez que «casi gané» y qué sentí después</label><textarea class="lab-texto" id="ca-ej" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/el-casi-acierto/">el casi acierto</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="falacia" aria-labelledby="t-falacia">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-falacia">La falacia del jugador</h2>
+      <p class="lab-estacion__bajada">El azar no tiene memoria.</p>
+      <form class="lab-tarjeta" data-lab-form="falacia" data-lab-form-titulo="La falacia del jugador" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="fa-ej">Una vez que pensé «ahora tiene que salir»</label><textarea class="lab-texto" id="fa-ej" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/la-falacia-del-jugador/">la falacia del jugador</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="limites" aria-labelledby="t-limites">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-limites">Tus límites y los adolescentes</h2>
+      <p class="lab-estacion__bajada">El diseño busca prolongar el juego; los límites previos protegen.</p>
+      <form class="lab-tarjeta" data-lab-form="limites" data-lab-form-titulo="Tus límites y los adolescentes" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="li-que">Un límite de tiempo o dinero que me pongo, o qué le diría a un adolescente sobre las apuestas</label><textarea class="lab-texto" id="li-que" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/las-apuestas-online-en-adolescentes/">las apuestas online</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="azar-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si el juego te genera deudas, mentiras o desesperación, pedí ayuda profesional. Si pensás en hacerte daño, llamá al 135 o al 0800-345-1435, o al 911. Mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre juego de azar: . También está el <a href="/laboratorio-de-la-supersticion/">laboratorio de la superstición</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Ferster, C. B. y Skinner, B. F. (1957). <em>Schedules of Reinforcement</em>.</li>
+        <li>Clark, L. et al. (2009). Gambling near-misses enhance motivation to gamble.</li>
+        <li>Schüll, N. D. (2012). <em>Addiction by Design</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}
