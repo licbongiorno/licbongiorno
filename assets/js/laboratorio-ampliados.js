@@ -1306,6 +1306,13 @@
   {"t": "Para los chicos, lo más protector son adultos que los contengan.", "r": "b", "e": "Según Masten y otros."},
   {"t": "Ofrecer seguridad, calma y conexión es parte de los primeros auxilios psicológicos.", "r": "b", "e": "Son los principios de Hobfoll."}
   ]);
+  LAB.quiz("persuasion-mitos", [
+  {"t": "Las personas inteligentes no son vulnerables a la persuasión.", "r": "a", "e": "Todos lo somos, sobre todo con prisa o cansancio."},
+  {"t": "Escuchar algo muchas veces hace que parezca más verdadero.", "r": "b", "e": "Es el efecto de la verdad ilusoria."},
+  {"t": "Aceptar un pedido pequeño facilita aceptar uno grande después.", "r": "b", "e": "Es el pie en la puerta."},
+  {"t": "Cuando un tema nos importa, nos guiamos más por los argumentos.", "r": "b", "e": "Es la ruta central de Petty y Cacioppo."},
+  {"t": "Aprender técnicas de manipulación nos hace más fáciles de manipular.", "r": "a", "e": "La inoculación muestra lo contrario."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

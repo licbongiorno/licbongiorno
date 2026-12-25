@@ -1,0 +1,155 @@
+<!--{
+  "ruta": "/laboratorio-de-la-persuasion/",
+  "titulo": "Laboratorio de la persuasión: cómo nos convencen",
+  "descripcion": "Ejercicios sobre persuasión: tu ruta central y periférica, reconocer técnicas de manipulación, el pie en la puerta y lo que repetís sin verificar.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Persuasión",
+      "/laboratorio-de-la-persuasion/"
+    ]
+  ],
+  "antetitulo": "Psicología de la persuasión",
+  "h1": "Laboratorio de la <em>persuasión</em>",
+  "bajada": "Conocer la persuasión ayuda a decidir con libertad. Estos ejercicios toman a Petty y Cacioppo, Van der Linden, Freedman y Fraser y Hasher.",
+  "respuesta": "El laboratorio de la persuasión propone ejercicios inspirados en Petty y Cacioppo, Sander van der Linden, Freedman y Fraser y Lynn Hasher: notar qué te convenció de verdad, aprender a reconocer técnicas de manipulación, detectar el pie en la puerta y revisar creencias que se instalaron por repetición.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de la persuasión",
+  "articulos": [
+    "autores-de-la-psicologia-de-la-persuasion",
+    "petty-y-cacioppo-las-dos-rutas-de-la-persuasion",
+    "la-inoculacion-contra-la-desinformacion",
+    "el-pie-en-la-puerta",
+    "el-efecto-de-la-verdad-ilusoria",
+    "robert-lifton-y-el-control-coercitivo"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios sirven para reconocer cómo te convencen, no para desconfiar de todo.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Petty y Cacioppo distinguieron dos rutas de persuasión. Van der Linden propuso vacunarse contra la manipulación. Freedman y Fraser describieron el pie en la puerta. Hasher, la verdad ilusoria.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-de-la-persuasion/">los autores de la psicología de la persuasión</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin juicio.</strong> A todos nos convencen alguna vez.</li>
+        <li><strong>A tu ritmo.</strong> Podés volver cuando quieras.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#rutas">Qué te convenció</a>
+      <a href="#tecnicas">Reconocer la manipulación</a>
+      <a href="#pie">El pie en la puerta</a>
+      <a href="#repetir">Lo que repetís</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="rutas" aria-labelledby="t-rutas">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-rutas">Qué te convenció</h2>
+      <p class="lab-estacion__bajada">Petty y Cacioppo distinguieron la ruta de los argumentos y la de las señales superficiales.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Mi última compra importante me convenció sobre todo por">
+          <label class="opcion"><input type="radio" name="pe-rut" value="arg" checked><span>Los argumentos</span></label>
+          <label class="opcion"><input type="radio" name="pe-rut" value="fuente"><span>Quién lo recomendaba</span></label>
+          <label class="opcion"><input type="radio" name="pe-rut" value="imagen"><span>La imagen</span></label>
+          <label class="opcion"><input type="radio" name="pe-rut" value="prisa"><span>La urgencia</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="arg"><p>Comparé y evalué.</p></div>
+        <div class="lab-panel" data-lab-panel="fuente"><p>Una persona o marca.</p></div>
+        <div class="lab-panel" data-lab-panel="imagen"><p>Cómo se veía o sonaba.</p></div>
+        <div class="lab-panel" data-lab-panel="prisa"><p>Una oferta por tiempo limitado.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="rutas" data-lab-form-titulo="Qué te convenció" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="ru-not">Qué aprendí de esto</label><textarea class="lab-texto" id="ru-not" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/petty-y-cacioppo-las-dos-rutas-de-la-persuasion/">Petty y Cacioppo</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="tecnicas" aria-labelledby="t-tecnicas">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-tecnicas">Reconocer la manipulación</h2>
+      <p class="lab-estacion__bajada">Van der Linden enseña a reconocer técnicas: emociones, falsos expertos, polarización, conspiración.</p>
+      <form class="lab-tarjeta" data-lab-form="tecnicas" data-lab-form-titulo="Reconocer la manipulación" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="te-ej">Un mensaje reciente que usó alguna de estas técnicas</label><textarea class="lab-texto" id="te-ej" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/la-inoculacion-contra-la-desinformacion/">la inoculación</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="pie" aria-labelledby="t-pie">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-pie">El pie en la puerta</h2>
+      <p class="lab-estacion__bajada">Un pedido pequeño prepara uno grande.</p>
+      <form class="lab-tarjeta" data-lab-form="pie" data-lab-form-titulo="El pie en la puerta" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="pi-ej">Una vez que acepté algo chico y después algo grande que no quería</label><textarea class="lab-texto" id="pi-ej" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/el-pie-en-la-puerta/">el pie en la puerta</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="repetir" aria-labelledby="t-repetir">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-repetir">Lo que repetís</h2>
+      <p class="lab-estacion__bajada">La repetición hace que algo parezca verdadero.</p>
+      <form class="lab-tarjeta" data-lab-form="repetir" data-lab-form-titulo="Lo que repetís" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="re-cre">Algo que creo porque lo escuché muchas veces, y cómo podría verificarlo</label><textarea class="lab-texto" id="re-cre" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/el-efecto-de-la-verdad-ilusoria/">la verdad ilusoria</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="persuasion-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si estás en un grupo o vínculo que te aísla y controla, buscá ayuda. Mirá la página de <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre persuasión: . También está el <a href="/laboratorio-del-razonamiento/">laboratorio del razonamiento</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Petty, R. E. y Cacioppo, J. T. (1986). <em>Communication and Persuasion</em>.</li>
+        <li>Van der Linden, S. (2023). <em>Foolproof</em>.</li>
+        <li>Lifton, R. J. (1961). <em>Thought Reform and the Psychology of Totalism</em>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

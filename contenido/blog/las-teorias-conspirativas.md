@@ -47,6 +47,8 @@ Pero cualquiera puede creer alguna.
 
 Un tío comparte un video en el grupo familiar. En lugar de discutir, alguien le pregunta qué lo preocupa.
 
+Sobre cómo protegerse, leé [la inoculación contra la desinformación](/recursos/la-inoculacion-contra-la-desinformacion/).
+
 ## Preguntas frecuentes
 
 ### ¿Por qué la gente cree en conspiraciones?

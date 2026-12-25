@@ -35,6 +35,8 @@ Una aplicación te muestra «otras 12 personas están viendo este hotel». Ciald
 
 - **Un uso ético.** Los mismos principios sirven para manipular o para promover conductas saludables. Más en [la persuasión y la desinformación](/recursos/psicologia-de-la-persuasion-y-la-desinformacion/).
 
+Para más autores, leé [los autores de la psicología de la persuasión](/recursos/autores-de-la-psicologia-de-la-persuasion/).
+
 ## Preguntas frecuentes
 
 ### ¿Cuáles son los principios de Cialdini?

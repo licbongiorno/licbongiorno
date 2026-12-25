@@ -77,6 +77,8 @@ Creer cosas dudosas no es un problema clínico. Sí vale consultar si el miedo, 
 
 Sobre los principios de la influencia, leé [Robert Cialdini](/recursos/robert-cialdini/).
 
+Para más autores, leé [los autores de la psicología de la persuasión](/recursos/autores-de-la-psicologia-de-la-persuasion/).
+
 ## Preguntas frecuentes
 
 ### ¿Las personas inteligentes se dejan engañar menos?
