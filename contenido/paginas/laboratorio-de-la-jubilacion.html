@@ -1,0 +1,155 @@
+<!--{
+  "ruta": "/laboratorio-de-la-jubilacion/",
+  "titulo": "Laboratorio de la jubilación: el nuevo rumbo",
+  "descripcion": "Ejercicios para la jubilación: en qué fase estás, qué te daba el trabajo, cómo se reorganiza la pareja y qué proyecto con sentido querés empezar.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Jubilación",
+      "/laboratorio-de-la-jubilacion/"
+    ]
+  ],
+  "antetitulo": "Psicología de la jubilación",
+  "h1": "Laboratorio de la <em>jubilación</em>",
+  "bajada": "Jubilarse es un gran cambio. Estos ejercicios toman a Atchley, Rohwedder, Szinovacz y Okun.",
+  "respuesta": "El laboratorio de la jubilación propone ejercicios inspirados en Robert Atchley, Susann Rohwedder, Maximiliane Szinovacz y Morris Okun: reconocer en qué fase estás, identificar qué te daba el trabajo, pensar la pareja y elegir un proyecto con sentido.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de la jubilación",
+  "articulos": [
+    "autores-de-la-psicologia-de-la-jubilacion",
+    "robert-atchley-y-las-fases-de-la-jubilacion",
+    "la-jubilacion-mental",
+    "la-jubilacion-y-la-pareja",
+    "el-voluntariado-despues-de-jubilarse",
+    "la-jubilacion-forzada"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios sirven si estás por jubilarte, si ya te jubilaste o si acompañás a alguien en ese cambio.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Atchley describió las fases de la jubilación. Rohwedder y Willis, la jubilación mental. Szinovacz estudió la pareja. Okun, el voluntariado.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-de-la-jubilacion/">los autores de la psicología de la jubilación</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin juicio.</strong> Cada jubilación es distinta.</li>
+        <li><strong>A tu ritmo.</strong> Podés volver cuando quieras.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#fase">Tu fase</a>
+      <a href="#trabajo">Lo que te daba el trabajo</a>
+      <a href="#pareja">La pareja y la casa</a>
+      <a href="#proyecto">Un proyecto con sentido</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="fase" aria-labelledby="t-fase">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-fase">Tu fase</h2>
+      <p class="lab-estacion__bajada">Atchley: luna de miel, desencanto, reorientación, estabilidad.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Hoy me siento en">
+          <label class="opcion"><input type="radio" name="ju-fas" value="antes" checked><span>Antes</span></label>
+          <label class="opcion"><input type="radio" name="ju-fas" value="miel"><span>Luna de miel</span></label>
+          <label class="opcion"><input type="radio" name="ju-fas" value="desen"><span>Desencanto</span></label>
+          <label class="opcion"><input type="radio" name="ju-fas" value="rumbo"><span>Nuevo rumbo</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="antes"><p>Todavía no me jubilé.</p></div>
+        <div class="lab-panel" data-lab-panel="miel"><p>Disfruto la libertad.</p></div>
+        <div class="lab-panel" data-lab-panel="desen"><p>Siento un vacío.</p></div>
+        <div class="lab-panel" data-lab-panel="rumbo"><p>Encontré qué hacer.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="fase" data-lab-form-titulo="Tu fase" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="fa-que">Cómo me siento con esta etapa</label><textarea class="lab-texto" id="fa-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/robert-atchley-y-las-fases-de-la-jubilacion/">Atchley</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="trabajo" aria-labelledby="t-trabajo">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-trabajo">Lo que te daba el trabajo</h2>
+      <p class="lab-estacion__bajada">Rohwedder y Willis: el trabajo daba estimulación mental y social.</p>
+      <form class="lab-tarjeta" data-lab-form="trabajo" data-lab-form-titulo="Lo que te daba el trabajo" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="tr-que">Qué me daba el trabajo además del sueldo, y dónde puedo encontrarlo ahora</label><textarea class="lab-texto" id="tr-que" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/la-jubilacion-mental/">la jubilación mental</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="pareja" aria-labelledby="t-pareja">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-pareja">La pareja y la casa</h2>
+      <p class="lab-estacion__bajada">Szinovacz: los conflictos aumentan cuando las expectativas no coinciden.</p>
+      <form class="lab-tarjeta" data-lab-form="pareja" data-lab-form-titulo="La pareja y la casa" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="pa-que">Qué espero de esta etapa con mi pareja o con quienes vivo, y qué espacio propio quiero</label><textarea class="lab-texto" id="pa-que" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/la-jubilacion-y-la-pareja/">la jubilación y la pareja</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="proyecto" aria-labelledby="t-proyecto">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-proyecto">Un proyecto con sentido</h2>
+      <p class="lab-estacion__bajada">Okun: el voluntariado se asoció con más salud en adultos mayores.</p>
+      <form class="lab-tarjeta" data-lab-form="proyecto" data-lab-form-titulo="Un proyecto con sentido" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="pr-que">Un proyecto, actividad o causa que quiero empezar</label><textarea class="lab-texto" id="pr-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/el-voluntariado-despues-de-jubilarse/">el voluntariado</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="jubilacion-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si después de jubilarte sentís tristeza, vacío o desgano por mucho tiempo, conviene consultar.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre jubilación: . También está el <a href="/laboratorio-de-la-donacion/">laboratorio de la donación</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Atchley, R. C. (1976). <em>The Sociology of Retirement</em>.</li>
+        <li>Rohwedder, S. y Willis, R. J. (2010). Mental retirement.</li>
+        <li>Okun, M. A. et al. (2013). Volunteering by older adults and risk of mortality.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

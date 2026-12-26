@@ -1719,6 +1719,13 @@
   {"t": "Nuestra compasión crece en proporción al número de víctimas.", "r": "a", "e": "Slovic describió el adormecimiento psíquico."},
   {"t": "Dar voluntariamente puede activar áreas de recompensa del cerebro.", "r": "b", "e": "Lo encontraron Harbaugh, Mayr y Burghart."}
   ]);
+  LAB.quiz("jubilacion-mitos", [
+  {"t": "Todas las personas pasan por las mismas fases al jubilarse.", "r": "a", "e": "Atchley aclaró que no todas pasan por todas."},
+  {"t": "El trabajo puede aportar estimulación cognitiva y social.", "r": "b", "e": "Lo propusieron Rohwedder y Willis."},
+  {"t": "Un empleo puente se asoció con mejor salud en jubilados.", "r": "b", "e": "Lo encontraron Zhan y Wang."},
+  {"t": "Jubilarse por elección o por obligación se vive igual.", "r": "a", "e": "Shultz encontró que la jubilación forzada se vive peor."},
+  {"t": "El voluntariado en adultos mayores se asocia con menor mortalidad.", "r": "b", "e": "Lo encontró el metaanálisis de Okun."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

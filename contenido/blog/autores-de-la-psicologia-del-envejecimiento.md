@@ -52,6 +52,8 @@ El sitio ya tiene artículos sobre [la psicogerontología](/recursos/psicogeront
 
 Sobre los abuelos y los nietos, leé [los autores de la psicología de los abuelos](/recursos/autores-de-la-psicologia-de-los-abuelos/).
 
+Sobre el paso a la jubilación, leé [los autores de la psicología de la jubilación](/recursos/autores-de-la-psicologia-de-la-jubilacion/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es el edadismo?

@@ -42,6 +42,8 @@ Una mujer que deja muchas actividades pero sigue con su coro de siempre. Atchley
 - **La actividad** puede volverse una exigencia.
 - Más en [la vejez y la jubilación](/recursos/vejez-y-jubilacion/).
 
+Sobre las fases que propuso Atchley, leé [Robert Atchley y las fases de la jubilación](/recursos/robert-atchley-y-las-fases-de-la-jubilacion/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la teoría de la desvinculación?
