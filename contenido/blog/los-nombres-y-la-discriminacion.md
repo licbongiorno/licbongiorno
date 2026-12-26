@@ -45,6 +45,8 @@ Estudios similares, llamados **estudios de auditoría**, encontraron discriminac
 - Criterios de evaluación claros.
 - Formación sobre sesgos, aunque su eficacia es discutida.
 
+Sobre otros sesgos al contratar, leé [los sesgos en la selección](/recursos/los-sesgos-en-la-seleccion/).
+
 ## Preguntas frecuentes
 
 ### ¿Conviene cambiar el nombre en el CV?

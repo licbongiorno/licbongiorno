@@ -1698,6 +1698,13 @@
   {"t": "Estudiar toda la noche es la mejor estrategia.", "r": "a", "e": "El sueño ayuda a consolidar lo aprendido."},
   {"t": "Bajo presión, los que más saben nunca se bloquean.", "r": "a", "e": "Beilock y Carr encontraron que pueden empeorar más."}
   ]);
+  LAB.quiz("entrevistas-mitos", [
+  {"t": "Las entrevistas estructuradas predicen mejor el desempeño que las libres.", "r": "b", "e": "Lo encontraron Schmidt y Hunter."},
+  {"t": "Una charla libre siempre mejora las predicciones del entrevistador.", "r": "a", "e": "Dana y Dawes encontraron que puede empeorarlas."},
+  {"t": "Los primeros minutos de charla pueden influir en la evaluación final.", "r": "b", "e": "Lo encontró Barrick."},
+  {"t": "Decir «soy demasiado perfeccionista» es la mejor respuesta sobre el mayor defecto.", "r": "a", "e": "Sezer encontró que la falsa modestia perjudica."},
+  {"t": "Los currículums idénticos reciben los mismos llamados sin importar el nombre.", "r": "a", "e": "Bertrand y Mullainathan encontraron diferencias."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

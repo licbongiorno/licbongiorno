@@ -59,6 +59,8 @@ El sitio ya tiene artículos sobre [la psicología del trabajo](/recursos/psicol
 - **El problema no está solo en la persona.** Muchos de estos autores muestran que el malestar depende de cómo está organizado el trabajo.
 - **Los modelos simplifican.** Ninguno explica todo.
 
+Sobre cómo se elige a quién contratar, leé [los autores de la psicología de las entrevistas de trabajo](/recursos/autores-de-la-psicologia-de-las-entrevistas-de-trabajo/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué estudia la psicología del trabajo?
