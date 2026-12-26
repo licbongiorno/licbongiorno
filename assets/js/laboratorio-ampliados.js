@@ -1635,6 +1635,13 @@
   {"t": "Los estudios de Wansink sobre platos chicos siguen siendo evidencia sólida.", "r": "a", "e": "Muchos fueron retractados."},
   {"t": "Comer solo siempre es un problema.", "r": "a", "e": "Depende de si refleja aislamiento no deseado."}
   ]);
+  LAB.quiz("tatuajes-mitos", [
+  {"t": "Los tatuajes existen desde hace miles de años.", "r": "b", "e": "Ötzi los tenía hace más de 5.000 años."},
+  {"t": "Tatuarse indica baja autoestima.", "r": "a", "e": "Los estudios no lo muestran."},
+  {"t": "Después de tatuarse, algunas personas reportan menos ansiedad por su apariencia.", "r": "b", "e": "Lo encontró Swami."},
+  {"t": "Un estudio de 2019 en Estados Unidos encontró grandes diferencias salariales por tener tatuajes.", "r": "a", "e": "French y colegas no las encontraron."},
+  {"t": "Solemos subestimar cuánto vamos a cambiar en el futuro.", "r": "b", "e": "Es la ilusión del fin de la historia."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

@@ -38,6 +38,8 @@ El sitio ya tiene artículos sobre [los trastornos de la conducta alimentaria](/
 
 Hay tres laboratorios: el [laboratorio de tu imagen corporal](/laboratorio-de-tu-imagen-corporal/), el [laboratorio del cuerpo y la mirada de los otros](/laboratorio-del-cuerpo-y-la-mirada-de-los-otros/) y el [laboratorio del cuerpo en las pantallas](/laboratorio-del-cuerpo-en-las-pantallas/).
 
+Sobre los tatuajes y el cuerpo, leé [los autores de la psicología de los tatuajes](/recursos/autores-de-la-psicologia-de-los-tatuajes/).
+
 ## Preguntas frecuentes
 
 ### ¿Tener una mala imagen corporal es un trastorno?

@@ -74,6 +74,8 @@ Conviene consultar si la ropa o el aspecto ocupan buena parte de tu pensamiento 
 
 Si tenés pensamientos de hacerte daño, pedí ayuda ahora: llamá al 911, al Centro de Asistencia al Suicida (135 en CABA y GBA, o 0800-345-1435 en todo el país) o a la Línea de Salud Mental 0800-999-0091. Más teléfonos en [ayuda urgente](/ayuda-urgente/).
 
+Sobre otra forma de marcar el cuerpo, leé [los autores de la psicología de los tatuajes](/recursos/autores-de-la-psicologia-de-los-tatuajes/).
+
 ## Para seguir
 
 Ubicá este campo en el [mapa de la psicología](/recursos/mapa-de-la-psicologia/) y buscá los términos en el [glosario clínico](/glosario-clinico/). Áreas vecinas: [psicología del color](/recursos/psicologia-del-color/) y [cultura de la imagen en Corea](/recursos/cultura-de-la-imagen-en-corea/).

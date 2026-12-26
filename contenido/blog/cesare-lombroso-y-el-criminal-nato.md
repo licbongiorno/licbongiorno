@@ -34,6 +34,8 @@ Alguien dice «tiene cara de chorro». Es una idea lombrosiana, que la evidencia
 - **Refutado.** Goring (1913) comparó presos y no presos y no encontró los rasgos de Lombroso.
 - **Racismo científico.** Sus ideas se usaron para justificar prejuicios y discriminación.
 
+Sobre su visión de los tatuajes, leé [la historia del tatuaje y el estigma](/recursos/la-historia-del-tatuaje-y-el-estigma/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es el criminal nato?
