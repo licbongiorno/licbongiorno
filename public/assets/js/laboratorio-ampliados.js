@@ -1768,6 +1768,13 @@
   {"t": "Preguntar mucho al empezar perjudica la adaptación.", "r": "a", "e": "Ashford y Black encontraron que ayuda."},
   {"t": "Los mentores asignados siempre funcionan mejor que los informales.", "r": "a", "e": "Los informales suelen funcionar mejor."}
   ]);
+  LAB.quiz("interrupciones-mitos", [
+  {"t": "Al ser interrumpidos, trabajamos más rápido pero con más estrés.", "r": "b", "e": "Lo encontró Gloria Mark."},
+  {"t": "Pasar a otra tarea sin terminar la anterior no afecta el rendimiento.", "r": "a", "e": "Leroy describió el residuo atencional."},
+  {"t": "Una notificación que no miramos no nos distrae.", "r": "a", "e": "Stothart encontró que sí distrae."},
+  {"t": "Silenciar las notificaciones redujo síntomas de desatención.", "r": "b", "e": "Lo encontraron Kushlev y Dunn."},
+  {"t": "Una interrupción de tres segundos no aumenta los errores.", "r": "a", "e": "Altmann y Trafton encontraron que los duplicó."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

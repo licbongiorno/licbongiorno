@@ -43,6 +43,8 @@ Strayer y Jason Watson encontraron que alrededor del 2,5 % de las personas puede
 
 Sobre la distracción al manejar, leé [David Strayer y el celular al volante](/recursos/david-strayer-y-el-celular-al-volante/).
 
+Sobre lo que queda de una tarea al pasar a otra, leé [el residuo atencional](/recursos/el-residuo-atencional/).
+
 ## Preguntas frecuentes
 
 ### ¿Las mujeres hacen mejor la multitarea?

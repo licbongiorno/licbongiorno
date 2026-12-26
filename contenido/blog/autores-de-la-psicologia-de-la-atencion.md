@@ -29,6 +29,8 @@ En el sitio ya hay artículos sobre [Donald Broadbent y el filtro atencional](/r
 
 Probá el [laboratorio de la atención](/laboratorio-de-la-atencion/).
 
+Sobre las interrupciones y las notificaciones, leé [los autores de la psicología de las interrupciones](/recursos/autores-de-la-psicologia-de-las-interrupciones/).
+
 ## Preguntas frecuentes
 
 ### ¿Se puede entrenar la atención?

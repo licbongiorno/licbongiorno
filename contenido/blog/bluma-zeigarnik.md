@@ -95,6 +95,8 @@ Para el resto de la escuela, leé [las escuelas de la Gestalt](/recursos/escuela
 
 Sobre otros autores de la psicología rusa, leé [la psicología rusa después de Vygotsky](/recursos/la-psicologia-rusa-despues-de-vygotsky/).
 
+Sobre las tareas inconclusas y la atención, leé [el residuo atencional](/recursos/el-residuo-atencional/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es el efecto Zeigarnik?

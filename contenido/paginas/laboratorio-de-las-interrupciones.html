@@ -1,0 +1,155 @@
+<!--{
+  "ruta": "/laboratorio-de-las-interrupciones/",
+  "titulo": "Laboratorio de las interrupciones: cuidar la atención",
+  "descripcion": "Ejercicios sobre las interrupciones: de dónde vienen las tuyas, un plan de retorno, qué notificaciones silenciar y dónde dejar el celular.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Interrupciones",
+      "/laboratorio-de-las-interrupciones/"
+    ]
+  ],
+  "antetitulo": "Psicología de las interrupciones",
+  "h1": "Laboratorio de las <em>interrupciones</em>",
+  "bajada": "Las interrupciones cuestan más de lo que parece. Estos ejercicios toman a Mark, Leroy, Kushlev y Ward.",
+  "respuesta": "El laboratorio de las interrupciones propone ejercicios inspirados en Gloria Mark, Sophie Leroy, Kostadin Kushlev y Adrian Ward: identificar tus interrupciones, anotar un plan de retorno, elegir qué notificaciones silenciar y alejar el celular.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de las interrupciones",
+  "articulos": [
+    "autores-de-la-psicologia-de-las-interrupciones",
+    "gloria-mark-y-el-costo-de-las-interrupciones",
+    "el-residuo-atencional",
+    "silenciar-las-notificaciones",
+    "la-notificacion-que-no-miraste",
+    "el-celular-sobre-la-mesa"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios sirven para el trabajo, el estudio o la vida en casa.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Mark encontró que las interrupciones aumentan el estrés. Leroy, que la mente queda en la tarea anterior. Kushlev, que silenciar ayuda. Ward, que el celular cerca puede distraer.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-de-las-interrupciones/">los autores de la psicología de las interrupciones</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin juicio.</strong> A todos nos interrumpen.</li>
+        <li><strong>A tu ritmo.</strong> Podés volver cuando quieras.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#origen">De dónde vienen</a>
+      <a href="#retorno">Un plan de retorno</a>
+      <a href="#silenciar">Qué silenciar</a>
+      <a href="#lejos">El celular lejos</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="origen" aria-labelledby="t-origen">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-origen">De dónde vienen</h2>
+      <p class="lab-estacion__bajada">Mark: muchas interrupciones son autoiniciadas.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="La mayoría de mis interrupciones vienen de">
+          <label class="opcion"><input type="radio" name="it-ori" value="celular" checked><span>El celular</span></label>
+          <label class="opcion"><input type="radio" name="it-ori" value="personas"><span>Personas</span></label>
+          <label class="opcion"><input type="radio" name="it-ori" value="yo"><span>Yo mismo</span></label>
+          <label class="opcion"><input type="radio" name="it-ori" value="correo"><span>El correo</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="celular"><p>Mensajes y notificaciones.</p></div>
+        <div class="lab-panel" data-lab-panel="personas"><p>Compañeros, familia.</p></div>
+        <div class="lab-panel" data-lab-panel="yo"><p>Abro cosas sin motivo.</p></div>
+        <div class="lab-panel" data-lab-panel="correo"><p>Llega todo el tiempo.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="origen" data-lab-form-titulo="De dónde vienen" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="or-que">Un momento del día con muchas interrupciones</label><textarea class="lab-texto" id="or-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/gloria-mark-y-el-costo-de-las-interrupciones/">Gloria Mark</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="retorno" aria-labelledby="t-retorno">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-retorno">Un plan de retorno</h2>
+      <p class="lab-estacion__bajada">Leroy: anotar dónde retomar reduce el residuo atencional.</p>
+      <form class="lab-tarjeta" data-lab-form="retorno" data-lab-form-titulo="Un plan de retorno" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="re-que">Una tarea que dejé a medias: dónde quedé y cuál es el próximo paso</label><textarea class="lab-texto" id="re-que" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/el-residuo-atencional/">el residuo atencional</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="silenciar" aria-labelledby="t-silenciar">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-silenciar">Qué silenciar</h2>
+      <p class="lab-estacion__bajada">Kushlev y Dunn: silenciar las notificaciones redujo la desatención.</p>
+      <form class="lab-tarjeta" data-lab-form="silenciar" data-lab-form-titulo="Qué silenciar" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="si-que">Las notificaciones que podría silenciar y las que mantendría</label><textarea class="lab-texto" id="si-que" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/silenciar-las-notificaciones/">silenciar las notificaciones</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="lejos" aria-labelledby="t-lejos">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-lejos">El celular lejos</h2>
+      <p class="lab-estacion__bajada">Ward: tenerlo cerca puede distraer, aunque las réplicas fueron mixtas.</p>
+      <form class="lab-tarjeta" data-lab-form="lejos" data-lab-form-titulo="El celular lejos" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="le-que">Para qué tarea probaría dejar el celular en otra habitación</label><textarea class="lab-texto" id="le-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/el-celular-sobre-la-mesa/">el celular sobre la mesa</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="interrupciones-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si la dificultad para concentrarte es muy intensa, constante y viene de siempre, puede valer la pena consultar. Más en <a href="/recursos/tdah-en-adultos/">el TDAH en adultos</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre interrupciones: . También está el <a href="/laboratorio-del-trabajo-nuevo/">laboratorio del trabajo nuevo</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Mark, G., Gudith, D. y Klocke, U. (2008). The cost of interrupted work: more speed and stress.</li>
+        <li>Leroy, S. (2009). Why is it so hard to do my work?</li>
+        <li>Kushlev, K., Proulx, J. y Dunn, E. W. (2016). Silence your phones.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}
