@@ -68,6 +68,8 @@ Una casa sobre una avenida donde se duerme con la ventana cerrada y el ventilado
 
 Consultá a un médico si el ruido te afecta el sueño de manera sostenida, si sentís zumbidos persistentes (tinnitus), si notás pérdida de audición o si los sonidos cotidianos te resultan insoportables. En esos casos corresponde empezar por otorrinolaringología o audiología, y sumar un psicólogo si la molestia genera ansiedad o insomnio importantes.
 
+Sobre el silencio en los vínculos, leé [los autores de la psicología del silencio](/recursos/autores-de-la-psicologia-del-silencio/).
+
 ## Para seguir
 
 Ubicá este campo en el [mapa de la psicología](/recursos/mapa-de-la-psicologia/) y buscá los términos en el [glosario clínico](/glosario-clinico/). Para mirar áreas vecinas: [psicología ambiental](/recursos/psicologia-ambiental/), [neuroarquitectura](/recursos/neuroarquitectura/) y [psicología de la música](/recursos/psicologia-de-la-musica/).

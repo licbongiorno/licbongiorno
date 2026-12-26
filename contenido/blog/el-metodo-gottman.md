@@ -73,6 +73,8 @@ Sobre sus estudios con padres e hijos, leé [Gottman y la educación emocional d
 
 Para más autores, leé [los autores de la psicología de la pareja](/recursos/autores-de-la-psicologia-de-la-pareja/).
 
+Sobre el bloqueo y el silencio como castigo, leé [la ley del hielo](/recursos/la-ley-del-hielo/).
+
 ## Para seguir
 
 Ubicalo en el [mapa de la psicología](/recursos/mapa-de-la-psicologia/) y buscá los términos en el [glosario de psicoterapia](/glosario-clinico/). Para mirar el vínculo desde otros lados, leé [patrones que se repiten en los vínculos](/recursos/patrones-que-se-repiten-en-los-vinculos/), [infidelidad](/recursos/infidelidad/) y [el enojo](/recursos/el-enojo/).

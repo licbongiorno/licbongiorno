@@ -32,6 +32,8 @@ Thuy-vy Nguyen, Richard Ryan y Edward Deci (2018) encontraron que pasar quince m
 
 Cuando no es elegida, sino una forma de evitar el miedo o el rechazo. Ahí conviene mirar qué hay detrás.
 
+Sobre otras caras del silencio, leé [los autores de la psicología del silencio](/recursos/autores-de-la-psicologia-del-silencio/).
+
 ## Preguntas frecuentes
 
 ### ¿Las personas introvertidas necesitan más soledad?

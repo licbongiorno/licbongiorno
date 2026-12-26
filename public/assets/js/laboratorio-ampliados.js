@@ -1642,6 +1642,13 @@
   {"t": "Un estudio de 2019 en Estados Unidos encontró grandes diferencias salariales por tener tatuajes.", "r": "a", "e": "French y colegas no las encontraron."},
   {"t": "Solemos subestimar cuánto vamos a cambiar en el futuro.", "r": "b", "e": "Es la ilusión del fin de la historia."}
   ]);
+  LAB.quiz("silencio-mitos", [
+  {"t": "Unos pocos segundos de silencio en una conversación pueden generar sensación de rechazo.", "r": "b", "e": "Lo encontró Koudenburg."},
+  {"t": "La ley del hielo es una forma sana de evitar conflictos.", "r": "a", "e": "El patrón de demanda y retirada se asocia con menos satisfacción."},
+  {"t": "Ser ignorado en un juego por computadora no afecta a nadie.", "r": "a", "e": "Cyberball mostró que duele."},
+  {"t": "El mutismo selectivo es un capricho del chico.", "r": "a", "e": "Es un trastorno de ansiedad."},
+  {"t": "Los retiros de meditación intensivos pueden traer experiencias difíciles.", "r": "b", "e": "Lo documentaron Lindahl y Britton."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

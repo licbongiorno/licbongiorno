@@ -1,0 +1,155 @@
+<!--{
+  "ruta": "/laboratorio-del-silencio/",
+  "titulo": "Laboratorio del silencio: lo que pasa cuando nadie habla",
+  "descripcion": "Ejercicios sobre el silencio: los silencios incómodos, la ley del hielo en tus vínculos, cuando te ignoraron y unos minutos de silencio elegido.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Silencio",
+      "/laboratorio-del-silencio/"
+    ]
+  ],
+  "antetitulo": "Psicología del silencio",
+  "h1": "Laboratorio del <em>silencio</em>",
+  "bajada": "El silencio puede incomodar, castigar o dar descanso. Estos ejercicios toman a Koudenburg, Christensen, Williams y Lindahl.",
+  "respuesta": "El laboratorio del silencio propone ejercicios inspirados en Namkje Koudenburg, Andrew Christensen, Kipling Williams y Jared Lindahl: observar los silencios incómodos, revisar la ley del hielo en tus vínculos, recordar cuándo te ignoraron y probar unos minutos de silencio elegido.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio del silencio",
+  "articulos": [
+    "autores-de-la-psicologia-del-silencio",
+    "los-silencios-en-la-conversacion",
+    "la-ley-del-hielo",
+    "kipling-williams-y-el-ostracismo",
+    "los-retiros-de-silencio",
+    "el-silencio-en-terapia"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Algunos ejercicios te invitan a pasar unos minutos en silencio. Si te resulta incómodo, podés hacerlo más corto.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Koudenburg encontró que unos segundos de silencio incomodan. Christensen estudió el patrón de demanda y retirada. Williams, el dolor de ser ignorado. Lindahl, las experiencias en los retiros.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-del-silencio/">los autores de la psicología del silencio</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin juicio.</strong> Cada uno tolera el silencio a su manera.</li>
+        <li><strong>A tu ritmo.</strong> Podés volver cuando quieras.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#incomodo">Los silencios incómodos</a>
+      <a href="#hielo">La ley del hielo</a>
+      <a href="#ignorado">Cuando te ignoraron</a>
+      <a href="#elegido">Cinco minutos de silencio elegido</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="incomodo" aria-labelledby="t-incomodo">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-incomodo">Los silencios incómodos</h2>
+      <p class="lab-estacion__bajada">Koudenburg: cuatro segundos de silencio generan incomodidad.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="En una charla, un silencio">
+          <label class="opcion"><input type="radio" name="si-inc" value="lleno" checked><span>Lo lleno enseguida</span></label>
+          <label class="opcion"><input type="radio" name="si-inc" value="espero"><span>Espero</span></label>
+          <label class="opcion"><input type="radio" name="si-inc" value="disfruto"><span>Lo disfruto</span></label>
+          <label class="opcion"><input type="radio" name="si-inc" value="depende"><span>Depende</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="lleno"><p>Me incomoda.</p></div>
+        <div class="lab-panel" data-lab-panel="espero"><p>Me da igual.</p></div>
+        <div class="lab-panel" data-lab-panel="disfruto"><p>Si hay confianza.</p></div>
+        <div class="lab-panel" data-lab-panel="depende"><p>Según con quién.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="incomodo" data-lab-form-titulo="Los silencios incómodos" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="in-que">Con quién los silencios son cómodos y con quién no</label><textarea class="lab-texto" id="in-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/los-silencios-en-la-conversacion/">los silencios en la conversación</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="hielo" aria-labelledby="t-hielo">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-hielo">La ley del hielo</h2>
+      <p class="lab-estacion__bajada">Christensen: uno insiste y el otro se cierra.</p>
+      <form class="lab-tarjeta" data-lab-form="hielo" data-lab-form-titulo="La ley del hielo" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="hi-que">En mis vínculos, quién suele insistir y quién suele cerrarse, y qué pausa podría acordar</label><textarea class="lab-texto" id="hi-que" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/la-ley-del-hielo/">la ley del hielo</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="ignorado" aria-labelledby="t-ignorado">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-ignorado">Cuando te ignoraron</h2>
+      <p class="lab-estacion__bajada">Williams: ser ignorado amenaza la pertenencia y el sentido de existir.</p>
+      <form class="lab-tarjeta" data-lab-form="ignorado" data-lab-form-titulo="Cuando te ignoraron" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ig-que">Una vez que me sentí ignorado y qué hice después</label><textarea class="lab-texto" id="ig-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/kipling-williams-y-el-ostracismo/">Kipling Williams</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="elegido" aria-labelledby="t-elegido">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-elegido">Cinco minutos de silencio elegido</h2>
+      <p class="lab-estacion__bajada">El silencio elegido puede ser descanso.</p>
+      <form class="lab-tarjeta" data-lab-form="elegido" data-lab-form-titulo="Cinco minutos de silencio elegido" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="el-que">Qué noté al quedarme cinco minutos en silencio, sin pantallas</label><textarea class="lab-texto" id="el-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/los-retiros-de-silencio/">los retiros de silencio</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="silencio-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si en una relación el silencio se usa para castigarte o controlarte de forma frecuente, buscar apoyo puede ayudar. Ante violencia de género, podés llamar al 144.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre silencio: . También está el <a href="/laboratorio-de-los-tatuajes/">laboratorio de los tatuajes</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Koudenburg, N. et al. (2011). Disrupting the flow.</li>
+        <li>Williams, K. D. (2007). Ostracism.</li>
+        <li>Lindahl, J. R. et al. (2017). The varieties of contemplative experience.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}
