@@ -1628,6 +1628,13 @@
   {"t": "Dedicar tiempo a otros puede hacernos sentir que tenemos más tiempo.", "r": "b", "e": "Lo encontró Mogilner."},
   {"t": "En las ciudades más grandes se camina más rápido.", "r": "b", "e": "Lo encontraron los Bornstein."}
   ]);
+  LAB.quiz("mesa-mitos", [
+  {"t": "Las comidas familiares frecuentes se asociaron con mejor alimentación en chicos.", "r": "b", "e": "Lo encontraron Hammons y Fiese."},
+  {"t": "Comer frente a una pantalla no cambia nada en lo que comemos.", "r": "a", "e": "Robinson encontró que aumenta lo que comemos después."},
+  {"t": "La comida reconfortante puede reducir la sensación de soledad.", "r": "b", "e": "Lo encontraron Troisi y Gabriel."},
+  {"t": "Los estudios de Wansink sobre platos chicos siguen siendo evidencia sólida.", "r": "a", "e": "Muchos fueron retractados."},
+  {"t": "Comer solo siempre es un problema.", "r": "a", "e": "Depende de si refleja aislamiento no deseado."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

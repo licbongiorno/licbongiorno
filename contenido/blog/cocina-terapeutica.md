@@ -68,6 +68,8 @@ Una mujer mayor que enviudó dejó de cocinar «para uno solo». Una vecina la i
 
 Cocinar con otros o para otros es una práctica sana para casi cualquiera. Conviene consultar cuando dejar de cocinar o de comer con regularidad viene acompañado de tristeza persistente, pérdida o aumento marcado de peso, desinterés generalizado o aislamiento, y también cuando la relación con la comida genera angustia o culpa intensas. Se empieza por un profesional de salud mental o por el médico clínico; un terapeuta ocupacional puede evaluar qué actividades de la vida diaria se volvieron difíciles y cómo recuperarlas.
 
+Sobre la mesa compartida, leé [los autores de la psicología de la mesa](/recursos/autores-de-la-psicologia-de-la-mesa/).
+
 ## Para seguir
 
 Ubicá este campo en el [mapa de la psicología](/recursos/mapa-de-la-psicologia/) y buscá los términos en el [glosario clínico](/glosario-clinico/). Para mirar áreas vecinas: [psiconutrición](/recursos/psiconutricion/), [psicología ambiental](/recursos/psicologia-ambiental/) y [neurogastronomía](/recursos/neurogastronomia/).

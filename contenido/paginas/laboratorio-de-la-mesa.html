@@ -1,0 +1,155 @@
+<!--{
+  "ruta": "/laboratorio-de-la-mesa/",
+  "titulo": "Laboratorio de la mesa: cómo y con quién comés",
+  "descripcion": "Ejercicios sobre la mesa: con quién comés en la semana, tu comida reconfortante, comer sin pantallas y el clima de la mesa de tu infancia.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Mesa",
+      "/laboratorio-de-la-mesa/"
+    ]
+  ],
+  "antetitulo": "Psicología de la mesa",
+  "h1": "Laboratorio de la <em>mesa</em>",
+  "bajada": "La mesa es un espacio de vínculo. Estos ejercicios toman a Dunbar, Troisi, Robinson y Hammons.",
+  "respuesta": "El laboratorio de la mesa propone ejercicios inspirados en Robin Dunbar, Jordan Troisi, Eric Robinson y Amber Hammons: revisar con quién comés, reconocer tu comida reconfortante, probar comer sin pantallas y recordar la mesa de tu infancia.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de la mesa",
+  "articulos": [
+    "autores-de-la-psicologia-de-la-mesa",
+    "compartir-la-mesa",
+    "la-comida-reconfortante",
+    "comer-frente-a-pantallas",
+    "las-comidas-en-familia",
+    "comer-solo"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios no son sobre qué comés, sino sobre cómo y con quién.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Dunbar encontró que comer con otros se asocia con más conexión. Troisi y Gabriel, que la comida reconfortante acompaña. Robinson, que comer distraído aumenta lo que comemos. Hammons y Fiese estudiaron las comidas en familia.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-de-la-mesa/">los autores de la psicología de la mesa</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin juicio.</strong> No hay mesas perfectas.</li>
+        <li><strong>A tu ritmo.</strong> Podés volver cuando quieras.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#semana">Con quién comés</a>
+      <a href="#reconfortante">Tu comida reconfortante</a>
+      <a href="#pantallas">Una comida sin pantallas</a>
+      <a href="#infancia">La mesa de tu infancia</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="semana" aria-labelledby="t-semana">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-semana">Con quién comés</h2>
+      <p class="lab-estacion__bajada">Dunbar: comer con otros se asocia con más conexión.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Esta semana comí acompañado">
+          <label class="opcion"><input type="radio" name="me-sem" value="casi" checked><span>Casi siempre</span></label>
+          <label class="opcion"><input type="radio" name="me-sem" value="aveces"><span>A veces</span></label>
+          <label class="opcion"><input type="radio" name="me-sem" value="poco"><span>Poco</span></label>
+          <label class="opcion"><input type="radio" name="me-sem" value="nunca"><span>Casi nunca</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="casi"><p>Comparto mucho.</p></div>
+        <div class="lab-panel" data-lab-panel="aveces"><p>Algunas comidas.</p></div>
+        <div class="lab-panel" data-lab-panel="poco"><p>Como mucho solo.</p></div>
+        <div class="lab-panel" data-lab-panel="nunca"><p>Siempre solo.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="semana" data-lab-form-titulo="Con quién comés" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="se-que">Con quién me gustaría compartir una comida pronto</label><textarea class="lab-texto" id="se-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/compartir-la-mesa/">compartir la mesa</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="reconfortante" aria-labelledby="t-reconfortante">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-reconfortante">Tu comida reconfortante</h2>
+      <p class="lab-estacion__bajada">Troisi y Gabriel: evoca vínculos de cuidado.</p>
+      <form class="lab-tarjeta" data-lab-form="reconfortante" data-lab-form-titulo="Tu comida reconfortante" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="re-que">Cuál es mi comida reconfortante y a quién me recuerda</label><textarea class="lab-texto" id="re-que" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/la-comida-reconfortante/">la comida reconfortante</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="pantallas" aria-labelledby="t-pantallas">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-pantallas">Una comida sin pantallas</h2>
+      <p class="lab-estacion__bajada">Robinson: comer distraído aumenta lo que comemos después.</p>
+      <form class="lab-tarjeta" data-lab-form="pantallas" data-lab-form-titulo="Una comida sin pantallas" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="pa-que">Qué noté al comer una vez sin pantallas, prestando atención</label><textarea class="lab-texto" id="pa-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/comer-frente-a-pantallas/">comer frente a pantallas</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="infancia" aria-labelledby="t-infancia">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-infancia">La mesa de tu infancia</h2>
+      <p class="lab-estacion__bajada">Hammons y Berge: el clima de la mesa importa.</p>
+      <form class="lab-tarjeta" data-lab-form="infancia" data-lab-form-titulo="La mesa de tu infancia" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="in-que">Cómo era la mesa de mi infancia y qué quiero repetir o cambiar</label><textarea class="lab-texto" id="in-que" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/las-comidas-en-familia/">las comidas en familia</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="mesa-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si la comida te genera mucha angustia, culpa o descontrol, consultá con un profesional. Hay tratamientos eficaces.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre mesa: . También está el <a href="/laboratorio-del-canto/">laboratorio del canto</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Dunbar, R. I. M. (2017). Breaking bread.</li>
+        <li>Troisi, J. D. y Gabriel, S. (2011). Chicken soup really is good for the soul.</li>
+        <li>Robinson, E. et al. (2013). Eating attentively.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

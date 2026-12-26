@@ -39,6 +39,8 @@ Ves un titular: «Un estudio demuestra que…». Después de la crisis, conviene
 
 Para ideas populares sin respaldo, leé [los mitos de la psicología](/recursos/mitos-de-la-psicologia/).
 
+Un caso emblemático: [Brian Wansink y la ciencia que se cayó](/recursos/brian-wansink-y-la-ciencia-que-se-cayo/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la crisis de replicación?

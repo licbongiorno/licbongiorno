@@ -29,6 +29,8 @@ En el sitio ya hay artículos sobre [los trastornos de la conducta alimentaria](
 
 Probá el [laboratorio de la relación con la comida](/laboratorio-de-la-relacion-con-la-comida/).
 
+Sobre comer juntos, leé [los autores de la psicología de la mesa](/recursos/autores-de-la-psicologia-de-la-mesa/).
+
 ## Preguntas frecuentes
 
 ### ¿Hacer dieta es psicológicamente inofensivo?
