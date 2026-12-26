@@ -72,6 +72,8 @@ Volviendo al martes a la noche: quizá primero convenga bajar el cuerpo con unas
 
 Si hay un consumo que te preocupa, el [laboratorio de alcohol y consumos](/laboratorio-de-alcohol-y-consumos/) puede ser un primer paso. Si pensás en hacerte daño o en no seguir, no es momento de resolverlo solo: mirá el [plan de seguridad](/laboratorio-plan-de-seguridad/) y la página de [ayuda urgente](/ayuda-urgente/). En Argentina podés llamar al 911 o al Centro de Asistencia al Suicida, 135 (CABA y GBA) o 0800-345-1435 (todo el país).
 
+Sobre darle vueltas a los problemas, leé [la rumiación](/recursos/la-rumiacion/).
+
 ## Para seguir
 
 - [Laboratorio de afrontamiento](/laboratorio-de-afrontamiento/): la caja de herramientas, con derivaciones a cada laboratorio.

@@ -1677,6 +1677,13 @@
   {"t": "Los cuatro abuelos suelen involucrarse por igual.", "r": "a", "e": "Euler encontró que la abuela materna suele estar más presente."},
   {"t": "Poner límites significa cortar el vínculo.", "r": "a", "e": "Bowen distinguió diferenciación de corte."}
   ]);
+  LAB.quiz("queja-mitos", [
+  {"t": "Hay quejas que buscan cambiar algo y otras que buscan desahogarse.", "r": "b", "e": "Lo distinguió Kowalski."},
+  {"t": "Hablar una y otra vez de los problemas con amigos siempre alivia.", "r": "a", "e": "Rose encontró que la corumiación puede aumentar el malestar."},
+  {"t": "Darle vueltas a la tristeza puede prolongarla.", "r": "b", "e": "Lo encontró Nolen-Hoeksema."},
+  {"t": "Para Gottman, la queja y la crítica son lo mismo.", "r": "a", "e": "La queja habla de una conducta; la crítica ataca a la persona."},
+  {"t": "La mayoría de los clientes insatisfechos se queja.", "r": "a", "e": "Muchos simplemente no vuelven."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

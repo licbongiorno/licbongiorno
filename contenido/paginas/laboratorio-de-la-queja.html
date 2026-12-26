@@ -1,0 +1,156 @@
+<!--{
+  "ruta": "/laboratorio-de-la-queja/",
+  "titulo": "Laboratorio de la queja: para qué te quejás",
+  "descripcion": "Ejercicios sobre la queja: para qué te quejás, cuándo la charla con amigos ya no alivia, transformar una crítica en queja y salir de la rumiación.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Queja",
+      "/laboratorio-de-la-queja/"
+    ]
+  ],
+  "antetitulo": "Psicología de la queja",
+  "h1": "Laboratorio de la <em>queja</em>",
+  "bajada": "Nos quejamos todos los días. Estos ejercicios toman a Kowalski, Rose, Gottman y Nolen-Hoeksema.",
+  "respuesta": "El laboratorio de la queja propone ejercicios inspirados en Robin Kowalski, Amanda Rose, John Gottman y Susan Nolen-Hoeksema: identificar para qué te quejás, notar la corumiación, convertir una crítica en una queja y pasar de la rumiación a la acción.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de la queja",
+  "articulos": [
+    "autores-de-la-psicologia-de-la-queja",
+    "robin-kowalski-y-las-funciones-de-la-queja",
+    "la-corumiacion",
+    "queja-o-critica-en-la-pareja",
+    "la-rumiacion",
+    "el-que-se-queja-y-rechaza-la-ayuda"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios no buscan que dejes de quejarte, sino que notes para qué te quejás y si te ayuda.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Kowalski distinguió quejas para cambiar algo y para desahogarse. Rose describió la corumiación. Gottman, la diferencia entre queja y crítica. Nolen-Hoeksema, la rumiación.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-de-la-queja/">los autores de la psicología de la queja</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin juicio.</strong> Todos nos quejamos.</li>
+        <li><strong>A tu ritmo.</strong> Podés volver cuando quieras.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#para">Para qué te quejás</a>
+      <a href="#circulo">La charla en círculo</a>
+      <a href="#critica">De crítica a queja</a>
+      <a href="#salir">Salir de la rumiación</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="para" aria-labelledby="t-para">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-para">Para qué te quejás</h2>
+      <p class="lab-estacion__bajada">Kowalski: hay quejas para cambiar algo, para desahogarse y para conectar.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Mis quejas suelen ser para">
+          <label class="opcion"><input type="radio" name="qj-par" value="cambiar" checked><span>Cambiar algo</span></label>
+          <label class="opcion"><input type="radio" name="qj-par" value="desahogo"><span>Desahogarme</span></label>
+          <label class="opcion"><input type="radio" name="qj-par" value="conectar"><span>Conectar</span></label>
+          <label class="opcion"><input type="radio" name="qj-par" value="nose"><span>No sé</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="cambiar"><p>Busco una solución.</p></div>
+        <div class="lab-panel" data-lab-panel="desahogo"><p>Necesito sacarlo.</p></div>
+        <div class="lab-panel" data-lab-panel="conectar"><p>Compartir con otros.</p></div>
+        <div class="lab-panel" data-lab-panel="nose"><p>Nunca lo pensé.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="para" data-lab-form-titulo="Para qué te quejás" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="pa-que">Mi última queja: a quién se la dije y para qué</label><textarea class="lab-texto" id="pa-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/robin-kowalski-y-las-funciones-de-la-queja/">Kowalski</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="circulo" aria-labelledby="t-circulo">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-circulo">La charla en círculo</h2>
+      <p class="lab-estacion__bajada">Rose: hablar sin parar de los problemas une, pero puede aumentar el malestar.</p>
+      <form class="lab-tarjeta" data-lab-form="circulo" data-lab-form-titulo="La charla en círculo" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ci-que">Un tema del que hablo una y otra vez con alguien, y si me alivia o no</label><textarea class="lab-texto" id="ci-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/la-corumiacion/">la corumiación</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="critica" aria-labelledby="t-critica">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-critica">De crítica a queja</h2>
+      <p class="lab-estacion__bajada">Gottman: la queja habla de una conducta; la crítica ataca a la persona.</p>
+      <form class="lab-tarjeta" data-lab-form="critica" data-lab-form-titulo="De crítica a queja" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="cr-ant">Una crítica que dije o pensé («siempre», «nunca»)</label><textarea class="lab-texto" id="cr-ant" rows="1"></textarea></div>
+          <div><label for="cr-nue">La misma, como queja: qué pasó, qué sentí y qué pido</label><textarea class="lab-texto" id="cr-nue" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/queja-o-critica-en-la-pareja/">queja o crítica</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="salir" aria-labelledby="t-salir">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-salir">Salir de la rumiación</h2>
+      <p class="lab-estacion__bajada">Nolen-Hoeksema: pasar del «por qué» al «qué puedo hacer».</p>
+      <form class="lab-tarjeta" data-lab-form="salir" data-lab-form-titulo="Salir de la rumiación" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="sa-que">Un problema al que le doy vueltas, y un primer paso concreto</label><textarea class="lab-texto" id="sa-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/la-rumiacion/">la rumiación</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="queja-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si le das vueltas a tus problemas sin poder parar y eso se acompaña de mucha tristeza, conviene consultar. Más en <a href="/recursos/depresion-senales-y-tratamiento/">la depresión</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre queja: . También está el <a href="/laboratorio-de-la-familia-politica/">laboratorio de la familia política</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Kowalski, R. M. (1996). Complaints and complaining.</li>
+        <li>Rose, A. J. (2002). Co-rumination in the friendships of girls and boys.</li>
+        <li>Nolen-Hoeksema, S. (1991). Responses to depression.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

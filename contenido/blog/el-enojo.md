@@ -70,6 +70,8 @@ Con un enfoque integrativo, se trabaja primero la regulación: reconocer las se�
 
 Sobre la idea de descargar la ira, leé [el mito de que descargar la ira la calma](/recursos/mito-descargar-la-ira-la-calma/).
 
+Sobre para qué nos quejamos, leé [los autores de la psicología de la queja](/recursos/autores-de-la-psicologia-de-la-queja/).
+
 ## Preguntas frecuentes
 
 ### ¿Está mal enojarse?
