@@ -1733,6 +1733,13 @@
   {"t": "Vernos a nosotros mismos en pantalla puede cansar.", "r": "b", "e": "Lo propuso Bailenson."},
   {"t": "Una mala reunión puede afectar el trabajo posterior.", "r": "b", "e": "Es el síndrome de recuperación."}
   ]);
+  LAB.quiz("promesas-mitos", [
+  {"t": "Dar más de lo prometido se valora mucho más que cumplir.", "r": "a", "e": "Gneezy y Epley encontraron que no tanto."},
+  {"t": "Una promesa, aunque no obligue, puede aumentar la cooperación.", "r": "b", "e": "Lo encontraron Charness y Dufwenberg."},
+  {"t": "Los plazos fijados por uno mismo siempre funcionan mejor que los del docente.", "r": "a", "e": "Ariely encontró que los del docente funcionaban mejor."},
+  {"t": "Tras una mentira, la confianza puede no recuperarse del todo.", "r": "b", "e": "Lo encontró Schweitzer."},
+  {"t": "Los chicos esperan igual con adultos que cumplen o no cumplen.", "r": "a", "e": "Kidd encontró grandes diferencias."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

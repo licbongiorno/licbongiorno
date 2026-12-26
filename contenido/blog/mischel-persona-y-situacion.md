@@ -67,6 +67,8 @@ Hay dos lecturas honestas. Una: aguantar la espera sigue siendo un rasgo asociad
 
 Está bien documentado que la conducta varía con la situación y que la consistencia aumenta al promediar muchas observaciones. El modelo de Mischel y Shoda es influyente, pero algunas de sus afirmaciones se prueban con dificultad, porque exigen observar a las mismas personas en muchas situaciones. Del test del malvavisco, lo sólido es el mecanismo atencional; lo débil es su valor como predictor del futuro de un chico.
 
+Sobre el estudio de Kidd, leé [las promesas a los chicos](/recursos/las-promesas-a-los-chicos/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué dijo Mischel sobre la personalidad?

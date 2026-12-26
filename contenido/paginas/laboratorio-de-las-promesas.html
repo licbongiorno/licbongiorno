@@ -1,0 +1,155 @@
+<!--{
+  "ruta": "/laboratorio-de-las-promesas/",
+  "titulo": "Laboratorio de las promesas: prometer y cumplir",
+  "descripcion": "Ejercicios sobre las promesas: qué prometés de más, una promesa pendiente, los plazos que te ponés y cómo reparar una promesa rota.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Promesas",
+      "/laboratorio-de-las-promesas/"
+    ]
+  ],
+  "antetitulo": "Psicología de las promesas",
+  "h1": "Laboratorio de las <em>promesas</em>",
+  "bajada": "Una promesa puede sostener o romper un vínculo. Estos ejercicios toman a Gneezy, Epley, Ariely y Schweitzer.",
+  "respuesta": "El laboratorio de las promesas propone ejercicios inspirados en Ayelet Gneezy, Nicholas Epley, Dan Ariely y Maurice Schweitzer: revisar si prometés de más, retomar una promesa pendiente, ponerte plazos realistas y reparar una promesa rota.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de las promesas",
+  "articulos": [
+    "autores-de-la-psicologia-de-las-promesas",
+    "gneezy-y-epley-cumplir-sin-exceder",
+    "los-plazos-que-nos-ponemos",
+    "el-compromiso-publico",
+    "promesas-y-mentiras",
+    "las-promesas-y-la-culpa"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios buscan que notes cómo prometés, qué cumplís y qué te pasa cuando no.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Gneezy y Epley encontraron que basta con cumplir. Ariely y Wertenbroch estudiaron los plazos que nos ponemos. Schweitzer, la confianza tras una mentira.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-de-las-promesas/">los autores de la psicología de las promesas</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin juicio.</strong> Todos fallamos alguna vez.</li>
+        <li><strong>A tu ritmo.</strong> Podés volver cuando quieras.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#prometer">Cómo prometés</a>
+      <a href="#pendiente">Una promesa pendiente</a>
+      <a href="#plazos">Tus plazos</a>
+      <a href="#reparar">Reparar una promesa rota</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="prometer" aria-labelledby="t-prometer">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-prometer">Cómo prometés</h2>
+      <p class="lab-estacion__bajada">Gneezy y Epley: excederse no se valora tanto; fallar sí pesa.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Cuando prometo algo, suelo">
+          <label class="opcion"><input type="radio" name="pm-pro" value="cumplo" checked><span>Cumplir</span></label>
+          <label class="opcion"><input type="radio" name="pm-pro" value="demas"><span>Prometer de más</span></label>
+          <label class="opcion"><input type="radio" name="pm-pro" value="exceder"><span>Querer exceder</span></label>
+          <label class="opcion"><input type="radio" name="pm-pro" value="evitar"><span>Evitar prometer</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="cumplo"><p>Prometo lo que puedo.</p></div>
+        <div class="lab-panel" data-lab-panel="demas"><p>Después no llego.</p></div>
+        <div class="lab-panel" data-lab-panel="exceder"><p>Doy más de lo pedido.</p></div>
+        <div class="lab-panel" data-lab-panel="evitar"><p>Prefiero no comprometerme.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="prometer" data-lab-form-titulo="Cómo prometés" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="pr-que">Una promesa que hice sin saber si podía cumplirla</label><textarea class="lab-texto" id="pr-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/gneezy-y-epley-cumplir-sin-exceder/">cumplir sin exceder</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="pendiente" aria-labelledby="t-pendiente">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-pendiente">Una promesa pendiente</h2>
+      <p class="lab-estacion__bajada">Charness y Dufwenberg: no queremos decepcionar lo que el otro espera.</p>
+      <form class="lab-tarjeta" data-lab-form="pendiente" data-lab-form-titulo="Una promesa pendiente" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="pe-que">Una promesa que todavía no cumplí y qué puedo hacer esta semana</label><textarea class="lab-texto" id="pe-que" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/las-promesas-y-la-culpa/">las promesas y la culpa</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="plazos" aria-labelledby="t-plazos">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-plazos">Tus plazos</h2>
+      <p class="lab-estacion__bajada">Ariely y Wertenbroch: los plazos repartidos ayudan más.</p>
+      <form class="lab-tarjeta" data-lab-form="plazos" data-lab-form-titulo="Tus plazos" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="pl-que">Una meta dividida en plazos concretos, y a quién se los voy a contar</label><textarea class="lab-texto" id="pl-que" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/los-plazos-que-nos-ponemos/">los plazos</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="reparar" aria-labelledby="t-reparar">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-reparar">Reparar una promesa rota</h2>
+      <p class="lab-estacion__bajada">Schweitzer: las promesas y la conducta posterior ayudan a reparar.</p>
+      <form class="lab-tarjeta" data-lab-form="reparar" data-lab-form-titulo="Reparar una promesa rota" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="rp-que">Qué le diría a alguien a quien le fallé, y qué voy a hacer distinto</label><textarea class="lab-texto" id="rp-que" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/promesas-y-mentiras/">promesas y mentiras</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="promesas-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> No cumplir una promesa no te hace una mala persona. Si la culpa te pesa mucho, hablarlo puede ayudar.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre promesas: . También está el <a href="/laboratorio-de-las-reuniones/">laboratorio de las reuniones</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Gneezy, A. y Epley, N. (2014). Worth keeping but not exceeding.</li>
+        <li>Ariely, D. y Wertenbroch, K. (2002). Procrastination, deadlines, and performance.</li>
+        <li>Schweitzer, M. E. et al. (2006). Promises and lies.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

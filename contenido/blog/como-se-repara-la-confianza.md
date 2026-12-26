@@ -47,6 +47,8 @@ Reparar la confianza no es una obligación de quien fue traicionado. Más en [el
 
 Las infidelidades son un ejemplo de falla de integridad. Más en [los secretos en la pareja](/recursos/los-secretos-en-la-pareja/).
 
+Sobre el papel de las promesas tras una mentira, leé [promesas y mentiras](/recursos/promesas-y-mentiras/).
+
 ## Preguntas frecuentes
 
 ### ¿Hay que perdonar para seguir?

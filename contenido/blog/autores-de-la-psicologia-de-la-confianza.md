@@ -29,6 +29,8 @@ En el sitio ya hay artículos sobre [el capital social de Putnam](/recursos/robe
 
 Probá el [laboratorio de la confianza](/laboratorio-de-la-confianza/).
 
+Sobre cumplir lo que se promete, leé [los autores de la psicología de las promesas](/recursos/autores-de-la-psicologia-de-las-promesas/).
+
 ## Preguntas frecuentes
 
 ### ¿Confiar es ser ingenuo?
