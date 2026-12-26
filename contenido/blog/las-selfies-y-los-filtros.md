@@ -37,6 +37,8 @@ En 2018, los cirujanos Susruthi Rajanala, Mayra Maymone y Neelam Vashi describie
 
 Más sobre el tema en [pantallas y redes sociales](/recursos/pantallas-y-redes-sociales/).
 
+Sobre sacar fotos para compartir, leé [sacar fotos para compartir](/recursos/sacar-fotos-para-compartir/).
+
 ## Preguntas frecuentes
 
 ### ¿Las redes causan problemas de imagen corporal?

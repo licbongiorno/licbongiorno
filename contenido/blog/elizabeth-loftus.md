@@ -37,6 +37,8 @@ Alguien recuerda con claridad una fiesta de la infancia, pero en realidad lo vio
 
 Sobre quien mostró primero que recordar es reconstruir, leé [Frederic Bartlett](/recursos/frederic-bartlett-y-la-memoria-reconstructiva/).
 
+Sobre los falsos recuerdos creados con fotos, leé [las fotos trucadas](/recursos/las-fotos-trucadas-y-los-falsos-recuerdos/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es el efecto de la información engañosa?

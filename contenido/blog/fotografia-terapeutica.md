@@ -74,6 +74,8 @@ Es un campo emergente. Lo que hay son estudios pequeños, muchos cualitativos, c
 
 Si mirar ciertas imágenes te deja mal durante días, o si sentís que una etapa de tu vida quedó sin elaborar, consultá con un profesional. Para práctica con fotos como recurso terapéutico conviene buscar a alguien con formación en psicología o arteterapia, que cuide el encuadre.
 
+Sobre el efecto de sacar fotos en la memoria y el disfrute, leé [los autores de la psicología de las fotos](/recursos/autores-de-la-psicologia-de-las-fotos/).
+
 ## Preguntas frecuentes
 
 ### ¿Hace falta saber de fotografía?

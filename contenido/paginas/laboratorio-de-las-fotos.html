@@ -1,0 +1,155 @@
+<!--{
+  "ruta": "/laboratorio-de-las-fotos/",
+  "titulo": "Laboratorio de las fotos: mirar, recordar y disfrutar",
+  "descripcion": "Ejercicios sobre las fotos: para quién las sacás, mirar antes de fotografiar, una foto y su recuerdo, y elegir fotos para volver a mirar.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Fotos",
+      "/laboratorio-de-las-fotos/"
+    ]
+  ],
+  "antetitulo": "Psicología de las fotos",
+  "h1": "Laboratorio de las <em>fotos</em>",
+  "bajada": "Sacar fotos puede ayudar o quitar al recuerdo y al disfrute. Estos ejercicios toman a Henkel, Diehl, Barasch y Wade.",
+  "respuesta": "El laboratorio de las fotos propone ejercicios inspirados en Linda Henkel, Kristin Diehl, Alixandra Barasch y Kimberley Wade: pensar para quién sacás fotos, mirar con atención, revisar un recuerdo y elegir fotos para volver a mirar.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de las fotos",
+  "articulos": [
+    "autores-de-la-psicologia-de-las-fotos",
+    "linda-henkel-y-el-efecto-de-sacar-fotos",
+    "sacar-fotos-aumenta-el-disfrute",
+    "sacar-fotos-para-compartir",
+    "las-fotos-trucadas-y-los-falsos-recuerdos",
+    "las-fotos-y-la-memoria-autobiografica"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios sirven para pensar cómo sacás, guardás y mirás fotos.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Henkel encontró que sacar fotos puede empeorar el recuerdo. Diehl, que puede aumentar el disfrute. Barasch, que sacarlas para compartir lo reduce. Wade, que una foto puede crear recuerdos.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-de-las-fotos/">los autores de la psicología de las fotos</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin juicio.</strong> Cada cual con su galería.</li>
+        <li><strong>A tu ritmo.</strong> Podés volver cuando quieras.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#para">Para quién</a>
+      <a href="#mirar">Mirar antes</a>
+      <a href="#recuerdo">Una foto y su recuerdo</a>
+      <a href="#elegir">Elegir para volver</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="para" aria-labelledby="t-para">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-para">Para quién</h2>
+      <p class="lab-estacion__bajada">Barasch: sacar fotos para compartir reduce el disfrute.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Cuando saco fotos, suele ser para">
+          <label class="opcion"><input type="radio" name="fo-par" value="yo" checked><span>Mí</span></label>
+          <label class="opcion"><input type="radio" name="fo-par" value="compartir"><span>Compartir</span></label>
+          <label class="opcion"><input type="radio" name="fo-par" value="ambos"><span>Ambas cosas</span></label>
+          <label class="opcion"><input type="radio" name="fo-par" value="casi"><span>Casi no saco</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="yo"><p>Para recordar.</p></div>
+        <div class="lab-panel" data-lab-panel="compartir"><p>Redes, grupos.</p></div>
+        <div class="lab-panel" data-lab-panel="ambos"><p>Depende.</p></div>
+        <div class="lab-panel" data-lab-panel="casi"><p>Poco.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="para" data-lab-form-titulo="Para quién" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="pa-que">Una experiencia reciente en la que sacar fotos me sumó o me restó</label><textarea class="lab-texto" id="pa-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/sacar-fotos-para-compartir/">sacar fotos para compartir</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mirar" aria-labelledby="t-mirar">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-mirar">Mirar antes</h2>
+      <p class="lab-estacion__bajada">Henkel: hacer zoom en un detalle compensó el efecto de la foto.</p>
+      <form class="lab-tarjeta" data-lab-form="mirar" data-lab-form-titulo="Mirar antes" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="mi-que">Algo que voy a fotografiar pronto y qué detalle quiero mirar antes</label><textarea class="lab-texto" id="mi-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/linda-henkel-y-el-efecto-de-sacar-fotos/">Linda Henkel</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="recuerdo" aria-labelledby="t-recuerdo">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-recuerdo">Una foto y su recuerdo</h2>
+      <p class="lab-estacion__bajada">Wade y Garry: las fotos pueden reemplazar o crear recuerdos.</p>
+      <form class="lab-tarjeta" data-lab-form="recuerdo" data-lab-form-titulo="Una foto y su recuerdo" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="re-que">Una foto de mi infancia: qué recuerdo del momento y qué recuerdo solo de la foto</label><textarea class="lab-texto" id="re-que" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/las-fotos-trucadas-y-los-falsos-recuerdos/">las fotos trucadas</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="elegir" aria-labelledby="t-elegir">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-elegir">Elegir para volver</h2>
+      <p class="lab-estacion__bajada">La reminiscencia usa fotos para evocar recuerdos con otros.</p>
+      <form class="lab-tarjeta" data-lab-form="elegir" data-lab-form-titulo="Elegir para volver" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="el-que">Tres fotos que me gustaría volver a mirar con alguien, y con quién</label><textarea class="lab-texto" id="el-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/las-fotos-y-la-memoria-autobiografica/">las fotos y la memoria autobiográfica</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="fotos-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Mirar fotos viejas puede despertar tristeza o duelo. Si te pasa, date tiempo o hacelo acompañado.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre fotos: . También está el <a href="/laboratorio-del-alcohol/">laboratorio del alcohol</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Henkel, L. A. (2014). Point-and-shoot memories.</li>
+        <li>Diehl, K., Zauberman, G. y Barasch, A. (2016). How taking photos increases enjoyment of experiences.</li>
+        <li>Wade, K. A. et al. (2002). A picture is worth a thousand lies.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

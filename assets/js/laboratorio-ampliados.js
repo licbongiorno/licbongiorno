@@ -1796,6 +1796,13 @@
   {"t": "Solemos subestimar cuánto toman nuestros pares.", "r": "a", "e": "Perkins encontró que lo sobreestimamos."},
   {"t": "El alcohol mejora toda la noche de sueño.", "r": "a", "e": "Ebrahim encontró que empeora la segunda mitad."}
   ]);
+  LAB.quiz("fotos-mitos", [
+  {"t": "Fotografiar un objeto en un museo siempre mejora su recuerdo.", "r": "a", "e": "Henkel encontró que puede empeorarlo."},
+  {"t": "Sacar fotos puede aumentar el disfrute de una experiencia positiva.", "r": "b", "e": "Lo encontraron Diehl, Zauberman y Barasch."},
+  {"t": "Sacar fotos pensando en compartirlas aumenta el disfrute.", "r": "a", "e": "Barasch encontró que lo reduce."},
+  {"t": "Una foto trucada puede llevar a recordar algo que nunca pasó.", "r": "b", "e": "Lo encontraron Wade y Garry."},
+  {"t": "Registrar una experiencia con el celular mejoró su recuerdo.", "r": "a", "e": "Tamir y Zaki encontraron que lo redujo."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},
