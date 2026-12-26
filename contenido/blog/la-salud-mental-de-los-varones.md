@@ -40,6 +40,8 @@ En muchos varones, la depresión no se ve como tristeza sino como:
 - Preguntar de forma directa por el malestar.
 - Que figuras públicas cuenten sus experiencias.
 
+Sobre las barreras para consultar, leé [por qué cuesta pedir ayuda psicológica](/recursos/por-que-cuesta-pedir-ayuda-psicologica/).
+
 ## Preguntas frecuentes
 
 ### ¿La terapia sirve igual para los varones?

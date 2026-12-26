@@ -59,6 +59,8 @@ Si estás en una situación de mucho sufrimiento no esperes a encontrar al terap
 
 Sobre por qué importa reparar los desencuentros con tu terapeuta, leé [Safran y Muran](/recursos/jeremy-safran-y-christopher-muran/).
 
+Sobre lo que frena el primer paso, leé [por qué cuesta pedir ayuda psicológica](/recursos/por-que-cuesta-pedir-ayuda-psicologica/).
+
 ## Preguntas frecuentes
 
 ### ¿Cómo sé si un psicólogo está matriculado?

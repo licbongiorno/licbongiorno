@@ -33,6 +33,8 @@ Los estudios de [Sonja Lyubomirsky](/recursos/sonja-lyubomirsky/) mostraron que 
 
 Las mismas redes que propagan la cooperación pueden propagar la desconfianza o la agresión. Por eso importan las normas de los grupos. Más en [Jamil Zaki](/recursos/jamil-zaki-y-la-empatia-como-eleccion/).
 
+Sobre por qué nos cuesta pedir, leé [los autores de la psicología de pedir ayuda](/recursos/autores-de-la-psicologia-de-pedir-ayuda/).
+
 ## Preguntas frecuentes
 
 ### ¿Un acto pequeño tiene efecto?

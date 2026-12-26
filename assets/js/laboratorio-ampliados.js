@@ -1705,6 +1705,13 @@
   {"t": "Decir «soy demasiado perfeccionista» es la mejor respuesta sobre el mayor defecto.", "r": "a", "e": "Sezer encontró que la falsa modestia perjudica."},
   {"t": "Los currículums idénticos reciben los mismos llamados sin importar el nombre.", "r": "a", "e": "Bertrand y Mullainathan encontraron diferencias."}
   ]);
+  LAB.quiz("pedir-ayuda-mitos", [
+  {"t": "Solemos subestimar cuántas personas aceptarían ayudarnos.", "r": "b", "e": "Lo encontraron Flynn y Bohns."},
+  {"t": "Quienes ayudan suelen sentirse molestos.", "r": "a", "e": "Zhao y Epley encontraron que se sienten mejor de lo que creemos."},
+  {"t": "Pedir consejo siempre hace parecer incompetente.", "r": "a", "e": "Brooks encontró que puede hacer parecer más capaz."},
+  {"t": "Hacerle un favor a alguien puede hacer que nos caiga mejor.", "r": "b", "e": "Es el efecto Ben Franklin."},
+  {"t": "El estigma es una barrera frecuente para pedir ayuda psicológica.", "r": "b", "e": "Lo encontró la revisión de Gulliver."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

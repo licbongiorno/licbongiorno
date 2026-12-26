@@ -1,0 +1,155 @@
+<!--{
+  "ruta": "/laboratorio-de-pedir-ayuda/",
+  "titulo": "Laboratorio de pedir ayuda: qué te frena",
+  "descripcion": "Ejercicios para pedir ayuda: qué te frena, cuántos creés que dirían que sí, a quién pedir consejo y cómo dar un primer paso.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Pedir ayuda",
+      "/laboratorio-de-pedir-ayuda/"
+    ]
+  ],
+  "antetitulo": "Psicología de pedir ayuda",
+  "h1": "Laboratorio de <em>pedir ayuda</em>",
+  "bajada": "Nos cuesta pedir ayuda. Estos ejercicios toman a Flynn, Bohns, Zhao, Epley y Brooks.",
+  "respuesta": "El laboratorio de pedir ayuda propone ejercicios inspirados en Francis Flynn, Vanessa Bohns, Xuan Zhao, Nicholas Epley y Alison Wood Brooks: identificar qué te frena, revisar tus expectativas, pensar a quién pedir consejo y dar un primer paso concreto.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de pedir ayuda",
+  "articulos": [
+    "autores-de-la-psicologia-de-pedir-ayuda",
+    "flynn-y-bohns-subestimamos-el-si",
+    "el-miedo-a-molestar",
+    "pedir-consejo-no-te-hace-parecer-menos",
+    "el-efecto-ben-franklin",
+    "por-que-cuesta-pedir-ayuda-psicologica"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios buscan que notes qué te frena al pedir ayuda y que te animes a dar un primer paso.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Flynn y Bohns encontraron que subestimamos el sí. Zhao y Epley, que quienes ayudan se sienten bien. Brooks, que pedir consejo no nos hace parecer menos.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-de-pedir-ayuda/">los autores de la psicología de pedir ayuda</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin juicio.</strong> A todos nos cuesta.</li>
+        <li><strong>A tu ritmo.</strong> Podés volver cuando quieras.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#frena">Qué te frena</a>
+      <a href="#si">¿Cuántos dirían que sí?</a>
+      <a href="#consejo">A quién pedir consejo</a>
+      <a href="#paso">El primer paso</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="frena" aria-labelledby="t-frena">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-frena">Qué te frena</h2>
+      <p class="lab-estacion__bajada">Gulliver: el estigma, la vergüenza y querer arreglarse solo son barreras frecuentes.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Lo que más me frena al pedir ayuda es">
+          <label class="opcion"><input type="radio" name="pa-fre" value="molestar" checked><span>Molestar</span></label>
+          <label class="opcion"><input type="radio" name="pa-fre" value="debil"><span>Parecer débil</span></label>
+          <label class="opcion"><input type="radio" name="pa-fre" value="no"><span>El no</span></label>
+          <label class="opcion"><input type="radio" name="pa-fre" value="solo"><span>Preferir solo</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="molestar"><p>No quiero ser una carga.</p></div>
+        <div class="lab-panel" data-lab-panel="debil"><p>Que piensen que no puedo.</p></div>
+        <div class="lab-panel" data-lab-panel="no"><p>Que me digan que no.</p></div>
+        <div class="lab-panel" data-lab-panel="solo"><p>Me gusta arreglármelas.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="frena" data-lab-form-titulo="Qué te frena" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="fr-que">Algo con lo que necesito ayuda y no pedí</label><textarea class="lab-texto" id="fr-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/por-que-cuesta-pedir-ayuda-psicologica/">las barreras</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="si" aria-labelledby="t-si">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-si">¿Cuántos dirían que sí?</h2>
+      <p class="lab-estacion__bajada">Flynn y Bohns: subestimamos cuántos dirían que sí.</p>
+      <form class="lab-tarjeta" data-lab-form="si" data-lab-form-titulo="¿Cuántos dirían que sí?" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="si-que">A quién podría pedirle esa ayuda y qué creo que diría</label><textarea class="lab-texto" id="si-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/flynn-y-bohns-subestimamos-el-si/">Flynn y Bohns</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="consejo" aria-labelledby="t-consejo">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-consejo">A quién pedir consejo</h2>
+      <p class="lab-estacion__bajada">Brooks: pedir consejo a alguien que sabe hace parecer más capaz.</p>
+      <form class="lab-tarjeta" data-lab-form="consejo" data-lab-form-titulo="A quién pedir consejo" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="co-que">Una persona que sabe del tema y qué le preguntaría</label><textarea class="lab-texto" id="co-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/pedir-consejo-no-te-hace-parecer-menos/">pedir consejo</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="paso" aria-labelledby="t-paso">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-paso">El primer paso</h2>
+      <p class="lab-estacion__bajada">Zhao y Epley: quienes ayudan suelen sentirse bien.</p>
+      <form class="lab-tarjeta" data-lab-form="paso" data-lab-form-titulo="El primer paso" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="pa-que">Cómo voy a pedirlo, con qué palabras y cuándo</label><textarea class="lab-texto" id="pa-que" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/el-miedo-a-molestar/">el miedo a molestar</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="pedir-ayuda-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si sentís que no podés más o pensás en hacerte daño, pedí ayuda ahora: 135 (CABA y GBA), 0800-345-1435 o 911. Más en <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre pedir ayuda: . También está el <a href="/laboratorio-de-la-entrevista-de-trabajo/">laboratorio de la entrevista de trabajo</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Flynn, F. J. y Lake, V. K. B. (2008). If you need help, just ask.</li>
+        <li>Zhao, X. y Epley, N. (2022). Surprisingly happy to have helped.</li>
+        <li>Brooks, A. W. et al. (2015). Smart people ask for (my) advice.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}
