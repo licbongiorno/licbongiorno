@@ -1,0 +1,155 @@
+<!--{
+  "ruta": "/laboratorio-del-cafe/",
+  "titulo": "Laboratorio del café: tu cafeína y tu mente",
+  "descripcion": "Ejercicios sobre el café: tu consumo, cómo te sentís sin cafeína, la relación con tu ansiedad y tu sueño, y el ritual.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Café",
+      "/laboratorio-del-cafe/"
+    ]
+  ],
+  "antetitulo": "Psicología del café",
+  "h1": "Laboratorio del <em>café</em>",
+  "bajada": "La cafeína es la sustancia psicoactiva más consumida. Estos ejercicios toman a Juliano, Rogers, Drake y Dawkins.",
+  "respuesta": "El laboratorio del café propone ejercicios inspirados en Laura Juliano, Peter Rogers, Christopher Drake y Lynne Dawkins: registrar tu consumo, notar la abstinencia, revisar la relación con tu ansiedad y tu sueño, y reconocer el valor del ritual.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio del café",
+  "articulos": [
+    "autores-de-la-psicologia-del-cafe",
+    "la-abstinencia-de-cafeina",
+    "el-cafe-alivia-lo-que-causa",
+    "el-cafe-y-el-sueno",
+    "el-cafe-y-la-ansiedad",
+    "el-placebo-del-cafe"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios sirven para el café, el mate, el té o cualquier bebida con cafeína.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Juliano y Griffiths estudiaron la abstinencia. Rogers, que el café alivia lo que causa. Drake, el café y el sueño. Dawkins, el placebo.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-del-cafe/">los autores de la psicología del café</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin juicio.</strong> Cada cual con su taza.</li>
+        <li><strong>A tu ritmo.</strong> Podés volver cuando quieras.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#consumo">Tu consumo</a>
+      <a href="#sin">Un día sin cafeína</a>
+      <a href="#ansiedad">Café, ansiedad y sueño</a>
+      <a href="#ritual">El ritual</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="consumo" aria-labelledby="t-consumo">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-consumo">Tu consumo</h2>
+      <p class="lab-estacion__bajada">Hasta unos 400 mg diarios suele considerarse seguro en adultos sanos.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Por día tomo">
+          <label class="opcion"><input type="radio" name="cf-con" value="nada" checked><span>Nada</span></label>
+          <label class="opcion"><input type="radio" name="cf-con" value="poco"><span>Uno o dos</span></label>
+          <label class="opcion"><input type="radio" name="cf-con" value="medio"><span>Tres o cuatro</span></label>
+          <label class="opcion"><input type="radio" name="cf-con" value="mucho"><span>Más de cuatro</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="nada"><p>No tomo cafeína.</p></div>
+        <div class="lab-panel" data-lab-panel="poco"><p>Café, mate o té.</p></div>
+        <div class="lab-panel" data-lab-panel="medio"><p>Varias tazas.</p></div>
+        <div class="lab-panel" data-lab-panel="mucho"><p>Bastante.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="consumo" data-lab-form-titulo="Tu consumo" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="co-que">Cuándo tomo cafeína y en qué forma (café, mate, té, gaseosa)</label><textarea class="lab-texto" id="co-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/la-abstinencia-de-cafeina/">la abstinencia</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="sin" aria-labelledby="t-sin">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-sin">Un día sin cafeína</h2>
+      <p class="lab-estacion__bajada">Rogers: buena parte del efecto es aliviar la abstinencia.</p>
+      <form class="lab-tarjeta" data-lab-form="sin" data-lab-form-titulo="Un día sin cafeína" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="si-que">Cómo me siento cuando paso un día sin cafeína</label><textarea class="lab-texto" id="si-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/el-cafe-alivia-lo-que-causa/">el café alivia lo que causa</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="ansiedad" aria-labelledby="t-ansiedad">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-ansiedad">Café, ansiedad y sueño</h2>
+      <p class="lab-estacion__bajada">Drake: la cafeína hasta seis horas antes de dormir afecta el sueño.</p>
+      <form class="lab-tarjeta" data-lab-form="ansiedad" data-lab-form-titulo="Café, ansiedad y sueño" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="an-que">Si noto relación entre el café, mis nervios o mi sueño, y qué podría probar</label><textarea class="lab-texto" id="an-que" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/el-cafe-y-el-sueno/">el café y el sueño</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="ritual" aria-labelledby="t-ritual">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-ritual">El ritual</h2>
+      <p class="lab-estacion__bajada">Dawkins: parte del efecto viene de las expectativas y el ritual.</p>
+      <form class="lab-tarjeta" data-lab-form="ritual" data-lab-form-titulo="El ritual" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ri-que">Qué me da el momento del café además de la cafeína</label><textarea class="lab-texto" id="ri-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/el-placebo-del-cafe/">el placebo del café</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="cafe-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si tenés problemas cardíacos, ansiedad intensa, estás embarazada o tomás medicación, consultá con un profesional de la salud sobre la cafeína.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre café: . También está el <a href="/laboratorio-de-los-elogios/">laboratorio de los elogios</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Juliano, L. M. y Griffiths, R. R. (2004). A critical review of caffeine withdrawal.</li>
+        <li>Drake, C. et al. (2013). Caffeine effects on sleep taken 0, 3, or 6 hours before going to bed.</li>
+        <li>Dawkins, L. et al. (2011). Expectation of having consumed caffeine can improve performance and mood.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

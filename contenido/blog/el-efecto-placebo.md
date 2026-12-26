@@ -39,6 +39,8 @@ Una persona siente alivio apenas toma un analgésico, antes de que haga efecto. 
 
 Sobre la expectativa, leé [Irving Kirsch](/recursos/irving-kirsch-y-la-expectativa/) y [Franz Mesmer](/recursos/franz-mesmer-y-el-magnetismo-animal/).
 
+Sobre un placebo cotidiano, leé [el placebo del café](/recursos/el-placebo-del-cafe/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es el efecto placebo?

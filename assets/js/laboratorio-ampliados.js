@@ -1754,6 +1754,13 @@
   {"t": "Un simple agradecimiento puede aumentar la ayuda futura.", "r": "b", "e": "Lo encontraron Grant y Gino."},
   {"t": "Elogiar a la persona protege más ante los errores que elogiar el proceso.", "r": "a", "e": "Kamins y Dweck encontraron lo contrario."}
   ]);
+  LAB.quiz("cafe-mitos", [
+  {"t": "La abstinencia de cafeína puede producir dolor de cabeza.", "r": "b", "e": "Lo encontraron Juliano y Griffiths."},
+  {"t": "La cafeína tomada seis horas antes de dormir no afecta el sueño.", "r": "a", "e": "Drake encontró que lo reduce."},
+  {"t": "Creer que tomamos cafeína puede mejorar la atención.", "r": "b", "e": "Lo encontró Dawkins."},
+  {"t": "En dosis altas, la cafeína puede aumentar la ansiedad.", "r": "b", "e": "Puede producir nerviosismo y palpitaciones."},
+  {"t": "En consumidores habituales, el café siempre da energía extra.", "r": "a", "e": "Rogers propuso que en gran parte alivia la abstinencia."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

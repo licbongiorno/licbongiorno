@@ -71,6 +71,8 @@ Podés ver también [estrés crónico y cuerpo](/recursos/estres-cronico-y-cuerp
 
 Sobre por qué una siesta larga dificulta dormir de noche, leé [Alexander Borbély y los dos procesos](/recursos/alexander-borbely-y-los-dos-procesos/).
 
+Sobre la cafeína y el sueño, leé [el café y el sueño](/recursos/el-cafe-y-el-sueno/).
+
 ## Preguntas frecuentes
 
 ### ¿Por qué me despierto a las tres de la mañana?
