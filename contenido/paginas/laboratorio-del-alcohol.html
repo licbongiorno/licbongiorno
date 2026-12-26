@@ -1,0 +1,155 @@
+<!--{
+  "ruta": "/laboratorio-del-alcohol/",
+  "titulo": "Laboratorio del alcohol: mirar tu consumo",
+  "descripcion": "Ejercicios para revisar tu relación con el alcohol: cuánto y cuándo tomás, qué esperás del alcohol, el «todos toman» y un plan para las salidas.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Alcohol",
+      "/laboratorio-del-alcohol/"
+    ]
+  ],
+  "antetitulo": "Psicología del alcohol",
+  "h1": "Laboratorio del <em>alcohol</em>",
+  "bajada": "Una parte de lo que hace el alcohol depende de lo que esperamos. Estos ejercicios toman a Marlatt, Steele, Perkins y la OMS.",
+  "respuesta": "El laboratorio del alcohol propone ejercicios inspirados en Alan Marlatt, Claude Steele, Wesley Perkins y el test AUDIT de la OMS: mirar tu consumo, tus expectativas, la presión del grupo y planificar las salidas.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio del alcohol",
+  "articulos": [
+    "autores-de-la-psicologia-del-alcohol",
+    "el-test-audit",
+    "el-placebo-balanceado",
+    "cuanto-toman-los-demas",
+    "la-miopia-alcoholica",
+    "la-previa-y-el-consumo-intensivo"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios sirven para revisar tu relación con el alcohol. No reemplazan una evaluación profesional.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>El AUDIT ayuda a orientarse. Marlatt mostró el peso de las expectativas. Perkins, que sobreestimamos cuánto toman los demás. Steele, que el alcohol estrecha la atención.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-del-alcohol/">los autores de la psicología del alcohol</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin juicio.</strong> Se trata de mirar, no de culparse.</li>
+        <li><strong>A tu ritmo.</strong> Podés volver cuando quieras.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#consumo">Tu consumo</a>
+      <a href="#espera">Lo que esperás</a>
+      <a href="#todos">El «todos toman»</a>
+      <a href="#plan">Un plan para salir</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="consumo" aria-labelledby="t-consumo">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-consumo">Tu consumo</h2>
+      <p class="lab-estacion__bajada">El AUDIT pregunta por la frecuencia, la cantidad y los problemas.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Tomo alcohol">
+          <label class="opcion"><input type="radio" name="al-fre" value="nunca" checked><span>Nunca o casi nunca</span></label>
+          <label class="opcion"><input type="radio" name="al-fre" value="mensual"><span>Algunas veces al mes</span></label>
+          <label class="opcion"><input type="radio" name="al-fre" value="semanal"><span>Varias veces por semana</span></label>
+          <label class="opcion"><input type="radio" name="al-fre" value="diario"><span>Casi todos los días</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="nunca"><p>No tomo.</p></div>
+        <div class="lab-panel" data-lab-panel="mensual"><p>Ocasional.</p></div>
+        <div class="lab-panel" data-lab-panel="semanal"><p>Frecuente.</p></div>
+        <div class="lab-panel" data-lab-panel="diario"><p>Diario.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="consumo" data-lab-form-titulo="Tu consumo" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="co-que">En qué situaciones tomo más y cuánto</label><textarea class="lab-texto" id="co-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/el-test-audit/">el test AUDIT</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="espera" aria-labelledby="t-espera">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-espera">Lo que esperás</h2>
+      <p class="lab-estacion__bajada">Marlatt: creer que tomamos ya cambia la conducta.</p>
+      <form class="lab-tarjeta" data-lab-form="espera" data-lab-form-titulo="Lo que esperás" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="es-que">Qué espero que me haga el alcohol (relajarme, animarme, olvidar) y otra forma de conseguirlo</label><textarea class="lab-texto" id="es-que" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/el-placebo-balanceado/">el placebo balanceado</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="todos" aria-labelledby="t-todos">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-todos">El «todos toman»</h2>
+      <p class="lab-estacion__bajada">Perkins: solemos sobreestimar cuánto toman los demás.</p>
+      <form class="lab-tarjeta" data-lab-form="todos" data-lab-form-titulo="El «todos toman»" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="to-que">Un momento en que tomé más porque creí que los demás lo hacían</label><textarea class="lab-texto" id="to-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/cuanto-toman-los-demas/">cuánto toman los demás</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="plan" aria-labelledby="t-plan">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-plan">Un plan para salir</h2>
+      <p class="lab-estacion__bajada">Steele: con alcohol, pesan más el momento que las consecuencias. Conviene decidir antes.</p>
+      <form class="lab-tarjeta" data-lab-form="plan" data-lab-form-titulo="Un plan para salir" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="pl-que">Antes de la próxima salida: cuánto voy a tomar, cómo vuelvo y quién me acompaña</label><textarea class="lab-texto" id="pl-que" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/la-previa-y-el-consumo-intensivo/">la previa y el consumo intensivo</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="alcohol-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si sentís que no podés controlar cuánto tomás, o te preocupa tu consumo o el de alguien cercano, en Argentina podés llamar a la línea 141 de SEDRONAR, gratuita y anónima. Ante una intoxicación grave, llamá al 107 o al 911. Más en <a href="/ayuda-urgente/">ayuda urgente</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre alcohol: . También está el <a href="/laboratorio-del-trabajo-por-turnos/">laboratorio del trabajo por turnos</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Marlatt, G. A. et al. (1973). Loss of control drinking in alcoholics.</li>
+        <li>Steele, C. M. y Josephs, R. A. (1990). Alcohol myopia.</li>
+        <li>Babor, T. F. et al. (2001). AUDIT: guidelines for use in primary care.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

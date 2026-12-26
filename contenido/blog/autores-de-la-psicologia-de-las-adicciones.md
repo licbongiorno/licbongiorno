@@ -55,6 +55,8 @@ El sitio ya tiene artículos sobre [la entrevista motivacional](/recursos/miller
 
 Sobre una adicción sin sustancias, leé [los autores de la psicología del juego de azar](/recursos/autores-de-la-psicologia-del-juego-de-azar/).
 
+Sobre el alcohol en particular, leé [los autores de la psicología del alcohol](/recursos/autores-de-la-psicologia-del-alcohol/).
+
 ## Preguntas frecuentes
 
 ### ¿La adicción es una enfermedad?

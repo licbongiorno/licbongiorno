@@ -37,6 +37,8 @@ Una mujer que, después de un desliz, llama a su terapeuta en lugar de seguir co
 
 Sobre cómo dejar un mal hábito, leé [cómo dejar un mal hábito](/recursos/como-dejar-un-mal-habito/).
 
+Sobre su estudio de las expectativas, leé [el placebo balanceado](/recursos/el-placebo-balanceado/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es el efecto de violación de la abstinencia?

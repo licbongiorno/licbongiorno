@@ -36,6 +36,8 @@ Una familia que deja de pensar que su padre «no quiere» dejar de tomar y busca
 - **El modelo de enfermedad** sigue en debate.
 - Más en [Nora Volkow](/recursos/nora-volkow-y-el-cerebro-adicto/).
 
+Sobre la psicología del consumo de alcohol, leé [los autores de la psicología del alcohol](/recursos/autores-de-la-psicologia-del-alcohol/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué propuso Jellinek?

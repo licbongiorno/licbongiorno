@@ -37,6 +37,8 @@ Para otros autores, leé [los autores de la psicología de la discriminación](/
 
 Sobre por qué la presión bloquea, leé [la mente en blanco](/recursos/la-mente-en-blanco/).
 
+Sobre su teoría del alcohol, leé [la miopía alcohólica](/recursos/la-miopia-alcoholica/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la amenaza del estereotipo?

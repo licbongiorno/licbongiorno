@@ -1789,6 +1789,13 @@
   {"t": "La luz de la mañana ayuda a dormir de día después del turno nocturno.", "r": "a", "e": "Eastman propuso evitarla con anteojos oscuros."},
   {"t": "Los efectos cognitivos de muchos años de turnos parecían recuperarse al dejarlos.", "r": "b", "e": "Lo encontró Marquié."}
   ]);
+  LAB.quiz("alcohol-mitos", [
+  {"t": "Creer que tomamos alcohol puede cambiar la conducta aunque no lo hayamos tomado.", "r": "b", "e": "Lo mostró Marlatt con el placebo balanceado."},
+  {"t": "El alcohol amplía la atención hacia las consecuencias futuras.", "r": "a", "e": "Steele propuso que la estrecha hacia el presente."},
+  {"t": "El AUDIT es un test de la OMS para orientarse sobre el consumo de riesgo.", "r": "b", "e": "Tiene diez preguntas."},
+  {"t": "Solemos subestimar cuánto toman nuestros pares.", "r": "a", "e": "Perkins encontró que lo sobreestimamos."},
+  {"t": "El alcohol mejora toda la noche de sueño.", "r": "a", "e": "Ebrahim encontró que empeora la segunda mitad."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},
