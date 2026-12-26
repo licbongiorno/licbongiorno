@@ -37,6 +37,8 @@ El sitio ya tiene artículos sobre [la procrastinación](/recursos/procrastinaci
 
 Hay tres laboratorios: el [laboratorio de tus hábitos](/laboratorio-de-tus-habitos/), el [laboratorio de crear un hábito](/laboratorio-de-crear-un-habito/) y el [laboratorio de dejar un hábito](/laboratorio-de-dejar-un-habito/).
 
+Sobre cuándo empezar un cambio, leé [el efecto nuevo comienzo](/recursos/el-efecto-nuevo-comienzo/).
+
 ## Preguntas frecuentes
 
 ### ¿Cuánto tarda en formarse un hábito?

@@ -33,6 +33,8 @@ Escribir una carta a tu yo de dentro de cinco años, contándole qué estás hac
 
 Los efectos de estas intervenciones son modestos y no reemplazan las condiciones reales: es difícil ahorrar si no alcanza el dinero. Además, el estudio de las fotos tuvo muestras pequeñas.
 
+Sobre su estudio de las edades terminadas en nueve, leé [las edades terminadas en nueve](/recursos/las-edades-terminadas-en-nueve/).
+
 ## Preguntas frecuentes
 
 ### ¿Por qué no cuidamos a nuestro yo futuro?

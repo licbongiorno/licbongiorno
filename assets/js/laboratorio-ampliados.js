@@ -1649,6 +1649,13 @@
   {"t": "El mutismo selectivo es un capricho del chico.", "r": "a", "e": "Es un trastorno de ansiedad."},
   {"t": "Los retiros de meditación intensivos pueden traer experiencias difíciles.", "r": "b", "e": "Lo documentaron Lindahl y Britton."}
   ]);
+  LAB.quiz("fechas-mitos", [
+  {"t": "Después de fechas como año nuevo o un cumpleaños, más personas intentan cambiar.", "r": "b", "e": "Es el efecto nuevo comienzo."},
+  {"t": "Los propósitos de año nuevo nunca funcionan.", "r": "a", "e": "Norcross encontró que muchos los mantenían."},
+  {"t": "A los 29 o 39 años las personas se preguntan más por el sentido de su vida.", "r": "b", "e": "Lo encontraron Alter y Hershfield."},
+  {"t": "El «Blue Monday» tiene base científica.", "r": "a", "e": "Surgió de una campaña publicitaria."},
+  {"t": "Sentirse mal cerca del aniversario de una pérdida es frecuente.", "r": "b", "e": "Son las reacciones de aniversario."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

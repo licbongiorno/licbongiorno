@@ -85,6 +85,8 @@ Sobre cómo vivimos el tiempo, leé [los autores de la psicología del tiempo](/
 
 Sobre el duelo por suicidio, leé [la posvención](/recursos/la-posvencion-acompanar-a-quienes-quedan/).
 
+Sobre las fechas difíciles, leé [las reacciones de aniversario](/recursos/las-reacciones-de-aniversario/).
+
 ## Preguntas frecuentes
 
 ### ¿Cuánto dura un duelo?
