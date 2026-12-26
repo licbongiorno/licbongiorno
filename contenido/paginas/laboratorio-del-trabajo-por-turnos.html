@@ -1,0 +1,155 @@
+<!--{
+  "ruta": "/laboratorio-del-trabajo-por-turnos/",
+  "titulo": "Laboratorio del trabajo por turnos: cuidar el sueño y la vida",
+  "descripcion": "Ejercicios para el trabajo nocturno y por turnos: tu sueño, la luz, la siesta antes del turno y el tiempo con tu familia.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Trabajo por turnos",
+      "/laboratorio-del-trabajo-por-turnos/"
+    ]
+  ],
+  "antetitulo": "Psicología del trabajo por turnos",
+  "h1": "Laboratorio del <em>trabajo por turnos</em>",
+  "bajada": "Trabajar contra el reloj del cuerpo cuesta. Estos ejercicios toman a Drake, Eastman, Presser y Kecklund.",
+  "respuesta": "El laboratorio del trabajo por turnos propone ejercicios inspirados en Christopher Drake, Charmane Eastman, Harriet Presser y Göran Kecklund: revisar tu sueño, usar la luz a favor, planificar una siesta y cuidar el tiempo con tu familia.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio del trabajo por turnos",
+  "articulos": [
+    "autores-de-la-psicologia-del-trabajo-por-turnos",
+    "el-trastorno-del-sueno-por-turnos",
+    "la-luz-y-el-trabajo-nocturno",
+    "los-turnos-y-la-familia",
+    "el-trabajo-por-turnos-y-la-salud",
+    "la-rotacion-hacia-adelante"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios sirven si trabajás de noche, rotás turnos o convivís con alguien que lo hace.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Drake estudió el trastorno del sueño por turnos. Eastman, el uso de la luz. Presser, los efectos en la familia. Kecklund y Axelsson, en la salud.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-del-trabajo-por-turnos/">los autores de la psicología del trabajo por turnos</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin juicio.</strong> Cada trabajo tiene sus horarios.</li>
+        <li><strong>A tu ritmo.</strong> Podés volver cuando quieras.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#sueno">Tu sueño</a>
+      <a href="#luz">La luz</a>
+      <a href="#siesta">Una siesta antes</a>
+      <a href="#familia">El tiempo juntos</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="sueno" aria-labelledby="t-sueno">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-sueno">Tu sueño</h2>
+      <p class="lab-estacion__bajada">Drake: uno de cada diez trabajadores por turnos tiene un trastorno del sueño.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Después del turno, duermo">
+          <label class="opcion"><input type="radio" name="tu-sue" value="bien" checked><span>Bien</span></label>
+          <label class="opcion"><input type="radio" name="tu-sue" value="poco"><span>Poco</span></label>
+          <label class="opcion"><input type="radio" name="tu-sue" value="mal"><span>Mal</span></label>
+          <label class="opcion"><input type="radio" name="tu-sue" value="variable"><span>Variable</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="bien"><p>Lo suficiente.</p></div>
+        <div class="lab-panel" data-lab-panel="poco"><p>Me despierto seguido.</p></div>
+        <div class="lab-panel" data-lab-panel="mal"><p>Me cuesta mucho.</p></div>
+        <div class="lab-panel" data-lab-panel="variable"><p>Depende del turno.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="sueno" data-lab-form-titulo="Tu sueño" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="su-que">Qué me impide dormir bien de día (luz, ruido, familia, celular)</label><textarea class="lab-texto" id="su-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/el-trastorno-del-sueno-por-turnos/">el trastorno del sueño por turnos</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="luz" aria-labelledby="t-luz">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-luz">La luz</h2>
+      <p class="lab-estacion__bajada">Eastman: luz en el turno, anteojos oscuros al volver y oscuridad al dormir.</p>
+      <form class="lab-tarjeta" data-lab-form="luz" data-lab-form-titulo="La luz" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="lu-que">Qué podría cambiar con la luz en el turno, el viaje de vuelta y mi dormitorio</label><textarea class="lab-texto" id="lu-que" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/la-luz-y-el-trabajo-nocturno/">la luz y el trabajo nocturno</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="siesta" aria-labelledby="t-siesta">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-siesta">Una siesta antes</h2>
+      <p class="lab-estacion__bajada">Una siesta breve antes del turno puede mejorar la alerta.</p>
+      <form class="lab-tarjeta" data-lab-form="siesta" data-lab-form-titulo="Una siesta antes" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="si-que">Cuándo podría dormir una siesta antes del turno</label><textarea class="lab-texto" id="si-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/autores-de-la-psicologia-de-la-siesta/">la siesta</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="familia" aria-labelledby="t-familia">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-familia">El tiempo juntos</h2>
+      <p class="lab-estacion__bajada">Presser: los turnos reorganizan toda la familia.</p>
+      <form class="lab-tarjeta" data-lab-form="familia" data-lab-form-titulo="El tiempo juntos" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="fa-que">Un momento compartido fijo que podría sostener con mi familia o mi pareja</label><textarea class="lab-texto" id="fa-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/los-turnos-y-la-familia/">los turnos y la familia</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="turnos-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si tenés mucho sueño al manejar o en el trabajo, insomnio persistente o te sentís muy bajoneado, consultá a un profesional de la salud.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre trabajo por turnos: . También está el <a href="/laboratorio-de-la-siesta/">laboratorio de la siesta</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Kecklund, G. y Axelsson, J. (2016). Health consequences of shift work and insufficient sleep.</li>
+        <li>Drake, C. L. et al. (2004). Shift work sleep disorder.</li>
+        <li>Presser, H. B. (2003). Working in a 24/7 Economy.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

@@ -58,6 +58,8 @@ Sobre el reloj biológico y los cronotipos, leé [los autores de la psicología 
 
 Sobre las siestas, leé [los autores de la psicología de la siesta](/recursos/autores-de-la-psicologia-de-la-siesta/).
 
+Sobre el sueño de quienes trabajan de noche, leé [el trastorno del sueño por turnos](/recursos/el-trastorno-del-sueno-por-turnos/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es el sueño REM?

@@ -50,6 +50,8 @@ Los horarios escolares muy tempranos chocan con el reloj de los adolescentes. Al
 - Horarios más regulares.
 - Cuando se puede, adaptar tareas al propio cronotipo.
 
+Sobre trabajar de noche o rotando, leé [los autores de la psicología del trabajo por turnos](/recursos/autores-de-la-psicologia-del-trabajo-por-turnos/).
+
 ## Preguntas frecuentes
 
 ### ¿Se puede cambiar el cronotipo?

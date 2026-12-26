@@ -1782,6 +1782,13 @@
   {"t": "Las siestas largas y frecuentes se asociaron siempre con mejor salud cardíaca.", "r": "a", "e": "Algunos estudios las asociaron con más riesgo."},
   {"t": "En Japón, dormir brevemente en público a veces se tolera.", "r": "b", "e": "Es el inemuri que estudió Steger."}
   ]);
+  LAB.quiz("turnos-mitos", [
+  {"t": "El trabajo por turnos se asoció con más accidentes y problemas metabólicos.", "r": "b", "e": "Lo revisaron Kecklund y Axelsson."},
+  {"t": "Todos los trabajadores nocturnos se adaptan por completo con el tiempo.", "r": "a", "e": "La mayoría se adapta solo en parte."},
+  {"t": "Rotar de mañana a tarde a noche suele tolerarse mejor que al revés.", "r": "b", "e": "Es la rotación hacia adelante."},
+  {"t": "La luz de la mañana ayuda a dormir de día después del turno nocturno.", "r": "a", "e": "Eastman propuso evitarla con anteojos oscuros."},
+  {"t": "Los efectos cognitivos de muchos años de turnos parecían recuperarse al dejarlos.", "r": "b", "e": "Lo encontró Marquié."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

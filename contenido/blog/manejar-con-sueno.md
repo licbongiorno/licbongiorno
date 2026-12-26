@@ -50,6 +50,8 @@ Los accidentes por sueño son más frecuentes de madrugada y a primera hora de l
 
 Sobre una siesta breve para la fatiga, leé [la siesta de la NASA](/recursos/la-siesta-de-la-nasa/).
 
+Sobre el sueño después de un turno nocturno, leé [el trastorno del sueño por turnos](/recursos/el-trastorno-del-sueno-por-turnos/).
+
 ## Preguntas frecuentes
 
 ### ¿El café alcanza?
