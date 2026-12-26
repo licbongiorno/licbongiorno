@@ -1747,6 +1747,13 @@
   {"t": "La sociotropía es una fuerte necesidad de aprobación.", "r": "b", "e": "La describió Beck."},
   {"t": "Los chicos que dicen «no» a los dos años tienen un problema.", "r": "a", "e": "Es una etapa esperable de autonomía."}
   ]);
+  LAB.quiz("elogios-mitos", [
+  {"t": "Solemos sobreestimar cuánto alegra un cumplido.", "r": "a", "e": "Boothby y Bohns encontraron que lo subestimamos."},
+  {"t": "Los elogios exagerados pueden llevar a chicos con baja autoestima a evitar desafíos.", "r": "b", "e": "Lo encontró Brummelman."},
+  {"t": "Toda devolución mejora el rendimiento.", "r": "a", "e": "Kluger y DeNisi encontraron que a veces lo empeora."},
+  {"t": "Un simple agradecimiento puede aumentar la ayuda futura.", "r": "b", "e": "Lo encontraron Grant y Gino."},
+  {"t": "Elogiar a la persona protege más ante los errores que elogiar el proceso.", "r": "a", "e": "Kamins y Dweck encontraron lo contrario."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

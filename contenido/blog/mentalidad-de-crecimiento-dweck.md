@@ -70,6 +70,8 @@ Sobre la práctica que hace expertos, leé [Anders Ericsson](/recursos/anders-er
 
 Sobre cómo explicamos el fracaso, leé [Bernard Weiner](/recursos/bernard-weiner-y-las-atribuciones/).
 
+Sobre elogiar a la persona o al proceso, leé [Kamins y Dweck](/recursos/elogiar-a-la-persona-o-al-proceso/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la mentalidad de crecimiento?

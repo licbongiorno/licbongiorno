@@ -87,6 +87,8 @@ Sobre una mirada clásica del sentimiento de inferioridad, leé [la inferioridad
 
 Para más autores, leé [los autores de la psicología de la autoestima](/recursos/autores-de-la-psicologia-de-la-autoestima/).
 
+Sobre por qué cuesta aceptar algo bueno, leé [por qué cuesta recibir un cumplido](/recursos/por-que-cuesta-recibir-un-cumplido/).
+
 ## Preguntas frecuentes
 
 ### ¿La autoestima baja es una enfermedad?

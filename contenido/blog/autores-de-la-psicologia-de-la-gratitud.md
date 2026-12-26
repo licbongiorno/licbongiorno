@@ -29,6 +29,8 @@ En el sitio ya hay artículos sobre [Robert Emmons](/recursos/robert-emmons/), [
 
 Probá el [laboratorio de la gratitud](/laboratorio-de-la-gratitud/).
 
+Sobre el efecto de agradecer, leé [un gracias que multiplica la ayuda](/recursos/un-gracias-que-multiplica-la-ayuda/).
+
 ## Preguntas frecuentes
 
 ### ¿Hay que estar agradecido siempre?
