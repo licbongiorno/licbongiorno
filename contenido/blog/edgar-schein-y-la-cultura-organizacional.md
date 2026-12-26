@@ -35,6 +35,8 @@ Un recién llegado nota que nadie se va antes que el jefe, aunque nadie lo pide.
 - **Cambiar la cultura es lento.** Los supuestos no cambian por decreto.
 - **Sus primeros estudios** fueron sobre los prisioneros de guerra en Corea y la persuasión.
 
+Sobre cómo las organizaciones reciben a los nuevos, leé [Van Maanen y Schein](/recursos/van-maanen-y-schein-como-nos-socializan/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la cultura organizacional?

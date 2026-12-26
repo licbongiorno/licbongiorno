@@ -55,6 +55,8 @@ Desde una mirada integrativa, interesa además qué función cumple la sensació
 
 Sentirse un impostor de vez en cuando es muy común. Si el malestar te quita el sueño, te hace evitar oportunidades o se mezcla con tristeza profunda, consultá con un profesional. Y si aparecen ideas de hacerte daño, mirá [ayuda urgente](/ayuda-urgente/) o llamá al Centro de Asistencia al Suicida, 135 (CABA y GBA) o 0800-345-1435 (todo el país).
 
+Sobre los primeros meses en un trabajo, leé [los autores de la psicología de empezar un trabajo](/recursos/autores-de-la-psicologia-de-empezar-un-trabajo/).
+
 ## Preguntas frecuentes
 
 ### ¿El síndrome del impostor es un diagnóstico?

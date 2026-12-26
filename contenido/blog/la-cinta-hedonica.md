@@ -47,6 +47,8 @@ Estudios con miles de personas seguidas durante años, como los de Richard Lucas
 
 Antes de comprar algo «que te va a hacer feliz», preguntarte: ¿cómo me voy a sentir con esto dentro de tres meses?
 
+Sobre el patrón al cambiar de trabajo, leé [la luna de miel y la resaca laboral](/recursos/la-luna-de-miel-y-la-resaca-laboral/).
+
 ## Preguntas frecuentes
 
 ### ¿La cinta hedónica también ayuda?

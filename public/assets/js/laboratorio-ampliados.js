@@ -1761,6 +1761,13 @@
   {"t": "En dosis altas, la cafeína puede aumentar la ansiedad.", "r": "b", "e": "Puede producir nerviosismo y palpitaciones."},
   {"t": "En consumidores habituales, el café siempre da energía extra.", "r": "a", "e": "Rogers propuso que en gran parte alivia la abstinencia."}
   ]);
+  LAB.quiz("trabajo-nuevo-mitos", [
+  {"t": "La claridad del rol ayuda a adaptarse a un trabajo nuevo.", "r": "b", "e": "Lo encontró Bauer."},
+  {"t": "Invitar a los nuevos a mostrar lo propio aumentó la rotación.", "r": "a", "e": "Cable, Gino y Staats encontraron que la redujo."},
+  {"t": "Después de cambiar de trabajo, la satisfacción suele subir y luego bajar.", "r": "b", "e": "Es la luna de miel y la resaca de Boswell."},
+  {"t": "Preguntar mucho al empezar perjudica la adaptación.", "r": "a", "e": "Ashford y Black encontraron que ayuda."},
+  {"t": "Los mentores asignados siempre funcionan mejor que los informales.", "r": "a", "e": "Los informales suelen funcionar mejor."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},
