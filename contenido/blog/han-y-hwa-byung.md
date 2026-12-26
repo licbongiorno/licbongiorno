@@ -86,6 +86,8 @@ El **han**, en cambio, es un concepto cultural, literario e histórico. No es un
 
 Si el enojo o la pena acumulados te desbordan, si el cuerpo te da señales que te asustan o si te sentís sin salida en un vínculo, conviene consultar, primero con un médico para descartar causas físicas y después con un profesional de salud mental. Y si aparecen pensamientos de hacerte daño, mirá [ayuda urgente](/ayuda-urgente/) o llamá al Centro de Asistencia al Suicida, 135 (CABA y GBA) o 0800-345-1435 (todo el país).
 
+Sobre la familia política en otras culturas, leé [la familia política en distintas culturas](/recursos/la-familia-politica-en-distintas-culturas/).
+
 ## Preguntas frecuentes
 
 ### ¿El hwa-byung existe fuera de Corea?

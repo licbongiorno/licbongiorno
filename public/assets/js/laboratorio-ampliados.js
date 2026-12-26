@@ -1670,6 +1670,13 @@
   {"t": "Los chicos bajos tienen muchos más problemas psicológicos.", "r": "a", "e": "Los estudios en la comunidad no lo encontraron."},
   {"t": "Está demostrado que los varones bajos son más agresivos.", "r": "a", "e": "El complejo de Napoleón tiene poco apoyo."}
   ]);
+  LAB.quiz("suegros-mitos", [
+  {"t": "La relación entre suegra y nuera suele ser la más tensa de la familia política.", "r": "b", "e": "Lo encontraron Duvall y Apter."},
+  {"t": "Sentir cariño y molestia a la vez hacia los suegros es raro.", "r": "a", "e": "La ambivalencia es frecuente."},
+  {"t": "Suele funcionar mejor que cada uno ponga límites con su propia familia.", "r": "b", "e": "Lo recomiendan muchos terapeutas."},
+  {"t": "Los cuatro abuelos suelen involucrarse por igual.", "r": "a", "e": "Euler encontró que la abuela materna suele estar más presente."},
+  {"t": "Poner límites significa cortar el vínculo.", "r": "a", "e": "Bowen distinguió diferenciación de corte."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

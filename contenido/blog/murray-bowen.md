@@ -69,6 +69,8 @@ El genograma se volvió una herramienta de uso general en consultas de familia, 
 
 Sobre la diferenciación en la pareja, leé [David Schnarch](/recursos/david-schnarch-y-la-diferenciacion-en-la-pareja/).
 
+Sobre la diferenciación aplicada a los suegros, leé [los límites con la familia de origen](/recursos/los-limites-con-la-familia-de-origen/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la diferenciación del self según Bowen?

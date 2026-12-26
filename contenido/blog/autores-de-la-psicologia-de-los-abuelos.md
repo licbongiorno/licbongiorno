@@ -29,6 +29,8 @@ En el sitio ya hay artículos sobre [Bernice Neugarten y el reloj social](/recur
 
 Probá el [laboratorio de los abuelos](/laboratorio-de-los-abuelos/).
 
+Sobre por qué los abuelos no se involucran igual, leé [los abuelos maternos y paternos](/recursos/los-abuelos-maternos-y-paternos/).
+
 ## Preguntas frecuentes
 
 ### ¿Los abuelos deben poner límites?
