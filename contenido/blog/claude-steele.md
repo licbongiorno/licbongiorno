@@ -35,6 +35,8 @@ Una chica en una clase de matemática llena de varones duda antes de responder, 
 
 Para otros autores, leé [los autores de la psicología de la discriminación](/recursos/autores-de-la-psicologia-de-la-discriminacion/).
 
+Sobre por qué la presión bloquea, leé [la mente en blanco](/recursos/la-mente-en-blanco/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la amenaza del estereotipo?

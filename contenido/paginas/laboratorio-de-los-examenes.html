@@ -1,0 +1,155 @@
+<!--{
+  "ruta": "/laboratorio-de-los-examenes/",
+  "titulo": "Laboratorio de los exámenes: nervios y rendimiento",
+  "descripcion": "Ejercicios para los exámenes: cómo se manifiesta tu ansiedad, escribir las preocupaciones, reinterpretar los nervios y planificar el estudio y el sueño.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Exámenes",
+      "/laboratorio-de-los-examenes/"
+    ]
+  ],
+  "antetitulo": "Psicología de los exámenes",
+  "h1": "Laboratorio de los <em>exámenes</em>",
+  "bajada": "Los nervios antes de un examen son universales. Estos ejercicios toman a Sarason, Ramirez, Beilock y Jamieson.",
+  "respuesta": "El laboratorio de los exámenes propone ejercicios inspirados en Seymour Sarason, Gerardo Ramirez, Sian Beilock y Jeremy Jamieson: identificar cómo se manifiesta tu ansiedad, escribir tus preocupaciones, reinterpretar los nervios como energía y planificar el estudio y el sueño.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de los exámenes",
+  "articulos": [
+    "autores-de-la-psicologia-de-los-examenes",
+    "sarason-y-la-ansiedad-ante-los-examenes",
+    "escribir-las-preocupaciones-antes-del-examen",
+    "los-nervios-como-energia",
+    "la-mente-en-blanco",
+    "estudiar-toda-la-noche"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios sirven para exámenes, entrevistas o cualquier evaluación que te ponga nervioso.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Sarason estudió la ansiedad ante los exámenes. Ramirez y Beilock, escribir las preocupaciones. Jamieson, los nervios como energía. Y el sueño ayuda a consolidar lo estudiado.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-de-los-examenes/">los autores de la psicología de los exámenes</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin juicio.</strong> Los nervios son normales.</li>
+        <li><strong>A tu ritmo.</strong> Podés volver cuando quieras.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#ansiedad">Tu ansiedad</a>
+      <a href="#escribir">Escribir las preocupaciones</a>
+      <a href="#energia">Los nervios como energía</a>
+      <a href="#plan">El plan y el sueño</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="ansiedad" aria-labelledby="t-ansiedad">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-ansiedad">Tu ansiedad</h2>
+      <p class="lab-estacion__bajada">Liebert y Morris: hay preocupación y hay emocionalidad.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Antes de un examen me pasa más">
+          <label class="opcion"><input type="radio" name="ex-ans" value="mente" checked><span>Me preocupo</span></label>
+          <label class="opcion"><input type="radio" name="ex-ans" value="cuerpo"><span>Lo siento en el cuerpo</span></label>
+          <label class="opcion"><input type="radio" name="ex-ans" value="ambos"><span>Las dos cosas</span></label>
+          <label class="opcion"><input type="radio" name="ex-ans" value="poco"><span>Poco</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="mente"><p>Pienso que me va a ir mal.</p></div>
+        <div class="lab-panel" data-lab-panel="cuerpo"><p>Manos frías, corazón rápido.</p></div>
+        <div class="lab-panel" data-lab-panel="ambos"><p>Mente y cuerpo.</p></div>
+        <div class="lab-panel" data-lab-panel="poco"><p>Me pongo apenas nervioso.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="ansiedad" data-lab-form-titulo="Tu ansiedad" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="an-que">Qué me pasa antes de un examen importante</label><textarea class="lab-texto" id="an-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/sarason-y-la-ansiedad-ante-los-examenes/">Sarason</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="escribir" aria-labelledby="t-escribir">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-escribir">Escribir las preocupaciones</h2>
+      <p class="lab-estacion__bajada">Ramirez y Beilock: escribir libera la memoria de trabajo.</p>
+      <form class="lab-tarjeta" data-lab-form="escribir" data-lab-form-titulo="Escribir las preocupaciones" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="es-que">Todo lo que me preocupa del próximo examen o evaluación</label><textarea class="lab-texto" id="es-que" rows="3"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/escribir-las-preocupaciones-antes-del-examen/">escribir las preocupaciones</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="energia" aria-labelledby="t-energia">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-energia">Los nervios como energía</h2>
+      <p class="lab-estacion__bajada">Jamieson: reinterpretar la activación ayuda.</p>
+      <form class="lab-tarjeta" data-lab-form="energia" data-lab-form-titulo="Los nervios como energía" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="en-que">Una frase para decirme cuando el corazón se acelere</label><textarea class="lab-texto" id="en-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/los-nervios-como-energia/">los nervios como energía</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="plan" aria-labelledby="t-plan">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-plan">El plan y el sueño</h2>
+      <p class="lab-estacion__bajada">Estudiar repartido y dormir la noche anterior suele ser mejor que estudiar toda la noche.</p>
+      <form class="lab-tarjeta" data-lab-form="plan" data-lab-form-titulo="El plan y el sueño" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="pl-que">Cómo voy a repartir el estudio y a qué hora voy a dormir antes del examen</label><textarea class="lab-texto" id="pl-que" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/estudiar-toda-la-noche/">estudiar toda la noche</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="examenes-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si la ansiedad ante los exámenes te paraliza o te lleva a evitarlos, conviene consultar. Más en <a href="/ansiedad-y-ataques-de-panico/">la ansiedad</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre exámenes: . También está el <a href="/laboratorio-de-las-propinas/">laboratorio de las propinas</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Ramirez, G. y Beilock, S. L. (2011). Writing about testing worries boosts exam performance in the classroom.</li>
+        <li>Jamieson, J. P. et al. (2010). Turning the knots in your stomach into bows.</li>
+        <li>Kruger, J. et al. (2005). Counterfactual thinking and the first instinct fallacy.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

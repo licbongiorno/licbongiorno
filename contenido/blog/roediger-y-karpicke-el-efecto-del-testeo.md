@@ -38,6 +38,8 @@ Recuperar un recuerdo lo fortalece y lo hace más accesible. Releer da una sensa
 - Hacer exámenes de práctica.
 - Combinarlo con la práctica espaciada de [Ebbinghaus](/recursos/hermann-ebbinghaus-y-la-curva-del-olvido/).
 
+Sobre los nervios antes de rendir, leé [los autores de la psicología de los exámenes](/recursos/autores-de-la-psicologia-de-los-examenes/).
+
 ## Preguntas frecuentes
 
 ### ¿Releer no sirve?

@@ -1691,6 +1691,13 @@
   {"t": "Repetir el pedido textualmente no cambia nada.", "r": "a", "e": "Van Baaren encontró más propinas."},
   {"t": "En Japón dejar propina es tan habitual como en Estados Unidos.", "r": "a", "e": "En Japón no es habitual."}
   ]);
+  LAB.quiz("examenes-mitos", [
+  {"t": "Escribir las preocupaciones antes de un examen puede mejorar el rendimiento de los estudiantes ansiosos.", "r": "b", "e": "Lo encontraron Ramirez y Beilock."},
+  {"t": "Nunca conviene cambiar la primera respuesta.", "r": "a", "e": "Cambiar suele llevar de incorrecta a correcta."},
+  {"t": "Pensar los nervios como energía puede ayudar.", "r": "b", "e": "Lo encontró Jamieson."},
+  {"t": "Estudiar toda la noche es la mejor estrategia.", "r": "a", "e": "El sueño ayuda a consolidar lo aprendido."},
+  {"t": "Bajo presión, los que más saben nunca se bloquean.", "r": "a", "e": "Beilock y Carr encontraron que pueden empeorar más."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

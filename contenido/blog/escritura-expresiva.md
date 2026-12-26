@@ -68,6 +68,8 @@ Conviene separar lo que tiene investigación de lo que es teoría:
 
 Escribir tampoco es lo mismo que «descargarse» una y otra vez. Repetir la misma queja sin ordenarla puede alimentar la rumiación en vez de aliviarla. La consigna de explorar sentido y conexiones es parte de lo que importa.
 
+Sobre escribir antes de un examen, leé [escribir las preocupaciones antes del examen](/recursos/escribir-las-preocupaciones-antes-del-examen/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la escritura expresiva?
