@@ -1684,6 +1684,13 @@
   {"t": "Para Gottman, la queja y la crítica son lo mismo.", "r": "a", "e": "La queja habla de una conducta; la crítica ataca a la persona."},
   {"t": "La mayoría de los clientes insatisfechos se queja.", "r": "a", "e": "Muchos simplemente no vuelven."}
   ]);
+  LAB.quiz("propinas-mitos", [
+  {"t": "La calidad del servicio explica la mayor parte de la propina.", "r": "a", "e": "Lynn encontró que explica una parte muy pequeña."},
+  {"t": "Un caramelo con la cuenta puede aumentar la propina.", "r": "b", "e": "Lo encontraron Strohmetz y colegas."},
+  {"t": "Un roce breve en la mano puede aumentar la propina.", "r": "b", "e": "Lo encontraron Crusco y Wetzel."},
+  {"t": "Repetir el pedido textualmente no cambia nada.", "r": "a", "e": "Van Baaren encontró más propinas."},
+  {"t": "En Japón dejar propina es tan habitual como en Estados Unidos.", "r": "a", "e": "En Japón no es habitual."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

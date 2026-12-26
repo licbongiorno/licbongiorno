@@ -38,6 +38,8 @@ Tiffany Field estudió el masaje en bebés prematuros y encontró beneficios en 
 
 La pandemia y el aislamiento hicieron visible el hambre de contacto. Más en [la soledad](/recursos/autores-de-la-psicologia-de-la-soledad/).
 
+Sobre un roce breve y su efecto en las propinas, leé [el toque de Midas](/recursos/el-toque-de-midas/).
+
 ## Preguntas frecuentes
 
 ### ¿Todos disfrutan las caricias?

@@ -1,0 +1,155 @@
+<!--{
+  "ruta": "/laboratorio-de-las-propinas/",
+  "titulo": "Laboratorio de las propinas: qué decide cuánto dejás",
+  "descripcion": "Ejercicios sobre las propinas: de qué depende cuánto dejás, los pequeños gestos que te influyen, la reciprocidad y las normas de cada lugar.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Propinas",
+      "/laboratorio-de-las-propinas/"
+    ]
+  ],
+  "antetitulo": "Psicología de las propinas",
+  "h1": "Laboratorio de las <em>propinas</em>",
+  "bajada": "Creemos que la propina premia el servicio. Estos ejercicios toman a Lynn, Strohmetz, Crusco y van Baaren.",
+  "respuesta": "El laboratorio de las propinas propone ejercicios inspirados en Michael Lynn, David Strohmetz, April Crusco y Rick van Baaren: revisar de qué depende cuánto dejás, notar los gestos que te influyen, reconocer la reciprocidad y comparar normas.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de las propinas",
+  "articulos": [
+    "autores-de-la-psicologia-de-las-propinas",
+    "michael-lynn-y-la-ciencia-de-las-propinas",
+    "el-caramelo-con-la-cuenta",
+    "el-toque-de-midas",
+    "repetir-el-pedido",
+    "las-propinas-en-distintas-culturas"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios sirven tanto si dejás propinas como si trabajás recibiéndolas.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Lynn encontró que el servicio explica poco de la propina. Strohmetz estudió el caramelo con la cuenta. Crusco, el toque. Van Baaren, la imitación.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-de-las-propinas/">los autores de la psicología de las propinas</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin juicio.</strong> Cada cual decide cuánto deja.</li>
+        <li><strong>A tu ritmo.</strong> Podés volver cuando quieras.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#depende">De qué depende</a>
+      <a href="#gestos">Los pequeños gestos</a>
+      <a href="#reciproc">La reciprocidad</a>
+      <a href="#normas">Las normas de cada lugar</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="depende" aria-labelledby="t-depende">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-depende">De qué depende</h2>
+      <p class="lab-estacion__bajada">Lynn: el servicio explica poco; pesan las normas y la interacción.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Cuánto dejo depende sobre todo de">
+          <label class="opcion"><input type="radio" name="pr-dep" value="servicio" checked><span>El servicio</span></label>
+          <label class="opcion"><input type="radio" name="pr-dep" value="norma"><span>La costumbre</span></label>
+          <label class="opcion"><input type="radio" name="pr-dep" value="animo"><span>Mi ánimo</span></label>
+          <label class="opcion"><input type="radio" name="pr-dep" value="plata"><span>Mi bolsillo</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="servicio"><p>Si me atendieron bien.</p></div>
+        <div class="lab-panel" data-lab-panel="norma"><p>Siempre dejo lo mismo.</p></div>
+        <div class="lab-panel" data-lab-panel="animo"><p>Depende del día.</p></div>
+        <div class="lab-panel" data-lab-panel="plata"><p>Lo que puedo.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="depende" data-lab-form-titulo="De qué depende" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="de-que">La última propina que dejé y qué la decidió</label><textarea class="lab-texto" id="de-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/michael-lynn-y-la-ciencia-de-las-propinas/">Michael Lynn</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="gestos" aria-labelledby="t-gestos">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-gestos">Los pequeños gestos</h2>
+      <p class="lab-estacion__bajada">Presentarse, sonreír, agacharse o tocar influyeron en las propinas.</p>
+      <form class="lab-tarjeta" data-lab-form="gestos" data-lab-form-titulo="Los pequeños gestos" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ge-que">Un gesto de alguien que me atendió que me hizo querer dejar más</label><textarea class="lab-texto" id="ge-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/presentarse-sonreir-y-agacharse/">presentarse, sonreír y agacharse</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="reciproc" aria-labelledby="t-reciproc">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-reciproc">La reciprocidad</h2>
+      <p class="lab-estacion__bajada">Strohmetz: un regalo personal invita a devolver.</p>
+      <form class="lab-tarjeta" data-lab-form="reciproc" data-lab-form-titulo="La reciprocidad" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="re-que">Una vez que sentí que «tenía que devolver» un gesto</label><textarea class="lab-texto" id="re-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/el-caramelo-con-la-cuenta/">el caramelo con la cuenta</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="normas" aria-labelledby="t-normas">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-normas">Las normas de cada lugar</h2>
+      <p class="lab-estacion__bajada">Las normas de propina cambian mucho entre países.</p>
+      <form class="lab-tarjeta" data-lab-form="normas" data-lab-form-titulo="Las normas de cada lugar" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="no-que">Una vez que no supe cuánto dejar, y qué hice</label><textarea class="lab-texto" id="no-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/las-propinas-en-distintas-culturas/">las propinas en distintas culturas</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="propinas-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Estos estudios no son una guía para manipular: muestran cómo influyen pequeños gestos. Lo más sostenible es un trato amable y genuino.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre propinas: . También está el <a href="/laboratorio-de-la-queja/">laboratorio de la queja</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Lynn, M. y McCall, M. (2000). Gratitude and gratuity.</li>
+        <li>Strohmetz, D. B. et al. (2002). Sweetening the till.</li>
+        <li>Crusco, A. H. y Wetzel, C. G. (1984). The Midas touch.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

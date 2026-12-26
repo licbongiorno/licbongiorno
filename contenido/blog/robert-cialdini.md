@@ -39,6 +39,8 @@ Para más autores, leé [los autores de la psicología de la persuasión](/recur
 
 Sobre uno de sus estudios más citados, leé [reflejarse en la gloria](/recursos/cialdini-y-reflejarse-en-la-gloria/).
 
+Sobre la reciprocidad en el restaurante, leé [el caramelo con la cuenta](/recursos/el-caramelo-con-la-cuenta/).
+
 ## Preguntas frecuentes
 
 ### ¿Cuáles son los principios de Cialdini?
