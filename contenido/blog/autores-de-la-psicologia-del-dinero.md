@@ -39,6 +39,8 @@ El sitio ya tiene artículos sobre [la economía conductual](/recursos/autores-d
 
 Hay tres laboratorios: el [laboratorio de tu relación con el dinero](/laboratorio-de-tu-relacion-con-el-dinero/), el [laboratorio de gastar mejor](/laboratorio-de-gastar-mejor/) y el [laboratorio de las compras y las deudas](/laboratorio-de-las-compras-y-las-deudas/).
 
+Sobre el placer de dar, leé [el brillo cálido de dar](/recursos/el-brillo-calido-de-dar/).
+
 ## Preguntas frecuentes
 
 ### ¿Hablar de dinero en terapia es normal?

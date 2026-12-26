@@ -1,0 +1,155 @@
+<!--{
+  "ruta": "/laboratorio-de-la-donacion/",
+  "titulo": "Laboratorio de la donación: qué te mueve a dar",
+  "descripcion": "Ejercicios sobre la donación: qué te mueve a dar, la cara frente a la cifra, el brillo cálido y tu decisión sobre la donación de órganos.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Donación",
+      "/laboratorio-de-la-donacion/"
+    ]
+  ],
+  "antetitulo": "Psicología de la donación",
+  "h1": "Laboratorio de la <em>donación</em>",
+  "bajada": "¿Por qué damos? Estos ejercicios toman a Titmuss, Small, Slovic, Andreoni y Johnson.",
+  "respuesta": "El laboratorio de la donación propone ejercicios inspirados en Richard Titmuss, Deborah Small, Paul Slovic, James Andreoni y Eric Johnson: revisar qué te mueve a dar, notar el efecto de una cara frente a una cifra, reconocer el brillo cálido y pensar tu decisión sobre la donación de órganos.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de la donación",
+  "articulos": [
+    "autores-de-la-psicologia-de-la-donacion",
+    "titmuss-y-la-relacion-de-regalo",
+    "la-victima-identificable",
+    "el-adormecimiento-psiquico",
+    "el-brillo-calido-de-dar",
+    "la-donacion-de-organos-por-defecto"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios no buscan que dones más, sino que notes qué te mueve a dar y qué te frena.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Titmuss defendió la donación como regalo. Small y Slovic estudiaron por qué una cara mueve más que una cifra. Andreoni, el placer de dar. Johnson y Goldstein, la opción por defecto.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-de-la-donacion/">los autores de la psicología de la donación</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin juicio.</strong> Cada cual da lo que puede.</li>
+        <li><strong>A tu ritmo.</strong> Podés volver cuando quieras.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#mueve">Qué te mueve a dar</a>
+      <a href="#cara">La cara y la cifra</a>
+      <a href="#brillo">El brillo cálido</a>
+      <a href="#organos">Tu decisión</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="mueve" aria-labelledby="t-mueve">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-mueve">Qué te mueve a dar</h2>
+      <p class="lab-estacion__bajada">Los motivos para dar suelen mezclarse.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Lo que más me mueve a dar es">
+          <label class="opcion"><input type="radio" name="do-mue" value="empatia" checked><span>Empatía</span></label>
+          <label class="opcion"><input type="radio" name="do-mue" value="causa"><span>Una causa</span></label>
+          <label class="opcion"><input type="radio" name="do-mue" value="norma"><span>El deber</span></label>
+          <label class="opcion"><input type="radio" name="do-mue" value="placer"><span>Sentirme bien</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="empatia"><p>Me conmueve una historia.</p></div>
+        <div class="lab-panel" data-lab-panel="causa"><p>Creo en algo.</p></div>
+        <div class="lab-panel" data-lab-panel="norma"><p>Siento que corresponde.</p></div>
+        <div class="lab-panel" data-lab-panel="placer"><p>Me hace bien dar.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="mueve" data-lab-form-titulo="Qué te mueve a dar" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="mu-que">La última vez que di algo, y por qué</label><textarea class="lab-texto" id="mu-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/titmuss-y-la-relacion-de-regalo/">Titmuss</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="cara" aria-labelledby="t-cara">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-cara">La cara y la cifra</h2>
+      <p class="lab-estacion__bajada">Small y Slovic: una persona concreta conmueve más que una estadística.</p>
+      <form class="lab-tarjeta" data-lab-form="cara" data-lab-form-titulo="La cara y la cifra" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ca-que">Una historia individual que me movilizó más que una cifra grande</label><textarea class="lab-texto" id="ca-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/la-victima-identificable/">la víctima identificable</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="brillo" aria-labelledby="t-brillo">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-brillo">El brillo cálido</h2>
+      <p class="lab-estacion__bajada">Andreoni: dar se siente bien, sobre todo si es voluntario.</p>
+      <form class="lab-tarjeta" data-lab-form="brillo" data-lab-form-titulo="El brillo cálido" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="br-que">Qué sentí después de ayudar a alguien por elección</label><textarea class="lab-texto" id="br-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/el-brillo-calido-de-dar/">el brillo cálido</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="organos" aria-labelledby="t-organos">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-organos">Tu decisión</h2>
+      <p class="lab-estacion__bajada">Johnson y Goldstein: la opción por defecto influye mucho.</p>
+      <form class="lab-tarjeta" data-lab-form="organos" data-lab-form-titulo="Tu decisión" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="or-que">Qué pienso sobre la donación de órganos y si lo hablé con mi familia</label><textarea class="lab-texto" id="or-que" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/la-donacion-de-organos-por-defecto/">la donación de órganos</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="donacion-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Las decisiones sobre donar sangre u órganos son personales. Si tenés dudas médicas, consultá con un profesional de la salud.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre donación: . También está el <a href="/laboratorio-de-pedir-ayuda/">laboratorio de pedir ayuda</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Titmuss, R. M. (1970). <em>The Gift Relationship</em>.</li>
+        <li>Small, D. A. et al. (2007). Sympathy and callousness.</li>
+        <li>Johnson, E. J. y Goldstein, D. (2003). Do defaults save lives?</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

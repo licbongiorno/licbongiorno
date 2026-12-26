@@ -64,6 +64,8 @@ Este conocimiento sirve para decidir con más conciencia, no para culparse. Si l
 
 Para los autores de este campo, de Simon a Gigerenzer, leé [los autores de la economía conductual](/recursos/autores-de-la-economia-conductual/).
 
+Sobre la opción por defecto en la donación de órganos, leé [la donación de órganos por defecto](/recursos/la-donacion-de-organos-por-defecto/).
+
 ## Preguntas frecuentes
 
 ### ¿Somos irracionales con la plata?

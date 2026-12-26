@@ -1712,6 +1712,13 @@
   {"t": "Hacerle un favor a alguien puede hacer que nos caiga mejor.", "r": "b", "e": "Es el efecto Ben Franklin."},
   {"t": "El estigma es una barrera frecuente para pedir ayuda psicológica.", "r": "b", "e": "Lo encontró la revisión de Gulliver."}
   ]);
+  LAB.quiz("donacion-mitos", [
+  {"t": "Pagar por donar sangre siempre aumenta las donaciones.", "r": "a", "e": "Mellström y Johannesson encontraron que redujo las de mujeres."},
+  {"t": "La opción por defecto influye en la donación de órganos.", "r": "b", "e": "Lo encontraron Johnson y Goldstein."},
+  {"t": "Una historia individual suele recibir más donaciones que una estadística.", "r": "b", "e": "Lo encontraron Small, Loewenstein y Slovic."},
+  {"t": "Nuestra compasión crece en proporción al número de víctimas.", "r": "a", "e": "Slovic describió el adormecimiento psíquico."},
+  {"t": "Dar voluntariamente puede activar áreas de recompensa del cerebro.", "r": "b", "e": "Lo encontraron Harbaugh, Mayr y Burghart."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

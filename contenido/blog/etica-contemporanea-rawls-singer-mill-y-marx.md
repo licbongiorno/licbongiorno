@@ -76,6 +76,8 @@ Algunas preguntas que se pueden llevar a casa:
 - **Mirá tu trabajo.** ¿Qué parte te permite decidir, ver el resultado y sentirlo tuyo? ¿Qué parte no? Conversarlo puede cambiar algo.
 - **Bienestar propio y ajeno.** Si querés ayudar, ¿lo hacés por el impacto o por cómo te hace sentir? Las dos cosas son legítimas; vale distinguirlas.
 
+Sobre el adormecimiento psíquico, leé [el adormecimiento psíquico](/recursos/el-adormecimiento-psiquico/).
+
 ## Para seguir
 
 Este recorrido sigue la [historia de la psicología](/recursos/donde-nacio-la-psicologia/) y se vincula con el [mapa de la psicología positiva](/recursos/mapa-de-la-psicologia-positiva/), con [fortalezas: justicia](/recursos/fortalezas-justicia/) y con [pragmatismo, comunitarismo y transhumanismo](/recursos/pragmatismo-comunitarismo-y-transhumanismo/). Los términos están en el [glosario de la psicología occidental](/glosario-de-la-psicologia-occidental/).
