@@ -1,0 +1,155 @@
+<!--{
+  "ruta": "/laboratorio-de-caminar/",
+  "titulo": "Laboratorio de caminar: pensar, sentir y conectar",
+  "descripcion": "Ejercicios para caminar: una caminata para pensar ideas, una para el ánimo, un recorrido con verde y una caminata con alguien.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Caminar",
+      "/laboratorio-de-caminar/"
+    ]
+  ],
+  "antetitulo": "Psicología de caminar",
+  "h1": "Laboratorio de <em>caminar</em>",
+  "bajada": "Caminar cambia cómo pensamos y sentimos. Estos ejercicios toman a Oppezzo, Miller, Bratman y Wiltermuth.",
+  "respuesta": "El laboratorio de caminar propone ejercicios inspirados en Marily Oppezzo, Jeffrey Miller, Gregory Bratman y Scott Wiltermuth: caminar para generar ideas, para el ánimo, por la naturaleza y con otros.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de caminar",
+  "articulos": [
+    "autores-de-la-psicologia-de-caminar",
+    "caminar-y-la-creatividad",
+    "caminar-mejora-el-animo",
+    "caminar-en-la-naturaleza-y-la-rumiacion",
+    "caminar-juntos-y-la-sincronia",
+    "el-mito-de-los-diez-mil-pasos"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios sirven para usar las caminatas para pensar, sentirte mejor o conectar con otros.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Oppezzo y Schwartz encontraron que caminar aumenta las ideas. Miller y Krizan, que mejora el ánimo. Bratman, que caminar en la naturaleza reduce la rumiación. Wiltermuth y Heath, que caminar juntos une.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-de-caminar/">los autores de la psicología de caminar</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin juicio.</strong> Cada cual a su ritmo.</li>
+        <li><strong>A tu ritmo.</strong> Podés volver cuando quieras.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#ideas">Caminar para pensar</a>
+      <a href="#animo">Caminar para el ánimo</a>
+      <a href="#verde">Un recorrido con verde</a>
+      <a href="#juntos">Caminar con alguien</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="ideas" aria-labelledby="t-ideas">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-ideas">Caminar para pensar</h2>
+      <p class="lab-estacion__bajada">Oppezzo y Schwartz: caminar ayuda a generar ideas.</p>
+      <form class="lab-tarjeta" data-lab-form="ideas" data-lab-form-titulo="Caminar para pensar" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="id-que">Un tema sobre el que necesito ideas, y cuándo podría pensarlo caminando</label><textarea class="lab-texto" id="id-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/caminar-y-la-creatividad/">caminar y la creatividad</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="animo" aria-labelledby="t-animo">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-animo">Caminar para el ánimo</h2>
+      <p class="lab-estacion__bajada">Miller y Krizan: una caminata breve mejora el ánimo, aunque no tengas ganas.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Camino por gusto">
+          <label class="opcion"><input type="radio" name="ca-fre" value="nunca" checked><span>Casi nunca</span></label>
+          <label class="opcion"><input type="radio" name="ca-fre" value="semana"><span>Algunas veces por semana</span></label>
+          <label class="opcion"><input type="radio" name="ca-fre" value="diario"><span>Todos los días</span></label>
+          <label class="opcion"><input type="radio" name="ca-fre" value="depende"><span>Depende</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="nunca"><p>Solo por necesidad.</p></div>
+        <div class="lab-panel" data-lab-panel="semana"><p>A veces.</p></div>
+        <div class="lab-panel" data-lab-panel="diario"><p>Siempre.</p></div>
+        <div class="lab-panel" data-lab-panel="depende"><p>Según la época.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="animo" data-lab-form-titulo="Caminar para el ánimo" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="an-que">Un momento del día en que podría sumar diez minutos de caminata</label><textarea class="lab-texto" id="an-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/caminar-mejora-el-animo/">caminar mejora el ánimo</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="verde" aria-labelledby="t-verde">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-verde">Un recorrido con verde</h2>
+      <p class="lab-estacion__bajada">Bratman: caminar en la naturaleza redujo la rumiación.</p>
+      <form class="lab-tarjeta" data-lab-form="verde" data-lab-form-titulo="Un recorrido con verde" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ve-que">Una plaza, parque o calle con árboles cerca de mí para caminar</label><textarea class="lab-texto" id="ve-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/caminar-en-la-naturaleza-y-la-rumiacion/">caminar en la naturaleza</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="juntos" aria-labelledby="t-juntos">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-juntos">Caminar con alguien</h2>
+      <p class="lab-estacion__bajada">Wiltermuth y Heath: moverse en sincronía aumenta la cooperación.</p>
+      <form class="lab-tarjeta" data-lab-form="juntos" data-lab-form-titulo="Caminar con alguien" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ju-que">Con quién me gustaría caminar y de qué podríamos hablar</label><textarea class="lab-texto" id="ju-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/caminar-juntos-y-la-sincronia/">caminar juntos</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="caminar-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si tenés alguna condición de salud que limite caminar, adaptá los ejercicios. Si el ánimo bajo persiste, caminar ayuda pero no reemplaza el tratamiento.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre caminar: . También está el <a href="/laboratorio-de-hablar-en-publico/">laboratorio de hablar en público</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Oppezzo, M. y Schwartz, D. L. (2014). Give your ideas some legs.</li>
+        <li>Bratman, G. N. et al. (2015). Nature experience reduces rumination.</li>
+        <li>Wiltermuth, S. S. y Heath, C. (2009). Synchrony and cooperation.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

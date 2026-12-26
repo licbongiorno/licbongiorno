@@ -43,6 +43,8 @@ Alguien empieza a ir a un grupo de caminata del barrio. Además de moverse, cono
 - **La depresión quita energía.** Empezar muy de a poco es razonable.
 - **Cuidado con el exceso.** El ejercicio compulsivo también puede ser un problema.
 
+Sobre una forma simple de actividad, leé [caminar mejora el ánimo](/recursos/caminar-mejora-el-animo/).
+
 ## Preguntas frecuentes
 
 ### ¿El ejercicio cura la depresión?

@@ -1810,6 +1810,13 @@
   {"t": "Las muletillas son siempre errores al azar.", "r": "a", "e": "Clark y Fox Tree encontraron que anuncian pausas."},
   {"t": "Gesticular al explicar puede ayudar a pensar.", "r": "b", "e": "Lo encontró Goldin-Meadow."}
   ]);
+  LAB.quiz("caminar-mitos", [
+  {"t": "Caminar puede aumentar la cantidad de ideas creativas.", "r": "b", "e": "Lo encontraron Oppezzo y Schwartz."},
+  {"t": "Una caminata solo mejora el ánimo si es agradable.", "r": "a", "e": "Miller y Krizan encontraron que lo mejora aun cuando es aburrida."},
+  {"t": "La meta de diez mil pasos surgió de un gran estudio científico.", "r": "a", "e": "Surgió de un podómetro japonés de los años sesenta."},
+  {"t": "Caminar en la naturaleza redujo la rumiación.", "r": "b", "e": "Lo encontró Bratman."},
+  {"t": "Caminar al mismo paso aumentó la cooperación.", "r": "b", "e": "Lo encontraron Wiltermuth y Heath."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

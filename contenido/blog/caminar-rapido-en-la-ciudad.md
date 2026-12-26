@@ -37,6 +37,8 @@ Propusieron que:
 
 El ritmo rápido puede asociarse con estrés y menos atención a los demás. Más en [el buen samaritano](/recursos/daniel-batson-y-el-buen-samaritano/).
 
+Sobre lo que caminar le hace a la mente, leé [los autores de la psicología de caminar](/recursos/autores-de-la-psicologia-de-caminar/).
+
 ## Preguntas frecuentes
 
 ### ¿Caminar rápido es bueno para la salud?

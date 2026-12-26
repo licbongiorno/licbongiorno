@@ -58,6 +58,8 @@ Caminar puede acompañar, pero no reemplaza la atención profesional. Si la tris
 
 Sobre las diferencias de personalidad entre regiones, leé [la geografía de la personalidad](/recursos/la-geografia-de-la-personalidad/).
 
+Sobre caminar y las ideas, leé [caminar y la creatividad](/recursos/caminar-y-la-creatividad/).
+
 ## Para seguir leyendo
 
 - Debord, G. (1955). «Introduction à une critique de la géographie urbaine». *Les Lèvres nues*, n.º 6.

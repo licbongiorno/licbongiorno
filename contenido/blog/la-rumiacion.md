@@ -52,6 +52,8 @@ Cuando se rumia con otros, se llama [corumiación](/recursos/la-corumiacion/).
 
 Si la rumiación no te deja dormir o se acompaña de mucha tristeza, conviene consultar. Más en [la depresión](/recursos/depresion-senales-y-tratamiento/).
 
+Sobre una forma de cortar la rumiación, leé [caminar en la naturaleza y la rumiación](/recursos/caminar-en-la-naturaleza-y-la-rumiacion/).
+
 ## Preguntas frecuentes
 
 ### ¿Pensar en los problemas está mal?
