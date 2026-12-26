@@ -71,6 +71,8 @@ Sobre el uso de la indefensión aprendida para entender la violencia en la parej
 
 Sobre la revisión de 2016, leé [la indefensión aprendida](/recursos/la-indefension-aprendida/).
 
+Sobre uno de sus ejercicios, leé [la visita de gratitud](/recursos/la-visita-de-gratitud/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la indefensión aprendida?

@@ -34,6 +34,8 @@ Una persona anota cada noche tres cosas por las que está agradecida. Las primer
 - **Efectos pequeños.** Los metaanálisis encuentran efectos reales pero modestos, y a veces similares a los de otras actividades positivas.
 - **La gratitud no es resignación.** Agradecer no obliga a aceptar una situación injusta ni a callar lo que duele.
 
+Para profundizar, leé [los autores de la psicología de la gratitud](/recursos/autores-de-la-psicologia-de-la-gratitud/).
+
 ## Preguntas frecuentes
 
 ### ¿El diario de gratitud funciona?

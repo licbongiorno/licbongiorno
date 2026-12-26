@@ -1607,6 +1607,13 @@
   {"t": "Las billeteras con dinero se devolvieron más que las vacías.", "r": "b", "e": "Lo encontró Cohn en 40 países."},
   {"t": "Una disculpa repara igual cualquier tipo de falla.", "r": "a", "e": "Funciona peor en fallas de integridad."}
   ]);
+  LAB.quiz("gratitud-mitos", [
+  {"t": "Anotar cosas por las que estás agradecido se asoció con más bienestar.", "r": "b", "e": "Lo encontraron Emmons y McCullough."},
+  {"t": "La visita de gratitud tiene un efecto inmediato fuerte que dura años sin hacer nada.", "r": "a", "e": "El efecto se disipó en alrededor de un mes."},
+  {"t": "Solemos subestimar cuánto alegra a otro una carta de gratitud.", "r": "b", "e": "Lo encontraron Kumar y Epley."},
+  {"t": "Los efectos de los ejercicios de gratitud son enormes.", "r": "a", "e": "Los metaanálisis muestran efectos modestos."},
+  {"t": "Decir «deberías estar agradecido» siempre ayuda a quien sufre.", "r": "a", "e": "Puede invalidar su malestar."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},
