@@ -34,6 +34,8 @@ Alguien teme volar. Con Wolpe armaría una lista: pensar en el viaje (20), compr
 - **La explicación cambió.** Hoy se piensa que lo que funciona es la exposición en sí, más que la relajación.
 - **Una mirada mecánica.** Su modelo dejaba de lado el pensamiento, algo que la terapia cognitiva vino a sumar.
 
+Sobre la historia de la asertividad, leé [la historia del entrenamiento asertivo](/recursos/la-historia-del-entrenamiento-asertivo/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la desensibilización sistemática?

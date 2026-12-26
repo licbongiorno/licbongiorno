@@ -87,6 +87,8 @@ Si en tu vínculo hay miedo, amenazas, control o violencia, no es un tema de lí
 
 Sobre la separación de tareas, una idea adleriana útil para poner límites, leé [El coraje de no gustar](/recursos/kishimi-y-koga-el-coraje-de-no-gustar/).
 
+Para practicar el no, leé [los autores de la psicología de decir que no](/recursos/autores-de-la-psicologia-de-decir-que-no/).
+
 ## Preguntas frecuentes
 
 ### ¿Poner límites es ser egoísta?

@@ -1740,6 +1740,13 @@
   {"t": "Tras una mentira, la confianza puede no recuperarse del todo.", "r": "b", "e": "Lo encontró Schweitzer."},
   {"t": "Los chicos esperan igual con adultos que cumplen o no cumplen.", "r": "a", "e": "Kidd encontró grandes diferencias."}
   ]);
+  LAB.quiz("decir-no-mitos", [
+  {"t": "Ser asertivo es lo mismo que ser agresivo.", "r": "a", "e": "Alberti y Emmons los distinguieron."},
+  {"t": "Decir «no hago» puede ayudar más que «no puedo» a resistir tentaciones.", "r": "b", "e": "Lo encontraron Patrick y Hagtvedt."},
+  {"t": "Rechazar una invitación suele dañar mucho el vínculo.", "r": "a", "e": "Givi y Kirk encontraron que tememos más de lo que pasa."},
+  {"t": "La sociotropía es una fuerte necesidad de aprobación.", "r": "b", "e": "La describió Beck."},
+  {"t": "Los chicos que dicen «no» a los dos años tienen un problema.", "r": "a", "e": "Es una etapa esperable de autonomía."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

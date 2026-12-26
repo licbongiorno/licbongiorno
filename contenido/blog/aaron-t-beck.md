@@ -65,6 +65,8 @@ Hay también preguntas abiertas. En un estudio clásico de desmontaje, publicado
 
 Hoy la terapia cognitiva suele combinarse con otras miradas. Con un pensamiento muy repetitivo, como en la [crítica interna](/recursos/la-critica-interna/) o en los [pensamientos intrusivos](/recursos/pensamientos-intrusivos/), puede ayudar a tomar distancia. En la [terapia de aceptación y compromiso](/recursos/terapia-de-aceptacion-y-compromiso/), en cambio, el énfasis pasa de discutir el pensamiento a cambiar la relación con él. Ninguna reemplaza a la otra: depende de la persona y del momento.
 
+Sobre la sociotropía, leé [la sociotropía y el deseo de complacer](/recursos/la-sociotropia-y-el-deseo-de-complacer/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es la terapia cognitiva de Beck?
