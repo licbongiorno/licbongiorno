@@ -1,0 +1,155 @@
+<!--{
+  "ruta": "/laboratorio-del-apuro/",
+  "titulo": "Laboratorio del apuro: tu relación con el tiempo",
+  "descripcion": "Ejercicios sobre el apuro y la puntualidad: medir cuánto tardás de verdad, tu falacia de la planificación, tu cultura de la puntualidad y tu hambre de tiempo.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Apuro",
+      "/laboratorio-del-apuro/"
+    ]
+  ],
+  "antetitulo": "Psicología del apuro y la puntualidad",
+  "h1": "Laboratorio del <em>apuro</em>",
+  "bajada": "Siempre apurados y siempre tarde. Estos ejercicios toman a Roy, Buehler, Levine y Mogilner.",
+  "respuesta": "El laboratorio del apuro propone ejercicios inspirados en Michael Roy, Roger Buehler, Robert Levine y Cassie Mogilner: medir cuánto tardás de verdad, revisar tu falacia de la planificación, pensar tu cultura de la puntualidad y aliviar el hambre de tiempo.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio del apuro",
+  "articulos": [
+    "autores-de-la-psicologia-del-apuro-y-la-puntualidad",
+    "por-que-algunas-personas-llegan-siempre-tarde",
+    "la-falacia-de-la-planificacion",
+    "la-puntualidad-en-distintas-culturas",
+    "la-sensacion-de-no-tener-tiempo",
+    "robert-levine-y-el-ritmo-de-vida"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Algunos ejercicios te piden medir cuánto tardás en tareas cotidianas durante unos días.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Roy encontró que recordamos las tareas como más cortas. Buehler estudió la falacia de la planificación. Levine comparó la puntualidad entre culturas. Mogilner encontró que dar tiempo hace sentir que tenemos más.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-del-apuro-y-la-puntualidad/">los autores de la psicología del apuro y la puntualidad</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin juicio.</strong> Todos calculamos mal el tiempo.</li>
+        <li><strong>A tu ritmo.</strong> Podés volver cuando quieras.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#medir">Cuánto tardás de verdad</a>
+      <a href="#planificar">Tu falacia de la planificación</a>
+      <a href="#cultura">Tu cultura de la puntualidad</a>
+      <a href="#hambre">Tu hambre de tiempo</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="medir" aria-labelledby="t-medir">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-medir">Cuánto tardás de verdad</h2>
+      <p class="lab-estacion__bajada">Roy: recordamos las tareas como más cortas de lo que fueron.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Suelo llegar">
+          <label class="opcion"><input type="radio" name="ap-lle" value="antes" checked><span>Antes</span></label>
+          <label class="opcion"><input type="radio" name="ap-lle" value="justo"><span>Justo</span></label>
+          <label class="opcion"><input type="radio" name="ap-lle" value="tarde"><span>Tarde</span></label>
+          <label class="opcion"><input type="radio" name="ap-lle" value="depende"><span>Depende</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="antes"><p>Llego con margen.</p></div>
+        <div class="lab-panel" data-lab-panel="justo"><p>Siempre al límite.</p></div>
+        <div class="lab-panel" data-lab-panel="tarde"><p>Me pasa seguido.</p></div>
+        <div class="lab-panel" data-lab-panel="depende"><p>Según la situación.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="medir" data-lab-form-titulo="Cuánto tardás de verdad" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="me-que">Una tarea diaria, cuánto creo que tardo y cuánto tardé al medirla</label><textarea class="lab-texto" id="me-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/por-que-algunas-personas-llegan-siempre-tarde/">por qué llegan siempre tarde</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="planificar" aria-labelledby="t-planificar">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-planificar">Tu falacia de la planificación</h2>
+      <p class="lab-estacion__bajada">Buehler: siempre creemos que vamos a terminar antes.</p>
+      <form class="lab-tarjeta" data-lab-form="planificar" data-lab-form-titulo="Tu falacia de la planificación" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="pl-que">Un proyecto que tardó mucho más de lo que pensé, y por qué</label><textarea class="lab-texto" id="pl-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/la-falacia-de-la-planificacion/">la falacia de la planificación</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="cultura" aria-labelledby="t-cultura">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-cultura">Tu cultura de la puntualidad</h2>
+      <p class="lab-estacion__bajada">Levine: llegar tarde significa cosas distintas en cada cultura.</p>
+      <form class="lab-tarjeta" data-lab-form="cultura" data-lab-form-titulo="Tu cultura de la puntualidad" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="cu-que">A qué situaciones llego puntual y a cuáles no, y qué aprendí en mi familia</label><textarea class="lab-texto" id="cu-que" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/la-puntualidad-en-distintas-culturas/">la puntualidad en distintas culturas</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="hambre" aria-labelledby="t-hambre">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-hambre">Tu hambre de tiempo</h2>
+      <p class="lab-estacion__bajada">Mogilner: dar tiempo a otros hace sentir que tenemos más.</p>
+      <form class="lab-tarjeta" data-lab-form="hambre" data-lab-form-titulo="Tu hambre de tiempo" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ha-que">Qué me roba tiempo, y a quién podría dedicarle unos minutos</label><textarea class="lab-texto" id="ha-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/la-sensacion-de-no-tener-tiempo/">la sensación de no tener tiempo</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="apuro-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si la sensación de no tener tiempo viene con agotamiento constante, puede ser señal de estrés o burnout. Hablarlo puede ayudar.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre apuro: . También está el <a href="/laboratorio-del-tiempo-libre/">laboratorio del tiempo libre</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Buehler, R. et al. (1994). Exploring the planning fallacy.</li>
+        <li>Levine, R. V. y Norenzayan, A. (1999). The pace of life in 31 countries.</li>
+        <li>Mogilner, C. et al. (2012). Giving time gives you time.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

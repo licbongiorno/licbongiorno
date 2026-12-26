@@ -39,6 +39,8 @@ El sitio ya tiene artículos sobre [la procrastinación](/recursos/procrastinaci
 
 Hay tres laboratorios: el [laboratorio del tiempo que se estira](/laboratorio-del-tiempo-que-se-estira/), el [laboratorio de tu perspectiva temporal](/laboratorio-de-tu-perspectiva-temporal/) y el [laboratorio del viaje mental en el tiempo](/laboratorio-del-viaje-mental-en-el-tiempo/).
 
+Sobre el apuro y la puntualidad, leé [los autores de la psicología del apuro y la puntualidad](/recursos/autores-de-la-psicologia-del-apuro-y-la-puntualidad/).
+
 ## Preguntas frecuentes
 
 ### ¿Por qué el tiempo pasa más rápido con la edad?

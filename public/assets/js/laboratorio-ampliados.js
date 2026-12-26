@@ -1621,6 +1621,13 @@
   {"t": "La mayoría de las personas sin formación desafina.", "r": "a", "e": "Dalla Bella encontró que la mayoría canta afinado."},
   {"t": "Algunas personas con afasia pueden cantar palabras que no pueden decir.", "r": "b", "e": "Es la base de la entonación melódica."}
   ]);
+  LAB.quiz("apuro-mitos", [
+  {"t": "Solemos subestimar cuánto tiempo nos llevará una tarea.", "r": "b", "e": "Es la falacia de la planificación."},
+  {"t": "Llegar tarde significa lo mismo en todas las culturas.", "r": "a", "e": "Levine encontró diferencias importantes."},
+  {"t": "La impuntualidad crónica siempre es falta de interés.", "r": "a", "e": "Muchas veces es un error de cálculo."},
+  {"t": "Dedicar tiempo a otros puede hacernos sentir que tenemos más tiempo.", "r": "b", "e": "Lo encontró Mogilner."},
+  {"t": "En las ciudades más grandes se camina más rápido.", "r": "b", "e": "Lo encontraron los Bornstein."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

@@ -65,6 +65,8 @@ Sobre por qué lo inmediato nos gana, leé [George Ainslie y el descuento hiperb
 
 Sobre cómo crear y dejar hábitos, leé [los autores de la psicología de los hábitos](/recursos/autores-de-la-psicologia-de-los-habitos/).
 
+Sobre por qué todo tarda más de lo previsto, leé [la falacia de la planificación](/recursos/la-falacia-de-la-planificacion/).
+
 ## Preguntas frecuentes
 
 ### ¿La procrastinación es pereza?

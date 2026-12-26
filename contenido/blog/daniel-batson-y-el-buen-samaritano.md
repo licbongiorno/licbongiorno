@@ -37,6 +37,8 @@ Alguien muy comprometido con causas solidarias que, apurado por llegar al trabaj
 
 Para más autores, leé [los autores de la psicología de la conducta prosocial](/recursos/autores-de-la-psicologia-de-la-conducta-prosocial/).
 
+Sobre el apuro en la vida cotidiana, leé [los autores de la psicología del apuro y la puntualidad](/recursos/autores-de-la-psicologia-del-apuro-y-la-puntualidad/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué mostró el experimento del buen samaritano?
