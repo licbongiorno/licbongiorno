@@ -75,6 +75,8 @@ Desde un enfoque integrativo, se trabajan varios planos a la vez. Uno es el de l
 
 Si el miedo a ser juzgado se mezcla con muchos ataques de angustia, puede ayudarte leer [ataque de pánico: qué hacer](/recursos/ataque-de-panico-que-hacer/), y para practicar a tu ritmo está el [laboratorio de ansiedad social](/laboratorio-de-ansiedad-social/).
 
+Sobre el miedo a hablar en público, leé [los autores de la psicología de hablar en público](/recursos/autores-de-la-psicologia-de-hablar-en-publico/).
+
 ## Preguntas frecuentes
 
 ### ¿La ansiedad social es lo mismo que la timidez?

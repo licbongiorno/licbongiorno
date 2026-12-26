@@ -45,6 +45,8 @@ Se relaciona con la idea de que el estrés puede ser útil. Más en [el estrés 
 - Ayuda con nervios **moderados**.
 - Si la ansiedad es muy alta, conviene buscar ayuda.
 
+Sobre el miedo a hablar en público, leé [el miedo a hablar en público](/recursos/el-miedo-a-hablar-en-publico/).
+
 ## Preguntas frecuentes
 
 ### ¿Hay que dejar de respirar hondo?

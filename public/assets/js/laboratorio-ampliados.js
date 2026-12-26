@@ -1803,6 +1803,13 @@
   {"t": "Una foto trucada puede llevar a recordar algo que nunca pasó.", "r": "b", "e": "Lo encontraron Wade y Garry."},
   {"t": "Registrar una experiencia con el celular mejoró su recuerdo.", "r": "a", "e": "Tamir y Zaki encontraron que lo redujo."}
   ]);
+  LAB.quiz("hablar-en-publico-mitos", [
+  {"t": "Sentir miedo a hablar en público es poco frecuente.", "r": "a", "e": "Stein encontró que alrededor de un tercio siente ansiedad excesiva."},
+  {"t": "Los oradores suelen creer que sus nervios se notan más de lo que se notan.", "r": "b", "e": "Es la ilusión de transparencia."},
+  {"t": "Hablar frente a un jurado serio aumenta el cortisol.", "r": "b", "e": "Es el test de estrés social de Trier."},
+  {"t": "Las muletillas son siempre errores al azar.", "r": "a", "e": "Clark y Fox Tree encontraron que anuncian pausas."},
+  {"t": "Gesticular al explicar puede ayudar a pensar.", "r": "b", "e": "Lo encontró Goldin-Meadow."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

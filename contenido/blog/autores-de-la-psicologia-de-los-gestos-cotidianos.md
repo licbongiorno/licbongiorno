@@ -29,6 +29,8 @@ En el sitio ya hay artículos sobre [la comunicación no verbal](/recursos/autor
 
 Probá el [laboratorio de los gestos](/laboratorio-de-los-gestos/).
 
+Sobre los gestos que ayudan a pensar, leé [los gestos al hablar](/recursos/los-gestos-al-hablar/).
+
 ## Preguntas frecuentes
 
 ### ¿Sonreír sin ganas mejora el ánimo?

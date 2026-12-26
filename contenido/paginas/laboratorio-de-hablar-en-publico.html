@@ -1,0 +1,155 @@
+<!--{
+  "ruta": "/laboratorio-de-hablar-en-publico/",
+  "titulo": "Laboratorio de hablar en público: menos miedo, más práctica",
+  "descripcion": "Ejercicios para hablar en público: qué temés, lo que se nota y lo que no, una escalera de práctica y tus muletillas y gestos.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Hablar en público",
+      "/laboratorio-de-hablar-en-publico/"
+    ]
+  ],
+  "antetitulo": "Psicología de hablar en público",
+  "h1": "Laboratorio de <em>hablar en público</em>",
+  "bajada": "Es uno de los miedos más comunes. Estos ejercicios toman a Savitsky, Gilovich, Anderson y Goldin-Meadow.",
+  "respuesta": "El laboratorio de hablar en público propone ejercicios inspirados en Kenneth Savitsky, Thomas Gilovich, Page Anderson y Susan Goldin-Meadow: nombrar lo que temés, corregir la ilusión de transparencia, practicar de a poco y revisar tus muletillas y gestos.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de hablar en público",
+  "articulos": [
+    "autores-de-la-psicologia-de-hablar-en-publico",
+    "el-miedo-a-hablar-en-publico",
+    "la-ilusion-de-transparencia-al-hablar",
+    "practicar-con-un-publico-virtual",
+    "las-muletillas",
+    "los-gestos-al-hablar"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios sirven para exposiciones, reuniones, brindis o cualquier momento de hablar frente a otros.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Stein encontró que es un miedo muy común. Savitsky y Gilovich, que los nervios se notan menos de lo que creemos. Anderson, que practicar de a poco ayuda. Goldin-Meadow, que los gestos ayudan a pensar.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-de-hablar-en-publico/">los autores de la psicología de hablar en público</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin juicio.</strong> A casi todos nos pone nerviosos.</li>
+        <li><strong>A tu ritmo.</strong> Podés volver cuando quieras.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#temor">Lo que temés</a>
+      <a href="#nota">Lo que se nota</a>
+      <a href="#escalera">Una escalera de práctica</a>
+      <a href="#muletillas">Muletillas y gestos</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="temor" aria-labelledby="t-temor">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-temor">Lo que temés</h2>
+      <p class="lab-estacion__bajada">Stein: los temores más comunes son quedarse en blanco y hacer el ridículo.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Lo que más temo al hablar en público es">
+          <label class="opcion"><input type="radio" name="hp-tem" value="blanco" checked><span>Quedarme en blanco</span></label>
+          <label class="opcion"><input type="radio" name="hp-tem" value="nervios"><span>Que se note</span></label>
+          <label class="opcion"><input type="radio" name="hp-tem" value="ridiculo"><span>Hacer el ridículo</span></label>
+          <label class="opcion"><input type="radio" name="hp-tem" value="juicio"><span>Que me juzguen</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="blanco"><p>Olvidarme.</p></div>
+        <div class="lab-panel" data-lab-panel="nervios"><p>Los nervios.</p></div>
+        <div class="lab-panel" data-lab-panel="ridiculo"><p>Equivocarme.</p></div>
+        <div class="lab-panel" data-lab-panel="juicio"><p>Lo que piensen.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="temor" data-lab-form-titulo="Lo que temés" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="te-que">La última vez que hablé en público: qué pasó de verdad</label><textarea class="lab-texto" id="te-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/el-miedo-a-hablar-en-publico/">el miedo a hablar en público</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="nota" aria-labelledby="t-nota">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-nota">Lo que se nota</h2>
+      <p class="lab-estacion__bajada">Savitsky y Gilovich: sobreestimamos cuánto se notan los nervios.</p>
+      <form class="lab-tarjeta" data-lab-form="nota" data-lab-form-titulo="Lo que se nota" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="no-que">Lo que siento por dentro al hablar y lo que creo que ven los demás</label><textarea class="lab-texto" id="no-que" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/la-ilusion-de-transparencia-al-hablar/">la ilusión de transparencia</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="escalera" aria-labelledby="t-escalera">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-escalera">Una escalera de práctica</h2>
+      <p class="lab-estacion__bajada">Anderson: la exposición gradual reduce el miedo.</p>
+      <form class="lab-tarjeta" data-lab-form="escalera" data-lab-form-titulo="Una escalera de práctica" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="es-que">Tres situaciones de menos a más difíciles para practicar (ej.: grabarme, contarle a un amigo, hablar en una reunión)</label><textarea class="lab-texto" id="es-que" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/practicar-con-un-publico-virtual/">practicar con un público virtual</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="muletillas" aria-labelledby="t-muletillas">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-muletillas">Muletillas y gestos</h2>
+      <p class="lab-estacion__bajada">Clark y Fox Tree: las muletillas anuncian pausas. Goldin-Meadow: los gestos ayudan a pensar.</p>
+      <form class="lab-tarjeta" data-lab-form="muletillas" data-lab-form-titulo="Muletillas y gestos" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="mu-que">Mis muletillas más frecuentes y qué hago con las manos</label><textarea class="lab-texto" id="mu-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/las-muletillas/">las muletillas</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="hablar-en-publico-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si el miedo es tan intenso que te lleva a evitar estudios, trabajos o encuentros importantes, puede tratarse de ansiedad social, y la terapia ayuda. Más en <a href="/recursos/ansiedad-social/">la ansiedad social</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre hablar en público: . También está el <a href="/laboratorio-de-las-fotos/">laboratorio de las fotos</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Savitsky, K. y Gilovich, T. (2003). The illusion of transparency and the alleviation of speech anxiety.</li>
+        <li>Anderson, P. L. et al. (2013). Virtual reality exposure therapy for social anxiety disorder.</li>
+        <li>Goldin-Meadow, S. et al. (2001). Explaining math: gesturing lightens the load.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

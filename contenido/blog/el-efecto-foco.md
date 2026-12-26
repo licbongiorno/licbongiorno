@@ -40,6 +40,8 @@ Se parece a la [audiencia imaginaria de Elkind](/recursos/david-elkind-y-la-audi
 - Preguntarse si uno recordaría el error de otro.
 - Exponerse de a poco a situaciones temidas.
 
+Sobre los nervios al hablar frente a otros, leé [la ilusión de transparencia al hablar](/recursos/la-ilusion-de-transparencia-al-hablar/).
+
 ## Preguntas frecuentes
 
 ### ¿Tiene que ver con la ansiedad social?
