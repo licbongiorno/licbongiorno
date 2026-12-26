@@ -29,6 +29,8 @@ En el sitio ya hay artículos sobre [la psicología de la voz](/recursos/psicolo
 
 Probá el [laboratorio de la voz](/laboratorio-de-la-voz/).
 
+Sobre cantar, leé [los autores de la psicología del canto](/recursos/autores-de-la-psicologia-del-canto/).
+
 ## Preguntas frecuentes
 
 ### ¿Por qué mi voz grabada me suena rara?

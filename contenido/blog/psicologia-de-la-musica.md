@@ -63,6 +63,8 @@ Armar una lista para entrenar, usar la misma canción para cerrar un día difíc
 
 Para los autores de este campo, de Huron a Sloboda, leé [los autores de la psicología del arte y la música](/recursos/autores-de-la-psicologia-del-arte-y-la-musica/).
 
+Sobre el canto en particular, leé [los autores de la psicología del canto](/recursos/autores-de-la-psicologia-del-canto/).
+
 ## Preguntas frecuentes
 
 ### ¿Por qué se me pone la piel de gallina con algunas canciones?

@@ -1614,6 +1614,13 @@
   {"t": "Los efectos de los ejercicios de gratitud son enormes.", "r": "a", "e": "Los metaanálisis muestran efectos modestos."},
   {"t": "Decir «deberías estar agradecido» siempre ayuda a quien sufre.", "r": "a", "e": "Puede invalidar su malestar."}
   ]);
+  LAB.quiz("canto-mitos", [
+  {"t": "Cantar en grupo generó cercanía más rápido que otras actividades.", "r": "b", "e": "Lo encontraron Pearce y Dunbar."},
+  {"t": "Las canciones de cuna solo se reconocen dentro de la propia cultura.", "r": "a", "e": "Mehr encontró que se reconocen entre culturas."},
+  {"t": "Los bebés se mantienen calmos más tiempo con canto que con habla.", "r": "b", "e": "Lo encontraron Corbeil, Trehub y Peretz."},
+  {"t": "La mayoría de las personas sin formación desafina.", "r": "a", "e": "Dalla Bella encontró que la mayoría canta afinado."},
+  {"t": "Algunas personas con afasia pueden cantar palabras que no pueden decir.", "r": "b", "e": "Es la base de la entonación melódica."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

@@ -1,0 +1,155 @@
+<!--{
+  "ruta": "/laboratorio-del-canto/",
+  "titulo": "Laboratorio del canto: tu voz y tus canciones",
+  "descripcion": "Ejercicios sobre el canto: tu historia con cantar, las canciones de cuna de tu infancia, cantar en grupo y probar tu afinación sin miedo.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Canto",
+      "/laboratorio-del-canto/"
+    ]
+  ],
+  "antetitulo": "Psicología del canto",
+  "h1": "Laboratorio del <em>canto</em>",
+  "bajada": "Cantar une, calma y a veces cura. Estos ejercicios toman a Pearce, Mehr, Trehub y Peretz.",
+  "respuesta": "El laboratorio del canto propone ejercicios inspirados en Eiluned Pearce, Samuel Mehr, Sandra Trehub e Isabelle Peretz: revisar tu historia con el canto, recordar las canciones de cuna de tu infancia, pensar en el canto en grupo y probar tu afinación sin miedo.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio del canto",
+  "articulos": [
+    "autores-de-la-psicologia-del-canto",
+    "no-se-cantar-la-amusia",
+    "las-canciones-de-cuna-universales",
+    "cantarles-a-los-bebes",
+    "el-efecto-rompehielos-de-cantar",
+    "cantar-y-la-depresion-posparto"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> No hace falta cantar bien. Algunos ejercicios te invitan a cantar en voz baja o a recordar canciones.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Pearce y Dunbar encontraron que cantar en grupo une rápido. Mehr, que las canciones de cuna son universales. Trehub, que el canto calma a los bebés. Peretz, que la verdadera amusia es poco frecuente.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-del-canto/">los autores de la psicología del canto</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin juicio.</strong> Todas las voces valen.</li>
+        <li><strong>A tu ritmo.</strong> Podés volver cuando quieras.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#historia">Tu historia con cantar</a>
+      <a href="#cuna">Las canciones de tu infancia</a>
+      <a href="#grupo">Cantar con otros</a>
+      <a href="#afinar">Probar sin miedo</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="historia" aria-labelledby="t-historia">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-historia">Tu historia con cantar</h2>
+      <p class="lab-estacion__bajada">Peretz: la mayoría canta mejor de lo que cree.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Sobre mi voz, creo que">
+          <label class="opcion"><input type="radio" name="ca-his" value="bien" checked><span>Canto bien</span></label>
+          <label class="opcion"><input type="radio" name="ca-his" value="normal"><span>Canto normal</span></label>
+          <label class="opcion"><input type="radio" name="ca-his" value="mal"><span>Desafino</span></label>
+          <label class="opcion"><input type="radio" name="ca-his" value="miedo"><span>Me da vergüenza</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="bien"><p>Me gusta cantar.</p></div>
+        <div class="lab-panel" data-lab-panel="normal"><p>Me animo a veces.</p></div>
+        <div class="lab-panel" data-lab-panel="mal"><p>Prefiero no cantar.</p></div>
+        <div class="lab-panel" data-lab-panel="miedo"><p>Me lo dijeron de chico.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="historia" data-lab-form-titulo="Tu historia con cantar" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="hi-que">De dónde viene lo que creo sobre mi voz</label><textarea class="lab-texto" id="hi-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/no-se-cantar-la-amusia/">la amusia</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="cuna" aria-labelledby="t-cuna">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-cuna">Las canciones de tu infancia</h2>
+      <p class="lab-estacion__bajada">Mehr: las canciones de cuna comparten rasgos en todas las culturas.</p>
+      <form class="lab-tarjeta" data-lab-form="cuna" data-lab-form-titulo="Las canciones de tu infancia" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="cu-que">Qué canciones me cantaban de chico, y quién</label><textarea class="lab-texto" id="cu-que" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/las-canciones-de-cuna-universales/">las canciones de cuna</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="grupo" aria-labelledby="t-grupo">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-grupo">Cantar con otros</h2>
+      <p class="lab-estacion__bajada">Pearce: cantar en grupo genera cercanía rápida.</p>
+      <form class="lab-tarjeta" data-lab-form="grupo" data-lab-form-titulo="Cantar con otros" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="gr-que">En qué situaciones canté con otros y cómo me sentí</label><textarea class="lab-texto" id="gr-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/el-efecto-rompehielos-de-cantar/">el efecto rompehielos</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="afinar" aria-labelledby="t-afinar">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-afinar">Probar sin miedo</h2>
+      <p class="lab-estacion__bajada">Dalla Bella: a ritmo lento, la mayoría canta afinado.</p>
+      <form class="lab-tarjeta" data-lab-form="afinar" data-lab-form-titulo="Probar sin miedo" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="af-que">Qué noté al cantar despacio una canción conocida</label><textarea class="lab-texto" id="af-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/no-se-cantar-la-amusia/">la amusia</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="canto-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Algunas canciones despiertan recuerdos fuertes. Si aparece algo doloroso, podés parar y volver otro día.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre canto: . También está el <a href="/laboratorio-de-la-gratitud/">laboratorio de la gratitud</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Pearce, E. et al. (2015). The ice-breaker effect.</li>
+        <li>Mehr, S. A. et al. (2019). Universality and diversity in human song.</li>
+        <li>Dalla Bella, S. et al. (2007). Singing proficiency in the general population.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}
