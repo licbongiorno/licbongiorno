@@ -36,6 +36,8 @@ Describió condiciones para que un grupo entre en flow:
 - Familiaridad, sin que todos piensen igual.
 - Construir sobre las ideas de otros.
 
+Sobre por qué la lluvia de ideas rinde menos, leé [la lluvia de ideas en grupo](/recursos/la-lluvia-de-ideas-en-grupo/).
+
 ## Preguntas frecuentes
 
 ### ¿Funciona la lluvia de ideas?

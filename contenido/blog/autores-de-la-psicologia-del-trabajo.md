@@ -61,6 +61,8 @@ El sitio ya tiene artículos sobre [la psicología del trabajo](/recursos/psicol
 
 Sobre cómo se elige a quién contratar, leé [los autores de la psicología de las entrevistas de trabajo](/recursos/autores-de-la-psicologia-de-las-entrevistas-de-trabajo/).
 
+Sobre las reuniones de trabajo, leé [los autores de la psicología de las reuniones](/recursos/autores-de-la-psicologia-de-las-reuniones/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué estudia la psicología del trabajo?

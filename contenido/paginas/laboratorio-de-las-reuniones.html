@@ -1,0 +1,156 @@
+<!--{
+  "ruta": "/laboratorio-de-las-reuniones/",
+  "titulo": "Laboratorio de las reuniones: menos y mejores",
+  "descripcion": "Ejercicios para mejorar las reuniones: revisar tu semana de reuniones, rediseñar una, cuidar que todos hablen y aliviar las videollamadas.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Reuniones",
+      "/laboratorio-de-las-reuniones/"
+    ]
+  ],
+  "antetitulo": "Psicología de las reuniones",
+  "h1": "Laboratorio de las <em>reuniones</em>",
+  "bajada": "Muchas reuniones no sirven. Estos ejercicios toman a Rogelberg, Allen, Woolley y Bailenson.",
+  "respuesta": "El laboratorio de las reuniones propone ejercicios inspirados en Steven Rogelberg, Joseph Allen, Anita Woolley y Jeremy Bailenson: revisar tu semana de reuniones, rediseñar una reunión, cuidar que todos hablen y reducir el cansancio de las videollamadas.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de las reuniones",
+  "articulos": [
+    "autores-de-la-psicologia-de-las-reuniones",
+    "steven-rogelberg-y-la-ciencia-de-las-reuniones",
+    "el-sindrome-de-recuperacion-de-reuniones",
+    "la-inteligencia-colectiva-de-los-grupos",
+    "el-cansancio-de-las-videollamadas",
+    "las-reuniones-de-pie"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios sirven tanto si conducís reuniones como si participás en ellas, presenciales o virtuales.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Rogelberg estudió por qué fallan las reuniones. Allen, el tiempo de recuperación. Woolley, la inteligencia colectiva. Bailenson, el cansancio de las videollamadas.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-de-las-reuniones/">los autores de la psicología de las reuniones</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin juicio.</strong> Todos sufrimos alguna reunión.</li>
+        <li><strong>A tu ritmo.</strong> Podés volver cuando quieras.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#semana">Tu semana de reuniones</a>
+      <a href="#redisenar">Rediseñar una reunión</a>
+      <a href="#turnos">Que todos hablen</a>
+      <a href="#video">Las videollamadas</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="semana" aria-labelledby="t-semana">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-semana">Tu semana de reuniones</h2>
+      <p class="lab-estacion__bajada">Rogelberg: muchas reuniones duran de más o tienen gente de más.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Mis reuniones suelen ser">
+          <label class="opcion"><input type="radio" name="re-sem" value="utiles" checked><span>Útiles</span></label>
+          <label class="opcion"><input type="radio" name="re-sem" value="largas"><span>Largas</span></label>
+          <label class="opcion"><input type="radio" name="re-sem" value="muchas"><span>Demasiadas</span></label>
+          <label class="opcion"><input type="radio" name="re-sem" value="pocas"><span>Pocas</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="utiles"><p>Sirven para decidir.</p></div>
+        <div class="lab-panel" data-lab-panel="largas"><p>Podrían durar menos.</p></div>
+        <div class="lab-panel" data-lab-panel="muchas"><p>No me dejan trabajar.</p></div>
+        <div class="lab-panel" data-lab-panel="pocas"><p>Tengo pocas.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="semana" data-lab-form-titulo="Tu semana de reuniones" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="se-que">Una reunión que podría haber sido un mensaje, y por qué</label><textarea class="lab-texto" id="se-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/steven-rogelberg-y-la-ciencia-de-las-reuniones/">Rogelberg</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="redisenar" aria-labelledby="t-redisenar">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-redisenar">Rediseñar una reunión</h2>
+      <p class="lab-estacion__bajada">Rogelberg: agenda en preguntas, menos gente, menos tiempo.</p>
+      <form class="lab-tarjeta" data-lab-form="redisenar" data-lab-form-titulo="Rediseñar una reunión" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="rd-pre">Las preguntas que la reunión tiene que responder</label><textarea class="lab-texto" id="rd-pre" rows="2"></textarea></div>
+          <div><label for="rd-qui">Quiénes hacen falta y cuánto debería durar</label><textarea class="lab-texto" id="rd-qui" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/las-reuniones-de-pie/">las reuniones de pie</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="turnos" aria-labelledby="t-turnos">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-turnos">Que todos hablen</h2>
+      <p class="lab-estacion__bajada">Woolley: los turnos parejos mejoran la inteligencia colectiva.</p>
+      <form class="lab-tarjeta" data-lab-form="turnos" data-lab-form-titulo="Que todos hablen" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="tu-que">Quién suele hablar mucho y quién poco, y cómo podría equilibrarse</label><textarea class="lab-texto" id="tu-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/la-inteligencia-colectiva-de-los-grupos/">la inteligencia colectiva</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="video" aria-labelledby="t-video">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-video">Las videollamadas</h2>
+      <p class="lab-estacion__bajada">Bailenson: vernos todo el tiempo y la quietud cansan.</p>
+      <form class="lab-tarjeta" data-lab-form="video" data-lab-form-titulo="Las videollamadas" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="vi-que">Qué cambio voy a probar en mis videollamadas</label><textarea class="lab-texto" id="vi-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/el-cansancio-de-las-videollamadas/">el cansancio de las videollamadas</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="reuniones-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si las reuniones o el trabajo te dejan agotado de forma constante, puede ser una señal de desgaste. Más en <a href="/recursos/burnout/">el burnout</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre reuniones: . También está el <a href="/laboratorio-de-la-jubilacion/">laboratorio de la jubilación</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Rogelberg, S. G. (2019). <em>The Surprising Science of Meetings</em>.</li>
+        <li>Woolley, A. W. et al. (2010). Evidence for a collective intelligence factor.</li>
+        <li>Bailenson, J. N. (2021). Nonverbal overload.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

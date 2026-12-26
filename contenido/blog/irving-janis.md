@@ -37,6 +37,8 @@ Sobre otros riesgos del liderazgo, leé [la paradoja del poder](/recursos/la-par
 
 Sobre cuándo la discusión en grupo ayuda, leé [Mercier y Sperber](/recursos/mercier-y-sperber-la-razon-argumentativa/).
 
+Sobre cómo mejorar las reuniones, leé [los autores de la psicología de las reuniones](/recursos/autores-de-la-psicologia-de-las-reuniones/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es el pensamiento grupal?

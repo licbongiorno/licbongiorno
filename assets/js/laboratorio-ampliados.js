@@ -1726,6 +1726,13 @@
   {"t": "Jubilarse por elección o por obligación se vive igual.", "r": "a", "e": "Shultz encontró que la jubilación forzada se vive peor."},
   {"t": "El voluntariado en adultos mayores se asocia con menor mortalidad.", "r": "b", "e": "Lo encontró el metaanálisis de Okun."}
   ]);
+  LAB.quiz("reuniones-mitos", [
+  {"t": "Las reuniones de pie fueron más cortas sin peores decisiones.", "r": "b", "e": "Lo encontró Bluedorn."},
+  {"t": "Los grupos de lluvia de ideas generan más ideas que las personas por separado.", "r": "a", "e": "Diehl y Stroebe encontraron lo contrario."},
+  {"t": "La inteligencia colectiva depende sobre todo del miembro más inteligente.", "r": "a", "e": "Woolley encontró que importan más los turnos y la sensibilidad social."},
+  {"t": "Vernos a nosotros mismos en pantalla puede cansar.", "r": "b", "e": "Lo propuso Bailenson."},
+  {"t": "Una mala reunión puede afectar el trabajo posterior.", "r": "b", "e": "Es el síndrome de recuperación."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},
