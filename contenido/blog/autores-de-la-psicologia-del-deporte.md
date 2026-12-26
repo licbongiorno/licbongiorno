@@ -57,6 +57,8 @@ El sitio ya tiene artículos sobre [la psicología del deporte](/recursos/psicol
 - **No todo es mental.** El rendimiento depende también del cuerpo, el entrenamiento y el contexto.
 - **Cuidado con los gurús.** Hay mucha autoayuda deportiva sin evidencia.
 
+Sobre quienes miran desde la tribuna, leé [los autores de la psicología de los hinchas](/recursos/autores-de-la-psicologia-de-los-hinchas/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué estudia la psicología del deporte?

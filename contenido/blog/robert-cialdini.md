@@ -37,6 +37,8 @@ Una aplicación te muestra «otras 12 personas están viendo este hotel». Ciald
 
 Para más autores, leé [los autores de la psicología de la persuasión](/recursos/autores-de-la-psicologia-de-la-persuasion/).
 
+Sobre uno de sus estudios más citados, leé [reflejarse en la gloria](/recursos/cialdini-y-reflejarse-en-la-gloria/).
+
 ## Preguntas frecuentes
 
 ### ¿Cuáles son los principios de Cialdini?

@@ -1,0 +1,155 @@
+<!--{
+  "ruta": "/laboratorio-del-hincha/",
+  "titulo": "Laboratorio del hincha: tu camiseta y tu identidad",
+  "descripcion": "Ejercicios sobre ser hincha: cuánto te identificás con tu equipo, cómo decís ganamos o perdieron, el partido que viste distinto y tu cuerpo en una final.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Hinchas",
+      "/laboratorio-del-hincha/"
+    ]
+  ],
+  "antetitulo": "Psicología de los hinchas",
+  "h1": "Laboratorio del <em>hincha</em>",
+  "bajada": "Ser hincha cambia cómo vemos y sentimos. Estos ejercicios toman a Wann, Cialdini, Hastorf y Wilbert-Lampen.",
+  "respuesta": "El laboratorio del hincha propone ejercicios inspirados en Daniel Wann, Robert Cialdini, Albert Hastorf y Ute Wilbert-Lampen: medir tu identificación con el equipo, notar cuándo decís ganamos o perdieron, recordar un partido que viste distinto y observar tu cuerpo en una final.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio del hincha",
+  "articulos": [
+    "autores-de-la-psicologia-de-los-hinchas",
+    "daniel-wann-y-la-identificacion-con-el-equipo",
+    "cialdini-y-reflejarse-en-la-gloria",
+    "hastorf-y-cantril-el-partido-que-cada-uno-vio",
+    "los-partidos-y-el-corazon",
+    "la-testosterona-de-los-hinchas"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios sirven seas hincha de fútbol, de otro deporte o de cualquier equipo o grupo.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Wann estudió la identificación con el equipo. Cialdini, cómo nos reflejamos en la gloria. Hastorf y Cantril, que cada hinchada ve un partido distinto. Wilbert-Lampen, el corazón en los partidos.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-de-los-hinchas/">los autores de la psicología de los hinchas</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin juicio.</strong> Todas las camisetas valen.</li>
+        <li><strong>A tu ritmo.</strong> Podés volver cuando quieras.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#identidad">Tu camiseta</a>
+      <a href="#ganamos">Ganamos o perdieron</a>
+      <a href="#partido">El partido que viste distinto</a>
+      <a href="#cuerpo">Tu cuerpo en una final</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="identidad" aria-labelledby="t-identidad">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-identidad">Tu camiseta</h2>
+      <p class="lab-estacion__bajada">Wann: identificarse con un equipo da pertenencia.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Mi equipo para mí es">
+          <label class="opcion"><input type="radio" name="hi-ide" value="todo" checked><span>Parte de quién soy</span></label>
+          <label class="opcion"><input type="radio" name="hi-ide" value="importante"><span>Importante</span></label>
+          <label class="opcion"><input type="radio" name="hi-ide" value="poco"><span>Algo</span></label>
+          <label class="opcion"><input type="radio" name="hi-ide" value="nada"><span>No soy hincha</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="todo"><p>Lo vivo mucho.</p></div>
+        <div class="lab-panel" data-lab-panel="importante"><p>Lo sigo.</p></div>
+        <div class="lab-panel" data-lab-panel="poco"><p>Lo miro a veces.</p></div>
+        <div class="lab-panel" data-lab-panel="nada"><p>No me identifico.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="identidad" data-lab-form-titulo="Tu camiseta" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="id-que">Qué me da ser hincha y con quién lo comparto</label><textarea class="lab-texto" id="id-que" rows="2"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/daniel-wann-y-la-identificacion-con-el-equipo/">Daniel Wann</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="ganamos" aria-labelledby="t-ganamos">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-ganamos">Ganamos o perdieron</h2>
+      <p class="lab-estacion__bajada">Cialdini: decimos «ganamos» y «perdieron».</p>
+      <form class="lab-tarjeta" data-lab-form="ganamos" data-lab-form-titulo="Ganamos o perdieron" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="ga-que">Cómo hablo de mi equipo cuando gana y cuando pierde</label><textarea class="lab-texto" id="ga-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/cialdini-y-reflejarse-en-la-gloria/">reflejarse en la gloria</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="partido" aria-labelledby="t-partido">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-partido">El partido que viste distinto</h2>
+      <p class="lab-estacion__bajada">Hastorf y Cantril: cada hinchada construye lo que ve.</p>
+      <form class="lab-tarjeta" data-lab-form="partido" data-lab-form-titulo="El partido que viste distinto" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="pa-que">Una jugada que vi muy distinto a como la vio un hincha rival</label><textarea class="lab-texto" id="pa-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/hastorf-y-cantril-el-partido-que-cada-uno-vio/">Hastorf y Cantril</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="cuerpo" aria-labelledby="t-cuerpo">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-cuerpo">Tu cuerpo en una final</h2>
+      <p class="lab-estacion__bajada">Wilbert-Lampen: los partidos intensos afectan el corazón.</p>
+      <form class="lab-tarjeta" data-lab-form="cuerpo" data-lab-form-titulo="Tu cuerpo en una final" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="cu-que">Qué siento en el cuerpo en un partido muy importante, y qué me calma</label><textarea class="lab-texto" id="cu-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/los-partidos-y-el-corazon/">los partidos y el corazón</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="hinchas-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si tenés problemas cardíacos, cuidate en los partidos muy intensos. Y si la pasión por el equipo te lleva a situaciones de violencia, conviene buscar apoyo.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre hinchas: . También está el <a href="/laboratorio-de-las-fechas/">laboratorio de las fechas</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Cialdini, R. B. et al. (1976). Basking in reflected glory.</li>
+        <li>Hastorf, A. H. y Cantril, H. (1954). They saw a game.</li>
+        <li>Wann, D. L. (2006). The positive social psychological benefits of sport team identification.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

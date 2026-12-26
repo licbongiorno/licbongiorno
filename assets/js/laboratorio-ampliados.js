@@ -1656,6 +1656,13 @@
   {"t": "El «Blue Monday» tiene base científica.", "r": "a", "e": "Surgió de una campaña publicitaria."},
   {"t": "Sentirse mal cerca del aniversario de una pérdida es frecuente.", "r": "b", "e": "Son las reacciones de aniversario."}
   ]);
+  LAB.quiz("hinchas-mitos", [
+  {"t": "Tras una victoria, más estudiantes usaban ropa de su universidad.", "r": "b", "e": "Lo encontró Cialdini."},
+  {"t": "Hinchas de distintos equipos ven las mismas infracciones en un partido.", "r": "a", "e": "Hastorf y Cantril encontraron lo contrario."},
+  {"t": "La testosterona de los hinchas puede cambiar según gane o pierda su equipo.", "r": "b", "e": "Lo midió Bernhardt."},
+  {"t": "Los partidos del Mundial no afectan la salud cardíaca.", "r": "a", "e": "Wilbert-Lampen encontró más emergencias."},
+  {"t": "Identificarse con un equipo local se asocia con más conexión social.", "r": "b", "e": "Lo propuso Wann."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

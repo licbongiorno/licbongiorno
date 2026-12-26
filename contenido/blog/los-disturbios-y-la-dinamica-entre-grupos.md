@@ -40,6 +40,8 @@ Estudios de Reicher, Stott y otros señalaron que el malestar con la policía y 
 - Dialogar y facilitar el objetivo legítimo de la multitud.
 - Comunicar con claridad.
 
+Sobre la psicología de los hinchas en general, leé [los autores de la psicología de los hinchas](/recursos/autores-de-la-psicologia-de-los-hinchas/).
+
 ## Preguntas frecuentes
 
 ### ¿Justifica la violencia?
