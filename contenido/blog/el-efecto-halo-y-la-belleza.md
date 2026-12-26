@@ -43,6 +43,8 @@ En 2000, Judith Langlois y colegas reunieron cientos de estudios. Encontraron qu
 
 Para más autores, leé [los autores de la psicología de la atracción](/recursos/autores-de-la-psicologia-de-la-atraccion/).
 
+Sobre otro rasgo físico que influye en cómo nos ven, leé [los autores de la psicología de la estatura](/recursos/autores-de-la-psicologia-de-la-estatura/).
+
 ## Preguntas frecuentes
 
 ### ¿El efecto halo también funciona al revés?

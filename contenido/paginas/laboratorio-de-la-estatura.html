@@ -1,0 +1,155 @@
+<!--{
+  "ruta": "/laboratorio-de-la-estatura/",
+  "titulo": "Laboratorio de la estatura: cómo influye la altura",
+  "descripcion": "Ejercicios sobre la estatura: cómo te sentís con la tuya, cuándo el estatus te hizo ver a alguien más alto, tus preferencias y los mitos que escuchaste.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Estatura",
+      "/laboratorio-de-la-estatura/"
+    ]
+  ],
+  "antetitulo": "Psicología de la estatura",
+  "h1": "Laboratorio de la <em>estatura</em>",
+  "bajada": "La altura influye en cómo nos ven. Estos ejercicios toman a Judge, Wilson, Stulp y Sandberg.",
+  "respuesta": "El laboratorio de la estatura propone ejercicios inspirados en Timothy Judge, Paul Wilson, Gert Stulp y David Sandberg: reflexionar sobre tu estatura, notar cómo el estatus cambia la altura percibida, revisar tus preferencias y cuestionar los mitos.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de la estatura",
+  "articulos": [
+    "autores-de-la-psicologia-de-la-estatura",
+    "la-estatura-y-el-sueldo",
+    "el-estatus-nos-hace-ver-mas-altos",
+    "la-estatura-en-la-pareja",
+    "el-mito-del-complejo-de-napoleon",
+    "los-chicos-bajos"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios no buscan que cambies tu estatura, sino que notes cómo influye en cómo ves a los demás y a vos mismo.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Judge y Cable encontraron que la estatura se asocia con el sueldo. Wilson, que el estatus nos hace ver más altos. Stulp estudió la estatura en la pareja. Sandberg, que los chicos bajos no suelen tener más problemas.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-de-la-estatura/">los autores de la psicología de la estatura</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin juicio.</strong> Todas las estaturas valen.</li>
+        <li><strong>A tu ritmo.</strong> Podés volver cuando quieras.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#tuya">Tu estatura</a>
+      <a href="#estatus">El estatus y la altura</a>
+      <a href="#pareja">Tus preferencias</a>
+      <a href="#mitos">Los mitos que escuchaste</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="tuya" aria-labelledby="t-tuya">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-tuya">Tu estatura</h2>
+      <p class="lab-estacion__bajada">Judge: la estatura influye en la autoestima y en cómo nos perciben.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Con mi estatura me siento">
+          <label class="opcion"><input type="radio" name="es-tuy" value="bien" checked><span>Bien</span></label>
+          <label class="opcion"><input type="radio" name="es-tuy" value="alto"><span>Demasiado alto</span></label>
+          <label class="opcion"><input type="radio" name="es-tuy" value="bajo"><span>Demasiado bajo</span></label>
+          <label class="opcion"><input type="radio" name="es-tuy" value="indif"><span>Indiferente</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="bien"><p>No me preocupa.</p></div>
+        <div class="lab-panel" data-lab-panel="alto"><p>A veces me incomoda.</p></div>
+        <div class="lab-panel" data-lab-panel="bajo"><p>A veces me pesa.</p></div>
+        <div class="lab-panel" data-lab-panel="indif"><p>No lo pienso.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="tuya" data-lab-form-titulo="Tu estatura" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="tu-que">Un momento en que mi estatura influyó en cómo me trataron</label><textarea class="lab-texto" id="tu-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/la-estatura-y-el-sueldo/">la estatura y el sueldo</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="estatus" aria-labelledby="t-estatus">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-estatus">El estatus y la altura</h2>
+      <p class="lab-estacion__bajada">Wilson: el mismo hombre parecía más alto como profesor.</p>
+      <form class="lab-tarjeta" data-lab-form="estatus" data-lab-form-titulo="El estatus y la altura" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="st-que">Alguien a quien imaginaba más alto por su importancia, y cómo era en persona</label><textarea class="lab-texto" id="st-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/el-estatus-nos-hace-ver-mas-altos/">el estatus y la altura</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="pareja" aria-labelledby="t-pareja">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-pareja">Tus preferencias</h2>
+      <p class="lab-estacion__bajada">Stulp: las preferencias de estatura en la pareja son en parte culturales.</p>
+      <form class="lab-tarjeta" data-lab-form="pareja" data-lab-form-titulo="Tus preferencias" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="pa-que">Qué importancia le doy a la estatura al elegir pareja, y de dónde viene</label><textarea class="lab-texto" id="pa-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/la-estatura-en-la-pareja/">la estatura en la pareja</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-mitos">Los mitos que escuchaste</h2>
+      <p class="lab-estacion__bajada">El complejo de Napoleón tiene poco apoyo.</p>
+      <form class="lab-tarjeta" data-lab-form="mitos" data-lab-form-titulo="Los mitos que escuchaste" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="mi-que">Qué frases sobre altos y bajos escuché y cuáles me creí</label><textarea class="lab-texto" id="mi-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/el-mito-del-complejo-de-napoleon/">el complejo de Napoleón</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="estatura-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si tu estatura o tu cuerpo te generan mucho malestar, hablarlo puede ayudar. Más en <a href="/recursos/autores-de-la-psicologia-de-la-imagen-corporal/">la imagen corporal</a>.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre estatura: . También está el <a href="/laboratorio-del-hincha/">laboratorio del hincha</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Judge, T. A. y Cable, D. M. (2004). The effect of physical height on workplace success and income.</li>
+        <li>Wilson, P. R. (1968). Perceptual distortion of height as a function of ascribed academic status.</li>
+        <li>Knapen, J. E. P. et al. (2018). The Napoleon complex.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}

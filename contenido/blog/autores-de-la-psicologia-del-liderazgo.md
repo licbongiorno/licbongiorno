@@ -41,6 +41,8 @@ El sitio ya tiene artículos sobre [Kurt Lewin](/recursos/kurt-lewin-y-la-psicol
 
 Hay tres laboratorios: el [laboratorio de tu estilo de liderazgo](/laboratorio-de-tu-estilo-de-liderazgo/), el [laboratorio del poder y sus trampas](/laboratorio-del-poder-y-sus-trampas/) y el [laboratorio de liderar sin cargo](/laboratorio-de-liderar-sin-cargo/).
 
+Sobre la altura y el liderazgo, leé [la estatura y el liderazgo](/recursos/la-estatura-y-el-liderazgo/).
+
 ## Preguntas frecuentes
 
 ### ¿El líder nace o se hace?

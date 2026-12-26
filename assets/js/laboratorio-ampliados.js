@@ -1663,6 +1663,13 @@
   {"t": "Los partidos del Mundial no afectan la salud cardíaca.", "r": "a", "e": "Wilbert-Lampen encontró más emergencias."},
   {"t": "Identificarse con un equipo local se asocia con más conexión social.", "r": "b", "e": "Lo propuso Wann."}
   ]);
+  LAB.quiz("estatura-mitos", [
+  {"t": "Las personas más altas tienden a ganar algo más, en promedio.", "r": "b", "e": "Lo encontraron Judge y Cable."},
+  {"t": "Napoleón era muy bajo para su época.", "r": "a", "e": "Medía alrededor de 1,69 m, una estatura promedio."},
+  {"t": "El estatus atribuido a alguien puede hacerlo parecer más alto.", "r": "b", "e": "Lo mostró Paul Wilson."},
+  {"t": "Los chicos bajos tienen muchos más problemas psicológicos.", "r": "a", "e": "Los estudios en la comunidad no lo encontraron."},
+  {"t": "Está demostrado que los varones bajos son más agresivos.", "r": "a", "e": "El complejo de Napoleón tiene poco apoyo."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},
