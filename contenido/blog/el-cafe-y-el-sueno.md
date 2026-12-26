@@ -41,6 +41,8 @@ En 2003, Mitsuo Hayashi y colegas estudiaron la **siesta de café**:
 
 Funcionó **mejor** que la siesta sola o el café solo para combatir la somnolencia.
 
+Sobre la duración ideal de una siesta, leé [cuánto dura la siesta ideal](/recursos/cuanto-dura-la-siesta-ideal/).
+
 ## Preguntas frecuentes
 
 ### ¿El café me afecta aunque me duerma igual?

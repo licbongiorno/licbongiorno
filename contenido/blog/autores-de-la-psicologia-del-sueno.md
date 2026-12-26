@@ -56,6 +56,8 @@ El sitio ya tiene artículos sobre [la psicología del sueño](/recursos/psicolo
 
 Sobre el reloj biológico y los cronotipos, leé [los autores de la psicología del clima y los ritmos](/recursos/autores-de-la-psicologia-del-clima-y-los-ritmos/).
 
+Sobre las siestas, leé [los autores de la psicología de la siesta](/recursos/autores-de-la-psicologia-de-la-siesta/).
+
 ## Preguntas frecuentes
 
 ### ¿Qué es el sueño REM?

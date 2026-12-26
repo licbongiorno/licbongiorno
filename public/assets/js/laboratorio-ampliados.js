@@ -1775,6 +1775,13 @@
   {"t": "Silenciar las notificaciones redujo síntomas de desatención.", "r": "b", "e": "Lo encontraron Kushlev y Dunn."},
   {"t": "Una interrupción de tres segundos no aumenta los errores.", "r": "a", "e": "Altmann y Trafton encontraron que los duplicó."}
   ]);
+  LAB.quiz("siesta-mitos", [
+  {"t": "Una siesta de unos diez minutos puede mejorar la alerta de inmediato.", "r": "b", "e": "Lo encontraron Brooks y Lack."},
+  {"t": "Cuanto más larga la siesta, mejor despertamos.", "r": "a", "e": "Las largas pueden producir inercia del sueño."},
+  {"t": "Una siesta puede ayudar a consolidar algunos aprendizajes.", "r": "b", "e": "Lo encontró Mednick."},
+  {"t": "Las siestas largas y frecuentes se asociaron siempre con mejor salud cardíaca.", "r": "a", "e": "Algunos estudios las asociaron con más riesgo."},
+  {"t": "En Japón, dormir brevemente en público a veces se tolera.", "r": "b", "e": "Es el inemuri que estudió Steger."}
+  ]);
   LAB.quiz("nos-hace-reir-mitos", [
   {"t": "Freud pensaba que el chiste deja salir lo que no podríamos decir en serio.", "r": "b", "e": "El chiste tendencioso disfraza lo hostil o lo sexual."},
   {"t": "Para Bergson, reímos cuando alguien actúa con la rigidez de una máquina.", "r": "b", "e": "Lo mecánico calcado sobre lo vivo."},

@@ -48,6 +48,8 @@ A 100 km/h, en pocos segundos se recorren decenas de metros sin control.
 
 Los accidentes por sueño son más frecuentes de madrugada y a primera hora de la tarde. Más en [el reloj biológico](/recursos/el-reloj-biologico/).
 
+Sobre una siesta breve para la fatiga, leé [la siesta de la NASA](/recursos/la-siesta-de-la-nasa/).
+
 ## Preguntas frecuentes
 
 ### ¿El café alcanza?

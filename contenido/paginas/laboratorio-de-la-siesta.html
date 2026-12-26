@@ -1,0 +1,155 @@
+<!--{
+  "ruta": "/laboratorio-de-la-siesta/",
+  "titulo": "Laboratorio de la siesta: cuánto, cuándo y para qué",
+  "descripcion": "Ejercicios sobre la siesta: tu siesta actual, cómo te despertás, qué buscás con ella y un plan para probar una siesta breve.",
+  "prioridad": 0.6,
+  "migas": [
+    [
+      "Recursos",
+      "/recursos/"
+    ],
+    [
+      "Laboratorios",
+      "/laboratorios/"
+    ],
+    [
+      "Siesta",
+      "/laboratorio-de-la-siesta/"
+    ]
+  ],
+  "antetitulo": "Psicología de la siesta",
+  "h1": "Laboratorio de la <em>siesta</em>",
+  "bajada": "Una siesta breve puede cambiar la tarde. Estos ejercicios toman a Brooks, Lack, Mednick y la NASA.",
+  "respuesta": "El laboratorio de la siesta propone ejercicios inspirados en Amber Brooks, Leon Lack, Sara Mednick y los estudios de la NASA: revisar tu siesta, notar la inercia del sueño, elegir para qué la querés y probar una siesta breve.",
+  "scripts": [
+    "lab-base.js",
+    "laboratorio-ampliados.js"
+  ],
+  "wa_tema": "el laboratorio de la siesta",
+  "articulos": [
+    "autores-de-la-psicologia-de-la-siesta",
+    "cuanto-dura-la-siesta-ideal",
+    "la-inercia-del-sueno",
+    "sara-mednick-y-la-siesta-que-aprende",
+    "la-siesta-de-la-nasa",
+    "la-siesta-y-el-corazon"
+  ]
+}-->
+<section class="seccion" style="padding-top:0">
+  <div class="contenedor">
+    <aside class="lab-aviso revelar" aria-label="Antes de empezar"><p><strong>Antes de empezar.</strong> Estos ejercicios sirven si dormís siesta, si querés probar o si te cuesta despertarte de ella.</p></aside>
+
+    <div class="lab-intro revelar">
+      <div class="prosa">
+        <p>Brooks y Lack encontraron que unos diez minutos funcionan bien. La inercia del sueño explica el aturdimiento. Mednick, que una siesta larga ayuda a aprender. La NASA, que mejora la alerta.</p>
+        <p>Para el marco general, leé <a href="/recursos/autores-de-la-psicologia-de-la-siesta/">los autores de la psicología de la siesta</a>.</p>
+      </div>
+      <ul class="lab-reglas" aria-label="Cómo funciona">
+        <li><strong>Sin juicio.</strong> Cada cual con su descanso.</li>
+        <li><strong>A tu ritmo.</strong> Podés volver cuando quieras.</li>
+        <li><strong>Sin registro.</strong> Todo queda en tu dispositivo.</li>
+      </ul>
+    </div>
+
+    <nav class="lab-estaciones revelar" aria-label="Estaciones del laboratorio">
+      <a href="#actual">Tu siesta</a>
+      <a href="#despertar">Cómo te despertás</a>
+      <a href="#para">Para qué</a>
+      <a href="#plan">Un plan para probar</a>
+      <a href="#mitos">Mitos y verdades</a>
+    </nav>
+
+    <section class="lab-estacion revelar" id="actual" aria-labelledby="t-actual">
+      <p class="lab-estacion__num">01</p>
+      <h2 id="t-actual">Tu siesta</h2>
+      <p class="lab-estacion__bajada">Brooks y Lack: entre 10 y 20 minutos suele funcionar para despejarse.</p>
+      <div class="lab-tarjeta" data-lab-selector>
+        <div class="opciones" role="radiogroup" aria-label="Mi siesta suele durar">
+          <label class="opcion"><input type="radio" name="si-dur" value="no" checked><span>No duermo</span></label>
+          <label class="opcion"><input type="radio" name="si-dur" value="corta"><span>Menos de 20 minutos</span></label>
+          <label class="opcion"><input type="radio" name="si-dur" value="media"><span>Entre 20 y 60</span></label>
+          <label class="opcion"><input type="radio" name="si-dur" value="larga"><span>Más de una hora</span></label>
+        </div>
+        <div class="lab-panel" data-lab-panel="no"><p>Nunca o casi nunca.</p></div>
+        <div class="lab-panel" data-lab-panel="corta"><p>Breve.</p></div>
+        <div class="lab-panel" data-lab-panel="media"><p>Media.</p></div>
+        <div class="lab-panel" data-lab-panel="larga"><p>Larga.</p></div>
+      </div>
+      <form class="lab-tarjeta" data-lab-form="actual" data-lab-form-titulo="Tu siesta" novalidate style="margin-top:1rem">
+        <div class="lab-tabla2">
+          <div><label for="ac-que">Cuándo duermo siesta y cómo me siento después</label><textarea class="lab-texto" id="ac-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/cuanto-dura-la-siesta-ideal/">cuánto dura la siesta ideal</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="despertar" aria-labelledby="t-despertar">
+      <p class="lab-estacion__num">02</p>
+      <h2 id="t-despertar">Cómo te despertás</h2>
+      <p class="lab-estacion__bajada">La inercia del sueño es más fuerte al despertar del sueño profundo.</p>
+      <form class="lab-tarjeta" data-lab-form="despertar" data-lab-form-titulo="Cómo te despertás" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="de-que">Cómo me siento en los primeros minutos después de la siesta y qué me ayuda</label><textarea class="lab-texto" id="de-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/la-inercia-del-sueno/">la inercia del sueño</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="para" aria-labelledby="t-para">
+      <p class="lab-estacion__num">03</p>
+      <h2 id="t-para">Para qué</h2>
+      <p class="lab-estacion__bajada">Mednick: siestas cortas para despejarse, largas para algunos aprendizajes.</p>
+      <form class="lab-tarjeta" data-lab-form="para" data-lab-form-titulo="Para qué" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="pa-que">Qué busco con la siesta: descansar, rendir, aprender, otra cosa</label><textarea class="lab-texto" id="pa-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/sara-mednick-y-la-siesta-que-aprende/">Sara Mednick</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="plan" aria-labelledby="t-plan">
+      <p class="lab-estacion__num">04</p>
+      <h2 id="t-plan">Un plan para probar</h2>
+      <p class="lab-estacion__bajada">La NASA: una siesta planificada puede mejorar la alerta.</p>
+      <form class="lab-tarjeta" data-lab-form="plan" data-lab-form-titulo="Un plan para probar" novalidate>
+        <div class="lab-tabla2">
+          <div><label for="pl-que">Cuándo y cómo probaría una siesta breve con alarma</label><textarea class="lab-texto" id="pl-que" rows="1"></textarea></div>
+        </div>
+        <p class="lab-nota">Más en <a href="/recursos/la-siesta-de-la-nasa/">la siesta de la NASA</a>.</p>
+        <p class="lab-paso__ayuda" role="status" data-lab-form-estado></p>
+        <div class="lab-acciones"><button class="boton boton--chico" type="button" data-lab-form-bajar>Guardar en mi dispositivo</button><button class="boton boton--secundario boton--chico" type="button" data-lab-form-copiar>Copiar</button></div>
+      </form>
+    </section>
+    <section class="lab-estacion revelar" id="mitos" aria-labelledby="t-mitos">
+      <p class="lab-estacion__num">05</p>
+      <h2 id="t-mitos">Mitos y verdades</h2>
+      <p class="lab-estacion__bajada">Ideas frecuentes sobre estos autores, para separar lo que dijeron de lo que se les atribuye.</p>
+      <div class="lab-tarjeta" data-lab-quiz="siesta-mitos">
+        <p class="lab-tarjeta__titulo">¿Mito o verdad?</p>
+        <p class="lab-quiz__frase" data-lab-quiz-frase aria-live="polite"></p>
+        <div class="lab-quiz__opciones" role="group" aria-label="Elegí una respuesta"><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="a" aria-pressed="false">Mito</button><button class="lab-quiz__opcion" type="button" data-lab-quiz-opcion="b" aria-pressed="false">Verdad</button></div>
+        <p class="lab-quiz__resultado" role="status" data-lab-quiz-resultado></p>
+        <div class="lab-quiz__pie"><span>Aciertos: <span data-lab-quiz-marcador>0 de 0</span></span><button class="boton boton--chico" type="button" data-lab-quiz-siguiente hidden>Siguiente idea</button></div>
+      </div>
+    </section>
+
+    <aside class="lab-cuidado revelar" aria-label="Un cuidado">
+      <p><strong>Un cuidado.</strong> Si tenés mucho sueño durante el día de forma constante, ronquidos fuertes o insomnio, conviene consultar a un profesional de la salud.</p>
+    </aside>
+
+    <p class="lab-paso__ayuda revelar" style="margin-top:1.5rem">Este laboratorio es parte de una serie sobre siesta: . También está el <a href="/laboratorio-de-las-interrupciones/">laboratorio de las interrupciones</a>.</p>
+
+    <div class="prosa revelar" style="margin-top:2.5rem;max-width:46rem">
+      <h2>Para seguir leyendo</h2>
+      <ul>
+        <li>Brooks, A. y Lack, L. (2006). A brief afternoon nap following nocturnal sleep restriction.</li>
+        <li>Mednick, S. et al. (2003). Sleep-dependent learning: a nap is as good as a night.</li>
+        <li>Tassi, P. y Muzet, A. (2000). Sleep inertia.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+{{> cta}}
